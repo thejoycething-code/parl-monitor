@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 May 2024 to 19 November 2026 (the Sabor's transcripts, seen in debate 126 time(s))
+- SDP: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 128 time(s))
 
 ## Votes on our ground (16)
 
@@ -48,10 +48,10 @@ Every vote:
 | 11 Oct 2024 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (11)
+## Committees and groups (13)
 
-- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za obranu (Predsjednik); Odbor za Ustav, Poslovnik i politički sustav (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Čile (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Voditelj).
+- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za obranu (Predsjednik); Odbor za Ustav, Poslovnik i politički sustav (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Čile (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Voditelj).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

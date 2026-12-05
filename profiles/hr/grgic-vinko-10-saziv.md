@@ -24,7 +24,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 May 2022 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i drugo čitanje, P.Z. br. 35 - predlagatelj: Klub za…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-medicinskom-postupku-prekida-trudnoce-s-konacnim-prijedlogom-2?t=130670&tid=210323) · their vote meant: to pass the text “KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i…” at second (final) reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2022 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i drugo čitanje, P.Z. br. 35 - predlagatelj: Klub za…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-medicinskom-postupku-prekida-trudnoce-s-konacnim-prijedlogom-2?t=130670&tid=210323) · their vote meant: voting yes meant passing, under urgent procedure, the SDP club's bill on the medical procedure for ending pregnancy (read by the free session judge) | abortion, tier 1 |
 
 ## Notes
 

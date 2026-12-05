@@ -22,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- HDZ: 16 May 2024 to 12 November 2026 (the Sabor's transcripts, seen in debate 71 time(s))
+- HDZ: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 72 time(s))
 
 ## Votes on our ground (20)
 

@@ -24,7 +24,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Apr 2018 | for | IDS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM P…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582) | sex-based rights, marriage and family, tier 1 |
+| 13 Apr 2018 | for | IDS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM P…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582) · their vote meant: a Yes vote passed the law ratifying the Council of Europe Convention on preventing and combating violence against women and domestic violence (read by the free session judge) | sex-based rights, marriage and family, tier 1 |
 | 11 Nov 2017 | for | IDS (as listed, not at the vote) | [PRIJEDLOG ZA POKRETANJE PITANJA POVJERENJA NADI MURGANIĆ, MINISTRICI ZA DEMOGRAFIJU, OBITELJ, MLADE I SOCIJALNU POLITIKU - predlagatelji: 3…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-za-pokretanje-pitanja-povjerenja-nadi-murganic-ministrici-za-1?t=44864&tid=205258) | marriage and family, tier 2 |
 
 ## Notes

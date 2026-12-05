@@ -15,7 +15,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- marriage and family (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- marriage and family (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
@@ -33,9 +33,9 @@ Every vote:
 |---|---|---|---|---|
 | 25 Sep 2026 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
-- **Committees:** Odbor za pravosuđe (Članovi); Odbor za zakonodavstvo (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
+- **Committees:** Odbor za pravosuđe (Članovi); Odbor za zakonodavstvo (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

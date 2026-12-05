@@ -25,7 +25,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Jul 2022 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-15?t=132350&tid=210535) | marriage and family, tier 2 |
-| 8 Jul 2022 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-vijeca-eu-2019/1111-od-25-lipnja-2019-o?t=132215&tid=210516) · their vote meant: to pass the text “KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O…” at second (final) reading (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 8 Jul 2022 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-vijeca-eu-2019/1111-od-25-lipnja-2019-o?t=132215&tid=210516) · their vote meant: voting Yes adopted the act implementing EU Regulation 2019/1111 on jurisdiction and recognition of decisions in marital, parental responsibility and child abduction cases (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

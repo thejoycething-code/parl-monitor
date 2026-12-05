@@ -49,9 +49,9 @@ Every vote:
 | 11 Oct 2024 | abstained | Možemo! (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
 | 24 May 2024 | for | Možemo! (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za ravnopravnost spolova (Članovi).
+- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za ravnopravnost spolova (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Voditeljica).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

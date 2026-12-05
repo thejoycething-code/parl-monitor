@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 May 2024 to 19 November 2026 (the Sabor's transcripts, seen in debate 12 time(s))
+- SDP: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 13 time(s))
 
 ## Votes on our ground (3)
 
@@ -35,9 +35,9 @@ Every vote:
 | 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Potpredsjednik).
+- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Potpredsjednik); Odbor za obranu (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

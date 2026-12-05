@@ -24,7 +24,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Dec 2023 | against | OIP (as listed, not at the vote) | [PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagateljica: zastu…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakljucaka-o-pokretanju-postupka-pregovora-o-izmjenama-ugovora-izmedu-4?t=141902&tid=212128) | religious freedom, tier 1 |
+| 15 Dec 2023 | against | OIP (as listed, not at the vote) | [PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagateljica: zastu…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakljucaka-o-pokretanju-postupka-pregovora-o-izmjenama-ugovora-izmedu-4?t=141902&tid=212128) · their vote meant: opposing the proposed conclusion to start negotiations on amending the agreement between the Holy See and Croatia (read by the free session judge) | religious freedom, tier 1 |
 
 ## Notes
 

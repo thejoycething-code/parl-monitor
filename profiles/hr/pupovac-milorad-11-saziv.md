@@ -44,8 +44,8 @@ Every vote:
 
 ## Committees and groups (8)
 
-- **Committees:** Odbor za europske poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Predsjednik); Odbor za vanjsku politiku (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
+- **Committees:** Odbor za europske poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Predsjednik); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za vanjsku politiku (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

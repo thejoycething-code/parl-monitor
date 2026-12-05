@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HDZ: 16 May 2024 to 12 November 2026 (the Sabor's transcripts, seen in debate 166 time(s))
+- HDZ: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 167 time(s))
 
 ## Votes on our ground (20)
 
@@ -54,8 +54,7 @@ Every vote:
 
 ## Committees and groups (5)
 
-- **Committees:** Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za pravosuđe (Potpredsjednik); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zakonodavstvo (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Voditelj).
+- **Committees:** Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za pravosuđe (Potpredsjednik); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zakonodavstvo (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

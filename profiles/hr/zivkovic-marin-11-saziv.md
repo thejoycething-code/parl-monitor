@@ -21,7 +21,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- Možemo!: 12 July 2024 to 12 November 2026 (the Sabor's transcripts, seen in debate 162 time(s))
+- Možemo!: 12 July 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 163 time(s))
 
 ## Votes on our ground (17)
 

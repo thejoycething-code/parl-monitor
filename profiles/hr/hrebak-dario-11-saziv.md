@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HSLS: 16 May 2024 to 24 November 2026 (the Sabor's transcripts, seen in debate 28 time(s))
+- HSLS: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 29 time(s))
 
 ## Votes on our ground (20)
 
@@ -54,8 +54,8 @@ Every vote:
 
 ## Committees and groups (9)
 
-- **Committees:** Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Alžir (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
+- **Committees:** Odbor za međuparlamentarnu suradnju (Članovi); Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Alžir (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

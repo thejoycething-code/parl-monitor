@@ -21,7 +21,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 89 time(s))
+- SDP: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 90 time(s))
 
 ## Votes on our ground (18)
 
