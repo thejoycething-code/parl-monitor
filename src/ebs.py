@@ -336,6 +336,6 @@ def fetch_stretch(source, lo, hi, out_path, ffmpeg, height=720):
                "-i", source["mp4"], "-ss", "%.3f" % (lo - pre), "-t", "%.3f" % (hi - lo),
                "-vf", "scale=-2:%d" % height, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_path]
-        subprocess.run(cmd, check=True, timeout=1800)
+        subprocess.run(cmd, check=True, timeout=1800, stdin=subprocess.DEVNULL)
         return
     avsync.cut_renditions(ffmpeg, source["video"], source.get("audio"), lo, hi, out_path)
