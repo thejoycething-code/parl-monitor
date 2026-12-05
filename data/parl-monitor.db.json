@@ -4,12 +4,12 @@
   "bytes": 6749413376,
   "form": "shards",
   "gz_bytes": 153407400,
-  "gz_total_bytes": 1349706102,
-  "manifest_sha256": "2d571959eef76d821e4936fd895b57622c89fb45e6eba9c3e65bdb686f70c882",
+  "gz_total_bytes": 1349706134,
+  "manifest_sha256": "7c33590de0858ce44e6d9aa0a94a26f16c3b6b7f2cbba33cb6929c6838b0a4d3",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-05T10:35:30Z",
-  "sha256": "43f1cad56961d967860dd8e9edc4ae6c4c0e1dee6a56997b1792a951875ae56e",
+  "published_utc": "2026-12-05T11:01:19Z",
+  "sha256": "4d8184f918561461197fb1bba860069b7fb694799fea6cc43bc9ce277ed75c79",
   "shards": {
     "ar": {
       "asset": "store-ar-12b9a6c86a6b9274.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "6256931de91f028df40325a4f881d14861f880328ce5410eb3bf6802af7fc67a"
     },
     "runs": {
-      "asset": "store-runs-e4786a3e5986eea8.db.gz",
+      "asset": "store-runs-7895743bc760eac3.db.gz",
       "bytes": 114688,
-      "gz_bytes": 34399,
-      "gz_sha256": "e4786a3e5986eea8c1e2e7c44e9668cb5a18f7c99e29265878fc8740a04faa2d",
-      "sha256": "49354f890e3e23f0b8fbacd88bf3a6923f8eef571b647654ae0d993fd0a77166"
+      "gz_bytes": 34431,
+      "gz_sha256": "7895743bc760eac3d16f4bce4964a2bb11d0d1cdb58688d59b07ae00c428c551",
+      "sha256": "44af3b2e5bb4153a3b3929f2494fa0249d36fc86de030918d73d53c51c7eeda6"
     },
     "sk": {
       "asset": "store-sk-cf742b769cac7a6c.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "e047341a2efbb2fdede1fa4ed1536116fae8dbb7e144f80d4fdd6cb6e413e8c7"
     }
   },
-  "store_sha": "6b83399815c57c2906983e0d860045ae4b02b4ab407fa693e54128b292f8864d",
+  "store_sha": "b5ae6cdae719385db6443e52dd0e320562ec1650658c76659900cdbf91dbc77a",
   "tables": {
-    "_delta_applied": 713,
+    "_delta_applied": 714,
     "ad_spend": 1360,
     "amendment_text": 69500,
     "api_spend": 5416,
