@@ -1135,6 +1135,48 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
     return req
 
 
+def be_floor(tag, conn, today=None, src=None, find=None):
+    """A speech in the Belgian Chamber's plenary by name and day, cut from the Chamber's own video archive
+    (src/be_video.py; fair dealing, Chris 5 December 2026) -> the request, or None when the message isn't
+    about the Belgian Chamber."""
+    from src import be_video as bv
+    from src import clip_describe as cd
+    text = tag.get("text") or ""
+    if named_country(text) != "be" or not re.search(r"\bclip\b", text, re.I):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("belgium", "belgian", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Wouter Vermeersch in the Belgian Chamber on 3 "
+                         "December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Belgian Chamber on 3 December\")."
+                         % name)
+    try:
+        got = (find or bv.find)(last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Chamber's video archive didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got:
+        raise ValueError("I couldn't find %s in the Chamber's plenary video on %s. Send the video file instead."
+                         % (name, last.strftime("%-d %B")))
+    m, ts = got[0]["meeting"], got[0]["turns"]
+    lo, hi, label, party = max(ts, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get("be") or {}
+    sett = settings("be", cfg)
+    who = bv.speaker_name(label)
+    member = {"id": "", "name": who, "party": party, "seat": "", "house": "the Belgian Chamber", "x": ""}
+    found = "%s in the Chamber's plenary, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the sitting%s" % (
+        who, last.strftime("%-d %B %Y"), bv.title(m) or m.get("key"), int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,
+        int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60, " (%d turns: the longest)" % len(ts) if len(ts) > 1 else "")
+    req = {"kind": "be-chamber", "country": "be", "name": who, "member": member,
+           "source": {"mp4": bv.MP4 % m["stream"]}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": True, "clean": cd.clean(text),
+           "settings": sett, "link": "https://media.lachambre.be/", "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=None):
     """A delegation's turn at a public session of the Council of the EU, from the Council's own video site
     (src/consilium.py): by the delegation and day ("clip Poland at the Competitiveness Council on 4
@@ -1392,7 +1434,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "council_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "council_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
