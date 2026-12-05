@@ -964,7 +964,10 @@ FEEDS += [("{0}_rulings".format(cc), "last_seen", days, 4,
               ("be", 14, "Cour constitutionnelle", "Belgium weekly"),
               ("at", 31, "Verfassungsgerichtshof", "Austria weekly"),
               ("ch", 7, "Bundesgericht", "Switzerland weekly"),
-              ("pl", 31, "Trybunał Konstytucyjny", "Poland weekly"),
+              # Poland 92 (5 December 2026): the Tribunal published no
+              # judgment from 22 September to 5 December; the reader was
+              # checked live that day (12 judgments parsed on page 1).
+              ("pl", 92, "Trybunał Konstytucyjny", "Poland weekly"),
               ("sk", 31, "Ústavný súd", "Slovakia weekly"),
               ("hr", 14, "Ustavni sud", "Croatia weekly"),
               ("hu", 7, "Alkotmánybíróság", "Hungary weekly"),
