@@ -73,7 +73,7 @@ class Request(Base):
 
     def test_a_senator_by_name_and_day(self):
         req = self.floor("<@U0CLE85KQEQ> clip Matteo Renzi in the Italian Senate on 26 November")
-        self.assertEqual(("it-camera", "it-sen", "Matteo Renzi", "IV-CR"),
+        self.assertEqual(("it-senato", "it-sen", "Matteo Renzi", "IV-CR"),
                          (req["kind"], req["country"], req["name"], req["member"]["party"]))
         self.assertEqual({"mp4": M3U8}, req["source"])
         self.assertEqual((18057.0, 18233), (req["from_s"], req["to_s"]))     # the longer of his two

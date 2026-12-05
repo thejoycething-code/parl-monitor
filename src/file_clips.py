@@ -1273,7 +1273,7 @@ def it_sen_floor(tag, conn, today=None, src=None, find=None):
         who, label or "senator", s["title"] or last.strftime("%-d %B %Y"), int(lo) // 3600, int(lo) % 3600 // 60,
         int(lo) % 60, int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60,
         " (%d speeches: the longest)" % len(ts) if len(ts) > 1 else "")
-    req = {"kind": "it-camera", "country": "it-sen", "name": who, "member": member, "source": {"mp4": url},
+    req = {"kind": "it-senato", "country": "it-sen", "name": who, "member": member, "source": {"mp4": url},
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
            "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": sett,
            "link": s["link"], "date": last.isoformat()}

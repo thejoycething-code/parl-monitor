@@ -190,7 +190,7 @@ class EersteKamer(unittest.TestCase):
 class Dispatch(unittest.TestCase):
     def test_every_fetched_chamber_has_a_cutter(self):
         import tools.live_clip as lc
-        self.assertEqual(sorted(lc.FETCHED), ["be-chamber", "ca-parlvu", "consilium", "ebs", "es-cantabria", "es-congreso", "es-regional", "es-youtube", "it-camera", "mx-canal", "nl-ek",
+        self.assertEqual(sorted(lc.FETCHED), ["be-chamber", "ca-parlvu", "consilium", "ebs", "es-cantabria", "es-congreso", "es-regional", "es-youtube", "it-camera", "it-senato", "mx-canal", "nl-ek",
                                               "pl-sejm", "sp-tv", "un-webtv", "us-house"])
         # the Senedd (wls_floor) and the off-YouTube US states (us_state_floor) only ever answer in words
         self.assertEqual(fc.FETCHERS, ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor",
