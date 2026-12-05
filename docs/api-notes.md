@@ -2221,3 +2221,12 @@ video.consilium.europa.eu, a Remix app. robots.txt disallows /api/ (Chris set ro
   one fragmented MP4 per rendition on vod.prd.counavservices.eu, each dated by #EXT-X-PROGRAM-DATE-TIME. For
   28805 the 720p starts 08:43:19.541, a01 08:43:19.466; the renditions' timestamps keep the 75 ms step, so
   turn times are counted from the earlier date and cut with avsync.cut_renditions.
+
+## Belgian Chamber and Italian Chamber video (5 December 2026)
+
+- www1.lachambre.be (the Chamber's MP4s) won't agree TLS with the lane's bundled ffmpeg (imageio-ffmpeg 7.1,
+  SecureTransport: "Unable to negotiate TLS/SSL session: -9806"). Homebrew's ffmpeg (OpenSSL) reads it,
+  byte ranges and all. src/be_video.fetch_stretch tries the system ffmpeg after a TLS refusal.
+- webtv.camera.it, 5 December 2026 afternoon: the sitting MP4 (/download/flash/...) timed out or answered 5XX,
+  and the site's own player showed "Cannot load M3U8: 502 Bad Gateway" in a browser. The pages and the speech
+  index answered. The outage is on the Chamber's side.

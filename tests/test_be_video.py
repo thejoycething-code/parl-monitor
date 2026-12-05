@@ -86,3 +86,26 @@ class Request(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Fetch(unittest.TestCase):
+    def test_a_tls_refusal_is_tried_with_another_ffmpeg(self):
+        import subprocess
+        calls = []
+
+        def run(cmd, **_kw):
+            calls.append(cmd[0])
+            if cmd[0] == "/bundled/ffmpeg":
+                return subprocess.CompletedProcess(cmd, 251, "", "Unable to negotiate TLS/SSL session: -9806")
+            return subprocess.CompletedProcess(cmd, 0, "", "")
+        with mock.patch("subprocess.run", side_effect=run), mock.patch("shutil.which", return_value="/sys/ffmpeg"), \
+                mock.patch("os.path.exists", return_value=True):
+            bv.fetch_stretch(bv.MP4 % "56/020590-P153.mp4", 1587, 1746, "/tmp/x.mp4", "/bundled/ffmpeg")
+        self.assertEqual(calls, ["/bundled/ffmpeg", "/sys/ffmpeg"])
+
+    def test_any_other_failure_is_raised(self):
+        import subprocess
+        with mock.patch("subprocess.run", return_value=subprocess.CompletedProcess([], 1, "", "No such file")), \
+                mock.patch("shutil.which", return_value="/sys/ffmpeg"), mock.patch("os.path.exists", return_value=True):
+            with self.assertRaises(subprocess.CalledProcessError):
+                bv.fetch_stretch("https://x/y.mp4", 0, 10, "/tmp/x.mp4", "/bundled/ffmpeg")
