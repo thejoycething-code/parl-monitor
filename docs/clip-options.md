@@ -40,7 +40,7 @@ only, to check before relying on it.
 | Australia | ParlView | not fetched | - | CC BY-NC-ND 4.0 | **playback**, attached file | - |
 | Australian states | own sites, YouTube | most 403 | - | no unauthorised use | needs-permission | - |
 | US House | HouseLive | yes | from captions | public domain (17 U.S.C. 105) | **open** (built today) | - |
-| US Senate | senate.gov | 403 to everyone | - | public domain | attached-file | - |
+| US Senate | senate.gov (403 to the Mini); Akamai CDN answers | - | hearing captions | public domain | attached-file; hearings readable (see United States below) | - |
 | US states | Sliq, Granicus, own, channels | mostly no | some | advocacy barred in FL, WA (read), AR, IN, WI, KY (reported) | attached-file / none | per state |
 | European Parliament | Multimedia Centre | robots bars Claude agents | yes | reuse with source and link to the full item (read) | attached-file | - |
 | Assemblée nationale | own | yes | yes | written agreement 12 Oct | **trim-only** | - |
@@ -221,6 +221,41 @@ The video is not fetched. www.senedd.tv's page embeds `player.senedd.tv/Player/I
 request to that player is sent to `/Player/Error`. There is no PlaybackModel like Scottish Parliament TV's.
 Getting round an embed-only check would be getting round an access check, so we don't. Attached videos are
 still cut (trim-only). Live test, 2 December: Zaynub Akbar 11:04 to 12:09; Sioned Williams 12:09 to 14:25.
+
+## United States: the states, the territories and the Senate (5 December 2026)
+
+Chris, 5 December 2026: "I want US congress and all local legislatures too".
+
+**The states and territories.** 37 chambers post their floor sessions on their own YouTube channel, and they are
+fetched by name and day (src/es_youtube.py `US_CHANNELS`). The chair recognises the member by name ("The chair
+recognizes the member from Windham, Representative Kutab"; "Senator Perez, you're recognized"), so a turn runs
+from that recognition to the next one. Titles carry month-first dates. Kansas, Mississippi, Nevada and Wyoming
+share one channel between both chambers; the title says whose sitting it is. Party comes from the Open States
+roster (uss_people) when the name fits one person.
+
+- On YouTube: Georgia, Hawaii, Kansas, Maryland, Minnesota, Mississippi, Nevada, New Hampshire, Oklahoma,
+  Vermont, Virginia, Wyoming (both chambers); Michigan House, New York Senate, North Carolina House, West
+  Virginia House, Missouri Senate; DC Council; Puerto Rico (both); Guam; US Virgin Islands; American Samoa
+  Senate; Northern Mariana Islands (both).
+- Limit: YouTube has no automatic captions on some long live streams (the Michigan House's 10-hour session of
+  3 December; Mississippi's of 4 December). Those can't be found by name; a YouTube link with times still works.
+  Live checks: New Hampshire House (2 December) and Guam (4 December) captions carry the recognitions.
+- Every other chamber takes an attached file. They're on state networks or the legislatures' own players:
+  Granicus names Claude's agents in robots.txt and Sliq's shared host disallows every robot, so neither is
+  fetched. The reply says where the video is.
+- **Terms that ban political or advocacy use** (`advocacy: banned` in config/clip-sources.yaml). These are built
+  all the same, and James Bot adds a one-line warning to the reply: Florida (both), Washington (both),
+  Wisconsin (both), Connecticut (both), Ohio (both), Alaska (both), New York (both) and the Arkansas House.
+  Texas repealed its ban in 2019. California's was enjoined in 2016.
+
+**The Senate.** www.senate.gov refuses the Mini (403) and answers GitHub's runners. A probe found what its player
+(`/isvp/`) reads: `www-senate-gov-media-srs.akamaized.net/hls/live/<id>/<comm>/<comm><mmddyy>/master.m3u8`. That
+CDN answers the Mini.
+- **Committee hearings** are fully there: VOD HLS with English WebVTT captions (judiciary120126 read in full).
+- **Floor:** the player uses `comm=stv` (stream 2096634). The master playlist for a sitting day answers, but its
+  renditions 404, so the floor archive is elsewhere and not yet found. The floor stays attached-file for now.
+- C-SPAN's robots.txt names Claude's agents (ClaudeBot, Claude-Web, anthropic-ai), so it is never fetched.
+  senate.granicus.com's floor archive stops in December 2022.
 
 ## Argentina: the Congress and the provinces (5 December 2026)
 
