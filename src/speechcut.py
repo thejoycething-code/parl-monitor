@@ -502,11 +502,20 @@ def recaption(pack_dir, ff, log=print, only=None, provisional=True, aspect="16:9
             # `crop` overrides for this run: the Chamber's cameras alternate a medium shot with
             # a wide two-shot, and one speaker can stand at x=900 in one and x=540 in the other
             # (Carla Lockhart, 11 Sept 2026); a centre crop cut her off in the second.
-            x = sc.crop_x(crop or crops.get(_bare(s["name"]), "centre"), frame_w=1920, crop_w=crop_w)
-            geometry = "crop=%d:1080:%d:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (crop_w, x, play[0], play[1])
+            # A named position stands; otherwise the speaker in the centre, shot by shot (src/speakercrop.py;
+            # Chris, 5 December 2026: "We should always ensure the speaker is centre"), checked after the cut.
+            from src import speakercrop
+            x = speakercrop.crop_x_for(ff, part, crop or crops.get(_bare(s["name"])), crop_w, log=log)
+            geometry = "crop=%d:1080:%s:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (crop_w, x, play[0], play[1])
             clean = os.path.join(final, "speech-" + tag + suffix + "-clean.mp4")
-            sc._run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", geometry, "-c:v", "libx264", "-crf", "18",
-                     "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", clean])
+
+            def cut_clean(vf, clean=clean):
+                sc._run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf, "-c:v", "libx264", "-crf", "18",
+                         "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", clean])
+            cut_clean(geometry)
+            if speakercrop.recheck(ff, clean, lambda: cut_clean(speakercrop.wide_fill(play[0], play[1])
+                                                                + ",format=yuv420p"), log=log):
+                geometry = speakercrop.wide_fill(play[0], play[1], "wc") + ",format=yuv420p"
             chain.append("[0:v]" + geometry + "[c]"); src = "[c]"
         if logo:
             lx, ly = ((play[0] - sc.LOGO_W - 70), 70) if aspect == "16:9" else (60, 60)

@@ -613,9 +613,15 @@ def build(pack_dir, ff, yt, render_only=False, log=print, whisper_model="small.e
         _run([ff, "-y", "-loglevel", "error", "-ss", "%.3f" % start, "-i", window, "-t", "%.3f" % (end - start),
               "-vf", "fps=25,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
               "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", part])
-        x = crop_x(e["crop"])
-        _run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", "crop=%d:%d:%d:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (CROP_W, CROP_H, x, FRAME_W, FRAME_H),
-              "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
+        # the speaker in the centre, shot by shot, unless the sequence names a position (src/speakercrop.py)
+        from src import speakercrop
+
+        def vertical(geometry):
+            _run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", geometry + ",format=yuv420p",
+                  "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
+        x = speakercrop.crop_x_for(ff, part, e.get("crop"), CROP_W, log=log)
+        vertical("crop=%d:%d:%s:0,scale=%d:%d:flags=lanczos" % (CROP_W, CROP_H, x, FRAME_W, FRAME_H))
+        speakercrop.recheck(ff, vpart, lambda: vertical(speakercrop.wide_fill(FRAME_W, FRAME_H)), log=log)
         dur = _dur(ff, vpart)
         # Caption times come from the PART's OWN transcript, not from the window's
         # rebased by the cut start. Two transcriptions of the same audio place words
