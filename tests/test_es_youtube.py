@@ -298,3 +298,79 @@ class NorthernIreland(unittest.TestCase):
         self.assertEqual(asked, ["p"])
         self.assertEqual({g["video"] for g in got}, {"p"})
 
+
+
+class SecondChambers(unittest.TestCase):
+    """The Bundestag, the Bundesrat, the Senat RP and the Senado Federal on their own channels (5 December 2026)."""
+
+    def test_german_chairs_name_either_side_of_das_wort(self):
+        words = (said("Vielen Dank, Frau Kollegin Schmidt. Als Nächste erteile ich der Abgeordneten Gerit Huy "
+                      "das Wort. Bitte sehr. Frau Präsidentin, meine Damen und Herren", 0.0)
+                 + said("Danke. Das Wort hat jetzt Frau Ministerin Christine Streichert-Clivot aus dem Saarland. "
+                        "Sehr geehrter Herr Präsident", 30.0))
+        huy = yt.turns_en(words, "Gerit Huy", marker=yt.MARKERS["de"])
+        self.assertEqual(len(huy), 1)
+        self.assertAlmostEqual(huy[0][0], 8.0)           # into the word after "Wort." (7.0), not after "Huy" (6.0)
+        self.assertAlmostEqual(huy[0][1], 31.0)          # the next "das Wort" ("Wort" at 31.0)
+        sc = yt.turns_en(words, "Christine Streichert-Clivot", marker=yt.MARKERS["de-br"])
+        self.assertEqual(len(sc), 1)
+        self.assertGreater(sc[0][0], 34.0)
+        # the member thanked before the handover is not the one given the floor
+        self.assertEqual(yt.turns_en(words, "Anna Schmidt", marker=yt.MARKERS["de"]), [])
+
+    def test_polish_marshal_and_proszę_państwa(self):
+        words = (said("Dziękuję bardzo. Bardzo proszę, pan senator Brejza. Panie ministrze, proszę państwa, "
+                      "to jest ważne", 0.0)
+                 + said("Dziękuję. Senator Tomasz Lenz, bardzo proszę. Dziękuję, pani marszałek.", 20.0))
+        brejza = yt.turns_en(words, "Krzysztof Brejza", marker=yt.MARKERS["pl-senat"])
+        self.assertEqual(len(brejza), 1)
+        self.assertAlmostEqual(brejza[0][1], 22.5)       # not ended by "proszę państwa" in the speech
+        self.assertEqual(len(yt.turns_en(words, "Tomasz Lenz", marker=yt.MARKERS["pl-senat"])), 1)
+
+    def test_brazilian_chair_and_titles(self):
+        words = (said("Obrigado, Senador Paim. Concedo a palavra ao Senador Eduardo Girão. Senhor Presidente", 0.0)
+                 + said("Com a palavra o Senador Paulo Paim.", 30.0))
+        girao = yt.turns_en(words, "Eduardo Girão", marker=yt.MARKERS["br-senado"])
+        self.assertEqual(len(girao), 1)
+        before = said("Parabéns, senador Isalc Lucas. Com a palavra, Vossa Excelência. Obrigado, presidente. "
+                      "Como adiantei", 0.0) + said("Concedo a palavra ao senador Rogério Marinho.", 30.0)
+        lucas = yt.turns_en(before, "Izalci Lucas", marker=yt.MARKERS["br-senado"])
+        self.assertEqual(len(lucas), 1)
+        self.assertAlmostEqual(lucas[0][0], 4.0)        # into the word after "palavra," (3.0)
+        self.assertEqual(yt.turns_en(words, "Paulo Paim", marker=yt.MARKERS["br-senado"])[0][0] > 30, True)
+        day = datetime.date(2026, 12, 7)
+        listed = [("a", "Ao vivo: CCS debate concorrência – 7/12/26"), ("b", "Ao vivo: Sessão para discursos de "
+                  "senadores – 7/12/26"), ("c", "Ao vivo - TV Senado")]
+        got = yt.speeches("br-senado", day, "Eduardo Girão", list_fn=lambda _c: listed,
+                          captions_fn=lambda *_a: words, facts_fn=lambda *_a: (None, None))
+        self.assertEqual({g["video"] for g in got}, {"b"})
+
+    def test_undated_sittings_by_the_videos_own_date(self):
+        listed = [("t", "113. Sitzung vom 27.11.2026. TOP II: Haushaltsgesetz 2027"),
+                  ("s", "113. Sitzung des Bundestages – LIVE"), ("r", "112. Sitzung des Bundestages – LIVE")]
+        dates = {"s": datetime.date(2026, 11, 27), "r": datetime.date(2026, 11, 26)}
+        asked = []
+
+        def captions(video, lang, folder):
+            asked.append((video, lang))
+            return said("Als Nächste erteile ich der Abgeordneten Gerit Huy das Wort. Bitte sehr. " * 4)
+
+        yt.speeches("de", datetime.date(2026, 11, 27), "Gerit Huy", list_fn=lambda _c: listed,
+                    captions_fn=captions, facts_fn=lambda v, _l=None: (dates.get(v), None))
+        self.assertEqual(asked, [("s", "de")])      # the whole sitting, not its agenda items
+
+    def test_naming_them(self):
+        for text, cc in (("clip Gerit Huy on 27 November, Bundestag", "de"),
+                         ("clip Boris Rhein on 20 November, Bundesrat", "de-br"),
+                         ("clip Krzysztof Brejza, Senat", "pl-senat"),
+                         ("clip Łukasz Mejza on 19 November, Sejm", "pl"),
+                         ("clip Paulo Paim, Senado Federal", "br-senado"),
+                         ("clip Ana Ruiz, Senado de Puerto Rico", "us-pr-sen")):
+            self.assertEqual(fc.named_country(text), cc, text)
+
+    def test_the_bundesrat_is_played_as_broadcast_and_tv_senado_warns(self):
+        src = fc.sources()
+        self.assertEqual(fc.settings("de-br", src["de-br"])["edits"], "playback")
+        self.assertIn("propaganda", fc.terms_warning(src["br-senado"]))
+        for cc in ("de", "de-br", "pl-senat", "br-senado"):
+            self.assertEqual(src[cc]["channel"], yt.CHANNELS[cc][0], cc)

@@ -116,7 +116,23 @@ UK_CHANNELS = {
     "gb-nir": ("UCS9L9LsgGfUkXLVv2uIatzg", "Northern Ireland Assembly", "en"),
 }
 CHANNELS.update(UK_CHANNELS)
-CALLED = set(UK_CHANNELS)
+# Second chambers and the Bundestag on their own channels, 5 December 2026: each posts the whole sitting as its
+# livestream ("113. Sitzung des Bundestages – LIVE", "Livestream der 1070. Plenarsitzung des Bundesrates",
+# "69. posiedzenie Senatu XI kadencji. Dzień 1", "Sessão para discursos de senadores – 7/12/26").
+SECOND_CHANNELS = {
+    "de": ("UCbh5D3EdIHP4YQA5X-eK1ug", "Bundestag", "de"),
+    "de-br": ("UCXC2CtPZ7PB0fD2UyxoSslQ", "Bundesrat", "de"),
+    "pl-senat": ("UCQN_0-_3vSySNyF4uDa4Zbw", "Senat RP", "pl"),
+    "br-senado": ("UCLgti7NuK0RuW9wty-fxPjQ", "Senado Federal", "pt"),
+}
+CHANNELS.update(SECOND_CHANNELS)
+# the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
+# events: only these are searched, by the date in the title or else the video's own date
+SITTING = {"de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
+           "pl-senat": r"posiedzenie senatu",
+           # TV Senado names a plenary by its business ("Senado analisa Fundo Constitucional do DF e outras
+           # medidas – 2/12/26"); its committees go by their initials ("CAS analisa ...")
+           "br-senado": r"\bsess[aã]o\b|\bplen[aá]rio\b|^(senado|congresso) (analisa|vota|aprova|debate)\b"}
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -190,6 +206,9 @@ def date_forms(day, cc=""):
         return us_date_forms(day)
     if str(cc).startswith("gb-"):
         return uk_date_forms(day)
+    if cc == "br-senado":            # "7/12/26", "07/12/2026"
+        return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
+                day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     mes = MESES[day.month - 1]
     return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
             "%d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
@@ -277,26 +296,80 @@ def turns(words, name, after=False):
     return sorted(found)
 
 
-def turns_en(words, name, back=8, ahead=10, called=False):
-    """An American chamber: the member's turns [(from, to)] from each time the chair recognises them by name
-    ("the chair recognizes Senator Smith", "Representative Smith, you are recognized") to the next recognition.
-    The surname must be heard within a few words of "recognize"; the turn starts after the later of the two.
-    `called`: a Speaker who calls the member ("I call Cara Hunter"), the name only after the call, never before
-    it (the member just thanked: "Thank you, Deborah. I call Connie Egan")."""
-    if called:
-        back = 0
-        marks = [i for i in range(1, len(words)) if ev.fold(words[i][1]).strip(".,;:!?") == "call"
-                 and ev.fold(words[i - 1][1]).strip(".,;:!?") == "i"]
-    else:
-        marks = [i for i, (_t, w) in enumerate(words) if RECOGNISED.match(ev.fold(w).strip(".,;:!?"))]
-    names = [w for w in ev.fold(name).split() if len(w) > 1]
-    surname = names[-1:] or names
+def _w(words, k):
+    return ev.fold(words[k][1]).strip(".,;:!?'\"»«") if 0 <= k < len(words) else ""
+
+
+def mark_recognised(words, i):
+    """An American chair: "the chair recognizes Senator Smith", "Representative Smith, you are recognized"."""
+    return (8, 10) if RECOGNISED.match(_w(words, i)) else None
+
+
+def mark_called(words, i):
+    """The Northern Ireland Speaker: "I call Cara Hunter" (the name after the call, never the member thanked
+    before it: "Thank you, Deborah. I call Connie Egan")."""
+    return (0, 10) if _w(words, i) == "call" and _w(words, i - 1) == "i" else None
+
+
+def mark_wort(words, i):
+    """A German chair: "Das Wort hat jetzt Frau Ministerin Prien" (the name after) or "erteile ich der
+    Abgeordneten Gerit Huy das Wort." (the name before)."""
+    if _w(words, i) != "wort" or _w(words, i - 1) != "das":
+        return None
+    if _w(words, i + 1) in ("hat", "erteile", "erteilt", "nun", "jetzt"):
+        return (0, 12)
+    return (8, 0) if words[i][1].rstrip()[-1:] in ".,;:!?" else (8, 10)
+
+
+PL_TITLES = {"pan", "pani", "pana", "pania", "senator", "senatora", "senatorowi", "senatorka", "minister",
+             "ministra", "ministrze"}
+
+
+def mark_prosze(words, i):
+    """A Polish chair: "Bardzo proszę, pan senator Brejza", "senator Tomasz Lenz, bardzo proszę" ("proszę
+    państwa", in a speech, is no handover)."""
+    if _w(words, i) != "prosze":
+        return None
+    return (6, 6) if any(_w(words, k) in PL_TITLES for k in range(i - 3, i + 4) if k != i) else None
+
+
+def mark_palavra(words, i):
+    """A Brazilian chair: "Concedo a palavra ao senador Paulo Paim" (the name after) or "Senador Izalci Lucas.
+    Com a palavra, Vossa Excelência." (before); "o uso da palavra" is no handover."""
+    if _w(words, i) != "palavra" or _w(words, i - 1) != "a":
+        return None
+    nxt = _w(words, i + 1)
+    if nxt in ("vossa", "v", "v.", "voce"):
+        return (8, 0)
+    return (0, 12) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, 10)
+
+
+MARKERS = {"gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
+           "br-senado": mark_palavra}
+CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
+
+
+def turns_en(words, name, back=8, ahead=10, called=False, marker=None):
+    """The member's turns [(from, to)] from each handover that names them to the next handover. An American
+    chamber by default ("the chair recognizes Senator Smith", "Representative Smith, you are recognized"):
+    the surname must be heard within a few words of the handover word; the turn starts after the later of
+    the two. `marker(words, i)` -> (words back, words ahead) to look for the name, or None when word i is no
+    handover; `called` is the Northern Ireland Speaker's ("I call Cara Hunter")."""
+    marker = marker or (mark_called if called else (lambda ws, k: (back, ahead) if mark_recognised(ws, k) else None))
+    looks = {}
+    for i in range(len(words)):
+        got = marker(words, i)
+        if got:
+            looks[i] = got
+    marks = sorted(looks)
+    names = [w for w in ev.fold(name).replace("-", " ").split() if len(w) > 1]
+    surname = set(names[-1:] or names)
     found = set()
     for n, i in enumerate(marks):
-        lo = max(marks[n - 1] + 1 if n else 0, i - back)
-        hi = min(marks[n + 1] if n + 1 < len(marks) else len(words), i + 1 + ahead)
-        window = [(k, ev.fold(words[k][1]).strip(".,;:!?'")) for k in range(lo, hi)]
-        hits = [k for k, w in window if w in surname]
+        b, a = looks[i]
+        lo = max(marks[n - 1] + 1 if n else 0, i - b)
+        hi = min(marks[n + 1] if n + 1 < len(marks) else len(words), i + 1 + a)
+        hits = [k for k in range(lo, hi) if surname & set(_w(words, k).replace("-", " ").split())]
         if not hits:
             continue
         last = max(i, max(hits))
@@ -342,9 +415,11 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched."""
     channel, _house, lang = CHANNELS[cc]
     listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
+    if cc in SITTING:
+        listed = [(i, t) for i, t in listed if re.search(SITTING[cc], t, re.I)]
     days = on_day(listed, day, cc)
-    if not days and cc in UNDATED:
-        looks = [(i, t) for i, t in listed if re.search(r"sesi[oó]n", t, re.I)][:UNDATED_LOOKS]
+    if not days and (cc in UNDATED or cc in SITTING):
+        looks = [(i, t) for i, t in listed if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)][:UNDATED_LOOKS]
         days = [(i, t) for i, t in looks if facts_fn(i, lang)[0] == day]
     alone = own_video(days, name)
     if alone:
@@ -354,8 +429,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
             heard = captions_fn(video, lang, folder)
-            got = (turns_en(heard, name, called=cc in CALLED) if lang == "en"
-                   else turns(heard, name, after=name_after(cc)))
+            got = (turns_en(heard, name, marker=MARKERS[cc]) if cc in MARKERS
+                   else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and cc in CALLED:

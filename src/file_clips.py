@@ -49,6 +49,9 @@ NAMED = [
     ("gb-sct", r"\b(scottish parliament|holyrood|msps?|scottishparliament\.tv)\b"),
     ("gb-wls", r"\b(senedd|welsh parliament|senedd\.tv)\b"),
     ("gb-nir", r"\b(northern ireland assembly|ni assembly|stormont|mlas?|niassembly\.tv)\b"),
+    ("pl-senat", r"\b(senat rp|polish senate|senat(u|em|ie)?)\b"),
+    ("br-senado", r"\b(senado federal|brazilian senate|tv senado)\b"),
+    ("de-br", r"\b(bundesrat(es)?|german federal council)\b"),
     ("de", r"\b(bundestag|german parliament|germany|german)\b"),
     ("au-states", r"\b(new south wales|nsw parliament|parliament of victoria|victorian parliament|queensland|"
                   r"western australia|south australia|tasmania|tasmanian|northern territory|"
@@ -101,7 +104,7 @@ NAMES = {"au-states": "Australia's state and territory parliaments", "ca-on": "O
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
-         "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "de": "the Bundestag", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
+         "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "de": "the Bundestag", "de-br": "the Bundesrat", "pl-senat": "the Senat RP", "br-senado": "the Senado Federal", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
          "es-ar": "the Cortes de Aragón", "es-ri": "the Parlamento de La Rioja", "es-an": "the Parlamento de Andalucía",
          "es-cn": "the Parlamento de Canarias", "es-as": "the Junta General de Asturias",
@@ -760,6 +763,8 @@ def _ar_member(conn, chamber, name):
 def _yt_party(conn, cc, name):
     if cc == "gb-nir":
         return _ni_party(conn, name)
+    if cc == "de":
+        return _de_party(conn, name)
     if str(cc).startswith("us-"):
         return _us_state_party(conn, cc, name)
     return _ar_party(conn, cc, name) if str(cc).startswith("ar-") else _esr_party(conn, cc, name)
@@ -786,6 +791,17 @@ def _ni_party(conn, name):
     except Exception:                                       # noqa: BLE001 - a store without the roster
         return None
     return esm.match_party(got, name) if got else None
+
+
+def _de_party(conn, name):
+    """A Bundestag member's Fraktion from de_members (abgeordnetenwatch), when the name fits one person."""
+    from src import esr_members as esm
+    try:
+        got = conn.execute("SELECT name, party FROM de_members WHERE parliament_label = 'Bundestag'").fetchall()
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        return None
+    party = esm.match_party(got, name) if got else None
+    return party.replace("\u00ad", "") if party else None
 
 
 def terms_warning(entry):

@@ -237,6 +237,29 @@ email"), it is built anyway: trim-only, no logo, no crop, and every reply (by na
 carries a one-line warning from the entry's `warning`. Live test, 1 December: Cara Hunter (SDLP), 2:03:07
 into the plenary, to the next call at 2:23:56.
 
+## The Bundestag, the Bundesrat, the Senat RP and the Senado Federal by name (5 December 2026)
+
+Each posts the whole sitting on its own YouTube channel, so a request by name and day is cut there
+(src/es_youtube.py, SECOND_CHANNELS): only the full sitting's video is searched (SITTING: "Sitzung des
+Bundestages", "Plenarsitzung des Bundesrates", "posiedzenie Senatu", and TV Senado's "Sessão", "Plenário" or
+"Senado analisa/vota ..."), by the date in its title or else the video's own date. The chair's handover word
+in the captions marks each turn, with the name on the side that chamber's chairs use (MARKERS):
+
+| Chamber | Channel | Handover heard | Name |
+|---|---|---|---|
+| Bundestag (`de`) | UCbh5D3EdIHP4YQA5X-eK1ug | "erteile ich der Abgeordneten Gerit Huy das Wort." | before "das Wort."; after "Das Wort hat ..." |
+| Bundesrat (`de-br`) | UCXC2CtPZ7PB0fD2UyxoSslQ | "Das Wort hat jetzt Herr Ministerpräsident Rhein" | after |
+| Senat RP (`pl-senat`) | UCQN_0-_3vSySNyF4uDa4Zbw | "Bardzo proszę, pan senator Brejza" / "senator Tomasz Lenz, bardzo proszę" | either side, a title word near ("proszę państwa" is no handover) |
+| Senado Federal (`br-senado`) | UCLgti7NuK0RuW9wty-fxPjQ | "Concedo a palavra ao senador Rogério Marinho" / "Senador Izalci Lucas. Com a palavra, Vossa Excelência." | after "ao"; before "Vossa Excelência" |
+
+Settings follow each chamber's terms: the Bundestag keeps its rules (no logo, no crop; name plate and captions
+allowed; the party from de_members). The Bundesrat allows nothing beyond colour, cropping and resizing
+without consent, so it is played as broadcast (`edits: playback`). The Senat RP is built under Chris's Poland
+rule ("Email for permission but build regardless"). TV Senado's use policy bars political propaganda, so
+every Senado reply carries the warning line. Live tests: Ricarda Lang, Bundestag 27 November (1:20:59 to
+1:24:37); Boris Rhein, Bundesrat 20 November; Krzysztof Brejza, Senat 26 November; Izalci Lucas, Senado
+2 December. The Spanish Senado stays file-only: senado.es answers 403 and its channel carries no plenaries.
+
 ## United States: the states, the territories and the Senate (5 December 2026)
 
 Chris, 5 December 2026: "I want US congress and all local legislatures too".

@@ -558,9 +558,24 @@ br:
   language: pt
 
 br-senado:
-  status: needs-agreement
+  name: Senado Federal
+  status: manual
   agreement: null
-  source: "Senado Federal (TV Senado)"
+  route: attached-file
+  # built without asking (Chris's standing rule): by name and day (5 December 2026), the session on TV
+  # Senado's YouTube channel, the chair's "concedo a palavra ao Senador ..." in its captions. Every reply
+  # carries the warning: the use policy bars political propaganda.
+  fetch: youtube
+  channel: UCLgti7NuK0RuW9wty-fxPjQ
+  credit: "Vídeo: TV Senado"
+  post_credit: "Vídeo: TV Senado (YouTube)"
+  crop: false
+  logo: true
+  retention_days: 30
+  language: pt
+  advocacy: banned
+  advocacy_quote: 'TV Senado content may not be used for "propaganda política, ideológica, comercial"'
+  source: "Senado Federal (TV Senado; YouTube UCLgti7NuK0RuW9wty-fxPjQ)"
   terms: >-
     senado.leg.br use policy (search summary; the page did not load): TV
     Senado content may not be used for "propaganda política, ideológica,
@@ -1198,12 +1213,26 @@ de:
     the speech list is already read (src/de_debatepack.py).
   terms_url: "https://www.bundestag.de/mediathek/nutzungsbedingungen-247892"
   credit: "Deutscher Bundestag"
+  # by name and day too (5 December 2026): the whole sitting's livestream on the Bundestag's own YouTube
+  # channel, the chair's "das Wort" in its captions (src/es_youtube.py); webtv.bundestag.de is still not fetched
+  fetch: youtube
+  channel: UCbh5D3EdIHP4YQA5X-eK1ug
+  post_credit: "Video: Deutscher Bundestag (YouTube)"
 
 de-br:
-  status: not-built
+  name: Bundesrat
+  status: manual
   route: attached-file
-  edits: trim-only
+  # by name and day (5 December 2026): the plenary's livestream on the Bundesrat's own YouTube channel, the
+  # chair's "Das Wort hat ..." in its captions. Played as broadcast: nothing beyond colour, crop and resize
+  # without the Bundesrat's consent, so no captions, name plate or logo.
+  fetch: youtube
+  channel: UCXC2CtPZ7PB0fD2UyxoSslQ
+  edits: playback
   logo: false
+  post_credit: "Video: Bundesrat (YouTube)"
+  retention_days: 30
+  language: de
   source: "Bundesrat Mediathek (one Kaltura video per speech)"
   terms: >-
     Kaltura's robots.txt disallows the media paths: no tool fetch. The
@@ -1251,10 +1280,21 @@ es-senado:
     they are.
 
 pl-senat:
-  status: needs-agreement
+  name: Senat RP
+  status: manual
   agreement: null
-  route: needs-permission
-  source: "Senat RP transmissions (senat.gov.pl)"
+  route: attached-file
+  # Chris, 4 December 2026 (Poland): "Email for permission but build regardless." By name and day (5 December
+  # 2026): the sitting's livestream on the Senate's own YouTube channel, the Marshal's "bardzo proszę, pan
+  # senator ..." in its captions (src/es_youtube.py); senat.gov.pl itself is not fetched.
+  fetch: youtube
+  channel: UCQN_0-_3vSySNyF4uDa4Zbw
+  credit: "Video: Senat RP"
+  post_credit: "Video: Kancelaria Senatu (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pl
+  source: "Senat RP transmissions (senat.gov.pl; YouTube UCQN_0-_3vSySNyF4uDa4Zbw)"
   terms: >-
     senat.gov.pl is behind a Cloudflare challenge (docs/poland-scope.md); no
     reuse terms found. Ask the Kancelaria Senatu (ul. Wiejska 6, 00-902
