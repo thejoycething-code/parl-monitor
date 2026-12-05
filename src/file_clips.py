@@ -1180,7 +1180,7 @@ def it_floor(tag, conn, today=None, src=None, find=None):
         " (%d speeches: the longest)" % len(ts) if len(ts) > 1 else "")
     req = {"kind": "it-camera", "country": "it", "name": who, "member": member, "source": {"mp4": url},
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
-           "shapes": cd.shapes(text), "whole": True, "clean": cd.clean(text), "settings": sett, "link": link,
+           "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": sett, "link": link,
            "date": last.isoformat()}
     req["found"] = found + warned(terms_warning(cfg))
     return req
@@ -1222,7 +1222,7 @@ def be_floor(tag, conn, today=None, src=None, find=None):
         int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60, " (%d turns: the longest)" % len(ts) if len(ts) > 1 else "")
     req = {"kind": "be-chamber", "country": "be", "name": who, "member": member,
            "source": {"mp4": bv.MP4 % m["stream"]}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
-           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": True, "clean": cd.clean(text),
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": sett, "link": "https://media.lachambre.be/", "date": last.isoformat()}
     req["found"] = found + warned(terms_warning(cfg))
     return req
@@ -1290,7 +1290,7 @@ def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=N
               "house": "the " + where, "x": ""}
     req = {"kind": "consilium", "country": "eu-council", "name": member["name"], "member": member,
            "source": {"video": z["video"], "audio": z["audio"]}, "from_s": lo, "to_s": hi, "start_s": 0.0,
-           "end_s": 0.0, "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": True,
+           "end_s": 0.0, "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": not who or cd.whole(text),
            "clean": cd.clean(text), "settings": sett, "link": link, "date": ev["day"].isoformat()}
     req["found"] = found + warned(terms_warning(cfg))
     return req
