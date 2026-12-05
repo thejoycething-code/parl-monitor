@@ -106,6 +106,11 @@ MAX_DOCS = 80           # sitting documents read a run; the time budget is the r
 # LXVI_FROM) newest first, until the cap or the clock stops it. The 8 read on
 # 7 November took 16 seconds of a 300-second budget.
 LXVI_FROM = "2024-09-01"
+# Back to the LXV (5 December 2026, history probe run 47498237596): /hoy.html
+# lists the sittings from mid-2021 on (60 in 2021, then 90 to 120 a year) in
+# the same Ve<dd><mon><yyyy> form; the LXIV's (2018-21) are not in it. Each
+# speaker is matched to the deputies of the sitting's own legislature.
+HISTORY_FROM = "2021-09-01"
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -477,11 +482,11 @@ def party_of(paren):
     return paren if len(paren) <= 30 else None
 
 
-def member_parties(conn):
+def member_parties(conn, legislature=None):
     try:
         return {k: p for k, p in conn.execute(
             "SELECT member_key, party FROM mx_members WHERE legislature = ?",
-            (_mx_gaceta().LEGISLATURE,)).fetchall()}
+            (legislature or _mx_gaceta().LEGISLATURE,)).fetchall()}
     except Exception:                               # noqa: BLE001
         return {}
 
@@ -630,7 +635,7 @@ def read_sitting(run, url, date, members, parties):
 def collect(run, state):
     docs = find_documents(run, state)
     unread = [(d, u) for u, d in docs.items()
-              if d >= LXVI_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
+              if d >= HISTORY_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
     window = sorted((d, u) for d, u in unread if d >= run.since)
     backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)
     todo = window + backlog
@@ -638,17 +643,20 @@ def collect(run, state):
         if cs.read_state(run.conn, CC, doc_id(u))[1] == "read":
             cs.seen(run.conn, CC, doc_id(u), run.today)
     mg = _mx_gaceta()
-    members = mg.members_by_name(run.conn)
-    parties = member_parties(run.conn)
+    by_leg = {}
     done = 0
     for date, url in todo[:MAX_DOCS]:
         if run.out_of_time("Crónica sittings", done):
             break
+        leg = mg.mxa.leg_of(date)
+        if leg not in by_leg:
+            by_leg[leg] = (mg.members_by_name(run.conn, leg), member_parties(run.conn, leg))
+        members, parties = by_leg[leg]
         if read_sitting(run, url, date, members, parties):
             done += 1
     print("mx-chamber: {0} sitting document(s) listed, {1} to read since {2} and {3} older "
           "unread since {4}, {5} read this run{6}".format(
-              len(docs), len(window), run.since, len(backlog), LXVI_FROM, done,
+              len(docs), len(window), run.since, len(backlog), HISTORY_FROM, done,
               "; the rest next run" if len(todo) > done else ""))
     state["last_run"] = run.today
     state["listed"] = len(docs)

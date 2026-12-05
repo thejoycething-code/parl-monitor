@@ -624,3 +624,23 @@ profiles (src/member_profiles.py) beside the Chamber's. A one-short vote shows
 " *" after its question; the spec's note says what it means. A senator is a
 new key each legislature (SIL's lists carry no id). An older store without the
 areas columns reads the Chamber alone (Spec.div_fallback) rather than nothing.
+
+## Speeches and proposiciones back to 2018 (5 December 2026)
+
+History probe (tools/mx_history_probe.py, run 47498237596, GitHub runner):
+
+- **Speeches.** The Crónica's /hoy.html lists 583 sittings, from mid-2021 on
+  (60 in 2021, 90 to 120 a year after), in the same Ve<dd><mon><yyyy> form the
+  reader already parses. mx_chamber now reads back to HISTORY_FROM, 1
+  September 2021 (the LXV), matching each speaker to the deputies of the
+  sitting's own legislature. The LXIV's sittings (2018-21) are not in that
+  list: they sit under /Estenografia/index.html and /DDebates/index.html, and
+  an eXist search on port 8080 over plain HTTP (not used). Not yet read.
+- **Proposiciones.** Every Gaceta issue since 2018 is filed under its own
+  legislature (/Gaceta/64/..., src/agendas/mx.day_url via leg_of). Before 2024
+  the Anexo III is often the Iniciativas (2018-10-02, 2020-03-03, 2021-10-05,
+  2022-04-05, 2023-10-03), and some 2019 issues put dictámenes in a PDF III.
+  mx_gaceta now takes the anexo titled proposiciones / puntos de acuerdo, else
+  the III; a day whose only candidate is titled Iniciativas is recorded read
+  with version "no proposiciones anexo", so a later reader can ask those days
+  again. The backlog reads back to HISTORY_FROM, 1 September 2018.
