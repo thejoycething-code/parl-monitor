@@ -14,8 +14,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
-| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
+| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a Yes vote appointed Tatiana Torres Tapia and Pablo Vásquez Vásquez as delegates to the citizen commission choosing civil society councillors and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
+| 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a Yes vote approved designating two delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
 | 18 Aug 2015 | SI | not known (as listed, not at the vote) | Objeción Parcial al Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Allanamiento total a la Objeción Parcial al… | parental rights and education, tier 2 |
 | 29 Aug 2013 | SI | not known (as listed, not at the vote) | Primer debate de los Proyectos de Ley Reformatorios a los artículos 10 y 117 de la Ley Orgánica de Educación Intercultural / Archivo de los… | parental rights and education, tier 2 |
 

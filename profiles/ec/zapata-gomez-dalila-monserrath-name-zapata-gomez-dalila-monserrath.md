@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra de… | free speech and civil liberties, tier 1 |
+| 27 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra de… · their vote meant: yes: the Assembly approved the investigating commission's report and censured former assemblyman Daniel Mendoza Arévalo for breaching the Legislative Function Law's prohibitions (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 25 Aug 2020 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Reconsideración de lo resuelto por el Pl… | abortion, tier 2 |
 | 25 Aug 2020 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Aprobación del Proyecto de Código Orgáni… | abortion, tier 2 |
 
