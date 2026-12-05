@@ -392,7 +392,7 @@ def request(tag, conn, today=None, find_member=None, src=None):
     bits = [name or "the speech", "from the file you sent"]
     if found_speech:
         bits.append("matched to %s's record of %s" % (NAMES.get(cc, cc), found_speech.get("date")))
-    req["found"] = " ".join(bits) + " (%s)" % NAMES.get(cc, cc) + terms_warning(entry)
+    req["found"] = " ".join(bits) + " (%s)" % NAMES.get(cc, cc) + warned(terms_warning(entry))
     if cc == "us" and member:
         member["party"] = PARTY_US.get(member.get("party"), member.get("party"))
     return with_brand(req, tag.get("text"))
@@ -806,6 +806,12 @@ def _de_party(conn, name):
     return party.replace("\u00ad", "") if party else None
 
 
+def warned(warning):
+    """A warning put after a request's "found", which the reply ends with its own full stop: "... into the
+    video. Warning: ... Check before posting." """
+    return "." + warning.rstrip(".") if warning else ""
+
+
 def terms_warning(entry):
     """The one-line warning for a chamber whose video terms ban political or advocacy use, or whose terms want
     an agreement we don't have (the entry's own `warning`), else ""."""
@@ -978,7 +984,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
            "clean": cd.clean(text), "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
            "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)),
            "date": (sitting if link is None else today).isoformat()}
-    req["found"] = found + terms_warning((src if src is not None else sources()).get(cc))
+    req["found"] = found + warned(terms_warning((src if src is not None else sources()).get(cc)))
     return req
 
 

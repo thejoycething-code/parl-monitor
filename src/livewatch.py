@@ -410,7 +410,16 @@ def counters(passage, side, limit=2, quote=""):
 PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scottish National Party": "SNP",
                "Democratic Unionist Party": "DUP", "Social Democratic & Labour Party": "SDLP",
                "Ulster Unionist Party": "UUP", "Green Party": "Green", "Traditional Unionist Voice": "TUV",
-               "Independent Labour": "Independent", "Conservative Independent": "Independent"}
+               "Independent Labour": "Independent", "Conservative Independent": "Independent",
+               "Social Democratic and Labour Party": "SDLP", "Alliance Party": "Alliance",
+               "People Before Profit Alliance": "People Before Profit"}
+# a chamber's members by the words of its name, where the house is a chamber's own channel name
+# (src/es_youtube.CHANNELS): "Northern Ireland Assembly" -> MLA, "Georgia State Senate" -> Senator
+HOUSE_ROLES = ((r"northern ireland assembly", "MLA"), (r"bundestag", "MdB"), (r"bundesrat", "member"),
+               (r"senat\b|senado|senate|guam legislature", "Senator"), (r"house of delegates", "Delegate"),
+               (r"house of representatives|c[aá]mara de representantes", "Representative"),
+               (r"council of the district", "Councilmember"), (r"\bassembly\b", "Assemblymember"),
+               (r"diputados|congreso de la rep", "deputy"), (r"legislatur", "legislator"))
 NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker", "niez.")      # niez.: the Sejm's unaffiliated MPs
 
 
@@ -434,8 +443,10 @@ def who_of(member):
             "Senate": "Senator", "Cámara de Diputados": "deputy", "Eerste Kamer": "senator",
             "Congreso": "deputy", "Parlamento de Cantabria": "deputy"}.get(member.get("house"))
     if role is None:   # Spain's regional chambers (src/file_clips.REGIONS): diputados
-        role = "deputy" if (member.get("house") or "").startswith(
-            ("Cortes de", "Parlamento de", "Parlamento Vasco", "Asamblea de", "Junta General", "Corts")) else "MP"
+        house = member.get("house") or ""
+        role = "deputy" if house.startswith(
+            ("Cortes de", "Parlamento de", "Parlamento Vasco", "Asamblea de", "Junta General", "Corts")) else \
+            next((r for pattern, r in HOUSE_ROLES if re.search(pattern, house, re.I)), "MP")
     if party in NO_PARTY:
         who = member["name"]
     else:

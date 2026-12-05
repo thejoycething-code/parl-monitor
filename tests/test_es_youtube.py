@@ -400,3 +400,26 @@ class DominicanRepublicAndGuatemala(unittest.TestCase):
         src = fc.sources()
         self.assertIn("derechos reservados", fc.terms_warning(src["do"]))
         self.assertEqual(fc.terms_warning(src["gt"]), "")
+
+
+class Replies(unittest.TestCase):
+    """What the thread is told (5 December 2026 demos): the warning a sentence of its own, the right title."""
+
+    def test_the_warning_is_its_own_sentence(self):
+        got = "Found: Cara Hunter, 2:03:07 into the video" + fc.warned(fc.terms_warning(fc.sources()["gb-nir"])) + "."
+        self.assertIn("into the video. Warning: the Assembly's", got)
+        self.assertTrue(got.endswith("Check before posting."))
+        self.assertEqual(fc.warned(""), "")
+
+    def test_titles_by_chamber(self):
+        from src import livewatch as lw
+        for house, party, want in (("Northern Ireland Assembly", "Social Democratic and Labour Party",
+                                    "SDLP MLA Cara Hunter"),
+                                   ("New Hampshire House of Representatives", "Republican",
+                                    "Republican Representative Cara Hunter"),
+                                   ("Georgia State Senate", "Democratic", "Democratic Senator Cara Hunter"),
+                                   ("Maryland House of Delegates", "Democratic", "Democratic Delegate Cara Hunter"),
+                                   ("Senado Federal", "PT", "PT Senator Cara Hunter"),
+                                   ("Bundestag", "SPD", "SPD MdB Cara Hunter"),
+                                   ("Asamblea Regional de Murcia", "PP", "PP MP Cara Hunter")):
+            self.assertEqual(lw.who_of({"name": "Cara Hunter", "party": party, "house": house}), want, house)
