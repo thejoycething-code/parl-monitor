@@ -405,8 +405,12 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                 graph += _closing(card, k, frame)
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
+            # every shape filled with picture, centre-cropped (Chris, 5 December 2026: "Holyrood isn't cropping
+            # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
+            # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
+            fit = lw.frame_filter(k) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
             if not cfg.get("trim_captions"):
-                graph.append("[s%s]%s[v%s]" % (k, lw.letterbox(w, h), k))
+                graph.append("[s%s]%s[v%s]" % (k, fit, k))
                 continue
             # trim-only with captions (config/clip-sources.yaml `edits: trim-only`, France's rule): the whole
             # picture letterboxed, the passage's captions and the credit, nothing else: no logo, no name plate
@@ -419,7 +423,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
             graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p%s[%s%s]"
-                         % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "",
+                         % (k, fit, _esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "",
                             "c" if card else "v", k))
             if card:
                 graph += _closing(card, k, frame)

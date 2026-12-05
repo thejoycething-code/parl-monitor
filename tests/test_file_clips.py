@@ -308,6 +308,25 @@ class Cutting(unittest.TestCase):
                              capture_output=True).stdout
         self.assertLess(top[0], 30)
 
+    def _top_row(self, out):
+        import subprocess
+        return subprocess.run([self.ff, "-v", "error", "-ss", "2", "-i", out, "-frames:v", "1", "-vf",
+                               "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                              capture_output=True).stdout[0]
+
+    def test_trim_only_and_as_broadcast_fill_the_shape_unless_crop_is_false(self):
+        # Chris, 5 December 2026: "Holyrood isn't cropping correctly" -> every shape filled with picture
+        for edits in ("trim-only", "playback"):
+            cfg = fc.settings("gb-sct", {"status": "manual", "credit": "Contains information licensed under the "
+                                         "Scottish Parliament Copyright Licence", "edits": edits, "logo": False,
+                                         "language": "en"})
+            clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
+            self.assertGreater(self._top_row(clip["files"]["portrait"]), 30, edits)
+        # Australia (Chris's rule): as broadcast, letterboxed
+        cfg = fc.settings("au", {"status": "manual", "edits": "playback", "crop": False, "language": "en"})
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
+        self.assertLess(self._top_row(clip["files"]["portrait"]), 30)
+
     def test_a_kept_source_mark_goes_into_the_narrow_shapes(self):
         # Mexico (4 December 2026): filled like the others, the Canal's mark copied into the top right
         cfg = fc.settings("mx", {"status": "manual", "credit": "Fuente: Canal del Congreso", "logo": True,

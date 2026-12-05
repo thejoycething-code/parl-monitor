@@ -132,6 +132,7 @@ ca:
   language: en
 
 au:
+  crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
   status: manual
   decision: >-
     Chris, 3 December 2026: "We're not going to manipulate clips from
@@ -176,6 +177,7 @@ au:
   language: en
 
 au-states:
+  crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
   status: needs-agreement
   agreement: null
   source: "The state and territory parliaments (NSW, Victoria, Queensland, WA, SA, Tasmania, ACT, NT)"
@@ -569,7 +571,6 @@ br-senado:
   channel: UCLgti7NuK0RuW9wty-fxPjQ
   credit: "Vídeo: TV Senado"
   post_credit: "Vídeo: TV Senado (YouTube)"
-  crop: false
   logo: true
   retention_days: 30
   language: pt
@@ -1129,7 +1130,6 @@ gb-sct:
   fetch: sp-tv
   edits: trim-only        # no editing but verbatim captions; no logos
   logo: false
-  crop: false
   # the Parliament's own end cards (parliament.scot, "Download end cards", February 2026), three seconds after
   # the speech on every shape; 4:5 takes the square card on the card's lilac
   end_card:
@@ -1161,7 +1161,6 @@ gb-wls:
   fetch: link-and-times
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
-  crop: false
   credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
   language: null          # Welsh or English: detected
   decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
@@ -1184,9 +1183,8 @@ gb-nir:
   route: attached-file
   fetch: youtube          # by name and day: the plenaries on the Assembly's own channel, the Speaker's "I call"
   channel: UCS9L9LsgGfUkXLVv2uIatzg
-  edits: trim-only        # the guidelines want an agreement for any reuse: no logo, no crop, the speech as said
+  edits: trim-only        # the guidelines want an agreement for any reuse: no logo, the speech as said
   logo: false
-  crop: false
   credit: "Source: Northern Ireland Assembly"
   post_credit: "Video: Northern Ireland Assembly (niassembly.tv)"
   retention_days: 30
@@ -1224,7 +1222,6 @@ de:
   status: manual
   route: attached-file
   logo: false             # 4.3: no added graphics; name plates and subtitles are allowed (4.1, 4.2)
-  crop: false
   language: de
   decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Bundestag Mediathek (one video per speech; player and streams on webtv.bundestag.de)"
