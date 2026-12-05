@@ -15,10 +15,15 @@ import subprocess
 DEFAULT_FRAME = 0.04          # 25 fps: Parliament TV, Oireachtas TV, our renders
 
 
-def _first_packets(ff, path, stream, n):
+def _input(path, user_agent=None):
+    """ffmpeg's input arguments for a file or URL; a site whose fetches carry our own user agent gets it."""
+    return (["-user_agent", user_agent] if user_agent and "://" in path else []) + ["-i", path]
+
+
+def _first_packets(ff, path, stream, n, user_agent=None):
     """[(pts seconds, duration seconds)] of a stream's first packets, no decoding."""
     try:
-        out = subprocess.run([ff, "-v", "error", "-i", path, "-map", "0:%s:0" % stream, "-c", "copy",
+        out = subprocess.run([ff, "-v", "error"] + _input(path, user_agent) + ["-map", "0:%s:0" % stream, "-c", "copy",
                               "-frames:%s" % stream, str(n), "-f", "framemd5", "-"],
                              capture_output=True, text=True, timeout=60, stdin=subprocess.DEVNULL).stdout
     except (OSError, subprocess.SubprocessError):
@@ -53,13 +58,13 @@ def frame_grid(ff, path, probe_packets=12):
     return (first_v - begin) % step, step
 
 
-def file_start(ff, path):
+def file_start(ff, path, user_agent=None):
     """The file's start as ffmpeg reports it ("start: x"), the zero `-ss` and
     trim count from. Not the first audio packet: an MP4's AAC priming sits at
     a negative time that ffmpeg drops and does not count."""
     import re
     try:
-        err = subprocess.run([ff, "-hide_banner", "-i", path], capture_output=True, text=True,
+        err = subprocess.run([ff, "-hide_banner"] + _input(path, user_agent), capture_output=True, text=True,
                              timeout=60, stdin=subprocess.DEVNULL).stderr
     except (OSError, subprocess.SubprocessError):
         return None
@@ -74,7 +79,8 @@ def on_frame(ff, path, t, grid=None):
     return max(0.0, offset + round((max(0.0, t) - offset) / step) * step)
 
 
-def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4.0, timeout=1800, log=None):
+def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4.0, timeout=1800, log=None,
+                   user_agent=None):
     """[lo, hi] seconds (on the player's clock) of a recording whose picture and sound are separate
     renditions (UN Web TV's Kaltura HLS, YouTube's DASH formats), sound on picture, re-encoded.
 
@@ -86,16 +92,17 @@ def cut_renditions(ff, video, audio, lo, hi, out_path, video_args=None, margin=4
     PTS, trimmed once, as src/hlsfetch.py does for Parliament TV."""
     import re
     pre = max(0.0, lo - margin)
-    starts = [s for s in (file_start(ff, video), file_start(ff, audio) if audio else None) if s is not None]
+    ua = user_agent
+    starts = [s for s in (file_start(ff, video, ua), file_start(ff, audio, ua) if audio else None) if s is not None]
     zero = min(starts) if starts else 0.0                   # the player's 0: the earliest stream's start
-    packets = _first_packets(ff, video, "v", 12)
+    packets = _first_packets(ff, video, "v", 12, ua)
     first_v = min((p for p, _d in packets), default=zero)
     step = min((d for _p, d in packets if 0.005 < d < 0.2), default=DEFAULT_FRAME)
     a = first_v + round((zero + max(0.0, lo) - first_v) / step) * step
     b = a + (hi - max(0.0, lo))
-    cmd = [ff, "-y", "-loglevel", "error", "-copyts", "-ss", "%.3f" % pre, "-i", video]
+    cmd = [ff, "-y", "-loglevel", "error", "-copyts", "-ss", "%.3f" % pre] + _input(video, ua)
     if audio and audio != video:
-        cmd += ["-ss", "%.3f" % pre, "-i", audio]
+        cmd += ["-ss", "%.3f" % pre] + _input(audio, ua)
     sound = "1:a:0" if audio and audio != video else "0:a:0"
     graph = ("[0:v:0]trim=start={a:.4f}:end={b:.4f},setpts=PTS-{a:.4f}/TB[v];"
              "[{s}]atrim=start={a:.4f}:end={b:.4f},asetpts=PTS-{a:.4f}/TB[a]").format(a=a, b=b, s=sound)
