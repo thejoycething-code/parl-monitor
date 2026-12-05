@@ -26,14 +26,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (23): “Sim” 17, “Não” 5, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 6, “Não” 1, “Obstrução” 1; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Obstrução” 1, “Sim” 1; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 8, free vote 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 Mar 2026 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
-| 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
@@ -55,15 +55,15 @@ The latest 20:
 
 3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (11)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 10 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Plenary**: present at 10 of 89 sitting(s), 2026-02-02 to 2026-12-04.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

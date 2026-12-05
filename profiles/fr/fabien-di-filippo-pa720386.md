@@ -16,10 +16,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (1 item point the other way)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +32,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (202): “pour” 103, “contre” 82, “abstention” 17.
 By area (every vote): abortion: “contre” 13, “pour” 6, “abstention” 2; assisted dying: “pour” 75, “contre” 36, “abstention” 12; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “contre” 17, “pour” 7, “abstention” 2; surrogacy and embryology: “contre” 14, “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 180, against it 4.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 68, against us 9 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 80 recorded vote(s) with a verdict: with us 69, against us 11 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

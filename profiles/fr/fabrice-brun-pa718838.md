@@ -20,7 +20,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -96,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 36 of 112 sitting(s), 2024-07-20 to 2026-04-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 75 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 79 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-03.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-03-12 to 2026-11-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-28 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-04-02 to 2026-04-28.

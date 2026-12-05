@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (1 February 2020 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (2 with, 10 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jun 2021 | [Breaches of EU law and of the rights of LGBTIQ citizens in Hungary as a result of the adopted legal changes in the Hungarian Parliament](https://www.europarl.europa.eu/doceo/document/O-9-2021-000050_EN.html) | O-9-2021-000050 | oral question | sex-based rights |
 
 ## Notes
 

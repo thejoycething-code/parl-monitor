@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 111 of 323 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 112 of 325 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 12 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires étrangères**: attended 1 of 3 sitting(s), 2025-10-15 to 2026-05-20.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-03-04 to 2025-05-07.

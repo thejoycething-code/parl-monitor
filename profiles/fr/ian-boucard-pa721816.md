@@ -19,18 +19,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 24 February 2022); LR (first 21 July 2022, last 31 May 2024); DR (first 9 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 July 2017, last 24 February 2022); LR (first 21 July 2022, last 31 May 2024); DR (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “pour” 38, “contre” 30, “abstention” 14.
 By area (every vote): abortion: “pour” 5, “contre” 4, “abstention” 1; assisted dying: “pour” 18, “abstention” 4, “contre” 2; sex-based rights: “pour” 3, “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “contre” 14, “pour” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “abstention” 7, “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 53, against it 12.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 15, against us 12 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 27 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 16 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 10 January 2026); Grande distribution et grande consommation (Membre, since 16 January 2025); Logement et écoconstruction (Membre, since 16 January 2025); Maladie de Lyme (Membre, since 14 February 2025); Polices municipales (Membre, since 10 January 2026); Sécurité privée (Membre, since 14 February 2025); Simplification administrative (Membre, since 10 January 2026); Villes et banlieues (Membre, since 16 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Président, since 21 July 2026).
@@ -102,11 +105,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 48 of 191 sitting(s) (56 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 48 of 194 sitting(s) (56 excused or with a reason given), 2024-07-20 to 2026-12-03.
 - **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 21 of 22 sitting(s), 2026-07-21 to 2026-11-25.
+- **Commission des affaires économiques**: attended 4 of 11 sitting(s), 2026-09-21 to 2026-12-02.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 11 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 0 of 7 sitting(s), 2026-04-28 to 2026-11-10.
-- **Commission des affaires économiques**: attended 3 of 7 sitting(s), 2026-09-21 to 2026-11-24.
 - **Commission des affaires étrangères**: attended 1 of 6 sitting(s), 2024-10-09 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2025-01-22 to 2026-05-06.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2024-10-02 to 2026-11-09.

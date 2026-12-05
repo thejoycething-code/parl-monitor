@@ -66,7 +66,8 @@ class UnWebTv(unittest.TestCase):
                           sqlite3.connect(":memory:"), today=datetime.date(2026, 12, 5), ffmpeg="ffmpeg",
                           speeches=lambda b, d, n, f, ff: [{"asset": "https://webtv.un.org/en/asset/k1x/k1x3l3tn91",
                                                             "entry": "1_x3l3tn91", "title": "Maritime security",
-                                                            "at": 1500.0, "end": 1800.0}])
+                                                            "at": 1500.0, "end": 1800.0}],
+                          speaker=lambda *a: None)
         self.assertEqual((req["kind"], req["entry"], req["from_s"], req["to_s"]), ("un-webtv", "1_x3l3tn91", 1500.0, 1800.0))
         self.assertEqual(req["member"]["house"], "the Security Council")
         self.assertEqual(req["settings"]["credit"], "UN Web TV")
@@ -82,8 +83,58 @@ class UnWebTv(unittest.TestCase):
                               sqlite3.connect(":memory:"), today=datetime.date(2026, 12, 5),
                               speeches=lambda b, d, n, f, ff: [{"asset": "https://webtv.un.org/en/asset/k1x/k1x3l3tn91",
                                                                 "entry": "1_x3l3tn91", "title": "Maritime security",
-                                                                "at": 1500.0, "end": 1800.0}])
+                                                                "at": 1500.0, "end": 1800.0}],
+                              speaker=lambda *a: None)
         self.assertEqual(req["entry"], "1_x3l3tn91")
+
+    def test_the_uk_speaker_from_govuk(self):
+        import json
+        search = {"results": [
+            {"title": "UK statement to the OSCE Ministerial Council", "link": "/government/speeches/osce"},
+            {"title": "Sudan: UK statement at the UN Security Council", "link": "/government/speeches/sudan"},
+            {"title": "Attacks on civilian seafarers and shipping are unacceptable: UK statement at the UN "
+                      "Security Council", "link": "/government/speeches/seafarers"}]}
+        pages = {
+            "/government/speeches/sudan": {
+                "description": "Statement by Ambassador James Kariuki, UK Deputy Permanent Representative to the UN, "
+                               "at the UN Security Council meeting on Sudan.",
+                "details": {"delivered_on": "2026-12-03T15:00:00+00:00"},
+                "links": {"speaker": [{"title": "James Kariuki CMG"}]}},
+            "/government/speeches/seafarers": {
+                "description": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, "
+                               "at the UN Security Council meeting on Maritime security.",
+                "details": {"delivered_on": "2026-12-03T10:00:00+00:00"},
+                "links": {"speaker": [{"title": "Dame Sarah MacIntosh DCMG"}],
+                          "roles": [{"title": " Ambassador and Permanent Representative, UK Mission to the UN"}]}}}
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if "/api/search.json" in url:
+                return json.dumps(search)
+            return json.dumps(pages[url.split("/api/content", 1)[1]])
+        got = un.speaker_for("the United Kingdom", "sc", datetime.date(2026, 12, 3),
+                             "Maritime security: Lives and lifelines at sea - Security Council, 10282nd meeting", get=get)
+        self.assertEqual(got, {"name": "Dame Sarah MacIntosh", "title": "UK Permanent Representative to the UN",
+                               "link": "https://www.gov.uk/government/speeches/seafarers"})
+        self.assertTrue(all(u.startswith("https://www.gov.uk/api/") for u in asked))
+        self.assertIsNone(un.speaker_for("France", "sc", datetime.date(2026, 12, 3), get=get))   # no source yet
+
+    def test_the_plate_and_x_text_name_the_person(self):
+        from src import livewatch as lw
+        person = {"name": "Dame Sarah MacIntosh", "title": "UK Permanent Representative to the UN",
+                  "link": "https://www.gov.uk/government/speeches/seafarers"}
+        req = fc.un_floor({"text": "clip the United Kingdom at the Security Council on 3 December"},
+                          sqlite3.connect(":memory:"), today=datetime.date(2026, 12, 5), ffmpeg="ffmpeg",
+                          speeches=lambda b, d, n, f, ff: [{"asset": "https://webtv.un.org/en/asset/k1x/k1x3l3tn91",
+                                                            "entry": "1_x3l3tn91", "title": "Maritime security",
+                                                            "at": 1500.0, "end": 1800.0}],
+                          speaker=lambda *a: person)
+        self.assertEqual(req["member"]["name"], "Dame Sarah MacIntosh")
+        self.assertEqual(req["member"]["party"], "UK Permanent Representative to the UN")     # the plate's line 2
+        self.assertTrue(req["found"].startswith("Dame Sarah MacIntosh (United Kingdom) at the Security Council"))
+        self.assertEqual(lw.who_of(req["member"]),
+                         "Dame Sarah MacIntosh, UK Permanent Representative to the UN")
 
     def test_named_so_a_thread_takes_it_as_a_new_request(self):
         self.assertEqual(fc.named_country("clip the United Kingdom at the Security Council on 3 December"), "un")

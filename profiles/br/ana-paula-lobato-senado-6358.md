@@ -23,7 +23,7 @@ Party spells, as the source dates them: PSB (2 February 2023 to 23 April 2024); 
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 8 February 2023, last 18 November 2026); PDT (first 8 May 2024, last 25 February 2026).
+- Recorded at votes in the store: PSB (first 8 February 2023, last 2 December 2026); PDT (first 8 May 2024, last 25 February 2026).
 
 ## Votes on our ground (7)
 
@@ -38,8 +38,8 @@ Every vote:
 | 17 Dec 2025 | Sim | PDT (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PDT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 12 Dec 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
-| 12 Dec 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 12 Dec 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: voting No opposed Amendment 147, so the fixed-odds betting bill would not take that change (read by the free session judge) | gambling and betting, tier 1 |
+| 12 Dec 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: voting No opposed Amendment 139, so the fixed-odds betting bill would not take that change (read by the free session judge) | gambling and betting, tier 1 |
 | 20 Jun 2023 | Não | PSB (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 
 ## Notes

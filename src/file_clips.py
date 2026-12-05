@@ -1058,7 +1058,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
     return req
 
 
-def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=None, ffmpeg=None):
+def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=None, ffmpeg=None, speaker=None):
     """A speech at the UN (the Security Council, the General Assembly, the Human Rights Council) from UN Web TV
     (src/un_webtv.py): by name or country and day, heard in the meeting's English track, or from a UN Web TV
     link with the times -> the request, or None when the message is about neither."""
@@ -1071,6 +1071,7 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
         return None
     today = today or datetime.date.today()
     name = un.asked(text) or _asked_name(text)
+    person = None
     if link is not None:
         asset, lo, hi = link
         facts = un.page_facts((page or un._get)(asset))
@@ -1104,11 +1105,19 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
                              % (name, house, last.strftime("%-d %B")))
         turn = got[0]
         entry, title, asset, lo, hi, sitting = turn["entry"], turn["title"], turn["asset"], turn["at"], turn["end"], last
+        # a country asked for: the person who spoke for it, where it publishes its statements (the UK on GOV.UK)
+        person = (speaker or un.speaker_for)(name, body, last, title)
+        said = "%s (%s)" % (person["name"], re.sub(r"^the\s+", "", name, flags=re.I)) if person else name
         found = "%s at %s, %s (%s), %d:%02d to %d:%02d into the meeting%s" % (
-            name, house, last.strftime("%-d %B %Y"), title, lo // 60, lo % 60, hi // 60, hi % 60,
+            said, house, last.strftime("%-d %B %Y"), title, lo // 60, lo % 60, hi // 60, hi % 60,
             " (%d turns: the longest)" % len(got) if len(got) > 1 else "")
         whole = cd.whole(text)
+        if person:
+            name = person["name"]
     member = {"id": "", "name": name or "", "party": "", "seat": "", "house": house, "x": ""}
+    if link is None and person:
+        # the plate's second line and the X text: "Dame Sarah MacIntosh, UK Permanent Representative to the UN"
+        member.update({"party": person["title"], "title": person["title"], "statement": person["link"]})
     cfg = (src if src is not None else sources()).get("un") or {}
     req = {"kind": "un-webtv", "country": "un", "name": name, "member": member, "entry": entry,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),

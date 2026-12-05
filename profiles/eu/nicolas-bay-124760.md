@@ -21,14 +21,14 @@ Party spells, as the source dates them: Divers droite (DVD) (16 July 2024 to 7 O
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1100)
 
 Recorded positions (1100): “favor” 542, “against” 487, “abstention” 71.
 By area (every vote): abortion: “against” 134, “favor” 81, “abstention” 19; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 43, “favor” 7, “abstention” 5; sex-based rights: “against” 89, “favor” 67, “abstention” 9; parental rights and education: “against” 53, “favor” 19, “abstention” 14; free speech and civil liberties: “favor” 411, “against” 365, “abstention” 44; religious freedom: “favor” 128, “against” 71, “abstention” 16; marriage and family: “favor” 8, “against” 5, “abstention” 2; surrogacy and embryology: “against” 1, “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 17, “abstention” 3, “against” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1026 vote(s): with their party's majority 917, against it 109.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 92, against us 11 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 119 recorded vote(s) with a verdict: with us 101, against us 18 (110 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1080 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Jan 2022 | [Grants awarded by the Commission to the Islamist organisation FEMYSO](https://www.europarl.europa.eu/doceo/document/E-9-2022-000148_EN.html) | E-9-2022-000148 | written question | free speech and civil liberties |
 
 ## Committees and groups (5)
 

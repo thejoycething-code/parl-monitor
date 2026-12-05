@@ -11,7 +11,7 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 ## Length of service
 
 - **Serving since:** 2 July 2019 (European Parliament; term 9, 10; Renew; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 3 May 2014 to 30 June 2014 (term 7; Verts/ALE); 14 July 2009 to 15 May 2012 (term 7; Verts/ALE)
+- **Earlier periods:** 14 July 2009 to 15 May 2012 (term 7; Verts/ALE)
 - **What the source covers:** every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: Verts/ALE (14 July 2009 to 15 May 2012); Verts/ALE (3 May 2014 to 30 June 2014); Renew (2 July 2019 to now).
@@ -22,14 +22,14 @@ Party spells, as the source dates them: Renaissance (Ren) (16 July 2024 to now).
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1022)
 
 Recorded positions (1022): “against” 520, “favor” 493, “abstention” 9.
 By area (every vote): abortion: “favor” 150, “against” 73, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 98, “against” 58, “abstention” 2; parental rights and education: “favor” 77, “against” 8; free speech and civil liberties: “against” 405, “favor” 339, “abstention” 7; religious freedom: “against” 133, “favor” 74, “abstention” 2; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1013 vote(s): with their party's majority 998, against it 15.
-With us or against us, on the 107 recorded vote(s) with a verdict: with us 23, against us 84 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 122 recorded vote(s) with a verdict: with us 30, against us 92 (110 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

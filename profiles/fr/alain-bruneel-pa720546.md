@@ -34,7 +34,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
+| 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) · their vote meant: voting Yes supported the resolution aimed at fighting the trivialisation of hate speech in public debate (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 5 Oct 2021 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 1 Jul 2021 | contre | GDR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3866) · bill's areas | religious freedom |
 | 30 Jun 2021 | pour | GDR (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |

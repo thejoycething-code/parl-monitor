@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partidul Mișcarea Populară (PMP) (16 J
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (720)
 
 Recorded positions (720): “against” 346, “favor” 336, “abstention” 38.
 By area (every vote): abortion: “favor” 102, “against” 62, “abstention” 23; conversion practices: “favor” 33, “abstention” 17, “against” 3; sex-based rights: “favor” 52, “against” 23, “abstention” 16; parental rights and education: “favor” 50, “abstention” 25, “against” 7; free speech and civil liberties: “against” 256, “favor” 241, “abstention” 22; religious freedom: “against” 69, “favor” 37, “abstention” 6; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 682 vote(s): with their party's majority 662, against it 20.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 14, against us 55 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 17, against us 59 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,11 +57,16 @@ The latest 20:
 
 700 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 12 Oct 2023 | [Countering disinformation surrounding the European Parliament elections](https://www.europarl.europa.eu/doceo/document/E-9-2023-003024_EN.html) | E-9-2023-003024 | written question | free speech and civil liberties |
+| 1 Feb 2023 | [Better combating human trafficking in Romania - a European perspective](https://www.europarl.europa.eu/doceo/document/E-9-2023-000299_EN.html) | E-9-2023-000299 | written question | prostitution and trafficking |
+| 25 Nov 2021 | [Member States stepping up efforts to counter foreign interference and disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2021-005290_EN.html) | E-9-2021-005290 | written question | free speech and civil liberties |
+| 25 Nov 2021 | [Need for a coordinated EU approach to tackling disinformation, foreign interference and hybrid threats in the EU](https://www.europarl.europa.eu/doceo/document/E-9-2021-005287_EN.html) | E-9-2021-005287 | written question | free speech and civil liberties |
+| 25 Nov 2021 | [Education, critical thinking, media and digital literacy initiatives as a means of tackling disinformation and foreign interference](https://www.europarl.europa.eu/doceo/document/E-9-2021-005286_EN.html) | E-9-2021-005286 | written question | free speech and civil liberties |
+| 28 Sep 2021 | [Afghanistan and disinformation campaigns in Europe](https://www.europarl.europa.eu/doceo/document/E-9-2021-004412_EN.html) | E-9-2021-004412 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

@@ -198,15 +198,16 @@ def strip_plate(ass):
                    if not re.match(r"Dialogue:\s*\d+,[^,]*,[^,]*,(Shape|Name|Party),", ln))
 
 
-def vertical_filter(entry, crop_spec):
-    """The 9:16 version: a crop of the speaker, or for trim-only the whole
-    picture scaled and letterboxed (nothing cut from the frame)."""
+def vertical_filter(entry, crop_spec, x=None):
+    """The 9:16 version: a crop of the speaker (`x`: src/speakercrop.py's crop x, the speaker in the centre
+    shot by shot; else the position `crop_spec` names), or for trim-only the whole picture scaled and
+    letterboxed (nothing cut from the frame)."""
     from src import socialcut as sc
     if trim_only(entry):
         return ("scale=%d:-2:flags=lanczos,pad=%d:%d:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p"
                 % (sc.FRAME_W, sc.FRAME_W, sc.FRAME_H))
-    x = sc.crop_x(crop_spec)
-    return "crop=%d:%d:%d:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (
+    x = x if x is not None else "%d" % sc.crop_x(crop_spec)
+    return "crop=%d:%d:%s:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (
         sc.CROP_W, sc.CROP_H, x, sc.FRAME_W, sc.FRAME_H)
 
 
@@ -965,8 +966,17 @@ def cut_pack(pack_dir, sources=None, only=None, video=None, model=WHISPER_MODEL,
              "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p",
              "-c:v", "libx264", "-crf", "18", "-preset", "medium",
              "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", part])
-        run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vertical_filter(entry, e.get("crop")),
-             "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
+        # the speaker in the centre, shot by shot, unless the sequence names a position (src/speakercrop.py)
+        from src import speakercrop
+
+        def vertical(vf, part=part, vpart=vpart):
+            run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf,
+                 "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
+        auto = None if trim else speakercrop.crop_x_for(ff, part, e.get("crop"), sc.CROP_W, log=log)
+        vertical(vertical_filter(entry, e.get("crop"), auto))
+        if not trim:
+            speakercrop.recheck(ff, vpart, lambda: vertical(speakercrop.wide_fill(sc.FRAME_W, sc.FRAME_H)
+                                                            + ",format=yuv420p"), log=log)
         dur = sc._dur(ff, part)
         heard = alignclip.transcribe(part, part[:-4] + ".wav", ff, model_size=model,
                                      words_json=part[:-4] + ".words.json", log=lambda *_a: None, language=lang)

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Konfederacja Korony Polskiej (KKP) (16 J
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (4 of 23 Non-attached Members); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (4 of 24 Non-attached Members); with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (7 of 21 Non-attached Members).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1014)
 
 Recorded positions (1014): “against” 378, “abstention” 375, “favor” 261.
 By area (every vote): abortion: “against” 120, “abstention” 46, “favor” 38; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 50, “favor” 4; sex-based rights: “against” 79, “abstention” 46, “favor” 31; parental rights and education: “against” 67, “abstention” 9, “favor” 8; free speech and civil liberties: “abstention” 300, “against” 286, “favor” 203; religious freedom: “abstention” 102, “favor” 60, “against” 38; marriage and family: “abstention” 12, “favor” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 12, “abstention” 9, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 624 vote(s): with their party's majority 454, against it 170.
-With us or against us, on the 66 recorded vote(s) with a verdict: with us 58, against us 8 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 622 vote(s): with their party's majority 451, against it 171.
+With us or against us, on the 72 recorded vote(s) with a verdict: with us 61, against us 11 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -20,14 +20,14 @@ Party spells, as the source dates them: Alternative für Deutschland (AfD) (16 J
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (937)
 
 Recorded positions (937): “against” 444, “favor” 401, “abstention” 92.
 By area (every vote): abortion: “against” 141, “favor” 64, “abstention” 11; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 51, “favor” 3; sex-based rights: “against” 79, “favor” 47, “abstention” 9; parental rights and education: “against” 63, “abstention” 13, “favor” 8; free speech and civil liberties: “against” 331, “favor” 306, “abstention” 63; religious freedom: “favor” 104, “against” 69, “abstention” 22; marriage and family: “favor” 6, “against” 3, “abstention” 1; surrogacy and embryology: “against” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 16, “abstention” 5, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 845 vote(s): with their party's majority 841, against it 4.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 70, against us 11 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 95 recorded vote(s) with a verdict: with us 78, against us 17 (91 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 
 917 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (8)
+## Questions on our ground (20)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -68,6 +68,18 @@ The latest 20:
 | 7 Oct 2026 | [EU funding of organisations lobbying for the Commission’s proposed child sexual abuse regulation](https://www.europarl.europa.eu/doceo/document/P-10-2026-004061_EN.html) | P-10-2026-004061 | priority question | parental rights and education, free speech and civil liberties |
 | 16 Jun 2026 | [Representation of detransitioners in the Commission’s LGBTIQ+ equality strategy 2026-2030](https://www.europarl.europa.eu/doceo/document/P-10-2026-002479_EN.html) | P-10-2026-002479 | priority question | gender medicine and children, sex-based rights |
 | 26 Apr 2023 | [Disinformation campaign: ‘Why lateral thinkers believe they were right all along’](https://www.europarl.europa.eu/doceo/document/E-9-2023-001365_EN.html) | E-9-2023-001365 | written question | free speech and civil liberties |
+| 12 Oct 2022 | [Action Plan against Disinformation and German ‘Protect yourself and others by getting vaccinated’ campaign](https://www.europarl.europa.eu/doceo/document/P-9-2022-003353_EN.html) | P-9-2022-003353 | priority question | free speech and civil liberties |
+| 7 Mar 2022 | [WHO pandemic treaty](https://www.europarl.europa.eu/doceo/document/P-9-2022-000921_EN.html) | P-9-2022-000921 | priority question | free speech and civil liberties |
+| 16 Nov 2021 | [Male rapists in women’s prisons - soon also in the EU](https://www.europarl.europa.eu/doceo/document/E-9-2021-005128_EN.html) | E-9-2021-005128 | written question | sex-based rights |
+| 20 Oct 2021 | [Scope of use of the European Digital Identity (EUid)](https://www.europarl.europa.eu/doceo/document/E-9-2021-004761_EN.html) | E-9-2021-004761 | written question | free speech and civil liberties |
+| 13 Aug 2021 | [Precluding abuse of the European digital identity (EUid) by authoritarian states](https://www.europarl.europa.eu/doceo/document/E-9-2021-003886_EN.html) | E-9-2021-003886 | written question | free speech and civil liberties |
+| 10 Jun 2021 | [Internet censorship in the German State Media Treaty](https://www.europarl.europa.eu/doceo/document/E-9-2021-003069_EN.html) | E-9-2021-003069 | written question | free speech and civil liberties |
+| 10 Jun 2021 | [Possible use of filters which flagged up unfortunate statements by Commission President von der Leyen to prevent the dissemination of child…](https://www.europarl.europa.eu/doceo/document/E-9-2021-003068_EN.html) | E-9-2021-003068 | written question | free speech and civil liberties |
+| 8 Jun 2021 | [Fictitious fatherhood for the purpose of obtaining residence permits](https://www.europarl.europa.eu/doceo/document/E-9-2021-003006_EN.html) | E-9-2021-003006 | written question | marriage and family |
+| 2 Jun 2021 | [Disinformation on the origin of the SARS-CoV-2 virus and dealing with disinformation in the COVID-19 situation](https://www.europarl.europa.eu/doceo/document/P-9-2021-002930_EN.html) | P-9-2021-002930 | priority question | free speech and civil liberties |
+| 27 May 2021 | [Fake news and disinformation concerning coronavirus figures and failure of the Action Plan against Disinformation](https://www.europarl.europa.eu/doceo/document/P-9-2021-002827_EN.html) | P-9-2021-002827 | priority question | free speech and civil liberties |
+| 28 Apr 2021 | [Voluntary self-censorship, restriction of freedom of expression and refraining from showing caricatures related to Islam at schools in Germ…](https://www.europarl.europa.eu/doceo/document/E-9-2021-002299_EN.html) | E-9-2021-002299 | written question | free speech and civil liberties |
+| 23 Feb 2021 | [Protecting freedom of expression on social media - spotlight on US President Trump and Poland](https://www.europarl.europa.eu/doceo/document/P-9-2021-001068_EN.html) | P-9-2021-001068 | priority question | free speech and civil liberties |
 
 ## Committees and groups (5)
 

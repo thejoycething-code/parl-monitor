@@ -21,14 +21,14 @@ Party spells, as the source dates them: Independent (16 July 2024 to 21 August 2
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (982)
 
 Recorded positions (982): “against” 461, “favor” 451, “abstention” 70.
 By area (every vote): abortion: “against” 146, “favor” 72, “abstention” 15; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “against” 46, “favor” 5, “abstention” 2; sex-based rights: “against” 76, “favor” 66, “abstention” 20; parental rights and education: “against” 63, “favor” 16, “abstention” 6; free speech and civil liberties: “favor” 349, “against” 319, “abstention” 52; religious freedom: “favor” 108, “against” 75, “abstention” 13; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 2; prostitution and trafficking: “abstention” 1, “favor” 1; organ donation: “against” 15, “favor” 5, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 909 vote(s): with their party's majority 857, against it 52.
-With us or against us, on the 71 recorded vote(s) with a verdict: with us 61, against us 10 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 910 vote(s): with their party's majority 858, against it 52.
+With us or against us, on the 85 recorded vote(s) with a verdict: with us 68, against us 17 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

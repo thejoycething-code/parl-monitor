@@ -18,22 +18,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 10 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 22 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 10 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 22 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (543)
 
 Recorded positions (543): “contre” 437, “pour” 102, “abstention” 4.
 By area (every vote): abortion: “pour” 7, “contre” 5; assisted dying: “contre” 377, “pour” 70, “abstention” 3; sex-based rights: “pour” 7, “contre” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 32, “pour” 10; religious freedom: “contre” 15, “pour” 5; marriage and family: “pour” 1; surrogacy and embryology: “contre” 4, “abstention” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 539 vote(s): with their party's majority 536, against it 3.
-With us or against us, on the 445 recorded vote(s) with a verdict: with us 46, against us 399 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 448 recorded vote(s) with a verdict: with us 46, against us 402 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 28 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 1 December 2026).
 - **Cross-party groups:** Aéronautique et espace (Co-Président, since 28 January 2025); Aéronautique et espace (Membre, since 24 January 2025); Antisémitisme (Membre, since 22 January 2025); Cheval (Membre, since 24 January 2025); Condition et bien-être des animaux (Membre, since 24 January 2025); Condition et bien-être des animaux (Vice-Président, since 4 March 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Missions d'information sur les drones et la lutte anti-drone (Co-rapporteur, since 8 April 2026); Missions d'information sur les drones et la lutte anti-drone (Membre, since 8 April 2026).
 
@@ -82,13 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 108 of 179 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 109 of 181 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission des affaires économiques**: attended 4 of 9 sitting(s), 2025-04-29 to 2026-11-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2025-10-21 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 5 sitting(s), 2024-12-02 to 2026-11-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 5 sitting(s), 2024-10-09 to 2025-05-21.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2024-10-16 to 2026-10-07.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 4 sitting(s), 2024-12-02 to 2026-11-23.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-01-22 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 

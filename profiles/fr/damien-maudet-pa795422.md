@@ -18,28 +18,35 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
 
-## Votes on our ground (241)
+## Votes on our ground (246)
 
-Recorded positions (241): “contre” 179, “pour” 55, “abstention” 7.
-By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 169, “pour” 33, “abstention” 7; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 13, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 234 vote(s): with their party's majority 233, against it 1.
-With us or against us, on the 198 recorded vote(s) with a verdict: with us 14, against us 184 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (246): “contre” 184, “pour” 55, “abstention” 7.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 169, “pour” 33, “abstention” 7; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 13, “contre” 2; surrogacy and embryology: “contre” 5, “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 239 vote(s): with their party's majority 238, against it 1.
+With us or against us, on the 204 recorded vote(s) with a verdict: with us 18, against us 186 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -54,17 +61,12 @@ The latest 20:
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 890 de M. Juvin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7566) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 146 de M. Fayssat à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7565) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 725 de Mme Colin-Oesterlé et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7564) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+226 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 19 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence nationale de sécurité du médicament et des produits de santé (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,11 +88,11 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 74 of 256 sitting(s) (44 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Commission des affaires sociales**: attended 51 of 59 sitting(s), 2024-10-16 to 2026-11-18.
+- **Commission des affaires sociales**: attended 55 of 63 sitting(s), 2024-10-16 to 2026-12-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2024-10-22 to 2026-12-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2024-10-24 to 2025-11-12.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2024-10-22 to 2026-11-03.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-20 to 2026-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2024-10-30 to 2024-10-30.
 

@@ -5,12 +5,12 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 - **Party:** Renew Europe Group; the MEP's current political group, as listed, not party at the vote, X6
 - **Constituency or region:** Germany
 - **National party:** Freie Wähler
-- **Status:** sitting, on the source's current list
 - **Source id:** `197430`
 
 ## Length of service
 
-- **Serving since:** 2 July 2019 (European Parliament; term 9, 10; Renew; the current unbroken run of periods, as the source dates them)
+- **Last period ended:** 15 July 2024
+- **Periods:** 2 July 2019 to 15 July 2024 (European Parliament; term 9; Renew)
 - **What the source covers:** every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: Renew (2 July 2019 to now).
@@ -21,14 +21,14 @@ Party spells, as the source dates them: Freie Wähler (16 July 2024 to now).
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 7 of 11 earlier votes against; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1071)
 
 Recorded positions (1071): “against” 521, “favor” 496, “abstention” 54.
 By area (every vote): abortion: “favor” 136, “against” 78, “abstention” 7; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 46, “against” 3; sex-based rights: “favor” 95, “against” 59, “abstention” 4; parental rights and education: “favor” 69, “against” 10, “abstention” 2; free speech and civil liberties: “against” 409, “favor” 348, “abstention” 42; religious freedom: “against” 125, “favor” 83, “abstention” 3; marriage and family: “favor” 10, “against” 5; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 12, “favor” 10, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1017 vote(s): with their party's majority 956, against it 61.
-With us or against us, on the 99 recorded vote(s) with a verdict: with us 29, against us 70 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 115 recorded vote(s) with a verdict: with us 37, against us 78 (103 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 1051 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

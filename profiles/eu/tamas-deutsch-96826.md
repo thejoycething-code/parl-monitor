@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report; against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (483)
 
 Recorded positions (483): “favor” 232, “against” 194, “abstention” 57.
 By area (every vote): abortion: “against” 67, “favor” 33, “abstention” 11; conversion practices: “against” 35, “favor” 10, “abstention” 4; sex-based rights: “against” 38, “favor” 13, “abstention” 10; parental rights and education: “against” 37, “favor” 20, “abstention” 5; free speech and civil liberties: “favor” 182, “against” 158, “abstention” 52; religious freedom: “favor” 13, “abstention” 7, “against” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 19, “abstention” 2, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 422 vote(s): with their party's majority 373, against it 49.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 42, against us 8 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 45, against us 9 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

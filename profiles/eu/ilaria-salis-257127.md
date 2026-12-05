@@ -20,14 +20,14 @@ Party spells, as the source dates them: Alleanza Verdi e Sinistra (AVS) (16 July
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (874)
 
 Recorded positions (874): “favor” 476, “against” 355, “abstention” 43.
 By area (every vote): abortion: “favor” 140, “against” 45, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 79, “against” 43, “abstention” 14; parental rights and education: “favor” 77, “against” 5, “abstention” 1; free speech and civil liberties: “favor” 336, “against” 296, “abstention” 40; religious freedom: “against” 115, “favor” 72, “abstention” 9; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1; organ donation: “favor” 19, “against” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 831 vote(s): with their party's majority 825, against it 6.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 18, against us 57 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 90 recorded vote(s) with a verdict: with us 25, against us 65 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

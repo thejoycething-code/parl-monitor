@@ -21,14 +21,14 @@ Party spells, as the source dates them: Democraten 66 (D66) (16 July 2024 to now
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 7 of 12 earlier votes against; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1043)
 
 Recorded positions (1043): “against” 520, “favor” 517, “abstention” 6.
 By area (every vote): abortion: “favor” 149, “against” 56; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 101, “against” 57; parental rights and education: “favor” 75, “against” 10; free speech and civil liberties: “against” 425, “favor” 376, “abstention” 5; religious freedom: “against” 136, “favor” 80, “abstention” 1; marriage and family: “favor” 10, “against” 5; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1037 vote(s): with their party's majority 1023, against it 14.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 27, against us 76 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 119 recorded vote(s) with a verdict: with us 35, against us 84 (106 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 1023 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 23 January 2025); Regional Development (REGI) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

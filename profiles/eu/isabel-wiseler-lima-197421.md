@@ -21,14 +21,14 @@ Party spells, as the source dates them: Parti chrétien social luxembourgeois (C
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 9 of 12 earlier votes against; the column still follows the whole record; with us AGAINST their group on ePrivacy derogation: rejection proposal (Left, Greens, ESN) (6 of 164 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1071)
 
 Recorded positions (1071): “against” 590, “favor” 453, “abstention” 28.
 By area (every vote): abortion: “favor” 124, “against” 93, “abstention” 15; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 46, “against” 6; sex-based rights: “favor” 87, “against” 78; parental rights and education: “favor” 73, “against” 11; free speech and civil liberties: “against” 457, “favor” 323, “abstention” 12; religious freedom: “against” 153, “favor” 58, “abstention” 1; marriage and family: “against” 4, “favor” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1043 vote(s): with their party's majority 1009, against it 34.
-With us or against us, on the 110 recorded vote(s) with a verdict: with us 28, against us 82 (97 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 124 recorded vote(s) with a verdict: with us 36, against us 88 (111 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1051 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Mar 2021 | [Appointment of an EU Special Envoy for the promotion of freedom of religion or belief outside the EU](https://www.europarl.europa.eu/doceo/document/O-9-2021-000014_EN.html) | O-9-2021-000014 | oral question | religious freedom |
 
 ## Committees and groups (4)
 

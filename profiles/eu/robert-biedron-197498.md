@@ -21,14 +21,14 @@ Party spells, as the source dates them: Nowa Lewica (NL) (16 July 2024 to now).
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1133)
 
 Recorded positions (1133): “favor” 610, “against” 497, “abstention” 26.
 By area (every vote): abortion: “favor” 169, “against” 64, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 103, “against” 60, “abstention” 5; parental rights and education: “favor” 78, “against” 9; free speech and civil liberties: “favor” 426, “against” 406, “abstention” 18; religious freedom: “against” 130, “favor” 81, “abstention” 6; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 18, “abstention” 4, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1107 vote(s): with their party's majority 1087, against it 20.
-With us or against us, on the 113 recorded vote(s) with a verdict: with us 25, against us 88 (100 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 129 recorded vote(s) with a verdict: with us 33, against us 96 (116 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,11 +57,13 @@ The latest 20:
 
 1113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Apr 2023 | [Addressing misuse of the conscience clause leading to denial of the right to abortion](https://www.europarl.europa.eu/doceo/document/E-9-2023-001198_EN.html) | E-9-2023-001198 | written question | abortion, religious freedom |
+| 6 Mar 2023 | [Access to contraception: alarming differences across the Member States](https://www.europarl.europa.eu/doceo/document/E-9-2023-000760_EN.html) | E-9-2023-000760 | written question | abortion |
+| 1 Jun 2022 | [The situation of transgender people and the war in Ukraine in the context of Parliament’s resolution on the impact of the war against Ukrai…](https://www.europarl.europa.eu/doceo/document/E-9-2022-002018_EN.html) | E-9-2022-002018 | written question | sex-based rights |
 
 ## Committees and groups (7)
 

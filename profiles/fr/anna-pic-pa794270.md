@@ -17,9 +17,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -32,15 +33,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 Recorded positions (293): “contre” 235, “pour” 55, “abstention” 3.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 230, “pour” 49, “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 289 vote(s): with their party's majority 288, against it 1.
-With us or against us, on the 272 recorded vote(s) with a verdict: with us 19, against us 253 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 274 recorded vote(s) with a verdict: with us 20, against us 254 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
-| 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 68 of the bill on responding to sexual and sexist violence against women and children as it stood, without amendment 684 (read by the free session judge) | abortion, parental rights and education, tier 1 |
+| 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1249 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7574) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 23 October 2026); Commission des affaires européennes (Membre, since 2 July 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 23 October 2026); Commission des affaires européennes (Membre, since 3 December 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 30 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Secrétaire, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); Antisémitisme (Membre, since 30 January 2025); Énergies durables et hydrogène (Membre, since 23 December 2024); Gens du voyage (Membre, since 30 January 2025); Industries de défense (Membre, since 23 December 2024); Kurdes (Membre, since 20 December 2024); Ouïghours (Membre, since 23 December 2024); Ouïghours (Vice-Président, since 12 March 2025); VIH et Sida (Membre, since 20 December 2024); VIH et Sida (Secrétaire, since 11 February 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Membre, since 15 October 2024); Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 18 November 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence de l'environnement et de la maîtrise de l'énergie (Membre titulaire, since 6 November 2024).
@@ -94,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 71 of 183 sitting(s) (47 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 71 of 185 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission des affaires européennes**: attended 19 of 65 sitting(s), 2024-10-02 to 2026-11-25.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 4 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.

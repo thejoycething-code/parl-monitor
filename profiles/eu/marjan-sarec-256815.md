@@ -21,14 +21,14 @@ Party spells, as the source dates them: Gibanje Svoboda (GS) (16 July 2024 to no
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (817)
 
 Recorded positions (817): “favor” 410, “against” 403, “abstention” 4.
 By area (every vote): abortion: “favor” 79, “against” 16; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 100, “against” 48; parental rights and education: “favor” 75, “against” 10; free speech and civil liberties: “against” 344, “favor” 332, “abstention” 3; religious freedom: “against” 89, “favor” 44, “abstention” 1; marriage and family: “favor” 10, “against” 5; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 813 vote(s): with their party's majority 807, against it 6.
-With us or against us, on the 84 recorded vote(s) with a verdict: with us 23, against us 61 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 98 recorded vote(s) with a verdict: with us 31, against us 67 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 797 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Foreign Affairs (AFET) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

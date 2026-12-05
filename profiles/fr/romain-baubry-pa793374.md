@@ -17,9 +17,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -93,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 154 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des affaires étrangères**: attended 13 of 41 sitting(s), 2025-06-17 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 13 of 43 sitting(s), 2025-06-17 to 2026-12-02.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-31 to 2026-09-29.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.

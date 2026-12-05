@@ -20,14 +20,14 @@ Party spells, as the source dates them: Parti socialiste (PS) (16 July 2024 to n
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (975)
 
 Recorded positions (975): “favor” 534, “against” 398, “abstention” 43.
 By area (every vote): abortion: “favor” 151, “against” 45, “abstention” 6; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 100, “against” 47, “abstention” 5; parental rights and education: “favor” 78, “against” 6; free speech and civil liberties: “favor” 389, “against” 348, “abstention” 31; religious freedom: “against” 99, “favor” 66, “abstention” 10; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 17, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 932 vote(s): with their party's majority 904, against it 28.
-With us or against us, on the 84 recorded vote(s) with a verdict: with us 18, against us 66 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 94 recorded vote(s) with a verdict: with us 23, against us 71 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

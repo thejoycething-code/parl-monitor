@@ -43,6 +43,14 @@ Every vote:
 | 28 May 2026 | Sim | PCdoB (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 26 May 2026 | Sim | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | sex-based rights, tier 2 |
 
+## Committees and groups (5)
+
+- **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 1 December 2026); Comissão de Desenvolvimento Urbano (Titular, since 1 December 2026); Comissão Mista de Orçamento (Titular, since 1 December 2026).
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro).
+- **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 1 December 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (4)
 
 | Category | Interest | Function | Paid | Period |
@@ -58,13 +66,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 58 of 62 sitting(s), 2026-04-14 to 2026-11-26.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 sitting(s) (not a member), 2026-04-29 to 2026-11-18.
-- **Comissão de Desenvolvimento Urbano**: attended 8 sitting(s) (not a member), 2026-07-01 to 2026-11-18.
-- **Comissão Mista de Orçamento**: attended 7 sitting(s) (not a member), 2026-06-23 to 2026-11-16.
+- **Plenary**: present at 61 of 65 sitting(s), 2026-04-14 to 2026-12-04.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-05-27.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-06-17.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-08-11 to 2026-08-11.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-12-02 to 2026-12-02.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 2 sitting(s) (not a member), 2026-08-11 to 2026-12-02.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

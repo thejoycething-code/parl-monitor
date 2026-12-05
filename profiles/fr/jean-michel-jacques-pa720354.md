@@ -18,8 +18,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -31,7 +32,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (46): “contre” 25, “pour” 20, “abstention” 1.
 By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 11, “pour” 5, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 4; religious freedom: “contre” 2, “pour” 2; surrogacy and embryology: “contre” 9, “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 44, against it 1.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 3, against us 18 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 4, against us 18 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,8 +43,8 @@ The latest 20:
 | 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 Dec 2025 | contre | EPR (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 9 Nov 2025 | contre | EPR (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 5 Dec 2025 | contre | EPR (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No opposed amendment 525 by Mme Erodi to article 17 and its annex of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
+| 9 Nov 2025 | contre | EPR (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant rejecting amendment 1676, leaving the 2026 social security financing bill as drafted (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 27 May 2025 | abstention | EPR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** | assisted dying, tier 1 |
 | 27 May 2025 | pour | EPR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 19 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2471 de Mme Ranc à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1839) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -84,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 181 of 195 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 182 of 197 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 13 sitting(s), 2025-05-07 to 2025-07-09.
 - **Commission des affaires étrangères**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-04 to 2026-09-30.

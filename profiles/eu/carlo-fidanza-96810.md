@@ -22,14 +22,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1065)
 
 Recorded positions (1065): “favor” 491, “against” 435, “abstention” 139.
 By area (every vote): abortion: “against” 118, “favor” 67, “abstention” 20; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 45, “abstention” 5, “favor” 5; sex-based rights: “against” 76, “favor” 65, “abstention” 27; parental rights and education: “against” 58, “favor” 17, “abstention” 11; free speech and civil liberties: “favor” 382, “against” 334, “abstention” 114; religious freedom: “favor” 113, “against” 65, “abstention” 23; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 15, “abstention” 5, “against” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 925 vote(s): with their party's majority 912, against it 13.
-With us or against us, on the 95 recorded vote(s) with a verdict: with us 81, against us 14 (84 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 87, against us 22 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,6 +57,14 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1045 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Jan 2023 | [Generalised Scheme of Preferences Plus (GSP+) and new blasphemy law in Pakistan](https://www.europarl.europa.eu/doceo/document/E-9-2023-000224_EN.html) | E-9-2023-000224 | written question | free speech and civil liberties, religious freedom |
+| 19 Aug 2022 | [Human rights violations and, in particular, violations of religious freedom in Nicaragua](https://www.europarl.europa.eu/doceo/document/P-9-2022-002829_EN.html) | P-9-2022-002829 | priority question | religious freedom |
+| 15 Jul 2021 | [Violence and discrimination against religious minorities in India](https://www.europarl.europa.eu/doceo/document/E-9-2021-003609_EN.html) | E-9-2021-003609 | written question | religious freedom |
 
 ## Committees and groups (10)
 

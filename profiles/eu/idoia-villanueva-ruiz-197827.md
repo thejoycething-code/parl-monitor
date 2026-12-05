@@ -18,7 +18,7 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-06-28; thin (only 1 evidence item on record). 2023-06-28 QUESTION The ban on LGBTI flags and demonstrations against gender-bas: "The ban on LGBTI flags and demonstrations against gender-based violence in Náquera (Valencia)" [stance pass +1: Questions a ban on LGBTI flags, framing it as a free expression concern.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (61)
 
@@ -54,11 +54,12 @@ The latest 20:
 
 41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Jun 2023 | [The ban on LGBTI flags and demonstrations against gender-based violence in Náquera (Valencia)](https://www.europarl.europa.eu/doceo/document/E-9-2023-002050_EN.html) | E-9-2023-002050 | written question | sex-based rights |
+| 26 Mar 2021 | [Turkey’s withdrawal from the Istanbul Convention](https://www.europarl.europa.eu/doceo/document/E-9-2021-001699_EN.html) | E-9-2021-001699 | written question | sex-based rights |
 
 ## Notes
 

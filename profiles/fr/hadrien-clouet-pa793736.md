@@ -17,23 +17,25 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
 
 ## Votes on our ground (938)
 
 Recorded positions (938): “contre” 670, “pour” 249, “abstention” 19.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 658, “pour” 216, “abstention” 16; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 24, “contre” 9, “abstention” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 918 vote(s): with their party's majority 913, against it 5.
-With us or against us, on the 704 recorded vote(s) with a verdict: with us 61, against us 643 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 708 recorded vote(s) with a verdict: with us 62, against us 646 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 168 of 231 sitting(s), 2024-07-20 to 2026-11-25.
+- **Commission des affaires sociales**: attended 172 of 237 sitting(s), 2024-07-20 to 2026-12-02.
 - **PO847238**: attended 4 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 30 sitting(s), 2025-03-20 to 2025-05-07.
 - **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 22 sitting(s), 2026-07-21 to 2026-11-25.
@@ -109,8 +111,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-11-26 to 2026-07-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2025-05-27 to 2026-06-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2025**: attended 1 of 1 sitting(s), 2024-11-27 to 2024-11-27.
-- 2 more body(ies) in the store.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

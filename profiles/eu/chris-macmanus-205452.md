@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (6 March 2020 to 8 March 2020); GUE/N
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (3 with, 9 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 
@@ -54,11 +54,12 @@ The latest 20:
 
 70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 8 Dec 2023 | [Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2023-003598_EN.html) | E-9-2023-003598 | written question | free speech and civil liberties |
+| 21 Dec 2022 | [Protection for LGBTIQ+ people in the Kakuma refugee camp](https://www.europarl.europa.eu/doceo/document/E-9-2022-004124_EN.html) | E-9-2022-004124 | written question | sex-based rights |
 
 ## Notes
 

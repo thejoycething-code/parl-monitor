@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (2 July 2019 to 23 March 2021); S&
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-12-13; consistent (2 items). 2023-12-13 SPEECH (passage) Jurisdiction, applicable law, recognition of decisions and a: "Mr President, I would like to thank rapporteur Marques for her excellent work on such a very importa" [stance pass -1: Argues children's rights require recognising parenthood regardless of how the family was formed, including surrogacy.; automatic, not signed off]; 2023-01-17 SPEECH (passage) Human rights and democracy in the world and the European Uni: "Madam President, Commissioner, as shadow rapporteur, I would like to highlight here a few points clo" [stance pass -2: Calls abortion a fundamental right for inclusion in the EU Charter, citing deaths in Poland from limited access.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

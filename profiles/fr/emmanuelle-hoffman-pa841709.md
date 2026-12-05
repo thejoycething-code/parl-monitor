@@ -19,25 +19,25 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 23 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 23 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
 Recorded positions (96): “contre” 62, “pour” 26, “abstention” 8.
 By area (every vote): assisted dying: “contre” 58, “pour” 20, “abstention” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 81, against it 7.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 15, against us 35 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 15, against us 36 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 26 Jun 2025 | pour | EPR (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | EPR (at the vote) | [l'amendement n° 20 de Mme Balage El Mariky à l'article 1er B de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2743) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | EPR (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 32 of 70 sitting(s) (8 excused or with a reason given), 2024-10-23 to 2025-11-05.
-- **Commission des affaires étrangères**: attended 19 of 27 sitting(s), 2024-11-13 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 20 of 29 sitting(s), 2024-11-13 to 2026-12-02.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-02-13 to 2025-09-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s), 2025-03-12 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 11 sitting(s), 2025-10-07 to 2025-11-05.

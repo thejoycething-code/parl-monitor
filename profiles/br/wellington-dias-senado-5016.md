@@ -16,9 +16,7 @@ Party spells, as the source dates them: PT (31 January 2011 to now).
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; conflicting (1 item point the other way)).
-- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 

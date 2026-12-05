@@ -20,14 +20,14 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (553)
 
 Recorded positions (553): “favor” 269, “against” 262, “abstention” 22.
 By area (every vote): abortion: “favor” 91, “against” 56, “abstention” 6; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 35, “abstention” 2; sex-based rights: “favor” 53, “against” 13, “abstention” 4; parental rights and education: “favor” 44, “against” 6, “abstention” 3; free speech and civil liberties: “against” 200, “favor” 198, “abstention” 8; religious freedom: “against” 46, “favor” 35, “abstention” 4; prostitution and trafficking: “favor” 1; organ donation: “against” 10, “favor” 7, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 531 vote(s): with their party's majority 509, against it 22.
-With us or against us, on the 53 recorded vote(s) with a verdict: with us 6, against us 47 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 8, against us 49 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

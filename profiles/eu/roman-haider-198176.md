@@ -21,14 +21,14 @@ Party spells, as the source dates them: Freiheitliche Partei Österreichs (FPÖ)
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1135)
 
 Recorded positions (1135): “favor” 504, “against” 472, “abstention” 159.
 By area (every vote): abortion: “against” 133, “favor” 74, “abstention” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 46, “favor” 5, “abstention” 4; sex-based rights: “against” 78, “favor” 60, “abstention” 30; parental rights and education: “against” 60, “favor” 19, “abstention” 8; free speech and civil liberties: “favor” 379, “against” 357, “abstention” 116; religious freedom: “favor” 116, “against” 54, “abstention” 47; marriage and family: “favor” 7, “abstention” 5, “against” 3; surrogacy and embryology: “against” 2; prostitution and trafficking: “abstention” 1, “favor” 1; organ donation: “favor” 20, “abstention” 2, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 975 vote(s): with their party's majority 907, against it 68.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 86, against us 11 (84 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 111 recorded vote(s) with a verdict: with us 94, against us 17 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,16 @@ The latest 20:
 
 1115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Mar 2023 | [Commission proposal on surrogacy](https://www.europarl.europa.eu/doceo/document/E-9-2023-000726_EN.html) | E-9-2023-000726 | written question | marriage and family, surrogacy and embryology |
+| 30 Mar 2021 | [Possible funding of Islamist groups by the EU](https://www.europarl.europa.eu/doceo/document/E-9-2021-001741_EN.html) | E-9-2021-001741 | written question | free speech and civil liberties |
+
+## Committees and groups (6)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 12 December 2024); Budgets (BUDG) (Substitute, since 12 December 2024); Economic and Monetary Affairs (ECON) (Substitute, since 12 December 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Tax Matters (FISC) (Substitute, since 12 December 2024); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 16 September 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

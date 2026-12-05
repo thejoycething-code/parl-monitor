@@ -22,14 +22,14 @@ Party spells, as the source dates them: Partido Socialista (PS) (16 July 2024 to
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 3 of 3 earlier votes against; the column still follows the whole record; with us AGAINST their group on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2 of 86 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (847)
 
 Recorded positions (847): “favor” 413, “against” 400, “abstention” 34.
 By area (every vote): abortion: “favor” 118, “against” 37, “abstention” 8; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 80, “against” 50, “abstention” 3; parental rights and education: “favor” 75, “against” 8, “abstention” 1; free speech and civil liberties: “against” 343, “favor” 307, “abstention” 20; religious freedom: “against” 123, “favor” 64, “abstention” 7; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 1; organ donation: “against” 11, “favor” 7, “abstention” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 813 vote(s): with their party's majority 771, against it 42.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 20, against us 56 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 89 recorded vote(s) with a verdict: with us 26, against us 63 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

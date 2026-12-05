@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -33,7 +33,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (155): “pour” 99, “contre” 49, “abstention” 7.
 By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “pour” 71, “contre” 22, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 5, “contre” 3, “abstention” 1; religious freedom: “contre” 16, “pour” 6, “abstention” 1; surrogacy and embryology: “pour” 6, “contre” 4; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 147, against it 1.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 80, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 89 recorded vote(s) with a verdict: with us 81, against us 8 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 180 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 72 of 182 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 12 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-11-25.

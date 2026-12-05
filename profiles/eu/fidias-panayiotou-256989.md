@@ -21,14 +21,14 @@ Party spells, as the source dates them: Independent (16 July 2024 to 19 February
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (744)
 
 Recorded positions (744): “favor” 523, “against” 118, “abstention” 103.
 By area (every vote): abortion: “favor” 85, “abstention” 5, “against” 5; assisted dying: “abstention” 2, “against” 1; conversion practices: “favor” 52, “abstention” 2, “against” 1; sex-based rights: “favor” 120, “abstention” 17, “against” 11; parental rights and education: “favor” 71, “abstention” 6, “against” 2; free speech and civil liberties: “favor” 416, “against” 108, “abstention” 88; religious freedom: “favor” 79, “abstention” 28, “against” 23; marriage and family: “favor” 5; prostitution and trafficking: “favor” 1; organ donation: “favor” 23.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 627 vote(s): with their party's majority 474, against it 153.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 47, against us 23 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 624 vote(s): with their party's majority 473, against it 151.
+With us or against us, on the 82 recorded vote(s) with a verdict: with us 54, against us 28 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

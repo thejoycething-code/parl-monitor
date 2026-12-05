@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 24 March 2026, last 18 November 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 24 March 2026, last 2 December 2026).
 
 ## Votes on our ground (1)
 

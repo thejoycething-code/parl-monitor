@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 28 May 2024); ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 28 May 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (80)
 
 Recorded positions (80): “pour” 59, “contre” 20, “abstention” 1.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 4, “pour” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 32, “contre” 8, “abstention” 1; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 6, “contre” 4; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 72, against it 7.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 19, against us 12 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 22, against us 13 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 26 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Comité national de l'eau (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 
@@ -93,14 +93,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 124 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 126 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-12-03.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission des affaires économiques**: attended 16 of 28 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 7 sitting(s), 2025-06-18 to 2026-06-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 6 sitting(s), 2025-01-29 to 2026-02-04.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-02-12 to 2025-02-12.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2025-02-12 to 2026-12-02.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-07 to 2026-10-23.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-28 to 2026-10-28.

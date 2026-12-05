@@ -34,7 +34,7 @@ Every vote:
 |---|---|---|---|---|
 | 29 Jun 2021 | pour | NI (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | NI (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 29 Jun 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting No opposed final approval of the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 
 ## Notes
 

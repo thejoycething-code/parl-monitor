@@ -17,10 +17,11 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -31,14 +32,14 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 Recorded positions (289): “contre” 186, “pour” 102, “abstention” 1.
 By area (every vote): abortion: “pour” 10, “contre” 2; assisted dying: “contre” 120, “pour” 27; sex-based rights: “pour” 3, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 50, “contre” 27; marriage and family: “contre” 30, “pour” 4; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 286, against it 2.
-With us or against us, on the 154 recorded vote(s) with a verdict: with us 15, against us 139 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 155 recorded vote(s) with a verdict: with us 16, against us 139 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | pour | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: to adopt amendment 310 to the text “Projet de loi sur la justice criminelle et le respect des victimes” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Jul 2026 | pour | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: voting Yes meant adopting amendment 310 to article 3 of the criminal justice and victims' respect bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7818) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 2 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7817) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |

@@ -17,7 +17,8 @@ Group spells, as the source dates them: NI (22 July 2017 to 22 July 2017); LaREM
 ## 5CA placement
 
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -34,7 +35,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Jul 2020 | pour | LAREM (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2839) · their vote meant: to adopt article 4 of the text “l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 30 Jul 2020 | pour | LAREM (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2839) · their vote meant: a Yes voted to adopt article 4 of the bioethics bill into the text (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 29 Jul 2020 | pour | LAREM (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2830) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier du projet de loi relatif à la bioéthique (deuxième…”) on the text “l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 29 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 846 de M. Bazin et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (deuxième le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2829) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 29 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 493 de Mme Battistel et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (deuxiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2828) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

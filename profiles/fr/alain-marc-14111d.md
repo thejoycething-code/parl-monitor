@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 21 July 2026); UCI (first 13 October 2026, last 27 November 2026).
+- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 21 July 2026); UCI (first 13 October 2026, last 4 December 2026).
 
 ## Votes on our ground (73)
 

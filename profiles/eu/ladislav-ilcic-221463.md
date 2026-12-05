@@ -18,7 +18,7 @@ Group spells, as the source dates them: ECR (1 July 2021 to 15 July 2024).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-12-13; consistent (9 items). 2023-12-13 SPEECH (passage) Jurisdiction, applicable law, recognition of decisions and a: "Dear Mr Geuking, you said now that this report has nothing to do with surrogacy and nothing to do wi" [stance pass +1: Challenges the parenthood report's surrogacy and LGBT implications, questioning supporters' consistency; leans towards C; automatic, not signed off]; 2023-07-12 SPEECH (passage) India, the situation in Manipur: "The Honourable Chairman, although the dramatic violence in India in Manipur began due to land owners" [stance pass +2: Condemns religiously conditioned attacks on churches and proposes an envoy visit to defend religious freedom.; automatic, not signed off]; 2023-05-31 SPEECH (passage) Sexual harassment in the EU and MeToo evaluation (debate): "Dear Chairman, Honourable Ladies and Gentlemen, the root cause of this horrible violence against wom" [stance pass +2: Attacks gender ideology as threatening women's integrity, aligning with sex-based rights.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (88)
 

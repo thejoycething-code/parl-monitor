@@ -33,15 +33,15 @@ Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Eventuel (last recorded event: 2026-12-10). What's next: on the agenda of the Assemblée nationale on 2026-12-10. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Confirmé (last recorded event: 2026-12-10). What's next: on the agenda of the Assemblée nationale on 2026-12-10. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 5 with us, 8 against, 561 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique (RUANR5L17S2027IDC461758)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
-- Stage: Eventuel (2026-12-10)
+- Stage: Confirmé (2026-12-10)
 - Next date: 2026-12-10
-- 5CA summary: 5 with us, 8 against, 561 undecided or with no record (Assemblée nationale).
+- 5CA summary: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 568; allies (++): 2; firm opponents (--): 4, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 545; allies (++): 9; firm opponents (--): 20, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 568; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 5 with us, 8 against, 561 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-12-10: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique, stage 'Eventuel'.
+2026-12-10: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique, stage 'Confirmé'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -112,7 +112,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 568; al
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Eventuel).** The Assemblée nationale takes it up in 8 days.
+1. **Launch (Confirmé).** The Assemblée nationale takes it up in 8 days.
 2. **Mid-campaign.** 4 days left before the Assemblée nationale decides.
 3. **Final week.** One week before the Assemblée nationale decides.
 4. **Final 48 hours.** Two days before the vote.
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x2  + x3  0 x561  - x4  -- x4. Targets (Y): 568. The sheet is beside this file: fr-audition-du-ccne-sur-son-avis-prealable-a-une-fu-ruanr5l17s2027idc461758-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x9  + x54  0 x439  - x52  -- x20. Targets (Y): 545. The sheet is beside this file: fr-audition-du-ccne-sur-son-avis-prealable-a-une-fu-ruanr5l17s2027idc461758-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-02, latest 2026-11-24; delivery 2026-12-08. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `RUANR5L17S2027IDC461758`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction RUANR5L17S2027IDC461758 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: an surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 128 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 10 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: an surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 128 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 11 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

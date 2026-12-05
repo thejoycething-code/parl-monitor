@@ -17,22 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; consistent (2 items)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 19 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR (first 4 July 2017, last 23 February 2022); GDR-NUPES (first 19 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (213)
 
 Recorded positions (213): “pour” 117, “contre” 73, “abstention” 23.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 58, “contre” 37, “abstention” 12; sex-based rights: “pour” 11, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 8, “contre” 5, “abstention” 2; religious freedom: “pour” 26, “contre” 20, “abstention” 9; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “contre” 2, “pour” 2; organ donation: “contre” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 93, against it 11.
-With us or against us, on the 96 recorded vote(s) with a verdict: with us 72, against us 24 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 75, against us 24 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 51 of 275 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Commission des affaires économiques**: attended 51 of 280 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Délégation aux outre-mer**: attended 3 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 11 sitting(s), 2024-10-02 to 2026-07-08.

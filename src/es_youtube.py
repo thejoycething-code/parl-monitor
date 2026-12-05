@@ -603,16 +603,12 @@ def linked(text):
 
 
 def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720):
-    """[lo, hi] seconds of the video: its picture and sound renditions read from `lo`, both re-encoded."""
+    """[lo, hi] seconds of the video: its picture and sound renditions cut on their shared clock and
+    re-encoded (src/avsync.cut_renditions; seeking each rendition apart can put the sound off the picture)."""
+    from src import avsync
     urls = _run(["-g", "-f", "bv*[height<=%d][vcodec^=avc1]+ba[ext=m4a]/bv*[height<=%d]+ba/b" % (height, height),
                  "https://www.youtube.com/watch?v=%s" % video]).split()
-    cmd = [ffmpeg, "-y", "-loglevel", "error"]
-    for u in urls[:2]:
-        cmd += ["-ss", "%.2f" % max(0.0, lo), "-i", u]
-    cmd += ["-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "%d:a:0" % (1 if len(urls) > 1 else 0),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
-            "-movflags", "+faststart", out_path]
-    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+    avsync.cut_renditions(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
 
 
 def linked_quietly(text):

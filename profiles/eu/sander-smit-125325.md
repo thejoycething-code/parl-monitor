@@ -21,14 +21,14 @@ Party spells, as the source dates them: BoerBurgerBeweging (BBB) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 1, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (963)
 
 Recorded positions (963): “favor” 471, “against” 361, “abstention” 131.
 By area (every vote): abortion: “against” 90, “favor” 57, “abstention” 24; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “against” 42, “favor” 6, “abstention” 4; sex-based rights: “favor” 67, “against” 57, “abstention” 29; parental rights and education: “against” 53, “favor” 17, “abstention” 8; free speech and civil liberties: “favor” 387, “against” 276, “abstention” 115; religious freedom: “favor” 122, “against” 60, “abstention” 19; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1; organ donation: “against” 18, “favor” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 830 vote(s): with their party's majority 705, against it 125.
-With us or against us, on the 88 recorded vote(s) with a verdict: with us 76, against us 12 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 102 recorded vote(s) with a verdict: with us 83, against us 19 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Constitutional Affairs (AFCO) (Member, since 11 March 2026); Environment, Climate and Food Safety (ENVI) (Substitute, since 11 March 2026); Fisheries (PECH) (Substitute, since 11 March 2026).
+- **Committees:** Constitutional Affairs (AFCO) (Member, since 11 March 2026); Environment, Climate and Food Safety (ENVI) (Member, since 11 November 2026); Fisheries (PECH) (Substitute, since 11 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

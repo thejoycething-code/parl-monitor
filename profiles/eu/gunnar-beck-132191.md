@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 22 May 2024); NI (23 
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-18; thin (only 1 evidence item on record). 2023-10-18 SPEECH (passage) Fighting disinformation and dissemination of illegal content: "Mr President! Large online platforms and search engines such as Facebook, WhatsApp, Google, Apple or" [stance pass +2: Attacks DSA censorship of online opinion and COVID criticism, defending free expression against EU speech controls.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (83)
 

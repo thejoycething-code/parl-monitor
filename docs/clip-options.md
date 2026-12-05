@@ -461,3 +461,58 @@ mostly its English interpretation already. "Captions in French" (or subtitles in
 another language. Using the UN's English interpretation track for the captions instead of a translation is not
 built yet.
 
+
+## The speaker in the centre of every crop (5 December 2026)
+
+Chris: "We should always ensure the speaker is centre" (on the UK's Security Council clip, whose 4:5 crop sat
+on empty chairs with the speaker cut off at the left). Every cropped shape, in every source, now follows the
+speaker (src/speakercrop.py):
+
+- Before the render, the picture is sampled four times a second and Apple's Vision framework finds the faces
+  (tools/faces.swift, compiled once on the Mini; nothing downloaded). The clip is split into shots at its cuts;
+  in each shot the speaker is the face whose lips move most, weighed by how often it is seen and its size. Each
+  shot gets one crop centre, so the crop moves only at a cut and never jitters. When no face stands out, the
+  crop holds the faces it can, else the largest; a shot with no face keeps the last centre.
+- After the render, each cropped file is sampled once a second; if faces are seen but none sits within a fifth
+  of the width from the centre, that shape is cut again as the whole picture over a blurred copy of itself
+  (it still fills the frame and cuts no one off), and the log says so.
+- The live clip lane (every parliament, the EU, the UN), the evening reels (src/socialcut.py), the country
+  clips (src/country_clips.py) and the speech cuts (src/speechcut.py). A position an editor names in a
+  sequence ("left", "right", a pixel x) still stands; "centre" or nothing means the speaker.
+- Off the Mac, or if the face finder fails, the crop is the centre, as before.
+
+## UN speakers by name (5 December 2026)
+
+The chair names the country ("the representative of the United Kingdom"), so the plate said only that. The
+UN's own records aren't usable here: the verbatim record (S/PV) is on documents.un.org, whose robots.txt
+disallows /doc and /api (and it lags by days); press.un.org's meeting coverage answers with a JavaScript
+challenge, which we don't get round; UN Web TV's page lists no speakers. So the person comes from the
+country's own published statement: for the UK, GOV.UK's speech page ("UK statement at the UN Security
+Council"), matched on the meeting's day and topic, which gives the speaker and their post ("Dame Sarah
+MacIntosh, UK Permanent Representative to the UN"). The plate, the X text and the reply carry it. Other
+countries keep the country until their mission's statements are added (src/un_webtv.speaker_for).
+
+## Lip sync on the routes added since 3 December (5 December 2026)
+
+Chris: "Dame Sarah MacIntosh voice and mouth are also off." The 3 December fixes (frame-accurate starts, trim
+once, the concat filter) were in the Parliament TV and live-chunk paths; the routes added since fetch their own
+windows. Audit:
+
+- UN Web TV (Kaltura HLS): picture and sound are separate renditions on one clock, the picture starting
+  66.7 ms after the sound (start_time 0.1677 against 0.101). The fetcher seeked each to the same second on
+  its own clock. Measured on the MacIntosh stretch: the old cut had the sound 183 ms early against a cut
+  aligned on the shared timestamps. Now src/avsync.cut_renditions: -copyts, both streams trimmed at the same
+  instants on the source clock, the start on a picture frame, re-encoded.
+- YouTube (EP, Ontario, Alberta, Manitoba, Latin America, Spain's YouTube chambers): the same two-input
+  seek, but YouTube's renditions both start at 0; measured on the McAllister stretch, 0 ms. Moved to
+  cut_renditions all the same.
+- US House (HouseLive fMP4): picture and sound fragments were muxed without -copyts, so each part's start was
+  zeroed apart; now muxed on their own timestamps, as src/hlsfetch.py does.
+- Holyrood, Mexico (one muxed stream, window copied from a seek), the Mediateca and Cantabria (one input,
+  re-encoded), the Sejm and the Eerste Kamer (whole files copied): one clock for both streams, in sync; the
+  copied-window route has a flash-and-beep test now.
+- After every render the lane checks each file's sound and picture start together (over 40 ms apart, the
+  file is evened with their relation kept, src/avsync.even_starts) and logs it.
+- Measuring sync on the speaker's lips was tried (inner-lip opening against loudness): the correlation on
+  real clips was too weak (0.05 to 0.35) to judge or re-cut on, so the checks rest on the timestamps and the
+  flash-and-beep tests (tests/test_av_sync.py: split renditions, copied windows, the start check).

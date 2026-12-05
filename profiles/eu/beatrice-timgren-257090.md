@@ -21,14 +21,14 @@ Party spells, as the source dates them: Sverigedemokraterna (SD) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group); against us, defying their group, on Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1043)
 
 Recorded positions (1043): “favor” 497, “against” 435, “abstention” 111.
 By area (every vote): abortion: “against” 100, “favor” 67, “abstention” 39; assisted dying: “favor” 2, “against” 1; conversion practices: “against” 35, “abstention” 12, “favor” 8; sex-based rights: “against” 67, “favor” 65, “abstention” 26; parental rights and education: “against” 47, “favor” 23, “abstention” 15; free speech and civil liberties: “favor” 392, “against” 333, “abstention” 81; religious freedom: “favor” 127, “against” 77, “abstention” 13; marriage and family: “favor” 9, “against” 5, “abstention” 1; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 14, “favor” 6, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 930 vote(s): with their party's majority 805, against it 125.
-With us or against us, on the 91 recorded vote(s) with a verdict: with us 79, against us 12 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 931 vote(s): with their party's majority 806, against it 125.
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 89, against us 17 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1023 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Apr 2026 | [Security and anonymity in the EU age verification app](https://www.europarl.europa.eu/doceo/document/E-10-2026-001716_EN.html) | E-10-2026-001716 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

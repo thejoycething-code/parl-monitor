@@ -20,14 +20,14 @@ Party spells, as the source dates them: GroenLinks (16 July 2024 to 12 February 
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (820)
 
 Recorded positions (820): “favor” 463, “against” 340, “abstention” 17.
 By area (every vote): abortion: “favor” 128, “against” 56, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 85, “against” 46, “abstention” 5; parental rights and education: “favor” 76, “against” 10; free speech and civil liberties: “favor” 354, “against” 278, “abstention” 15; religious freedom: “against” 92, “favor” 70, “abstention” 8; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 803 vote(s): with their party's majority 800, against it 3.
-With us or against us, on the 84 recorded vote(s) with a verdict: with us 18, against us 66 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 26, against us 73 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,11 +56,15 @@ The latest 20:
 
 800 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 May 2023 | [Twitter requiring paid subscription for encryption and security of personal messages](https://www.europarl.europa.eu/doceo/document/E-9-2023-001570_EN.html) | E-9-2023-001570 | written question | free speech and civil liberties |
+| 3 Oct 2022 | [Apple AirTags and other location tracking devices being used for stalking women and gender-based violence](https://www.europarl.europa.eu/doceo/document/E-9-2022-003258_EN.html) | E-9-2022-003258 | written question | sex-based rights |
+| 21 Sep 2022 | [Twitter: fake accounts and bot networks facilitating manipulation and the spread of disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2022-003143_EN.html) | E-9-2022-003143 | written question | free speech and civil liberties |
+| 7 Apr 2022 | [Access to safe abortion for women fleeing the war in Ukraine](https://www.europarl.europa.eu/doceo/document/E-9-2022-001401_EN.html) | E-9-2022-001401 | written question | abortion |
+| 10 May 2021 | [Digital Services Act: liability for own‑initiative investigations](https://www.europarl.europa.eu/doceo/document/E-9-2021-002477_EN.html) | E-9-2021-002477 | written question | free speech and civil liberties |
 
 ## Committees and groups (8)
 

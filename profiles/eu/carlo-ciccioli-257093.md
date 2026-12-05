@@ -21,14 +21,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (764)
 
 Recorded positions (764): “favor” 372, “against” 281, “abstention” 111.
 By area (every vote): abortion: “against” 99, “favor” 51, “abstention” 19; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “favor” 5, “abstention” 4; sex-based rights: “against” 68, “favor” 60, “abstention” 26; parental rights and education: “against” 56, “favor” 10, “abstention” 7; free speech and civil liberties: “favor” 292, “against” 205, “abstention” 89; religious freedom: “favor” 108, “against” 62, “abstention” 21; marriage and family: “against” 4, “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 16, “abstention” 5, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 652 vote(s): with their party's majority 640, against it 12.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 59, against us 11 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 82 recorded vote(s) with a verdict: with us 64, against us 18 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

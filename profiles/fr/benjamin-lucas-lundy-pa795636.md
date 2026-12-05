@@ -17,23 +17,25 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (2 items)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 26 November 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 3 December 2026).
 
 ## Votes on our ground (121)
 
 Recorded positions (121): “contre” 86, “pour” 34, “abstention” 1.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 83, “pour” 23; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 4; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 117, against it 0.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 5, against us 98 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 104 recorded vote(s) with a verdict: with us 5, against us 99 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (28)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 19 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre suppléant, since 19 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 4 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre suppléant, since 19 November 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 29 December 2024)** (on our ground: the study group on independent schools); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 29 December 2024)** (on our ground: the study group on racial and religious discrimination); Aéronautique et espace (Membre, since 29 December 2024); Aéronautique et espace (Secrétaire, since 11 February 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 29 December 2024); Cinéma et production audiovisuelle (Membre, since 29 December 2024); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 29 December 2024); Déserts médicaux et accès aux soins (Membre, since 29 December 2024); Eau et biodiversité (Membre, since 29 December 2024); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 29 December 2024); Francophonie (Membre, since 29 December 2024); Groupe d’études à vocation internationale Corée du Nord (Membre, since 5 February 2025); Groupe d’études à vocation internationale Corée du Nord (Vice-Président, since 5 February 2025); Groupe d'études à vocation internationale sur la Libye (Membre, since 3 March 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 3 March 2025); Illettrisme et illectronisme (Membre, since 29 December 2024); Impact des changements climatiques (Membre, since 29 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 29 December 2024); Tourisme et patrimoine (Membre, since 29 December 2024); Vie associative, éducation populaire et bénévolat (Membre, since 29 December 2024); Villes et banlieues (Membre, since 29 December 2024).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -93,10 +95,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 29 sitting(s), 2026-04-15 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 31 sitting(s), 2026-04-15 to 2026-12-02.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
+- **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-02-04 to 2026-12-01.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-11-18.
-- **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-04 to 2026-11-03.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 2 sitting(s), 2025-05-06 to 2025-05-14.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026**: attended 0 of 1 sitting(s), 2026-11-20 to 2026-11-20.

@@ -21,14 +21,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (975)
 
 Recorded positions (975): “favor” 457, “against” 384, “abstention” 134.
 By area (every vote): abortion: “against” 110, “favor” 61, “abstention” 28; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “abstention” 5, “favor” 5; sex-based rights: “against” 70, “favor” 60, “abstention” 25; parental rights and education: “against” 49, “favor” 13, “abstention” 9; free speech and civil liberties: “favor” 362, “against” 307, “abstention” 103; religious freedom: “favor” 112, “against” 62, “abstention” 23; marriage and family: “favor” 6, “abstention” 2, “against” 2; prostitution and trafficking: “favor” 1; organ donation: “favor” 15, “abstention” 5, “against” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 840 vote(s): with their party's majority 830, against it 10.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 65, against us 10 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 71, against us 15 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

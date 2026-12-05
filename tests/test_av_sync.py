@@ -207,3 +207,109 @@ class LiveChunks(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def hls(src, folder, name, stream, ts_offset, vf=None):
+    """One rendition of `src` as HLS in 2 s segments, its clock starting at `ts_offset`."""
+    codec = ["-vf", vf, "-c:v", "libx264", "-g", "50", "-preset", "ultrafast"] if vf else ["-c", "copy"]
+    run([FF, "-y", "-v", "error", "-copyts", "-i", src, "-map", "0:%s" % stream] + codec
+        + ["-output_ts_offset", str(ts_offset), "-f", "hls", "-hls_time", "2", "-hls_playlist_type", "vod",
+           "-hls_segment_filename", os.path.join(folder, name + "%d.ts"), os.path.join(folder, name + ".m3u8")])
+    return os.path.join(folder, name + ".m3u8")
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class SplitRenditions(unittest.TestCase):
+    """UN Web TV's Kaltura HLS and YouTube's DASH formats: the picture and the sound are separate
+    renditions on one clock. UN Web TV's picture starts 66.7 ms after its sound (start_time 0.1677
+    against 0.101; Dame Sarah MacIntosh, 5 December 2026). Here the picture starts 80 ms (two frames)
+    after the sound, the pulses on the same instants of the shared clock."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        src = os.path.join(self.tmp, "src.mp4")
+        source(src, 14)
+        self.v = hls(src, self.tmp, "v", "v", 0.101, vf="trim=start_frame=2")
+        self.a = hls(src, self.tmp, "a", "a", 0.101)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_seeking_each_rendition_apart_puts_the_sound_off(self):
+        out = os.path.join(self.tmp, "old.mp4")
+        cmd = [FF, "-y", "-v", "error"]
+        for u in (self.v, self.a):                       # the UN and YouTube fetchers before 5 December
+            cmd += ["-ss", "4.30", "-i", u]
+        run(cmd + ["-t", "6", "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "ultrafast",
+                   "-c:a", "aac", out])
+        got = skews(out)
+        self.assertGreaterEqual(len(got), 2)
+        self.assertTrue(all(abs(s) > FRAME for s in got), got)          # off by more than a frame
+
+    def test_cut_on_one_clock_keeps_sound_on_picture(self):
+        out = os.path.join(self.tmp, "new.mp4")
+        avsync.cut_renditions(FF, self.v, self.a, 4.3, 10.3, out,
+                              video_args=["-c:v", "libx264", "-preset", "ultrafast"])
+        got = skews(out)
+        self.assertGreaterEqual(len(got), 2)
+        self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+        self.assertLess(abs(avsync.stream_offset(FF, out)), 2 * FRAME)   # the AAC encoder's priming aside
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class MuxedStreamCopy(unittest.TestCase):
+    """Holyrood (sp_tv) and Mexico's Canal del Congreso (mx_canal): one muxed HLS stream, its window
+    copied from a seek (the picture from the keyframe before), then cut and re-encoded for the clip."""
+
+    def test_a_copied_window_then_a_cut_stays_in_sync(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 20)
+            run([FF, "-y", "-v", "error", "-i", src, "-c", "copy", "-f", "hls", "-hls_time", "2",
+                 "-hls_playlist_type", "vod", "-hls_segment_filename", os.path.join(tmp, "m%d.ts"),
+                 os.path.join(tmp, "m.m3u8")])
+            window, out = os.path.join(tmp, "w.mp4"), os.path.join(tmp, "out.mp4")
+            run([FF, "-y", "-v", "error", "-ss", "5.30", "-i", os.path.join(tmp, "m.m3u8"), "-t", "10",
+                 "-map", "0:v:0", "-map", "0:a:0", "-c", "copy", "-bsf:a", "aac_adtstoasc", window])
+            start = avsync.on_frame(FF, window, 1.0)
+            run([FF, "-y", "-v", "error", "-ss", "%.3f" % start, "-i", window, "-t", "6",
+                 "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", out])
+            got = skews(out)
+            self.assertGreaterEqual(len(got), 2)
+            self.assertTrue(all(abs(s) <= FRAME for s in got), got)
+
+
+@unittest.skipUnless(HAVE_FF, "needs ffmpeg")
+class TheStartCheck(unittest.TestCase):
+    """After every render: sound and picture starting apart are evened, their relation kept."""
+
+    def test_a_late_sound_start_is_evened_and_stays_on_picture(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 6)
+            # the sound from 0.2 s of the source, stamped from 0.2 s: in sync, but starting 200 ms late
+            fixed = os.path.join(tmp, "fixed.mp4")
+            run([FF, "-y", "-v", "error", "-i", src, "-filter_complex",
+                 "[0:a]atrim=start=0.2[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", fixed])
+            self.assertGreater(avsync.stream_offset(FF, fixed), 0.15)
+            before = skews(fixed)
+            off = avsync.even_starts(FF, fixed)
+            self.assertGreater(off, 0.15)
+            self.assertLess(abs(avsync.stream_offset(FF, fixed)), FRAME)
+            after = skews(fixed)
+            self.assertTrue(all(abs(s) <= FRAME for s in after), (before, after))
+
+    def test_a_sound_that_starts_first_is_left_as_the_source_has_it(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, "src.mp4")
+            source(src, 8)
+            v = hls(src, tmp, "v", "v", 0.101, vf="trim=start_frame=3")
+            a = hls(src, tmp, "a", "a", 0.101)
+            f = os.path.join(tmp, "first.mp4")
+            run([FF, "-y", "-v", "error", "-copyts", "-i", v, "-copyts", "-i", a, "-map", "0:v:0", "-map", "1:a:0",
+                 "-c", "copy", "-muxpreload", "0", "-muxdelay", "0", f])
+            before, logs = open(f, "rb").read(), []
+            off = avsync.even_starts(FF, f, log=logs.append)
+            self.assertLess(off, -0.04)
+            self.assertEqual(open(f, "rb").read(), before)
+            self.assertIn("kept", logs[0])

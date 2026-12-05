@@ -17,8 +17,8 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 ## 5CA placement
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, we are not insensitive to the legitimate desire to be a mother, but there are conce" [stance pass +2: Condemns surrogacy as exploitation of women's bodies and commercial trade; aligns with opposing commercial surrogacy.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, we are not insensitive to the legitimate desire to be a mother, but there are conce" [stance pass +2: Condemns surrogacy as exploitation of women's bodies and commercial trade; aligns with opposing commercial surrogacy.; automatic, not signed off]; 2022-12-05 QUESTION Trafficking in human beings: "Trafficking in human beings" [stance pass +0: Neutral title on trafficking in human beings; no direction on CitizenGO's listed positions.; automatic, not signed off]; 2022-07-08 QUESTION Trilogue negotiations on the Digital Services Act: "Trilogue negotiations on the Digital Services Act" [stance pass +0: Title only: procedural question on Digital Services Act trilogue negotiations; no clear direction.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (75)
 
@@ -53,6 +53,15 @@ The latest 20:
 | 11 Apr 2024 | favor | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Dec 2022 | [Trafficking in human beings](https://www.europarl.europa.eu/doceo/document/E-9-2022-003922_EN.html) | E-9-2022-003922 | written question | prostitution and trafficking |
+| 8 Jul 2022 | [Trilogue negotiations on the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2022-002500_EN.html) | E-9-2022-002500 | written question | free speech and civil liberties |
+| 20 Mar 2022 | [Media censorship imposed on Member States by EU regulation](https://www.europarl.europa.eu/doceo/document/E-9-2022-001139_EN.html) | E-9-2022-001139 | written question | free speech and civil liberties |
+| 20 Mar 2022 | [Media censorship imposed on Member States by EU regulation](https://www.europarl.europa.eu/doceo/document/E-9-2022-001138_EN.html) | E-9-2022-001138 | written question | free speech and civil liberties |
 
 ## Notes
 

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor. Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1094)
 
 Recorded positions (1094): “favor” 609, “against” 361, “abstention” 124.
 By area (every vote): abortion: “favor” 129, “against” 67, “abstention” 37; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “against” 16, “abstention” 13; sex-based rights: “favor” 96, “against” 46, “abstention” 22; parental rights and education: “favor” 40, “abstention” 22, “against” 22; free speech and civil liberties: “favor” 441, “against” 287, “abstention” 87; religious freedom: “favor” 147, “against” 48, “abstention” 20; marriage and family: “favor” 5; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 968 vote(s): with their party's majority 916, against it 52.
-With us or against us, on the 90 recorded vote(s) with a verdict: with us 69, against us 21 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 79, against us 27 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 
 1074 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (5)
+## Questions on our ground (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -66,6 +66,11 @@ The latest 20:
 | 13 May 2026 | [The Commission and its secret group to censor the internet (Digital Services Act)](https://www.europarl.europa.eu/doceo/document/E-10-2026-002016_EN.html) | E-10-2026-002016 | written question | free speech and civil liberties |
 | 25 Oct 2023 | [Is NewsGuard, the self-proclaimed disinformation tracker, a transparent lobbyist in Brussels?](https://www.europarl.europa.eu/doceo/document/E-9-2023-003157_EN.html) | E-9-2023-003157 | written question | free speech and civil liberties |
 | 12 Oct 2023 | [Brussels awards contract to agency involved in electoral disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2023-003032_EN.html) | E-9-2023-003032 | written question | free speech and civil liberties |
+| 27 Feb 2023 | [EUR 4 million for EDMO, Brussels’ ‘anti-disinformation’ consortium headed by a former social democratic minister from Portugal](https://www.europarl.europa.eu/doceo/document/E-9-2023-000625_EN.html) | E-9-2023-000625 | written question | free speech and civil liberties |
+| 15 Feb 2023 | [COVID-19: revelations by Dr Jordon Walker and Project Veritas about Pfizer, genome editing and toxic effects of the ‘vaccine’ on women<sup>…](https://www.europarl.europa.eu/doceo/document/E-9-2023-000480_EN.html) | E-9-2023-000480 | written question | surrogacy and embryology |
+| 11 Jan 2023 | [Disinformation on Twitter revealed by Elon Musk: has the Commission established a ministry of truth?](https://www.europarl.europa.eu/doceo/document/E-9-2023-000082_EN.html) | E-9-2023-000082 | written question | free speech and civil liberties |
+| 11 May 2021 | [European report on Islamophobia drafted by a Turkish research centre closely linked to the Muslim Brotherhood](https://www.europarl.europa.eu/doceo/document/E-9-2021-002519_EN.html) | E-9-2021-002519 | written question | free speech and civil liberties |
+| 22 Apr 2021 | [European report on Islamophobia written by Turkish lobby](https://www.europarl.europa.eu/doceo/document/E-9-2021-002177_EN.html) | E-9-2021-002177 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

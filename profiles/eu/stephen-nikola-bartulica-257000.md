@@ -21,14 +21,14 @@ Party spells, as the source dates them: Domovinski pokret (DP) (16 July 2024 to 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (938)
 
 Recorded positions (938): “favor” 472, “against” 396, “abstention” 70.
 By area (every vote): abortion: “against” 123, “favor” 64, “abstention” 17; assisted dying: “against” 1, “favor” 1; conversion practices: “against” 50, “favor” 5; sex-based rights: “against” 79, “favor” 66, “abstention” 12; parental rights and education: “against” 63, “favor” 8, “abstention” 4; free speech and civil liberties: “favor” 373, “against” 291, “abstention” 46; religious freedom: “favor” 126, “against” 74, “abstention” 17; marriage and family: “against” 8, “favor” 7; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 12, “abstention” 6, “against” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 866 vote(s): with their party's majority 845, against it 21.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 76, against us 17 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 867 vote(s): with their party's majority 846, against it 21.
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 84, against us 23 (96 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 918 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (7)
 
 - **Committees:** Culture and Education (CULT) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Fisheries (PECH) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 21 May 2026).
+- **Cross-party groups:** **Intergroup on Demography (Member, since 17 February 2026)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-01-19; thin (only 1 evidence item on record). 2022-01-19 SPEECH (passage) Digital Services Act (continuation of debate): "Mr President. Today I learned from President Macron that if I want to be a good European, I have to " [stance pass -1: Endorses the Digital Services Act as absolutely necessary, favouring stronger online platform rules and state oversight.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (57)
 

@@ -20,14 +20,14 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (717)
 
 Recorded positions (717): “favor” 390, “against” 314, “abstention” 13.
 By area (every vote): abortion: “favor” 120, “against” 54, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 4; sex-based rights: “favor” 86, “against” 55, “abstention” 2; parental rights and education: “favor” 76, “against” 9, “abstention” 1; free speech and civil liberties: “favor” 265, “against” 255, “abstention” 7; religious freedom: “against” 101, “favor” 62, “abstention” 3; prostitution and trafficking: “favor” 2; organ donation: “favor” 18, “abstention” 4, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 704 vote(s): with their party's majority 684, against it 20.
-With us or against us, on the 71 recorded vote(s) with a verdict: with us 17, against us 54 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 83 recorded vote(s) with a verdict: with us 24, against us 59 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

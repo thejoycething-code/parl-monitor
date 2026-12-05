@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (780)
 
 Recorded positions (780): “favor” 357, “against” 314, “abstention” 109.
 By area (every vote): abortion: “against” 73, “favor” 52, “abstention” 14; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 37, “favor” 10, “abstention” 4; sex-based rights: “against” 46, “favor” 23, “abstention” 11; parental rights and education: “against” 39, “favor” 18, “abstention” 5; free speech and civil liberties: “favor” 289, “against” 277, “abstention” 100; religious freedom: “favor” 58, “against” 40, “abstention” 29; surrogacy and embryology: “abstention” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 18, “abstention” 2, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 670 vote(s): with their party's majority 615, against it 55.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 48, against us 11 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 50, against us 11 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

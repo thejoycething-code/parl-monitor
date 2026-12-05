@@ -19,7 +19,6 @@ import html
 import json
 import os
 import re
-import subprocess
 
 from src import es_youtube as yt
 
@@ -125,16 +124,13 @@ def kaltura(entry):
 
 
 def fetch_stretch(entry, lo, hi, out_path, ffmpeg, height=720):
-    """[lo, hi] seconds of the meeting: the picture and the floor sound ("Original"), re-encoded."""
+    """[lo, hi] seconds of the meeting: the picture and the floor sound ("Original"), re-encoded, the two
+    renditions cut on their shared clock (src/avsync.cut_renditions: the picture starts 67 ms after the
+    sound, and seeking each apart put the sound early; Chris, 5 December 2026)."""
+    from src import avsync
     urls = yt._run(["-g", "-f", "bv*[height<=%d]+ba[language=ia]/bv*[height<=%d]+ba/b" % (height, height),
                     kaltura(entry)]).split()
-    cmd = [ffmpeg, "-y", "-loglevel", "error"]
-    for u in urls[:2]:
-        cmd += ["-ss", "%.2f" % max(0.0, lo), "-i", u]
-    cmd += ["-t", "%.2f" % (hi - max(0.0, lo)), "-map", "0:v:0", "-map", "%d:a:0" % (1 if len(urls) > 1 else 0),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "160k",
-            "-movflags", "+faststart", out_path]
-    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL, timeout=1800)
+    avsync.cut_renditions(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
 
 
 def english_words(entry, folder, ffmpeg, log=print):
@@ -151,6 +147,72 @@ def english_words(entry, folder, ffmpeg, log=print):
     json.dump(words, open(cache, "w"))
     os.remove(wav)
     return words
+
+
+# ---------------------------------------------------------------- who spoke for a country
+
+# The chair gives the floor to "the representative of the United Kingdom"; the plate wants the person
+# (Chris, 5 December 2026: "the caption just says the United Kingdom and doesn't have her speaker name").
+# The UN's own records don't serve us: the verbatim record (S/PV) sits on documents.un.org, whose
+# robots.txt disallows /doc and /api, and lags by days; press.un.org's meeting coverage answers with a
+# JavaScript challenge, which we don't defeat; UN Web TV's page lists no speakers. So the name comes from
+# the country's own published statement, where a country publishes one: for the UK, GOV.UK's speech page
+# ("UK statement at the UN Security Council"), whose speaker, role and delivery date are in its content API.
+GOVUK = "https://www.gov.uk"
+UK = r"^(the\s+)?(united\s+kingdom|uk|u\.k\.|great\s+britain|britain)$"
+POST_NOMINALS = r"(\s+(?:[A-Z]{2,6}|MP|QC|KC))+$"
+BODY_PHRASES = {"sc": "UN Security Council", "ga": "UN General Assembly", "hrc": "Human Rights Council"}
+
+
+def _words(text):
+    return {w for w in re.findall(r"[a-z]{4,}", (text or "").lower())} - {
+        "statement", "security", "council", "meeting", "united", "nations", "general", "assembly", "kingdom"}
+
+
+def uk_speaker(body, day, meeting_title="", get=None):
+    """The UK's speaker at the body's meeting on `day`, from GOV.UK -> {"name", "title", "link"} or None."""
+    import datetime as _dt
+    import json as _json
+    import urllib.parse
+    get = get or _get
+    q = {"q": BODY_PHRASES.get(body, "United Nations"), "filter_content_store_document_type": "speech",
+         "filter_public_timestamp": "from:%s,to:%s" % (day.isoformat(), (day + _dt.timedelta(days=3)).isoformat()),
+         "count": "20", "fields[]": ["title", "link", "description"]}
+    found = _json.loads(get(GOVUK + "/api/search.json?" + urllib.parse.urlencode(q, doseq=True)))
+    phrase = BODY_PHRASES.get(body, "")
+    want = _words(meeting_title)
+    best = None
+    for r in found.get("results") or []:
+        said = "%s %s" % (r.get("title") or "", r.get("description") or "")
+        if phrase and phrase.lower() not in said.lower():
+            continue
+        page = _json.loads(get(GOVUK + "/api/content" + r["link"]))
+        details, links = page.get("details") or {}, page.get("links") or {}
+        if (details.get("delivered_on") or "")[:10] != day.isoformat() or not links.get("speaker"):
+            continue
+        overlap = len(want & _words(said + " " + (page.get("description") or "")))
+        if best is None or overlap > best[0]:
+            best = (overlap, page, r["link"])
+    if not best:
+        return None
+    _o, page, link = best
+    name = re.sub(POST_NOMINALS, "", page["links"]["speaker"][0]["title"].strip())
+    # "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security ..."
+    m = re.search(r"\bby\s+[^,]+,\s+(.+?),\s+(?:at|to|in)\s+the\b", page.get("description") or "")
+    title = m.group(1) if m else " ".join(((page["links"].get("roles") or [{}])[0].get("title") or "").split())
+    return {"name": name, "title": title, "link": GOVUK + link}
+
+
+def speaker_for(country, body, day, meeting_title="", get=None, log=print):
+    """The person who spoke for `country` (as the request names it), where the country publishes its
+    statements; None otherwise, and the plate keeps the country."""
+    if not re.match(UK, (country or "").strip(), re.I):
+        return None
+    try:
+        return uk_speaker(body, day, meeting_title, get=get)
+    except Exception as e:                                      # noqa: BLE001 - the country, not no clip
+        log("  UN speaker: GOV.UK didn't answer (%s); the plate keeps the country" % e)
+        return None
 
 
 def turns(words, name):

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (1 July 2014 to 14 June 2015); ENF (1
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-12-13; thin (only 1 evidence item on record). 2023-12-13 SPEECH (passage) Jurisdiction, applicable law, recognition of decisions and a: "Mr President, ladies and gentlemen, the family is one of the foundations of Western civilisation. It" [stance pass +2: Opposes the EU parenthood certificate as interference, defending the family and national competence on family policy.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (65)
 

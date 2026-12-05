@@ -19,8 +19,9 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 
 ## 5CA placement
 
-- Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2026-11-24; thin (only 1 evidence item on record). 2026-11-24 SPEECH (passage) Restoration of the rule of law and fundamental values of the: "Mr President, dear colleagues, dear Commissioner, rule of law originally is a noble idea, but you tu" [stance pass +1: Says Hungary is governed from Brussels and demands closing the Article 7 procedure; sovereignty-focused, leaning Citizen; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (158)
 

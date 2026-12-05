@@ -18,13 +18,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 16 January 2022); LR (first 11 July 2022, last 5 June 2024); LIOT (first 22 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 16 January 2022); LR (first 11 July 2022, last 5 June 2024); LIOT (first 22 October 2024, last 1 December 2026).
 
 ## Votes on our ground (88)
 
@@ -68,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 25 November 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 2 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Chasse et pêche (Membre, since 22 January 2025); Cinéma et production audiovisuelle (Membre, since 22 January 2025); Commerce, artisanat et métiers d'art (Membre, since 4 February 2025); Forêt et filière bois (Membre, since 22 January 2025); Polices municipales (Membre, since 22 January 2025); Prisons et conditions carcérales (Membre, since 22 January 2025); Ruralité (Membre, since 22 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 22 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 22 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission des comptes de la sécurité sociale (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d’information sur l’impact de l’intelligence artificielle sur le modèle social français (Membre, since 27 May 2026); Mission d’information sur l’impact de l’intelligence artificielle sur le modèle social français (Rapporteur, since 27 May 2026).
 
@@ -98,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 92 of 222 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Commission des affaires sociales**: attended 93 of 224 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 33 sitting(s) (4 excused or with a reason given), 2026-01-06 to 2026-06-02.
@@ -106,8 +107,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2025-03-26.
 - **Commission des affaires économiques**: attended 0 of 4 sitting(s), 2025-02-12 to 2025-02-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 4 sitting(s), 2025-04-09 to 2026-10-07.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-11-25 to 2026-12-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi sur la profession d'infirmier**: attended 1 of 1 sitting(s), 2025-06-03 to 2025-06-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 

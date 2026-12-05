@@ -34,7 +34,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 32 sitting(s), 2026-06-17 to 2026-11-26.
+- **Plenary**: present at 0 of 35 sitting(s), 2026-06-17 to 2026-12-04.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

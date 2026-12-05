@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 6 of 9 earlier votes against; the column still follows the whole record; with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1059)
 
 Recorded positions (1059): “against” 581, “favor” 441, “abstention” 37.
 By area (every vote): abortion: “against” 87, “favor” 64, “abstention” 24; assisted dying: “favor” 2, “against” 1; conversion practices: “against” 3, “favor” 2; sex-based rights: “against” 71, “favor” 39, “abstention” 1; parental rights and education: “favor” 29, “against” 8; free speech and civil liberties: “against” 460, “favor” 319, “abstention” 8; religious freedom: “against” 129, “favor” 74, “abstention” 5; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1022 vote(s): with their party's majority 951, against it 71.
-With us or against us, on the 91 recorded vote(s) with a verdict: with us 43, against us 48 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 51, against us 54 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,13 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1039 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Jul 2022 | [Criticism of the 2022 Code of Practice on Disinformation: lack of KPIs, enforcement mechanism and involvement of European Parliament](https://www.europarl.europa.eu/doceo/document/P-9-2022-002644_EN.html) | P-9-2022-002644 | priority question | free speech and civil liberties |
+| 9 Dec 2021 | [Mutual recognition of parenthood](https://www.europarl.europa.eu/doceo/document/E-9-2021-005517_EN.html) | E-9-2021-005517 | written question | marriage and family |
 
 ## Committees and groups (3)
 

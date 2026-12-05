@@ -21,14 +21,14 @@ Party spells, as the source dates them: S.O.S. România (SOS RO) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (635)
 
 Recorded positions (635): “against” 252, “abstention” 199, “favor” 184.
 By area (every vote): abortion: “against” 41, “abstention” 9, “favor” 3; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 41, “abstention” 10, “favor” 3; sex-based rights: “against” 56, “abstention” 54, “favor” 15; parental rights and education: “against” 52, “abstention” 17, “favor” 5; free speech and civil liberties: “against” 227, “abstention” 186, “favor” 147; religious freedom: “abstention” 58, “favor” 35, “against” 23; marriage and family: “abstention” 5, “favor” 5; prostitution and trafficking: “favor” 1; organ donation: “favor” 16, “abstention” 3, “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 421 vote(s): with their party's majority 320, against it 101.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 44, against us 5 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 418 vote(s): with their party's majority 316, against it 102.
+With us or against us, on the 55 recorded vote(s) with a verdict: with us 48, against us 7 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

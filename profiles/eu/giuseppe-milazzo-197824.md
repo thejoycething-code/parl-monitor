@@ -21,14 +21,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (332)
 
 Recorded positions (332): “favor” 159, “against” 117, “abstention” 56.
 By area (every vote): abortion: “against” 20, “favor” 17, “abstention” 5; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 2; sex-based rights: “favor” 62, “against” 26, “abstention” 16; parental rights and education: “against” 9, “favor” 4, “abstention” 3; free speech and civil liberties: “favor” 123, “against” 82, “abstention” 43; religious freedom: “favor” 62, “against” 22, “abstention” 9; prostitution and trafficking: “favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 268, against it 7.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 15, against us 7 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Fisheries (PECH) (Vice-Chair, since 23 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024).
+- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

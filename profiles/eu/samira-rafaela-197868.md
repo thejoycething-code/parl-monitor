@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (2 July 2019 to 15 July 2024).
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-06-08; thin (only 1 evidence item on record). 2022-06-08 SPEECH (passage) Global threats to abortion rights: the possible overturn of : "Mr President, in the US, extremists have been campaigning for years to take away the right to aborti" [stance pass -2: Campaigns to expand abortion access and criticises doctors who refuse abortions on conscience grounds.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (51)
 
@@ -53,6 +53,13 @@ The latest 20:
 | 28 Feb 2024 | favor | Renew (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 67/3: ‘believes that the right to safe and legal…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Nov 2021 | [Funding Polish civil society organisations that protect sexual and reproductive health and rights](https://www.europarl.europa.eu/doceo/document/E-9-2021-005206_EN.html) | E-9-2021-005206 | written question | abortion |
+| 11 Jun 2021 | [The outcome of the ECA Special Report on gender mainstreaming in the EU budget](https://www.europarl.europa.eu/doceo/document/E-9-2021-003095_EN.html) | E-9-2021-003095 | written question | sex-based rights |
 
 ## Notes
 

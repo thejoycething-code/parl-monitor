@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (3 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (70)
 
@@ -54,12 +54,15 @@ The latest 20:
 
 50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 14 Jun 2023 | [European Council’s views on proposals to ban encryption](https://www.europarl.europa.eu/doceo/document/E-9-2023-001929_EN.html) | E-9-2023-001929 | written question | free speech and civil liberties |
 | 24 May 2023 | [Commission view on proposals to ban encryption](https://www.europarl.europa.eu/doceo/document/E-9-2023-001661_EN.html) | E-9-2023-001661 | written question | free speech and civil liberties |
+| 9 Mar 2023 | [Addressing the serious irregular activities of the Spanish judiciary and police in the upcoming rule of law report on Spain](https://www.europarl.europa.eu/doceo/document/E-9-2023-000815_EN.html) | E-9-2023-000815 | written question | free speech and civil liberties |
+| 21 Jun 2021 | [Spread of disinformation and propaganda by an EU Member State institution](https://www.europarl.europa.eu/doceo/document/E-9-2021-003236_EN.html) | E-9-2021-003236 | written question | free speech and civil liberties |
+| 16 Jun 2021 | [The European Digital Identity and existing regional and national eIDs](https://www.europarl.europa.eu/doceo/document/E-9-2021-003186_EN.html) | E-9-2021-003186 | written question | free speech and civil liberties |
 
 ## Notes
 

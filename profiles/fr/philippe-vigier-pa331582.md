@@ -4,22 +4,26 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** Eure-et-Loir, circonscription 4
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `PA331582`
 
 ## Length of service
 
-- **Serving since:** 8 July 2024 (Assemblée nationale; legislature 17; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 12 February 2024 to 9 June 2024 (legislature 16); 20 June 2007 to 20 August 2023 (legislature 13, 14, 15, 16)
+- **Periods:** 8 July 2024 to ? (Assemblée nationale; legislature 17); 12 February 2024 to 9 June 2024 (Assemblée nationale; legislature 16); 20 June 2007 to 20 August 2023 (Assemblée nationale; legislature 13, 14, 15, 16)
 - **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 17 October 2018); LT (18 October 2018 to 8 September 2020); NI (9 September 2020 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 20 August 2023); NI (12 February 2024 to 12 February 2024); Dem (13 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now); 3 earlier.
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (6 items)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +34,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 Recorded positions (918): “contre” 769, “pour” 146, “abstention” 3.
 By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 746, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 1; religious freedom: “pour” 32, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 7; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 877 vote(s): with their party's majority 853, against it 24.
-With us or against us, on the 723 recorded vote(s) with a verdict: with us 71, against us 652 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 726 recorded vote(s) with a verdict: with us 73, against us 653 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,14 +63,6 @@ The latest 20:
 
 898 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
-
-- **Committees:** **Commission des affaires sociales (Membre, since 19 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
-- **Delegations:** Délégation aux outre-mer (Membre, since 3 October 2024).
-- **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
@@ -88,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 225 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires sociales**: attended 108 of 227 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-30.
 - **Délégation aux outre-mer**: attended 0 of 23 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2025-05-21 to 2026-03-25.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-12-17 to 2026-10-07.

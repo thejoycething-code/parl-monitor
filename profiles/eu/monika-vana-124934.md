@@ -18,7 +18,7 @@ Group spells, as the source dates them: Verts/ALE (1 July 2014 to 15 July 2024).
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-03-15; thin (only 1 evidence item on record). 2023-03-15 SPEECH (passage) Women activism - human rights defenders related to sexual an: "Madam President, Council, Commissioner, today, during the ceremony of the International Women’s Day," [stance pass -2: Urges EU protection for women prosecuted for helping others access abortion care, opposing CitizenGO's pro-life position; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

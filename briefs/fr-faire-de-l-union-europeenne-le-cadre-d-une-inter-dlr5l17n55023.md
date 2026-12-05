@@ -35,13 +35,13 @@ Family & Education
 
 What: Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Réunion de commission (last recorded event: 2026-11-25). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 39 with us, 37 against, 498 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs (DLR5L17N55023)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Réunion de commission (2026-11-25)
 - Next date: none published
-- 5CA summary: 39 with us, 37 against, 498 undecided or with no record (Assemblée nationale).
+- 5CA summary: 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 569; allies (++): 4; firm opponents (--): 1, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 560; allies (++): 6; firm opponents (--): 8, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 569; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 39 with us, 37 against, 498 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x4  + x35  0 x498  - x36  -- x1. Targets (Y): 569. The sheet is beside this file: fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x6  + x83  0 x363  - x114  -- x8. Targets (Y): 560. The sheet is beside this file: fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -164,11 +164,12 @@ Left blank at build time (rulebook cell 35).
 - Subject: tier 1 `DLR5L17N55023`, https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_UE_cadre_interdiction_mecanismes_addictifs_reseaux_sociaux_plateformes_, areas 6 (parental rights and education), 7 (free speech and civil liberties).
 - Topic runner-up: Freedom.
 - Store takeaway: Résolution; latest act on 25 November 2026
+- Session judge: Resolution for an EU ban on addictive social-media design for minors is now in committee; it bears on parental rights and online-safety overreach, so track its wording.
 - Key dates: introduced 2026-11-25; last recorded event 2026-11-25; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-02; delivery 2026-12-23 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55023`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55023 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: an parental rights and education, from CONFIRMED readings only. NO SIGNED READINGS for area 6: 5 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: an parental rights and education, from CONFIRMED readings only. NO SIGNED READINGS for area 6: 5 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 4 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -177,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

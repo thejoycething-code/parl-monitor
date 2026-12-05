@@ -21,14 +21,14 @@ Party spells, as the source dates them: Vlaams Belang (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1096)
 
 Recorded positions (1096): “favor” 527, “against” 434, “abstention” 135.
 By area (every vote): abortion: “against” 97, “favor” 82, “abstention” 36; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 31, “abstention” 14, “favor” 10; sex-based rights: “favor” 78, “against” 62, “abstention” 28; parental rights and education: “against” 46, “favor” 21, “abstention” 20; free speech and civil liberties: “favor” 407, “against” 328, “abstention” 103; religious freedom: “favor” 132, “against” 75, “abstention” 7; marriage and family: “favor” 9, “against” 4, “abstention” 2; surrogacy and embryology: “against” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 12, “favor” 8, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 959 vote(s): with their party's majority 883, against it 76.
-With us or against us, on the 100 recorded vote(s) with a verdict: with us 89, against us 11 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 110 recorded vote(s) with a verdict: with us 96, against us 14 (97 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,13 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 1076 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Dec 2021 | [Persecution of Christians because of their beliefs](https://www.europarl.europa.eu/doceo/document/E-9-2021-005657_EN.html) | E-9-2021-005657 | written question | religious freedom |
+| 22 Nov 2021 | [Talks between Commissioner Dalli and the Islamist organisation Femyso](https://www.europarl.europa.eu/doceo/document/P-9-2021-005225_EN.html) | P-9-2021-005225 | priority question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

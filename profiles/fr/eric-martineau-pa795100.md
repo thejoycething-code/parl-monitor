@@ -18,27 +18,27 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (460)
 
 Recorded positions (460): “contre” 361, “pour” 90, “abstention” 9.
 By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 319, “pour” 67, “abstention” 8; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 9, “abstention” 1; religious freedom: “pour” 1; marriage and family: “contre” 20, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 446 vote(s): with their party's majority 442, against it 4.
-With us or against us, on the 344 recorded vote(s) with a verdict: with us 51, against us 293 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 348 recorded vote(s) with a verdict: with us 53, against us 295 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (23)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 19 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 22 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Discriminations et LGBTQI-phobies (Co-Président, since 28 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Membre, since 22 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 29 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Cheval (Membre, since 22 January 2025); Commerce, artisanat et métiers d'art (Membre, since 22 January 2025); Déserts médicaux et accès aux soins (Membre, since 5 February 2025); Filière brassicole (Co-Président, since 18 February 2026); Filière brassicole (Membre, since 22 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 29 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 29 January 2025); Groupe d'études à vocation internationale Taïwan (Vice-Président, since 21 February 2025); Ruralité (Membre, since 22 January 2025); Ruralité (Secrétaire, since 26 March 2025); Spectacle vivant (Membre, since 22 January 2025); Tourisme et patrimoine (Membre, since 22 January 2025); VIH et Sida (Membre, since 29 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur l’utilisation des financements publics par les associations impliquées dans l’accompagnement et la défense des personnes migrantes (Membre, since 17 December 2025); Mission d'information sur l’utilisation des financements publics par les associations impliquées dans l’accompagnement et la défense des personnes migrantes (Rapporteur, since 17 December 2025).
@@ -93,10 +93,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 127 of 191 sitting(s), 2024-07-20 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 128 of 195 sitting(s), 2024-07-20 to 2026-12-03.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 25 of 30 sitting(s), 2024-10-09 to 2026-10-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 16 sitting(s), 2024-12-03 to 2026-11-18.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 18 sitting(s), 2024-12-03 to 2026-12-02.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 9 sitting(s), 2025-01-22 to 2026-07-15.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s), 2025-04-11 to 2026-05-19.

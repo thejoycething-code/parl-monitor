@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (2 July 2019 to 15 July 2024).
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-02-14; consistent (2 items). 2023-02-20 QUESTION Ukrainian women fleeing the war lack access to abortion: "Ukrainian women fleeing the war lack access to abortion" [stance pass -2: Frames lack of abortion access for Ukrainian refugees as a problem to solve, clearly opposing pro-life positions.; automatic, not signed off]; 2023-02-14 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, Commissioner, do you remember this famous phrase by Hillary Clinton at the United N" [stance pass -2: Calls sexual and reproductive rights core to women's rights, and urges Istanbul Convention ratification across Member St; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (12)
 

@@ -18,13 +18,16 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 14 months ago; thin (only 1 evidence item on record)).
+- gender medicine and children (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (5 items point the other way)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
+- sex-based rights (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (2 items point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +38,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 Recorded positions (601): “contre” 460, “pour” 134, “abstention” 7.
 By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 435, “pour” 69, “abstention” 5; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 1; religious freedom: “pour” 16, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 30, “contre” 12, “abstention” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 572 vote(s): with their party's majority 571, against it 1.
-With us or against us, on the 487 recorded vote(s) with a verdict: with us 19, against us 468 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 490 recorded vote(s) with a verdict: with us 22, against us 468 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,7 +75,7 @@ The latest 20:
 
 ## Committees and groups (29)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 20 May 2026); Commission des affaires européennes (Membre, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 3 December 2026); Commission des affaires européennes (Membre, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 20 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Discriminations et LGBTQI-phobies (Membre, since 20 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Enseignement privé (Membre, since 20 January 2025)** (on our ground: the study group on independent schools); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 19 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 20 January 2025)** (on our ground: the study group on racial and religious discrimination); Aéronautique et espace (Membre, since 20 January 2025); Antisémitisme (Membre, since 20 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 20 January 2025); Chasse et pêche (Membre, since 20 January 2025); Condition et bien-être des animaux (Membre, since 20 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 20 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 20 January 2025); Élevage et pastoralisme (Membre, since 20 January 2025); Francophonie (Membre, since 20 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 19 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 13 March 2025); Industries de défense (Membre, since 20 January 2025); Kurdes (Membre, since 20 January 2025); Ouïghours (Membre, since 20 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 January 2025); Réseaux sociaux (Membre, since 20 January 2025); VIH et Sida (Membre, since 20 January 2025); Villes et banlieues (Membre, since 20 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -93,12 +96,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 57 of 182 sitting(s) (57 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 57 of 183 sitting(s) (57 excused or with a reason given), 2024-07-20 to 2026-12-01.
 - **Commission des affaires européennes**: attended 5 of 54 sitting(s), 2025-02-05 to 2026-11-25.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 6 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 17 sitting(s), 2024-10-30 to 2026-11-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 18 sitting(s), 2024-10-30 to 2026-12-02.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s) (2 excused or with a reason given), 2025-03-04 to 2026-02-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2024-10-31 to 2025-11-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

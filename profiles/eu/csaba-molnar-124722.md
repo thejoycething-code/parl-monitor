@@ -20,14 +20,14 @@ Party spells, as the source dates them: Demokratikus Koalíció (DK) (16 July 20
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (817)
 
 Recorded positions (817): “favor” 466, “against” 343, “abstention” 8.
 By area (every vote): abortion: “favor” 134, “against” 45, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 81, “against” 51, “abstention” 2; parental rights and education: “favor” 80, “against” 6; free speech and civil liberties: “favor” 337, “against” 289, “abstention” 4; religious freedom: “against” 81, “favor” 47, “abstention” 2; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 14, “against” 6, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 808 vote(s): with their party's majority 786, against it 22.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 14, against us 53 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 19, against us 57 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

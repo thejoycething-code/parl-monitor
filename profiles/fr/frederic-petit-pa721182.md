@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 21 September 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 26 October 2024, last 26 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 21 September 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 26 October 2024, last 3 December 2026).
 
 ## Votes on our ground (440)
 
 Recorded positions (440): “contre” 356, “pour” 80, “abstention” 4.
 By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 306, “pour” 42; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 26, “contre” 11; marriage and family: “contre” 13, “pour” 1; surrogacy and embryology: “contre” 24, “pour” 7, “abstention” 4; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 431 vote(s): with their party's majority 416, against it 15.
-With us or against us, on the 284 recorded vote(s) with a verdict: with us 33, against us 251 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 285 recorded vote(s) with a verdict: with us 34, against us 251 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 110 of 184 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Commission des affaires européennes**: attended 12 of 69 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 111 of 186 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 12 of 70 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s) (1 excused or with a reason given), 2024-11-05 to 2024-11-19.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 4 sitting(s), 2025-03-25 to 2026-11-25.

@@ -18,7 +18,7 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-02-14; consistent (2 items). 2023-02-14 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "The debate on the interim report on joining the Council of Europe Convention on preventing and comba" [stance pass -1: Supports EU accession to the Istanbul Convention and the directive on violence against women.; automatic, not signed off]; 2022-01-20 SPEECH (passage) Sexual and Reproductive Health and Rights in the European Un: "It is always a good time to discuss sexual and reproductive health and rights in the EU. This is par" [stance pass -1: Champions sexual and reproductive rights as gender equality; abortion stance only implied in this passage.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (58)
 

@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 80 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Plenary**: present at 83 of 89 sitting(s), 2026-02-02 to 2026-12-04.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 15 of 34 sitting(s), 2026-02-03 to 2026-11-25.
 - **Comissão de Finanças e Tributação**: attended 0 of 33 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-25.
 

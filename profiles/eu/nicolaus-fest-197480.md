@@ -16,9 +16,9 @@ Group spells, as the source dates them: ID (2 July 2019 to 22 May 2024); NI (23 
 
 ## 5CA placement
 
-- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (11 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
+- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-06-13; consistent (3 items). 2022-06-13 QUESTION Can the gender pay gap be tackled without gender mainstreami: "Can the gender pay gap be tackled without gender mainstreaming, as in Poland?" [stance pass +1: Presents Poland's approach without gender mainstreaming as a model, leaning against mainstreaming.; automatic, not signed off]; 2022-06-13 QUESTION Can a higher proportion of women in leadership positions be : "Can a higher proportion of women in leadership positions be achieved without gender mainstreaming, a" [stance pass +1: Cites Poland approvingly and questions mainstreaming, leaning against the gender mainstreaming approach.; automatic, not signed off]; 2022-06-13 QUESTION <p>In the wake of Musk’s purchase of Twitter: is the Digital: "<p>In the wake of Musk’s purchase of Twitter: is the Digital Services Act at odds with free speech</" [stance pass +1: Questions whether the Digital Services Act conflicts with free speech, leaning towards concern about online overreach.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 
@@ -53,6 +53,15 @@ The latest 20:
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Jun 2022 | [Can the gender pay gap be tackled without gender mainstreaming, as in Poland?](https://www.europarl.europa.eu/doceo/document/E-9-2022-002116_EN.html) | E-9-2022-002116 | written question | sex-based rights |
+| 13 Jun 2022 | [Can a higher proportion of women in leadership positions be achieved without gender mainstreaming, as in Poland?](https://www.europarl.europa.eu/doceo/document/E-9-2022-002115_EN.html) | E-9-2022-002115 | written question | sex-based rights |
+| 13 Jun 2022 | [<p>In the wake of Musk’s purchase of Twitter: is the Digital Services Act at odds with free speech</p>](https://www.europarl.europa.eu/doceo/document/E-9-2022-002111_EN.html) | E-9-2022-002111 | written question | free speech and civil liberties |
+| 25 Mar 2022 | [EU funding and engagement with Islamist organisation FEMYSO](https://www.europarl.europa.eu/doceo/document/E-9-2022-001246_EN.html) | E-9-2022-001246 | written question | free speech and civil liberties |
 
 ## Notes
 
