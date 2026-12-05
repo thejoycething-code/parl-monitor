@@ -1,0 +1,37 @@
+{
+ "cc": "be",
+ "date": "2026-12-09",
+ "built": "2026-12-05",
+ "sample": false,
+ "subject": "56/44",
+ "title": "Wetsvoorstel (Katja Gabriëls, Irina De Knop) betreffende de zwangerschapsafbreking, nrs. 44/1 en 2.",
+ "ids": [
+  "56/44",
+  "agenda:697184-2"
+ ],
+ "areas": [
+  1
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "56/131/27"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "697184-2"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 1,
+ "members": 130,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "CHAMBER",
+  "matched_by": "56/44"
+ }
+}

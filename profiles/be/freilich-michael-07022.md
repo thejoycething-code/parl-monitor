@@ -14,7 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
@@ -60,7 +60,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 21 Jan 2025 | [Proposition de loi modifiant diverses dispositions en vue de l'abrogation des autorisations applicables aux donations au profit des ASBL, d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0674) | 56/674 | author | religious freedom |
+| 21 Jan 2025 | [Projet de loi modifiant diverses dispositions en vue de l'abrogation des autorisations applicables aux donations au profit des ASBL, des AI…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0674) | 56/674 | author | religious freedom |
 | 8 Jan 2025 | [Proposition de loi modifiant diverses dispositions en vue d'étendre le contrôle à l'aide de moyens électroniques dans l'objectif d'assurer…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0634) | 56/634 | author | sex-based rights |
 | 8 Oct 2024 | [Proposition de loi modifiant l'annexe à l'arrêté royal du 14 septembre 1984 établissant la nomenclature des prestations de santé en matière…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0314) | 56/314 | author | religious freedom |
 | 3 Jun 2020 | [Proposition de loi modifiant l'annexe à l'arrêté royal du 14 septembre 1984 établissant la nomenclature des prestations de santé en matière…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1314) | 55/1314 | author | religious freedom |

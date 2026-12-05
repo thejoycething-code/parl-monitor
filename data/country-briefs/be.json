@@ -102,6 +102,17 @@
   "sha": "2868be7fe9f7a9345b374c25a42be744a4dbaf2f050953c4b488b5551d1e8b6d",
   "title": "Vraag van Christophe Lacroix (PS) over \"De verdere achteruitgang van de persvrijheid in Turkije\" (56020006C)"
  },
+ "be-vraag-van-dieter-keuten-vb-over-de-digitale-iden-696926-7": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "44c0fbf72eed5b53a14bbf50f93f62af62b207d481c3f0e99e68b74b8548e157",
+  "generated": "2026-12-05",
+  "key": "696926-7",
+  "ready": false,
+  "sha": "bba9f48c7a4fb94428cfdf21a9e4e742997a56ad2f288a138e64200eb1351ffc",
+  "title": "Vraag van Dieter Keuten (VB) over \"De digitale identiteit \" (56019883C)"
+ },
  "be-vraag-van-dieter-keuten-vb-over-de-dsa-en-de-pri-164548429-2": {
   "changelog": [
    "2026-11-21 tools/country_briefs.py drafted every cell"
@@ -333,6 +344,17 @@
   "sha": "33925eb8cbb8d1ae904d3e10bb07c24e144aa16d23bac0a583e9536c8664b17c",
   "title": "Vraag van Katleen Bury (VB) over \"De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen\" (56021144C)"
  },
+ "be-vraag-van-katleen-bury-vb-over-de-spermadonorpro-697109-45": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "15f9fff1ef3fc420b57f1bd258bbffc2429026892b1b30da3d03bfe7ea9f7e26",
+  "generated": "2026-12-05",
+  "key": "697109-45",
+  "ready": false,
+  "sha": "1bcb882504aa57385658710d92f3f16dec350c7e7b8e9cfd8e8f0613776c1426",
+  "title": "Vraag van Katleen Bury (VB) over \"De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen\" (56021144C)"
+ },
  "be-vraag-van-michel-de-maegd-les-engages-over-de-do-29859971-37": {
   "changelog": [
    "2026-11-14 tools/country_briefs.py drafted every cell"
@@ -390,5 +412,38 @@
   "ready": false,
   "sha": "1cc4903bc56df3d6352c182bf4488d80598182218a04834078c1c02e1b493b35",
   "title": "Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof."
+ },
+ "be-wetsvoorstel-caroline-desir-patrick-prevot-pierr-697184-6": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e8c9d8b53bb2ad7452a69edcc7c2d0cb51c122f7a71d75b747e135a3dfbe2007",
+  "generated": "2026-12-05",
+  "key": "697184-6",
+  "ready": false,
+  "sha": "9876508c1814df4bd693e81cc60b0e8047daaadce20298c8c098d02d629e7785",
+  "title": "Wetsvoorstel (Caroline Désir, Patrick Prévot, Pierre-Yves Dermagne, Marie Meunier, Christophe Lacroix, Ludivine Dedonder, Khalil Aouasti, Sophie Thémont, Paul Magnette) tot wijziging van diverse wetsbepalingen, teneinde de voorwaarden voor een vrijwillige zwangerschapsafbreking te versoepelen, nr. 822/1. (Voortzetting, sluiting en stemmingen). (Rapporteur : de heer Julien Ribaudo)."
+ },
+ "be-wetsvoorstel-katja-gabriels-irina-de-knop-betref-697184-2": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b4b13bb9ba0ffc19b3f71859388a5c4442b8e558ebd3e7bac8271d5e3df5741d",
+  "generated": "2026-12-05",
+  "key": "697184-2",
+  "ready": false,
+  "sha": "fa8a05839ed9bfe6f06046e6381396818fa1de14e7e02778f3136272872cf171",
+  "title": "Wetsvoorstel (Katja Gabriëls, Irina De Knop) betreffende de zwangerschapsafbreking, nrs. 44/1 en 2."
+ },
+ "be-wetsvoorstel-sofie-merckx-greet-daems-nadia-mosc-697184-1": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1789df9134e09b97656be325f5c159d119a32e40fbfe2c4f2f7a2ce0851167ad",
+  "generated": "2026-12-05",
+  "key": "697184-1",
+  "ready": false,
+  "sha": "9d39a895ff62eca1e1b33b8bbdfb3b9a2d5fbc07a2b097b8b44b685152879371",
+  "title": "Wetsvoorstel (Sofie Merckx, Greet Daems, Nadia Moscufo, Ayse Yigit, Farah Jacquet, Natalie Eggermont, Annik Van den Bosch) tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren, nrs. 42/1 en 2. (Voortzetting, sluiting en stemmingen). (Rapporteur : mevrouw Caroline Désir)."
  }
 }
