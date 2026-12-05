@@ -1185,6 +1185,11 @@ hu:
   retention_days: 30
   language: hu
   source: "Országgyűlés video archive (parlament.hu)"
+  how: >-
+    5 December 2026: the Assembly's own YouTube stream of the sitting day
+    (@OrszaggyulesELO), the speech placed by felicitas's speech lengths
+    against the chair's "Parancsoljon" in the Hungarian captions
+    (src/hu_video.py). parlament.hu's video pages are not read.
   terms: >-
     No video reuse terms found (4 December 2026). Speeches are collected from
     21 October 2026 through the W-API (tools/hu_chamber.py). On 4 December

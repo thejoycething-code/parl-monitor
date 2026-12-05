@@ -1186,6 +1186,57 @@ def it_floor(tag, conn, today=None, src=None, find=None):
     return req
 
 
+def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
+    """A speech in the Hungarian National Assembly by name and day, cut from the Assembly's own YouTube stream of
+    the sitting and placed by its open data's speech lengths (src/hu_video.py; fair dealing, Chris 5 December
+    2026) -> the request, or None when the message isn't about the Assembly."""
+    from src import clip_describe as cd
+    from src import hu_video as hv
+    text = tag.get("text") or ""
+    if named_country(text) != "hu" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("hungary", "hungarian", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Rétvári Bence in the Hungarian Parliament on 2 "
+                         "December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Hungarian Parliament on 2 December\")."
+                         % name)
+    try:
+        got = (find or hv.find)(last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Assembly's open data or its YouTube channel didn't answer for %s (%s)."
+                         % (last.strftime("%-d %B"), e))
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the Országgyűlés on %s, in its open data and its stream on "
+                         "YouTube. Send the video file instead." % (name, last.strftime("%-d %B")))
+    turn = got[0]
+    try:
+        who, party = (speaker or hv.speaker)(turn["speech_id"], last)
+    except (OSError, ValueError):
+        who, party = None, None
+    who = who or turn["name"]
+    lo, hi = turn["from"], turn["to"]
+    cfg = (src if src is not None else sources()).get("hu") or {}
+    sett = settings("hu", cfg)
+    member = {"id": "", "name": who, "party": party or "", "seat": "", "house": "the Hungarian National Assembly",
+              "x": ""}
+    kind = ", ".join(turn.get("kinds") or []) or "speech"
+    found = "%s (%s), the Országgyűlés, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the stream%s%s" % (
+        who, kind, last.strftime("%-d %B %Y"), turn["title"], int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,
+        int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60,
+        "" if turn.get("heard", True) else " (its handover wasn't in the captions: placed by the speech before it)",
+        " (%d speeches that day: the longest)" % len(got) if len(got) > 1 else "")
+    req = {"kind": "es-youtube", "country": "hu", "name": who, "member": member, "video": turn["video"],
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": sett,
+           "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (turn["video"], int(lo)), "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def be_floor(tag, conn, today=None, src=None, find=None):
     """A speech in the Belgian Chamber's plenary by name and day, cut from the Chamber's own video archive
     (src/be_video.py; fair dealing, Chris 5 December 2026) -> the request, or None when the message isn't
@@ -1485,7 +1536,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "it_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "it_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

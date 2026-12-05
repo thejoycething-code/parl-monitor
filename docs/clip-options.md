@@ -578,8 +578,14 @@ and the post says the clip was edited and links the full session.
   Chamber on 4 December". The Senate (webtv.senato.it) is still sent as a file.
 - **Slovakia**: tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude
   agents: never fetched. Sent as a file.
-- **Hungary**: parlament.hu's video archive answers with a CAPTCHA page: not fetched (no getting past a bot
-  check). Sent as a file.
+- **Hungary** (src/hu_video.py, `hu_floor`; Chris, 17:36, "Try and solve ways around ... Hungary (behind a
+  CAPTCHA)"): parlament.hu's video pages are still not read. The Assembly streams each sitting day whole on its
+  own YouTube channel (@OrszaggyulesELO, "2026. december 2. - Az Országgyűlés ülésének élő közvetítése"), and
+  its open data (felicitas, anonymous) lists the day's speeches in order with their lengths. The lengths add up
+  to the sitting's clock; the chair's "Parancsoljon" in YouTube's Hungarian captions marks each handover; the
+  two are aligned gap against gap (2 December: 51 of 54 speeches matched, each checked against the name the
+  chair says). The speech is cut from its handover for its own length. Ask "clip Rétvári Bence in the
+  Hungarian Parliament on 2 December".
 - **Portugal**: av.parlamento.pt's robots.txt disallows all but Google and Bing. canal.parlamento.pt (ARTV) has
   no robots.txt, but its Plenário list is filled from the video host. Not built: it needs Chris's word to set
   robots aside for av.parlamento.pt, as he did for the Council. Sent as a file.
