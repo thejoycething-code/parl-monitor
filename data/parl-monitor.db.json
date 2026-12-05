@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6745108480,
+  "bytes": 6745710592,
   "form": "shards",
   "gz_bytes": 153407400,
-  "gz_total_bytes": 1349095832,
-  "manifest_sha256": "e08c99767703f191ca8ded03e513d7954a68aeb7de9e5b589b9124a2dd016464",
+  "gz_total_bytes": 1349183573,
+  "manifest_sha256": "4055b99a53fa46afb36cdb4558ebc495b0fffcc9d45bb036bb6c94383ba54a58",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-05T08:33:57Z",
-  "sha256": "23e076dd225d23643ad0aba0d8769a17467b43f45792b7b6633fb5373f2b1218",
+  "published_utc": "2026-12-05T08:52:16Z",
+  "sha256": "381078e2443c26868e3c7d20ff8f0d0ddbe8ca1d3bbadb694c19c2fab6ad5177",
   "shards": {
     "ar": {
       "asset": "store-ar-12b9a6c86a6b9274.db.gz",
@@ -75,11 +75,11 @@
       "sha256": "ab4e0726cdc212e73c0338027db4fa6b2a49fbab80cb80c3abf8268dbb07f1cd"
     },
     "br": {
-      "asset": "store-br-a41676bc5933a197.db.gz",
-      "bytes": 176357376,
-      "gz_bytes": 43758753,
-      "gz_sha256": "a41676bc5933a1973dd6b6e47a74bc0b2a3b30bf150b7c952b0903031ea62856",
-      "sha256": "71d5d10016b420b3e30456e55a23e6d7ef57f133686569d5e641607535910408"
+      "asset": "store-br-8055d9015f054323.db.gz",
+      "bytes": 176967680,
+      "gz_bytes": 43846038,
+      "gz_sha256": "8055d9015f0543235867214ae11fa69a596e581bb67cab0f3bb844e5a5c87cec",
+      "sha256": "0dc584e9e91ec8e27ded4bbb05c8aa82ec6e211d2069381366f25986065bc6f9"
     },
     "brs": {
       "asset": "store-brs-6b5b40cacfa6c172.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "31a653c8c36a2b6e93aada1868a128e42168933a798a61a844381022410c80b9"
     },
     "core": {
-      "asset": "store-core-66b38b01087c4588.db.gz",
+      "asset": "store-core-7de99413881f1a52.db.gz",
       "bytes": 321798144,
-      "gz_bytes": 53496092,
-      "gz_sha256": "66b38b01087c4588b6bf4fa78a4c4576bcaa27b3fb9ce989b09ba8574e466f55",
-      "sha256": "2573d28b206f30233d3b56f2ddd177307396372555819ad8f2fba85b24fd0218"
+      "gz_bytes": 53496509,
+      "gz_sha256": "7de99413881f1a52a142b5756ebbdf3aa03bb95c2178b45e96e4458db60e763e",
+      "sha256": "830ce9a1b34a57baeda870ad14e9a95686bd7391acb3c8e441ee9f797a876311"
     },
     "de": {
       "asset": "store-de-96cf8dad3e38531d.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "6256931de91f028df40325a4f881d14861f880328ce5410eb3bf6802af7fc67a"
     },
     "runs": {
-      "asset": "store-runs-9a6898cb86639304.db.gz",
+      "asset": "store-runs-06b3a1a6dce6cbfb.db.gz",
       "bytes": 114688,
-      "gz_bytes": 34169,
-      "gz_sha256": "9a6898cb8663930426b7568d7c18f6ae65e39e4a9f5bac09174fbb68eadced8e",
-      "sha256": "6108a5a6c9f16334693624e883b10260a2e653bd8b2d9973d7890c94851cc29b"
+      "gz_bytes": 34208,
+      "gz_sha256": "06b3a1a6dce6cbfbd2027ead20fac87d4131c2743b10bc18012e4e508517f534",
+      "sha256": "f3d74b983b1af6954462985542b0ff1b8c209430883e7ec057c2d610836c170d"
     },
     "sk": {
       "asset": "store-sk-cf742b769cac7a6c.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "e047341a2efbb2fdede1fa4ed1536116fae8dbb7e144f80d4fdd6cb6e413e8c7"
     }
   },
-  "store_sha": "cf6dff7bd03d0e5a390780bbd881f1c5f6bcfa22bc370dbd8f68c6bef378c902",
+  "store_sha": "6c92fbabf38aa5582b20091450203ad18432ec5f2f51eedeb796270ac94944ba",
   "tables": {
-    "_delta_applied": 707,
+    "_delta_applied": 708,
     "ad_spend": 1360,
     "amendment_text": 69499,
     "api_spend": 5416,
@@ -668,7 +668,7 @@
     "fr_votes": 2963189,
     "fr_votes_n": 2963189,
     "fundraising_series": 15,
-    "gaps": 58783,
+    "gaps": 58786,
     "gov_departments": 27,
     "gov_doc_runs": 720,
     "gov_doc_text_reads": 4179,
@@ -900,8 +900,8 @@
     "pt_votes": 13791,
     "publish_log": 15,
     "pull_log": 15,
-    "regional_agenda": 20262,
-    "regional_agenda_runs": 2425,
+    "regional_agenda": 20883,
+    "regional_agenda_runs": 2452,
     "response_drafts": 6,
     "response_guides": 4,
     "sd_agenda": 735,
