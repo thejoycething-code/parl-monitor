@@ -447,6 +447,13 @@ class LondonAssembly(unittest.TestCase):
                          "Conservative AM Susan Hall")
         self.assertEqual(fc.sources()["gb-lon"]["channel"], yt.CHANNELS["gb-lon"][0])
 
+    def test_the_member_not_the_mayors_answer(self):
+        words = said("Assembly Member Hall, please. >> Mr Mayor, why did you not listen when your members lobby you?"
+                     " Will you now?", 0.0) + said(">> I'm talking about the concessions. So we're very proud", 30.0) \
+            + said("Assembly Member Russell, please. >>", 300.0)
+        got = yt.turns_en(words, "Susan Hall", marker=yt.MARKERS["gb-lon"], one_voice=True)
+        self.assertLessEqual(got[0][1], 30.0)
+
     def test_a_turn_is_held_to_fifteen_minutes(self):
         words = said("Assembly Member Russell, please. >> Thank you", 0.0) + said("Assembly Member Hall, please. >>",
                                                                               4000.0)

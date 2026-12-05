@@ -398,15 +398,17 @@ def mark_change(words, i):
 
 MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra}
+ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
 
-def turns_en(words, name, back=8, ahead=10, called=False, marker=None):
+def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice=False):
     """The member's turns [(from, to)] from each handover that names them to the next handover. An American
     chamber by default ("the chair recognizes Senator Smith", "Representative Smith, you are recognized"):
     the surname must be heard within a few words of the handover word; the turn starts after the later of
     the two. `marker(words, i)` -> (words back, words ahead) to look for the name, or None when word i is no
-    handover; `called` is the Northern Ireland Speaker's ("I call Cara Hunter")."""
+    handover; `called` is the Northern Ireland Speaker's ("I call Cara Hunter"); `one_voice` ends the turn at
+    the captions' next change of speaker, where others answer without a handover (Mayor's Question Time)."""
     marker = marker or (mark_called if called else (lambda ws, k: (back, ahead) if mark_recognised(ws, k) else None))
     looks = {}
     for i in range(len(words)):
@@ -428,6 +430,8 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None):
         start = words[min(last + 1, len(words) - 1)][0] + 0.5
         end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
+        if one_voice:            # to the captions' next change of speaker (the Mayor answering, unannounced)
+            end = next((t for t, w in words if w == ">>" and start + 8 <= t < end), end)
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
@@ -541,7 +545,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
         for video, title in days:
             heard = captions_fn(video, lang, folder)
             got = (turns_riding(heard, riding, ridings) if cc in RIDING_CHANNELS
-                   else turns_en(heard, name, marker=MARKERS[cc]) if cc in MARKERS
+                   else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
