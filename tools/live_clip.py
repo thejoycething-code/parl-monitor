@@ -1210,7 +1210,8 @@ def _fetch_ebs(req, path, ff, log):
 
 
 def _fetch_be(req, path, ff, log):
-    """The Belgian Chamber: only the stretch asked for from the meeting's own MP4 (src/be_video.py)."""
+    """The Belgian Chamber, and the Italian Chamber's WebTV: only the stretch asked for from the sitting's own
+    MP4, one input (src/be_video.py)."""
     from src import be_video
     be_video.fetch_stretch(req["source"]["mp4"], req["from_s"], req["to_s"], path, ff)
 
@@ -1249,7 +1250,8 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "es-youtube": ("the chamber's YouTube channel", _fetch_youtube),
            "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs),
            "consilium": ("the Council of the EU's video site", _fetch_consilium),
-           "be-chamber": ("the Belgian Chamber's video archive", _fetch_be)}
+           "be-chamber": ("the Belgian Chamber's video archive", _fetch_be),
+           "it-camera": ("the Italian Chamber's WebTV", _fetch_be)}
 
 
 def cut_fetched(req, ff, log=print):

@@ -1135,6 +1135,57 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
     return req
 
 
+# a country named as the speaker at another body ("clip Belgium at the UN General Assembly"), not its parliament
+ELSEWHERE = (r"\b((?-i:UN)|united nations|general assembly|security council|human rights council|european parliament|"
+             r"council of the (eu|european union)|(agriculture|competitiveness|foreign affairs|general affairs|"
+             r"environment|transport|employment|education|energy|ecofin|justice and home affairs) council)\b")
+
+
+def it_floor(tag, conn, today=None, src=None, find=None):
+    """A deputy's speech in the Italian Chamber's plenary by name and day, cut from the Chamber's WebTV
+    (src/it_camera.py; fair dealing, Chris 5 December 2026) -> the request, or None when the message isn't
+    about the Chamber (the Senate is sent as a file)."""
+    from src import clip_describe as cd
+    from src import it_camera as ic
+    text = tag.get("text") or ""
+    if (named_country(text) != "it" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I)
+            or re.search(r"\bsenat", text, re.I)):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("italy", "italian", "the"):
+        raise ValueError("Whose speech? Name the deputy (\"clip Rachele Scarpa in the Italian Chamber on 4 "
+                         "December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Italian Chamber on 4 December\")."
+                         % name)
+    try:
+        got = (find or ic.find)(last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Chamber's WebTV didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got:
+        raise ValueError("I couldn't find %s in the Chamber's WebTV on %s (it lists the latest sittings only). "
+                         "Send the video file instead." % (name, last.strftime("%-d %B")))
+    s, ts = got[0]["sitting"], got[0]["turns"]
+    url, lo, hi, who, role, group = max(ts, key=lambda t: t[2] - t[1])
+    cfg = (src if src is not None else sources()).get("it") or {}
+    sett = settings("it", cfg)
+    member = {"id": "", "name": who, "party": ic.group_name(group), "seat": "",
+              "house": "the Italian Chamber of Deputies", "x": ""}
+    link = ic.SITE + "/evento/%d" % s["id"]
+    found = "%s (%s), %s, %s, %d:%02d:%02d to %d:%02d:%02d into the sitting%s" % (
+        who, role or "deputy", s["title"] or "the Chamber", last.strftime("%-d %B %Y"), int(lo) // 3600,
+        int(lo) % 3600 // 60, int(lo) % 60, int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60,
+        " (%d speeches: the longest)" % len(ts) if len(ts) > 1 else "")
+    req = {"kind": "it-camera", "country": "it", "name": who, "member": member, "source": {"mp4": url},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": True, "clean": cd.clean(text), "settings": sett, "link": link,
+           "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def be_floor(tag, conn, today=None, src=None, find=None):
     """A speech in the Belgian Chamber's plenary by name and day, cut from the Chamber's own video archive
     (src/be_video.py; fair dealing, Chris 5 December 2026) -> the request, or None when the message isn't
@@ -1142,7 +1193,7 @@ def be_floor(tag, conn, today=None, src=None, find=None):
     from src import be_video as bv
     from src import clip_describe as cd
     text = tag.get("text") or ""
-    if named_country(text) != "be" or not re.search(r"\bclip\b", text, re.I):
+    if named_country(text) != "be" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
         return None
     today = today or datetime.date.today()
     name = _asked_name(text)
@@ -1433,8 +1484,8 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("es_link_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "council_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+            "be_floor", "it_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

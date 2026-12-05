@@ -566,3 +566,20 @@ https://video.consilium.europa.eu/event/en/28805 from 20:00 to 23:10"). Picture 
 centred, as for every clip. Terms: the Council's copyright notice authorises reproduction with the source
 acknowledged, the meaning kept and changes indicated: "© European Union, 2026 – Source: Council of the EU",
 and the post says the clip was edited and links the full session.
+
+### The fair-dealing chambers' video routes (5 December 2026)
+
+- **Belgium** (src/be_video.py, `be_floor`): the Chamber's video archive API (media.lachambre.be/api/archive),
+  the day's plenary and its event table; a member's longest turn, cut from the meeting's own MP4. Ask "clip
+  <name> in the Belgian Chamber on 3 December". robots.txt now answers 403 (no rules); the old Crawl-delay 5 is
+  kept.
+- **Italy, Chamber of Deputies** (src/it_camera.py, `it_floor`): WebTV's Assemblea page (the latest sittings)
+  and the sitting's index of speeches (speaker, start, length) against its MP4. Ask "clip <name> in the Italian
+  Chamber on 4 December". The Senate (webtv.senato.it) is still sent as a file.
+- **Slovakia**: tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude
+  agents: never fetched. Sent as a file.
+- **Hungary**: parlament.hu's video archive answers with a CAPTCHA page: not fetched (no getting past a bot
+  check). Sent as a file.
+- **Portugal**: av.parlamento.pt's robots.txt disallows all but Google and Bing; canal.parlamento.pt has none.
+  Not yet built.
+- **Croatia, the Australian states**: not yet built; sent as a file.
