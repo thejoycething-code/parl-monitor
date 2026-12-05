@@ -461,3 +461,33 @@ mostly its English interpretation already. "Captions in French" (or subtitles in
 another language. Using the UN's English interpretation track for the captions instead of a translation is not
 built yet.
 
+
+## The speaker in the centre of every crop (5 December 2026)
+
+Chris: "We should always ensure the speaker is centre" (on the UK's Security Council clip, whose 4:5 crop sat
+on empty chairs with the speaker cut off at the left). Every cropped shape, in every source, now follows the
+speaker (src/speakercrop.py):
+
+- Before the render, the picture is sampled four times a second and Apple's Vision framework finds the faces
+  (tools/faces.swift, compiled once on the Mini; nothing downloaded). The clip is split into shots at its cuts;
+  in each shot the speaker is the face whose lips move most, weighed by how often it is seen and its size. Each
+  shot gets one crop centre, so the crop moves only at a cut and never jitters. When no face stands out, the
+  crop holds the faces it can, else the largest; a shot with no face keeps the last centre.
+- After the render, each cropped file is sampled once a second; if faces are seen but none sits within a fifth
+  of the width from the centre, that shape is cut again as the whole picture over a blurred copy of itself
+  (it still fills the frame and cuts no one off), and the log says so.
+- The live clip lane (every parliament, the EU, the UN), the evening reels (src/socialcut.py), the country
+  clips (src/country_clips.py) and the speech cuts (src/speechcut.py). A position an editor names in a
+  sequence ("left", "right", a pixel x) still stands; "centre" or nothing means the speaker.
+- Off the Mac, or if the face finder fails, the crop is the centre, as before.
+
+## UN speakers by name (5 December 2026)
+
+The chair names the country ("the representative of the United Kingdom"), so the plate said only that. The
+UN's own records aren't usable here: the verbatim record (S/PV) is on documents.un.org, whose robots.txt
+disallows /doc and /api (and it lags by days); press.un.org's meeting coverage answers with a JavaScript
+challenge, which we don't get round; UN Web TV's page lists no speakers. So the person comes from the
+country's own published statement: for the UK, GOV.UK's speech page ("UK statement at the UN Security
+Council"), matched on the meeting's day and topic, which gives the speaker and their post ("Dame Sarah
+MacIntosh, UK Permanent Representative to the UN"). The plate, the X text and the reply carry it. Other
+countries keep the country until their mission's statements are added (src/un_webtv.speaker_for).
