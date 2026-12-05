@@ -25,10 +25,10 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; conflicting (1 item point the other way)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -45,7 +45,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Sep 2023 | Ja | RL (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: for adopting the text “Transplantationsgesetz. Änderung” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 29 Sep 2023 | Ja | RL (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: voting Yes adopted the whole bill amending the Transplantation Act in the final vote (read by the free session judge) | organ donation, tier 1 |
 | 29 Sep 2023 | Ja | RL (at the vote) | [Schlussabstimmung; on: Bundesgesetz über das Gesichtsverhüllungsverbot](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220065) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2023 | Nein | RL (at the vote) | [Annahme der Motion; on: Geschlechtergerechte Aussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223096) · bill's areas | sex-based rights |
 | 28 Sep 2023 | Ja | RL (at the vote) | [Antrag der Mehrheit (Fristverlängerung); on: Regulierung des Cannabismarktes für einen besseren Jugend- und Konsumentenschutz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200473) · bill's areas | parental rights and education |

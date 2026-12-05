@@ -30,7 +30,7 @@ Party spells, as the source dates them: CVP (11 June 2018 to 3 December 2023); M
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 11 June 2018, last 2 October 2026).
+- Recorded at votes in the store: M-E (first 11 June 2018, last 3 December 2026).
 
 ## Votes on our ground (694)
 
@@ -58,7 +58,7 @@ The latest 20:
 | 19 Jun 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 16 Jun 2026 | Ja | M-E (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas | sex-based rights, parental rights and education, marriage and family |
 | 11 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas | marriage and family, tier 1 |
-| 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes backed the committee majority's proposal to proceed with the initiative on a transitional rule extending the storage period for frozen eggs (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
 | 30 Apr 2026 | Nein | M-E (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
@@ -101,9 +101,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1211 of 1439 recorded vote(s) (189 absent, 39 excused or on leave), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 1348 of 1568 recorded vote(s) (181 absent, 39 excused or on leave), 2025-12-03 to 2026-12-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

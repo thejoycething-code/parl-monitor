@@ -21,7 +21,7 @@ Party spells, as the source dates them: GPS (3 December 2007 to 29 November 2015
 ## 5CA placement
 
 - abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
-- marriage and family (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; conflicting (1 item point the other way)).
 - prostitution and trafficking (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 3 rest on speech readings.
 

@@ -20,8 +20,9 @@ Party spells, as the source dates them: FDP (6 December 1999 to 4 December 2011)
 
 ## 5CA placement
 
+- marriage and family (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (5 items)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 

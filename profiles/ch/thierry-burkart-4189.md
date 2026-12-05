@@ -26,7 +26,7 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to now).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
-- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-19; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
@@ -80,11 +80,11 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Sep 2017 | [Problematische Verwendung von Entwicklungshilfegeldern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173641) | 17.3641 | submitted by | religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (17)
 
-- **Committees:** Büro Ständerat (Stimmenzähler/in); Kommission für Umwelt, Raumplanung und Energie Ständerat (Präsident/in); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Redaktionskommission (Stellvertreter/in); Redaktionskommission Subkommission der deutschen Sprache (Stellvertreter/in).
+- **Committees:** Büro Ständerat (2. Vizepräsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Präsident/in); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Präsidium des Ständerates (Mitglied); Redaktionskommission (Stellvertreter/in); Redaktionskommission Subkommission der deutschen Sprache (Stellvertreter/in).
 - **Cross-party groups:** Schweiz - Israel (Mitglied); Schweiz - Japan (Vizepräsident/in); Schweiz - Vereinigtes Königreich (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); Wohn- und Grundeigentum (Mitglied).
-- **Delegations:** Delegation bei der Parlamentarischen Versammlung der OSZE (Präsident/in); Delegation für die Beziehungen zum Deutschen Bundestag (Mitglied).
+- **Delegations:** Delegation bei der Parlamentarischen Versammlung der OSZE (Präsident/in); Delegation für die Beziehungen zum Deutschen Bundestag (Mitglied); Verwaltungsdelegation (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -107,9 +107,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 691 of 729 recorded vote(s) (37 absent, 1 excused or on leave), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 657 of 688 recorded vote(s) (30 absent, 1 excused or on leave), 2025-12-03 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

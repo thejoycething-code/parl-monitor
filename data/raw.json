@@ -5583,7 +5583,7 @@
       "sha256": "055ff9aa3327e3dac896e50c0eeb2114f6584e488e1c70ddb41cf7f1cdd0c8ad"
     },
     "2026-12-05": {
-      "bytes": 112181628,
+      "bytes": 119488799,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5617,7 +5617,13 @@
         "ca-agenda",
         "ca-chamber",
         "ch-agenda",
+        "ch-cantons",
+        "ch-chamber",
+        "ch-govdocs",
+        "ch-ministers",
+        "ch-petitions",
         "ch-pq-answers",
+        "ch-regional-agenda",
         "ch-rollcalls",
         "de-agenda",
         "do-rollcalls",
@@ -5669,11 +5675,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 11758,
-      "parts": 12,
+      "files": 12030,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-05T08:06:57Z",
-      "sha256": "8907cd036d57adda939b87a9b1da8c26dd2e9e4b285a71ab03df9bb9467b3c5e"
+      "published_utc": "2026-12-05T08:29:34Z",
+      "sha256": "6bcad6dbf69492206fd2008b0cac092e612b336302ee023f9f772ff051c58bb3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

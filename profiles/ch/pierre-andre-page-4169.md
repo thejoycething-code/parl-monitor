@@ -31,7 +31,7 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 30 November 2015, last 2 October 2026).
+- Recorded at votes in the store: V (first 30 November 2015, last 3 December 2026).
 
 ## Votes on our ground (780)
 
@@ -74,11 +74,11 @@ The latest 20:
 | 21 Sep 2021 | [Afghanische Asylsuchende. Verbindungen zu terroristischen und islamistischen Kreisen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214047) | 21.4047 | submitted by | religious freedom |
 | 20 Sep 2017 | [Aufhebung des Verbots, eine religiöse Eheschliessung vor der Ziviltrauung durchzuführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173693) | 17.3693 | submitted by | marriage and family |
 
-## Committees and groups (35)
+## Committees and groups (31)
 
-- **Committees:** Aussenpolitische Kommission Nationalrat (Mitglied); Büro Nationalrat (Präsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Immunitätskommission Nationalrat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied); Präsidium des Nationalrates (Mitglied).
-- **Cross-party groups:** Bergberufe (Mitglied); Bienen (Mitglied); Biodiversität und Artenschutz (Mitglied); Energieversorgungssicherheit (Mitglied); Fahrlehrer/innen/Fahrausbildung (Président/e); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Kerngruppe Feuerwehr (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Coprésident/e); Schweiz - Israel (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Marokko (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Sport (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
-- **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Vizepräsident/in); Verwaltungsdelegation (Präsident/in).
+- **Committees:** Aussenpolitische Kommission Nationalrat (Mitglied); Immunitätskommission Nationalrat (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied).
+- **Cross-party groups:** Bergberufe (Mitglied); Bienen (Mitglied); Biodiversität und Artenschutz (Mitglied); Energieversorgungssicherheit (Mitglied); Fahrlehrer/innen/Fahrausbildung (Président/e); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Kerngruppe Feuerwehr (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Coprésident/e); Schweiz - Israel (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Marokko (Mitglied); Schweiz - Nepal (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Sport (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Vizepräsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -96,9 +96,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 31 of 55 recorded vote(s) (1 absent, 23 excused or on leave), 2025-12-01 to 2026-10-01.
+- **Plenary votes** (derived): cast a vote in 179 of 194 recorded vote(s) (1 absent, 14 excused or on leave), 2025-12-03 to 2026-12-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

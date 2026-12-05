@@ -35,13 +35,13 @@ Family & Education
 
 What: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: In Nationalrat geplant (last recorded event: 2026-11-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 66 with us, 102 against, 33 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 66 with us, 100 against, 34 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden (21.513)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: In Nationalrat geplant (2026-11-23)
 - Next date: none published
-- 5CA summary: 66 with us, 102 against, 33 undecided or with no record (Nationalrat).
+- 5CA summary: 66 with us, 100 against, 34 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Ratsmitglieder).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 201; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 200; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 201; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 66 with us, 102 against, 33 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 66 with us, 100 against, 34 undecided or with no record (Nationalrat).
 2. **Earlier votes:** 2023-12-06 'Gilt auch für: 21.514, 21.515, 21.516, 21.522, 21.527' (Ja 123, Nein 65)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x0  + x66  0 x33  - x102  -- x0. Targets (Y): 201. The sheet is beside this file: ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-513-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x0  + x66  0 x34  - x100  -- x0. Targets (Y): 200. The sheet is beside this file: ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-513-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -184,3 +184,4 @@ Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

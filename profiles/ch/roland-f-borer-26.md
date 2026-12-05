@@ -14,7 +14,7 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 - **Periods:** 25 November 1991 to 29 November 2015 (Nationalrat; F / V)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: F (25 November 1991 to 3 December 1995); V (4 December 1995 to 30 November 2003); F (4 December 1995 to 30 November 2003); V (1 December 2003 to 29 November 2015).
+Group spells, as the source dates them: F (25 November 1991 to 30 November 2003); V (4 December 1995 to 29 November 2015).
 
 Party spells, as the source dates them: FPS (1 December 2003 to 2 December 2007); SVP (3 December 2007 to 29 November 2015).
 

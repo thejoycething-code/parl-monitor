@@ -21,11 +21,12 @@ Party spells, as the source dates them: SVP (1 December 2003 to 3 December 2023)
 ## 5CA placement
 
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 17 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -42,9 +43,9 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Sep 2023 | Ja | V (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: for adopting the text “Transplantationsgesetz. Änderung” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 29 Sep 2023 | Ja | V (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: voting Yes adopted the whole bill amending the Transplantation Act in the Council of States' final vote (read by the free session judge) | organ donation, tier 1 |
 | 29 Sep 2023 | Ja | V (at the vote) | [Schlussabstimmung; on: Bundesgesetz über das Gesichtsverhüllungsverbot](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220065) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 27 Sep 2023 | Ja | V (at the vote) | [Abstimmung über die Motion; on: Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und K…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233950) · bill's areas · their vote meant: for the motion's author's proposal (to accept) on the text “Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 27 Sep 2023 | Ja | V (at the vote) | [Abstimmung über die Motion; on: Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und K…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233950) · bill's areas · their vote meant: voting Yes supported accepting the motion calling for a paradigm shift in asylum policy to stop migration routes and combat smuggling and crime (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Sep 2023 | Ja | V (at the vote) | [Abstimmung über die pa. Iv.; on: Adoptionen und Herkunftssuche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220428) · bill's areas | marriage and family |
 | 21 Sep 2023 | Nein | V (at the vote) | [Gesamtabstimmung; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 21 Sep 2023 | Nein | V (at the vote) | [Art. 17 Abs. 2 Bst. k; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) | marriage and family, tier 2 |

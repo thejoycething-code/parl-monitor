@@ -26,7 +26,7 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
-- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
@@ -82,9 +82,9 @@ The latest 20:
 | 16 Jun 2023 | [Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und Kriminalität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233950) | 23.3950 | submitted by | prostitution and trafficking |
 | 2 Mar 2021 | [Eidgenössische Kommission gegen Rassismus. Ethik auf Slalomfahrt?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20211003) | 21.1003 | submitted by | religious freedom |
 
-## Committees and groups (34)
+## Committees and groups (36)
 
-- **Committees:** Aussenpolitische Kommission Ständerat (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der italienischen Sprache (Mitglied).
+- **Committees:** Aussenpolitische Kommission Ständerat (Mitglied); Büro Ständerat (Ersatzstimmenzähler/in); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der italienischen Sprache (Mitglied).
 - **Cross-party groups:** Altersfragen (Mitglied); Bienen (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Président/e); Italianità (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Mitglied); Landesausstellung (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Mehrsprachigkeit CH (Mitglied); Pflege (Mitglied); Physiotherapie (Coprésident/e); Schweiz - Armenien (Mitglied); Schweiz - Georgien (Président/e); Schweiz - Kasachstan (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Sport (Mitglied); Tourismus PGT (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Président/e).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Stellvertreter/in); Delegation bei der Parlamentarischen Versammlung der OSZE (Mitglied); Delegation für die Beziehungen zum Italienischen Parlament (Mitglied).
 
@@ -109,9 +109,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 699 of 729 recorded vote(s) (30 absent), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 659 of 688 recorded vote(s) (29 absent), 2025-12-03 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
