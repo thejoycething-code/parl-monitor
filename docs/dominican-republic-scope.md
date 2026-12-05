@@ -583,6 +583,25 @@ route (thread "Find another route to Dominican Senate votes"):
   dataset on the open-data portals.
 - **Ally request**: a Dominican with a cédula files the Ley 200-04 request
   for the voting system's export (`/mnt/project-files/dominican/senado-saip-solicitud-aliado-2026-11.md`).
+- **The vote board, read from the video** (5 December 2026; Chris: "Read
+  the vote board from 22 July 2026", with a one-off exception to YouTube's
+  robots.txt for that one video, downloaded by Chris). The Senate's broadcast
+  shows each electronic vote as a grid of 32 photo tiles with a coloured bar
+  (green Sí, red No, yellow not voted when the board closed, grey absent),
+  and then a totals screen. The board prints no names. All 28 votes of
+  actas 0126 and 0127 were read; 20 of the 28 senators present were named,
+  from their on-screen captions when they spoke, from acta 0126's
+  late-arrival times against when each tile went live, and by elimination
+  (high or medium confidence each). 8 tiles stay unnamed: the Senate's own
+  photo pages are off limits (www.senadord.gob.do), and the store holds no
+  portraits. The read is in data/do/senate-boards/2026-07-22.json and is
+  loaded by tools/do_senate_actas.store_board as "Sí/No (tablero de
+  votación)", below a vote sheet and above deduced and press rows,
+  overwriting them in place. A yellow tile stores nothing. 0127 vote 003 is
+  left out: its board shows 25 Sí and the acta 24. On the acta fixtures it
+  writes 487 positions, 307 new and 180 confirming deduced rows, with none
+  contradicted. A contradiction, or a name off the day's roll calls, would
+  be a gap.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in
