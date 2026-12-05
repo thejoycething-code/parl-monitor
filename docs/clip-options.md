@@ -273,6 +273,15 @@ Still to do by this route, once a chamber's own channel is confirmed: Croatia's 
 (UCZPtjvmbCqm2Wbl2FCsXb4Q) posts every sitting day ("1 12 2026 - 13. sjednica") but without captions, so it
 needs the Sabor's own timed record instead.
 
+## London: the London Assembly by name (5 December 2026)
+
+Chris, 5 December: "London Assembly Hall may make sense". The Assembly's own channel (UC_69sDBJmKpRYupEQoqQorg)
+carries its plenaries and Mayor's Question Time, titled without a date ("London Assembly (Plenary)"), so the
+video's own date places them. The Chair calls each member "Assembly Member Russell, please"; the Mayor naming a
+member in an answer is not taken for a call (the Chair's is followed by "please" or a change of speaker in the
+captions). A turn the Chair's next call is long in coming is held to fifteen minutes. No video reuse terms were
+found on london.gov.uk: built under Chris's standing rule, in house style. Members are "AM".
+
 ## United States: the states, the territories and the Senate (5 December 2026)
 
 Chris, 5 December 2026: "I want US congress and all local legislatures too".

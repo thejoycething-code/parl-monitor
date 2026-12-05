@@ -415,7 +415,7 @@ PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scott
                "People Before Profit Alliance": "People Before Profit"}
 # a chamber's members by the words of its name, where the house is a chamber's own channel name
 # (src/es_youtube.CHANNELS): "Northern Ireland Assembly" -> MLA, "Georgia State Senate" -> Senator
-HOUSE_ROLES = ((r"northern ireland assembly", "MLA"), (r"bundestag", "MdB"), (r"bundesrat", "member"),
+HOUSE_ROLES = ((r"northern ireland assembly", "MLA"), (r"london assembly", "AM"), (r"bundestag", "MdB"), (r"bundesrat", "member"),
                (r"senat\b|senado|senate|guam legislature", "Senator"), (r"house of delegates", "Delegate"),
                (r"house of representatives|c[aá]mara de representantes", "Representative"),
                (r"council of the district", "Councilmember"), (r"\bassembly\b", "Assemblymember"),

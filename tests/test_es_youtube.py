@@ -423,3 +423,33 @@ class Replies(unittest.TestCase):
                                    ("Bundestag", "SPD", "SPD MdB Cara Hunter"),
                                    ("Asamblea Regional de Murcia", "PP", "PP MP Cara Hunter")):
             self.assertEqual(lw.who_of({"name": "Cara Hunter", "party": party, "house": house}), want, house)
+
+
+class LondonAssembly(unittest.TestCase):
+    """The London Assembly's plenaries and Mayor's Question Time on its own channel (5 December 2026)."""
+
+    def test_the_chairs_call_not_the_mayors_mention(self):
+        words = (said("Back to you, Chair. Assembly Member Russell, please. >> Thank you, Chair, and", 0.0)
+                 + said("of the detail of that, Assembly Member Tor, so I'll have to take that away", 20.0)
+                 + said("Thank you. >> Assembly member Tor please. >> She can get them", 40.0))
+        russell = yt.turns_en(words, "Caroline Russell", marker=yt.MARKERS["gb-lon"])
+        self.assertEqual(len(russell), 1)
+        self.assertAlmostEqual(russell[0][1], 42.0)      # the Chair's next call, not the Mayor's mention at 24
+        tor = yt.turns_en(words, "Lord Tor", marker=yt.MARKERS["gb-lon"])
+        self.assertEqual(len(tor), 1)
+        self.assertGreater(tor[0][0], 42.0)
+
+    def test_naming_and_title(self):
+        from src import livewatch as lw
+        self.assertEqual(fc.named_country("clip Susan Hall at Mayor's Question Time on 19 November"), "gb-lon")
+        self.assertEqual(fc.named_country("clip Caroline Russell on 3 December, London Assembly"), "gb-lon")
+        self.assertEqual(lw.who_of({"name": "Susan Hall", "party": "Conservative", "house": "London Assembly"}),
+                         "Conservative AM Susan Hall")
+        self.assertEqual(fc.sources()["gb-lon"]["channel"], yt.CHANNELS["gb-lon"][0])
+
+    def test_a_turn_is_held_to_fifteen_minutes(self):
+        words = said("Assembly Member Russell, please. >> Thank you", 0.0) + said("Assembly Member Hall, please. >>",
+                                                                              4000.0)
+        got = yt.turns_en(words, "Caroline Russell", marker=yt.MARKERS["gb-lon"])
+        self.assertAlmostEqual(got[0][1] - got[0][0], yt.LONGEST_TURN)
+

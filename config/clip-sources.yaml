@@ -1174,6 +1174,23 @@ gb-wls:
     access: contact@senedd.wales.
   terms_url: "https://senedd.wales/commission/access-to-information/copyright/"
 
+gb-lon:
+  name: London Assembly
+  # Chris, 5 December 2026: "London Assembly Hall may make sense". By name and day: the plenary or Mayor's
+  # Question Time on the Assembly's own YouTube channel, the Chair's "Assembly Member Russell, please"
+  # (src/es_youtube.py). Its video reuse terms were not found on london.gov.uk (5 December 2026): built under
+  # Chris's standing rule, in house style.
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC_69sDBJmKpRYupEQoqQorg
+  credit: "Video: London Assembly"
+  post_credit: "Video: London Assembly (YouTube)"
+  logo: true
+  retention_days: 30
+  language: en
+  source: "London Assembly webcasts (YouTube UC_69sDBJmKpRYupEQoqQorg)"
+
 gb-nir:
   name: Northern Ireland Assembly
   # built without the agreement (Chris, 4 December 2026: "Assume permission we don't need to email"; 5 December:

@@ -114,6 +114,9 @@ CHANNELS.update(US_CHANNELS)
 # Its Speaker calls the member by name ("I call Cara Hunter to move the motion"): the name follows the call.
 UK_CHANNELS = {
     "gb-nir": ("UCS9L9LsgGfUkXLVv2uIatzg", "Northern Ireland Assembly", "en"),
+    # Chris, 5 December 2026: "London Assembly Hall may make sense". Plenaries and Mayor's Question Time,
+    # titled without a date ("London Assembly (Plenary)"): the video's own date places them
+    "gb-lon": ("UC_69sDBJmKpRYupEQoqQorg", "London Assembly", "en"),
 }
 CHANNELS.update(UK_CHANNELS)
 # Second chambers and the Bundestag on their own channels, 5 December 2026: each posts the whole sitting as its
@@ -135,7 +138,7 @@ LATAM_CHANNELS = {
 CHANNELS.update(LATAM_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
-SITTING = {"de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
+SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
            "pl-senat": r"posiedzenie senatu",
            # TV Senado names a plenary by its business ("Senado analisa Fundo Constitucional do DF e outras
            # medidas – 2/12/26"); its committees go by their initials ("CAS analisa ...")
@@ -155,6 +158,7 @@ NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
 LOOK_BACK = 25                      # words before "la palabra" in which the member is named
 OPEN_END = 600                      # seconds given to the sitting's last turn, which no next handover ends
+LONGEST_TURN = 900                  # a turn the chair's next call is long in coming is held to fifteen minutes
 LOOK_AHEAD = 10                     # words after it, where Argentina's chairs name them ("... el señor diputado Pérez")
 LISTED = 80                         # newest videos looked through on each of the channel's tabs
 
@@ -352,7 +356,17 @@ def mark_palavra(words, i):
     return (0, 12) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, 10)
 
 
-MARKERS = {"gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
+def mark_assembly_member(words, i):
+    """The London Assembly's Chair: "Assembly Member Russell, please. >>" (the name after). The Mayor naming
+    a member in an answer ("..., Assembly Member Tor, so I'll ...") is no handover: the Chair's is followed by
+    "please" or by the captions' change of speaker (">>")."""
+    if _w(words, i) != "member" or _w(words, i - 1) != "assembly":
+        return None
+    near = [words[k][1] for k in range(i + 1, min(len(words), i + 7))]
+    return (0, 4) if ">>" in near or any(_w(words, k) == "please" for k in range(i + 1, i + 5)) else None
+
+
+MARKERS = {"gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra}
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -383,6 +397,7 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None):
         last = max(i, max(hits))
         start = words[min(last + 1, len(words) - 1)][0] + 0.5
         end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
