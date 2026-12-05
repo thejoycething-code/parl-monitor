@@ -243,3 +243,58 @@ class UnitedStates(unittest.TestCase):
         self.assertEqual(req["country"], "us-ny-sen")
         self.assertEqual(req["member"]["party"], "Democratic")
         self.assertIn("Warning: New York State Senate's video terms", req["found"])
+
+
+class NorthernIreland(unittest.TestCase):
+    """The Northern Ireland Assembly's plenaries on its own channel: the Speaker's "I call" (5 December 2026)."""
+
+    def test_the_speaker_calls_the_member_after_the_call(self):
+        words = (said("Thank you, Deborah. I call Connie Egan. Thank you, Principal Deputy Speaker.", 0.0)
+                 + said("words of hers go on and on for a good while longer still", 10.0)
+                 + said("Thank you, Connie. I call Deborah Erskin. Thank you. Question two.", 40.0))
+        egan = yt.turns_en(words, "Connie Egan", called=True)
+        self.assertEqual(len(egan), 1)
+        self.assertAlmostEqual(egan[0][0], 4.0)          # half a second into the word after "Egan."
+        self.assertAlmostEqual(egan[0][1], 42.0)         # the next "I call" ("call" at 42.0)
+        # "Thank you, Deborah." before a call is the member just heard, not the one called
+        erskin = yt.turns_en(words, "Deborah Erskin", called=True)
+        self.assertEqual(len(erskin), 1)
+        self.assertGreater(erskin[0][0], 42.0)
+        # the American "recognize" is not the Speaker's handover
+        self.assertEqual(yt.turns_en(words, "Connie Egan"), [])
+
+    def test_day_first_titles(self):
+        day = datetime.date(2026, 12, 1)
+        listed = [("c", "Committee for Health - Tuesday 01 December 2026"),
+                  ("p", "Plenary Session - Tuesday 01 December 2026"),
+                  ("x", "Plenary Session - Monday 30 November 2026"), ("y", "Plenary Session - 11 December 2026")]
+        self.assertEqual([i for i, _t in yt.on_day(listed, day, "gb-nir")], ["p", "c"])
+
+    def test_naming_the_assembly(self):
+        for text in ("clip Cara Hunter on 1 December, Northern Ireland Assembly", "clip Cara Hunter MLA",
+                     "clip Cara Hunter on 1 December, Stormont"):
+            self.assertEqual(fc.named_country(text), "gb-nir", text)
+        self.assertEqual(fc.named_country("clip Heather Anderson, Holyrood"), "gb-sct")
+
+    def test_every_reply_carries_the_terms_warning(self):
+        entry = fc.sources()["gb-nir"]
+        self.assertEqual((entry["fetch"], entry["channel"]), ("youtube", yt.CHANNELS["gb-nir"][0]))
+        self.assertIn("without formal agreement", fc.terms_warning(entry))
+        self.assertTrue(fc.terms_warning(entry).startswith(" Warning: the Assembly's"))
+        self.assertEqual(fc.settings("gb-nir", entry)["logo"], False)
+
+    def test_the_plenary_found_first_ends_the_search(self):
+        heard = said("Thank you. I call Cara Hunter to move the motion. words of hers go on and on " * 3, 0.0)
+        asked = []
+
+        def captions(video, lang, folder):
+            asked.append(video)
+            return heard
+
+        listed = [("c", "Committee for Health, Tuesday 1 December 2026"),
+                  ("p", "Plenary Session - Tuesday 01 December 2026")]
+        got = yt.speeches("gb-nir", datetime.date(2026, 12, 1), "Cara Hunter", list_fn=lambda _c: listed,
+                          captions_fn=captions, facts_fn=lambda *_a: (None, None))
+        self.assertEqual(asked, ["p"])
+        self.assertEqual({g["video"] for g in got}, {"p"})
+

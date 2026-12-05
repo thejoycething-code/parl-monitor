@@ -109,6 +109,14 @@ US_CHANNELS = {
     "us-mp-sen": ("UCsFKOUFN4eaFSRmV5isbh5A", "Northern Mariana Islands Senate", "en"),
 }
 CHANNELS.update(US_CHANNELS)
+# The United Kingdom's chambers on their own channels, 5 December 2026 ("all legislatures in all countries we
+# operate"): the Northern Ireland Assembly posts every plenary ("Plenary Session - Tuesday 01 December 2026").
+# Its Speaker calls the member by name ("I call Cara Hunter to move the motion"): the name follows the call.
+UK_CHANNELS = {
+    "gb-nir": ("UCS9L9LsgGfUkXLVv2uIatzg", "Northern Ireland Assembly", "en"),
+}
+CHANNELS.update(UK_CHANNELS)
+CALLED = set(UK_CHANNELS)
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -168,10 +176,20 @@ def us_date_forms(day):
             "%02d.%02d.%02d" % (day.month, day.day, day.year % 100), day.isoformat(), day.strftime("%Y%m%d")}
 
 
+def uk_date_forms(day):
+    """A British channel's ways: day first ("01 December 2026", "1 December 2026", "01/12/2026")."""
+    month = MONTHS[day.month - 1]
+    return {"%d %s %d" % (day.day, month, day.year), "%02d %s %d" % (day.day, month, day.year),
+            "%d %s %d" % (day.day, month[:3], day.year), "%02d %s %d" % (day.day, month[:3], day.year),
+            day.strftime("%d/%m/%Y"), day.strftime("%d.%m.%Y"), day.isoformat()}
+
+
 def date_forms(day, cc=""):
     """The ways the channels write a sitting's day in its title ("3 de diciembre de 2026": Argentina's)."""
     if str(cc).startswith("us-") and CHANNELS.get(cc, ("", "", "en"))[2] == "en":
         return us_date_forms(day)
+    if str(cc).startswith("gb-"):
+        return uk_date_forms(day)
     mes = MESES[day.month - 1]
     return {"%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
             "%d de %s %d" % (day.day, mes, day.year), "%02d.%02d.%d" % (day.day, day.month, day.year),
@@ -259,11 +277,18 @@ def turns(words, name, after=False):
     return sorted(found)
 
 
-def turns_en(words, name, back=8, ahead=10):
+def turns_en(words, name, back=8, ahead=10, called=False):
     """An American chamber: the member's turns [(from, to)] from each time the chair recognises them by name
     ("the chair recognizes Senator Smith", "Representative Smith, you are recognized") to the next recognition.
-    The surname must be heard within a few words of "recognize"; the turn starts after the later of the two."""
-    marks = [i for i, (_t, w) in enumerate(words) if RECOGNISED.match(ev.fold(w).strip(".,;:!?"))]
+    The surname must be heard within a few words of "recognize"; the turn starts after the later of the two.
+    `called`: a Speaker who calls the member ("I call Cara Hunter"), the name only after the call, never before
+    it (the member just thanked: "Thank you, Deborah. I call Connie Egan")."""
+    if called:
+        back = 0
+        marks = [i for i in range(1, len(words)) if ev.fold(words[i][1]).strip(".,;:!?") == "call"
+                 and ev.fold(words[i - 1][1]).strip(".,;:!?") == "i"]
+    else:
+        marks = [i for i, (_t, w) in enumerate(words) if RECOGNISED.match(ev.fold(w).strip(".,;:!?"))]
     names = [w for w in ev.fold(name).split() if len(w) > 1]
     surname = names[-1:] or names
     found = set()
@@ -329,9 +354,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
             heard = captions_fn(video, lang, folder)
-            got = (turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
+            got = (turns_en(heard, name, called=cc in CALLED) if lang == "en"
+                   else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
+            if out and cc in CALLED:
+                break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))
 

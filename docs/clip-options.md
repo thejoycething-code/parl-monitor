@@ -222,6 +222,21 @@ request to that player is sent to `/Player/Error`. There is no PlaybackModel lik
 Getting round an embed-only check would be getting round an access check, so we don't. Attached videos are
 still cut (trim-only). Live test, 2 December: Zaynub Akbar 11:04 to 12:09; Sioned Williams 12:09 to 14:25.
 
+## Northern Ireland: the Assembly by name (5 December 2026)
+
+"clip <MLA> on <day>, Northern Ireland Assembly" (or Stormont, or MLA) is cut from the Assembly's own YouTube
+channel (UCS9L9LsgGfUkXLVv2uIatzg), which posts every plenary ("Plenary Session - Tuesday 01 December 2026") and
+each committee. niassembly.tv (WordPress, robots.txt allows all) only embeds that channel. The day's plenary is
+heard first; the Speaker calls each member by name ("I call Cara Hunter to move the motion"), so a turn runs
+from the words after the name to the next "I call" (src/es_youtube.turns_en, `called`). Committees and the
+Question Time excerpts are only searched when the plenary has no turn. The party comes from ni_members.
+
+The Assembly's copyright guidelines want formal agreement from its Communications Office for any reproduction
+of its broadcasts, and we have none. Per Chris's rule (4 December, "Assume permission we don't need to
+email"), it is built anyway: trim-only, no logo, no crop, and every reply (by name or from an attached file)
+carries a one-line warning from the entry's `warning`. Live test, 1 December: Cara Hunter (SDLP), 2:03:07
+into the plenary, to the next call at 2:23:56.
+
 ## United States: the states, the territories and the Senate (5 December 2026)
 
 Chris, 5 December 2026: "I want US congress and all local legislatures too".
