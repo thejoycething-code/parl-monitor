@@ -153,8 +153,10 @@ class Spec:
     def __init__(self, cc, name, div_sql, positions, roster, yea, nay, abstain=(),
                  refs=None, hint=None, labels=("Yes", "No"), derived=None,
                  watchlist=None, extra_watched=None, chambers=None, note="", own_key=None,
-                 scope=None):
+                 scope=None, div_fallback=None):
         self.cc, self.name = cc, name
+        # Read when div_sql fails on an older store (a column not there yet).
+        self.div_fallback = div_fallback
         self.div_sql, self.positions_sql, self.roster_sql = div_sql, positions, roster
         self.yea = {fold(x) for x in yea}
         self.nay = {fold(x) for x in nay}
@@ -492,16 +494,37 @@ SPECS = {
         "mx", "Mexico",
         "SELECT division_key AS key, chamber, date, title AS question, title AS subject, areas, tier, "
         "ini_keys, votaciont, NULL AS result, favor AS yes, contra AS no, abstencion AS abstain "
-        "FROM mx_divisions",
+        "FROM mx_divisions "
+        # The Senate's (a store whose mx_sen_divisions predates its areas
+        # columns falls back to the Chamber alone: Spec.div_fallback).
+        # The Senate's roll calls from SIL (tools/mx_senate.py, 5 December 2026). A
+        # vote stored one senator short carries the monitor's asterisk in its
+        # question (src/prov_store.PARTIAL).
+        "UNION ALL SELECT division_key AS key, 'senado' AS chamber, date, "
+        "COALESCE(title, '') || CASE WHEN tally_note LIKE '*%' THEN ' *' ELSE '' END AS question, "
+        "title AS subject, COALESCE(areas, '[]') AS areas, tier, NULL AS ini_keys, NULL AS votaciont, "
+        "NULL AS result, favor AS yes, contra AS no, abstencion AS abstain FROM mx_sen_divisions",
         "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, v.party, "
-        "v.position FROM mx_votes v LEFT JOIN mx_members m USING (member_key) WHERE v.division_key=?",
+        "v.position FROM mx_votes v LEFT JOIN mx_members m USING (member_key) WHERE v.division_key=?1 "
+        "UNION ALL SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, v.party, "
+        "v.position FROM mx_sen_votes v LEFT JOIN mx_sen_members m USING (member_key) "
+        "WHERE v.division_key=?1",
         "SELECT member_key AS member_id, name, party, 'diputados' AS chamber, "
         "CASE WHEN legislature = (SELECT MAX(legislature) FROM mx_members) THEN 1 ELSE 0 END "
-        "AS sitting FROM mx_members",
+        "AS sitting FROM mx_members "
+        "UNION ALL SELECT member_key AS member_id, name, party, 'senado' AS chamber, "
+        "CASE WHEN legislature = (SELECT MAX(legislature) FROM mx_sen_members) THEN 1 ELSE 0 END "
+        "AS sitting FROM mx_sen_members",
         ("A favor",), ("En contra",), ("Abstención", "Abstencion"),
         refs=lambda r: _json_list(r["ini_keys"]), extra_watched=_mx_watched,
         labels=("A favor", "En contra"), watchlist=_edition_watchlist("mx"),
-        chambers={"diputados": "Cámara de Diputados", "dip": "Cámara de Diputados"}),
+        chambers={"diputados": "Cámara de Diputados", "dip": "Cámara de Diputados",
+                  "senado": "Senado", "sen": "Senado"},
+        div_fallback="SELECT division_key AS key, chamber, date, title AS question, title AS subject, "
+                     "areas, tier, ini_keys, votaciont, NULL AS result, favor AS yes, contra AS no, "
+                     "abstencion AS abstain FROM mx_divisions",
+        note="Senate roll calls from Gobernación's SIL. * One senator's vote on that division is "
+             "unknown (SIL's list falls one short of its own tally); the names listed are trusted."),
     "hu": Spec(
         "hu", "Hungary",
         "SELECT d.vote_ts AS key, 'ogy' AS chamber, d.date, "
@@ -899,9 +922,21 @@ def _rows(conn, sql, params=()):
         return []
 
 
+def div_source(conn, cc):
+    """The spec's div_sql, or its div_fallback when this store cannot run it
+    yet (an older store without a column div_sql reads)."""
+    spec = SPECS[cc]
+    if spec.div_fallback and conn is not None:
+        try:
+            conn.execute("SELECT * FROM ({0}) LIMIT 0".format(spec.div_sql)).fetchall()
+        except sqlite3.OperationalError:
+            return spec.div_fallback
+    return spec.div_sql
+
+
 def divisions(conn, cc):
     """Every division of a country's store, as dicts, oldest first."""
-    rows = _rows(conn, SPECS[cc].div_sql)
+    rows = _rows(conn, div_source(conn, cc))
     rows.sort(key=lambda r: (str(r.get("date") or ""), str(r["key"])))
     for r in rows:
         r["key"] = str(r["key"])

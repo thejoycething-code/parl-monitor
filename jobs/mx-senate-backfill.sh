@@ -23,6 +23,9 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico Senate backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
+# Areas for every stored vote, offline, from SIL's titles (a taxonomy-es change
+# reaches the old votes too; 5 December 2026).
+python3 tools/mx_senate.py --reclassify || exit 1
 rc=0
 python3 tools/mx_senate.py --legislatures ${MX_SENATE_LEGS:-66 65 64 63 62 61} \
   --budget-seconds "${MX_SENATE_SECONDS:-10800}"

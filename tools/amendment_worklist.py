@@ -76,7 +76,7 @@ def store_rows(conn, cc, key):
     if conn is None:
         return {}, {}
     spec = c5.SPECS[cc]
-    got = _rows(conn, "SELECT * FROM ({0}) WHERE key = ?".format(spec.div_sql), (key,))
+    got = _rows(conn, "SELECT * FROM ({0}) WHERE key = ?".format(c5.div_source(conn, cc)), (key,))
     table, col = TABLES[cc]
     raw = _rows(conn, "SELECT * FROM {0} WHERE {1} = ?".format(table, col), (key,))
     return (got[0] if got else {}), (raw[0] if raw else {})
