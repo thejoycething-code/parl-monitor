@@ -98,7 +98,7 @@ def candidates(rows):
             item = {"kind": "votes", "house": house, "date": None}
         else:
             continue
-        key = "{0}-{1}".format(item["house"], name)
+        key = "{0}-{1}".format(item["house"], name.lower())
         caps = out[key]["captures"] if key in out else []
         caps.append((ts, url))
         if key not in out or ts > out[key]["ts"]:
@@ -121,7 +121,7 @@ def pdf_text(raw):
 
 
 def read_files(conn):
-    return {r[0][len("tas-wayback:"):] for r in conn.execute(
+    return {r[0][len("tas-wayback:"):].lower() for r in conn.execute(
         "SELECT source FROM aus_reads WHERE source LIKE 'tas-wayback:%'")}
 
 

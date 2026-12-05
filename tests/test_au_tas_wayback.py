@@ -122,6 +122,19 @@ class HansardAndListingTests(unittest.TestCase):
         self.assertEqual((item["ts"], item["url"]), ("20230323190708", old))
         self.assertEqual(len(Client.asked), 2)
 
+    def test_captures_of_one_file_join_whatever_the_case_of_its_name(self):
+        todo = W.candidates([
+            ("20250101000000", "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0001/1/VOP004220824.pdf"),
+            ("20230314034236", "https://www.parliament.tas.gov.au/lc/proceedings/2022/Votes/vop004220824.pdf")])
+        self.assertEqual(len(todo), 1)
+        self.assertEqual(len(next(iter(todo.values()))["captures"]), 2)
+
+    def test_files_read_under_a_mixed_case_key_stay_read(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        W.note(conn, "LC-VOP031241120.pdf", "2026-12-05", 3, "ok")
+        self.assertIn("lc-vop031241120.pdf", W.read_files(conn))
+
     def test_the_last_error_is_raised_when_no_capture_serves(self):
         from src.http import FetchError
 
