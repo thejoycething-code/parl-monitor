@@ -425,6 +425,28 @@ class BackfillLoopTests(unittest.TestCase):
         self.assertIn('nothing read this pass; waiting', src)
         self.assertIn('SOCIAL_IDLE_WAIT_MAX:-14400', src)
 
+    def test_the_loop_stops_when_the_backlog_grows_while_x_refuses(self):
+        # 28 Nov to 4 Dec 2026: the weekly added links, so the unread count
+        # never stayed EQUAL and the loop asked X for 5 days without a pause.
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            tools = os.path.join(tmp, "parl-monitor", "tools")
+            os.makedirs(tools)
+            with open(os.path.join(tools, "mini_run.sh"), "w") as fh:
+                fh.write("#!/bin/bash\nexit 0\n")
+            with open(os.path.join(tools, "social_posts.py"), "w") as fh:
+                fh.write("import os\np = os.path.join(os.path.dirname(__file__), 'n')\n"
+                         "n = int(open(p).read()) if os.path.exists(p) else 100\n"
+                         "open(p, 'w').write(str(n + 5))\nprint(0, n)\n")
+            env = dict(os.environ, RUNNER=tmp, SOCIAL_IDLE_WAIT="0", SOCIAL_IDLE_STOP="3",
+                       SOCIAL_LOOP_MAX="20")
+            out = subprocess.run(["bash", os.path.join(ROOT, "tools", "social_backfill_loop.sh")],
+                                 env=env, capture_output=True, text=True, timeout=60)
+        self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+        self.assertIn("3 passes in a row read nothing", out.stdout)
+        self.assertEqual(out.stdout.count("social backfill: pass "), 3)
+
     def test_the_job_passes_the_requeue_day_through(self):
         src = open(os.path.join(ROOT, "jobs", "social-backfill.sh")).read()
         self.assertIn('--requeue-unavailable "$SOCIAL_REQUEUE_SINCE"', src)
