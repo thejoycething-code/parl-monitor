@@ -136,6 +136,15 @@ LATAM_CHANNELS = {
     "gt": ("UCg27KalFYqF2nRpR129L4Nw", "Congreso de la República de Guatemala", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
+# The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
+# stream, in English (5 December 2026, the coordinator's relay of Chris's "the UN and EU's various debates and
+# chambers"). Undated titles ("MEPs address rising security threats ..."): the stream's own date places them.
+# Its chairs call each speaker in many ways ("The next speaker is Mr Tonin.", "I give the floor to Mr Mincev.",
+# "Thank you. Susanna Ceccardi."): the captions' change of speaker (">>") just after the name is the handover.
+EU_CHANNELS = {
+    "eu": ("UCvU4p_w08osQsrNi_I4ZtDA", "European Parliament", "en"),
+}
+CHANNELS.update(EU_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
 SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
@@ -143,7 +152,8 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            # TV Senado names a plenary by its business ("Senado analisa Fundo Constitucional do DF e outras
            # medidas – 2/12/26"); its committees go by their initials ("CAS analisa ...")
            "br-senado": r"\bsess[aã]o\b|\bplen[aá]rio\b|^(senado|congresso) (analisa|vota|aprova|debate)\b",
-           "do": r"sesi[oó]n|intervenci[oó]n|discurso", "gt": r"sesi[oó]n"}
+           "do": r"sesi[oó]n|intervenci[oó]n|discurso", "gt": r"sesi[oó]n",
+           "eu": r"."}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -366,7 +376,13 @@ def mark_assembly_member(words, i):
     return (0, 4) if ">>" in near or any(_w(words, k) == "please" for k in range(i + 1, i + 5)) else None
 
 
-MARKERS = {"gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
+def mark_change(words, i):
+    """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
+    the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
+    return (6, 0) if words[i][1] == ">>" else None
+
+
+MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra}
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

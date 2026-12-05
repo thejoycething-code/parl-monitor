@@ -384,6 +384,13 @@ eu:
   logo: true
   retention_days: 30
   language: null        # any of the EU's languages: detected
+  # By name and day as well (5 December 2026): the debates the Parliament streams whole on its own YouTube
+  # channel (src/es_youtube.py), English interpretation, the chair's handover before the captions' change of
+  # speaker. The YouTube link to the whole debate is the "URL link of the complete item" the terms ask for.
+  # Debates it doesn't stream there are still the file route above.
+  fetch: youtube
+  channel: UCvU4p_w08osQsrNi_I4ZtDA
+  post_credit: "© European Union, {year} – Source: European Parliament (YouTube)"
 
 ch:
   status: open

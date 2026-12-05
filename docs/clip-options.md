@@ -273,6 +273,27 @@ Still to do by this route, once a chamber's own channel is confirmed: Croatia's 
 (UCZPtjvmbCqm2Wbl2FCsXb4Q) posts every sitting day ("1 12 2026 - 13. sjednica") but without captions, so it
 needs the Sabor's own timed record instead.
 
+## The European Parliament by name; the Council, the Commission, PACE and the UN (5 December 2026)
+
+The Parliament's own YouTube channel (UCvU4p_w08osQsrNi_I4ZtDA) streams two or three of each week's plenary and
+committee debates whole, one debate a stream, with English interpretation and captions. Titles carry no date
+("MEPs address rising security threats ..."): the stream's own date places them. Its chairs hand over in many
+ways ("The next speaker is Mr Tonin.", "I give the floor to Mr Mincev.", "Thank you. Susanna Ceccardi."), so the
+handover is the captions' change of speaker (">>") with the member named in the six words before it. Debates it
+doesn't stream there stay on the file route (the Multimedia Centre's robots.txt names Claude agents). The terms
+(legal notice) allow reuse with the credit and the link to the complete item: the YouTube link is in the post.
+
+Not built, with why:
+
+- Council of the EU (video.consilium.europa.eu): robots allow; a script-driven player with no captions or speaker
+  index found, so nothing to find a minister by name. File route only.
+- The Commission's EbS (audiovisual.ec.europa.eu): robots allow; not yet looked at.
+- PACE: no robots file answered; not yet looked at.
+- The UN (webtv.un.org, Kaltura): the GA, the Security Council and the HRC are all there, but the UN's terms of
+  use allow "personal, non-commercial use, without any right to resell or redistribute them or to compile or
+  create derivative works", and the captions and transcripts sit behind a terms click-through. Needs Chris's
+  decision before anything is built.
+
 ## London: the London Assembly by name (5 December 2026)
 
 Chris, 5 December: "London Assembly Hall may make sense". The Assembly's own channel (UC_69sDBJmKpRYupEQoqQorg)

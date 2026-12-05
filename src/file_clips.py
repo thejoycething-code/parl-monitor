@@ -985,6 +985,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None)
            "clean": cd.clean(text), "settings": settings(cc, (src if src is not None else sources()).get(cc) or {}),
            "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, int(lo)),
            "date": (sitting if link is None else today).isoformat()}
+    for key in ("credit", "post_credit"):          # the European Parliament's "© European Union, {year}"
+        req["settings"][key] = (req["settings"].get(key) or "").replace("{year}", req["date"][:4])
     req["found"] = found + warned(terms_warning((src if src is not None else sources()).get(cc)))
     return req
 

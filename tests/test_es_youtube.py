@@ -453,3 +453,37 @@ class LondonAssembly(unittest.TestCase):
         got = yt.turns_en(words, "Caroline Russell", marker=yt.MARKERS["gb-lon"])
         self.assertAlmostEqual(got[0][1] - got[0][0], yt.LONGEST_TURN)
 
+
+class EuropeanParliament(unittest.TestCase):
+    """The European Parliament's debates streamed whole on its own channel (5 December 2026)."""
+
+    def test_the_name_before_the_change_of_speaker(self):
+        words = (said("Thank you, Commissioner. The next speaker is Pascual de la Parte. >> President, Commissioner,", 0.0)
+                 + said("of the Union. Thank you very much. >> Thank you. Susanna Ceccardi. >> Thank you, President.", 60.0)
+                 + said("all of us. >> Thank you. And I give the floor to Mr. Tonin. >> Colleagues,", 120.0))
+        parte = yt.turns_en(words, "Pascual de la Parte", marker=yt.MARKERS["eu"])
+        self.assertEqual(len(parte), 1)
+        self.assertGreater(parte[0][0], 6.0)                # from the speech, not the chair's handover
+        self.assertLess(parte[0][1], 67.0)                  # to the chair's "Thank you"
+        self.assertEqual(len(yt.turns_en(words, "Susanna Ceccardi", marker=yt.MARKERS["eu"])), 1)
+        self.assertEqual(len(yt.turns_en(words, "Alessandro Tonin", marker=yt.MARKERS["eu"])), 1)
+
+    def test_naming_credit_and_title(self):
+        from src import livewatch as lw
+        self.assertEqual(fc.named_country("clip David McAllister on 24 November, European Parliament"), "eu")
+        self.assertEqual(lw.who_of({"name": "David McAllister", "party": "", "house": "European Parliament"}),
+                         "David McAllister")
+        self.assertEqual(lw.who_of({"name": "David McAllister", "party": "EPP", "house": "European Parliament"}),
+                         "EPP MEP David McAllister")
+        self.assertEqual(fc.sources()["eu"]["channel"], yt.CHANNELS["eu"][0])
+
+
+    def test_the_credit_names_the_sittings_year(self):
+        import datetime
+        import sqlite3
+        req = fc.es_yt_floor({"text": "clip David McAllister on 24 November, European Parliament"},
+                             sqlite3.connect(":memory:"), today=datetime.date(2026, 12, 5),
+                             speeches=lambda cc, d, n: [{"video": "6Zj_v-xPT1s", "title": "MEPs address",
+                                                         "at": 1540.0, "end": 1616.0}])
+        self.assertEqual(req["settings"]["credit"], "© European Union, 2026 – Source: European Parliament")
+        self.assertNotIn("{year}", req["settings"]["post_credit"])
