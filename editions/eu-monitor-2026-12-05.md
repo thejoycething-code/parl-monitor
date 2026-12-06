@@ -963,4 +963,4 @@ Secondary legislation: Delegated acts and RPS measures: the EP's procedures and 
 ### Coverage notes
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/eu.py: the European Parliament's foreseen plenary activities (Open Data API) and its committees' meetings (eMeeting), read by tools/eu_agenda.py and tools/eu_committees.py), 5 row(s) on our ground or watched to Sun 7 Feb; agenda read Sat 5 Dec (agenda run 2026-12-05), 152 point(s), 1 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (3 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
