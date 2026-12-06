@@ -187,6 +187,28 @@ class Walk(unittest.TestCase):
         self.assertFalse(s.owed(conn, 66, 9, "2025-03-04", "2026-12-03", held))
 
 
+class HistoryFirst(unittest.TestCase):
+    """Unread sessions of every legislature before the recent re-checks,
+    except on Sunday's run (6 December 2026)."""
+
+    def order(self, today):
+        todo = {66: ([(1, "2026-12-01")], [(2, "2026-11-25")]),
+                65: ([(3, "2022-02-01")], [])}
+        read = []
+        with mock.patch.object(s, "legislature_todo", side_effect=lambda run, leg: todo[leg]), \
+                mock.patch.object(s, "read_session",
+                                  side_effect=lambda run, leg, ses, d: read.append(ses)):
+            run = s.Run(None, None, today, drain.Budget(600), log=lambda *a: None)
+            s.read_all(run, [66, 65])
+        return read
+
+    def test_weekday_reads_history_before_rechecks(self):
+        self.assertEqual(self.order("2026-12-07"), [1, 3, 2])
+
+    def test_sunday_rechecks_first(self):
+        self.assertEqual(self.order("2026-12-06"), [2, 1, 3])
+
+
 class Refusal(unittest.TestCase):
     """SIL's 'page can't be displayed' page (25 November 2026, after about 290
     requests at one a second) stops the run with a gap; nothing is marked read."""
