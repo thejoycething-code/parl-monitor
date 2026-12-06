@@ -164,7 +164,7 @@ def turns_nu(words, name, riding, ridings=()):
             continue
         start = words[min(k, len(words) - 1)][0] + 0.3
         end = words[calls[n + 1][0] - 1][0] if n + 1 < len(calls) else start + NU_OPEN
-        end = min(end, start + NU_LONGEST)
+        end = yt.closing(words, start, min(end, start + NU_LONGEST))
         if end - start > 5:
             found.append((start, end))
     return found

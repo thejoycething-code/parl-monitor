@@ -1473,7 +1473,7 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
     req["found"] = "%s (the member for %s) in %s, %s, %s to %s into the sitting%s" % (
-        name, riding, house[4:], last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        name, riding, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
     return req
 

@@ -840,9 +840,26 @@ def turns_riding(words, riding, ridings=(), called_only=False):
         start = words[min(first, len(words) - 1)][0] + 0.5
         end = words[stop][0] if stop < len(words) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
+        if after is None:   # words heard: the member's own closing "Thank you, Madam Speaker." ends it
+            end = closing(words, start, end)
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
+
+
+def closing(words, start, end):
+    """In a sitting's words as heard (no change-of-speaker marks), the end of the member's last "Thank you,
+    Madam Speaker." / "Thank you, Mr. Speaker." between a minute into the turn and `end`, else `end` (New
+    Brunswick, 4 December 2026: the Speaker's next call came after the vote's business, not the speech)."""
+    k = len(words) - 1
+    while k >= 2 and words[k][0] > end:
+        k -= 1
+    while k >= 2 and words[k][0] > start + 60:
+        if (_w(words, k) == "speaker" and _w(words, k - 2) == "you" and _w(words, k - 3) == "thank"
+                and _w(words, k - 1) in ("madam", "mr", "mister", "madame")):
+            return min(end, words[k][0] + 1.5, words[k + 1][0] if k + 1 < len(words) else end)
+        k -= 1
+    return end
 
 
 def captions(video, lang, folder):

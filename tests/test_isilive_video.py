@@ -127,3 +127,16 @@ class Nunavut(unittest.TestCase):
         ws = [(float(k), w) for k, w in enumerate("Congratulations to Ms. Hana Angutialuk, member for Ivy League, "
                                                    "on this tremendous success".split())]
         self.assertEqual([], iv.nu_calls(ws))
+
+
+class Closing(unittest.TestCase):
+    def test_a_heard_turn_ends_at_the_members_own_thanks(self):
+        from src import es_youtube as yt
+        text = ("I recognize the member for Tantramar. Thank you, Madam Speaker. I'm rising to speak "      # as Whisper
+                + "words " * 200 + "not voting on it today. Thank you, Madam Speaker. Any other speakers on the "
+                "amendment? If not, it has been moved by the member for Fredericton-Grand Lake " + "vote " * 300)
+        ws = [(k * 0.5, w) for k, w in enumerate(text.split())]
+        (a, b), = yt.turns_riding(ws, "Tantramar", ["Tantramar", "Fredericton-Grand Lake"], called_only=True)
+        said = " ".join(w for t, w in ws if a <= t <= b)
+        self.assertIn("not voting on it today", said)
+        self.assertNotIn("Any other speakers", said)
