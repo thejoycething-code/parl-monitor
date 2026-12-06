@@ -339,9 +339,15 @@ ca-nb:
     legnb.ca disclaimer: content may be reproduced for educational purposes,
     private study, research or reporting without permission, provided it is
     not presented as an official version. Nothing video-specific. The MP4s
-    sit on video.isilive.ca, whose robots.txt disallows everything: file only.
+    sit on video.isilive.ca, whose robots.txt disallows everything; Chris, 6
+    December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut
+    video host", so a requested sitting's MP4 is read past it (clip video
+    only, our own user agent, one file at a time) and heard on the Mini
+    (src/isilive_video.py, src/heard.py).
   terms_url: "https://www.legnb.ca/en/disclaimer"
   credit: "Video: Legislative Assembly of New Brunswick"
+  basis: fair-dealing
+  fetch: isilive
   logo: true
   retention_days: 30
   language: [en, fr]    # English or French per speech: the likelier of the two
@@ -4135,3 +4141,22 @@ mx-tam:
   logo: true
   retention_days: 30
   language: es
+
+ca-nu:
+  # Chris, 6 December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut video host". Each
+  # sitting day's English-interpretation MP4 (video.isilive.ca/download/nunavut/YYYY/YYYY-MM-DD-eng.mp4,
+  # listed on assembly.nu.ca/webcasts) is read past the host's robots.txt for requested clips only and heard
+  # on the Mini (src/isilive_video.py, src/heard.py); no reuse terms of the Assembly's own found (ca-terr).
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Legislative Assembly of Nunavut (assembly.nu.ca webcasts, English interpretation)"
+  fetch: isilive
+  terms: >-
+    No reuse terms found (3 December 2026). Built under Chris's rule of 6
+    December 2026 (fair dealing, requested clips only). Credit the Assembly.
+  credit: "Video: Legislative Assembly of Nunavut"
+  post_credit: "Video: Legislative Assembly of Nunavut"
+  logo: true
+  retention_days: 30
+  language: en

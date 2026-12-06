@@ -1,0 +1,100 @@
+"""New Brunswick's and Nunavut's sittings by name (src/isilive_video.py, file_clips.isilive_floor): the day's
+MP4 found from each Legislature's webcast pages, heard on request (src/heard.py), and the Speaker's call read
+by riding. The words are those Whisper heard in New Brunswick's sitting of 4 December 2026 (6 December)."""
+
+import datetime
+import json
+import os
+import unittest
+
+from src import file_clips as fc
+from src import heard
+from src import isilive_video as iv
+
+HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "isilive")
+DAY = datetime.date(2026, 12, 4)
+RIDINGS = [("Megan Mitton", "Tantramar"), ("Kris Austin", "Fredericton-Grand Lake"),
+           ("David Coon", "Fredericton South-Silverwood"), ("Mike Dawson", "Miramichi West"),
+           ("Michelle Conroy", "Miramichi East"), ("Ross Wetmore", "Oromocto-Sunbury"),
+           ("Tammy Scott-Wallace", "Albert-Riverview"), ("Bill Hogan", "Woodstock-Hartland")]
+
+
+def page(name):
+    with open(os.path.join(HERE, name), "rb") as fh:
+        return fh.read()
+
+
+def get(url):
+    return {iv.NB_LIST: page("legnb-webcasts.html"), iv.NB_PAGE % "1289": page("legnb-webcast-1289.html"),
+            iv.NU_LIST: page("nunavut-webcasts.html")}[url]
+
+
+def heard_words(_key):
+    with open(os.path.join(HERE, "nb-2026-12-04-heard.json"), encoding="utf-8") as fh:
+        return [tuple(w) for w in json.load(fh)]
+
+
+class Pages(unittest.TestCase):
+    def setUp(self):
+        iv._last[0] = 0.0
+        self.sleep, iv.NB_DELAY = iv.NB_DELAY, 0.0
+
+    def tearDown(self):
+        iv.NB_DELAY = self.sleep
+
+    def test_new_brunswick_sitting_file(self):
+        days = iv.nb_sittings(page("legnb-webcasts.html").decode())
+        self.assertIn(("1289", DAY), days)
+        self.assertNotIn("1287", [w for w, _d in days])           # a committee
+        self.assertEqual("https://video.isilive.ca/download/gnb/sessions/61-3/2026-12-04_flr.mp4",
+                         iv.sitting("ca-nb", DAY, get=get))
+        self.assertIsNone(iv.sitting("ca-nb", datetime.date(2026, 12, 6), get=get))
+
+    def test_nunavut_english_file(self):
+        self.assertEqual("https://video.isilive.ca/download/nunavut/2026/2026-11-05-eng.mp4",
+                         iv.sitting("ca-nu", datetime.date(2026, 11, 5), get=get))
+
+    def test_the_crawl_delay_is_kept(self):
+        iv.NB_DELAY, slept = 10.0, []
+        ticks = iter([100.0, 100.0, 103.0, 103.0])
+        iv._last[0] = 0.0
+        iv._polite(iv.NB_LIST, get, sleep=slept.append, clock=lambda: next(ticks))
+        iv._polite(iv.NB_LIST, get, sleep=slept.append, clock=lambda: next(ticks))
+        self.assertEqual([7.0], slept)
+
+
+class Request(unittest.TestCase):
+    def setUp(self):
+        iv._last[0] = 0.0
+        self.sleep, iv.NB_DELAY = iv.NB_DELAY, 0.0
+
+    def tearDown(self):
+        iv.NB_DELAY = self.sleep
+
+    def test_queued_when_not_yet_heard(self):
+        asked = []
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.append((key, source["url"]))
+            raise heard.Queued("Queued: %s" % label)
+        with self.assertRaises(heard.Queued):
+            fc.isilive_floor({"text": "clip Megan Mitton in the New Brunswick Legislature on 4 December"}, None,
+                             today=datetime.date(2026, 12, 6), get=get, heard_words=lambda k: None, ask=ask,
+                             ridings=RIDINGS)
+        self.assertEqual([("ca-nb-2026-12-04", "https://video.isilive.ca/download/gnb/sessions/61-3/2026-12-04_flr.mp4")],
+                         asked)
+
+    def test_found_by_riding_once_heard(self):
+        req = fc.isilive_floor({"text": "clip Megan Mitton in the New Brunswick Legislature on 4 December"}, None,
+                               today=datetime.date(2026, 12, 6), get=get, heard_words=heard_words, ridings=RIDINGS)
+        self.assertEqual(("isilive", "ca-nb"), (req["kind"], req["country"]))
+        self.assertTrue(585 < req["from_s"] < 600 and req["to_s"] > req["from_s"] + 30)
+        self.assertIn("Megan Mitton (the member for Tantramar)", req["found"])
+        self.assertIn("video.isilive.ca", fc.sources()["ca-nb"]["terms"])
+
+    def test_not_about_them(self):
+        self.assertIsNone(fc.isilive_floor({"text": "clip Doug Ford in the Ontario Legislature on 4 December"}, None))
+
+
+if __name__ == "__main__":
+    unittest.main()

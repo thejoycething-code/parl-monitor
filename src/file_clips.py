@@ -107,6 +107,7 @@ NAMED = [
     ("ca-ns", r"\b(nova scotia)\b"),
     ("ca-pe", r"\b(prince edward island|p\.?e\.?i\.?)\b"),
     ("ca-sk", r"\b(saskatchewan)\b"),
+    ("ca-nu", r"\bnunavut\b"),
     ("ca-terr", r"\b(yukon|northwest territories|nunavut)\b"),
     ("ca", r"\b(canada|canadian|ottawa|parlvu|senvu|house of commons of canada|question period)\b"),
     ("nl-ek", r"\b(eerste kamer|dutch senate|senaat)\b|eerstekamer\.nl"),
@@ -158,7 +159,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador",
+NAMES = {"de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -1412,6 +1413,64 @@ def us_ca_floor(tag, conn, today=None, src=None, find=None):
     return req
 
 
+def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, ridings=None):
+    """A member's speech in New Brunswick's or Nunavut's Legislature by name and day: the sitting's own MP4
+    (src/isilive_video.py), heard on the Mini on first request (src/heard.py) and read for the Speaker's call
+    by riding -> the request, or raises heard.Queued while the sitting is being heard; None when the message
+    is about neither."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import isilive_video as iv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc == "ca-terr" and re.search(r"\bnunavut\b", text, re.I):
+        cc = "ca-nu"
+    if cc not in iv.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = iv.HOUSES[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the member (\"clip <name> in %s on 4 December\")." % house)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s on 4 December, %s\")." % (name, house))
+    roster = ridings if ridings is not None else _prov_ridings(conn, cc)
+    riding = esm_match(roster, name)
+    if not riding:
+        raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
+                         "Give their full name as the Assembly lists it." % (name, house))
+    try:
+        mp4 = iv.sitting(cc, last, get=get or iv._get)
+    except OSError as e:
+        raise ValueError("%s's webcasts didn't answer (%s)." % (house[4:].capitalize(), e))
+    if not mp4:
+        raise ValueError("%s has no sitting on %s among its webcasts." % (house[4:].capitalize(), last.strftime("%-d %B")))
+    k = iv.key(cc, last)
+    words = (heard_words or heard.words)(k)
+    if words is None:
+        (ask or heard.ask)(k, {"url": mp4, "lang": "en"}, "%s's sitting of %s" % (house[4:], last.strftime("%-d %B")),
+                           tag=tag, seconds=6 * 3600)
+    got = yt.turns_riding(words, riding, [r for _n, r in roster], called_only=True)
+    if not got:
+        raise ValueError("I couldn't hear %s (the member for %s) called in %s's sitting of %s. Ministers are called "
+                         "by office: send the times instead (\"from 1:02:10 to 1:05:00\")."
+                         % (name, riding, house[4:], last.strftime("%-d %B")))
+    lo, hi = max(got, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    member = {"id": "", "name": name, "party": "", "seat": riding, "house": house[4:], "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": cc, "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s (the member for %s) in %s, %s, %s to %s into the sitting%s" % (
+        name, riding, house[4:], last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=None):
     """A delegation's turn at a public session of the Council of the EU, from the Council's own video site
     (src/consilium.py): by the delegation and day ("clip Poland at the Competitiveness Council on 4
@@ -1685,7 +1744,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "isilive_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

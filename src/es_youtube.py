@@ -756,6 +756,9 @@ def riding_score(heard, riding):
     return (sum(got) - 0.5 * sum(1 for g in got if not g), sum(got) / len(want)) if want else (-1.0, 0.0)
 
 
+CALLS = ("call", "recognize", "recognise")      # "I call the member for Redlands", "I recognize the member for ..."
+
+
 def turns_riding(words, riding, ridings=(), called_only=False):
     """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
     >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
@@ -766,9 +769,9 @@ def turns_riding(words, riding, ridings=(), called_only=False):
     marks = []
     for i in range(1, len(words)):
         if _w(words, i) in (("for", "from") if called_only else ("for",)) and _w(words, i - 1) == "member":
-            if not called_only or any(_w(words, k) == "call" for k in range(max(0, i - 5), i - 1)):
+            if not called_only or any(_w(words, k) in CALLS for k in range(max(0, i - 10), i - 1)):
                 marks.append((i, True))
-        elif called_only and _w(words, i) == "call" and _w(words, i - 1) == "i" and not any(
+        elif called_only and _w(words, i) in CALLS and _w(words, i - 1) == "i" and not any(
                 _w(words, k) == "member" for k in range(i + 1, i + 4)):
             marks.append((i, False))
         elif words[i][1] == ">>" and any(_w(words, k) in HANDOVER_TITLES for k in range(i + 1, i + 4)):
@@ -783,7 +786,12 @@ def turns_riding(words, riding, ridings=(), called_only=False):
         mine = riding_score(heard, riding)
         if mine[1] < 0.5 or any(riding_score(heard, r)[0] >= mine[0] for r in ridings if r != riding):
             continue
-        first = after + 1 if after is not None else i + 1 + len(heard)
+        if after is not None:
+            first = after + 1
+        else:       # words heard, not captions (no ">>"): the speech starts after the riding's last word heard
+            want = riding_words(riding)
+            hits = [k for k, h in enumerate(heard) if any(_like(h, w) or _like(h, w[:len(h)]) for w in want)]
+            first = i + 1 + (max(hits) + 1 if hits else len(heard))
         start = words[min(first, len(words) - 1)][0] + 0.5
         end = words[stop][0] if stop < len(words) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
