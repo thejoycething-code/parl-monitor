@@ -67,15 +67,29 @@ def due(listed, today, folder=None, look_back=LOOK_BACK_DAYS):
     return sorted(out, key=lambda v: v[2], reverse=True)
 
 
+def model():
+    """Whisper large-v3-turbo on the Mini's GPU where mlx-whisper is installed (src/heard.py), else "small" on its
+    CPU. Measured 6 December 2026 on 30 minutes of the 4 December sitting: turbo heard it in 91 s and 13 of the
+    chair's "Izvolite" handovers, small in 245 s and 12, with the names less well."""
+    from src import heard
+    return "mlx-" + heard.MLX_MODEL.split("/")[-1] if heard.engine() == "mlx" else MODEL
+
+
 def _hear(video, ffmpeg):
     """The sitting's sound -> [(seconds, word)], with Whisper's multilingual model in Croatian."""
-    from src import alignclip
     from src import es_youtube as yt
+    from src import heard
     url = yt._run(["-g", "-f", "ba/b", "https://www.youtube.com/watch?v=%s" % video]).split()[0]
+    if heard.engine() == "mlx":
+        with tempfile.TemporaryDirectory() as tmp:
+            wav = os.path.join(tmp, "sitting.wav")
+            heard._audio({"url": url}, wav, ffmpeg)
+            return heard.hear_mlx(wav, LANGUAGE)
+    from src import alignclip
     with tempfile.TemporaryDirectory() as tmp:
-        heard = alignclip.transcribe(url, os.path.join(tmp, "sitting.wav"), ffmpeg, model_size=MODEL,
-                                     language=LANGUAGE, log=lambda *_a: None)
-    return [(round(a, 2), w) for w, a, _b in heard]
+        got = alignclip.transcribe(url, os.path.join(tmp, "sitting.wav"), ffmpeg, model_size=MODEL,
+                                   language=LANGUAGE, log=lambda *_a: None)
+    return [(round(a, 2), w) for w, a, _b in got]
 
 
 def hear(video, title, day, ffmpeg, folder=None, hear_fn=None):
@@ -83,7 +97,7 @@ def hear(video, title, day, ffmpeg, folder=None, hear_fn=None):
     folder = folder or FOLDER
     os.makedirs(folder, exist_ok=True)
     got = (hear_fn or _hear)(video, ffmpeg)
-    record = {"video": video, "title": title, "day": day.isoformat(), "model": MODEL,
+    record = {"video": video, "title": title, "day": day.isoformat(), "model": model() if hear_fn is None else MODEL,
               "heard_on": datetime.date.today().isoformat(), "words": got}
     tmp = path_of(video, folder) + ".part"
     with open(tmp, "w", encoding="utf-8") as fh:
