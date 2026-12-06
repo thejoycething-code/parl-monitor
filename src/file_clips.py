@@ -1452,7 +1452,11 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     if words is None:
         (ask or heard.ask)(k, {"url": mp4, "lang": "en"}, "%s's sitting of %s" % (house[4:], last.strftime("%-d %B")),
                            tag=tag, seconds=6 * 3600)
-    got = yt.turns_riding(words, riding, [r for _n, r in roster], called_only=True)
+    if cc == "ca-nu":       # "Member for Tununiq, Mr. Kunuk.": the riding or the surname heard
+        member_name = next((n for n, r in roster if r == riding), name)
+        got = iv.turns_nu(words, member_name, riding, [r for _n, r in roster])
+    else:
+        got = yt.turns_riding(words, riding, [r for _n, r in roster], called_only=True)
     if not got:
         raise ValueError("I couldn't hear %s (the member for %s) called in %s's sitting of %s. Ministers are called "
                          "by office: send the times instead (\"from 1:02:10 to 1:05:00\")."

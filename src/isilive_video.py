@@ -9,10 +9,13 @@ the file (video.isilive.ca/download/gnb/sessions/61-3/2026-12-04_flr.mp4); assem
 Nunavut's files by day (video.isilive.ca/download/nunavut/2026/2026-11-05-eng.mp4, the English
 interpretation; "-flo" is the floor sound). Neither has captions or a timed record, so a sitting is heard on
 the Mini when first asked for (src/heard.py), and its Speaker's calls are read by riding ("I recognize the
-member for Tantramar"), as Ontario's are.
+member for Tantramar"), as Ontario's are. Nunavut's Speaker calls without "I recognize" ("Member statements.
+Member for Tununiq, Mr. Kunuk."), and Whisper mishears its ridings ("Ivy League" for Aivilik), so there the
+call is read by riding or by the surname the Speaker adds (`turns_nu`).
 """
 
 import datetime
+import difflib
 import html
 import re
 import time
@@ -79,3 +82,89 @@ def sitting(cc, day, get=_get):
 
 def key(cc, day):
     return "%s-%s" % (cc, day.isoformat())
+
+
+NU_TITLES = ("mr", "ms", "mrs", "miss", "dr")
+NU_LONGEST = 1200.0       # a member's statement or question is minutes, not the hour
+NU_OPEN = 300.0
+
+
+def _fold(w):
+    from src import es_youtube as yt
+    return yt._w([(0, w)], 0)
+
+
+def _sound(w):
+    """An Inuktitut name as heard, spelt plainly: Whisper writes "Kunuk" for Koonoo and "Tonunuk" for Tununiq."""
+    w = re.sub(r"[^a-z]", "", w or "")
+    for a, b in (("oo", "u"), ("ee", "i"), ("o", "u"), ("e", "i"), ("q", "k"), ("y", "i")):
+        w = w.replace(a, b)
+    return re.sub(r"(.)\1+", r"\1", w)
+
+
+def _near(a, b):
+    """Whisper's spelling of an Inuktitut name is the roster's ("Anguteluk", Angutialuk; "Kunuk", Koonoo)."""
+    a, b = _sound(a), _sound(b)
+    return a == b or (min(len(a), len(b)) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.75)
+
+
+def _riding_near(heard, riding):
+    """How much of the riding was heard, its words matched by sound (two heard words run together count)."""
+    from src import es_youtube as yt
+    want = yt.riding_words(riding)
+    near = list(heard) + [heard[k] + heard[k + 1] for k in range(len(heard) - 1)]
+    if not want:
+        return 0.0
+    return sum(max([difflib.SequenceMatcher(None, _sound(w), _sound(h)).ratio() for h in near] or [0.0])
+               for w in want) / len(want)
+
+
+def nu_calls(words):
+    """[(index of "for", (riding words heard), surname heard or "", index where the speech starts)]: each of the
+    Speaker's calls, "Member for Cambridge Bay, Mr. Peterson." at a sentence's start ("Member statements.
+    Member for ...", "member statement member for Baker Lake, Mr. Simailuk"), never a member's "... to Ms.
+    Angutialuk, member for Aivilik" in a speech."""
+    out = []
+    for i in range(2, len(words)):
+        if _fold(words[i][1]) != "for" or _fold(words[i - 1][1]) != "member":
+            continue
+        before = words[i - 2][1]
+        if not (before.endswith(".") or _fold(before) in ("statement", "statements", "question", "questions")):
+            continue
+        k = i + 1
+        riding = []
+        while k < len(words) and k < i + 6 and _fold(words[k][1]) not in NU_TITLES:
+            riding.append(_fold(words[k][1]))
+            if words[k][1].endswith((",", ".")):
+                k += 1
+                break
+            k += 1
+        surname = ""
+        if k < len(words) and _fold(words[k][1]) in NU_TITLES and k + 1 < len(words):
+            surname = _fold(words[k + 1][1])
+            k += 2
+        out.append((i, tuple(w for w in riding if w), surname, k))
+    return out
+
+
+def turns_nu(words, name, riding, ridings=()):
+    """The member's turns [(from, to)]: from the Speaker's call, by their riding (best among the roster's) or the
+    surname the Speaker adds, to the next call."""
+    from src import es_youtube as yt
+    want = (name or "").split()
+    surname = _fold(want[-1]) if want else ""
+    calls = nu_calls(words)
+    found = []
+    for n, (i, heard, said, k) in enumerate(calls):
+        mine = _riding_near(heard, riding)
+        other = max([_riding_near(heard, r) for r in ridings if r != riding] or [0.0])
+        if other >= 0.8 and other > mine:
+            continue        # the riding heard is plainly another member's, whatever the surname sounded like
+        if not ((mine >= 0.75 and mine > other) or (said and _near(said, surname))):
+            continue
+        start = words[min(k, len(words) - 1)][0] + 0.3
+        end = words[calls[n + 1][0] - 1][0] if n + 1 < len(calls) else start + NU_OPEN
+        end = min(end, start + NU_LONGEST)
+        if end - start > 5:
+            found.append((start, end))
+    return found

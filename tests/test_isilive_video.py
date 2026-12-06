@@ -98,3 +98,32 @@ class Request(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+NU_ROSTER = [("Brian Koonoo", "Tununiq"), ("Hannah Angootealuk", "Aivilik"), ("Fred Pedersen", "Cambridge Bay"),
+             ("Johnny Mike", "Pangnirtung"), ("David Akeeagok", "Iqaluit-Niaqqunnguu"), ("Craig Simailak", "Baker Lake"),
+             ("Gwen Healey Akearok", "Iqaluit Manirajak"), ("George Hickes", "Iqaluit-Tasiluk"),
+             ("Janet Brewster", "Iqaluit-Sinaa"), ("Gordon Kautuk", "Uqqummiut"), ("Steven Taqtu", "Quttiktuq")]
+
+
+class Nunavut(unittest.TestCase):
+    """The Speaker's calls in Nunavut's member statements of 5 November 2026, as Whisper heard them: "Member for
+    Tonunuk, Mr. Kunuk." (Tununiq, Brian Koonoo), "Member for Ivy League, Ms. Anguteluk." (Aivilik)."""
+
+    def setUp(self):
+        with open(os.path.join(HERE, "nu-2026-11-05-heard.json"), encoding="utf-8") as fh:
+            self.words = [tuple(w) for w in json.load(fh)["words"]]
+        self.ridings = [r for _n, r in NU_ROSTER]
+
+    def test_every_member_called(self):
+        got = {n: iv.turns_nu(self.words, n, r, self.ridings) for n, r in NU_ROSTER}
+        called = {n for n, t in got.items() if t}
+        self.assertEqual({"Brian Koonoo", "Hannah Angootealuk", "Fred Pedersen", "Johnny Mike", "David Akeeagok",
+                          "Craig Simailak"}, called)
+        (a, b), = got["Brian Koonoo"]
+        self.assertTrue(1025 < a < 1040 and 1100 < b < 1115)
+
+    def test_a_member_named_in_a_speech_is_not_called(self):
+        ws = [(float(k), w) for k, w in enumerate("Congratulations to Ms. Hana Angutialuk, member for Ivy League, "
+                                                   "on this tremendous success".split())]
+        self.assertEqual([], iv.nu_calls(ws))
