@@ -201,7 +201,7 @@ def run(conn, client, tax, today, budget, max_files):
             return None
     todo = candidates(rows)
     seen = read_files(conn)
-    left = sorted((k for k in todo if k not in seen), key=lambda k: (todo[k]["kind"], todo[k]["ts"]))
+    left = sorted((k for k in todo if k.lower() not in seen), key=lambda k: (todo[k]["kind"], todo[k]["ts"]))
     stats = {"files": len(todo), "read": 0, "divisions": 0, "ours": 0, "held": 0, "gaps": 0}
     for key in left[:max_files]:
         if budget.exhausted():
