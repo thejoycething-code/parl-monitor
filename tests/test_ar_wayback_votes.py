@@ -92,6 +92,22 @@ class StoreTests(unittest.TestCase):
                              "2026-12-06", arr.load_terms(), arr.empty_watchlist())
         self.assertEqual(again[0], "held")
 
+    def test_former_deputies_are_added_and_a_lossy_read_is_read_again(self):
+        self.conn.execute("DELETE FROM ar_members WHERE name='POLLEDO, CARMEN'")
+        self.assertEqual(self.store()[0], "ok")
+        W.note(self.conn, "3906", "2026-12-06", {"status": "ok", "votes": 200, "dropped": 56})
+        self.assertIn("3906", W.reread_ids(self.conn))
+        self.assertNotIn("3906", W.held_ids(self.conn))
+        deputies = ",legislador_id,id_hcdn,legislador\n0,1,9001,\"POLLEDO, Carmen\"\n"
+        status, votes, _ = W.store_page(self.conn, "3906", "x", page(3906), A.roster_index(self.conn),
+                                        AD.terms_index(self.conn), W.held_times(self.conn), "2026-12-06",
+                                        arr.load_terms(), arr.empty_watchlist(), deputies, again=True)
+        self.assertEqual(status, "ok")
+        self.assertEqual(self.conn.execute("SELECT position FROM ar_votes WHERE division_key='dip-vot-3906' "
+                                           "AND member_key='dip/VOT9001'").fetchone()[0], "AFIRMATIVO")
+        W.note(self.conn, "3906", "2026-12-06", {"status": "ok", "votes": 256, "dropped": 0, "roster": W.ROSTER})
+        self.assertIn("3906", W.held_ids(self.conn))
+
     def test_an_older_capture_serves_when_the_newest_is_missing(self):
         class Client:
             asked = []

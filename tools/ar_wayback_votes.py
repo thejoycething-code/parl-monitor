@@ -59,6 +59,10 @@ THROTTLE_S = 5.0
 MAX_PAGES = 1000
 MAX_CAPTURES = 4
 GAPS_EXIT = 3
+# 2 (6 December 2026): former deputies (1993-2009) added from votaciones-ar-datasets' list before
+# matching; a page read under 1 that lost more than REREAD_SHARE of its names is read again.
+ROSTER = 2
+REREAD_SHARE = 0.05
 POSITIONS = {"AFIRMATIVO", "NEGATIVO", "ABSTENCION", "AUSENTE", "PRESIDENTE"}
 COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
 
@@ -166,8 +170,23 @@ def held_ids(conn):
     for (key,) in conn.execute("SELECT division_key FROM ar_divisions WHERE chamber='diputados' "
                                "AND (division_key LIKE 'dip-vot-%' OR division_key LIKE 'dip-acta-%')"):
         out.add(key.rsplit("-", 1)[-1])
-    for (key,) in conn.execute("SELECT read_key FROM ar_reads WHERE read_key LIKE 'wayback-votacion/%'"):
+    for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'wayback-votacion/%'"):
         out.add(key.rsplit("/", 1)[-1])
+    return out - reread_ids(conn)
+
+
+def reread_ids(conn):
+    """Ids read under an older roster that lost names: read again (the vote and
+    the votes already stored are kept and topped up, never deleted)."""
+    out = set()
+    for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'wayback-votacion/%'"):
+        try:
+            d = json.loads(payload or "{}")
+        except ValueError:
+            continue
+        lost, got = d.get("dropped") or 0, d.get("votes") or 0
+        if d.get("status") == "ok" and d.get("roster", 1) < ROSTER and lost > REREAD_SHARE * (lost + got):
+            out.add(key.rsplit("/", 1)[-1])
     return out
 
 
@@ -196,14 +215,20 @@ def fetch(client, vid, captures, tries=MAX_CAPTURES):
     raise ValueError("no capture holds the vote table")
 
 
-def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl):
-    """Stores one vote unless another route holds it. Returns (status, votes, dropped)."""
+def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl, deputies=None, again=False):
+    """Stores one vote unless another route holds it. Returns (status, votes,
+    dropped). `deputies` (votaciones-ar-datasets' legisladores.csv) adds the
+    former deputies the page names and our roster lacks; `again` re-reads a
+    vote this reader stored before (its own time is not 'another route')."""
     header, rows = parse_page(page)
     if not header["date"] or not rows:
         return "unreadable", 0, 0
     stamp = "{0} {1}".format(header["date"], header["time"] or "")
-    if _ds().already_held(held, stamp.strip()):
+    if not again and _ds().already_held(held, stamp.strip()):
         return "held", 0, 0
+    if deputies:
+        A = _ad()._actas_tool()
+        _ds().add_former(conn, deputies, roster, today, {A._name_key(r["diputado"]) for r in rows})
     title = header["title"]
     exps = []
     arr = _ad()._rollcalls()
@@ -245,11 +270,18 @@ def run(conn, client, today, budget, max_pages, log=print):
     except FetchError as e:
         arr._gap(conn, today, "Wayback index of HCDN votes: {0}".format(str(e)[:160]))  # noqa: SLF001
         return None
+    again = reread_ids(conn)
     have = held_ids(conn)
     left = sorted((v for v in listing if v not in have), key=int, reverse=True)
+    try:
+        deputies = client.get_text(_ds().LEGISLADORES, FEED, "ar-wayback-legisladores")
+    except FetchError as e:
+        deputies = ""
+        log("  [gap] votaciones-ar-datasets deputies: {0}".format(str(e)[:120]))
     tax, wl = arr.load_terms(), arr.empty_watchlist()
     roster, terms, held = A.roster_index(conn), _ad().terms_index(conn), held_times(conn)
-    stats = {"listed": len(listing), "todo": len(left), "read": 0, "stored": 0, "held": 0, "votes": 0,
+    stats = {"listed": len(listing), "todo": len(left), "again": len(again & set(left)), "read": 0,
+             "stored": 0, "held": 0, "votes": 0,
              "dropped": 0, "gaps": 0}
     for vid in left[:max_pages]:
         if budget.exhausted():
@@ -260,9 +292,10 @@ def run(conn, client, today, budget, max_pages, log=print):
             arr._gap(conn, today, "Wayback HCDN vote {0}: {1}".format(vid, str(e)[:120]))  # noqa: SLF001
             stats["gaps"] += 1
             continue
-        status, votes, dropped = store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl)
+        status, votes, dropped = store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl,
+                                            deputies, vid in again)
         note(conn, vid, today, {"source": SOURCE, "capture": ts, "status": status, "votes": votes,
-                                "dropped": dropped, "matcher": _ad().MATCHER})
+                                "dropped": dropped, "matcher": _ad().MATCHER, "roster": ROSTER})
         stats["read"] += 1
         stats["stored"] += status == "ok"
         stats["held"] += status == "held"
@@ -290,7 +323,7 @@ def main(argv=None):
     conn.close()
     if stats is None:
         return GAPS_EXIT
-    print("ar-wayback-votes: {listed} archived vote pages listed, {todo} not held; {read} read this run "
+    print("ar-wayback-votes: {listed} archived vote pages listed, {todo} to read ({again} again for former deputies); {read} read this run "
           "({stored} stored, {held} already held), {votes} deputy votes, {dropped} unmatched names; "
           "{gaps} gap(s); {left} left".format(**stats))
     return GAPS_EXIT if stats["left"] > 0 or stats["gaps"] else 0
