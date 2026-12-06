@@ -1446,13 +1446,13 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     try:
         mp4 = iv.sitting(cc, last, get=get or iv._get)
     except OSError as e:
-        raise ValueError("%s's webcasts didn't answer (%s)." % (house[4:].capitalize(), e))
+        raise ValueError("%s's webcasts didn't answer (%s)." % ("The " + house[4:], e))
     if not mp4:
-        raise ValueError("%s has no sitting on %s among its webcasts." % (house[4:].capitalize(), last.strftime("%-d %B")))
+        raise ValueError("%s has no sitting on %s among its webcasts." % ("The " + house[4:], last.strftime("%-d %B")))
     k = iv.key(cc, last)
     words = (heard_words or heard.words)(k)
     if words is None:
-        (ask or heard.ask)(k, {"url": mp4, "lang": "en"}, "%s's sitting of %s" % (house[4:], last.strftime("%-d %B")),
+        (ask or heard.ask)(k, {"url": mp4, "lang": "en"}, "%s's sitting of %s" % (house, last.strftime("%-d %B")),
                            tag=tag, seconds=6 * 3600)
     if cc == "ca-nu":       # "Member for Tununiq, Mr. Kunuk.": the riding or the surname heard
         member_name = next((n for n, r in roster if r == riding), name)
