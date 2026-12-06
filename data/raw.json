@@ -5739,7 +5739,7 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 116070469,
+      "bytes": 117576113,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
@@ -5768,6 +5768,7 @@
         "latam-ministers",
         "member-intel",
         "ministers",
+        "mx-senate",
         "pl-agenda",
         "pl-chamber",
         "pl-govdocs",
@@ -5788,11 +5789,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14476,
-      "parts": 9,
+      "files": 14586,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-06T11:06:00Z",
-      "sha256": "be98ee856203e5f3bcc7df4c51e0dcd15c5c0f617a13f99ce84090b15fa79595"
+      "published_utc": "2026-12-06T11:44:12Z",
+      "sha256": "4eac9e39794e2828fdc5d78c1b53873d78b9214b0f0b914dde24c49914bccdf7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
