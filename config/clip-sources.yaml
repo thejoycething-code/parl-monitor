@@ -4087,3 +4087,51 @@ br-pa:
   logo: true
   retention_days: 30
   language: pt
+
+de-he:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Hessischer Landtag (its own YouTube channel, UCXSXIdD3uUFCfU3Eb1ZxLQA)"
+  fetch: youtube
+  channel: UCXSXIdD3uUFCfU3Eb1ZxLQA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Hessischer Landtag"
+  post_credit: "Video: Hessischer Landtag (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+mx-sin:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Sinaloa (its own YouTube channel, UCKR4i3Dfmplj7pguAjFbxyg)"
+  fetch: youtube
+  channel: UCKR4i3Dfmplj7pguAjFbxyg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Sinaloa"
+  post_credit: "Video: Congreso del Estado de Sinaloa (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-tam:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Tamaulipas (its own YouTube channel, UCWPwEP6CrxA2_IkJfgDfq7Q)"
+  fetch: youtube
+  channel: UCWPwEP6CrxA2_IkJfgDfq7Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Tamaulipas"
+  post_credit: "Video: Congreso del Estado de Tamaulipas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es

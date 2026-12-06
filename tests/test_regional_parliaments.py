@@ -54,6 +54,15 @@ class Handovers(unittest.TestCase):
         self.assertEqual(1, len(got))
         self.assertEqual([], yt.turns_en(ws, "Thomaz Holanda", marker=yt.MARKERS["br-ce"]))
 
+    def test_mexican_tribune(self):   # Tamaulipas, 30 November 2026; Sinaloa, 3 December 2026
+        self.one("mx-tam", "dictamen correspondiente. Tiene el uso de la tribuna la diputada Ana Laura Huerta Valdovinos. "
+                 + "Muy buenas tardes a todos " * 20 + "en el uso de la tribuna el diputado Sergio Ojeda. Gracias",
+                 "Ana Laura Huerta Valdovinos")
+        self.one("mx-sin", "Gracias, diputado. Está solicitando el uso de la voz la diputada Rosario Sarabia Soto. Con qué "
+                 + "objeto, diputada? Adelante, diputada. Con su permiso " * 10 + "Tiene la palabra el diputado Ruiz.",
+                 "Rosario Guadalupe Sarabia Soto")
+        self.assertIsNone(yt.mark_voz(said("hoy en esta tribuna atendiendo"), 2))
+
     def test_brazilian(self):   # Espírito Santo, 30 November 2026
         self.one("br-es", "Com a palavra o deputado João Coser. Senhor Presidente, peço " + "a saúde " * 20
                  + "Com a palavra o deputado Pazolini. Obrigado", "João Coser")
