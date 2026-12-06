@@ -1,0 +1,650 @@
+{
+"schema": "lsa-transcribe/composite@2",
+"key": "16579-1",
+"language": "",
+"diarization": {
+"S1": {
+"name": "Speaker 1",
+"resolved": false
+},
+"S2": {
+"name": "Speaker 2",
+"resolved": false
+},
+"S3": {
+"name": "Senator Richard Cash",
+"resolved": true
+},
+"S4": {
+"name": "Speaker 4",
+"resolved": false
+},
+"S5": {
+"name": "Senator Luke Rankin",
+"resolved": true
+},
+"S6": {
+"name": "Speaker 6",
+"resolved": false
+},
+"S7": {
+"name": "Speaker 7",
+"resolved": false
+},
+"S8": {
+"name": "Senator Larry Grooms",
+"resolved": true
+}
+},
+"entries": [
+{
+"id": 0,
+"speaker_label": "S1",
+"start": 9.54,
+"end": 15.081,
+"text": "Members of the Senate and guests will please rise as we receive our distinguished president."
+},
+{
+"id": 1,
+"speaker_label": "S2",
+"start": 79.597,
+"end": 90.466,
+"text": "The Senate will please come to order. Members and guests will remain standing while we're led in our devotion by our Chaplain followed the Pledge of Allegiance. Chaplain?"
+},
+{
+"id": 2,
+"speaker_label": "S3",
+"start": 94.753,
+"end": 186.569,
+"text": "For many of us, just a couple of days ago in worship, I dare say we heard these lines being spoken. For many, of... We heard these lines. When the day of Pentecost came, they were all together in one place. And Suddenly a sound like the blowing of a violent wind came from heaven and filled the whole house where they were sitting. From the book of Acts, chapter 2, verses 1 and 2. Bow in prayer with me, if you will. Dear Lord, as the hours and days continue to fall away, we fervently urge you to enable the power of your spirit to roar through this chamber as it did long ago on the day of Pentecost. And we pray, O blessed Lord, that by your grace you touch each senator here with a renewed awareness of your presence in this place and fill them and their aides together with a bold sense of your gracious wisdom and your unfailing love. And as a result, O God, may these leaders working together discover themselves finally able to determine the best course and the wisest decisions that will genuinely and fairly benefit and bless all of the residents of this state we love. May it be so, dear Lord. In your loving name, we humbly pray. Amen."
+},
+{
+"id": 3,
+"speaker_label": "S2",
+"start": 188.753,
+"end": 203.397,
+"text": "I pledge allegiance to the flag of the United of America, Republic for which stands, One nation, under God, indivisible, for all. For—"
+},
+{
+"id": 4,
+"speaker_label": "S2",
+"start": 206.138,
+"end": 213.58,
+"text": "…you. I'm you. Here for you. I'm here for you. Please be seated. Please be seat. Senator from Cherokee, what purpose do you rise?"
+},
+{
+"id": 5,
+"speaker_label": "S4",
+"start": 213.74,
+"end": 214.96,
+"text": "I request a call of the Senate."
+},
+{
+"id": 6,
+"speaker_label": "S2",
+"start": 215.12,
+"end": 219.862,
+"text": "A Call of the Senator has been requested, ordered, granted. Clerk, ring the bell."
+},
+{
+"id": 7,
+"speaker_label": "S2",
+"start": 277.698,
+"end": 281.265,
+"text": "Amen. A Reading clerk will call the roll of the Senate to record your presence."
+},
+{
+"id": 8,
+"speaker_label": "S1",
+"start": 284.532,
+"end": 342.772,
+"text": "Mr. Adams? Present. Present. Mr. Alexander? Present. Mr. Allen? Mr. Allen is present. Mr. Bennett is present? Mr. Blackmon? Present. Present. Mr. Bright is present. Mr. Campsen, present. Mr. Cash. Mr. Cash is present. Mr. Chaplin, present. Mr. Climer, present. Mr. Corbin, present. Mr. Cromer is present. Mr. Davis is present. Mrs. Devine is present. Mr. Elliott is present. Mr. Fernandez, Mr. Fernandez has leave. Mr. Kimbrell? Present. Mr. Garrett? Present. Mr. Goldfinch? Present. Mr. Graham? Mr. Graham is present. Mr. Grooms is present. Mr. Hembree? Mr. Hembree?"
+},
+{
+"id": 9,
+"speaker_label": "S1",
+"start": 346.856,
+"end": 408.862,
+"text": "Mr. Hembree is present. Mr. Hutto? Absent. Mr. Jackson? Present. Mr. Johnson is present. Mr. Kennedy is present, Mr. Kimbrell absent, Mr. Leber, Mr. Leber is present. Mr. Martin has leave, Mr. Massey, Mr. Massey is present. Mrs. Matthews, absent, Mr. Ott, Mr. Ott is present. Mr. Peeler, present, Mr. Rankin is present. Mr. Rickey Mott is present. Mr. Rice, present. Mr. Sabb is present, Mr. Stubbs. Mr. Stubbs is present. Mr. Sutton. Mr. Sutton is present. Mr. Tedder. Mr. Tedder is present. Mr. Turner. Mr. Turner is present. Mr. Verdin present. Mr. Walker. Absent. Mr. Williams is present. Mr. Young. Mr. Young is present. Mr. Zell is present."
+},
+{
+"id": 10,
+"speaker_label": "S2",
+"start": 422.495,
+"end": 431.622,
+"text": "Have all members recorded your vote? Your presence of all Members, recorded your presence."
+},
+{
+"id": 11,
+"speaker_label": "S2",
+"start": 442.657,
+"end": 444.638,
+"text": "Further members wishing to record your vote?"
+},
+{
+"id": 12,
+"speaker_label": "S2",
+"start": 472.619,
+"end": 474.404,
+"text": "Further members wishing to record your vote?"
+},
+{
+"id": 13,
+"speaker_label": "S2",
+"start": 480.179,
+"end": 480.939,
+"text": "The polls—"
+},
+{
+"id": 14,
+"speaker_label": "S2",
+"start": 513.417,
+"end": 527.535,
+"text": "…final call. Have all members recorded your vote in your presence? The polls are closed, the clerk will please tabulate."
+},
+{
+"id": 15,
+"speaker_label": "S2",
+"start": 532.398,
+"end": 540.24,
+"text": "We have 40 members present, a quorum of the Senate is present. Senator Formori, Senator Rankin, what purpose do you have, sir?"
+},
+{
+"id": 16,
+"speaker_label": "S5",
+"start": 540.42,
+"end": 542.38,
+"text": "Thank you, Mr. President. Unanimous consent request."
+},
+{
+"id": 17,
+"speaker_label": "S2",
+"start": 542.82,
+"end": 543.3,
+"text": "State your request."
+},
+{
+"id": 18,
+"speaker_label": "S5",
+"start": 543.3,
+"end": 584.84,
+"text": "That if and when the Senate adjourns today that we do so in memory of Joe J Halbert, 49 year old Conway resident who was tragically killed in a boating accident in the Sandpit River on Thursday morning when his boat was t-boned by another boat and participating in a bass tournament And so I would ask that we adjourn in memory and for the tragic loss to a great family man and to a great member of Conway and Horry County."
+},
+{
+"id": 19,
+"speaker_label": "S2",
+"start": 585.6,
+"end": 598.06,
+"text": "Is there objection to the unanimous consent request that we stand adjourned in his memory today? Hearing no objection, so ordered. Senator from Cherokee, what purpose do you rise?"
+},
+{
+"id": 20,
+"speaker_label": "S4",
+"start": 598.16,
+"end": 599.22,
+"text": "Unanimous consent to request."
+},
+{
+"id": 21,
+"speaker_label": "S2",
+"start": 599.4,
+"end": 600.2,
+"text": "State your request, sir."
+},
+{
+"id": 22,
+"speaker_label": "S4",
+"start": 600.36,
+"end": 603.16,
+"text": "I ask unanimous was going to say, let the Senate break for 30 minutes."
+},
+{
+"id": 23,
+"speaker_label": "S2",
+"start": 604.56,
+"end": 611.481,
+"text": "Motion to recede. All in favor say aye. Opposed, no. The ayes have it. The Senate will recede for 30 minutes."
+},
+{
+"id": 24,
+"speaker_label": "S2",
+"start": 6810.86,
+"end": 6811.22,
+"text": "You."
+},
+{
+"id": 25,
+"speaker_label": "S2",
+"start": 6876.218,
+"end": 6886.14,
+"text": "The Senate continues to be in order. The Senate continues to being in order. Senator from Darlington, what purpose do you rise?"
+},
+{
+"id": 26,
+"speaker_label": "S6",
+"start": 6887.16,
+"end": 6888.701,
+"text": "Moment of personal interest."
+},
+{
+"id": 27,
+"speaker_label": "S2",
+"start": 6889.303,
+"end": 6891.687,
+"text": "Recognize For a point of personal interest."
+},
+{
+"id": 28,
+"speaker_label": "S2",
+"start": 6897.398,
+"end": 6898.44,
+"text": "Up to five minutes."
+},
+{
+"id": 29,
+"speaker_label": "S6",
+"start": 6903.852,
+"end": 7220.2,
+"text": "I am here for our daily 250th moment in South Carolina Senate. Them sitting over at my desk these past few weeks listening to y'all talk and listening thing do other members give it we have had eloquent stories of battles of patriots versus loyalists going back and forth British troops versus continentals and this really had me thinking on what exactly was going on in my home area what was going on around in the shirra district at that time. So Society Hill, which was founded in 1736, one of the oldest inland cities in South Carolina, not as old as Camden, but still relatively old. What exactly was going on there? So I started doing some research on it, and something became quite clear. Being located in that portion of the backcountry, ooh, Being located in the back country of that portion of South Carolina, the American Revolution was not cut out as clear as it was as across the rest of the state and the rest of the colonies. Back there, it was quite truly a brother versus brother war. Individuals and households split apart going against each other for what one side saw as patriotism and the other side clearly saw as treason. Neither side was able to forgive the other. They also took this opportunity to go out and fix vendettas and get vengeance on their neighbors for wrongs that they had felt where they had been slighted in the past. It was truly a civil war taking place in the back country, in Darlington and Marlboro counties. And one of the stories that I want to tell y'all with about today, invoke to y'all, is the murder of Colonel Abel Cobb. You see, Colonel Abl Cobb was under the command of Francis Marion, working all throughout the Upper PD. The area he covered was Marlboro County, Dillon County, Marion, what is now Darlington County, that Upper PD, Chesterfield, Sherall District. Now, during this time, when people think about the Swamp Fox, What they think about is Mel Gibson's The Patriots, a group of men running around in the woods, kind of doing as they pleased, harassing Redcoats any opportunity they got. But that was not the case of what was truly happening. You see, the areas were divvied up into certain commands and certain areas. And the PD region, for the most part, fell under the jurisdiction of the Swamp Fox, and the upper PD fell under Colonel Abel Cobb. Well, there was, even back then, and our country's beginning of its birth, a lot of political squabbles going on and people posturing and trying to get the better of each other and getting in front and there was a captain that sent a letter to Colonel Cobb directing him to send forth several units to assist him and attack under the command of Thomas Sumter. Thomas Sumter technically outranked the Swamp Fox, technically outranked Francis Marion. One was a brigadier general, and the other one was a lieutenant general, if memory serves. Well, there was this big squash going back and forth, and the captain could not tell the colonel what to do, but the captain had orders from a lieutenant general, and there was just confusion going on, and ultimately, while Colonel Abel Cobb ended up being correct in the decision of not sending his men several of his men kind of slunked off anyway to participate in this fight well he saw that his term his commission as a colonel was going to be coming to an end because he had made too many enemies during this fight. So he goes and he proceeds to, during that particular campaigning season, go and root out as many of the Tories in his area as he could. It was a hard fought, long campaign going all throughout Marlboro County, Dillon County, modern-day Darlington County, going throughout the entirety of the place. And they didn't. End it Believe it or not, most of the fighting took place in the winter, not in the spring. And in the late April, he returned home. He returned to his house on the Pee Dee River, located right outside of Society Hill, and he returned there with two of his men, two men accompanied him home. Well, on the night of April, 27th, 1781, about 40 men, Tories, Pee Dee Men who were born and raised and had everything of their entire life in the PD. Region, neighbors of Colonel Cobb, met in Marion, where they proceeded to ride hard the 20-some-odd miles to Society a Hill up the PD. River, where they surrounded Colonel Abel Cobb in his home. Demanding his surrender, Colonel Abel Cobb came out to give up his sword. At this point, the story gets a little strange on what happened."
+},
+{
+"id": 30,
+"speaker_label": "S2",
+"start": 7220.5,
+"end": 7226.78,
+"text": "Senator, your time has expired. Senator from Horry, Senator Rankin, what purpose do you rise? To?"
+},
+{
+"id": 31,
+"speaker_label": "S5",
+"start": 7226.86,
+"end": 7230.1,
+"text": "Unanimous consent request to allow the speaker four more minutes."
+},
+{
+"id": 32,
+"speaker_label": "S2",
+"start": 7230.3,
+"end": 7238.68,
+"text": "Four more minutes. Is there objection to the unanimous consent request for an additional four minutes? Hearing no objection, so ordered. Senator from Darlington."
+},
+{
+"id": 33,
+"speaker_label": "S6",
+"start": 7239.52,
+"end": 7333.06,
+"text": "Some stories go that as he was coming out to surrender his sword, he was shot and killed instantly. Others say that they allowed everyone to come out and they burned the house down and then afterwards he was shoot and killed in front of his two daughters and his wife along with the two men. But what is known from multiple records, including coming from his daughters who witnessed this with their own eyes directly in front of them, that before that night was over, even though their father had surrendered, turned over his sword and had decided he was going to leave combat, that as all good gentlemen would do per the rules of war said you're supposed to do he was still killed directly in from of them his house was still torched directly in front of them, leaving their mother a widow and his two daughters homeless. Why? Because this was truly a war in the back country of brother versus brother, neighbor versus neighbor. It is not as clean, it is not as tied up in a bow as what can go on in the rest of the country, as what went on in Charleston, as what going on in Camden when those lines of red and blue faced against each other. In the PD region, it was truly murderers being tasked as soldiers. I just wanted to share that with you. It's not near as clean. Our American Revolution is not near us clean as often portrayed in the books. It truly is mercury on who was right and who was wrong. Thank you."
+},
+{
+"id": 34,
+"speaker_label": "S2",
+"start": 7333.06,
+"end": 7338.72,
+"text": "Thank you, Senator from Darlington. Senator from Kershaw, what purpose do you rest?"
+},
+{
+"id": 35,
+"speaker_label": "S7",
+"start": 7338.72,
+"end": 7339.62,
+"text": "It's Consent request."
+},
+{
+"id": 36,
+"speaker_label": "S2",
+"start": 7339.62,
+"end": 7340.42,
+"text": "State your request."
+},
+{
+"id": 37,
+"speaker_label": "S7",
+"start": 7342.08,
+"end": 7344.22,
+"text": "Would the Senator's remarks be recorded in the journal?"
+},
+{
+"id": 38,
+"speaker_label": "S2",
+"start": 7344.44,
+"end": 7358.458,
+"text": "Is there objection to the UNAM's consent request by the Senator from Kershaw that his remarks to the Senator in Darlington be placed in the Journal? Hearing no objection, so ordered. Senator from Williamsburg, what purpose do you have, sir?"
+},
+{
+"id": 39,
+"speaker_label": "S8",
+"start": 7358.478,
+"end": 7360.04,
+"text": "Mr. President, parliamentary inquiry."
+},
+{
+"id": 40,
+"speaker_label": "S2",
+"start": 7360.66,
+"end": 7361.82,
+"text": "State your inquiry, sir."
+},
+{
+"id": 41,
+"speaker_label": "S8",
+"start": 7361.94,
+"end": 7372.86,
+"text": "Mr. President, I know that we record things in the journals. Is there a way for us to capture the actual speaking voice that goes along with it? I withdraw the request."
+},
+{
+"id": 42,
+"speaker_label": "S2",
+"start": 7373,
+"end": 7395.481,
+"text": "Mr. President. The Senate is so in full. We're not to that technology quite yet. Okay. Members of the Senate, that takes us to page one on our calendar, H.5683. 8-3. Senator from Anderson, Senator Cash. Cash, what purpose do you rise, sir? I wish?"
+},
+{
+"id": 43,
+"speaker_label": "S3",
+"start": 7395.561,
+"end": 7396.221,
+"text": "To be heard on the bill."
+},
+{
+"id": 44,
+"speaker_label": "S2",
+"start": 7396.502,
+"end": 7397.883,
+"text": "You're recognized on the Bill, sir."
+},
+{
+"id": 45,
+"speaker_label": "S2",
+"start": 7408.595,
+"end": 7411.418,
+"text": "Senator from Anderson, Senator Cash is recognized."
+},
+{
+"id": 46,
+"speaker_label": "S6",
+"start": 7411.539,
+"end": 7504.266,
+"text": "Thank you, Mr. President. I come to the well today to explain why I and a number of others can no longer support this effort to move the date of our Congressional elections to August, while also redrawing Congressional maps. I come as one who has cast at least five votes since last Wednesday to move H 56 83 forward. But I can no longer support passage of this bill for one simple reason South Carolina citizens are going to the polls today and neither my conscience nor my common sense will allow me to stop an election that is already underway. For me, To me, the practical deadline for passing this bill was yesterday, Memorial Day. But because of the rules that we operate under, the earliest we could pass this bill would be tomorrow, or perhaps even Thursday, two or three days into the voting process. Also, there are 139 amendments on the desk, And if we were to amend this bill in any way, even to correct a mistake, the House would then have to reconvene and vote again, pushing the passage of the bill even farther out."
+},
+{
+"id": 47,
+"speaker_label": "S6",
+"start": 7511.435,
+"end": 7547.927,
+"text": "The deadline has passed. Voting has begun. Done It is time to conclude the matter. Now. I know there is going to be a lot of anger and frustration that we did not get the job done. I get it. Many of us are also frustrated and disappointed at what is a very unsatisfying outcome but we need to face it. The time clock for getting this done ran out and the time clock for in-person voting started at 8 30 this morning."
+},
+{
+"id": 48,
+"speaker_label": "S6",
+"start": 7551.253,
+"end": 7567.204,
+"text": "Morning. As of noon today, over 26,000 votes have already been cast, which is over twice as many votes as were cast in the entire first day of early voting in 2024."
+},
+{
+"id": 49,
+"speaker_label": "S6",
+"start": 7572.233,
+"end": 7588.387,
+"text": "I realize there are many who in good faith believe that we should forge ahead and pass this bill anyway and let the courts determine whether it is legitimate to change an election date and redraw maps even after voting has begun."
+},
+{
+"id": 50,
+"speaker_label": "S6",
+"start": 7591.252,
+"end": 7599.385,
+"text": "Gone. Obviously, I disagree, But one thing I think we can agree on is that we are at a pivotal point in this process."
+},
+{
+"id": 51,
+"speaker_label": "S6",
+"start": 7603.293,
+"end": 7643.505,
+"text": "Fellow South Carolinians, the men and women in this chamber take our responsibilities seriously. We are acutely aware of both the importance and urgency of this matter and the strong feelings that exist on both sides of this redistricting debate. I am on the Judiciary Committee, and last Wednesday we listened to six hours of public testimony. So for the sake of those who are engaged in this issue, for the sakes of those that want further understanding and clarity, I want to give a brief review of how we got to this point."
+},
+{
+"id": 52,
+"speaker_label": "S6",
+"start": 7647.953,
+"end": 7775.266,
+"text": "On April 29th, the Supreme Court of the United States handed down the Calais decision, which prohibits racially based gerrymandering. This was the catalyst for the effort to redraw South Carolina congressional maps. Maps. About a week later, on May 7th, H-5683 was filed in the South Carolina House to postpone congressional elections and redraw the maps. About a week after that, on May 13th, H-5683 passed the House Judiciary Committee. This was now two weeks after the Calais decision. The next day, Thursday, May 14th, was the last day of our regular legislative session. When the legislature adjourned at 5 p.m., Governor McMaster immediately called us back into extraordinary session. The House debated the bill and eventually got second reading on May 19th and then third reading on Wednesday, May 20th, and sent the bill to the Senate. On that very same day, the full Senate Judiciary Committee met at 2 p.m. and took public testimony well into the evening. It should be noted the Senate moved expeditiously, bypassing completely the normal subcommittee process and going straight to full committee. It Should also be noted, however, that the Judiciary Committee heard from every single person who showed up to testify on H5683. In fact, the Chairman of Judiciary, the Senator from Horry, held the sign up for testimony open until 5 p.m. to ensure that everyone who wanted to be heard was heard. Judiciary passed the bill Wednesday night and the Senate convened at noon on Thursday May 21st to take up the bill."
+},
+{
+"id": 53,
+"speaker_label": "S6",
+"start": 7778.953,
+"end": 7808.207,
+"text": "Now this was the point at which the Senate rules dictated the pace at which the bill could proceed. Because H H5683 is a redistricting bill, Senate Rule number 15 required it to be under debate for two days before a motion to cloture debate could be made, effectively making Thursday the earliest possible day to vote on the bill and get what is called second reading."
+},
+{
+"id": 54,
+"speaker_label": "S6",
+"start": 7811.593,
+"end": 7898.326,
+"text": "The only way to get around Rule 15 was to vote by a two-thirds majority to suspend the rule. On Thursday, the same day the full Senate got the bill, the Senator from Berkeley, Senator Grooms, gave notice of his intention to make a motion to suspend Rule 15. That would allow the bill to move forward a day faster. In that regard, please understand that Senate Rule 43 requires a one-day notice before the motion to Suspend Rule 15 can be made. So on Friday, May 22nd, the Senator from Berkeley made the motion, to suspend Rule 15 and speed the process up. This motion was made on two separate occasions, but it required a two-thirds majority and we were five votes short of suspending the rule. So on Thursday, May 23rd, after the bill had been under debate for two days, a cloture motion was passed to bring debate to a close, and then the bill received a favorable second reading. Absent the suspension of Rule 15, that was the fastest that the Senate could obtain a second reading."
+},
+{
+"id": 55,
+"speaker_label": "S6",
+"start": 7902.293,
+"end": 7931.326,
+"text": "The Senate then adjourned to meet on Thursday while allowing perfunctory session to continue on Senate and Monday and counting those as statewide legislative days. And you might wonder, why did we do that? Because once again, Rule 15 required that the bill be under debate for two more days before a motion to cloture debate could take place in the third reading process."
+},
+{
+"id": 56,
+"speaker_label": "S6",
+"start": 7935.874,
+"end": 8075.586,
+"text": "The cloture motion is the motion we will shortly be voting on. If the motion is successful, then following cloture, each of the 46 Senators is allowed a total of one hour each to speak on any amendments. Furthermore, all amendments must be disposed before a final third reading vote can take place. Because of the time, all of that will take, a conservative estimate is sometime on Wednesday before the speaking and voting can be completed, at which point we will be completing the second day of early voting, when tens and tens of thousands of votes have been cast with our constituents going to the polls. So in summary, without the necessary votes to suspend the rules, the fastest that the Senate could pass H5683, which it received one week ago on May 20th, would be Wednesday, May 27th. That's the fastest it could be done. I understand the anger and frustration that we could not pass a redistricting bill any faster but the rule of law is a bedrock principle of our Constitutional Republic and I will emphasize it is also a bed rock principle of conservatism. Now someone might say y'all should have done redistricting back in January And then we wouldn't be in this mess. Again, I get it. But as I said earlier, the catalyst for this current bill was the Supreme Court decision handed down on April 29th. I understand the Senate is going to get blamed for this failure, but the calendar and the rules would not allow a bill that was received on the floor on Thursday, May 21st, to be passed any faster than tomorrow, Wednesday, May 27th."
+},
+{
+"id": 57,
+"speaker_label": "S6",
+"start": 8079.573,
+"end": 8103.588,
+"text": "Which brings us to the pivotal moment of whether you believe it is wise, whether you believe it is right, of whether you can in good conscience and by common sense reasoning pass a bill that changes the election date, and redraws the maps when voting is already underway."
+},
+{
+"id": 58,
+"speaker_label": "S6",
+"start": 8106.753,
+"end": 8158.548,
+"text": "We're in the South. So I want to digress for a moment and talk about a football game to illustrate my point. Imagine, if you will, two powerhouse football teams that have a scheduled game, and yet one team has decided that they want to reschedule the game to a different date and play a different school. And so the school administration tries to make that happen in a compressed time period with game day drawing near. Meanwhile, word of a possible game change gets out. Fans are wondering what's going on. But also, in the meantime, all the routine preparations are taking place, which involve a lot of people and a lot of work."
+},
+{
+"id": 59,
+"speaker_label": "S6",
+"start": 8161.673,
+"end": 8172.307,
+"text": "Now everyone knows that if the game is called off, even the day before the game, People will adjust accordingly, although not without a lot of wasted time and effort."
+},
+{
+"id": 60,
+"speaker_label": "S6",
+"start": 8176.373,
+"end": 8203.307,
+"text": "But Can anyone imagine the administration finally making the deal to reschedule the game date and the opponent after the fans are in their seats? After the game has already started? Would that make sense to anyone? One Is that reasonable? Is there any precedent for handling a football game that way once it has begun?"
+},
+{
+"id": 61,
+"speaker_label": "S6",
+"start": 8207.194,
+"end": 8238.866,
+"text": "Yesterday was a memorial day, a solemn day of remembering the ultimate sacrifice made by some so that all enjoy the blessings of Liberty. It is a fitting time at which to have this debate to ponder the choice that is before us Because we know by long experience that a free and fair election is not some insignificant event that we should take for granted. It is an essential element in the fabric of our Constitutional Republic."
+},
+{
+"id": 62,
+"speaker_label": "S6",
+"start": 8242.432,
+"end": 8273.066,
+"text": "We'll close by saying this. I have looked and I have had staff do some research. As far as I can tell, there is no historical precedent for a legislature to change the date of an election and redraw the maps once the voting has begun. No precedent, not in the history of South Carolina, not in any state."
+},
+{
+"id": 63,
+"speaker_label": "S6",
+"start": 8277.813,
+"end": 8286.965,
+"text": "Many of us, myself included, do not want to be a party to creating such a precedent."
+},
+{
+"id": 64,
+"speaker_label": "S6",
+"start": 8290.533,
+"end": 8297.827,
+"text": "Thank you, Mr. President. I will be voting no to cloture."
+},
+{
+"id": 65,
+"speaker_label": "S2",
+"start": 8300.713,
+"end": 8307.48,
+"text": "Thank you, Senator, from Anderson. Senator Cash. Senator from Berkeley. Senator Grooms, What purpose do you rise to?"
+},
+{
+"id": 66,
+"speaker_label": "S8",
+"start": 8307.56,
+"end": 8308.04,
+"text": "Speak to the amendment."
+},
+{
+"id": 67,
+"speaker_label": "S2",
+"start": 8309.22,
+"end": 8309.98,
+"text": "On the bill."
+},
+{
+"id": 68,
+"speaker_label": "S8",
+"start": 8310.38,
+"end": 8310.88,
+"text": "On the build."
+},
+{
+"id": 69,
+"speaker_label": "S2",
+"start": 8310.94,
+"end": 8320.08,
+"text": "Recognized. To Speak on the bill, Senator. While the Senator from Berkeley comes to the floor, to the podium, Senator from Charleston, Senator Camps, and what purpose do you rise, sir?"
+},
+{
+"id": 70,
+"speaker_label": "S5",
+"start": 8320.54,
+"end": 8321.36,
+"text": "Unanimous consent."
+},
+{
+"id": 71,
+"speaker_label": "S2",
+"start": 8321.36,
+"end": 8344.1,
+"text": "Request for the remarks of the Senator to be recorded in the journal. Is there objection? Senator, unanimous consent. Request from Senator Charles and Senator Kampson that the remarks from the Senator from Anderson and Senator Cash be placed in the journal here. No objection. So ordered. Senator from Berkeley, Senator Grooms is recognized on H 56. 83. Mr.?"
+},
+{
+"id": 72,
+"speaker_label": "S8",
+"start": 8344.2,
+"end": 8387.988,
+"text": "President, members of the Senate, I've taken this podium several times over the past week because I like the map. I do. I like that map. I would like to see it become law and there are some who are concerned that early voting began today. And I understand that. There was some ballots that were mailed, mail-in ballots even before that. So ballots are out right now for the primaries. But I believe this is still our last best chance to pass this map, to send this map to the governor."
+},
+{
+"id": 73,
+"speaker_label": "S6",
+"start": 8390.893,
+"end": 8392.115,
+"text": "We've got one more shot."
+},
+{
+"id": 74,
+"speaker_label": "S8",
+"start": 8392.516,
+"end": 8394.76,
+"text": "I believe, at this, and that involves cloture."
+},
+{
+"id": 75,
+"speaker_label": "S6",
+"start": 8394.78,
+"end": 8408.066,
+"text": "I wish we'd have had cloture last week, but we didn't quite get there until Thursday, which put us a day behind, at least on my time. Frame. There are some of us who still want to pass?"
+},
+{
+"id": 76,
+"speaker_label": "S1",
+"start": 8408.366,
+"end": 8417.74,
+"text": "This map, and in order to do so, we have to have a cloture vote. Without a cloture vote, it's not going to happen. And I think we all."
+},
+{
+"id": 77,
+"speaker_label": "S6",
+"start": 8417.74,
+"end": 8426.3,
+"text": "Understand that. Some members are more concerned about the in-person early voting."
+},
+{
+"id": 78,
+"speaker_label": "S8",
+"start": 8426.3,
+"end": 8467.2,
+"text": "Then there's some members who were concerned about the mail in ballots that already started even before today. So the question is, does today matter? Does today matter? Because if this bill would become law, it would. The state election commission just would not certify the primary. There'd be another primary that was always the case. I wish we'd have had this before the governor before today but it didn't happen. So you have to ask yourself does today early in person voting matter? Did last week's mail in ballots matter? And to me, it's hard to separate one from the other, but some do."
+},
+{
+"id": 79,
+"speaker_label": "S1",
+"start": 8467.3,
+"end": 8474.24,
+"text": "I know it would be more difficult at this point, but I believe this is our last and best chance to pass this map."
+},
+{
+"id": 80,
+"speaker_label": "S8",
+"start": 8474.36,
+"end": 8482.08,
+"text": "And without cloture, it is not going to happen. So Mr. President, I move that this matter be brought to a close."
+},
+{
+"id": 81,
+"speaker_label": "S2",
+"start": 8484.38,
+"end": 8491.844,
+"text": "Motion. Is it the sense of the Senate that the debate shall be brought to a close?"
+},
+{
+"id": 82,
+"speaker_label": "S2",
+"start": 8502.055,
+"end": 8511.563,
+"text": "Roll call has been requested to five members. Second that call more than five second the call a roll call. The clerk ring the bell."
+},
+{
+"id": 83,
+"speaker_label": "S2",
+"start": 8526.916,
+"end": 8532.385,
+"text": "The reading clerk will call the roll of the Senate on the motion by the Senator from Berkeley Senator Grooms."
+},
+{
+"id": 84,
+"speaker_label": "S1",
+"start": 8536.632,
+"end": 8657.06,
+"text": "Mr. Adams not voting mr. Alexander aye mr. Allen no mr. Bennett no mr. Blackmon aye Mr. Bright. Aye Mr. Kampson. No. Mr. Cash. Votes no. Mr. Chaplin. At Voting. Mr. Climer? Mr. Climer votes aye. Mr. Corbin? Aye. Mr., Cromer? No. Mr. Davis? No. Mrs. Devine? No. Mr. Elliott? Votes aye. Mr. Fernandez? Mr. Fernandez has leave. Mr. Kimbrell? Aye. Mr. Garrett? Aye. Mr. Goldfinch? Aye. Mr. Graham? No. Mr. Grooms? Aye. Mr. Hembree? No. Mr. Hutto? Votes No. Mr. Jackson? No. Mr. Johnson? No. Mr. Kennedy? Aye. Mr. Kimbrell? Aye. Mr. Leber? Aye. Mr. Martin has leave. Mr., Massey? Votes no. Mrs. Matthews? No. Mr. Ott? No, Mr. Peeler? No. Mr. Rankin? No. Mr. Rickema? Aye. Mr. Rice? Aye. Mr. Sabb? No. Mr. Stubbs? No. Mr. Sutton? Votes no. Mr. Tedder? No. Mr. Turner? Votes aye. Mr. Verdin? Aye. Mr. Walker? No. Mr. Williams? No. Mr. Young? Aye. Mr. Zell? Mr. Zell votes no."
+},
+{
+"id": 85,
+"speaker_label": "S2",
+"start": 8659,
+"end": 8686.624,
+"text": "All senators voted. Senator Adams votes aye. Further members, Senator Chaplin votes aye, Further members wishing to record your vote, Further member wishing to record your vote. Final call."
+},
+{
+"id": 86,
+"speaker_label": "S2",
+"start": 8689.751,
+"end": 8694.374,
+"text": "The polls are closed. The clerk will please tabulate."
+}
+]
+}

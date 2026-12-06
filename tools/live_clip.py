@@ -1254,7 +1254,9 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "it-camera": ("the Italian Chamber's WebTV", _fetch_be),
            "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be),
            "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
-           "isilive": ("the Legislature's own webcast", _fetch_be)}
+           "isilive": ("the Legislature's own webcast", _fetch_be),
+           "recapp": ("the canton's Recapp video archive", _fetch_be),
+           "us-sc-floor": ("the South Carolina Legislature's video archive", _fetch_be)}
 
 
 def cut_fetched(req, ff, log=print):

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<atom:link href="https://rest.scstatehouse.gov/api/v1/rss/senate/video" rel="self" type="application/rss+xml"/>
+<title>Senate Video Archive</title>
+<description>South Carolina Senate (Video)</description>
+<link>https://video.scstatehouse.gov</link>
+<language>en-us</language>
+<copyright>South Carolina General Assembly</copyright>
+<itunes:subtitle>South Carolina Senate (Video)</itunes:subtitle>
+<itunes:image href="https://video.scstatehouse.gov/feeds/seal_senate.jpg"/>
+<itunes:summary>South Carolina General Assembly Deliberations</itunes:summary>
+<itunes:author>South Carolina General Assembly, Legislative Services Agency (LSA)</itunes:author>
+<itunes:owner><itunes:name>Legislative Services Agency</itunes:name><itunes:email>videoadmin@scstatehouse.gov</itunes:email></itunes:owner>
+<itunes:category text="News &amp; Politics"/>
+<itunes:explicit>no</itunes:explicit>
+<item><title>Senate</title><description>Meeting recorded on Tuesday, May 26, 2026</description><itunes:subtitle>Meeting recorded on Tuesday, May 26, 2026</itunes:subtitle><itunes:summary>Tuesday, May 26, 2026</itunes:summary><pubDate>Tue, 26 May 2026 11:00:00 -0400</pubDate><itunes:explicit>no</itunes:explicit><itunes:duration>2:44:37</itunes:duration><enclosure url="https://video.scstatehouse.gov/mp4/20260526SSenate16579_1.mp4" length="3723342096" type="video/mp4"/><guid>https://video.scstatehouse.gov/?key=16579&amp;part=1&amp;type=video</guid></item><item><title>Senate</title><description>Meeting recorded on Saturday, May 23, 2026</description><itunes:subtitle>Meeting recorded on Saturday, May 23, 2026</itunes:subtitle><itunes:summary>Saturday, May 23, 2026</itunes:summary><pubDate>Sat, 23 May 2026 10:00:00 -0400</pubDate><itunes:explicit>no</itunes:explicit><itunes:duration>5:17:13</itunes:duration><enclosure url="https://video.scstatehouse.gov/mp4/20260523SSenate16578_1.mp4" length="7211436962" type="video/mp4"/><guid>https://video.scstatehouse.gov/?key=16578&amp;part=1&amp;type=video</guid></item></channel></rss>
