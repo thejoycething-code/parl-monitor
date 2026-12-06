@@ -224,9 +224,31 @@ class Wapi:
             pass
         try:
             return ET.fromstring(repair_xml(raw))
+        except ET.ParseError:
+            pass
+        try:
+            return ET.fromstring(repair_xml(flatten_speech_body(raw)))
         except ET.ParseError as exc:
             raise WapiError("{0}: the reply is not well-formed XML ({1})".format(
                 public_url(service, **params), exc)) from None
+
+
+_BODY = re.compile(rb"(<felsz_szovege[^>]*>)(.*?)(</felsz_szovege>)", re.S)
+_PARA_BREAK = re.compile(rb"</p\s*>|<p\b[^>]*>|<br\s*/?>", re.I)
+_TAG = re.compile(rb"<[^>]*>")
+
+
+def flatten_speech_body(raw):
+    """The speech text is the parliament's own HTML pasted in, and some of it
+    is not well-formed (6 December 2026: 446 speeches of the 2014-18 term with
+    page-number spans opened and never closed, '<span class="Page_20_Number">
+    </p>'). The body is rebuilt as plain <p> paragraphs: split where the source
+    breaks a paragraph, every other tag dropped, the text kept as it was."""
+    def body(m):
+        parts = [_TAG.sub(b"", x) for x in _PARA_BREAK.split(m.group(2))]
+        parts = [x.replace(b"<", b"&lt;").replace(b">", b"&gt;") for x in parts if x.strip()]
+        return m.group(1) + b"".join(b"<p>" + x + b"</p>" for x in parts) + m.group(3)
+    return _BODY.sub(body, raw)
 
 
 _XML_ENTITIES = {b"amp", b"lt", b"gt", b"quot", b"apos"}
