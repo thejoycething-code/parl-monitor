@@ -197,6 +197,9 @@ REGIONAL_CHANNELS = {
     "mx-mic": ("UCbHagpecZow3mB0qsvb3i7g", "Congreso del Estado de Michoacán", "es"),       # e.g. "Sigue en vivo la Sesión Ordinaria del miércoles 02 de diciem"; 45 handovers heard
     "mx-ver": ("UCdDeVZvOFdb7rIb3-7vCpNw", "Congreso del Estado de Veracruz", "es"),       # e.g. "Decimocuarta Sesión Ordinaria, 3 de diciembre de 2026"; 47 handovers heard
     "mx-chh": ("UCvrY2Vs-6xoRmiXPoxkg0bw", "Congreso del Estado de Chihuahua", "es"),       # e.g. "🟡 229 Sesión Ordinaria del I Periodo Ordinario de Sesiones d"; 10 handovers heard
+    "it-ab": ("UCQmTZBbC3RuSy0aichxblIQ", "Consiglio regionale dell'Abruzzo", "it"),       # e.g. "Consiglio regionale del 30 novembre 2026"; the chair's 'prego' heard
+    "it-mh": ("UCsClfIR-YrxazgrAQkLBzQg", "Consiglio regionale delle Marche", "it"),       # e.g. "Seduta n.40 - 1 Dicembre 2026 - XII Legislatura"; the chair's 'prego' heard
+    "br-ce": ("UCs_2ckLAU6VOwkC-LJugWbQ", "Assembleia Legislativa do Ceará", "pt"),       # e.g. "98ª Sessão Ordinária da 4ª Sessão Legislativa da 31ª Legisla"; the chair's call to the tribune heard
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -267,6 +270,9 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "it-ab": r"^consiglio regionale",
+    "it-mh": r"^seduta n",
+    "br-ce": r"sess[aã]o ordin",
     "de-by": r"Plenarsitzung der \d+\. Wahlperiode",
     "de-be": r"Plenarsitzung im Abgeordnetenhaus",
     "de-bb": r"Sitzung des Landtags Brandenburg",
@@ -589,6 +595,32 @@ def mark_parola(words, i):
     return (8, 0) if _w(words, i - 2) in ("ha", "prego") else (6, 8)
 
 
+def mark_prego(words, i):
+    """An Italian regional chair who hands over with "prego" (Abruzzo and the Marche, read 6 December 2026):
+    "collega Paolucci, prego. >>", "prego, collega Taglieri. >>", "la parola al consigliere Nobili, prego. >>":
+    the name just before or after, and the captions' change of speaker (">>") right after; "ha la parola" too."""
+    got = mark_parola(words, i)
+    if got:
+        return got
+    if _w(words, i) != "prego":
+        return None
+    return (6, 4) if any(words[k][1] == ">>" for k in range(i + 1, min(len(words), i + 6))) else None
+
+
+BR_CUES = ("convido", "convidando", "convida", "orador", "oradora", "dispoe", "dispora", "palavra", "tribuna",
+           "discutir", "encaminhar", "tempo")
+
+
+def mark_tribuna(words, i):
+    """A Brazilian assembly's chair who calls the next speaker without "a palavra" (Ceará, read 6 December
+    2026): "convido já a deputada Lia Gomes para fazer uso da palavra. >>", "próxima oradora doutora Silvana.
+    Senhora dispõe lá de 10 minutos, doutora Silvana. >>": the captions' change of speaker (">>") after a call
+    that names the member; a thanks naming someone ("parabéns, deputado Thomaz Holanda") is no call."""
+    if words[i][1] != ">>":
+        return None
+    return (14, 0) if any(_w(words, k) in BR_CUES for k in range(max(0, i - 14), i)) else None
+
+
 def mark_parole(words, i):
     """A Belgian (francophone) chair: "La parole est à M. Dupont", "Je donne la parole à Mme Durant" (after),
     or "Monsieur Dupont, vous avez la parole." / "M. Dupont a la parole." (before)."""
@@ -631,7 +663,8 @@ def mark_change(words, i):
 
 MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor,
-           "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz}
+           "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
+           "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

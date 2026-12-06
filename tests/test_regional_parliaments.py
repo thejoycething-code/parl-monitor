@@ -39,6 +39,21 @@ class Handovers(unittest.TestCase):
     def test_italian_floor_request_is_no_handover(self):
         self.assertIsNone(yt.mark_parola(said("Presidente chiedo la parola"), 3))
 
+    def test_italian_prego(self):   # Abruzzo, 30 November 2026: the chair's "prego", then the change of speaker
+        self.one("it-ab", "grazie. collega Paolucci, prego. >> grazie presidente, buon pomeriggio "
+                 + "le imprese abruzzesi " * 20 + ">> grazie. prego, collega Taglieri. >> grazie. io vorrei", "Antonio Paolucci")
+        self.one("it-mh", "grazie assessore, la parola al consigliere Nobili, prego. >> grazie vicepresidente "
+                 + "lo studentato " * 20 + ">> consigliere Catena, prego. >> grazie presidente", "Andrea Nobili")
+        self.assertIsNone(yt.mark_prego(said("e prego il consigliere Taglieri di girarmele"), 1))
+
+    def test_brazilian_call_to_the_tribune(self):   # Ceará, 3 December 2026
+        ws = said("convido já a deputada Lia Gomes para fazer uso da palavra. >> bom dia, senhoras e senhores "
+                  + "o tema que me traz " * 20 + "muito obrigada. parabéns, deputado Thomaz Holanda. >> obrigado "
+                  + "e o tempo " * 5 + "próximo orador, deputado Agenor Neto. >> senhor presidente")
+        got = yt.turns_en(ws, "Lia Gomes", marker=yt.MARKERS["br-ce"])
+        self.assertEqual(1, len(got))
+        self.assertEqual([], yt.turns_en(ws, "Thomaz Holanda", marker=yt.MARKERS["br-ce"]))
+
     def test_brazilian(self):   # Espírito Santo, 30 November 2026
         self.one("br-es", "Com a palavra o deputado João Coser. Senhor Presidente, peço " + "a saúde " * 20
                  + "Com a palavra o deputado Pazolini. Obrigado", "João Coser")

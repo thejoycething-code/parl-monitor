@@ -4023,3 +4023,51 @@ mx-chh:
   logo: true
   retention_days: 30
   language: es
+
+it-ab:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale dell'Abruzzo (its own YouTube channel, UCQmTZBbC3RuSy0aichxblIQ)"
+  fetch: youtube
+  channel: UCQmTZBbC3RuSy0aichxblIQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale dell'Abruzzo"
+  post_credit: "Video: Consiglio regionale dell'Abruzzo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-mh:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale delle Marche (its own YouTube channel, UCsClfIR-YrxazgrAQkLBzQg)"
+  fetch: youtube
+  channel: UCsClfIR-YrxazgrAQkLBzQg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale delle Marche"
+  post_credit: "Video: Consiglio regionale delle Marche (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+br-ce:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Ceará (its own YouTube channel, UCs_2ckLAU6VOwkC-LJugWbQ)"
+  fetch: youtube
+  channel: UCs_2ckLAU6VOwkC-LJugWbQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Ceará"
+  post_credit: "Video: Assembleia Legislativa do Ceará (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
