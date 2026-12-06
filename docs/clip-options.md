@@ -616,3 +616,16 @@ and the post says the clip was edited and links the full session.
   members (www.parliament.qld.gov.au answers 403); `au-qld`, played as broadcast. Ministers called by office
   ("I call the Minister for Health") are not found yet. The other states have no whole sittings on YouTube
   that we found: Victoria and Tasmania post Question Time only, NSW, WA, SA, the ACT and NT nothing official.
+
+## Croatia's Sabor, heard overnight (6 December 2026)
+
+Chris, 6 December 2026 (06:50): "Transcribe nightly". The Sabor's own YouTube channel posts each sitting day
+whole ("4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv") with no captions. Whisper's multilingual
+"small" model hears the chair's handover ("... kolega Ivo Zelić. Izvolite."); "base" does not. 10 minutes of
+sound took 80 seconds on the Mini, so a sitting of six hours takes about 50 minutes: too long to make a
+requester wait. jobs/hr-sabor-transcribe.sh (nightly 00:45 London, its own lane, ops/launchd) hears each
+sitting of the last week not yet heard, newest first, within five hours, and keeps the timed words in
+~/runner/hr-sabor-words for 30 days (src/hr_sabor.py). "clip <member> in the Sabor on <day>" is then found in
+those words at once (src/es_youtube.py, cc "hr"); a sitting not yet heard is said so. Install once on the
+Mini: cp ops/launchd/net.citizengo.parlmonitor.hr-sabor-transcribe.plist to ~/Library/LaunchAgents, then
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.hr-sabor-transcribe.plist.

@@ -774,6 +774,12 @@ hr:
     robots except admin and search; edoc.sabor.hr has no robots.txt. Speeches
     are collected from 11 October 2026 (tools/hr_chamber.py). Ask the press
     office, mediji@sabor.hr. docs/clip-options.md (research, 4 December 2026).
+  # Chris, 6 December 2026 (06:50): "Transcribe nightly". The Sabor's own YouTube channel posts each sitting
+  # day whole, without captions: jobs/hr-sabor-transcribe.sh hears each new one overnight (Whisper "small",
+  # src/hr_sabor.py) and a request by name and day is found in those words by the chair's "... kolega Ivo
+  # Zelić. Izvolite." (src/es_youtube.py). A sitting not yet heard is said so.
+  fetch: youtube
+  channel: UCZPtjvmbCqm2Wbl2FCsXb4Q
 
 sk:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,

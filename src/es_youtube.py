@@ -184,10 +184,15 @@ CHANNELS.update(SK_CHANNELS)
 # not available"; no proxy). "Parlapier Político", a third party, posts each plenary whole the next day
 # ("2026 12 04 - Reunião Plenária"), with Portuguese captions. Its chairs: "Senhor deputado Rui Rocha, faz
 # favor", "Dou a palavra à senhora deputada Paula Santos".
+# the Sabor's own channel: each sitting day whole, no captions; heard overnight (src/hr_sabor.py) and searched
+# in those words, by the chair's "... kolega Ivo Zelić. Izvolite."
+HR_CHANNELS = {"hr": ("UCZPtjvmbCqm2Wbl2FCsXb4Q", "Hrvatski sabor", "hr")}
+HEARD_OVERNIGHT = set(HR_CHANNELS)
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
 CHANNELS.update(PT_CHANNELS)
+CHANNELS.update(HR_CHANNELS)
 # Canadian provinces whose terms allow clips and who post every sitting on their own channel (5 December 2026):
 # Ontario ("2026-12-03 Question Period"), Alberta ("December 2nd, 2026 - Afternoon Session") and Manitoba
 # ("House Broadcast - November 23, 2026"). Their Speakers call a member by riding, not name ("I recognize the
@@ -221,7 +226,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
            "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
-           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live"}       # every stream is a debate; the channel's videos (explainers) come after them
+           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -301,6 +306,8 @@ def date_forms(day, cc=""):
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc == "hr":                   # "4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv"
+        return {"%d %d %d" % (day.day, day.month, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
     if cc == "br-senado":            # "7/12/26", "07/12/2026"
@@ -476,13 +483,23 @@ def mark_favor(words, i):
     return mark_palavra(words, i)
 
 
+def mark_izvolite(words, i):
+    """A Croatian chair: "Za povredu poslovnika se javio kolega Ivo Zelić. Izvolite." (the name before), or
+    "Riječ ima zastupnik Ivo Zelić" (after)."""
+    if _w(words, i) in ("izvolite", "izvolte", "zvolite"):
+        return (5, 0)            # the name just before: not the speaker the chair thanks first ("Hvala kolegice Puljak.")
+    if _w(words, i) == "ima" and _w(words, i - 1) in ("rijec", "rec"):
+        return (0, 8)
+    return None
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
     return (6, 0) if words[i][1] == ">>" else None
 
 
-MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
+MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
@@ -644,8 +661,16 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
         return [{"video": alone[0], "title": alone[1], "at": 0.0, "end": secs, "whole_video": True}]
     out = []
     with tempfile.TemporaryDirectory() as folder:
+        unheard = []
         for video, title in days:
-            heard = captions_fn(video, lang, folder)
+            if cc in HEARD_OVERNIGHT and captions_fn is captions:
+                from src import hr_sabor
+                heard = hr_sabor.words(video)
+                if heard is None:
+                    unheard.append(title)
+                    continue
+            else:
+                heard = captions_fn(video, lang, folder)
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL) if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
@@ -653,6 +678,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
+    if not out and cc in HEARD_OVERNIGHT and days and len(unheard) == len(days):
+        raise ValueError("The %s's sitting of %s hasn't been heard yet: each sitting is transcribed overnight, "
+                         "so ask again tomorrow, or send the video file." % (_house, day.strftime("%-d %B")))
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))
 
