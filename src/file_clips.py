@@ -52,6 +52,10 @@ NAMED = [
     ("gb-nir", r"\b(northern ireland assembly|ni assembly|stormont|mlas?|niassembly\.tv)\b"),
     ("gb-lon", r"\b(london assembly|mayor'?s question time|city hall|assembly member)\b"),
     # the regional parliaments by name (6 December 2026), ahead of their countries'
+    ("be-fwb", r"\b(f[ée]d[ée]ration wallonie-bruxelles|fwb|french community parliament)\b"),
+    ("it-tc", r"\b(toscana|tuscany)\b"),
+    ("br-to", r"\b(tocantins)\b"),
+    ("mx-nle", r"\b(nuevo le[oó]n)\b"),
     ("de-he", r"\b(hessische[rn]? landtag|hessian (parliament|landtag)|landtag (von |in )?hessen)\b"),
     ("mx-sin", r"\b(sinaloa)\b"),
     ("mx-tam", r"\b(tamaulipas)\b"),
@@ -162,7 +166,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -1121,6 +1125,11 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
+        if cc in yt.HEAR_ON_REQUEST and speeches is None:      # no captions: heard on the Mini on request
+            from src import heard as hd
+            extra["hear"] = lambda video, title: hd.words("yt-" + video) or hd.ask(
+                "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
+                "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag)
         try:
             got = (speeches or yt.speeches)(cc, last, name, **extra)
         except OSError as e:

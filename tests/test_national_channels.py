@@ -157,3 +157,32 @@ class Australia(unittest.TestCase):
         got = yt.turns_riding(ws, "Kooyong", ridings, change_only=True)
         self.assertEqual(1, len(got))
         self.assertEqual("playback", fc.sources()["au-hor"]["edits"])
+
+
+class HeardOnRequest(unittest.TestCase):
+    """A sitting with no captions on a chamber's channel is heard on the Mini first (6 December 2026)."""
+
+    def test_heard_words_are_searched(self):
+        listed = [("v1", "Séance Plénière du 02/12/2026 à 09:00")]
+        words = heard("Merci. La parole est à Madame Dupont. Merci, Monsieur le Président " + "parle " * 40 +
+                      "La parole est à Monsieur Martin.")
+        asked = []
+
+        def hear(video, title):
+            asked.append((video, title))
+            return words
+        got = yt.speeches("be-fwb", datetime.date(2026, 12, 2), "Claire Dupont", list_fn=lambda ch: listed,
+                          captions_fn=lambda v, lang, folder: [], facts_fn=lambda v, lang=None: (None, None), hear=hear)
+        self.assertEqual([("v1", "Séance Plénière du 02/12/2026 à 09:00")], asked)
+        self.assertEqual(1, len(got))
+
+    def test_queued_when_not_heard(self):
+        from src import heard as hd
+
+        def hear(video, title):
+            raise hd.Queued("Queued: ...")
+        with self.assertRaises(hd.Queued):
+            yt.speeches("mx-nle", datetime.date(2026, 12, 1), "Ana López",
+                        list_fn=lambda ch: [("v", "SESIÓN ORDINARIA DEL PLENO. 01 DE DICIEMBRE 2026")],
+                        captions_fn=lambda v, lang, folder: [], facts_fn=lambda v, lang=None: (None, None), hear=hear)
+        self.assertEqual("mx-nle", fc.named_country("clip Ana López in the Nuevo León congress on 1 December"))

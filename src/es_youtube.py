@@ -229,6 +229,10 @@ REGIONAL_CHANNELS = {
     "de-he": ("UCXSXIdD3uUFCfU3Eb1ZxLQA", "Hessischer Landtag", "de"),       # e.g. "Deutscher Pass nur bei echter Migration - 12.11.2026 - 81. P"; each agenda item its own video
     "mx-sin": ("UCKR4i3Dfmplj7pguAjFbxyg", "Congreso del Estado de Sinaloa", "es"),       # e.g. "Sesión Pública Ordinaria 199. Congreso de Sinaloa. LXV Legis"; the chair's 'uso de la voz' heard
     "mx-tam": ("UCWPwEP6CrxA2_IkJfgDfq7Q", "Congreso del Estado de Tamaulipas", "es"),       # e.g. "🔴#SesiónPúblicaOrdinaria | lunes, 30 de noviembre de 2026 12"; the chair's 'uso de la tribuna' heard
+    "be-fwb": ("UCSBM3MV5XxHxG96_85POSaw", "Parlement de la Fédération Wallonie-Bruxelles", "fr"),       # e.g. "Séance Plénière du 27/05/2026 à 09:00"; no captions, heard on request
+    "it-tc": ("UCnjSQbEDDhs0ThfO1bZJ78w", "Consiglio regionale della Toscana", "it"),       # e.g. "Seduta del Consiglio regionale della Toscana n.47"; long sittings uncaptioned, heard on request
+    "br-to": ("UCazFH1qIylYxjBNQhXpPamg", "Assembleia Legislativa do Tocantins", "pt"),       # e.g. "291ª Sessão Ordinária da 10ª Legislatura - 02/12/2026"; no captions, heard on request
+    "mx-nle": ("UCilaIVnQ5M_4xUISqG8WN9Q", "Congreso del Estado de Nuevo León", "es"),       # e.g. "SESIÓN ORDINARIA DEL PLENO. 01 DE DICIEMBRE 2026"; no captions, heard on request
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -258,6 +262,10 @@ CHANNELS.update(SK_CHANNELS)
 # in those words, by the chair's "... kolega Ivo Zelić. Izvolite."
 HR_CHANNELS = {"hr": ("UCZPtjvmbCqm2Wbl2FCsXb4Q", "Hrvatski sabor", "hr")}
 HEARD_OVERNIGHT = set(HR_CHANNELS)
+# channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
+# León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
+# the Mini first (src/heard.py), and the request answered when it has been
+HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle"}
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
@@ -310,6 +318,10 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
+    "it-tc": r"seduta del consiglio regionale della toscana n",
+    "br-to": r"sess[aã]o ordin",
+    "mx-nle": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "au-hor": r"^House of Representatives \|",
     "au-sen": r"^Senate \|",
     "ca-nl": r"NL HoA Live Stream",
@@ -756,7 +768,8 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
-           "nl": mark_woord, "au-sen": mark_au_senator}
+           "nl": mark_woord, "au-sen": mark_au_senator,
+           "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -926,7 +939,8 @@ def _day_of(facts_fn, video, lang):
         return None
 
 
-def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=()):
+def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
+             hear=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
@@ -954,6 +968,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     continue
             else:
                 heard = captions_fn(video, lang, folder)
+                if not heard and cc in HEAR_ON_REQUEST and hear is not None:
+                    heard = hear(video, title)       # the words heard on the Mini, or raises heard.Queued
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
                    if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS

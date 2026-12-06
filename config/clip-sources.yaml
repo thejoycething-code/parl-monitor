@@ -4265,3 +4265,67 @@ au-sen:
   warning: "the Parliament of Australia allows its broadcast only in fair and accurate reports of proceedings, never in party advertising or election campaigns."
   retention_days: 30
   language: en
+
+be-fwb:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlement de la Fédération Wallonie-Bruxelles (its own YouTube channel, UCSBM3MV5XxHxG96_85POSaw)"
+  fetch: youtube
+  channel: UCSBM3MV5XxHxG96_85POSaw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Parlement de la Fédération Wallonie-Bruxelles"
+  post_credit: "Video: Parlement de la Fédération Wallonie-Bruxelles (YouTube)"
+  logo: true
+  retention_days: 30
+  language: fr
+
+it-tc:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale della Toscana (its own YouTube channel, UCnjSQbEDDhs0ThfO1bZJ78w)"
+  fetch: youtube
+  channel: UCnjSQbEDDhs0ThfO1bZJ78w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale della Toscana"
+  post_credit: "Video: Consiglio regionale della Toscana (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+br-to:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Tocantins (its own YouTube channel, UCazFH1qIylYxjBNQhXpPamg)"
+  fetch: youtube
+  channel: UCazFH1qIylYxjBNQhXpPamg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Tocantins"
+  post_credit: "Video: Assembleia Legislativa do Tocantins (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-nle:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Nuevo León (its own YouTube channel, UCilaIVnQ5M_4xUISqG8WN9Q)"
+  fetch: youtube
+  channel: UCilaIVnQ5M_4xUISqG8WN9Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Nuevo León"
+  post_credit: "Video: Congreso del Estado de Nuevo León (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
