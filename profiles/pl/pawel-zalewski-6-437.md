@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 Recorded positions (137): “YES” 55, “NO” 40, “ABSENT” 35, “ABSTAIN” 7.
 By area (every vote): parental rights and education: “YES” 41, “NO” 36, “ABSENT” 8, “ABSTAIN” 4; free speech and civil liberties: “ABSENT” 24, “YES” 12, “NO” 4, “ABSTAIN” 3; marriage and family: “ABSENT” 2, “YES” 2; prostitution and trafficking: “ABSENT” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

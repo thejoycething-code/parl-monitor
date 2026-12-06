@@ -13,7 +13,9 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,13 +26,14 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (200): “NO” 84, “YES” 80, “ABSENT” 20, “ABSTAIN” 16.
 By area (every vote): abortion: “NO” 3; sex-based rights: “NO” 6, “YES” 2; parental rights and education: “NO” 53, “YES” 53, “ABSTAIN” 14, “ABSENT” 3; free speech and civil liberties: “ABSENT” 17, “NO” 11, “YES” 6; religious freedom: “YES” 6, “NO” 2, “ABSTAIN” 1; marriage and family: “YES” 6, “NO” 2; surrogacy and embryology: “NO” 2, “YES” 2, “ABSTAIN” 1; prostitution and trafficking: “YES” 4, “NO” 2; organ donation: “NO” 3, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 162 vote(s): with their party's majority 156, against it 6.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Sep 2011 | YES | PJN (at the vote) | [głosowanie nad niezwłocznym przystąpieniem do drugiego czytania obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty i ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=100&NrGlosowania=5) | parental rights and education, tier 2 |
-| 31 Aug 2011 | NO | PJN (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) | abortion, tier 1 |
+| 31 Aug 2011 | NO | PJN (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) · their vote meant: voting no kept that bill amending the abortion and family planning law (print 4222) under consideration (read by the free session judge) | abortion, tier 1 |
 | 31 Aug 2011 | YES | PJN (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o świadomym rodzicielstwie, zawartego w dru…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=169) | marriage and family, tier 2 |
 | 19 Aug 2011 | NO | PJN (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 10. i 13.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=264) | parental rights and education, tier 2 |
 | 19 Aug 2011 | NO | PJN (at the vote) | [głosowanie nad odrzuceniem poprawek 9. i 12.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=263) | parental rights and education, tier 2 |
@@ -48,7 +51,7 @@ The latest 20:
 | 28 Jul 2011 | YES | PJN (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o pomocy osobom uprawnionym do…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=62) | marriage and family, tier 2 |
 | 28 Jul 2011 | NO | PJN (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 19. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o świadczeniach rodzi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=61) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 15 Jul 2011 | NO | PJN (at the vote) | [głosowanie nad odrzuceniem poprawki Senatu; on: Pkt 23. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=96&NrGlosowania=55) | parental rights and education, tier 2 |
-| 1 Jul 2011 | NO | PJN (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
+| 1 Jul 2011 | NO | PJN (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) · **against their party's majority** (derived from the roll call) · their vote meant: voting no would have kept that citizens' bill (print 4222) from being referred to the Social Policy and Family and Health committees (read by the free session judge) | abortion, tier 1 |
 
 180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

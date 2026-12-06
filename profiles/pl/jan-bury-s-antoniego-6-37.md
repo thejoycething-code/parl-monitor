@@ -13,7 +13,9 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-25; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “ABSENT” 197, “NO” 84, “YES” 50, “ABSTAIN” 6, “VOTE\_VALID” 1.
 By area (every vote): abortion: “ABSENT” 3; sex-based rights: “NO” 6, “ABSENT” 1, “YES” 1; parental rights and education: “ABSENT” 158, “NO” 41, “YES” 10, “ABSTAIN” 3; free speech and civil liberties: “NO” 30, “YES” 30, “ABSENT” 13, “ABSTAIN” 3, “VOTE\_VALID” 1; religious freedom: “YES” 5, “ABSENT” 3, “NO” 1; marriage and family: “ABSENT” 9, “NO” 2, “YES” 1; surrogacy and embryology: “ABSENT” 5; prostitution and trafficking: “ABSENT” 4, “YES” 2, “NO” 1; organ donation: “NO” 3, “ABSENT” 1, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 134, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -14,10 +14,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-31; weak (automatic verdict, not signed off)).
-- marriage and family (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-03; weak (automatic verdict, not signed off)).
 - religious freedom (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
@@ -26,20 +26,23 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Party history
 
-- Recorded at votes in the store: Konfederacja (first 13 November 2023, last 19 November 2026).
+- Recorded at votes in the store: Konfederacja (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (423)
+## Votes on our ground (426)
 
-Recorded positions (423): “NO” 169, “YES” 127, “ABSTAIN” 85, “ABSENT” 42.
-By area (every vote): abortion: “YES” 12, “NO” 9, “ABSENT” 2, “ABSTAIN” 2; assisted dying: “ABSTAIN” 1, “NO” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 8, “YES” 3, “ABSTAIN” 2; parental rights and education: “NO” 52, “YES” 38, “ABSTAIN” 24, “ABSENT” 22; free speech and civil liberties: “YES” 48, “ABSTAIN” 41, “NO” 35, “ABSENT” 11; religious freedom: “YES” 6, “ABSENT” 3, “ABSTAIN” 3, “NO” 3; marriage and family: “NO” 69, “YES” 26, “ABSENT” 23, “ABSTAIN” 10; surrogacy and embryology: “YES” 4, “ABSTAIN” 1, “NO” 1; organ donation: “ABSTAIN” 1; watched only: “ABSTAIN” 2, “NO” 2, “YES” 2, “ABSENT” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 292, against it 4.
+Recorded positions (426): “NO” 169, “YES” 128, “ABSTAIN” 87, “ABSENT” 42.
+By area (every vote): abortion: “YES” 12, “NO” 9, “ABSENT” 2, “ABSTAIN” 2; assisted dying: “ABSTAIN” 1, “NO” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 8, “YES” 3, “ABSTAIN” 2; parental rights and education: “NO” 52, “YES” 38, “ABSTAIN” 24, “ABSENT” 22; free speech and civil liberties: “YES” 48, “ABSTAIN” 41, “NO” 35, “ABSENT” 11; religious freedom: “YES” 6, “ABSENT” 3, “ABSTAIN” 3, “NO” 3; marriage and family: “NO” 69, “YES” 27, “ABSENT” 23, “ABSTAIN” 12; surrogacy and embryology: “YES” 4, “ABSTAIN” 1, “NO” 1; organ donation: “ABSTAIN” 1; watched only: “ABSTAIN” 2, “NO” 2, “YES” 2, “ABSENT” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 293, against it 4.
 With us or against us, on the 106 recorded vote(s) with a verdict: with us 91, against us 15 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 Nov 2026 | NO | Konfederacja (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 3 Dec 2026 | YES | Konfederacja (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas | marriage and family, tier 2 |
+| 3 Dec 2026 | ABSTAIN | Konfederacja (at the vote) | [wniosek mniejszości 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=28) · bill's areas | marriage and family, tier 2 |
+| 3 Dec 2026 | ABSTAIN | Konfederacja (at the vote) | [poprawka 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=27) · bill's areas | marriage and family, tier 2 |
+| 19 Nov 2026 | NO | Konfederacja (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas · their vote meant: a No voted to reject those Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act (read by the free session judge) | marriage and family, tier 1 |
 | 19 Nov 2026 | ABSTAIN | Konfederacja (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzecz…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=24) · bill's areas | assisted dying, tier 2 |
 | 19 Nov 2026 | NO | Konfederacja (at the vote) | [poprawka 1; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (dru…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=23) · bill's areas | assisted dying, tier 2 |
 | 6 Nov 2026 | ABSTAIN | Konfederacja (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyż…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=68&NrGlosowania=69) · bill's areas | marriage and family, tier 2 |
@@ -56,11 +59,8 @@ The latest 20:
 | 22 Oct 2026 | NO | Konfederacja (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSTAIN | Konfederacja (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSTAIN | Konfederacja (at the vote) | [poprawka 2; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=237) | parental rights and education, tier 2 |
-| 22 Oct 2026 | NO | Konfederacja (at the vote) | [poprawka 1; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=236) | parental rights and education, tier 2 |
-| 22 Oct 2026 | ABSTAIN | Konfederacja (at the vote) | [poprawka 15; on: Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych z…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=136) · bill's areas | organ donation, tier 1 |
-| 20 Oct 2026 | YES | Konfederacja (at the vote) | [poprawka 2; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=9) · **watched** · their vote meant: to adopt amendment 2 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+406 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2232 of 2598 recorded vote(s) (338 absent, 28 present, not voting), 2025-11-19 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 2166 of 2666 recorded vote(s) (471 absent, 29 present, not voting), 2025-12-04 to 2026-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

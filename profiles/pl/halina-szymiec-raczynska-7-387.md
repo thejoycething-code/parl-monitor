@@ -13,7 +13,14 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- abortion (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-09-27; weak (automatic verdict, not signed off)).
+- conversion practices (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-10; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-09-26; weak (automatic verdict, not signed off)).
+- sex-based rights (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,12 +31,13 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (221): “YES” 90, “NO” 77, “ABSENT” 48, “ABSTAIN” 6.
 By area (every vote): abortion: “YES” 6, “ABSENT” 1; gender medicine and children: “ABSENT” 7, “NO” 3; conversion practices: “NO” 3; sex-based rights: “NO” 7, “ABSENT” 3, “YES” 3; parental rights and education: “YES” 57, “NO” 33, “ABSENT” 23, “ABSTAIN” 4; free speech and civil liberties: “NO” 17, “YES” 6, “ABSENT” 1; religious freedom: “YES” 7, “NO” 5, “ABSENT” 3, “ABSTAIN” 1; marriage and family: “ABSENT” 13, “YES” 11, “NO” 3, “ABSTAIN” 1; surrogacy and embryology: “NO” 12, “YES” 4; organ donation: “NO” 12, “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 165 vote(s): with their party's majority 152, against it 13.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 6, against us 8 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Sep 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3767, wraz z przyjętą poprawką; on: Pkt 27. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=101&NrGlosowania=50) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z…”) on the text “Pkt 27. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 25 Sep 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3767, wraz z przyjętą poprawką; on: Pkt 27. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=101&NrGlosowania=50) · bill's areas · their vote meant: a Yes vote passed the bill amending the law on national and ethnic minorities and regional language as a whole, with its adopted amendment (read by the free session judge) | religious freedom, tier 1 |
 | 11 Sep 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806; on: Pkt 39. porz. dzien. Pie…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=99&NrGlosowania=98) | abortion, parental rights and education, tier 1 |
 | 11 Sep 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3798; on: Pkt 13. porz. dzien. Sprawozdanie Komisji o rządowym p…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=99&NrGlosowania=87) | parental rights and education, tier 2 |
 | 11 Sep 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 13. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o systemie o…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=99&NrGlosowania=86) | parental rights and education, tier 2 |
@@ -46,7 +54,7 @@ The latest 20:
 | 24 Jul 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3618, wraz z przyjętymi poprawkami; on: Pkt 1. porz. dzien. Spra…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=97&NrGlosowania=60) | marriage and family, tier 2 |
 | 24 Jul 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem poprawek 1. i 2.; on: Pkt 1. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pom…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=97&NrGlosowania=59) | marriage and family, tier 2 |
 | 23 Jul 2015 | ABSENT | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3648; on: Pkt 4. porz. dzien. Sprawozdanie Komisji o poselskim p…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=97&NrGlosowania=17) | gender medicine and children, sex-based rights, tier 1 |
-| 10 Jul 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3598, wraz z przyjętymi poprawkami; on: Pkt 22. porz. dzien. Spr…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=55) · bill's areas | marriage and family, tier 2 |
+| 10 Jul 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3598, wraz z przyjętymi poprawkami; on: Pkt 22. porz. dzien. Spr…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=55) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 136; on: Pkt 50. porz. dzien. Sprawozdanie Komi…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=137) · bill's areas | marriage and family, tier 2 |
 | 10 Jul 2015 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3500, wraz z przyjętą poprawką; on: Pkt 49. porz. dzien. Sprawoz…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=96&NrGlosowania=136) | parental rights and education, tier 2 |
 
