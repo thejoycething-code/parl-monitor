@@ -114,14 +114,20 @@ HISTORY_FROM = "2021-09-01"
 # The LXIV (2018-21) is not in /hoy.html: the Crónica's index (/indice.html,
 # probe of 5 December 2026) links "Versiones estenográficas" at
 # /Estenografia/index.html and "Diario de los Debates Versiones HTML" at
-# /DDebates/index.html. Those are walked once (breadth first, at most
-# LXIV_INDEX_PAGES pages each) and the dated documents they list from
-# LXIV_FROM to HISTORY_FROM are remembered in the state file; the backlog then
-# reaches them after the LXV, newest first. A layout the reader does not know
-# shows as a 'layout not recognised' gap, never a silent skip.
+# /DDebates/index.html. Those list the legislatures ('64/index.html' for the
+# LXIV, mx-weekly raw archive of 5 December 2026); a legislature's page lists
+# its periods ('1er/1P/Ord/index.html', link text 'Primer Periodo Ordinario'),
+# and the periods list the sittings. So the walk follows only pages under the
+# LXIV's own folder ('/64/'), breadth first, at most LXIV_INDEX_PAGES pages per
+# index, and keeps the dated documents from LXIV_FROM to HISTORY_FROM. The
+# versiones estenográficas come first; the Diario adds only days they lack (no
+# sitting read twice). Found documents are remembered in the state file; the
+# backlog then reaches them after the LXV, newest first. A layout the reader
+# does not know shows as a 'layout not recognised' gap, never a silent skip.
 LXIV_FROM = "2018-09-01"
 LXIV_INDEXES = (CRONICA + "Estenografia/index.html", CRONICA + "DDebates/index.html")
-LXIV_INDEX_PAGES = 12
+LXIV_FOLDER = "64"
+LXIV_INDEX_PAGES = 120
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -612,6 +618,46 @@ def find_documents(run, state):
     return docs
 
 
+def lxiv_pages(page, base, folder=LXIV_FOLDER):
+    """The links of an index page that lead into the LXIV's own folder
+    ('…/Estenografia/64/…', '…/DDebates/64/…') and are not dated documents:
+    the legislature's page, its periods and their month pages."""
+    out = []
+    for url, text in links(page, base):
+        url = url.split("#")[0]
+        if not _on_cronica(url) or date_of(url, text):
+            continue
+        parts = [x for x in urllib.parse.urlsplit(url).path.split("/") if x]
+        if folder not in parts[1:2]:
+            continue
+        ext = os.path.splitext(parts[-1])[1].lower() if parts else ""
+        if ext not in ("", ".html", ".htm") or "movil" in url.lower():
+            continue
+        if url not in out:
+            out.append(url)
+    return out
+
+
+def walk_lxiv(get, page, start, limit=LXIV_INDEX_PAGES, slug="lxiv"):
+    """Breadth first from an index page through the LXIV folder's pages, at
+    most `limit` pages. Returns {url: date} of the dated documents found."""
+    docs = document_links(page, start)
+    queue, asked = lxiv_pages(page, start), []
+    while queue and len(asked) < limit:
+        url = queue.pop(0)
+        if url in asked:
+            continue
+        asked.append(url)
+        got = get(url, "{0}-{1}".format(slug, len(asked)))
+        if got is None:
+            continue
+        docs.update(document_links(got, url))
+        for u in lxiv_pages(got, url):
+            if u not in asked and u not in queue:
+                queue.append(u)
+    return docs
+
+
 def lxiv_documents(run, state):
     """{url: date} of the LXIV's sitting documents, walked once from
     LXIV_INDEXES and remembered (state['lxiv_docs']); {} when none found, and
@@ -627,9 +673,10 @@ def lxiv_documents(run, state):
         page = get(start, "lxiv-index-{0}".format(i))
         if page is None:
             continue
-        _asked, got = discover(get, page, start, limit=LXIV_INDEX_PAGES)
-        got.update(document_links(page, start))
-        docs.update({u: d for u, d in got.items() if LXIV_FROM <= d < HISTORY_FROM})
+        got = walk_lxiv(get, page, start, slug="lxiv-{0}".format(i))
+        got = {u: d for u, d in got.items() if LXIV_FROM <= d < HISTORY_FROM}
+        have = set(docs.values())
+        docs.update({u: d for u, d in got.items() if d not in have})
     if docs:
         state["lxiv_docs"] = docs
         run.log("mx-chamber: {0} LXIV sitting document(s) found in the history indexes, "
