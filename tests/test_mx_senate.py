@@ -135,7 +135,9 @@ class Walk(unittest.TestCase):
         reads = conn.execute("SELECT session_key, status, votes FROM mx_sen_reads").fetchall()
         self.assertEqual(reads, [("sen-61-2723536", "read", 1)])
         self.assertFalse(s.owed(conn, 61, 2723536, "2010-12-14", "2026-11-25"))
-        self.assertTrue(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-25"))
+        # A recent sitting read today is not re-checked again the same day.
+        self.assertFalse(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-25"))
+        self.assertTrue(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-26"))
 
     def test_one_unmarked_row_is_stored_with_an_asterisk(self):
         # One senator short (the one-member-unknown rule): stored, the
