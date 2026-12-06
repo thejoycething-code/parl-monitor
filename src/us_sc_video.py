@@ -26,6 +26,7 @@ from email.utils import parsedate_to_datetime
 
 FEED = "https://rest.scstatehouse.gov/api/v1/rss/%s/video"
 TRANSCRIPT = "https://rest.scstatehouse.gov/api/v1/transcripts/%s-%s"
+PAGE = "https://www.scstatehouse.gov/video/archives.php?key=%s&part=%s"
 HOUSES = {"us-sc-sen": ("senate", "Senate"), "us-sc-house": ("house", "House")}
 RAW = os.path.join("data", "raw", "us-sc")
 LONGEST = 1200.0
@@ -185,10 +186,11 @@ def turns(doc, name):
 
 
 def find(cc, day, name, get=_get):
-    """-> {"sat": bool, "turns": [(start, end, mp4)]} over the session's parts."""
+    """-> {"sat": bool, "turns": [(start, end, mp4, page)]} over the session's parts (page: the archive's own
+    player page for that part)."""
     parts = sessions(cc, day, get)
     found = []
     for p in parts:
         doc = transcript(day, p["key"], p["part"], get)
-        found += [(a, b, p["mp4"]) for a, b in turns(doc, name)]
+        found += [(a, b, p["mp4"], PAGE % (p["key"], p["part"])) for a, b in turns(doc, name)]
     return {"sat": bool(parts), "turns": found}

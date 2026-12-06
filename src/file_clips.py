@@ -1465,8 +1465,9 @@ def us_ca_floor(tag, conn, today=None, src=None, find=None):
 
 def us_sc_floor(tag, conn, today=None, src=None, find=None):
     """A speech on the South Carolina Senate's or House's floor by name and day, found in the Legislative Services
-    Agency's own transcript of the session and cut from its own MP4 (src/us_sc_video.py) -> the request, or None
-    when the message isn't about either house."""
+    Agency's own transcript of the session (src/us_sc_video.py). Its video host puts a browser check in front of
+    automated downloads (6 December 2026), so the answer is in words: the stretch found, and the file asked for.
+    None when the message isn't about either house."""
     from src import clip_describe as cd
     from src import us_sc_video as sv
     text = tag.get("text") or ""
@@ -1485,24 +1486,21 @@ def us_sc_floor(tag, conn, today=None, src=None, find=None):
     try:
         got = (find or sv.find)(cc, last, name)
     except (OSError, ValueError) as e:
-        raise ValueError("The %s's video archive didn't answer for %s (%s)." % (house, last.strftime("%-d %B"), e))
+        raise ValueError("The %s's archive didn't answer for %s (%s)." % (house, last.strftime("%-d %B"), e))
     if not got["sat"]:
         raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
     if not got["turns"]:
         raise ValueError("I couldn't find %s given the floor in the %s's session on %s. Send the video file "
                          "instead." % (name, house, last.strftime("%-d %B")))
-    lo, hi, mp4 = max(got["turns"], key=lambda t: t[1] - t[0])
+    lo, hi, _mp4, page = max(got["turns"], key=lambda t: t[1] - t[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
-    member = {"id": "", "name": name, "party": "", "seat": "", "house": "the " + house, "x": ""}
     clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
-    req = {"kind": "us-sc-floor", "country": cc, "name": name, "member": member,
-           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
-           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
-           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
-    req["found"] = "%s in the %s's floor session, %s, %s to %s into the video%s" % (
-        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
-        " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
-    return req
+    raise ValueError(("%s has the floor in the %s's session on %s from %s to %s into the video%s (%s). Its video "
+                      "host turns away automated downloads, so I can't fetch it: download the MP4 from that page "
+                      "and send it to me with \"clip %s in the %s from %s to %s\".%s")
+                     % (name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (the longest of %d turns)" % len(got["turns"]) if len(got["turns"]) > 1 else "", page,
+                        name, house, clock(lo), clock(hi), terms_warning(cfg)))
 
 
 def recapp_floor(tag, conn, today=None, src=None, find=None):

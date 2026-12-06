@@ -71,15 +71,16 @@ class Transcript(Base):
 
 
 class Request(Base):
-    def test_the_longest_turn_from_the_sessions_mp4(self):
+    def test_the_stretch_in_words_and_the_file_asked_for(self):
+        # the video host answers automated requests with a browser check: the lane names the stretch
         tag = {"text": "clip Richard Cash in the South Carolina Senate on 26 May"}
-        req = fc.us_sc_floor(tag, None, today=datetime.date(2026, 12, 6),
-                             find=lambda cc, d, n: sv.find(cc, d, n, get=lsa))
-        self.assertEqual((req["kind"], req["country"]), ("us-sc-floor", "us-sc-sen"))
-        self.assertEqual(req["source"]["mp4"], MP4)
-        self.assertAlmostEqual(req["from_s"], 7411, delta=1)
-        self.assertAlmostEqual(req["to_s"], 8299, delta=1)
-        self.assertIn("South Carolina Senate", req["found"])
+        with self.assertRaises(ValueError) as got:
+            fc.us_sc_floor(tag, None, today=datetime.date(2026, 12, 6),
+                           find=lambda cc, d, n: sv.find(cc, d, n, get=lsa))
+        msg = str(got.exception)
+        self.assertIn("from 2:03:30 to 2:18:19", msg)
+        self.assertIn("https://www.scstatehouse.gov/video/archives.php?key=16579&part=1", msg)
+        self.assertIn("clip Richard Cash in the South Carolina Senate from 2:03:30 to 2:18:19", msg)
 
     def test_no_session_and_not_found(self):
         with self.assertRaisesRegex(ValueError, "no floor session"):

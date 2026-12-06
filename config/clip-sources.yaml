@@ -3340,7 +3340,9 @@ us-sc-sen:
     By name and day (src/us_sc_video.py, 6 December 2026): the floor session's
     MP4 from rest.scstatehouse.gov's video feed, the member's turn from the
     LSA's own machine transcript (rest.scstatehouse.gov/api/v1/transcripts),
-    after the chair gives them the floor. An attached file is still cut.
+    after the chair gives them the floor. The video host answers automated
+    requests with a Cloudflare browser check (6 December 2026), so the lane
+    names the stretch and the MP4 is attached.
   host: as House
   credit: 'Source: South Carolina Senate'
   post_credit: 'Video: South Carolina Senate'
@@ -3355,7 +3357,9 @@ us-sc-house:
     By name and day (src/us_sc_video.py, 6 December 2026): the floor session's
     MP4 from rest.scstatehouse.gov's video feed, the member's turn from the
     LSA's own machine transcript (rest.scstatehouse.gov/api/v1/transcripts),
-    after the chair gives them the floor. An attached file is still cut.
+    after the chair gives them the floor. The video host answers automated
+    requests with a Cloudflare browser check (6 December 2026), so the lane
+    names the stretch and the MP4 is attached.
   host: scstatehouse.gov/video/archives.php
   credit: 'Source: South Carolina House'
   post_credit: 'Video: South Carolina House'
