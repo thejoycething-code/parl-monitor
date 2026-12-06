@@ -109,3 +109,51 @@ class MoreChambers(unittest.TestCase):
         ws = heard("ik wil ook meteen beginnen en ik ga met heel veel plezier het woord geven aan mevrouw Kreuger . "
                    "Die spreekt namens de fractie " + "spreekt " * 40 + "het woord is aan de heer Paternotte")
         self.assertEqual(1, len(yt.turns_en(ws, "Isa Kreuger", marker=yt.MARKERS["nl"])))
+
+
+class Australia(unittest.TestCase):
+    """The federal Parliament from its own YouTube channel (6 December 2026), played as broadcast."""
+
+    def test_routes(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE au_members (person_id TEXT, name TEXT, party TEXT, house TEXT, electorate TEXT,"
+                     " phid TEXT, current INTEGER, first_seen TEXT, last_seen TEXT)")
+        conn.executemany("INSERT INTO au_members (name, party, house, electorate, current) VALUES (?, ?, ?, ?, 1)",
+                         [("Jane Hume", "Liberal Party", "senate", "Victoria"),
+                          ("Monique Ryan", "Independent", "house", "Kooyong"),
+                          ("Anthony Albanese", "Australian Labor Party", "house", "Grayndler")])
+        self.assertEqual("au", fc.named_country("clip Jane Hume in the Australian Parliament on 25 November"))
+        self.assertEqual("au-sen", fc._au_chamber(conn, "Jane Hume", "clip Jane Hume in Australia on 25 November"))
+        self.assertEqual("au-hor", fc._au_chamber(conn, "Monique Ryan", "clip Monique Ryan, Australia, 25 November"))
+        self.assertEqual("au-sen", fc._au_chamber(conn, "Penny Wong", "clip Penny Wong in the Australian Senate"))
+        self.assertEqual("au", fc._au_chamber(conn, "Nobody Known", "clip Nobody Known in Australia"))
+        rows, parties = fc._au_fed_ridings(conn)
+        self.assertIn(("Monique Ryan", "Kooyong"), rows)
+        self.assertEqual("Liberal Party", fc._yt_party(conn, "au-sen", "Jane Hume"))
+
+    def test_each_chambers_sittings(self):
+        listed = [("s", "Senate | 25/11/2026"), ("h", "House of Representatives | 25/11/2026"),
+                  ("h2", "House of Representatives | 26/11/2026")]
+        day = datetime.date(2026, 11, 25)
+        self.assertEqual(["s"], [i for i, _t in yt.on_day(listed, day, "au-sen")])
+        self.assertEqual(["h"], [i for i, _t in yt.on_day(listed, day, "au-hor")])
+
+    def test_senate_chair(self):
+        ws = heard("for taxpayers money bill 2026 resumption of second reading debate . >> Senator Hume. >> Thank you. "
+                   "Uh, Deputy President, I rise to speak " + "speaks " * 60 + "I urge the Senate to support it. "
+                   ">> Senator Pocock. >> Thank you, Deputy President " + "speaks " * 30)
+        got = yt.turns_en(ws, "Jane Hume", marker=yt.MARKERS["au-sen"])
+        self.assertEqual(1, len(got))
+        said = " ".join(w for t, w in ws if got[0][0] <= t < got[0][1])
+        self.assertNotIn("Pocock", said)
+        self.assertIn("I rise to speak", said)
+
+    def test_house_call_needs_the_change_of_speaker(self):
+        ws = heard("on the amendment moved by the member for Kooyong to the amendment moved by the member for "
+                   "Grayndler . >> The member for Kooyong. >> Thank you, Speaker. " + "speaks " * 60 +
+                   ">> The member for Grayndler. >> Thank you " + "speaks " * 30)
+        ridings = ["Kooyong", "Grayndler"]
+        got = yt.turns_riding(ws, "Kooyong", ridings, change_only=True)
+        self.assertEqual(1, len(got))
+        self.assertEqual("playback", fc.sources()["au-hor"]["edits"])

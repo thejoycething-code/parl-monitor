@@ -162,7 +162,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -866,6 +866,31 @@ def _au_ridings(cc, roster=None):
     return [(n, seat) for n, seat, _p in rows], {n: p for n, _seat, p in rows}
 
 
+def _au_fed_ridings(conn):
+    """[(name, electorate)] and {name: party} of the House of Representatives' sitting members (au_members)."""
+    try:
+        rows = conn.execute("SELECT name, electorate, party FROM au_members WHERE current = 1 AND house = 'house'"
+                            " AND electorate <> ''").fetchall()
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        return [], {}
+    return [(n, e) for n, e, _p in rows], {n: p for n, _e, p in rows}
+
+
+def _au_chamber(conn, name, text):
+    """A federal member's chamber -> "au-sen" or "au-hor" (the message's "Senate" or the roster says which), or
+    "au" when neither does (then the attached-file route answers)."""
+    if re.search(r"\bsenat(e|or)\b", text or "", re.I):
+        return "au-sen"
+    if re.search(r"\b(house of representatives|house of reps|the house|member for)\b", text or "", re.I):
+        return "au-hor"
+    try:
+        rows = conn.execute("SELECT name, house FROM au_members WHERE current = 1").fetchall()
+    except Exception:                                       # noqa: BLE001
+        return "au"
+    house = esm_match(rows, name) if name else None
+    return {"senate": "au-sen", "house": "au-hor"}.get(house, "au")
+
+
 def esm_match(rows, name):
     """[(listed name, value)] and an asked name -> the one listed person's value, else None."""
     from src import esr_members as esm
@@ -873,6 +898,12 @@ def esm_match(rows, name):
 
 
 def _yt_party(conn, cc, name):
+    if cc == "au-sen":
+        try:
+            return esm_match(conn.execute("SELECT name, party FROM au_members WHERE current = 1 AND house = 'senate'")
+                             .fetchall(), name)
+        except Exception:                                   # noqa: BLE001 - a store without the roster
+            return None
     if cc in ("ca-on", "ca-ab", "ca-mb"):
         try:
             return esm_match(conn.execute("SELECT name, party FROM prov_members WHERE prov = ? AND sitting = 1",
@@ -1056,6 +1087,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
     name = _asked_name(text)
     if cc == "ar" and link is None:
         cc = ("ar-sen" if _ar_party(conn, "ar-sen", name) or _ar_member(conn, "senado", name) else "ar-dip")
+    if cc == "au" and link is None:     # the federal Parliament: the member's own chamber, by the roster
+        cc = _au_chamber(conn, name, text)
     if link is None and cc not in yt.CHANNELS:
         return None
     today = today or datetime.date.today()
@@ -1080,7 +1113,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
         extra = {}
         if cc in yt.RIDING_CHANNELS:                # called by riding: the provincial roster's
-            ridings, parties = _au_ridings(cc, roster) if cc.startswith("au-") else (_prov_ridings(conn, cc), {})
+            ridings, parties = (_au_fed_ridings(conn) if cc == "au-hor" else _au_ridings(cc, roster)
+                                if cc.startswith("au-") else (_prov_ridings(conn, cc), {}))
             riding = esm_match(ridings, name)
             au_party = esm_match(sorted(parties.items()), name)
             if not riding:
@@ -1102,7 +1136,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
     house = yt.CHANNELS[cc][1]
-    party = au_party if str(cc).startswith("au-") else _yt_party(conn, cc, name)
+    party = au_party if cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
     member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}
     req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,

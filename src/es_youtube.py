@@ -278,9 +278,17 @@ RIDING_CHANNELS = {
     # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
     # (src/au_qld.py)
     "au-qld": ("UC5trk-kQZAcl_Jj-7U7OzIQ", "Queensland Legislative Assembly", "en"),
+    # The Parliament of Australia's own channel (6 December 2026, Chris: "Try and solve for all these now"):
+    # each sitting day of each chamber whole ("House of Representatives | 25/11/2026", "Senate | 25/11/2026"),
+    # with the broadcast's captions; the Speaker calls the member by electorate (">> The member for Kooyong.
+    # >>"; 298 heard on 25 November), the Senate's chair by name (">> Senator Hume. >>"; 188)
+    "au-hor": ("UCzx6ti0rql6Q2Dc2zSAPmuA", "House of Representatives", "en"),
 }
+AU_SENATE = {"au-sen": ("UCzx6ti0rql6Q2Dc2zSAPmuA", "Australian Senate", "en")}
+CHANGE_ONLY = {"au-hor"}            # a call is the Speaker's only where the captions change speaker after it
 SEARCH_ALL = {"au-qld"}             # a day's sitting is posted in parts: each is searched
 CHANNELS.update(RIDING_CHANNELS)
+CHANNELS.update(AU_SENATE)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
 SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bundestages", "de-br": r"Plenarsitzung des Bundesrates",
@@ -302,6 +310,8 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "au-hor": r"^House of Representatives \|",
+    "au-sen": r"^Senate \|",
     "ca-nl": r"NL HoA Live Stream",
     "us-ky-house": r"House Legislative Session",
     "us-ky-sen": r"Senate Legislative Session",
@@ -345,6 +355,7 @@ SITTING.update({
 })
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
+SHARED.update({"au-hor": r"^House of Representatives \|", "au-sen": r"^Senate \|"})
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December")
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
@@ -437,6 +448,8 @@ def date_forms(day, cc=""):
     if str(cc).startswith("gb-"):
         return uk_date_forms(day)
     nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
+    if cc in ("au-hor", "au-sen"):   # "Senate | 25/11/2026"
+        return {day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     if str(cc).startswith("au-"):    # "Thursday 3rd December 2026", "Thursday 19th Nov 2026"
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
@@ -722,6 +735,16 @@ def mark_voz(words, i):
     return (0, 10) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
 
 
+def mark_au_senator(words, i):
+    """The Australian Senate's chair: ">> Senator Hume. >>" (the chair's whole line: the senator named, then the
+    captions' change of speaker); ">> Minister. >>" or ">> Senator Wong. >>" alike, so every call ends a turn."""
+    if words[i - 1][1] != ">>" if i else True:
+        return None
+    if _w(words, i) not in ("senator", "minister") or not any(words[k][1] == ">>" for k in range(i + 1, min(i + 5, len(words)))):
+        return None
+    return (0, 3)
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -733,7 +756,7 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
-           "nl": mark_woord}
+           "nl": mark_woord, "au-sen": mark_au_senator}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -804,7 +827,7 @@ def riding_score(heard, riding):
 CALLS = ("call", "recognize", "recognise")      # "I call the member for Redlands", "I recognize the member for ..."
 
 
-def turns_riding(words, riding, ridings=(), called_only=False):
+def turns_riding(words, riding, ridings=(), called_only=False, change_only=False):
     """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
     >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
     must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre").
@@ -814,6 +837,8 @@ def turns_riding(words, riding, ridings=(), called_only=False):
     marks = []
     for i in range(1, len(words)):
         if _w(words, i) in (("for", "from") if called_only else ("for",)) and _w(words, i - 1) == "member":
+            if change_only and not any(words[k][1] == ">>" for k in range(i + 1, min(i + 9, len(words)))):
+                continue    # "the amendment moved by the member for Kooyong", said in debate
             if not called_only or any(_w(words, k) in CALLS for k in range(max(0, i - 10), i - 1)):
                 marks.append((i, True))
         elif called_only and _w(words, i) in CALLS and _w(words, i - 1) == "i" and not any(
@@ -929,7 +954,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     continue
             else:
                 heard = captions_fn(video, lang, folder)
-            got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL) if cc in RIDING_CHANNELS
+            got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
+                   if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en"
                    else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS

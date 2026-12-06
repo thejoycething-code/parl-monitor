@@ -4218,3 +4218,50 @@ es-ga:
   post_credit: "Vídeo: Parlamento de Galicia (via YouTube)"
   retention_days: 30
   language: gl
+
+au-hor:
+  name: House of Representatives (Australia)
+  status: manual
+  route: attached-file
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the
+  # Parliament of Australia's own YouTube channel, the Speaker's call by electorate in its captions, matched to
+  # the sitting members (au_members). aph.gov.au is still never fetched. Chris's Australia rule (3 December
+  # 2026) holds: played as broadcast, nothing added to the picture; the Conditions of Access read under `au`
+  # (fair and accurate reports only, no party advertising or election campaigns, no digital manipulation).
+  fetch: youtube
+  channel: UCzx6ti0rql6Q2Dc2zSAPmuA
+  edits: playback
+  crop: false
+  logo: false
+  terms: >-
+    The Parliament's Conditions of Access (read under `au`): broadcast material only for fair and accurate
+    reports of proceedings, never for political party advertising or election campaigns, and not digitally
+    manipulated.
+  terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
+  credit: "Video: Parliament of Australia"
+  post_credit: "Video: Parliament of Australia (YouTube), played as broadcast."
+  warning: "the Parliament of Australia allows its broadcast only in fair and accurate reports of proceedings, never in party advertising or election campaigns."
+  retention_days: 30
+  language: en
+
+au-sen:
+  name: Australian Senate
+  status: manual
+  route: attached-file
+  # As au-hor (6 December 2026): the Senate's sitting on the Parliament's own channel, the chair's ">> Senator
+  # Hume. >>" in its captions; played as broadcast under Chris's Australia rule.
+  fetch: youtube
+  channel: UCzx6ti0rql6Q2Dc2zSAPmuA
+  edits: playback
+  crop: false
+  logo: false
+  terms: >-
+    The Parliament's Conditions of Access (read under `au`): broadcast material only for fair and accurate
+    reports of proceedings, never for political party advertising or election campaigns, and not digitally
+    manipulated.
+  terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
+  credit: "Video: Parliament of Australia"
+  post_credit: "Video: Parliament of Australia (YouTube), played as broadcast."
+  warning: "the Parliament of Australia allows its broadcast only in fair and accurate reports of proceedings, never in party advertising or election campaigns."
+  retention_days: 30
+  language: en
