@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ar --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ar_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 3 procedural (evidence only), 16 need reading, 2 confirmed (0 automatically). 1 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 6 procedural (evidence only), 21 need reading, 2 confirmed (0 automatically). 1 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -28,10 +28,32 @@ Counts: 0 proposed, 3 procedural (evidence only), 16 need reading, 2 confirmed (
 - Meaning: **Afirmativo** = yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility; **Negativo** = no meant opposing that change to the Civil and Commercial Code on removing parental responsibility in general. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
+### [ ] `dip-vot-2094` : Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votación en General.
+
+- 2008-08-20; Procedural (: Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trat): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `dip-vot-2139` : Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus víctimas. Establecimient
+
+- 2008-04-09; Procedural (: Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y a): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `dip-vot-2362` : Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad.
+
+- 2007-03-28; Procedural (: Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patri): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Afirmativo** = to change the order of business to take the text “Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del…”; **Negativo** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
 ## Needs reading (no box: write the values first)
 
+- `dip-vot-4113` 2021-06-11 : OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO [other]: The kind of vote could not be read from its wording (': OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO'): read the question put, then write yea/nay.
 - `dip-acta-4040` 2020-11-12 : Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescen [other]: The kind of vote could not be read from its wording (': Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.'): read the question put, then write yea/nay.
   - Meaning: **Afirmativo** = a Yes vote approved the bill creating a national programme to raise awareness of grooming and online harassment of children and adolescents; **Negativo** = a No vote opposed the bill creating a national programme to raise awareness of grooming and online harassment of children and adolescents. _(read by the free session judge)_
+- `dip-vot-3932` 2019-11-20 : Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviemb [final]: A vote on the whole text or the motion itself, but no bill direction is on file for dip/1548-D-2019: CitizenGO's position on 'Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el
+  - Meaning: **Afirmativo** = to approve the text “Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a…” in general (its broad terms, before the articles); **Negativo** = against approving it in general. _(by rule, from the vote's wording and the bill)_
+- `dip-vot-3901` 2019-06-26 : Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público  [other]: The kind of vote could not be read from its wording (': Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado'): read the question put, then write yea/nay.
 - `dip-vot-3817` 2018-07-04 : Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de ór [final]: A vote on the whole text or the motion itself, but no bill direction is on file for dip/39-S-2018: CitizenGO's position on 'Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasp
   - Meaning: **Afirmativo** = a Yes vote approved, in general, the bill amending the organ transplant law on stem cell collection and storage and the functions of INCUCAI; **Negativo** = a No vote opposed approving that bill in general, on its broad terms before the articles are considered. _(read by the free session judge)_
 - `dip-acta-61` 2014-11-19 : Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista. [other]: The kind of vote could not be read from its wording (': Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.'): read the question put, then write yea/nay.
@@ -55,6 +77,9 @@ Counts: 0 proposed, 3 procedural (evidence only), 16 need reading, 2 confirmed (
 - `dip-vot-395` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
 - `dip-vot-394` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
 - `dip-vot-393` 2011-11-30 : Derecho a la Identidad de Género. [other]: The kind of vote could not be read from its wording (': Derecho a la Identidad de Género.'): read the question put, then write yea/nay.
+- `dip-vot-2587` 2006-08-16 : Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral.  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for dip/2210-D-2005: CitizenGO's position on 'Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sex
+  - Meaning: **Afirmativo** = to approve the text “Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de…” in general (its broad terms, before the articles); **Negativo** = against approving it in general. _(by rule, from the vote's wording and the bill)_
+- `dip-vot-2636` 2006-06-28 : abortiva. [other]: The kind of vote could not be read from its wording (': abortiva.'): read the question put, then write yea/nay.
 
 ## Confirmed
 

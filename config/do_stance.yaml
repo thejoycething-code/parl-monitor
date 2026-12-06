@@ -3103,3 +3103,34 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Sometida a votación la Iniciativa núm. 00652-2025, Título modificado: Resolución de respaldo a las medidas tomadas por e'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-06 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sen/2026-07-22/126/008"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la Iniciativa núm. 01717-2026, Proyecto de ley que modifica varias disposiciones de la Ley Orgánica que instituye el Código Penal de"
+    "on": "Senado, acta 0126 del 2026-07-22, votación 008"
+    dated: "2026-07-22"
+    chamber: "sen"
+    areas: [1, 7]
+    tier: 1
+    result: "Sí 6"
+    lobbies: "Sí: ? 5. No: ? 14"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la Iniciativ'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "sen/2026-07-22/126/010"
+    status: needs_reading
+    title: "Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01717-2026, Proyecto de ley que modifica varias disposiciones de la Ley Orgánica que instituye el Código Penal de l"
+    "on": "Senado, acta 0126 del 2026-07-22, votación 010"
+    dated: "2026-07-22"
+    chamber: "sen"
+    areas: [1, 7, 9]
+    tier: 1
+    result: "Sí 3"
+    lobbies: "Sí: ? 2. No: ? 17"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 7 (free speech and civil liberties), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
