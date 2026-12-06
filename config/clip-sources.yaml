@@ -2431,7 +2431,10 @@ us-ca-sen:
   name: California Senate
   status: manual
   route: attached-file
-  host: senate.ca.gov media archive (https://senate.ca.gov/streaming-media-television)
+  fetch: us-ca-video
+  basis: fair-dealing
+  host: vod.senate.ca.gov (each floor session's MP4 and the CART captioner's WebVTT, YYYYMMDD_Floor.mp4/.vtt; no robots.txt
+    of its own, checked 6 December 2026); found by name in the captions (src/us_ca_video.py)
   credit: 'Source: California Senate'
   post_credit: 'Video: California Senate'
   logo: true
@@ -2451,7 +2454,10 @@ us-ca-asm:
   name: California Assembly
   status: manual
   route: attached-file
-  host: assembly.ca.gov media archive; Digital Democracy (CalMatters) has transcripts
+  fetch: us-ca-video
+  basis: fair-dealing
+  host: vod.assembly.ca.gov (each floor session's MP4 and the CART captioner's WebVTT, YYYYMMDD_Floor.mp4/.vtt; no robots.txt
+    of its own, checked 6 December 2026); found by name in the captions (src/us_ca_video.py)
   credit: 'Source: California Assembly'
   post_credit: 'Video: California Assembly'
   logo: true

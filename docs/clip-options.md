@@ -668,3 +668,12 @@ Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, P
 the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
 Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
 Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
+
+## California Senate and Assembly by name (6 December 2026)
+
+Both houses post each floor session whole at vod.senate.ca.gov / vod.assembly.ca.gov
+(`videos/YYYY/YYYYMMDD_Floor.mp4`), with the CART captioner's WebVTT beside it (`.vtt`). Neither host has a
+robots.txt of its own (the Assembly's redirects to www.assembly.ca.gov's, which names no agent). The chair's
+recognition ("ASSEMBLY MEMBER PELLERIN, YOU ARE RECOGNIZED.", "SENATOR LAIRD THANK YOU, MR. PRESIDENT.") starts a
+turn; the next recognition, or the chair taking the floor back, ends it. The captions run about 4 s behind the
+sound. src/us_ca_video.py; file_clips.us_ca_floor; cut by tools/live_clip.py's `us-ca-floor`.
