@@ -5739,11 +5739,13 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 115652462,
+      "bytes": 116070469,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
         "bills",
+        "bo-questions",
+        "bo-rollcalls",
         "ch-pq-answers",
         "committee",
         "committees",
@@ -5786,11 +5788,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14441,
-      "parts": 8,
+      "files": 14476,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-06T10:07:32Z",
-      "sha256": "3a1c69fc6dad251eded2bb8b7cd1719879b99358ac5569cf77ecf4c466b79600"
+      "published_utc": "2026-12-06T11:06:00Z",
+      "sha256": "be98ee856203e5f3bcc7df4c51e0dcd15c5c0f617a13f99ce84090b15fa79595"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
