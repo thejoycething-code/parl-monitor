@@ -423,7 +423,8 @@ Legislatura del Neuquén") on the chamber's own channel (src/es_youtube.py):
 | Buenos Aires: Diputados, Senado | by name, link | UCQ75bCTMGKHlnGCJre2VDxQ, UC3uOQCIWR-nPgdzv-ZIdGdw |
 | Catamarca Diputados; Chaco; Chubut; Córdoba; Formosa; La Rioja; Misiones; Neuquén; Río Negro; San Juan; San Luis Diputados; Santa Cruz; Tierra del Fuego; Tucumán | by name, link | config/clip-sources.yaml |
 | Corrientes (both); Entre Ríos Senado; Mendoza Senado; Salta (both); Santa Fe Senado | by name, link (some channels' newest sittings are old) | config/clip-sources.yaml |
-| Jujuy; La Pampa; Santiago del Estero; Catamarca Senado; San Luis Senado; Santa Fe Diputados (own player, Twitch); Entre Ríos Diputados; Mendoza Diputados | attached file only: no channel of their own with sittings found | |
+| Jujuy (UC4DBq_mP12clM1yNG6dseAQ); Santa Fe Diputados (UCucnisxBQzhz8J2xDDmHT8g); Mendoza Diputados (UCH6zl59pJxMTS_yTu3QDTOw, "Miércoles de Sesión - 25 de Noviembre"); La Pampa (UC1lFJeCgKA5m5fxgmk29ukw), Catamarca Senado (UC2HnM2bfuyDnqg1BTeBd8Eg), Entre Ríos Diputados (UC_oaQGOSpuSk8huuosmQ_pQ), undated: the stream's date | by name, link (found 6 Dec 2026) | config/clip-sources.yaml |
+| Santiago del Estero (no channel; a private user's 2020 re-uploads only); San Luis Senado (its channel stopped in November 2023) | attached file only | |
 
 ## Canada: the robots override
 

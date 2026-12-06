@@ -2214,12 +2214,15 @@ ar-t:
 ar-y:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Legislatura de Jujuy"
+  source: "Legislatura de Jujuy (its own YouTube channel, UC4DBq_mP12clM1yNG6dseAQ)"
+  fetch: youtube
+  channel: UC4DBq_mP12clM1yNG6dseAQ
   override: *ar_youtube
   terms: >-
-    No channel of its own found; its sittings go out on Canal 4 Jujuy (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "🔴EN VIVO | Legislatura de Jujuy | 11ª SESIÓN ORDINARIA 26-11-2026").
   credit: "Fuente: Legislatura de Jujuy"
+  post_credit: "Video: Legislatura de Jujuy (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2227,12 +2230,15 @@ ar-y:
 ar-l:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de La Pampa"
+  source: "Cámara de Diputados de La Pampa (its own YouTube channel, UC1lFJeCgKA5m5fxgmk29ukw)"
+  fetch: youtube
+  channel: UC1lFJeCgKA5m5fxgmk29ukw
   override: *ar_youtube
   terms: >-
-    No channel found; its site did not resolve (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "18° Sesión Ordinaria EN VIVO", undated: the stream's own date).
   credit: "Fuente: Cámara de Diputados de La Pampa"
+  post_credit: "Video: Cámara de Diputados de La Pampa (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2253,12 +2259,15 @@ ar-g:
 ar-k-sen:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Senado de Catamarca"
+  source: "Senado de Catamarca (its own YouTube channel, UC2HnM2bfuyDnqg1BTeBd8Eg)"
+  fetch: youtube
+  channel: UC2HnM2bfuyDnqg1BTeBd8Eg
   override: *ar_youtube
   terms: >-
-    No channel found (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "EN VIVO: VIGÉSIMA OCTAVA SESIÓN ORDINARIA 2026", undated: the stream's own date).
   credit: "Fuente: Senado de Catamarca"
+  post_credit: "Video: Senado de Catamarca (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2279,12 +2288,15 @@ ar-d-sen:
 ar-s-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Santa Fe"
+  source: "Cámara de Diputados de Santa Fe (its own YouTube channel, UCucnisxBQzhz8J2xDDmHT8g)"
+  fetch: youtube
+  channel: UCucnisxBQzhz8J2xDDmHT8g
   override: *ar_youtube
   terms: >-
-    Streams on its own player and Twitch only (diputadossantafe.gov.ar) (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "26-11-26 - Sesión Ordinaria Nº21").
   credit: "Fuente: Cámara de Diputados de Santa Fe"
+  post_credit: "Video: Cámara de Diputados de Santa Fe (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2292,12 +2304,15 @@ ar-s-dip:
 ar-e-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Entre Ríos"
+  source: "Cámara de Diputados de Entre Ríos (its own YouTube channel, UC_oaQGOSpuSk8huuosmQ_pQ)"
+  fetch: youtube
+  channel: UC_oaQGOSpuSk8huuosmQ_pQ
   override: *ar_youtube
   terms: >-
-    Its channel carries no sittings (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "Sesión Ordinaria Nº 18 - 147º Período Legislativo", undated: the stream's own date).
   credit: "Fuente: Cámara de Diputados de Entre Ríos"
+  post_credit: "Video: Cámara de Diputados de Entre Ríos (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2305,12 +2320,15 @@ ar-e-dip:
 ar-m-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Mendoza"
+  source: "Cámara de Diputados de Mendoza (its own YouTube channel, UCH6zl59pJxMTS_yTu3QDTOw)"
+  fetch: youtube
+  channel: UCH6zl59pJxMTS_yTu3QDTOw
   override: *ar_youtube
   terms: >-
-    No channel of its own confirmed (Legislatura TV carries the Senate) (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "Miércoles de Sesión - 25 de Noviembre" (Prensa Diputados Mendoza)).
   credit: "Fuente: Cámara de Diputados de Mendoza"
+  post_credit: "Video: Cámara de Diputados de Mendoza (YouTube)"
   logo: true
   retention_days: 30
   language: es

@@ -66,6 +66,13 @@ CHANNELS = {
     "ar-s-sen": ("UCg0Jjl-JBsFE8O2jwmDz6kA", "Senado de Santa Fe", "es"),
     "ar-v": ("UCUqi2Dzv3qPliJQsRw8al2w", "Legislatura de Tierra del Fuego", "es"),
     "ar-t": ("UCpg4_5EjXCt10wpqZZJEJZQ", "Legislatura de Tucumán", "es"),
+    # the provinces found on 6 December 2026 (Chris: "Try and solve for all these now")
+    "ar-y": ("UC4DBq_mP12clM1yNG6dseAQ", "Legislatura de Jujuy", "es"),
+    "ar-l": ("UC1lFJeCgKA5m5fxgmk29ukw", "Cámara de Diputados de La Pampa", "es"),
+    "ar-k-sen": ("UC2HnM2bfuyDnqg1BTeBd8Eg", "Senado de Catamarca", "es"),
+    "ar-s-dip": ("UCucnisxBQzhz8J2xDDmHT8g", "Cámara de Diputados de Santa Fe", "es"),
+    "ar-e-dip": ("UC_oaQGOSpuSk8huuosmQ_pQ", "Cámara de Diputados de Entre Ríos", "es"),
+    "ar-m-dip": ("UCH6zl59pJxMTS_yTu3QDTOw", "Cámara de Diputados de Mendoza", "es"),
 }
 # The United States, 5 December 2026 (Chris: "I want US congress and all local legislatures too"): each state
 # or territorial chamber whose own channel posts its floor sessions (docs/clip-options.md, the US states table).
@@ -235,7 +242,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
-           "ar-c", "ar-b-sen", "bo-sen"}
+           "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -320,7 +327,7 @@ def date_forms(day, cc=""):
             forms |= {"%02d %s %d" % (day.day, m, day.year), "%d %s %d" % (day.day, m, day.year),
                       "%02d de %s %d" % (day.day, m, day.year), "%d de %s de %d" % (day.day, m, day.year)}
         return forms | date_forms(day)
-    if cc in ("pe", "uy"):           # "04 DE DICIEMBRE", "Miércoles 02 de diciembre": no year
+    if cc in ("pe", "uy", "ar-m-dip"):  # "04 DE DICIEMBRE", "Miércoles de Sesión - 25 de Noviembre": no year
         return date_forms(day) | {"%02d de %s" % (day.day, mes), "%d de %s" % (day.day, mes)}
     return {"%d %s %d" % (day.day, mes, day.year),           # Chile's "Miércoles 4 noviembre 2026"
             "%d de %s de %d" % (day.day, mes, day.year), "%02d de %s de %d" % (day.day, mes, day.year),
