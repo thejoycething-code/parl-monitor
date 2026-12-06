@@ -209,6 +209,15 @@ Chris, 5 December 2026: "Keep going on all legislatures in all countries we oper
 
 The cut keeps Scotland's rules: trim-only, verbatim captions, no logos, the Parliament's own end card. Committees stay attached-file.
 
+### Holyrood's committees by name (6 December 2026)
+
+A member who didn't speak in the chamber that day is looked for in the committees' own Official Report
+(data.parliament.scot/api/orscommitteemeeting, cached three hours like the plenary one) and cut from the
+meeting's video on Scottish Parliament TV ("criminal-justice-committee-december-2-2026"), the speech placed in
+the whole meeting and found by hearing its opening, as in the chamber. Live check: "clip Stephen Kerr on 2
+December, Holyrood" found him in the Criminal Justice Committee (Artificial Intelligence-generated Images).
+Same rules as the chamber: trim-only, verbatim captions, no logos, the Parliament's end card.
+
 ## Wales: the Senedd by name, link and times (5 December 2026)
 
 "clip <MS> on <day>, Senedd" is answered with the speech's own Senedd.tv link and its start and end
@@ -414,7 +423,8 @@ Legislatura del Neuquén") on the chamber's own channel (src/es_youtube.py):
 | Buenos Aires: Diputados, Senado | by name, link | UCQ75bCTMGKHlnGCJre2VDxQ, UC3uOQCIWR-nPgdzv-ZIdGdw |
 | Catamarca Diputados; Chaco; Chubut; Córdoba; Formosa; La Rioja; Misiones; Neuquén; Río Negro; San Juan; San Luis Diputados; Santa Cruz; Tierra del Fuego; Tucumán | by name, link | config/clip-sources.yaml |
 | Corrientes (both); Entre Ríos Senado; Mendoza Senado; Salta (both); Santa Fe Senado | by name, link (some channels' newest sittings are old) | config/clip-sources.yaml |
-| Jujuy; La Pampa; Santiago del Estero; Catamarca Senado; San Luis Senado; Santa Fe Diputados (own player, Twitch); Entre Ríos Diputados; Mendoza Diputados | attached file only: no channel of their own with sittings found | |
+| Jujuy (UC4DBq_mP12clM1yNG6dseAQ); Santa Fe Diputados (UCucnisxBQzhz8J2xDDmHT8g); Mendoza Diputados (UCH6zl59pJxMTS_yTu3QDTOw, "Miércoles de Sesión - 25 de Noviembre"); La Pampa (UC1lFJeCgKA5m5fxgmk29ukw), Catamarca Senado (UC2HnM2bfuyDnqg1BTeBd8Eg), Entre Ríos Diputados (UC_oaQGOSpuSk8huuosmQ_pQ), undated: the stream's date | by name, link (found 6 Dec 2026) | config/clip-sources.yaml |
+| Santiago del Estero (no channel; a private user's 2020 re-uploads only); San Luis Senado (its channel stopped in November 2023) | attached file only | |
 
 ## Canada: the robots override
 
@@ -616,3 +626,54 @@ and the post says the clip was edited and links the full session.
   members (www.parliament.qld.gov.au answers 403); `au-qld`, played as broadcast. Ministers called by office
   ("I call the Minister for Health") are not found yet. The other states have no whole sittings on YouTube
   that we found: Victoria and Tasmania post Question Time only, NSW, WA, SA, the ACT and NT nothing official.
+
+## Croatia's Sabor, heard overnight (6 December 2026)
+
+Chris, 6 December 2026 (06:50): "Transcribe nightly". The Sabor's own YouTube channel posts each sitting day
+whole ("4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv") with no captions. Whisper's multilingual
+"small" model hears the chair's handover ("... kolega Ivo Zelić. Izvolite."); "base" does not. 10 minutes of
+sound took 80 seconds on the Mini, so a sitting of six hours takes about 50 minutes: too long to make a
+requester wait. jobs/hr-sabor-transcribe.sh (nightly 00:45 London, its own lane, ops/launchd) hears each
+sitting of the last week not yet heard, newest first, within five hours, and keeps the timed words in
+~/runner/hr-sabor-words for 30 days (src/hr_sabor.py). "clip <member> in the Sabor on <day>" is then found in
+those words at once (src/es_youtube.py, cc "hr"); a sitting not yet heard is said so. Install once on the
+Mini: cp ops/launchd/net.citizengo.parlmonitor.hr-sabor-transcribe.plist to ~/Library/LaunchAgents, then
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.hr-sabor-transcribe.plist.
+
+## The regional parliaments by name (6 December 2026)
+
+Chris, 6 December 2026: "Try and solve for all these now", the regional parliaments included. Each one below
+streams its plenary sittings whole on its own YouTube channel, and one sitting each was checked on the Mini for
+the chair's handover in YouTube's captions (src/es_youtube.py `REGIONAL_CHANNELS`; the count is in the code).
+Asked by name and day ("clip Raymond Höppner on 26 November, Landtag Rheinland-Pfalz"), under fair dealing in
+house style, credited to the parliament. The handovers: German "erteile ich X das Wort" / "X hat das Wort"
+(mark_wort), Flemish "X heeft het woord" / "Het woord is aan X" (mark_woord), French "La parole est à X" /
+"X, vous avez la parole" (mark_parole), Italian "Concedo la parola al consigliere X" (mark_parola),
+Brazilian "Com a palavra o deputado X" (mark_palavra), Mexican "se concede el uso de la voz al diputado X"
+(mark_voz).
+
+- **Germany**: Bayern, Berlin (the Abgeordnetenhaus, in three parts a sitting), Brandenburg, Mecklenburg-
+  Vorpommern, Rheinland-Pfalz, Thüringen; the Saarland posts each speech as a video of its own ("Christina Baltes
+  (SPD) TOP31 | 53. Landtagssitzung | 19.11.2026"), so the whole video is the clip.
+- **Belgium**: the Flemish Parliament (its plenaries are the sittings with no committee suffix; its own site's
+  robots.txt names Claude's agents and is never read), Wallonia, the German-speaking Community.
+- **Italy**: Campania, Umbria, Basilicata (undated: the stream's own date).
+- **Brazil**: Espírito Santo, Mato Grosso, Mato Grosso do Sul.
+- **Mexico**: Mexico City, Hidalgo, Jalisco, Querétaro, Oaxaca, Guanajuato, Michoacán, Veracruz, Chihuahua.
+
+Found on their own channels but not built, because the sitting checked carried no captions (a long stream often
+gets none) or no handover heard: Hessen (per-item clips without captions), the Fédération Wallonie-Bruxelles,
+Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
+Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
+the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
+Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
+
+## California Senate and Assembly by name (6 December 2026)
+
+Both houses post each floor session whole at vod.senate.ca.gov / vod.assembly.ca.gov
+(`videos/YYYY/YYYYMMDD_Floor.mp4`), with the CART captioner's WebVTT beside it (`.vtt`). Neither host has a
+robots.txt of its own (the Assembly's redirects to www.assembly.ca.gov's, which names no agent). The chair's
+recognition ("ASSEMBLY MEMBER PELLERIN, YOU ARE RECOGNIZED.", "SENATOR LAIRD THANK YOU, MR. PRESIDENT.") starts a
+turn; the next recognition, or the chair taking the floor back, ends it. The captions run about 4 s behind the
+sound. src/us_ca_video.py; file_clips.us_ca_floor; cut by tools/live_clip.py's `us-ca-floor`.

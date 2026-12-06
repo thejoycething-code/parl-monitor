@@ -15,12 +15,12 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PRM (first 26 August 2024, last 19 November 2026).
 
-## Votes on our ground (146)
+## Votes on our ground (145)
 
-Recorded positions (146): “SI” 72, “Ausente para esta votación” 62, “NO” 10, “Manos levantadas” 1, “No Voto” 1.
-By area (every vote): abortion: “SI” 55, “Ausente para esta votación” 54, “NO” 10, “No Voto” 1; sex-based rights: “SI” 2, “Manos levantadas” 1; parental rights and education: “SI” 2, “Ausente para esta votación” 1; free speech and civil liberties: “SI” 3, “Ausente para esta votación” 2; religious freedom: “SI” 7, “Ausente para esta votación” 2; marriage and family: “SI” 25, “Ausente para esta votación” 13, “NO” 6; prostitution and trafficking: “SI” 12, “Ausente para esta votación” 6.
+Recorded positions (145): “SI” 72, “Ausente para esta votación” 61, “NO” 10, “Manos levantadas” 1, “No Voto” 1.
+By area (every vote): abortion: “SI” 55, “Ausente para esta votación” 53, “NO” 10, “No Voto” 1; sex-based rights: “SI” 2, “Manos levantadas” 1; parental rights and education: “SI” 2, “Ausente para esta votación” 1; free speech and civil liberties: “SI” 3, “Ausente para esta votación” 2; religious freedom: “SI” 7, “Ausente para esta votación” 2; marriage and family: “SI” 25, “Ausente para esta votación” 13, “NO” 6; prostitution and trafficking: “SI” 12, “Ausente para esta votación” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 78, against it 4.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,7 +32,6 @@ The latest 20:
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |
@@ -46,8 +45,9 @@ The latest 20:
 | 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | SI | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** · their vote meant: adopted the amendment adding a new article 11 that adds paragraph IV to article 173 of the Penal Code (read by the free session judge) | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

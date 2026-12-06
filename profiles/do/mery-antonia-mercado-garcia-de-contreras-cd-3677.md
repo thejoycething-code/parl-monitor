@@ -15,10 +15,10 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PRM (first 26 August 2024, last 19 November 2026).
 
-## Votes on our ground (146)
+## Votes on our ground (145)
 
-Recorded positions (146): “Ausente para esta votación” 84, “SI” 38, “Manos levantadas” 11, “NO” 9, “No Voto” 4.
-By area (every vote): abortion: “Ausente para esta votación” 76, “SI” 24, “NO” 9, “Manos levantadas” 8, “No Voto” 3; sex-based rights: “Ausente para esta votación” 1, “Manos levantadas” 1, “SI” 1; parental rights and education: “SI” 3; free speech and civil liberties: “Ausente para esta votación” 3, “Manos levantadas” 2; religious freedom: “Ausente para esta votación” 6, “SI” 3; marriage and family: “Ausente para esta votación” 23, “SI” 10, “NO” 9, “No Voto” 2; prostitution and trafficking: “SI” 10, “Ausente para esta votación” 6, “No Voto” 2.
+Recorded positions (145): “Ausente para esta votación” 84, “SI” 38, “Manos levantadas” 10, “NO” 9, “No Voto” 4.
+By area (every vote): abortion: “Ausente para esta votación” 76, “SI” 24, “NO” 9, “Manos levantadas” 7, “No Voto” 3; sex-based rights: “Ausente para esta votación” 1, “Manos levantadas” 1, “SI” 1; parental rights and education: “SI” 3; free speech and civil liberties: “Ausente para esta votación” 3, “Manos levantadas” 2; religious freedom: “Ausente para esta votación” 6, “SI” 3; marriage and family: “Ausente para esta votación” 23, “SI” 10, “NO” 9, “No Voto” 2; prostitution and trafficking: “SI” 10, “Ausente para esta votación” 6, “No Voto” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 46, against it 1.
 
 The latest 20:
@@ -31,7 +31,6 @@ The latest 20:
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Manos levantadas | PRM (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |
@@ -41,12 +40,13 @@ The latest 20:
 | 1 Sep 2026 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe que fusiona esta iniciativa con la número 05681-2024-2028-CD, contenida en el punto… | parental rights and education |
 | 1 Sep 2026 | SI | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Educación, que fusiona esta iniciativa con la número 05681-2024-202… | parental rights and education |
 | 20 Jul 2026 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, orgánica, con su informe y sus modificaciones, en segunda discusión. · **watched** · their vote meant: to pass 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26) as a whole (by rule, from the vote's wording and the bill) | abortion, marriage and family |
-| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 146, leída por el diputa… · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, marriage and family |
-| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, marriage and family |
-| 20 Jul 2026 | SI | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** · their vote meant: to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26) (by rule, from the vote's wording and the bill) | abortion, marriage and family |
-| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, marriage and family |
+| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 146, leída por el diputa… · **watched** · their vote meant: rejected that amendment, so article 146 of the Penal Code stayed as the bill had it (read by the free session judge) | abortion, marriage and family |
+| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** · their vote meant: rejected that amendment, so article 145 of the Penal Code stayed as the bill had it (read by the free session judge) | abortion, marriage and family |
+| 20 Jul 2026 | SI | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** · their vote meant: adopted the amendment making technical clean-up changes across the text, correcting data to match the Official Gazette, spelling, punctuation and capitalisation, and applying the legislative drafting manual (read by the free session judge) | abortion, marriage and family |
+| 20 Jul 2026 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** · their vote meant: rejected that amendment, so article 121 of the Penal Code stayed as the bill had it (read by the free session judge) | abortion, marriage and family |
+| 20 Jul 2026 | SI | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** · their vote meant: adopted the amendment adding a new article 11 that adds paragraph IV to article 173 of the Penal Code (read by the free session judge) | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -1,0 +1,170 @@
+"""New Brunswick's and Nunavut's sittings, for the clip lane: each Legislature's own video, heard on request.
+
+Chris, 6 December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut video host". Both Assemblies
+post each sitting day whole as an MP4 on video.isilive.ca, whose robots.txt disallows everything: read past it
+for requested clips only (the video, never anything else there), under our own user agent, one file at a time.
+The pages that list them obey their own robots.txt: legnb.ca's webcasts (Crawl-delay 10, honoured) give each
+sitting's page ("61st Legislature | 3rd Session | Daily Sitting #20", "December 4, 2026"), whose player names
+the file (video.isilive.ca/download/gnb/sessions/61-3/2026-12-04_flr.mp4); assembly.nu.ca/webcasts lists
+Nunavut's files by day (video.isilive.ca/download/nunavut/2026/2026-11-05-eng.mp4, the English
+interpretation; "-flo" is the floor sound). Neither has captions or a timed record, so a sitting is heard on
+the Mini when first asked for (src/heard.py), and its Speaker's calls are read by riding ("I recognize the
+member for Tantramar"), as Ontario's are. Nunavut's Speaker calls without "I recognize" ("Member statements.
+Member for Tununiq, Mr. Kunuk."), and Whisper mishears its ridings ("Ivy League" for Aivilik), so there the
+call is read by riding or by the surname the Speaker adds (`turns_nu`).
+"""
+
+import datetime
+import difflib
+import html
+import re
+import time
+
+NB_LIST = "https://www.legnb.ca/en/webcasts"
+NB_PAGE = "https://www.legnb.ca/en/webcasts/%s"
+NU_LIST = "https://www.assembly.nu.ca/webcasts"
+NB_DELAY = 10.0          # legnb.ca's robots.txt: Crawl-delay 10
+HOUSES = {"ca-nb": "the Legislative Assembly of New Brunswick", "ca-nu": "the Legislative Assembly of Nunavut"}
+_last = [0.0]
+
+
+def _get(url):
+    from src import es_video
+    return es_video._get(url)
+
+
+def _polite(url, get, sleep=time.sleep, clock=time.monotonic):
+    wait = min(NB_DELAY, NB_DELAY - (clock() - _last[0]))   # never longer than the delay, whatever the clock did
+    if wait > 0 and _last[0]:
+        sleep(wait)
+    try:
+        return get(url).decode("utf-8", "replace")
+    finally:
+        _last[0] = clock()
+
+
+def nb_sittings(page):
+    """The webcasts list -> [(webcast id, day)] of the House's daily sittings (not committees)."""
+    out = []
+    for m in re.finditer(r'<a href="/en/webcasts/(\d+)">(.*?)</article>', page, re.S):
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(2))).split())
+        if not re.search(r"Daily Sitting", text, re.I):
+            continue
+        d = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})", text)
+        if d:
+            out.append((m.group(1), datetime.datetime.strptime(d.group(1), "%B %d, %Y").date()))
+    return out
+
+
+def nb_file(page):
+    m = re.search(r"(?:https?:)?//video\.isilive\.ca/download/gnb/sessions/[^\"'<\s]+?_flr\.mp4", page)
+    return ("https:" + m.group(0)) if m and m.group(0).startswith("//") else (m.group(0) if m else None)
+
+
+def nu_files(page):
+    """The webcasts page -> {day: English MP4} of the House's sittings (not "...Oath", "...LF" extras)."""
+    out = {}
+    for m in re.finditer(r"(?:https?:)?//video\.isilive\.ca/download/nunavut/\d{4}/(\d{4}-\d\d-\d\d)-eng\.mp4", page):
+        url = m.group(0) if m.group(0).startswith("http") else "https:" + m.group(0)
+        out[datetime.date.fromisoformat(m.group(1))] = url
+    return out
+
+
+def sitting(cc, day, get=_get):
+    """The day's sitting MP4 on video.isilive.ca, or None when the House didn't sit (or hasn't posted it)."""
+    if cc == "ca-nu":
+        return nu_files(get(NU_LIST).decode("utf-8", "replace")).get(day)
+    for wid, d in nb_sittings(_polite(NB_LIST, get)):
+        if d == day:
+            return nb_file(_polite(NB_PAGE % wid, get))
+    return None
+
+
+def key(cc, day):
+    return "%s-%s" % (cc, day.isoformat())
+
+
+NU_TITLES = ("mr", "ms", "mrs", "miss", "dr")
+NU_LONGEST = 1200.0       # a member's statement or question is minutes, not the hour
+NU_OPEN = 300.0
+
+
+def _fold(w):
+    from src import es_youtube as yt
+    return yt._w([(0, w)], 0)
+
+
+def _sound(w):
+    """An Inuktitut name as heard, spelt plainly: Whisper writes "Kunuk" for Koonoo and "Tonunuk" for Tununiq."""
+    w = re.sub(r"[^a-z]", "", w or "")
+    for a, b in (("oo", "u"), ("ee", "i"), ("o", "u"), ("e", "i"), ("q", "k"), ("y", "i")):
+        w = w.replace(a, b)
+    return re.sub(r"(.)\1+", r"\1", w)
+
+
+def _near(a, b):
+    """Whisper's spelling of an Inuktitut name is the roster's ("Anguteluk", Angutialuk; "Kunuk", Koonoo)."""
+    a, b = _sound(a), _sound(b)
+    return a == b or (min(len(a), len(b)) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.75)
+
+
+def _riding_near(heard, riding):
+    """How much of the riding was heard, its words matched by sound (two heard words run together count)."""
+    from src import es_youtube as yt
+    want = yt.riding_words(riding)
+    near = list(heard) + [heard[k] + heard[k + 1] for k in range(len(heard) - 1)]
+    if not want:
+        return 0.0
+    return sum(max([difflib.SequenceMatcher(None, _sound(w), _sound(h)).ratio() for h in near] or [0.0])
+               for w in want) / len(want)
+
+
+def nu_calls(words):
+    """[(index of "for", (riding words heard), surname heard or "", index where the speech starts)]: each of the
+    Speaker's calls, "Member for Cambridge Bay, Mr. Peterson." at a sentence's start ("Member statements.
+    Member for ...", "member statement member for Baker Lake, Mr. Simailuk"), never a member's "... to Ms.
+    Angutialuk, member for Aivilik" in a speech."""
+    out = []
+    for i in range(2, len(words)):
+        if _fold(words[i][1]) != "for" or _fold(words[i - 1][1]) != "member":
+            continue
+        before = words[i - 2][1]
+        if not (before.endswith(".") or _fold(before) in ("statement", "statements", "question", "questions")):
+            continue
+        k = i + 1
+        riding = []
+        while k < len(words) and k < i + 6 and _fold(words[k][1]) not in NU_TITLES:
+            riding.append(_fold(words[k][1]))
+            if words[k][1].endswith((",", ".")):
+                k += 1
+                break
+            k += 1
+        surname = ""
+        if k < len(words) and _fold(words[k][1]) in NU_TITLES and k + 1 < len(words):
+            surname = _fold(words[k + 1][1])
+            k += 2
+        out.append((i, tuple(w for w in riding if w), surname, k))
+    return out
+
+
+def turns_nu(words, name, riding, ridings=()):
+    """The member's turns [(from, to)]: from the Speaker's call, by their riding (best among the roster's) or the
+    surname the Speaker adds, to the next call."""
+    from src import es_youtube as yt
+    want = (name or "").split()
+    surname = _fold(want[-1]) if want else ""
+    calls = nu_calls(words)
+    found = []
+    for n, (i, heard, said, k) in enumerate(calls):
+        mine = _riding_near(heard, riding)
+        other = max([_riding_near(heard, r) for r in ridings if r != riding] or [0.0])
+        if other >= 0.8 and other > mine:
+            continue        # the riding heard is plainly another member's, whatever the surname sounded like
+        if not ((mine >= 0.75 and mine > other) or (said and _near(said, surname))):
+            continue
+        start = words[min(k, len(words) - 1)][0] + 0.3
+        end = words[calls[n + 1][0] - 1][0] if n + 1 < len(calls) else start + NU_OPEN
+        end = yt.closing(words, start, min(end, start + NU_LONGEST))
+        if end - start > 5:
+            found.append((start, end))
+    return found

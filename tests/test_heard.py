@@ -1,0 +1,73 @@
+"""Sittings heard on request (src/heard.py): queued once, answered at once, heard beside the clip lane, the
+waiting tags handed back to James Bot's inbox, the words kept 30 days."""
+
+import os
+import shutil
+import tempfile
+import unittest
+
+from src import heard
+
+
+class Queue(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.started = []
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def ask(self, key="nb-2026-12-04", ts="1.1", seconds=7 * 3600):
+        tag = {"channel": "C1", "ts": ts, "thread_ts": ts, "text": "clip Jill Green in the New Brunswick Legislature"}
+        with self.assertRaises(heard.Queued) as e:
+            heard.ask(key, {"url": "https://video.isilive.ca/x.mp4", "lang": "en"}, "the sitting of 4 December",
+                      tag=tag, seconds=seconds, folder=self.tmp, start=lambda: self.started.append(1))
+        return str(e.exception)
+
+    def test_queued_once_and_answered_at_once(self):
+        said = self.ask()
+        self.assertIn("Queued: the sitting of 4 December has no captions", said)
+        self.assertIn("minutes", said)
+        self.ask(ts="2.2")
+        jobs = heard.waiting(self.tmp)
+        self.assertEqual(1, len(jobs))
+        self.assertEqual(["1.1", "2.2"], [t["ts"] for t in jobs[0]["tags"]])
+        self.assertEqual(2, len(self.started))
+
+    def test_heard_then_handed_back(self):
+        self.ask()
+        dropped = []
+        n = heard.run("ffmpeg", folder=self.tmp, hear_fn=lambda job: [(1.0, "Hello")], drop=dropped.append,
+                      log=lambda *_a: None)
+        self.assertEqual(1, n)
+        self.assertEqual([(1.0, "Hello")], heard.words("nb-2026-12-04", self.tmp))
+        self.assertEqual(["1.1"], [t["ts"] for t in dropped])
+        self.assertEqual([], heard.waiting(self.tmp))
+
+    def test_a_failure_is_said_not_queued_again(self):
+        self.ask()
+
+        def refuse(job):
+            raise OSError("refused")
+        dropped = []
+        heard.run("ffmpeg", folder=self.tmp, hear_fn=refuse, drop=dropped.append, log=lambda *_a: None)
+        self.assertEqual(1, len(dropped))                  # the asker hears why, from the lane
+        with self.assertRaises(ValueError) as e:
+            heard.ask("nb-2026-12-04", {"url": "u"}, "the sitting of 4 December", folder=self.tmp,
+                      start=lambda: None)
+        self.assertNotIsInstance(e.exception, heard.Queued)
+        self.assertIn("couldn't transcribe", str(e.exception))
+
+    def test_kept_thirty_days(self):
+        self.ask()
+        heard.run("ffmpeg", folder=self.tmp, hear_fn=lambda job: [(1.0, "Hi")], drop=lambda t: None,
+                  log=lambda *_a: None)
+        p = heard.path_of("nb-2026-12-04", self.tmp)
+        old = os.path.getmtime(p) - 31 * 86400
+        os.utime(p, (old, old))
+        self.assertEqual(1, heard.prune(self.tmp))
+        self.assertIsNone(heard.words("nb-2026-12-04", self.tmp))
+
+
+if __name__ == "__main__":
+    unittest.main()

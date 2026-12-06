@@ -10,21 +10,22 @@ Dominican Republic, Senador. From the parliamentary monitor's store; positions a
 - **Terms in the source:** 2024-2028 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “Sí (deducido del acta)” 2.
-By area (every vote): sex-based rights: “Sí (deducido del acta)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
+Recorded positions (3): “Sí (deducido del acta)” 3.
+By area (every vote): abortion: “Sí (deducido del acta)” 1; sex-based rights: “Sí (deducido del acta)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Jul 2026 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. Iniciativa núm. 01717-2026, Proyecto de ley que modifica varias disposiciones de la Ley Orgánica que… | abortion, tier 2 |
 | 22 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Pedro Manuel Catrain Bonilla con respecto a la Iniciativa 00218-2024, que modi… | sex-based rights, tier 1 |
 | 22 Oct 2024 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 00216-2024, Proyecto de ley que modifica el artículo 3 y agrega el artículo 3.1, a la Ley núm. 137-0… | prostitution and trafficking, tier 1 |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 9 of 9 recorded vote(s), 2025-11-19 to 2026-05-18.
+- **Plenary votes** (derived): cast a vote in 30 of 30 recorded vote(s), 2025-11-19 to 2026-09-02.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

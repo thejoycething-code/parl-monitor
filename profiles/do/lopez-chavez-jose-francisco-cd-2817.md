@@ -7,7 +7,7 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 ## Length of service
 
-- Not in the service source read (do-roster, 29 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (do-roster, 6 December 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -32,16 +32,16 @@ The latest 20:
 | 16 Dec 2021 | SI | PRM (at the vote) | Sometido a votación el planteamiento del diputado Mateo Evangelista Espaillat Tavárez, para reconsiderar la votación en lo referente al inf… | abortion |
 | 16 Dec 2021 | SI | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Bicameral. | abortion |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometido a votación el informe disidente. | abortion |
-| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Modificar el artí… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Modificar el artí… · their vote meant: voting no rejected that amendment, so article 86 kept the word 'illegal' rather than 'irregular' or 'undocumented' (read by the free session judge) | abortion, tier 1 |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Modificar el artí… | abortion |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Juan Dionicio Rodríguez Restituyo, que dice: ‘Modificar el artí… | abortion |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Agustín Burgos Tejada, que dice: ‘Excluir a los centros médicos… | abortion |
-| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar el artículo 109 par… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar el artículo 109 par… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no rejected that amendment, so the penal code's abortion article kept its existing wording (read by the free session judge) | abortion, tier 1 |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Agregar Párrafo III al artícu… | abortion |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: ‘Modificar el artículo 135. a)… | abortion |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación al informe presentada por el diputado Eugenio Cedeño Areche, leída por Secretaría. | abortion |
-| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos, que dice: ‘Modificación al… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar el artículo 112. Eximente, pa… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por la diputada Aida Nilsa López Reyna de Ceballos, que dice: ‘Modificación al… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no rejected that amendment on the abortion exemption in article 112, leaving its existing wording unchanged (read by the free session judge) | abortion, tier 1 |
+| 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Moisés Ayala que dice: ‘Modificar el artículo 112. Eximente, pa… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no rejected that amendment, leaving the existing wording of article 112 unchanged (read by the free session judge) | abortion, tier 1 |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Elías Wessin Chávez que dice: ‘Eliminar en el artículo 86, acáp… | abortion, tier 2 |
 | 16 Dec 2021 | NO | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Pedro Martínez que dice: ‘Modificar el artículo 328 para que le… | abortion |
 

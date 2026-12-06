@@ -574,3 +574,18 @@ and Whisper on the Mini, the same as every other clip.
     the cut times and the player's clock assume;
   * how long the home broadband takes to upload each clip's formats;
   * the Blob store's operation counts.
+
+## Clips to approve in the content engine (6 December 2026)
+
+Chris: "Can we suggest videos for the content engine and have them be requested if approved?", then "BUILD IT".
+`src/clip_suggest.py` reads the store each hour (from `serve`) for recent speeches on our issues in every chamber
+the lane cuts by name, keeps members placed for or against us on that issue in the chamber's 5CA sheet, ranks
+them (placement strength, tier, title on the issue) and interleaves allies and opponents, six a chamber. Each goes
+to the engine (`clip-queue.js suggest`) with the request in words James Bot would take ("clip Jerzy Meysztowicz
+in the Sejm, Poland on 2 December 2026, all shapes"). The desk's Approve sets it to "requested"; `engine_requests`
+finds and cuts it exactly as a James Bot tag (the chamber's reader, house style, speaker centred, every shape),
+stores the reel, Facebook and X shapes beside the request (`clip-upload.js`), and `clip-queue.js deliver` puts
+the clip on a new draft in Review with its text (`clip_suggest.draft_text`: no hashtags, no donation asks,
+opponents "claimed"). A chamber is offered only while its reader is in `file_clips.FETCHERS` (or `describe` for
+Westminster and the Oireachtas), so new readers light up on their own. By hand: `tools/clip_suggest.py list`,
+and `tools/clip_suggest.py demo <n>` to cut one with the engine stood in.

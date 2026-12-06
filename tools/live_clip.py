@@ -1252,7 +1252,9 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "consilium": ("the Council of the EU's video site", _fetch_consilium),
            "be-chamber": ("the Belgian Chamber's video archive", _fetch_be),
            "it-camera": ("the Italian Chamber's WebTV", _fetch_be),
-           "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be)}
+           "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be),
+           "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
+           "isilive": ("the Legislature's own webcast", _fetch_be)}
 
 
 def cut_fetched(req, ff, log=print):
@@ -1325,7 +1327,7 @@ def serve(args):
                 print("  the content engine's requests are on")
         if slack_due(engine):
             engine_requests(engine, cfg, yt, ff, conn)
-            engine_suggest(engine)
+            engine_suggest(engine, conn=conn)
         if args.once:
             break
         time.sleep(30)
@@ -2091,7 +2093,7 @@ def engine_node(engine, *args, timeout=600, runner=subprocess.run):
         return last[0]
 
 
-def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
+def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, find=None, log=print):
     node = node or (lambda *a: engine_node(engine, *a))
     cut = cut or cut_request
     try:
@@ -2107,10 +2109,14 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
         except Exception as exc:                            # noqa: BLE001
             log("  engine %s: %s" % (rid, exc))
             continue
-        req = {"id": "eng-" + re.sub(r"[^a-z0-9]", "", rid.lower())[-24:], "kind": "archive", "link": r["url"],
+        req = {"id": "eng-" + re.sub(r"[^a-z0-9]", "", rid.lower())[-24:], "kind": "archive", "link": r.get("url") or "",
                "start_in": r.get("start") or "", "end_in": r.get("end") or "", "name": r.get("speaker") or "",
                "from": "engine"}
         try:
+            if r.get("kind") == "suggestion":
+                engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=find, log=log)
+                done.append((rid, "ready"))
+                continue
             clip = cut(req, cfg, yt, ff, conn)
             files = clip.get("files") or {}
             if r.get("kind") == "clip":
@@ -2134,6 +2140,53 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
                 pass
             done.append((rid, "failed"))
     return done
+
+
+# Chris, 6 December 2026 ("Can we suggest videos for the content engine and have them be requested if
+# approved?", then "BUILD IT"): src/clip_suggest.py offers recent speeches on our issues from every chamber this
+# lane cuts by name; the desk's Approve turns one to "requested"; here it is found and cut exactly as the same
+# words sent to James Bot would be (the chamber's own reader, its house style, every shape, the speaker centred),
+# every shape is stored beside the request, and the clip goes on a new draft in the engine's Review with its text.
+ENGINE_SHAPES = (("reel", "vertical"), ("facebook", "portrait"), ("x", "landscape"))
+
+
+def engine_find(ask, conn, find=None, fetched=None, log=print):
+    """The approved suggestion's words -> the lane's request, as for a James Bot tag in words."""
+    from src import file_clips as fc
+    tag = {"text": ask, "ts": "0", "channel": "engine"}
+    req = (fetched or fc.fetched)(tag, conn)
+    if req is None:
+        req = (find or (lambda text: describe(text, conn, log=log)))(ask)
+    return req
+
+
+def engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=None, fetched=None, log=print):
+    """One approved suggestion: found, cut, its shapes stored, delivered as a draft in Review."""
+    from src import clip_suggest as cs
+    rid = r["id"]
+    if r.get("ask"):
+        got = engine_find(r["ask"], conn, find=find, fetched=fetched, log=log)
+        found = got.pop("found", "")
+        warning = got.pop("warning", "") if isinstance(got.get("warning"), str) else ""
+        req = dict(got, id=req["id"], **{"from": "engine"})
+    else:
+        found, warning = "", ""                     # a key-debate clip: its Parliament TV / Oireachtas TV span
+    clip = cut(req, cfg, yt, ff, conn)
+    files = clip.get("files") or {}
+    shapes = [(v, files.get(k)) for v, k in ENGINE_SHAPES if files.get(k)]
+    if not shapes:
+        raise ValueError("The cut made no shapes.")
+    team = r.get("team") or "uk"
+    for v, path in shapes:
+        node("upload", rid, team, v, path)
+    draft = cs.draft_text(dict(clip, found=found, warning=warning), r)
+    tmp = os.path.join(LIVE, "engine-draft-%s.json" % re.sub(r"[^a-z0-9-]", "-", rid.lower())[-60:])
+    os.makedirs(LIVE, exist_ok=True)
+    with open(tmp, "w") as fh:
+        json.dump(draft, fh, ensure_ascii=False)
+    main_file = files.get("portrait") or shapes[0][1]
+    node("deliver", rid, main_file, tmp)
+    return clip
 
 
 def _hms(secs):
@@ -2178,13 +2231,32 @@ def engine_clips(days=(), live=None):
     return out
 
 
-def engine_suggest(engine, node=None, today=None, log=print):
-    """Offer today's and yesterday's key-debate clips to the engine, each once."""
+RANK_EVERY = 3600          # seconds between looks for speeches to suggest (src/clip_suggest.py)
+_RANKED = {"at": 0.0}
+
+
+def ranked_suggestions(conn, today=None, now=None, log=print):
+    """Speeches to approve, from every chamber the lane cuts by name: at most once an hour."""
+    from src import clip_suggest as cs
+    now = time.time() if now is None else now
+    if conn is None or now - _RANKED["at"] < RANK_EVERY:
+        return []
+    _RANKED["at"] = now
+    try:
+        return cs.suggestions(conn, today=today, log=log)
+    except Exception as exc:                                # noqa: BLE001 - suggestions never stop the lane
+        log("  clip suggestions: %s" % exc)
+        return []
+
+
+def engine_suggest(engine, node=None, today=None, conn=None, log=print):
+    """Offer today's and yesterday's key-debate clips to the engine, and the hour's speeches to approve, each
+    once."""
     node = node or (lambda *a: engine_node(engine, *a))
     today = today or datetime.datetime.now(london()).date()
     days = [(today - datetime.timedelta(days=n)).isoformat() for n in (1, 0)]
     sent = set(json.load(open(ENGINE_SENT))) if os.path.exists(ENGINE_SENT) else set()
-    new = [c for c in engine_clips(days) if c["id"] not in sent]
+    new = [c for c in engine_clips(days) + ranked_suggestions(conn, today=today, log=log) if c["id"] not in sent]
     if not new:
         return 0
     tmp = os.path.join(LIVE, "engine-suggest.json")

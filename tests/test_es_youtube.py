@@ -806,5 +806,28 @@ class Queensland(unittest.TestCase):
                            today=datetime.date(2026, 12, 5), roster=self.roster, speeches=lambda *a, **k: [])
 
 
+class ArgentineProvincesFound(unittest.TestCase):
+    """The six provincial chambers found on their own channels on 6 December 2026."""
+
+    def test_named_to_their_channels(self):
+        from src import file_clips as fc
+        for text, cc in (("clip Ana Pérez on 26 November, Legislatura de Jujuy", "ar-y"),
+                         ("clip Ana Pérez on 2 December, Diputados de Mendoza", "ar-m-dip"),
+                         ("clip Ana Pérez on 3 December, Senado de Catamarca", "ar-k-sen"),
+                         ("clip Ana Pérez on 26 November, Diputados de Santa Fe", "ar-s-dip"),
+                         ("clip Ana Pérez on 3 December, Diputados de Entre Ríos", "ar-e-dip"),
+                         ("clip Ana Pérez on 3 December, Diputados de La Pampa", "ar-l")):
+            self.assertEqual(cc, fc.named_country(text))
+            self.assertEqual("youtube", fc.sources()[cc]["fetch"])
+            self.assertEqual(fc.sources()[cc]["channel"], yt.CHANNELS[cc][0])
+
+    def test_their_titles_dated(self):
+        day = datetime.date(2026, 11, 26)
+        self.assertTrue(yt.on_day([("a", "🔴EN VIVO | Legislatura de Jujuy | 11ª SESIÓN ORDINARIA   26-11-2026")], day, "ar-y"))
+        self.assertTrue(yt.on_day([("a", "26-11-26 - Sesión Ordinaria Nº21 - Período Ordinario 144º.")], day, "ar-s-dip"))
+        self.assertTrue(yt.on_day([("a", "Miércoles de Sesión - 25 de Noviembre")], datetime.date(2026, 11, 25), "ar-m-dip"))
+        self.assertTrue({"ar-l", "ar-k-sen", "ar-e-dip"} <= yt.UNDATED)
+
+
 if __name__ == "__main__":
     unittest.main()

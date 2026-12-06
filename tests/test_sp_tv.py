@@ -25,6 +25,24 @@ ROWS = [
     row(6, 20948, "Decision Time", "Yes.", 1, start="2026-11-25T13:30:00"),
 ]
 
+def crow(cid, pid, heading, text, order, meeting=20385):
+    r = row(cid, pid, heading, text, order, start="2026-12-02T09:30:00")
+    r.update(Meeting={"ID": meeting, "Title": "Health, Care and Sport Committee 02 December 2026 [Draft]"},
+             Committee={"Name": "Health, Care and Sport Committee", "ID": 333})
+    return r
+
+
+COMMITTEE_ROWS = [
+    crow(11, 4, "Decision on Taking Business in Private", "Good morning and welcome. " * 10, 1),
+    crow(12, 4, "NHS Grampian", "We turn to NHS Grampian. " * 30, 2),
+    crow(13, 20948, "NHS Grampian", "My question is about waiting times in the north-east " * 12, 3),
+    crow(14, 5, "NHS Grampian", "The board has a plan. " * 30, 4),
+]
+
+COMMITTEE_ARCHIVE = ('<a href="/meeting/health-care-and-sport-committee-debate-preparing-for-future-challenges-december-2-2026">'
+                     '<a href="/meeting/rural-affairs-committee-december-2-2026">'
+                     '<a href="/meeting/health-care-and-sport-committee-december-2-2026">')
+
 ARCHIVE = ('<a href="/meeting/general-questions-part-1-november-26-2026">'
            '<a href="/meeting/first-ministers-questions-party-leaders-bsl-november-26-2026">'
            '<a href="/meeting/general-questions-part-2-november-26-2026">'
@@ -33,7 +51,9 @@ ARCHIVE = ('<a href="/meeting/general-questions-part-1-november-26-2026">'
 
 def fake_get(url, timeout=60):
     if "/archive?" in url:
-        return (ARCHIVE if "Page=1" in url else "").encode()
+        if "Page=1" not in url:
+            return b""
+        return (COMMITTEE_ARCHIVE if "02%2F12%2F2026" in url else ARCHIVE).encode()
     if "/meeting/" in url:
         slug = url.rsplit("/", 1)[1]
         return ('Player.init({"eventId":"%s"})' % ("c7d85fe8-01b8-4dbe-867b-6f87405de6e" + ("2" if "part-2" in slug else "1"))).encode()
@@ -137,6 +157,25 @@ class FloorTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             fc.sct_floor({"text": "clip Heather Anderson, Holyrood"}, self.conn(), today=datetime.date(2026, 12, 5),
                          get=fake_get, report=lambda y, get=None: ROWS, src={})
+
+    def test_a_committee_meeting_when_not_in_the_chamber(self):
+        req = fc.sct_floor({"text": "clip Heather Anderson on 2 December, Holyrood"}, self.conn(),
+                           today=datetime.date(2026, 12, 5), get=fake_get, report=lambda y, get=None: ROWS,
+                           committees=lambda y, get=None: COMMITTEE_ROWS, src={})
+        self.assertEqual("https://www.scottishparliament.tv/meeting/health-care-and-sport-committee-december-2-2026",
+                         req["link"])
+        self.assertEqual(1, len(req["videos"]))
+        self.assertIn("Health, Care and Sport Committee", req["found"])
+        self.assertIn("NHS Grampian", req["found"])
+        # placed in the whole meeting, past the opening business
+        self.assertTrue(0.2 < req["fraction"] < 0.8)
+
+    def test_neither_chamber_nor_committee(self):
+        with self.assertRaises(ValueError) as e:
+            fc.sct_floor({"text": "clip Heather Anderson on 2 December, Holyrood"}, self.conn(),
+                         today=datetime.date(2026, 12, 5), get=fake_get, report=lambda y, get=None: ROWS,
+                         committees=lambda y, get=None: [], src={})
+        self.assertIn("isn't out yet", str(e.exception))
 
 
 if __name__ == "__main__":

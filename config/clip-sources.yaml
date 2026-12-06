@@ -40,7 +40,14 @@
 
 nl:
   status: manual
-  source: "Debat Direct (debatdirect.tweedekamer.nl)"
+  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Indirect's YouTube relay"
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): each debate as Debat
+  # Indirect (a third party's YouTube channel, UCECxCBCfDJkutjatYK3dIXQ, not the Kamer's) relays it, the
+  # chair's "het woord ... aan mevrouw Kreuger" in its automatic captions. The Kamer's licence terms below
+  # still govern the footage; Debat Indirect is credited as the relay.
+  fetch: youtube
+  channel: UCECxCBCfDJkutjatYK3dIXQ
+  relay: "Debat Indirect"
   how: >-
     Per debate, cdn.debatdirect.tweedekamer.nl/api/debates/<id> lists every
     'speaker' event with the politician's id and the wall-clock second it
@@ -327,6 +334,11 @@ ca-nl:
     the Speaker's written approval (ClerkHOA@gov.nl.ca). Trim-only.
   terms_url: "https://assembly.nl.ca/CopyrightPrivacyStatement.aspx"
   credit: "Video: House of Assembly, Newfoundland and Labrador"
+  # By name and day (6 December 2026): every sitting on the House's own YouTube channel ("NL HoA Live
+  # Stream - 11/17/2026"), the Speaker's call by riding matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCKy9boN7t3PTtWuZ7f5Uh1A
+  post_credit: "Video: House of Assembly, Newfoundland and Labrador (YouTube)"
   edits: trim-only
   logo: false
   retention_days: 30
@@ -339,9 +351,15 @@ ca-nb:
     legnb.ca disclaimer: content may be reproduced for educational purposes,
     private study, research or reporting without permission, provided it is
     not presented as an official version. Nothing video-specific. The MP4s
-    sit on video.isilive.ca, whose robots.txt disallows everything: file only.
+    sit on video.isilive.ca, whose robots.txt disallows everything; Chris, 6
+    December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut
+    video host", so a requested sitting's MP4 is read past it (clip video
+    only, our own user agent, one file at a time) and heard on the Mini
+    (src/isilive_video.py, src/heard.py).
   terms_url: "https://www.legnb.ca/en/disclaimer"
   credit: "Video: Legislative Assembly of New Brunswick"
+  basis: fair-dealing
+  fetch: isilive
   logo: true
   retention_days: 30
   language: [en, fr]    # English or French per speech: the likelier of the two
@@ -680,9 +698,14 @@ br:
   status: manual
   source: "Camara dos Deputados (WebCamara, TV Camara, YouTube)"
   how: >-
-    Plenary transmissions only. No fetcher is built (camara.leg.br reset the
-    research connections on 3 December 2026), so a person downloads the
-    speech and attaches it to a James Bot message saying "Brazil".
+    Plenary transmissions only, by name and day from the Camara's own YouTube
+    channel (6 December 2026: the chair's "concedo a palavra a deputada ..." in
+    its automatic captions); camara.leg.br itself is not fetched (it reset the
+    research connections on 3 December 2026). A file attached to a James Bot
+    message saying "Brazil" still works.
+  fetch: youtube
+  channel: UC-ZkSRh-7UEuwXJQ9UMCFJA
+  post_credit: "Vídeo: Câmara dos Deputados (CC BY 4.0, YouTube)"
   terms: >-
     Videos of legislative transmissions are CC BY 4.0, and "A remoção da
     marca d'água é vedada": every shape keeps the whole picture, letterboxed,
@@ -774,6 +797,12 @@ hr:
     robots except admin and search; edoc.sabor.hr has no robots.txt. Speeches
     are collected from 11 October 2026 (tools/hr_chamber.py). Ask the press
     office, mediji@sabor.hr. docs/clip-options.md (research, 4 December 2026).
+  # Chris, 6 December 2026 (06:50): "Transcribe nightly". The Sabor's own YouTube channel posts each sitting
+  # day whole, without captions: jobs/hr-sabor-transcribe.sh hears each new one overnight (Whisper "small",
+  # src/hr_sabor.py) and a request by name and day is found in those words by the chair's "... kolega Ivo
+  # Zelić. Izvolite." (src/es_youtube.py). A sitting not yet heard is said so.
+  fetch: youtube
+  channel: UCZPtjvmbCqm2Wbl2FCsXb4Q
 
 sk:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
@@ -1620,8 +1649,16 @@ gb-nir:
   terms_url: "https://www.niassembly.gov.uk/about-the-assembly/corporate-information/copyright-guidelines"
 
 fr-senat:
-  status: not-built
+  status: manual
   route: attached-file
+  # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the Senat's
+  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions; videos.senat.fr is
+  # still never fetched. Trim-only keeps the mentions legales: whole picture, logo kept, nothing retouched.
+  fetch: youtube
+  channel: UCK5wDULXMDasfob_yHPI2rQ
+  post_credit: "Images fournies par le Sénat français (YouTube)"
+  retention_days: 30
+  language: fr
   edits: trim-only
   logo: false
   crop: false
@@ -1707,8 +1744,17 @@ nl-ek:
   language: nl
 
 es-senado:
-  status: not-built
+  status: manual
   route: attached-file
+  # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the plenary on the
+  # Senado's own YouTube channel ("Sesion Plenaria - 30/09/2026 - 9 h - castellano"), the chair's "tiene la
+  # palabra" in its automatic captions; senado.es is not fetched. Trim-only until the reuse terms are read.
+  fetch: youtube
+  channel: UCvux6CMNQuTBRZn3aaoTH7w
+  credit: "Vídeo: Senado de España"
+  post_credit: "Vídeo: Senado de España (YouTube)"
+  retention_days: 30
+  language: es
   edits: trim-only
   logo: false
   source: "Senado de España (senado.es video; YouTube ElSenadoTV)"
@@ -2208,12 +2254,15 @@ ar-t:
 ar-y:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Legislatura de Jujuy"
+  source: "Legislatura de Jujuy (its own YouTube channel, UC4DBq_mP12clM1yNG6dseAQ)"
+  fetch: youtube
+  channel: UC4DBq_mP12clM1yNG6dseAQ
   override: *ar_youtube
   terms: >-
-    No channel of its own found; its sittings go out on Canal 4 Jujuy (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "🔴EN VIVO | Legislatura de Jujuy | 11ª SESIÓN ORDINARIA 26-11-2026").
   credit: "Fuente: Legislatura de Jujuy"
+  post_credit: "Video: Legislatura de Jujuy (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2221,12 +2270,15 @@ ar-y:
 ar-l:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de La Pampa"
+  source: "Cámara de Diputados de La Pampa (its own YouTube channel, UC1lFJeCgKA5m5fxgmk29ukw)"
+  fetch: youtube
+  channel: UC1lFJeCgKA5m5fxgmk29ukw
   override: *ar_youtube
   terms: >-
-    No channel found; its site did not resolve (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "18° Sesión Ordinaria EN VIVO", undated: the stream's own date).
   credit: "Fuente: Cámara de Diputados de La Pampa"
+  post_credit: "Video: Cámara de Diputados de La Pampa (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2247,12 +2299,15 @@ ar-g:
 ar-k-sen:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Senado de Catamarca"
+  source: "Senado de Catamarca (its own YouTube channel, UC2HnM2bfuyDnqg1BTeBd8Eg)"
+  fetch: youtube
+  channel: UC2HnM2bfuyDnqg1BTeBd8Eg
   override: *ar_youtube
   terms: >-
-    No channel found (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "EN VIVO: VIGÉSIMA OCTAVA SESIÓN ORDINARIA 2026", undated: the stream's own date).
   credit: "Fuente: Senado de Catamarca"
+  post_credit: "Video: Senado de Catamarca (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2273,12 +2328,15 @@ ar-d-sen:
 ar-s-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Santa Fe"
+  source: "Cámara de Diputados de Santa Fe (its own YouTube channel, UCucnisxBQzhz8J2xDDmHT8g)"
+  fetch: youtube
+  channel: UCucnisxBQzhz8J2xDDmHT8g
   override: *ar_youtube
   terms: >-
-    Streams on its own player and Twitch only (diputadossantafe.gov.ar) (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "26-11-26 - Sesión Ordinaria Nº21").
   credit: "Fuente: Cámara de Diputados de Santa Fe"
+  post_credit: "Video: Cámara de Diputados de Santa Fe (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2286,12 +2344,15 @@ ar-s-dip:
 ar-e-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Entre Ríos"
+  source: "Cámara de Diputados de Entre Ríos (its own YouTube channel, UC_oaQGOSpuSk8huuosmQ_pQ)"
+  fetch: youtube
+  channel: UC_oaQGOSpuSk8huuosmQ_pQ
   override: *ar_youtube
   terms: >-
-    Its channel carries no sittings (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "Sesión Ordinaria Nº 18 - 147º Período Legislativo", undated: the stream's own date).
   credit: "Fuente: Cámara de Diputados de Entre Ríos"
+  post_credit: "Video: Cámara de Diputados de Entre Ríos (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2299,12 +2360,15 @@ ar-e-dip:
 ar-m-dip:
   status: manual
   agreement: null
-  route: attached-file
-  source: "Cámara de Diputados de Mendoza"
+  source: "Cámara de Diputados de Mendoza (its own YouTube channel, UCH6zl59pJxMTS_yTu3QDTOw)"
+  fetch: youtube
+  channel: UCH6zl59pJxMTS_yTu3QDTOw
   override: *ar_youtube
   terms: >-
-    No channel of its own confirmed (Legislatura TV carries the Senate) (5 December 2026): an attached file only.
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber. Its sittings whole on its own
+    channel (found 6 December 2026: "Miércoles de Sesión - 25 de Noviembre" (Prensa Diputados Mendoza)).
   credit: "Fuente: Cámara de Diputados de Mendoza"
+  post_credit: "Video: Cámara de Diputados de Mendoza (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -2407,7 +2471,10 @@ us-ca-sen:
   name: California Senate
   status: manual
   route: attached-file
-  host: senate.ca.gov media archive (https://senate.ca.gov/streaming-media-television)
+  fetch: us-ca-video
+  basis: fair-dealing
+  host: vod.senate.ca.gov (each floor session's MP4 and the CART captioner's WebVTT, YYYYMMDD_Floor.mp4/.vtt; no robots.txt
+    of its own, checked 6 December 2026); found by name in the captions (src/us_ca_video.py)
   credit: 'Source: California Senate'
   post_credit: 'Video: California Senate'
   logo: true
@@ -2427,7 +2494,10 @@ us-ca-asm:
   name: California Assembly
   status: manual
   route: attached-file
-  host: assembly.ca.gov media archive; Digital Democracy (CalMatters) has transcripts
+  fetch: us-ca-video
+  basis: fair-dealing
+  host: vod.assembly.ca.gov (each floor session's MP4 and the CART captioner's WebVTT, YYYYMMDD_Floor.mp4/.vtt; no robots.txt
+    of its own, checked 6 December 2026); found by name in the captions (src/us_ca_video.py)
   credit: 'Source: California Assembly'
   post_credit: 'Video: California Assembly'
   logo: true
@@ -2675,6 +2745,9 @@ us-ky-sen:
   name: Kentucky Senate
   status: manual
   route: attached-file
+  # by name and day too (6 December 2026): the Legislative Research Commission's YouTube channel
+  fetch: youtube
+  channel: UCmnoJBrwFmd7JK0HA9KcPaw
   host: KET
   credit: 'Source: Kentucky Senate'
   post_credit: 'Video: Kentucky Senate'
@@ -2685,6 +2758,9 @@ us-ky-house:
   name: Kentucky House
   status: manual
   route: attached-file
+  # by name and day too (6 December 2026): the Legislative Research Commission's YouTube channel
+  fetch: youtube
+  channel: UCmnoJBrwFmd7JK0HA9KcPaw
   host: KET ket.org/legislature (live and archive; app)
   credit: 'Source: Kentucky House'
   post_credit: 'Video: Kentucky House'
@@ -3587,6 +3663,669 @@ ve:
   channel: UCpqNgxhtBcCk4mVIqz26W2w
   credit: "Video: Asamblea Nacional de Venezuela"
   post_credit: "Video: Asamblea Nacional de Venezuela (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+# The regional parliaments by name (6 December 2026, Chris: "Try and solve for all these now"): each one's own
+# YouTube channel, under fair dealing in house style; no reuse terms of their own read.
+
+de-by:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Bayerischer Landtag (its own YouTube channel, UCg1puBbgpt6gTFEQNlifwZA)"
+  fetch: youtube
+  channel: UCg1puBbgpt6gTFEQNlifwZA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Bayerischer Landtag"
+  post_credit: "Video: Bayerischer Landtag (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-be:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Abgeordnetenhaus von Berlin (its own YouTube channel, UCxQc6GwaiSanFM7v5DypbTA)"
+  fetch: youtube
+  channel: UCxQc6GwaiSanFM7v5DypbTA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Abgeordnetenhaus von Berlin"
+  post_credit: "Video: Abgeordnetenhaus von Berlin (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-bb:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Landtag Brandenburg (its own YouTube channel, UCCPttRaDpZZ2Rg14A4R9BGg)"
+  fetch: youtube
+  channel: UCCPttRaDpZZ2Rg14A4R9BGg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Landtag Brandenburg"
+  post_credit: "Video: Landtag Brandenburg (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-mv:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Landtag Mecklenburg-Vorpommern (its own YouTube channel, UCF486pXlF6uvhDE1JAYGxpg)"
+  fetch: youtube
+  channel: UCF486pXlF6uvhDE1JAYGxpg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Landtag Mecklenburg-Vorpommern"
+  post_credit: "Video: Landtag Mecklenburg-Vorpommern (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-rp:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Landtag Rheinland-Pfalz (its own YouTube channel, UCYyuA9UB-Q3A8hVmkC2Rwzw)"
+  fetch: youtube
+  channel: UCYyuA9UB-Q3A8hVmkC2Rwzw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Landtag Rheinland-Pfalz"
+  post_credit: "Video: Landtag Rheinland-Pfalz (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-sl:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Landtag des Saarlandes (its own YouTube channel, UC6jprv6etIRFhVhyExnWavA)"
+  fetch: youtube
+  channel: UC6jprv6etIRFhVhyExnWavA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Landtag des Saarlandes"
+  post_credit: "Video: Landtag des Saarlandes (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+de-th:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Thüringer Landtag (its own YouTube channel, UCCAO9JctC_kraxU_vFb-Ibw)"
+  fetch: youtube
+  channel: UCCAO9JctC_kraxU_vFb-Ibw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Thüringer Landtag"
+  post_credit: "Video: Thüringer Landtag (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+be-dg:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlament der Deutschsprachigen Gemeinschaft (its own YouTube channel, UCXmJRBzwseW35z2uARTGP_g)"
+  fetch: youtube
+  channel: UCXmJRBzwseW35z2uARTGP_g
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Parlament der Deutschsprachigen Gemeinschaft"
+  post_credit: "Video: Parlament der Deutschsprachigen Gemeinschaft (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+be-vl:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Vlaams Parlement (its own YouTube channel, UCigqCZwb36Mv-ivZjQQdybg)"
+  fetch: youtube
+  channel: UCigqCZwb36Mv-ivZjQQdybg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Vlaams Parlement"
+  post_credit: "Video: Vlaams Parlement (YouTube)"
+  logo: true
+  retention_days: 30
+  language: nl
+
+be-wal:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlement de Wallonie (its own YouTube channel, UCUuYqgfbrMsn2Qx4TLXb_9A)"
+  fetch: youtube
+  channel: UCUuYqgfbrMsn2Qx4TLXb_9A
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Parlement de Wallonie"
+  post_credit: "Video: Parlement de Wallonie (YouTube)"
+  logo: true
+  retention_days: 30
+  language: fr
+
+it-cm:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale della Campania (its own YouTube channel, UC9lEB256a-l0bFj98W4tRUA)"
+  fetch: youtube
+  channel: UC9lEB256a-l0bFj98W4tRUA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale della Campania"
+  post_credit: "Video: Consiglio regionale della Campania (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-um:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assemblea legislativa dell'Umbria (its own YouTube channel, UCPDMep0aleov5DpTwArHIBA)"
+  fetch: youtube
+  channel: UCPDMep0aleov5DpTwArHIBA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assemblea legislativa dell'Umbria"
+  post_credit: "Video: Assemblea legislativa dell'Umbria (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-bs:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale della Basilicata (its own YouTube channel, UC5zorEE9SezfD3kqsxo-nlA)"
+  fetch: youtube
+  channel: UC5zorEE9SezfD3kqsxo-nlA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale della Basilicata"
+  post_credit: "Video: Consiglio regionale della Basilicata (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+br-ms:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Mato Grosso do Sul (its own YouTube channel, UCEdaprsWfgfUDh5joar1hCA)"
+  fetch: youtube
+  channel: UCEdaprsWfgfUDh5joar1hCA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Mato Grosso do Sul"
+  post_credit: "Video: Assembleia Legislativa de Mato Grosso do Sul (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-es:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Espírito Santo (its own YouTube channel, UCWooZZntqkVthzzjdHq0VRg)"
+  fetch: youtube
+  channel: UCWooZZntqkVthzzjdHq0VRg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Espírito Santo"
+  post_credit: "Video: Assembleia Legislativa do Espírito Santo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-mt:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Mato Grosso (its own YouTube channel, UCIxlLEYzjWPLb_CXpc-e74w)"
+  fetch: youtube
+  channel: UCIxlLEYzjWPLb_CXpc-e74w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Mato Grosso"
+  post_credit: "Video: Assembleia Legislativa de Mato Grosso (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-hid:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Hidalgo (its own YouTube channel, UCaQJkOtJ-zsWMp2N8nlIoKw)"
+  fetch: youtube
+  channel: UCaQJkOtJ-zsWMp2N8nlIoKw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Hidalgo"
+  post_credit: "Video: Congreso del Estado de Hidalgo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-cmx:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso de la Ciudad de México (its own YouTube channel, UCeHl2Kt98TzVx5EKDkoVzMQ)"
+  fetch: youtube
+  channel: UCeHl2Kt98TzVx5EKDkoVzMQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso de la Ciudad de México"
+  post_credit: "Video: Congreso de la Ciudad de México (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-jal:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Jalisco (its own YouTube channel, UCDD75VAtofeUecAadTrmicA)"
+  fetch: youtube
+  channel: UCDD75VAtofeUecAadTrmicA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Jalisco"
+  post_credit: "Video: Congreso del Estado de Jalisco (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-que:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Legislatura del Estado de Querétaro (its own YouTube channel, UCh0LaTgeBvOl5tznVFS_JJg)"
+  fetch: youtube
+  channel: UCh0LaTgeBvOl5tznVFS_JJg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Legislatura del Estado de Querétaro"
+  post_credit: "Video: Legislatura del Estado de Querétaro (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-oax:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Oaxaca (its own YouTube channel, UCQqFv1hvsB9JNV4EZzMJvmA)"
+  fetch: youtube
+  channel: UCQqFv1hvsB9JNV4EZzMJvmA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Oaxaca"
+  post_credit: "Video: Congreso del Estado de Oaxaca (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-gua:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Guanajuato (its own YouTube channel, UC9pBq1RfWyJUfQw1HuqjzIA)"
+  fetch: youtube
+  channel: UC9pBq1RfWyJUfQw1HuqjzIA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Guanajuato"
+  post_credit: "Video: Congreso del Estado de Guanajuato (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-mic:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Michoacán (its own YouTube channel, UCbHagpecZow3mB0qsvb3i7g)"
+  fetch: youtube
+  channel: UCbHagpecZow3mB0qsvb3i7g
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Michoacán"
+  post_credit: "Video: Congreso del Estado de Michoacán (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-ver:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Veracruz (its own YouTube channel, UCdDeVZvOFdb7rIb3-7vCpNw)"
+  fetch: youtube
+  channel: UCdDeVZvOFdb7rIb3-7vCpNw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Veracruz"
+  post_credit: "Video: Congreso del Estado de Veracruz (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-chh:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Chihuahua (its own YouTube channel, UCvrY2Vs-6xoRmiXPoxkg0bw)"
+  fetch: youtube
+  channel: UCvrY2Vs-6xoRmiXPoxkg0bw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Chihuahua"
+  post_credit: "Video: Congreso del Estado de Chihuahua (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+it-ab:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale dell'Abruzzo (its own YouTube channel, UCQmTZBbC3RuSy0aichxblIQ)"
+  fetch: youtube
+  channel: UCQmTZBbC3RuSy0aichxblIQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale dell'Abruzzo"
+  post_credit: "Video: Consiglio regionale dell'Abruzzo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-mh:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale delle Marche (its own YouTube channel, UCsClfIR-YrxazgrAQkLBzQg)"
+  fetch: youtube
+  channel: UCsClfIR-YrxazgrAQkLBzQg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale delle Marche"
+  post_credit: "Video: Consiglio regionale delle Marche (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+br-ce:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Ceará (its own YouTube channel, UCs_2ckLAU6VOwkC-LJugWbQ)"
+  fetch: youtube
+  channel: UCs_2ckLAU6VOwkC-LJugWbQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Ceará"
+  post_credit: "Video: Assembleia Legislativa do Ceará (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pa:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Pará (its own YouTube channel, UCro1jS-XicmxKQ-_YpPQpNA)"
+  fetch: youtube
+  channel: UCro1jS-XicmxKQ-_YpPQpNA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Pará"
+  post_credit: "Video: Assembleia Legislativa do Pará (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+de-he:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Hessischer Landtag (its own YouTube channel, UCXSXIdD3uUFCfU3Eb1ZxLQA)"
+  fetch: youtube
+  channel: UCXSXIdD3uUFCfU3Eb1ZxLQA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Hessischer Landtag"
+  post_credit: "Video: Hessischer Landtag (YouTube)"
+  logo: true
+  retention_days: 30
+  language: de
+
+mx-sin:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Sinaloa (its own YouTube channel, UCKR4i3Dfmplj7pguAjFbxyg)"
+  fetch: youtube
+  channel: UCKR4i3Dfmplj7pguAjFbxyg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Sinaloa"
+  post_credit: "Video: Congreso del Estado de Sinaloa (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-tam:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Tamaulipas (its own YouTube channel, UCWPwEP6CrxA2_IkJfgDfq7Q)"
+  fetch: youtube
+  channel: UCWPwEP6CrxA2_IkJfgDfq7Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Tamaulipas"
+  post_credit: "Video: Congreso del Estado de Tamaulipas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ca-nu:
+  # Chris, 6 December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut video host". Each
+  # sitting day's English-interpretation MP4 (video.isilive.ca/download/nunavut/YYYY/YYYY-MM-DD-eng.mp4,
+  # listed on assembly.nu.ca/webcasts) is read past the host's robots.txt for requested clips only and heard
+  # on the Mini (src/isilive_video.py, src/heard.py); no reuse terms of the Assembly's own found (ca-terr).
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Legislative Assembly of Nunavut (assembly.nu.ca webcasts, English interpretation)"
+  fetch: isilive
+  terms: >-
+    No reuse terms found (3 December 2026). Built under Chris's rule of 6
+    December 2026 (fair dealing, requested clips only). Credit the Assembly.
+  credit: "Video: Legislative Assembly of Nunavut"
+  post_credit: "Video: Legislative Assembly of Nunavut"
+  logo: true
+  retention_days: 30
+  language: en
+
+es-ga:
+  name: Parlamento de Galicia
+  status: manual
+  route: attached-file
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): the plenary as a third
+  # party's YouTube channel (UCv_HqaMNADVSi7A3jLrVPsA, not the Parliament's own: it has none) relays it, the
+  # chair's "ten a palabra o señor Fidalgo" in its Galician automatic captions. The Parliament's own site
+  # (mediateca) answers 403 and is not fetched; its reuse terms were not read: trim-only.
+  fetch: youtube
+  channel: UCv_HqaMNADVSi7A3jLrVPsA
+  relay: "a third-party YouTube channel"
+  edits: trim-only
+  logo: false
+  credit: "Vídeo: Parlamento de Galicia"
+  post_credit: "Vídeo: Parlamento de Galicia (via YouTube)"
+  retention_days: 30
+  language: gl
+
+au-hor:
+  name: House of Representatives (Australia)
+  status: manual
+  route: attached-file
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the
+  # Parliament of Australia's own YouTube channel, the Speaker's call by electorate in its captions, matched to
+  # the sitting members (au_members). aph.gov.au is still never fetched. Chris's Australia rule (3 December
+  # 2026) holds: played as broadcast, nothing added to the picture; the Conditions of Access read under `au`
+  # (fair and accurate reports only, no party advertising or election campaigns, no digital manipulation).
+  fetch: youtube
+  channel: UCzx6ti0rql6Q2Dc2zSAPmuA
+  edits: playback
+  crop: false
+  logo: false
+  terms: >-
+    The Parliament's Conditions of Access (read under `au`): broadcast material only for fair and accurate
+    reports of proceedings, never for political party advertising or election campaigns, and not digitally
+    manipulated.
+  terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
+  credit: "Video: Parliament of Australia"
+  post_credit: "Video: Parliament of Australia (YouTube), played as broadcast."
+  warning: "the Parliament of Australia allows its broadcast only in fair and accurate reports of proceedings, never in party advertising or election campaigns."
+  retention_days: 30
+  language: en
+
+au-sen:
+  name: Australian Senate
+  status: manual
+  route: attached-file
+  # As au-hor (6 December 2026): the Senate's sitting on the Parliament's own channel, the chair's ">> Senator
+  # Hume. >>" in its captions; played as broadcast under Chris's Australia rule.
+  fetch: youtube
+  channel: UCzx6ti0rql6Q2Dc2zSAPmuA
+  edits: playback
+  crop: false
+  logo: false
+  terms: >-
+    The Parliament's Conditions of Access (read under `au`): broadcast material only for fair and accurate
+    reports of proceedings, never for political party advertising or election campaigns, and not digitally
+    manipulated.
+  terms_url: "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access"
+  credit: "Video: Parliament of Australia"
+  post_credit: "Video: Parliament of Australia (YouTube), played as broadcast."
+  warning: "the Parliament of Australia allows its broadcast only in fair and accurate reports of proceedings, never in party advertising or election campaigns."
+  retention_days: 30
+  language: en
+
+be-fwb:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlement de la Fédération Wallonie-Bruxelles (its own YouTube channel, UCSBM3MV5XxHxG96_85POSaw)"
+  fetch: youtube
+  channel: UCSBM3MV5XxHxG96_85POSaw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Parlement de la Fédération Wallonie-Bruxelles"
+  post_credit: "Video: Parlement de la Fédération Wallonie-Bruxelles (YouTube)"
+  logo: true
+  retention_days: 30
+  language: fr
+
+it-tc:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale della Toscana (its own YouTube channel, UCnjSQbEDDhs0ThfO1bZJ78w)"
+  fetch: youtube
+  channel: UCnjSQbEDDhs0ThfO1bZJ78w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Consiglio regionale della Toscana"
+  post_credit: "Video: Consiglio regionale della Toscana (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+br-to:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Tocantins (its own YouTube channel, UCazFH1qIylYxjBNQhXpPamg)"
+  fetch: youtube
+  channel: UCazFH1qIylYxjBNQhXpPamg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Tocantins"
+  post_credit: "Video: Assembleia Legislativa do Tocantins (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-nle:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Nuevo León (its own YouTube channel, UCilaIVnQ5M_4xUISqG8WN9Q)"
+  fetch: youtube
+  channel: UCilaIVnQ5M_4xUISqG8WN9Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Nuevo León"
+  post_credit: "Video: Congreso del Estado de Nuevo León (YouTube)"
   logo: true
   retention_days: 30
   language: es

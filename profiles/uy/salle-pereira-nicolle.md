@@ -6,10 +6,12 @@ Uruguay, Cámara de Representantes. From the parliamentary monitor's store; posi
 - **Constituency or region:** Montevideo
 - **Source id:** `SALLE PEREIRA, NICOLLE`
 
-## Questions on our ground (20)
+## Questions on our ground (22)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | [PLAN NACIONAL E INTERSECTORIAL DE EDUCACIÓN SEXUAL INTEGRAL 2026-2030 RELATIVO A LA EVOLUCIÓN DE ACTITUDES DEL ESTUDIANTE HACIA LA IGUALDAD…](https://documentos.diputados.gub.uy/docs/L50/Oficio/08751.pdf) | L50/08751 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | sex-based rights, parental rights and education |
+| 2 Dec 2026 | [PLAN NACIONAL E INTERSECTORIAL DE EDUCACIÓN SEXUAL INTEGRAL 2026-2030](https://documentos.diputados.gub.uy/docs/L50/Oficio/08749.pdf) | L50/08749 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | parental rights and education |
 | 21 Oct 2026 | [BASE JURÍDICA, ESTRUCTURA Y POTESTADES CON QUE EL ESTADO URUGUAYO APLICA EL REGLAMENTO SANITARIO INTERNACIONAL](https://documentos.diputados.gub.uy/docs/L50/Oficio/08166.pdf) | L50/08166 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | free speech and civil liberties |
 | 29 Sep 2026 | [FUNDAMENTOS CIENTÍFICOS, NORMATIVOS Y PROTOCOLOS RELATIVOS AL BLOQUEO PUBERAL Y A LA HORMONIZACIÓN EN PERSONAS MENORES DE EDAD](https://documentos.diputados.gub.uy/docs/L50/Oficio/07799.pdf) | L50/07799 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | gender medicine and children |
 | 15 Sep 2026 | [INCLUSIÓN DE CONTENIDOS SOBRE IDEOLOGÍA DE GÉNERO O IDENTIDAD DE GÉNERO EN LA EDUCACIÓN PÚBLICA](https://documentos.diputados.gub.uy/docs/L50/Oficio/07664.pdf) | L50/07664 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | sex-based rights, parental rights and education |
@@ -28,8 +30,8 @@ Uruguay, Cámara de Representantes. From the parliamentary monitor's store; posi
 | 27 Aug 2025 | [INSTALACIÓN DE CÁMARAS CON TECNOLOGÍA DE RECONOCIMIENTO FACIAL EN LICEO PÚBLICO DE LA CIUDAD DE PIRIÁPOLIS](https://documentos.diputados.gub.uy/docs/L50/Oficio/02371.pdf) | L50/02371 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | free speech and civil liberties |
 | 5 Aug 2025 | [ASPECTOS VINCULADOS AL ABUSO Y VIOLENCIA SEXUAL EN NIÑAS, NIÑOS Y ADOLESCENTES EN DISPOSITIVOS DE TIEMPO COMPLETO](https://documentos.diputados.gub.uy/docs/L50/Oficio/02023.pdf) | L50/02023 | pedido de informes to MINISTERIO DE DESARROLLO SOCIAL | sex-based rights, prostitution and trafficking |
 | 3 Jun 2025 | [ASPECTOS RELATIVOS AL DERECHO A LA OBJECIÓN DE CONCIENCIA DE LOS PROFESIONALES DE LA SALUD](https://documentos.diputados.gub.uy/docs/L50/Oficio/01289.pdf) | L50/01289 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | abortion, religious freedom |
-| 22 May 2025 | [VARIOS ASPECTOS VINCULADOS A LOS PROYECTOS DE LEY PRESENTADOS SOBRE LA EUTANASIA](https://documentos.diputados.gub.uy/docs/L50/Oficio/01016.pdf) | L50/01016 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | assisted dying |
-| 26 Mar 2025 | [INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO](https://documentos.diputados.gub.uy/docs/L50/Oficio/00447.pdf) | L50/00447 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | abortion |
+
+2 earlier item(s) are in the store.
 
 ## Notes
 
