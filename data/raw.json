@@ -5739,8 +5739,9 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 111266706,
+      "bytes": 111301836,
       "feeds": [
+        "au-tas-wayback",
         "bills",
         "ch-pq-answers",
         "committee",
@@ -5774,11 +5775,11 @@
         "whatson",
         "wms"
       ],
-      "files": 13476,
-      "parts": 3,
+      "files": 13480,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-06T04:58:38Z",
-      "sha256": "92708d204021fcb17639ae89975d512b2bc1d948f6bf6f73ad3019f86f8071bc"
+      "published_utc": "2026-12-06T07:13:38Z",
+      "sha256": "ebeca560afd57b24804fa74f7ee64d6453fa9ee42b9de8c7c853cd9c7a6c8027"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Mexico's Senate roll calls from Gobernación's SIL on the Mac Mini
-     (jobs/mx-senate-backfill.sh): every night at 23:30 London (5 December 2026, Chris:
-     "Install mx-senate-backfill nightly on the Mini"). SIL serves its block page after a
-     while even at one request every five seconds, so each night reads what it can (three
-     hours at most), stops at the first block page, and publishes; the rest stays owed
-     (mx_sen_reads) for the next night. Once the history is read, a night re-reads only the
-     last three weeks. Like every *-backfill it yields the lock to any scheduled job waiting
+     (jobs/mx-senate-backfill.sh): four times a day, 05:30, 11:30, 17:30 and 23:30 London
+     (nightly from 5 December 2026; four slots from 6 December, Chris: "Do 1, 2 and 4").
+     SIL serves its block page after about 100 requests a run, even at one request every
+     five seconds, and the block had cleared by the next run; so each run reads what it can
+     (three hours at most), stops at the first block page, and publishes; the rest stays
+     owed (mx_sen_reads) for the next run. Unread history goes first; the last three weeks
+     are re-checked after it (first on Sundays, once a day). Like every *-backfill it yields the lock to any scheduled job waiting
      (src/drain.py). Mac Mini only: no GitHub workflow, no mini-check gate.
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.mx-senate-backfill.plist -->
@@ -28,7 +29,12 @@
     <string>14400</string>
   </dict>
   <key>StartCalendarInterval</key>
-  <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>30</integer></dict>
+  <array>
+    <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
   <key>StandardOutPath</key>
   <string>/Users/christopherjoyce/runner/logs/mx-senate-backfill.log</string>
   <key>StandardErrorPath</key>

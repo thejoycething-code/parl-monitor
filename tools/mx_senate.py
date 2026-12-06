@@ -398,7 +398,11 @@ def owed(conn, leg, session, date, today, held_back=()):
         if on and (on[0] or "") < ONE_UNKNOWN_SINCE:
             return True
     recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
-    return (date or "") >= recent
+    if (date or "") < recent:
+        return False
+    # Four runs a day (6 December 2026): a recent sitting is re-checked once a day.
+    on = conn.execute("SELECT read_on FROM mx_sen_reads WHERE session_key = ?", (key,)).fetchone()
+    return not (on and on[0] == today)
 
 
 def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, note=None):
@@ -496,25 +500,72 @@ def read_session(run, leg, session, date):
     return done
 
 
-def read_legislature(run, leg):
+# HISTORY FIRST (6 December 2026): SIL lets a run ask a few hundred pages
+# before its refusal page, and on 5-6 December 17 of the 25 sessions read were
+# re-checks of the last RECENT_DAYS' sittings (already read; asked again in case
+# SIL added a vote late). So unread sessions come first, every legislature in
+# turn, and the re-checks take what is left, except on RECHECK_WEEKDAY
+# (Sunday's run), when they go first so a recent sitting is never more than a
+# week stale.
+RECHECK_WEEKDAY = 6
+
+
+def is_recheck(conn, leg, session):
+    row = read_state(conn, "sen-{0}-{1}".format(leg, session))
+    return bool(row) and row[0] in ("read", "short")
+
+
+def legislature_todo(run, leg):
+    """(unread, re-checks) of one legislature: [(session, date)] each."""
     try:
         page = run.get(sessions_url(leg), "sil-sesiones-{0}".format(leg))
     except FetchError as exc:
         run.gap("Senate sessions of the {0}th legislature unreadable: {1}".format(leg, str(exc)[:100]))
-        return
+        return [], []
     sessions = parse_sessions(page)
     held_back = held_back_dates(run.conn)
     todo = [(s, d) for s, d, _k in sessions if owed(run.conn, leg, s, d, run.today, held_back)]
-    run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} owed".format(
-        leg, len(sessions), len(todo)))
+    rechecks = [(s, d) for s, d in todo if is_recheck(run.conn, leg, s)]
+    unread = [(s, d) for s, d in todo if not is_recheck(run.conn, leg, s)]
+    run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} unread, {3} recent re-check(s)"
+            .format(leg, len(sessions), len(unread), len(rechecks)))
     if not sessions:
         run.gap("Senate: SIL listed no session for the {0}th legislature".format(leg))
+    return unread, rechecks
+
+
+def read_sessions(run, leg, todo):
     for session, date in todo:
         if run.budget.exhausted():
             run.stopped = True
         if run.stopped:
             break
         read_session(run, leg, session, date)
+
+
+def read_legislature(run, leg):
+    unread, rechecks = legislature_todo(run, leg)
+    read_sessions(run, leg, rechecks + unread)
+
+
+def read_all(run, legislatures):
+    """Unread sessions of every legislature first, then the recent re-checks
+    (re-checks first on RECHECK_WEEKDAY)."""
+    weekly = datetime.date.fromisoformat(run.today).weekday() == RECHECK_WEEKDAY
+    later = []
+    for leg in legislatures:
+        if run.stopped:
+            break
+        unread, rechecks = legislature_todo(run, leg)
+        if weekly:
+            read_sessions(run, leg, rechecks)
+        else:
+            later.append((leg, rechecks))
+        read_sessions(run, leg, unread)
+    for leg, rechecks in later:
+        if run.stopped:
+            break
+        read_sessions(run, leg, rechecks)
 
 
 def main(argv=None):
@@ -540,15 +591,12 @@ def main(argv=None):
         return 0
     run = Run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds),
               dry_run=args.dry_run)
-    for leg in args.legislatures:
-        if run.stopped:
-            break
-        try:
-            read_legislature(run, leg)
-        except Refused as exc:
-            run.stopped = run.refused = True
-            run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
-                    "stopped, the rest stays owed".format(str(exc)[-90:]))
+    try:
+        read_all(run, args.legislatures)
+    except Refused as exc:
+        run.stopped = run.refused = True
+        run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
+                "stopped, the rest stays owed".format(str(exc)[-90:]))
     conn.commit()
     print("mx-senate: {0} session(s) read, {1} dictamen(es) asked, {2} roll call(s) stored, "
           "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
