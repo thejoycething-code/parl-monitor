@@ -5738,6 +5738,31 @@
       "published_utc": "2026-12-05T23:44:31Z",
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
+    "2026-12-06": {
+      "bytes": 5161918,
+      "feeds": [
+        "bills",
+        "committee",
+        "committees",
+        "consultation",
+        "division",
+        "ec",
+        "edm",
+        "govuk",
+        "hansard",
+        "ministers",
+        "pq",
+        "si",
+        "stats",
+        "uk",
+        "whatson",
+        "wms"
+      ],
+      "files": 1260,
+      "published_by": "local",
+      "published_utc": "2026-12-06T02:34:08Z",
+      "sha256": "d3f38a54fef9c2b00011999f9cfa5c3a3eb32f4c7cfecd51f0ad2bc72c4d2b10"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
