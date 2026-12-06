@@ -398,7 +398,11 @@ def owed(conn, leg, session, date, today, held_back=()):
         if on and (on[0] or "") < ONE_UNKNOWN_SINCE:
             return True
     recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
-    return (date or "") >= recent
+    if (date or "") < recent:
+        return False
+    # Four runs a day (6 December 2026): a recent sitting is re-checked once a day.
+    on = conn.execute("SELECT read_on FROM mx_sen_reads WHERE session_key = ?", (key,)).fetchone()
+    return not (on and on[0] == today)
 
 
 def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, note=None):
