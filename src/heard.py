@@ -80,8 +80,14 @@ def waiting(folder=None):
     return sorted(out, key=lambda j: j.get("queued", 0))
 
 
-def minutes(seconds, ahead=0.0):
-    return max(5, int(round(((ahead + (seconds or 3 * 3600)) * SPEED[engine()] + 300) / 60.0 / 5.0)) * 5)
+# seconds of fetching per second of sitting, by source: video.isilive.ca's whole-day MP4 (New Brunswick's 4
+# December, 3 h 22 min and 5.5 GB, read in 25 minutes on 6 December 2026); YouTube's sound alone in seconds
+FETCH = {"url": 0.125, "youtube": 0.01}
+
+
+def minutes(seconds, ahead=0.0, source=None):
+    fetch = FETCH["youtube" if (source or {}).get("youtube") else "url"]
+    return max(5, int(round(((ahead + (seconds or 3 * 3600)) * (SPEED[engine()] + fetch) + 300) / 60.0 / 5.0)) * 5)
 
 
 def ask(key, source, label, tag=None, seconds=None, folder=None, start=None, now=time.time):
@@ -107,7 +113,7 @@ def ask(key, source, label, tag=None, seconds=None, folder=None, start=None, now
     (start or start_hearer)()
     raise Queued("Queued: %s has no captions, so I'm transcribing it on the Mini first (about %d minutes%s). "
                  "I'll cut the clip here as soon as it's heard."
-                 % (label, minutes(seconds, ahead), ", after %d other sitting%s" % (len(jobs), "" if len(jobs) == 1 else "s")
+                 % (label, minutes(seconds, ahead, source), ", after %d other sitting%s" % (len(jobs), "" if len(jobs) == 1 else "s")
                     if [j for j in jobs if j["key"] != key] else ""))
 
 
