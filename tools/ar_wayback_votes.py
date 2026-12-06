@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+"""Diputados roll calls from the Wayback Machine's copies of the Chamber's own
+vote pages (votaciones.hcdn.gob.ar/votacion/<id>), for the votes no other
+route holds: chiefly ids 3892 to 4030, 15 May 2019 to late 2020, which
+votaciones-ar-datasets (to 15 May 2019) and ArgentinaDatos (few actas
+2020-23) both miss.
+
+    python3 tools/ar_wayback_votes.py [--db PATH] [--max-pages N] [--budget-seconds S]
+
+WHY (5 December 2026). Chris, on a decision card ("Read Wayback copies of
+Argentine Chamber vote pages to fill 2019-20?": "Yes, Wayback copies are OK"),
+and in his own words the same morning: "fetch Wayback copies of HCDN vote
+pages". Rule AR4 still holds for the Chamber's own hosts: only web.archive.org
+is asked here, never any hcdn.gob.ar host. The archive serves each page as the
+Chamber published it: title, date and time, result, majority, totals and one
+row per deputy (name, bloc, province, vote).
+
+The Wayback CDX index lists the captures (one query); every vote id that is
+not stored under 'dip-vot-<id>' or 'dip-acta-<id>' and not yet read is read
+once, from its newest capture that serves (older captures when it is missing),
+through the raw (id_) form, 5 s apart. A vote another route holds at the same
+time (tools/ar_votaciones_ds.already_held, against every route including
+votaciones-ar-datasets, since the site listed most votes under two ids) is
+never stored twice. Stored as
+votaciones-ar-datasets stores a vote (ar_divisions/ar_votes, key
+'dip-vot-<id>'), source_url the Chamber's own acta PDF where the page links
+one, else the vote page; ar_reads 'wayback-votacion/<id>' records the capture.
+Names are matched as ArgentinaDatos' are: one deputy or none.
+
+Exit 3 when pages remain or gaps; the Mac Mini only (the cloud proxy refuses
+archive.org).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import html
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import ar_store, db, drain  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import GuardedClient  # noqa: E402
+
+FEED = "ar-wayback-votes"
+SOURCE = "Wayback Machine copy of votaciones.hcdn.gob.ar"
+CDX = "https://web.archive.org/cdx/search/cdx"
+RAW = "https://web.archive.org/web/{ts}id_/{url}"
+PREFIX = "votaciones.hcdn.gob.ar/votacion/"
+THROTTLE_S = 5.0
+MAX_PAGES = 1000
+MAX_CAPTURES = 4
+GAPS_EXIT = 3
+POSITIONS = {"AFIRMATIVO", "NEGATIVO", "ABSTENCION", "AUSENTE", "PRESIDENTE"}
+COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
+
+
+def _ds():
+    import ar_votaciones_ds
+    return ar_votaciones_ds
+
+
+def _ad():
+    import ar_argdatos
+    return ar_argdatos
+
+
+def parse_cdx(text):
+    """{vote id: [(timestamp, original url)] newest first} of a CDX listing."""
+    out = {}
+    for line in (text or "").splitlines():
+        parts = line.split()
+        if len(parts) < 2 or not re.match(r"^\d{14}$", parts[0]):
+            continue
+        path = urllib.parse.urlsplit(parts[1]).path.rstrip("/")
+        m = re.search(r"/votacion/(?:[^/]*/)?(\d{1,6})$", path)
+        if m:
+            out.setdefault(m.group(1), set()).add((parts[0], parts[1]))
+    return {k: sorted(v, reverse=True) for k, v in out.items()}
+
+
+def _text(fragment):
+    t = re.sub(r"<!--.*?-->", " ", fragment or "", flags=re.S)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    return " ".join(t.split())
+
+
+def _fold(text):
+    return _ad()._actas_tool()._fold(text or "").upper()
+
+
+def parse_page(page):
+    """(header, rows) of one archived vote page. header: date, time, title,
+    result, majority, counts, record (the acta PDF), meeting; rows: one per
+    deputy {diputado, bloque, distrito, tipoVoto}."""
+    head_part = page.split('id="myTable"', 1)[0]
+    body = re.sub(r"<script.*?</script>|<style.*?</style>|<head\b.*?</head>", " ", head_part,
+                  flags=re.S | re.I)
+    lines = [ln for ln in (" ".join(html.unescape(x).split())
+                           for x in re.sub(r"<[^>]+>", "\n", body).splitlines()) if ln]
+    header = {"date": None, "time": None, "title": None, "result": None, "majority": None,
+              "counts": {}, "record": None, "meeting": None}
+    for i, ln in enumerate(lines):
+        m = re.match(r"^(\d{2})/(\d{2})/(\d{4})\s*-\s*(\d{1,2}:\d{2})$", ln)
+        if m and not header["date"]:
+            header["date"] = "{2}-{1}-{0}".format(*m.groups()[:3])
+            header["time"] = m.group(4).zfill(5)
+            if i and lines[i - 1] != "Volver":
+                header["title"] = lines[i - 1][:400]
+            rest = lines[i + 1:i + 30]
+            if "Presidida por" in rest[:2]:
+                rest = rest[rest.index("Presidida por") + 2:]
+            if rest and _fold(rest[0]) in ("AFIRMATIVO", "NEGATIVO", "EMPATE", "APROBADO", "RECHAZADO"):
+                header["result"] = _fold(rest[0])
+                rest = rest[1:]
+            if rest and not rest[0].isdigit() and "MOMENTO" not in _fold(rest[0]):
+                header["majority"] = rest[0][:80]
+            for j, x in enumerate(rest[:-1]):
+                word = _fold(rest[j + 1])
+                if x.isdigit() and word in ("AFIRMATIVOS", "NEGATIVOS", "ABSTENCIONES", "AUSENTES"):
+                    header["counts"][{"AFIRMATIVOS": "ayes", "NEGATIVOS": "noes", "ABSTENCIONES": "abstentions",
+                                      "AUSENTES": "absent"}[word]] = int(x)
+        mm = re.match(r"^Per[ií]odo\s+(\d+)\s*-\s*Reuni[oó]n\s+(\d+)\s*-\s*Acta\s+(\d+)$", ln)
+        if mm:
+            header["meeting"] = "{0}/{1}/{2}".format(*mm.groups())
+    rec = re.search(r'href="(https?://votaciones\.hcdn\.gob\.ar/[^"?]+\.pdf)', page, re.I)
+    header["record"] = rec.group(1) if rec else None
+    rows = []
+    table = page.split('id="myTable"', 1)[1] if 'id="myTable"' in page else ""
+    tbody = re.search(r"<tbody\b.*?</tbody>", table, re.S | re.I)
+    for tr in re.findall(r"<tr\b.*?</tr>", tbody.group(0) if tbody else "", re.S | re.I):
+        cells = [_text(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>", tr, re.S | re.I)]
+        if len(cells) < 5:
+            continue
+        vote = _fold(cells[4])
+        if vote not in POSITIONS or any(w in _fold(cells[1]) for w in _ds().PLACEHOLDER):
+            continue
+        rows.append({"diputado": cells[1], "bloque": cells[2] or None, "distrito": cells[3] or None,
+                     "tipoVoto": vote})
+    return header, rows
+
+
+def held_times(conn):
+    """{date: [datetime]} of every Diputados vote stored by any route. The
+    Chamber's site listed most votes under two ids (votaciones-ar-datasets
+    stores one), so the other id's page must find its twin here."""
+    out = {}
+    for date, clock in conn.execute("SELECT date, time FROM ar_divisions WHERE chamber='diputados' "
+                                    "AND date IS NOT NULL"):
+        t = _ds()._minutes(date, clock)
+        if t:
+            out.setdefault(date, []).append(t)
+    return out
+
+
+def held_ids(conn):
+    out = set()
+    for (key,) in conn.execute("SELECT division_key FROM ar_divisions WHERE chamber='diputados' "
+                               "AND (division_key LIKE 'dip-vot-%' OR division_key LIKE 'dip-acta-%')"):
+        out.add(key.rsplit("-", 1)[-1])
+    for (key,) in conn.execute("SELECT read_key FROM ar_reads WHERE read_key LIKE 'wayback-votacion/%'"):
+        out.add(key.rsplit("/", 1)[-1])
+    return out
+
+
+def note(conn, vid, today, payload):
+    conn.execute("INSERT INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?) "
+                 "ON CONFLICT(read_key) DO UPDATE SET payload=excluded.payload, read_on=excluded.read_on",
+                 ("wayback-votacion/{0}".format(vid), "wayback-votacion", json.dumps(payload), today))
+    conn.commit()
+
+
+def fetch(client, vid, captures, tries=MAX_CAPTURES):
+    """(capture timestamp, page text) from the newest capture that serves; the
+    newest once more at the end."""
+    err = None
+    for ts, url in captures[:tries] + captures[:1]:
+        try:
+            page = client.get_text(RAW.format(ts=ts, url=url), FEED, "ar-wayback-votacion-{0}".format(vid),
+                                   archive=False)
+        except FetchError as e:
+            err = e
+            continue
+        if 'id="myTable"' in page:
+            return ts, page
+    if err:
+        raise err
+    raise ValueError("no capture holds the vote table")
+
+
+def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl):
+    """Stores one vote unless another route holds it. Returns (status, votes, dropped)."""
+    header, rows = parse_page(page)
+    if not header["date"] or not rows:
+        return "unreadable", 0, 0
+    stamp = "{0} {1}".format(header["date"], header["time"] or "")
+    if _ds().already_held(held, stamp.strip()):
+        return "held", 0, 0
+    title = header["title"]
+    exps = []
+    arr = _ad()._rollcalls()
+    for num, origin, year in _ad().EXPEDIENTE.findall((title or "").upper()):
+        key = arr.dip_key("{0}-{1}-{2}".format(num, origin, year))
+        if key and key not in exps:
+            exps.append(key)
+    acta = header["meeting"].rsplit("/", 1)[-1] if header["meeting"] else ""
+    head = {"date": header["date"], "time": header["time"], "number": int(acta) if acta.isdigit() else None,
+            "title": title, "exp_keys": exps, "result": header["result"], "majority": header["majority"],
+            "counts": header["counts"]}
+    pos, lost = _ad().positions_for(rows, roster, header["date"], terms)
+    if not head["counts"]:
+        for p in pos:
+            word = COUNTED.get(p["position"])
+            if word:
+                head["counts"][word] = head["counts"].get(word, 0) + 1
+    doc = {"url": header["record"] or "https://votaciones.hcdn.gob.ar/votacion/{0}".format(vid),
+           "date": header["date"]}
+    _ad()._actas_tool().store_division(conn, doc, head, pos, today, tax, wl, key="dip-vot-{0}".format(vid))
+    t = _ds()._minutes(header["date"], header["time"])
+    if t:
+        held.setdefault(header["date"], []).append(t)
+    return "ok", len(pos), len(lost)
+
+
+def make_client(raw_dir=None):
+    client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=THROTTLE_S)
+    client.set_host_throttle("web.archive.org", THROTTLE_S)
+    return GuardedClient(client, FEED)
+
+
+def run(conn, client, today, budget, max_pages, log=print):
+    arr, A = _ad()._rollcalls(), _ad()._actas_tool()
+    q = urllib.parse.urlencode([("url", PREFIX), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                ("fl", "timestamp,original")])
+    try:
+        listing = parse_cdx(client.get_text(CDX + "?" + q, FEED, "ar-wayback-cdx"))
+    except FetchError as e:
+        arr._gap(conn, today, "Wayback index of HCDN votes: {0}".format(str(e)[:160]))  # noqa: SLF001
+        return None
+    have = held_ids(conn)
+    left = sorted((v for v in listing if v not in have), key=int, reverse=True)
+    tax, wl = arr.load_terms(), arr.empty_watchlist()
+    roster, terms, held = A.roster_index(conn), _ad().terms_index(conn), held_times(conn)
+    stats = {"listed": len(listing), "todo": len(left), "read": 0, "stored": 0, "held": 0, "votes": 0,
+             "dropped": 0, "gaps": 0}
+    for vid in left[:max_pages]:
+        if budget.exhausted():
+            break
+        try:
+            ts, page = fetch(client, vid, listing[vid])
+        except (FetchError, ValueError) as e:
+            arr._gap(conn, today, "Wayback HCDN vote {0}: {1}".format(vid, str(e)[:120]))  # noqa: SLF001
+            stats["gaps"] += 1
+            continue
+        status, votes, dropped = store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl)
+        note(conn, vid, today, {"source": SOURCE, "capture": ts, "status": status, "votes": votes,
+                                "dropped": dropped, "matcher": _ad().MATCHER})
+        stats["read"] += 1
+        stats["stored"] += status == "ok"
+        stats["held"] += status == "held"
+        stats["gaps"] += status == "unreadable"
+        stats["votes"] += votes
+        stats["dropped"] += dropped
+    stats["left"] = stats["todo"] - stats["read"] - stats["gaps"]
+    if stats["stored"]:
+        arr.reclassify(conn, tax)
+    return stats
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--max-pages", type=int, default=MAX_PAGES)
+    ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--date")
+    args = ap.parse_args(argv)
+    today = args.date or datetime.date.today().isoformat()
+    conn = ar_store.ensure_schema(db.init_db(db.connect(args.db)))
+    stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_pages)
+    conn.commit()
+    conn.close()
+    if stats is None:
+        return GAPS_EXIT
+    print("ar-wayback-votes: {listed} archived vote pages listed, {todo} not held; {read} read this run "
+          "({stored} stored, {held} already held), {votes} deputy votes, {dropped} unmatched names; "
+          "{gaps} gap(s); {left} left".format(**stats))
+    return GAPS_EXIT if stats["left"] > 0 or stats["gaps"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
