@@ -134,6 +134,9 @@ class HansardAndListingTests(unittest.TestCase):
         au_states_store.ensure_schema(conn)
         W.note(conn, "LC-VOP031241120.pdf", "2026-12-05", 3, "ok")
         self.assertIn("lc-vop031241120.pdf", W.read_files(conn))
+        todo = W.candidates([("20241120000000", "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0001/1/"
+                                                 "VOP031241120.pdf")])
+        self.assertEqual([k for k in todo if k.lower() not in W.read_files(conn)], [])
 
     def test_the_last_error_is_raised_when_no_capture_serves(self):
         from src.http import FetchError
