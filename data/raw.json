@@ -5739,7 +5739,7 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 113764703,
+      "bytes": 115652462,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
@@ -5779,17 +5779,18 @@
         "pt-dar",
         "si",
         "stats",
+        "sv-rollcalls",
         "uk",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 14406,
-      "parts": 7,
+      "files": 14441,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-06T09:28:43Z",
-      "sha256": "7087f9d122d5432b82772a78770e0729c695874fa045aa193595579060b5d363"
+      "published_utc": "2026-12-06T10:07:32Z",
+      "sha256": "3a1c69fc6dad251eded2bb8b7cd1719879b99358ac5569cf77ecf4c466b79600"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

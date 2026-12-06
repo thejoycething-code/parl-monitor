@@ -5,17 +5,18 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “SI” 17, “No Votado” 1.
-By area (every vote): abortion: “SI” 1; assisted dying: “No Votado” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 10; religious freedom: “SI” 2; marriage and family: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+Recorded positions (19): “SI” 18, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “No Votado” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 11; religious freedom: “SI” 2; marriage and family: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1 A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7F024434-6751-4E33-9DDA-042C967ACD11.pdf) | free speech and civil liberties, tier 2 |
 | 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ide…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5019FAA9-E916-4231-862C-BD54483FA14D.pdf) | religious freedom, tier 2 |
 | 14 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
