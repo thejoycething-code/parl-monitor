@@ -256,6 +256,14 @@ def suggestions(conn, today=None, folder=None, routes=None, area_names=None, fet
     return out
 
 
+def said_where(suggestion):
+    """'clip X in the Sejm, Poland on 2 December 2026' -> 'the Sejm' (the place as a sentence names it)."""
+    m = re.search(r"\bin (.+?) on \d{1,2} [A-Z][a-z]+", suggestion.get("ask") or "")
+    if not m:
+        return suggestion.get("place") or ""
+    return re.sub(r",\s*[A-Z][\w ]+$", "", m.group(1))
+
+
 def draft_text(clip, suggestion):
     """The draft post a delivered clip goes on (the engine's Review): Facebook's longer text and X's one post,
     from the cut's own words. No hashtags, no donation asks, no dashes; opponents 'claim'."""
@@ -264,13 +272,18 @@ def draft_text(clip, suggestion):
     member = clip.get("member") or {}
     who = lw.who_of(member) if member.get("name") else (suggestion.get("who") or "")
     link = clip.get("link") or suggestion.get("url") or ""
-    words = clip.get("quote") or clip.get("passage") or suggestion.get("quote") or ""
-    where = suggestion.get("place") or ""
+    # The record's own line on the issue first (the official text, the reason it was suggested), not the
+    # cut's opening words heard by machine: the Sejm demo of 6 December 2026 quoted a jab at a heckler instead.
+    words = suggestion.get("quote") or clip.get("quote") or clip.get("passage") or ""
+    where = said_where(suggestion)
     head = "%s%s in %s" % (who or "A member", " claimed" if side == "opponent" else "", where) if where else who
     quote = " ".join(words.split())
     if len(quote) > 600:
         quote = quote[:600].rsplit(" ", 1)[0].rstrip(",;:") + "..."
-    lines = ["%s%s:" % (head, ", " + suggestion["title"] if suggestion.get("title") else ""), "", "“%s”" % quote]
+    title = suggestion.get("title") or ""
+    if title.startswith("(") or len(title) > 120:
+        title = ""                          # "(agenda point not printed)", or a bill's whole long title
+    lines = ["%s%s:" % (head, ", " + title if title else ""), "", "“%s”" % quote]
     if link:
         lines += ["", "Watch: %s" % link]
     credit = clip.get("post_credit") or ""
@@ -278,6 +291,7 @@ def draft_text(clip, suggestion):
         lines += ["", credit]
     facebook = re.sub(r"\s*[—–]\s*", ", ", "\n".join(lines))
     x = lw.x_text(who, words, link, side=side) if link else ""
-    return {"title": "%s, %s" % (suggestion.get("who") or who, where) if where else (suggestion.get("who") or who),
+    place = suggestion.get("place") or where
+    return {"title": "%s, %s" % (suggestion.get("who") or who, place) if place else (suggestion.get("who") or who),
             "facebook": facebook, "x": x, "link": link, "credit": credit, "found": clip.get("found") or "",
             "warning": clip.get("warning") or ""}

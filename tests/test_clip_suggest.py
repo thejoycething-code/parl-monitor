@@ -102,15 +102,31 @@ class Draft(unittest.TestCase):
     def test_draft_text_names_the_member_no_hashtags_opponents_claim(self):
         clip = {"member": {"name": "Anne Lacroix", "party": "PS"}, "quote": "Euthanasia for minors must widen",
                 "link": "https://example.org/v?t=10", "post_credit": "Source: La Chambre"}
-        sug = {"who": "Anne Lacroix", "place": "De Kamer", "side": "opponent", "title": "Euthanasia bill"}
+        sug = {"who": "Anne Lacroix", "place": "De Kamer", "side": "opponent", "title": "Euthanasia bill",
+               "ask": "clip Anne Lacroix in the Belgian Chamber on 3 December 2026, all shapes"}
         d = cs.draft_text(clip, sug)
         self.assertTrue(d["facebook"].startswith("PS"))
-        self.assertIn("claimed in De Kamer, Euthanasia bill:", d["facebook"])
+        self.assertIn("claimed in the Belgian Chamber, Euthanasia bill:", d["facebook"])
         self.assertIn("Source: La Chambre", d["facebook"])
         self.assertIn("claims", d["x"])
         self.assertNotIn("#", d["facebook"] + d["x"])
         self.assertLessEqual(len(d["x"]), 280 + 60)
         self.assertEqual(d["title"], "Anne Lacroix, De Kamer")
+
+
+    def test_the_record_line_on_the_issue_not_the_opening_words(self):
+        """The Sejm demo, 6 December 2026: the cut opened on a jab at a heckler, not the speech's point."""
+        clip = {"member": {"name": "Jerzy Meysztowicz", "party": "KO"}, "link": "https://sejm.gov.pl/x",
+                "quote": "Panie marszałku, wysoka Izbo. Przede wszystkim apel do pana posła mejsty"}
+        sug = {"who": "Jerzy Meysztowicz", "place": "Sejm", "side": "opponent", "title": "(agenda point not printed)",
+               "ask": "clip Jerzy Meysztowicz in the Sejm, Poland on 2 December 2026, all shapes",
+               "quote": "Jednak nie możemy patrzeć spokojnie na to, jak te weta uderzają w ustawę dotyczącą aborcji"}
+        d = cs.draft_text(clip, sug)
+        self.assertIn("aborcji", d["facebook"])
+        self.assertIn("aborcji", d["x"])
+        self.assertNotIn("mejsty", d["facebook"] + d["x"])
+        self.assertIn("claimed in the Sejm:", d["facebook"])
+        self.assertNotIn("not printed", d["facebook"])
 
 
 class Lane(unittest.TestCase):
