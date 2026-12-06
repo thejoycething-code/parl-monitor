@@ -341,11 +341,23 @@ def _base():
     return cmd
 
 
+REFUSED_WEB = r"This video is not available|page needs to be reloaded"
+
+
 def _run(args, timeout=300, lang=None):
     # the channel's own language for titles: without it YouTube may hand back machine-translated English ones
     # ("ORDINARY SESSION - NOVEMBER 25, 2026"), whose dates the title match cannot read
     extra = ["--extractor-args", "youtube:lang=%s" % lang] if lang else []
     got = subprocess.run(_base() + extra + args, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
+    if got.returncode != 0 and re.search(REFUSED_WEB, got.stderr or ""):
+        # 6 December 2026: YouTube's web client answers "This video is not available" for some chambers'
+        # sittings (Newfoundland and Labrador, Lazio, Molise, Puebla) that its Android client serves whole,
+        # automatic captions included: asked once more as that client
+        android = ["--extractor-args", "youtube:%splayer_client=android" % ("lang=%s;" % lang if lang else "")]
+        if "--skip-download" in args:
+            android.append("--ignore-no-formats-error")
+        got = subprocess.run(_base() + android + args, capture_output=True, text=True, timeout=timeout,
+                             stdin=subprocess.DEVNULL)
     if got.returncode != 0:
         raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
     return got.stdout

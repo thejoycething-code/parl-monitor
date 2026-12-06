@@ -74,6 +74,22 @@ class Handovers(unittest.TestCase):
         self.assertIsNone(yt.mark_voz(said("si desean hacer uso de la voz sírvanse indicarlo"), 6))
 
 
+class AndroidClient(unittest.TestCase):
+    def test_a_refusal_is_asked_again_as_android(self):
+        from unittest import mock
+        calls = []
+
+        def run(cmd, **_kw):
+            calls.append(cmd)
+            if len(calls) == 1:
+                return mock.Mock(returncode=1, stdout="", stderr="ERROR: [youtube] x: This video is not available")
+            return mock.Mock(returncode=0, stdout="ok", stderr="")
+        with mock.patch.object(yt.subprocess, "run", run), mock.patch.object(yt, "_base", lambda: ["yt-dlp"]):
+            self.assertEqual("ok", yt._run(["--skip-download", "-j", "u"], lang="en"))
+        self.assertIn("youtube:lang=en;player_client=android", calls[1])
+        self.assertIn("--ignore-no-formats-error", calls[1])
+
+
 class Routing(unittest.TestCase):
     def test_named_ahead_of_their_countries(self):
         for text, cc in (("clip Raymond Höppner on 26 November, Landtag Rheinland-Pfalz", "de-rp"),
