@@ -40,7 +40,14 @@
 
 nl:
   status: manual
-  source: "Debat Direct (debatdirect.tweedekamer.nl)"
+  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Indirect's YouTube relay"
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): each debate as Debat
+  # Indirect (a third party's YouTube channel, UCECxCBCfDJkutjatYK3dIXQ, not the Kamer's) relays it, the
+  # chair's "het woord ... aan mevrouw Kreuger" in its automatic captions. The Kamer's licence terms below
+  # still govern the footage; Debat Indirect is credited as the relay.
+  fetch: youtube
+  channel: UCECxCBCfDJkutjatYK3dIXQ
+  relay: "Debat Indirect"
   how: >-
     Per debate, cdn.debatdirect.tweedekamer.nl/api/debates/<id> lists every
     'speaker' event with the politician's id and the wall-clock second it
@@ -327,6 +334,11 @@ ca-nl:
     the Speaker's written approval (ClerkHOA@gov.nl.ca). Trim-only.
   terms_url: "https://assembly.nl.ca/CopyrightPrivacyStatement.aspx"
   credit: "Video: House of Assembly, Newfoundland and Labrador"
+  # By name and day (6 December 2026): every sitting on the House's own YouTube channel ("NL HoA Live
+  # Stream - 11/17/2026"), the Speaker's call by riding matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCKy9boN7t3PTtWuZ7f5Uh1A
+  post_credit: "Video: House of Assembly, Newfoundland and Labrador (YouTube)"
   edits: trim-only
   logo: false
   retention_days: 30
@@ -2733,6 +2745,9 @@ us-ky-sen:
   name: Kentucky Senate
   status: manual
   route: attached-file
+  # by name and day too (6 December 2026): the Legislative Research Commission's YouTube channel
+  fetch: youtube
+  channel: UCmnoJBrwFmd7JK0HA9KcPaw
   host: KET
   credit: 'Source: Kentucky Senate'
   post_credit: 'Video: Kentucky Senate'
@@ -2743,6 +2758,9 @@ us-ky-house:
   name: Kentucky House
   status: manual
   route: attached-file
+  # by name and day too (6 December 2026): the Legislative Research Commission's YouTube channel
+  fetch: youtube
+  channel: UCmnoJBrwFmd7JK0HA9KcPaw
   host: KET ket.org/legislature (live and archive; app)
   credit: 'Source: Kentucky House'
   post_credit: 'Video: Kentucky House'
@@ -4182,3 +4200,21 @@ ca-nu:
   logo: true
   retention_days: 30
   language: en
+
+es-ga:
+  name: Parlamento de Galicia
+  status: manual
+  route: attached-file
+  # By name and day (6 December 2026, Chris: "Try and solve for all these now"): the plenary as a third
+  # party's YouTube channel (UCv_HqaMNADVSi7A3jLrVPsA, not the Parliament's own: it has none) relays it, the
+  # chair's "ten a palabra o señor Fidalgo" in its Galician automatic captions. The Parliament's own site
+  # (mediateca) answers 403 and is not fetched; its reuse terms were not read: trim-only.
+  fetch: youtube
+  channel: UCv_HqaMNADVSi7A3jLrVPsA
+  relay: "a third-party YouTube channel"
+  edits: trim-only
+  logo: false
+  credit: "Vídeo: Parlamento de Galicia"
+  post_credit: "Vídeo: Parlamento de Galicia (via YouTube)"
+  retention_days: 30
+  language: gl

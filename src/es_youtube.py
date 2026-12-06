@@ -116,6 +116,10 @@ US_CHANNELS = {
     "us-as-sen": ("UCeSMSVIwVJqdd1Bwm7qDUPg", "American Samoa Senate", "en"),
     "us-mp-house": ("UCfgf4PtzxS4SN6y-hDI3lrg", "Northern Mariana Islands House of Representatives", "en"),
     "us-mp-sen": ("UCsFKOUFN4eaFSRmV5isbh5A", "Northern Mariana Islands Senate", "en"),
+    # Kentucky's Legislative Research Commission (6 December 2026): both chambers on one channel ("House
+    # Legislative Session Day 35 (2-26-26)"), the chair's "Chair recognizes ..." in the captions
+    "us-ky-house": ("UCmnoJBrwFmd7JK0HA9KcPaw", "Kentucky House of Representatives", "en"),
+    "us-ky-sen": ("UCmnoJBrwFmd7JK0HA9KcPaw", "Kentucky Senate", "en"),
 }
 CHANNELS.update(US_CHANNELS)
 # The United Kingdom's chambers on their own channels, 5 December 2026 ("all legislatures in all countries we
@@ -174,12 +178,21 @@ CHANNELS.update(LATAM_CHANNELS)
 # afternoon: "tiene la palabra el senador Hernando García", "senador Gaseni Blanch. Tiene la palabra."), the
 # Câmara dos Deputados ("Plenário - 3/12/26", or named by its business; 23 heard: "concedo a palavra à eminente
 # deputada Soraia Santos") and the Sénat (undated titles; 43 heard: "la parole est à monsieur Xavier Iacovelli")
+# Two chambers carried by a third party's channel, not their own (credited, and flagged to Chris): the Tweede
+# Kamer by Debat Indirect ("2026-11-24 - Begroting Buitenlandse Handel ...", one video per debate; the chair:
+# "het woord geven aan mevrouw Kreuger") and the Parlamento de Galicia ("DIRECTO pleno parlamento de galicia
+# 2-12-2026"; "ten a palabra o señor Fidalgo", in Galician)
+RELAY_CHANNELS = {
+    "nl": ("UCECxCBCfDJkutjatYK3dIXQ", "Tweede Kamer", "nl"),
+    "es-ga": ("UCv_HqaMNADVSi7A3jLrVPsA", "Parlamento de Galicia", "gl"),
+}
 NATIONAL_CHANNELS = {
     "es-senado": ("UCvux6CMNQuTBRZn3aaoTH7w", "Senado de España", "es"),
     "br": ("UC-ZkSRh-7UEuwXJQ9UMCFJA", "Câmara dos Deputados", "pt"),
     "fr-senat": ("UCK5wDULXMDasfob_yHPI2rQ", "Sénat", "fr"),
 }
 CHANNELS.update(NATIONAL_CHANNELS)
+CHANNELS.update(RELAY_CHANNELS)
 # Regional parliaments, 6 December 2026 (Chris: "Try and solve for all these now", the regional parliaments of
 # Germany, Belgium, Italy, Brazil and Mexico): each one's own channel, whose sittings stream whole with the
 # chair's handover in the captions (checked on the Mini that day: the handovers counted in one sitting each).
@@ -258,6 +271,9 @@ RIDING_CHANNELS = {
     "ca-on": ("UCTj8uOe-T0TQmbe6Y3LuAXw", "Legislative Assembly of Ontario", "en"),
     "ca-ab": ("UCJI0dlZn0CiOjnS8MuKLFVA", "Legislative Assembly of Alberta", "en"),
     "ca-mb": ("UCHMLIqXccBvj2zH2g3WwXpw", "Legislative Assembly of Manitoba", "en"),
+    # Newfoundland and Labrador (6 December 2026): "NL HoA Live Stream - 11/17/2026" (and "-AM", "-PM"), served
+    # to the Android client only; the Speaker: "The honourable member for Humber - Bay of Islands."
+    "ca-nl": ("UCKy9boN7t3PTtWuZ7f5Uh1A", "House of Assembly of Newfoundland and Labrador", "en"),
     # "Queensland Parliament Live", the Parliament's own channel: each sitting whole, in parts ("Legislative
     # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
     # (src/au_qld.py)
@@ -286,6 +302,11 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "ca-nl": r"NL HoA Live Stream",
+    "us-ky-house": r"House Legislative Session",
+    "us-ky-sen": r"Senate Legislative Session",
+    "nl": r"^\d{4}-\d\d-\d\d - (?!.*(procedurevergadering|mededelingen|opening|regeling van werkzaamheden|stemmingen))",
+    "es-ga": r"pleno|parlamento de galicia",
     "es-senado": r"sesi[oó]n plenaria(?!.*sonido sala)",
     "br": r"plen[aá]rio|sess[aã]o (deliberativa|solene|ordin|extraordin)|\bc[aâ]mara (aprova|vota|analisa|debate)|\bdeputados (aprovam|votam|analisam|debatem)|\baprovad[ao]s?\b",
     "fr-senat": r"^(?!.*(audition|hearing|press|conf[ée]rence|interview|entretien)).*(questions|discussion|s[ée]ance|projet de loi|proposition de loi|d[ée]bat|debate|\bbill\b|budget)",
@@ -330,7 +351,7 @@ RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
-            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br"}
+            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -397,6 +418,7 @@ def us_date_forms(day):
             "%d/%d/%d" % (day.month, day.day, day.year), "%02d/%02d/%d" % (day.month, day.day, day.year),
             "%d/%d/%02d" % (day.month, day.day, day.year % 100), "%02d/%02d/%02d" % (day.month, day.day, day.year % 100),
             "%d-%d-%d" % (day.month, day.day, day.year), "%02d-%02d-%d" % (day.month, day.day, day.year),
+            "%d-%d-%02d" % (day.month, day.day, day.year % 100),              # Kentucky's "(2-26-26)"
             "%02d.%02d.%02d" % (day.month, day.day, day.year % 100), day.isoformat(), day.strftime("%Y%m%d")}
 
 
@@ -419,6 +441,8 @@ def date_forms(day, cc=""):
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc == "nl":                   # Debat Indirect's "2026-11-24 - Begroting ..."
+        return {day.isoformat()}
     if cc == "hr":                   # "4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv"
         return {"%d %d %d" % (day.day, day.month, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
@@ -492,19 +516,21 @@ def words_of(json3):
 
 def name_after(cc):
     """Argentina's chairs name the member after "tiene la palabra"; Spain's before it."""
-    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS
+    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS or cc == "es-ga"
 
 
 BOTH_WAYS = {"es-senado"}           # "tiene la palabra el senador García" and "senador Blanch. Tiene la palabra."
 
 
-def turns(words, name, after=False):
+def turns(words, name, after=False, galician=False):
     """The member's turns [(from, to)] in seconds: from each "tiene la palabra" given to them to the next.
     Every surname word asked for named just before it ("Martínez Alpañez", not "Martínez Nieto"), or the last
     one alone ("Gracias, señor Antelo"); the first surname alone only when neither is ever heard."""
     marks = [i for i in range(1, len(words) - 1)
-             if ev.fold(words[i][1]) == "la" and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
-             and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens"))]
+             if (ev.fold(words[i][1]) == "la" and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
+                 and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens")))
+             or (galician and ev.fold(words[i][1]) == "a" and ev.fold(words[i + 1][1]) == "palabra"
+                 and ev.fold(words[i - 1][1]) in ("ten", "tes", "tenen"))]
     if after:     # "Tiene la palabra. La palabra, diputada Huanque": one handover, the later mark
         marks = [m for k, m in enumerate(marks) if k + 1 == len(marks) or marks[k + 1] - m > 3]
     names = [w for w in ev.fold(name).split() if len(w) > 2]
@@ -706,7 +732,8 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor,
            "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
-           "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole}
+           "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
+           "nl": mark_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -889,7 +916,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en"
                    else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS
-                   else turns(heard, name, after=name_after(cc)))
+                   else turns(heard, name, after=name_after(cc), galician=cc == "es-ga"))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:

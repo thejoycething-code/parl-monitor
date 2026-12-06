@@ -71,3 +71,41 @@ class Handovers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MoreChambers(unittest.TestCase):
+    """Newfoundland and Labrador, Kentucky, Galicia and the Tweede Kamer (6 December 2026)."""
+
+    def test_named(self):
+        self.assertEqual("ca-nl", fc.named_country("clip Tony Wakeham in the Newfoundland House of Assembly on 17 November"))
+        self.assertEqual("us-ky-house", fc.named_country("clip Jason Nemes in the Kentucky House on 26 February"))
+        self.assertEqual("us-ky-sen", fc.named_country("clip Robert Stivers in the Kentucky Senate on 26 February"))
+        self.assertEqual("es-ga", fc.named_country("clip Luís Bará in the Parlamento de Galicia on 2 December"))
+        self.assertEqual("nl", fc.named_country("clip Jesse Klaver in the Tweede Kamer on 24 November"))
+
+    def test_dates(self):
+        day = datetime.date(2026, 2, 26)
+        got = yt.on_day([("a", "House Legislative Session Day 35 (2-26-26) - Reupload"),
+                         ("b", "House Legislative Session Day 33 (2-24-26) - Reupload")], day, "us-ky-house")
+        self.assertEqual(["a"], [i for i, _t in got])
+        got = yt.on_day([("a", "NL HoA Live Stream - 11/17/2026"), ("b", "NL HoA Live Stream - 11/16/2026")],
+                        datetime.date(2026, 11, 17), "ca-nl")
+        self.assertEqual(["a"], [i for i, _t in got])
+        got = yt.on_day([("a", "2026-11-24 - Begroting Buitenlandse Handel"), ("b", "2026-11-25 - Netcongestie")],
+                        datetime.date(2026, 11, 24), "nl")
+        self.assertEqual(["a"], [i for i, _t in got])
+        self.assertFalse(re.search(yt.SITTING["nl"], "2026-11-26 - Procedurevergadering commissie voor Financiën", re.I))
+        got = yt.on_day([("a", "DIRECTO 🔵pleno parlamento de galicia 2-12-2026")], datetime.date(2026, 12, 2), "es-ga")
+        self.assertEqual(["a"], [i for i, _t in got])
+
+    def test_galician_handover(self):
+        ws = heard("Non se formularon emendas para formular a proposición non de lei ten a palabra o señor Fidalgo . "
+                   "Grazas , señor presidente " + "fala " * 40 + "ten a palabra a señora Pontón")
+        got = yt.turns(ws, "Alexandre Fidalgo", after=yt.name_after("es-ga"), galician=True)
+        self.assertEqual(1, len(got))
+        self.assertEqual([], yt.turns(ws, "Alexandre Fidalgo", after=True))       # Castilian only: no handover heard
+
+    def test_tweede_kamer_handover(self):
+        ws = heard("ik wil ook meteen beginnen en ik ga met heel veel plezier het woord geven aan mevrouw Kreuger . "
+                   "Die spreekt namens de fractie " + "spreekt " * 40 + "het woord is aan de heer Paternotte")
+        self.assertEqual(1, len(yt.turns_en(ws, "Isa Kreuger", marker=yt.MARKERS["nl"])))
