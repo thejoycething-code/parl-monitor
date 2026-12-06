@@ -15,10 +15,10 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PRM (first 3 November 2026, last 3 November 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (9)
 
-Recorded positions (10): “Manos levantadas” 10.
-By area (every vote): abortion: “Manos levantadas” 8; free speech and civil liberties: “Manos levantadas” 2.
+Recorded positions (9): “Manos levantadas” 9.
+By area (every vote): abortion: “Manos levantadas” 7; free speech and civil liberties: “Manos levantadas” 2.
 
 Every vote:
 
@@ -30,7 +30,6 @@ Every vote:
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Manos levantadas | PRM (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Manos levantadas | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |

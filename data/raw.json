@@ -5739,7 +5739,7 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 112108448,
+      "bytes": 113764703,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
@@ -5749,6 +5749,12 @@
         "committees",
         "consultation",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-chamber",
+        "do-govdocs",
+        "do-rollcalls",
+        "do-senate-actas",
         "ec",
         "edm",
         "fr-chamber",
@@ -5779,11 +5785,11 @@
         "whatson",
         "wms"
       ],
-      "files": 13531,
-      "parts": 6,
+      "files": 14406,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-06T08:16:10Z",
-      "sha256": "cfd6d0e62b4e0c676b437ca4362fe1d176803e83d2788990a2ef4881a494456a"
+      "published_utc": "2026-12-06T09:28:43Z",
+      "sha256": "7087f9d122d5432b82772a78770e0729c695874fa045aa193595579060b5d363"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

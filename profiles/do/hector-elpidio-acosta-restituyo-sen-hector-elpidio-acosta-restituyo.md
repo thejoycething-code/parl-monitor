@@ -24,7 +24,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4 of 4 recorded vote(s), 2025-12-05 to 2026-03-04.
+- **Plenary votes** (derived): cast a vote in 16 of 16 recorded vote(s), 2025-12-05 to 2026-09-02.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

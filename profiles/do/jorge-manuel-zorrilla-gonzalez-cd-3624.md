@@ -15,10 +15,10 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PLR-PCR (first 26 August 2024, last 19 November 2026); PCR (first 8 July 2025, last 3 November 2026).
 
-## Votes on our ground (146)
+## Votes on our ground (145)
 
-Recorded positions (146): “Ausente para esta votación” 68, “SI” 58, “Manos levantadas” 10, “NO” 7, “No Voto” 3.
-By area (every vote): abortion: “Ausente para esta votación” 61, “SI” 41, “Manos levantadas” 8, “NO” 7, “No Voto” 3; sex-based rights: “Ausente para esta votación” 3; parental rights and education: “SI” 3; free speech and civil liberties: “Ausente para esta votación” 3, “Manos levantadas” 2; religious freedom: “SI” 6, “No Voto” 2, “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 40, “SI” 4; prostitution and trafficking: “SI” 10, “Ausente para esta votación” 8.
+Recorded positions (145): “Ausente para esta votación” 68, “SI” 58, “Manos levantadas” 9, “NO” 7, “No Voto” 3.
+By area (every vote): abortion: “Ausente para esta votación” 61, “SI” 41, “Manos levantadas” 7, “NO” 7, “No Voto” 3; sex-based rights: “Ausente para esta votación” 3; parental rights and education: “SI” 3; free speech and civil liberties: “Ausente para esta votación” 3, “Manos levantadas” 2; religious freedom: “SI” 6, “No Voto” 2, “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 40, “SI” 4; prostitution and trafficking: “SI” 10, “Ausente para esta votación” 8.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -31,7 +31,6 @@ The latest 20:
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Manos levantadas | PCR (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Manos levantadas | PCR (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |
@@ -45,8 +44,9 @@ The latest 20:
 | 20 Jul 2026 | Ausente para esta votación | PLR-PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | PLR-PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | PLR-PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | PLR-PCR (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -15,10 +15,10 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PLD (first 18 August 2020, last 2 March 2022); FP (first 25 May 2022, last 19 November 2026).
 
-## Votes on our ground (248)
+## Votes on our ground (247)
 
-Recorded positions (248): “No Voto” 88, “SI” 85, “Manos levantadas” 30, “Ausente para esta votación” 23, “NO” 22.
-By area (every vote): abortion: “No Voto” 69, “SI” 64, “NO” 22, “Manos levantadas” 10, “Ausente para esta votación” 8; sex-based rights: “No Voto” 7, “Manos levantadas” 2, “SI” 2, “Ausente para esta votación” 1; parental rights and education: “Ausente para esta votación” 4, “No Voto” 1; free speech and civil liberties: “No Voto” 3, “SI” 3, “Manos levantadas” 2, “NO” 1; religious freedom: “SI” 8, “Ausente para esta votación” 7, “No Voto” 7; marriage and family: “No Voto” 38, “Manos levantadas” 17, “SI” 8, “NO” 7, “Ausente para esta votación” 3; surrogacy and embryology: “No Voto” 1; prostitution and trafficking: “SI” 11, “No Voto” 6, “Ausente para esta votación” 2.
+Recorded positions (247): “No Voto” 88, “SI” 85, “Manos levantadas” 29, “Ausente para esta votación” 23, “NO” 22.
+By area (every vote): abortion: “No Voto” 69, “SI” 64, “NO” 22, “Manos levantadas” 9, “Ausente para esta votación” 8; sex-based rights: “No Voto” 7, “Manos levantadas” 2, “SI” 2, “Ausente para esta votación” 1; parental rights and education: “Ausente para esta votación” 4, “No Voto” 1; free speech and civil liberties: “No Voto” 3, “SI” 3, “Manos levantadas” 2, “NO” 1; religious freedom: “SI” 8, “Ausente para esta votación” 7, “No Voto” 7; marriage and family: “No Voto” 38, “Manos levantadas” 17, “SI” 8, “NO” 7, “Ausente para esta votación” 3; surrogacy and embryology: “No Voto” 1; prostitution and trafficking: “SI” 11, “No Voto” 6, “Ausente para esta votación” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 101, against it 5.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -32,7 +32,6 @@ The latest 20:
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Manos levantadas | FP (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Manos levantadas | FP (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |
@@ -46,8 +45,9 @@ The latest 20:
 | 20 Jul 2026 | No Voto | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | No Voto | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | No Voto | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | No Voto | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
 
-228 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+227 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

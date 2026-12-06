@@ -10,15 +10,22 @@ Dominican Republic, Senador. From the parliamentary monitor's store; positions a
 - **Terms in the source:** 2020-2024 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (4)
+## Votes on our ground (11)
 
-Recorded positions (4): “Sí (deducido del acta)” 3, “No (según la prensa)” 1.
-By area (every vote): abortion: “Sí (deducido del acta)” 2, “No (según la prensa)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
+Recorded positions (11): “Sí (tablero de votación)” 6, “Sí (deducido del acta)” 3, “No (según la prensa)” 1, “No (tablero de votación)” 1.
+By area (every vote): abortion: “Sí (tablero de votación)” 6, “Sí (deducido del acta)” 2, “No (según la prensa)” 1, “No (tablero de votación)” 1; free speech and civil liberties: “Sí (tablero de votación)” 2; marriage and family: “Sí (tablero de votación)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. Iniciativa núm. 01717-2026, Proyecto de ley que modifica varias disposiciones de la Ley Orgánica que… | abortion, tier 2 |
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura la Iniciativa núm. 01717-20… | abortion, tier 2 |
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 01717-2026, Proyecto de ley que modifica varias disposiciones de la Ley Orgánica que instituye el Có… | abortion, tier 2 |
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01717-2026, Pr… | abortion, tier 2 |
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01717-2026, Pr… | abortion, free speech and civil liberties, marriage and family, tier 1 |
+| 22 Jul 2026 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del senador Félix Ramón Bautista Rosario, referente a la Iniciativa núm. 01717-2026, Pro… | abortion, tier 2 |
+| 22 Jul 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la Iniciativa núm. 01717-2026,… | abortion, free speech and civil liberties, tier 1 |
 | 31 Jul 2025 | No (según la prensa) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 00437-2025, Título modificado: Ley Orgánica que Instituye el Código Penal de la República Dominicana… | abortion, tier 2 |
 | 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación senador Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné y Milciad… | abortion, tier 2 |
 | 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación de los senadores Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné… | abortion, tier 2 |
@@ -26,7 +33,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 6 of 6 recorded vote(s), 2025-11-19 to 2026-04-15.
+- **Plenary votes** (derived): cast a vote in 37 of 37 recorded vote(s), 2025-11-19 to 2026-09-02.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

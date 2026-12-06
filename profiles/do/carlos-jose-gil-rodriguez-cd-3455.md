@@ -15,10 +15,10 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 - Recorded at votes in the store: PLD (first 18 August 2020, last 25 June 2025); FP (first 8 July 2025, last 19 November 2026).
 
-## Votes on our ground (248)
+## Votes on our ground (247)
 
-Recorded positions (248): “Ausente para esta votación” 196, “SI” 32, “No Voto” 11, “NO” 7, “Manos levantadas” 2.
-By area (every vote): abortion: “Ausente para esta votación” 139, “SI” 16, “No Voto” 9, “NO” 7, “Manos levantadas” 2; sex-based rights: “Ausente para esta votación” 7, “SI” 4, “No Voto” 1; parental rights and education: “Ausente para esta votación” 5; free speech and civil liberties: “Ausente para esta votación” 5, “SI” 2, “NO” 1, “No Voto” 1; religious freedom: “Ausente para esta votación” 19, “SI” 2, “No Voto” 1; marriage and family: “Ausente para esta votación” 53, “No Voto” 8, “SI” 8, “NO” 4; surrogacy and embryology: “Ausente para esta votación” 1; prostitution and trafficking: “Ausente para esta votación” 15, “SI” 4.
+Recorded positions (247): “Ausente para esta votación” 195, “SI” 32, “No Voto” 11, “NO” 7, “Manos levantadas” 2.
+By area (every vote): abortion: “Ausente para esta votación” 138, “SI” 16, “No Voto” 9, “NO” 7, “Manos levantadas” 2; sex-based rights: “Ausente para esta votación” 7, “SI” 4, “No Voto” 1; parental rights and education: “Ausente para esta votación” 5; free speech and civil liberties: “Ausente para esta votación” 5, “SI” 2, “NO” 1, “No Voto” 1; religious freedom: “Ausente para esta votación” 19, “SI” 2, “No Voto” 1; marriage and family: “Ausente para esta votación” 53, “No Voto” 8, “SI” 8, “NO” 4; surrogacy and embryology: “Ausente para esta votación” 1; prostitution and trafficking: “Ausente para esta votación” 15, “SI” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 36, against it 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -32,7 +32,6 @@ The latest 20:
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | Sometido a votación el informe presentado por la Comisión Permanente de Relaciones Exteriores y Cooperación Internacional. | free speech and civil liberties |
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. | abortion |
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | Sometido a votación el procedimiento presentado por los diputados José Leonardo Tavárez Valdez y Carlos de Pérez Juan, para que el conocimi… | abortion |
-| 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | El diputado presidente propuso y sometió a votación la propuesta de modificación que dice: “Aplicar en las vistas las correcciones de datos… | abortion |
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Eugenio Cedeño Areche, que dice: “En el texto del proyecto de l… | abortion |
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 3 del… | abortion, tier 2 |
 | 3 Nov 2026 | Ausente para esta votación | FP (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado del trámite de estudio en comisión. | abortion |
@@ -46,8 +45,9 @@ The latest 20:
 | 20 Jul 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 145, leída por el diputa… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Julio Emil Durán Rodríguez, que dice: “Aplicar en las vistas la… · **watched** | abortion, marriage and family |
 | 20 Jul 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputa… · **watched** | abortion, marriage and family |
+| 20 Jul 2026 | Ausente para esta votación | FP (at the vote) | Sometida a votación la propuesta de modificación presentada por el diputado Wandy Modesto Batista Gómez y Eugenio Cedeño Areche, que dice:… · **watched** | abortion, sex-based rights, religious freedom, marriage and family, tier 1 |
 
-228 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+227 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
