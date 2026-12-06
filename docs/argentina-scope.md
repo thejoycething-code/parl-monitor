@@ -999,3 +999,16 @@ on that copy. Cost: 2 to 14 requests a week on the Mini, about 20 s to 2.5 minut
 
 - **Congress in the news** (`tools/ar_news.py`, table `ar_news`, a step of the Argentina weekly on both runners). Parlamentario.com's WordPress RSS (`/feed/?paged=N`; robots.txt allows everything; about two days a page), read back to the newest stored headline less two days, at most twelve pages. The site's terms (clause 12(b)) forbid copying its content without authorisation, so only what a feed reader shows is kept: headline, link, date, the site's categories and the feed's own summary, clipped to 400 characters. The article (`content:encoded`) is never stored. Headlines are classified with taxonomy-es for `ar` on headline and summary (`areas`) and on the headline alone (`title_areas`). The edition's "Congress in the news" section lists only headline matches, as a date, areas and a linked headline. First live read (MacBook Air, 19 November 2026): page 1 is `/feed/` (`?paged=1` is a 301 the client's curl fallback does not follow); 279 headlines from 5 to 19 November, 20 on our ground with the summary, among them opinion pieces on the Pope matched only through "Iglesia" in the summary. Every clear hit (the "Latidos" abortion bill, the ESI anniversary, suicide prevention, the UN gender-violence abstention) matched on its headline, hence the edition's rule. The site's Diputados category feed stopped in 2024/25, so the main feed is read and the categories are kept as labels, not used as a filter.
 - **Speeches from the Cámara's YouTube channel: not built.** youtube.com's robots.txt disallows `/feeds/videos.xml` and `/api/` (the caption track endpoint) for every crawler, and the YouTube Data API's `captions.download` needs the channel owner's authorisation. Reading the captions automatically would break our robots rule. The routes left are the Cámara's own Diario de Sesiones PDFs on www4.hcdn.gob.ar (the lead above) once the hosts return, or asking the Cámara for the caption files.
+
+## Diputados 2019-20 from Wayback copies of the vote pages (6 December 2026)
+
+Chris, 5 December 2026 (decision card, then in his own words): "fetch Wayback
+copies of HCDN vote pages". `tools/ar_wayback_votes.py`
+(`jobs/ar-wayback-votes-backfill.sh`, Mac Mini, by hand) asks web.archive.org
+only, never an hcdn.gob.ar host (AR4 stands for the Chamber's own hosts). It
+lists every archived `votaciones.hcdn.gob.ar/votacion/<id>` capture, reads each
+id no route holds (newest capture that serves), and stores it as
+votaciones-ar-datasets does (`dip-vot-<id>`), skipping a vote another route
+holds at the same time. The listing of 5 December holds 1,783 vote ids, 115 of
+them in the 3892-4030 gap (15 May 2019 to late 2020); each page has the title,
+date, result, majority, totals and every deputy's name, bloc, province and vote.
