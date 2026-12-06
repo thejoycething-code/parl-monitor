@@ -1,6 +1,6 @@
 # Debattenmappe: TOP 3 a: – Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter A...
 
-*Erstellt am 2026-11-29 aus dem Datenbestand; nichts wurde abgerufen.*
+*Erstellt am 2026-12-06 aus dem Datenbestand; nichts wurde abgerufen.*
 
 **Datum der Debatte:** 2026-12-09  
 **Germany**

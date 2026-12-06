@@ -1,6 +1,6 @@
 # TOP 3 a: – Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter A...
 
-Debate pack for Germany, debate date 2026-12-09, built 2026-11-29 by
+Debate pack for Germany, debate date 2026-12-09, built 2026-12-06 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in German: the item and its bill, the
