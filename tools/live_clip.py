@@ -1203,6 +1203,28 @@ def _fetch_un(req, path, ff, log):
     un.fetch_stretch(req["entry"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_ebs(req, path, ff, log):
+    """EbS (the EU's chambers): only the stretch asked for, with the floor sound (src/ebs.py)."""
+    from src import ebs
+    ebs.fetch_stretch(req["source"], req["from_s"], req["to_s"], path, ff)
+
+
+def _fetch_be(req, path, ff, log):
+    """The Belgian Chamber, and the Italian Chamber's WebTV: only the stretch asked for from the sitting's own
+    MP4, one input (src/be_video.py)."""
+    from src import be_video
+    be_video.fetch_stretch(req["source"]["mp4"], req["from_s"], req["to_s"], path, ff)
+
+
+def _fetch_consilium(req, path, ff, log):
+    """The Council of the EU's video site: only the stretch asked for, the 720p picture and the floor sound
+    cut on their shared clock, fetched under our own user agent (src/consilium.py)."""
+    from src import avsync
+    from src.es_video import user_agent
+    avsync.cut_renditions(avsync.system_ffmpeg(ff), req["source"]["video"], req["source"].get("audio"),
+                          req["from_s"], req["to_s"], path, log=log, user_agent=user_agent())
+
+
 def _fetch_holyrood(req, path, ff, log):
     """Holyrood: hear the item's sound outward from the speech's place in the Official Report until its
     opening words are found, then fetch only the speech (src/sp_tv.py)."""
@@ -1226,7 +1248,11 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
            "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
            "es-youtube": ("the chamber's YouTube channel", _fetch_youtube),
-           "un-webtv": ("UN Web TV", _fetch_un)}
+           "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs),
+           "consilium": ("the Council of the EU's video site", _fetch_consilium),
+           "be-chamber": ("the Belgian Chamber's video archive", _fetch_be),
+           "it-camera": ("the Italian Chamber's WebTV", _fetch_be),
+           "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be)}
 
 
 def cut_fetched(req, ff, log=print):

@@ -14,7 +14,15 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- abortion (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; consistent (2 items)).
+- free speech and civil liberties (Diputados): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 17 years ago; consistent (2 items)).
+- marriage and family (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; consistent (2 items)).
+- prostitution and trafficking (Diputados): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
+- religious freedom (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; consistent (2 items)).
+- sex-based rights (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Diputados): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ar-5ca-*.csv): 8 of these 8 rest on speech readings.
 
 ## Party history
 

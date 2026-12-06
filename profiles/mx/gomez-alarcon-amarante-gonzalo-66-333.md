@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 3 September 2024, last 21 October 2026).
+- Recorded at votes in the store: PT (first 3 September 2024, last 9 November 2026).
 
 ## Votes on our ground (16)
 
@@ -48,5 +48,5 @@ Every vote:
 
 ## Notes
 
-- Party: The party the SITL vote table names at each vote. Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

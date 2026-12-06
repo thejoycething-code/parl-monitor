@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 Recorded positions (16): “AFIRMATIVO” 9, “NEGATIVO” 7.
 By area (every vote): abortion: “NEGATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 3; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 1; prostitution and trafficking: “NEGATIVO” 6, “AFIRMATIVO” 4; organ donation: “AFIRMATIVO” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -39,7 +40,7 @@ Every vote:
 | 14 Aug 2024 | NEGATIVO | Unión por la Patria (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | NEGATIVO | Unión por la Patria (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
 | 10 Nov 2022 | AFIRMATIVO | Unión por la Patria (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
-| 6 Jul 2022 | AFIRMATIVO | Unión por la Patria (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
+| 6 Jul 2022 | AFIRMATIVO | Unión por la Patria (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 12 Nov 2020 | AFIRMATIVO | Unión por la Patria (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AFIRMATIVO | Todos Juntos por San Juan (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AFIRMATIVO | Todos Juntos por San Juan (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |

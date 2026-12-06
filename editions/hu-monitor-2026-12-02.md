@@ -22,7 +22,6 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 11, covering 26 N
 | Fri 4 Dec | GOVT | Szociális és Családügyi Minisztérium, [Társadalmi egyeztetés az ellátottjogi képviselők, gyermekjogi képviselők jogállásáról és működéséről, valamint az Integrált Jogvédelmi Szolgálatról szóló 381/2016. (XII. 2.) Korm. rend. módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-ellatottjogi-kepviselok-gyermekjogi-kepviselok-jogallasarol-es-mukodeserol-valamint-az-integralt-jogvedelmi-szolgalatrol-szolo-381-2016-xii-2-korm-rend-modositasarol), comment period closes | parental rights and education |
 | Sat 5 Dec | GOVT | Társadalmi kapcsolatokért és Kultúráért felelős Minisztérium, [Társadalmi egyeztetés a vallásszabadság jogáról, az egyházak és vallási közösségek jogállásáról szóló 2011. évi CCVI. törvény végrehajtásáról szóló 231/2019. (X. 4.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-vallasszabadsag-jogarol-az-egyhazak-es-vallasi-kozossegek-jogallasarol-szolo-2011-evi-ccvi-torveny-vegrehajtasarol-szolo-231-2019-x-4-korm-rendelet-modositasarol), comment period closes | religious freedom |
 | Sat 5 Dec | GOVT | Vidék- és Településfejlesztési Minisztérium, [Társadalmi egyeztetés az anyakönyvvezető, anyakönyvi szervek eljárásáról és kijelöléséről, az anyakönyvezéshez szükséges képesítési feltételekről szóló 174/2017. (VI. 30.) Korm. rend. módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-anyakonyvvezeto-anyakonyvi-szervek-eljarasarol-es-kijeloleserol-az-anyakonyvezeshez-szukseges-kepesitesi-feltetelekrol-szolo-174-2017-vi-30-korm-rend-modositasarol), consultation closes | marriage and family |
-| Wed 9 Dec | GOVT | Szociális és Családügyi Minisztérium, [Társadalmi egyeztetés az áldozatsegítő szolgálat által készített, az áldozatok jogairól szóló tájékoztató részletes tartalmi követelményeiről szóló 32/2015. (XI. 2.) IM rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-aldozatsegito-szolgalat-altal-keszitett-az-aldozatok-jogairol-szolo-tajekoztato-reszletes-tartalmi-kovetelmenyeirol-szolo-32-2015-xi-2-im-rendelet-modositasarol), comment period closes | marriage and family |
 
 ## Further afield · Mon 14 December to 7 February
 
@@ -34,7 +33,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 11, covering 26 N
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Sun 22 Nov | ORSZÁGGYŰLÉS | [A/1140](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D): *Hogyan segítik az egymásra épülő rendszerek a családokat?* | Ferenczi Gábor (TISZA) asked a state secretary at the Social and Family Affairs Ministry how interlinked support systems help families. The record lists the discussion as closed, and the question concerns family support, relevant to marriage and family policy. |
+| Sun 22 Nov | ORSZÁGGYŰLÉS | [A/1140](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D): *Hogyan segítik az egymásra épülő rendszerek a családokat?* | On 22 November 2026 Ferenczi Gábor (TISZA) submitted an urgent question, put to a state secretary of the Ministry of Social and Family Affairs, asking how interlinked systems help families. The record marks the question's discussion as closed on 2 December 2026 but gives no answer, and the question bears on marriage and family, as it concerns how systems support families. |
 
 ## Government publications
 
@@ -68,17 +67,18 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 11, covering 26 N
 
 *13 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/hu/bills.html).*
 
-> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 12 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**15 item(s) on our ground**: 1 law, 6 questions, 8 gazette notices; none watched.
+**12 item(s) on our ground**: 1 law, 6 questions, 5 gazette notices; none watched.
 
 ### Laws
 
 - **Law** · 2026. évi LXXVII. törvény · 30 Nov · marriage and family · tier 2
   *Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról*
   Act LXXVII of 2026 (Act 77), published in Magyar Közlöny No. 183 of 30 November 2026, page 6648. By its title: it amends existing law.
+  _Judge 2/3: Law overhauls family benefits and introduces a tax credit; check which households gain or lose, as it reshapes support for families._
   Matched: családok*.
   [Source](https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes)
 
@@ -87,80 +87,76 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 11, covering 26 N
 - **Question** · K/1255 · 1 Dec · free speech and civil liberties · tier 2
   *Milyen jogszabályi indokok alapján vonta vissza az Agrárminisztérium hónapokkal az eredményhirdetés tervezett időpontja után, értékelés nélkül a pályázatot, és milyen intézkedéseket kíván tenni a több ezer érintett civil szervezet jogbiztonságának és érdekeinek védelmében?*
   Written question K/1255, submitted 1 December 2026 by Dócs Dávid (Mi Hazánk). Put to the agrár- és élelmiszergazdaságért felelős miniszter. Status on 2 December 2026, as recorded: “írásos válaszra vár”.
+  _Judge 1/3: A written question on a withdrawn grant for civil organisations; funding disputes are not core to our areas, so background only until the answer arrives._
   Matched: civil szervezet*.
   No answer yet.
   [Source](https://www.parlament.hu/irom43/01255/01255.pdf)
 - **Question** · K/1246 · 30 Nov · marriage and family · tier 2
   *Mikor jut el a szociális tűzifa a rászoruló családokhoz?*
   Written question K/1246, submitted 30 November 2026 by Hortay Olivér (Fidesz). Put to the vidék- és településfejlesztési miniszter. Status on 2 December 2026, as recorded: “írásos válaszra vár”.
+  _Judge 1/3: Written question on social firewood for needy households, still awaiting a written answer; a welfare matter, not a family policy change._
   Matched: családok*.
   No answer yet.
   [Source](https://www.parlament.hu/irom43/01246/01246.pdf)
 - **Question** · K/1187 · 27 Nov · marriage and family · tier 2
   *Mi indokolja a kétgyermekes anyák SZJA-mentességének életkor szerinti különbségtételét?*
   Written question K/1187, submitted 27 November 2026 by Hortay Olivér (Fidesz). Put to the pénzügyminiszter. Status on 2 December 2026, as recorded: “írásos válaszra vár”.
+  _Judge 1/3: Written question on age-based income-tax exemptions for mothers of two children. Family tax policy, awaiting a written answer; background only._
   Matched: anyák*.
   No answer yet.
   [Source](https://www.parlament.hu/irom43/01187/01187.pdf)
 - **Question** · K/1195 · 27 Nov · parental rights and education · tier 2
   *Hogyan biztosítja a Kormány a gyermekvédelmi jelzési kötelezettség betartását a gyakorlatban?*
   Written question K/1195, submitted 27 November 2026 by Hortay Olivér (Fidesz). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 2 December 2026, as recorded: “írásos válaszra vár”.
+  _Judge 1/3: Written question on how government enforces child protection reporting duties in practice. Background for parental rights; the answer is pending and no trigger yet._
   Matched: gyermekvédel*.
   No answer yet.
   [Source](https://www.parlament.hu/irom43/01195/01195.pdf)
 - **Question** · K/1214 · 27 Nov · marriage and family · tier 2
   *Kiterjeszti-e a Kormány a többgenerációs családok áramfogyasztására a kedvezményes mennyiség növelésének lehetőségét?*
   Written question K/1214, submitted 27 November 2026 by Hortay Olivér (Fidesz). Put to the gazdasági és energetikai miniszter. Status on 2 December 2026, as recorded: “írásos válaszra vár”.
+  _Judge 1/3: Written question on extending the discounted electricity allowance to multigenerational families. Family cost-of-living policy, answer pending; background only._
   Matched: családok*.
   No answer yet.
   [Source](https://www.parlament.hu/irom43/01214/01214.pdf)
 - **Question** · K/1173 · 26 Nov · parental rights and education · tier 2
   *Milyen konkrét ütemezéssel és garanciákkal jutnak el a többletforrások a gyermekvédelemhez?*
   Written question K/1173, submitted 26 November 2026 by Diószegi Judit (TISZA). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 2 December 2026, as recorded: “tárgyalása lezárva”.
+  _Judge 1/3: Written question on timing and safeguards for extra child protection funding. Its handling is closed, so this is background on child protection spending only._
   Matched: gyermekvédel*.
   Answered on 30 Nov by Szociális és Családügyi Minisztérium államtitkára.
   [Source](https://www.parlament.hu/irom43/01173/01173.pdf)
 
 ### Gazette notices
 
-- **Gazette notice** · 615/2026. (XI. 30.) Korm. rendelet · 30 Nov · marriage and family · tier 2
-  *Az üzemitanács-választásokkal kapcsolatos egyes kérdésekről szóló 357/2009. (XII. 30.) Korm. rendeletnek a szociális és családügyi miniszter feladatkörét érintő, a Kormány tagjainak feladat- és hatásköréről szóló 90/2026. (V. 13.) Korm. rendelettel összefüggő módosításáról*
-  Government decree 615/2026, published in Magyar Közlöny No. 183 of 30 November 2026, page 6738. By its title: it amends existing law.
-  Matched: családügy*.
-  [Source](https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes)
-- **Gazette notice** · 616/2026. (XI. 30.) Korm. rendelet · 30 Nov · marriage and family · tier 2
-  *A közfoglalkoztatáshoz nyújtható támogatásokról szóló 375/2010. (XII. 31.) Korm. rendeletnek a szociális és családügyi miniszter feladatkörét érintő, a Kormány tagjainak feladat- és hatásköréről szóló 90/2026. (V. 13.) Korm. rendelettel összefüggő módosításáról*
-  Government decree 616/2026, published in Magyar Közlöny No. 183 of 30 November 2026, page 6739. By its title: it amends existing law.
-  Matched: családügy*.
-  [Source](https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes)
-- **Gazette notice** · 617/2026. (XI. 30.) Korm. rendelet · 30 Nov · marriage and family · tier 2
-  *Az igazságügyi szolgáltatásokkal kapcsolatos egyes feladat- és hatáskörökről szóló 362/2016. (XI. 29.) Korm. rendeletnek a szociális és családügyi miniszter feladatkörét érintő, a Kormány tagjainak feladat- és hatásköréről szóló 90/2026. (V. 13.) Korm. rendelettel összefüggő módosításáról*
-  Government decree 617/2026, published in Magyar Közlöny No. 183 of 30 November 2026, page 6739. By its title: it amends existing law.
-  Matched: családügy*.
-  [Source](https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes)
 - **Gazette notice** · 618/2026. (XI. 30.) Korm. rendelet · 30 Nov · marriage and family · tier 2
   *A bűncselekmények áldozatainak nyújtott támogatások engedélyezése iránti eljárás, valamint a pénzbeli támogatás folyósításának és visszatérítésének részletes szabályairól szóló 420/2017. (XII. 19.) Korm. rendeletnek a szociális és családügyi miniszter feladatkörét érintő, a Kormány tagjainak feladat- és hatásköréről szóló 90/2026. (V. 13.) Korm. rendelettel összefüggő módosításáról*
   Government decree 618/2026, published in Magyar Közlöny No. 183 of 30 November 2026, page 6740. By its title: it amends existing law.
+  _Judge 1/3: Background only: a technical decree aligning ministerial remits and victim support rules, with no change to family policy._
   Matched: családügy*.
   [Source](https://magyarkozlony.hu/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/megtekintes)
 - **Gazette notice** · 568/2026. (XI. 27.) Korm. rendelet · 27 Nov · parental rights and education · tier 2
   *A gyámhatóságokról, valamint a gyermekvédelmi és gyámügyi eljárásról szóló 149/1997. (IX. 10.) Korm. rendelet módosításáról*
   Government decree 568/2026, published in Magyar Közlöny No. 182 of 27 November 2026, page 6510. By its title: it amends existing law.
+  _Judge 1/3: Routine amendment to child-protection and guardianship procedure; background for parental rights, with no change to schooling or parental authority._
   Matched: gyermekvédel*.
   [Source](https://magyarkozlony.hu/dokumentumok/b357d708c8992b04466ee971f5a42dd52b217792/megtekintes)
 - **Gazette notice** · 569/2026. (XI. 27.) Korm. rendelet · 27 Nov · parental rights and education · tier 2
   *A gyámhatóságok, a területi gyermekvédelmi szakszolgálatok, a gyermekjóléti szolgálatok és a személyes gondoskodást nyújtó szervek és személyek által kezelt személyes adatokról szóló 235/1997. (XII. 17.) Korm. rendelet módosításáról*
   Government decree 569/2026, published in Magyar Közlöny No. 182 of 27 November 2026, page 6511. By its title: it amends existing law.
+  _Judge 1/3: Decree changes data rules for child welfare authorities and services. Procedural, but how welfare bodies handle children's data is background for parental rights monitoring._
   Matched: gyermekvédel*.
   [Source](https://magyarkozlony.hu/dokumentumok/b357d708c8992b04466ee971f5a42dd52b217792/megtekintes)
 - **Gazette notice** · 570/2026. (XI. 27.) Korm. rendelet · 27 Nov · marriage and family · tier 2
   *A családok támogatásáról szóló 1998. évi LXXXIV. törvény végrehajtásáról szóló 223/1998. (XII. 30.) Korm. rendelet módosításáról*
   Government decree 570/2026, published in Magyar Közlöny No. 182 of 27 November 2026, page 6512. By its title: it amends existing law.
+  _Judge 1/3: Amends the implementing decree of Hungary's family support law. Technical change to family benefits; background for marriage and family monitoring._
   Matched: családok*.
   [Source](https://magyarkozlony.hu/dokumentumok/b357d708c8992b04466ee971f5a42dd52b217792/megtekintes)
 - **Gazette notice** · 575/2026. (XI. 27.) Korm. rendelet · 27 Nov · parental rights and education · tier 2
   *A gyermekvédelmi és gyámügyi feladat- és hatáskörök ellátásáról, valamint a gyámhatóság szervezetéről és illetékességéről szóló 331/2006. (XII. 23.) Korm. rendelet módosításáról*
   Government decree 575/2026, published in Magyar Közlöny No. 182 of 27 November 2026, page 6515. By its title: it amends existing law.
+  _Judge 1/3: Amends child protection and guardianship authority rules. Background for parental rights; track whether the changes shift decision-making away from parents._
   Matched: gyermekvédel*.
   [Source](https://magyarkozlony.hu/dokumentumok/b357d708c8992b04466ee971f5a42dd52b217792/megtekintes)
 
@@ -170,10 +166,11 @@ None of the 13 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-12-02, 106 in the window, 106 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-12-02, 407 in the window, 26 on our ground.
-- Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 2 December 2026.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 5 December 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.
@@ -181,6 +178,6 @@ None of the 13 watched item(s) moved in this edition's period.
 - karzat's open data (a one-off backfill of 9 May to 28 August 2026) stands only where the W-API has not replaced it; such rows are marked.
 - Said in the chamber: 3 report(s) read in the window, 266 speeches in them, 25 on our ground (each speech matched in its own words, never the whole sitting); 1 read only in part (a time budget), to finish next run.
 - Week ahead (the Országgyűlés's W-API (sitting days, papers' events and committees' meeting invitations), read by tools/hu_rollcalls.py): read 2 December 2026, 16 point(s), 0 on our ground or watched; the agenda reaches 4 December 2026; next sitting 2 December 2026. the W-API lists sitting days as they are held, not ahead; the last was 2026-12-02.
-- **Left out by the noise filters** (config/edition-noise-hu.yaml, config/edition-mute-hu.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-hu.yaml, config/edition-mute-hu.yaml; never a watched item): 3 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

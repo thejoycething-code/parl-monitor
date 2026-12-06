@@ -52,28 +52,54 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Switzerland weekly}"
 # and the Mini leaves Ticino out of both. Any HTTP answer at all keeps it on
 # the Mini. The pattern of jobs/br-weekly.sh (Santa Catarina) and
 # tools/github_half.sh.
-if [ "${CH_TI_GITHUB:-}" = "true" ]; then
-  echo "ch-weekly: the GitHub half: Ticino (www4.ti.ch does not answer the Mini)"
-  python3 tools/ch_cantons.py --canton ti --budget-seconds 420 \
-    || echo "  [gap] ch-cantons ti (GitHub half) recorded gaps or failed"
-  python3 tools/regional_agenda.py ch --regions ti --budget-seconds 300 \
-    || echo "  [gap] ch-regional-agenda ti (GitHub half) recorded gaps or failed"
+# FEDERAL COURT FROM GITHUB (5 December 2026): search.bger.ch has answered
+# the Mini 403 since 28 November (ch_rulings stale from 21 November). While
+# it refuses here, the GitHub half reads the court's new decisions too, and
+# the Mini skips its own courts step. A GitHub refusal is a [gap] line there.
+if [ "${CH_TI_GITHUB:-}" = "true" ] || [ "${CH_COURTS_GITHUB:-}" = "true" ]; then
+  if [ "${CH_TI_GITHUB:-}" = "true" ]; then
+    echo "ch-weekly: the GitHub half: Ticino (www4.ti.ch does not answer the Mini)"
+    python3 tools/ch_cantons.py --canton ti --budget-seconds 420 \
+      || echo "  [gap] ch-cantons ti (GitHub half) recorded gaps or failed"
+    python3 tools/regional_agenda.py ch --regions ti --budget-seconds 300 \
+      || echo "  [gap] ch-regional-agenda ti (GitHub half) recorded gaps or failed"
+  fi
+  if [ "${CH_COURTS_GITHUB:-}" = "true" ]; then
+    echo "ch-weekly: the GitHub half: Federal Supreme Court (search.bger.ch refuses the Mini)"
+    python3 tools/country_courts.py ch --budget-seconds 300 \
+      || echo "  [gap] ch-courts (GitHub half) recorded gaps or failed"
+  fi
   # The workflow publishes or stages (CH_PUBLISH=false there).
   exit 0
 fi
 CH_CANTONS_ARGS=()
+CH_COURTS_HERE=1
 if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  HALF_ARGS=()
   ti_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
     "https://www4.ti.ch/robots.txt" 2>/dev/null || true)
   if [ -z "$ti_code" ] || [ "$ti_code" = "000" ]; then
     echo "ch-weekly: www4.ti.ch does not answer this machine; asking GitHub for the Ticino half"
+    HALF_ARGS+=(-f ti_github=true)
+  fi
+  bger_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
+    "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index_aza.php?date=$(date -u +%Y%m%d)&lang=de&mode=news" \
+    2>/dev/null || true)
+  if [ -z "$bger_code" ] || [ "$bger_code" = "000" ] || [ "$bger_code" = "403" ]; then
+    echo "ch-weekly: search.bger.ch refuses this machine ($bger_code); asking GitHub for the court half"
+    HALF_ARGS+=(-f courts_github=true)
+  fi
+  if [ "${#HALF_ARGS[@]}" -gt 0 ]; then
     source tools/github_half.sh
-    if github_half ch-weekly.yml -f ti_github=true; then
-      echo "GitHub read Ticino (acts and forward agenda)"
-      CH_CANTONS_ARGS=(--exclude ti)
-      export REGIONAL_AGENDA_EXCLUDE=ti
+    if github_half ch-weekly.yml "${HALF_ARGS[@]}"; then
+      echo "GitHub read its half (${HALF_ARGS[*]})"
+      if [[ " ${HALF_ARGS[*]} " == *" ti_github=true "* ]]; then
+        CH_CANTONS_ARGS=(--exclude ti)
+        export REGIONAL_AGENDA_EXCLUDE=ti
+      fi
+      [[ " ${HALF_ARGS[*]} " == *" courts_github=true "* ]] && CH_COURTS_HERE=
     else
-      echo "  [gap] ch-weekly: GitHub's Ticino half failed, never started or could not be asked for; Ticino is tried from here"
+      echo "  [gap] ch-weekly: GitHub's half (${HALF_ARGS[*]}) failed, never started or could not be asked for; it is tried from here"
     fi
   fi
 fi
@@ -154,8 +180,10 @@ python3 tools/pull_intl_ministers.py ch --budget-seconds "$(bash tools/collector
 # ground. At most five minutes of what the hour leaves
 # (tools/collector_budget.sh); robots.txt asked for every request; exit 3
 # is gaps recorded. Never fatal: a failure is a [gap] line.
-python3 tools/country_courts.py ch --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
-  || echo "  [gap] ch-courts recorded gaps or failed; the next run retries"
+if [ -n "$CH_COURTS_HERE" ]; then
+  python3 tools/country_courts.py ch --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] ch-courts recorded gaps or failed; the next run retries"
+fi
 # The committees' press releases (tools/ch_committee_releases.py, 29 October
 # 2026): committee meetings are confidential (Art. 47 ParlG), so the
 # Committees page shows each committee's published decisions. New and changed

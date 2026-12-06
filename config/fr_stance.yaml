@@ -31528,3 +31528,214 @@ divisions:
     read_first: "An amendment, an article or one point ('l'amendement n° 2106 de M. Lucas-Lundy après l'article 23 du projet de loi de finances pour 2027 (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 7 (free speech and civil liberties)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-06 by tools/country_5ca.py (rules, no AI) ---
+  - key: "an-17-10272"
+    status: needs_reading
+    title: "l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 24, Contre 110, Abstain 9"
+    lobbies: "Pour: RN 17, DR 5, SOC 1, HOR 1. Contre: LFI-NFP 26, SOC 19, EPR 19, ECOS 15, RN 12, HOR 5, DEM 5, GDR 3, NI 2, DR 2, LIOT 2. Abstain: RN 7, HOR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposit'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10273"
+    status: needs_reading
+    title: "l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 27, Contre 92, Abstain 7"
+    lobbies: "Pour: RN 20, DR 4, UDR 2, SOC 1. Contre: SOC 19, LFI-NFP 18, EPR 16, ECOS 12, RN 10, DEM 5, HOR 4, LIOT 3, NI 2, GDR 2, DR 1. Abstain: RN 6, DR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10274"
+    status: needs_reading
+    title: "l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 26, Contre 90, Abstain 9"
+    lobbies: "Pour: RN 19, DR 2, UDR 2, SOC 1, EPR 1, ECOS 1. Contre: SOC 18, LFI-NFP 18, EPR 15, ECOS 11, RN 11, DEM 5, HOR 3, LIOT 3, DR 2, NI 2, GDR 2. Abstain: RN 6, HOR 2, DR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire de'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10275"
+    status: needs_reading
+    title: "l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 37, Contre 79, Abstain 6"
+    lobbies: "Pour: RN 33, UDR 2, DR 2. Contre: SOC 18, LFI-NFP 18, EPR 16, ECOS 12, DEM 5, HOR 3, LIOT 3, DR 2, NI 2. Abstain: DR 2, RN 2, HOR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10276"
+    status: needs_reading
+    title: "l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 26, Contre 84, Abstain 12"
+    lobbies: "Pour: RN 18, DR 5, UDR 2, EPR 1. Contre: LFI-NFP 18, SOC 17, EPR 16, RN 10, ECOS 6, DEM 6, HOR 5, LIOT 3, NI 2, UDR 1. Abstain: RN 9, HOR 1, UDR 1, DR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10277"
+    status: needs_reading
+    title: "l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans u"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 43, Contre 66, Abstain 6"
+    lobbies: "Pour: RN 32, DR 7, UDR 2, SOC 1, EPR 1. Contre: SOC 16, EPR 15, LFI-NFP 15, DEM 7, ECOS 6, LIOT 3, NI 2, HOR 2. Abstain: HOR 2, RN 2, UDR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autor'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10278"
+    status: needs_reading
+    title: "l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une dé"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 26, Contre 24, Abstain 24"
+    lobbies: "Pour: SOC 12, EPR 6, DEM 3, GDR 2, NI 1, HOR 1, LIOT 1. Contre: LFI-NFP 17, ECOS 3, DR 2, HOR 2. Abstain: RN 18, DR 3, ECOS 1, EPR 1, UDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10279"
+    status: needs_reading
+    title: "l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 8, Contre 54, Abstain 14"
+    lobbies: "Pour: RN 6, DR 2. Contre: LFI-NFP 16, SOC 13, EPR 6, ECOS 5, HOR 5, DEM 3, GDR 2, DR 2, NI 1, LIOT 1. Abstain: RN 12, DR 1, UDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10280"
+    status: needs_reading
+    title: "l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 46, Contre 47, Abstain 2"
+    lobbies: "Pour: LFI-NFP 17, RN 17, DR 7, GDR 2, UDR 2, SOC 1. Contre: SOC 16, EPR 14, ECOS 7, DEM 3, LIOT 3, HOR 3, NI 1. Abstain: LFI-NFP 1, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire de'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10281"
+    status: needs_reading
+    title: "l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 43, Contre 48, Abstain 4"
+    lobbies: "Pour: LFI-NFP 18, RN 15, DR 7, UDR 2, SOC 1. Contre: SOC 15, EPR 14, ECOS 6, DEM 4, LIOT 3, HOR 3, GDR 2, NI 1. Abstain: RN 3, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10282"
+    status: needs_reading
+    title: "l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une dé"
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "rejeté; Pour 43, Contre 48, Abstain 3"
+    lobbies: "Pour: LFI-NFP 18, RN 15, DR 7, GDR 2, SOC 1. Contre: SOC 16, EPR 14, ECOS 7, DEM 4, LIOT 3, HOR 3, NI 1. Abstain: RN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10283"
+    status: needs_reading
+    title: "l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)."
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 99, Contre 27, Abstain 4"
+    lobbies: "Pour: LFI-NFP 21, SOC 19, ECOS 16, EPR 16, RN 8, DEM 5, LIOT 4, HOR 4, DR 2, GDR 2, NI 1, UDR 1. Contre: RN 19, DR 6, SOC 1, EPR 1. Abstain: DR 2, HOR 1, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des co'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10284"
+    status: needs_reading
+    title: "l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)."
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 99, Contre 23, Abstain 3"
+    lobbies: "Pour: SOC 19, LFI-NFP 18, EPR 17, ECOS 16, RN 8, DEM 5, DR 4, HOR 4, LIOT 3, NI 2, GDR 2, UDR 1. Contre: RN 17, DR 5, SOC 1. Abstain: HOR 1, RN 1, DR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples,'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "an-17-10285"
+    status: needs_reading
+    title: "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)."
+    "on": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+    dated: "2026-12-02"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 121, Contre 26, Abstain 8"
+    lobbies: "Pour: SOC 24, LFI-NFP 23, EPR 18, ECOS 16, RN 11, DEM 9, HOR 7, GDR 5, LIOT 3, NI 2, DR 2, UDR 1. Contre: RN 17, DR 6, EPR 2, SOC 1. Abstain: RN 4, DR 2, HOR 1, DEM 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L17N55079: CitizenGO's position on 'Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance méd' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"

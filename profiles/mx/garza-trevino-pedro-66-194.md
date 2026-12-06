@@ -7,7 +7,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Length of service
 
-- **Terms in the source:** legislature 66 (the source says which terms the member sat in, not when they took or left the seat)
+- **Terms in the source:** legislature 63, PAN; legislature 65, PAN; legislature 66 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -35,5 +35,5 @@ Every vote:
 
 ## Notes
 
-- Party: The party the SITL vote table names at each vote. Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -60,18 +60,18 @@ _Senato and Camera dei Deputati. Edition 12, covering 29 November 2026 to 5 Dece
 
 *28 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/it/bills.html).*
 
-> **How to read this edition.** Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. 8 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **8 item(s) on our ground**: 1 stage move, 4 petitions and consultations, 3 debates; none watched.
 
 Leading:
-- Stage move: *Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva* (free speech and civil liberties)
-- Debate: *Discussione del disegno di legge: Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, r…* (parental rights and education)
-- Petition or consultation: *Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguag…* (marriage and family)
 - Petition or consultation: *"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE". Disposizioni in materia di vita familiare delle coppie formate da per…* (conversion practices, marriage and family, surrogacy and embryology)
 - Petition or consultation: *PREVENZIONE DEI CRIMINI D'ODIO. Disposizioni per la promozione delle pari opportunità e della pari dignità sociale e pe…* (conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, marriage and family)
+- Petition or consultation: *CONTRASTO ALLE PRATICHE DI CONVERSIONE. Misure di prevenzione e contrasto delle pratiche di conversione dell'orientamen…* (conversion practices, sex-based rights, marriage and family)
+- Stage move: *Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva* (free speech and civil liberties)
+- Petition or consultation: *Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguag…* (marriage and family)
 
 ### Stage moves
 
@@ -83,6 +83,30 @@ Leading:
 
 ### Petitions and consultations
 
+- **Petition or consultation** · firme:8200002 · 4 Dec · conversion practices, marriage and family, surrogacy and embryology · tier 1
+  *"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE". Disposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero*
+  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
+  _Judge 3/3: A popular initiative opened 4 December extends marriage, adoption and assisted reproduction to same-sex couples and single people. Needs 50,000 signatures by 4 June 2027: mobilise now._
+  Signatures: 22; 50,000 needed: signatures to file the bill in Parliament (art. 71).
+  Dates: opened 4 December 2026, closes 4 June 2027.
+  In its own words: “La proposta introduce il matrimonio egualitario, riconoscendo alle coppie dello stesso sesso gli stessi diritti e doveri delle altre coppie. Estende l'accesso alla procreazione medicalmente assistita alle coppie di donne e alle persone singole e consente l'ad…”
+  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200002)
+- **Petition or consultation** · firme:8200003 · 4 Dec · conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, marriage and family · tier 1
+  *PREVENZIONE DEI CRIMINI D'ODIO. Disposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio*
+  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
+  _Judge 3/3: This popular initiative mandates sexual-affective education in schools and gender identity protections. Signature collection opened 4 December and runs to June 2027, so prepare parental-rights messaging now._
+  Signatures: 24; 50,000 needed: signatures to file the bill in Parliament (art. 71).
+  Dates: opened 4 December 2026, closes 4 June 2027.
+  In its own words: “La proposta rafforza la prevenzione e il contrasto delle discriminazioni e dei crimini d'odio, anche per orientamento sessuale, identità ed espressione di genere e caratteristiche sessuali. Prevede educazione sessuo-affettiva nelle scuole, formazione e maggio…”
+  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200003)
+- **Petition or consultation** · firme:8200004 · 4 Dec · conversion practices, sex-based rights, marriage and family · tier 1
+  *CONTRASTO ALLE PRATICHE DI CONVERSIONE. Misure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere*
+  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
+  _Judge 3/3: This popular initiative would criminalise conversion practices, including therapy and parental guidance, with penalties for advertising them. CitizenGO is concerned on therapy and parental freedom, so prepare a response before signatures close._
+  Signatures: 19; 50,000 needed: signatures to file the bill in Parliament (art. 71).
+  Dates: opened 4 December 2026, closes 4 June 2027.
+  In its own words: “La proposta vieta le pratiche di conversione, volte a modificare o reprimere l'orientamento sessuale, l'identità o l'espressione di genere di una persona. Introduce sanzioni penali per chi le realizza, organizza, offre o pubblicizza, con pene più severe nei c…”
+  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200004)
 - **Petition or consultation** · firme:6900002 · 4 Dec · marriage and family · tier 1
   *Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell’infanzia.*
   Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): closed 4 Dec. Status: “CHIUSA”.
@@ -91,45 +115,27 @@ Leading:
   Dates: opened 12 June 2026, closed 4 December 2026.
   In its own words: “La presente proposta di legge istituisce il congedo di paternità paritario: un periodo di 5 mesi, obbligatorio, non trasferibile e con indennità pari al 100% della retribuzione. La misura mira a incentivare e sostenere l’occupazione femminile, contrastare la…”
   [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002)
-- **Petition or consultation** · firme:8200002 · 4 Dec · conversion practices, marriage and family, surrogacy and embryology · tier 1
-  *"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE". Disposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero*
-  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
-  Signatures: 22; 50,000 needed: signatures to file the bill in Parliament (art. 71).
-  Dates: opened 4 December 2026, closes 4 June 2027.
-  In its own words: “La proposta introduce il matrimonio egualitario, riconoscendo alle coppie dello stesso sesso gli stessi diritti e doveri delle altre coppie. Estende l'accesso alla procreazione medicalmente assistita alle coppie di donne e alle persone singole e consente l'ad…”
-  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200002)
-- **Petition or consultation** · firme:8200003 · 4 Dec · conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, marriage and family · tier 1
-  *PREVENZIONE DEI CRIMINI D'ODIO. Disposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio*
-  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
-  Signatures: 24; 50,000 needed: signatures to file the bill in Parliament (art. 71).
-  Dates: opened 4 December 2026, closes 4 June 2027.
-  In its own words: “La proposta rafforza la prevenzione e il contrasto delle discriminazioni e dei crimini d'odio, anche per orientamento sessuale, identità ed espressione di genere e caratteristiche sessuali. Prevede educazione sessuo-affettiva nelle scuole, formazione e maggio…”
-  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200003)
-- **Petition or consultation** · firme:8200004 · 4 Dec · conversion practices, sex-based rights, marriage and family · tier 1
-  *CONTRASTO ALLE PRATICHE DI CONVERSIONE. Misure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere*
-  Referendum or popular initiative (Legge di iniziativa popolare (art. 71 Costituzione)): new in this edition. Status: “IN RACCOLTA FIRME”.
-  Signatures: 19; 50,000 needed: signatures to file the bill in Parliament (art. 71).
-  Dates: opened 4 December 2026, closes 4 June 2027.
-  In its own words: “La proposta vieta le pratiche di conversione, volte a modificare o reprimere l'orientamento sessuale, l'identità o l'espressione di genere di una persona. Introduce sanzioni penali per chi le realizza, organizza, offre o pubblicizza, con pene più severe nei c…”
-  [Source](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200004)
 
 ### Said in the chamber
 
 - **Debate** · debate-06613d52acf0 · 4 Dec · parental rights and education · tier 1
   *Discussione del disegno di legge: Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile (A.C. 3159-A ​)*
   1 speech on our ground, each matched in its own words: DEVIS DORI.
-  DEVIS DORI (AVS): “...vita: ad esempio, mediante l'espressione del consenso per seguire le lezioni di educazione sessuale o di votare, ad esempio dai 16 anni in poi. Quindi, di fatto, è maturo da un punto di vista penale ma, sotto tanti altri punti di vista -fosse...”
+  _Judge 1/3: The juvenile crime decree mentions sex education only as an analogy for age of consent. No education measure is voted, so keep this as background._
+  DEVIS DORI (AVS): Dori argued that the government sent no minister to the debate on the juvenile crime decree, and that such decrees are ineffective and treat law as a threat (“...vita: ad esempio, mediante l'espressione del consenso per seguire le lezioni di educazione sessuale o di votare, ad…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico#sed0757.stenografico.tit00030.sub00010.int00200)
 - **Debate** · debate-675f8df47f35 · 4 Dec · marriage and family · tier 1
   *Svolgimento di interpellanze urgenti: Intendimenti e iniziative di competenza in merito alla rete dei punti nascita, con particolare riferimento alle aree interne e alla Regione Basilicata - n. 2-01001*
   2 speeches on our ground, each matched in its own words: PAOLO BARELLI, ARNALDO LOMUTI.
-  PAOLO BARELLI, Sottosegretario di Stato alla Presidenza del Consiglio dei ministri: “...con riferimento all'impatto delle chiusure dei punti nascita in relazione alla denatalità e allo spopolamento delle aree interne, il Ministero precisa che i dati disponibili evidenziano un costante decremento delle nascite presso il punto nascita...”
-  ARNALDO LOMUTI (M5S): “...e perché nascono sempre meno bambini. Ma quale politica per contrastare la denatalità noi possiamo immaginare, se togliamo alle famiglie anche le garanzie fondamentali per affrontare una gravidanza o un parto? E attenzione, perché noi non...”
+  _Judge 1/3: This interpellation on maternity unit closures touches birth rates only indirectly. Keep it as background for the Italian family file, as no bill or vote is attached._
+  PAOLO BARELLI, Sottosegretario di Stato alla Presidenza del Consiglio dei ministri: Barelli said births at birth units are declining steadily, and the government's commitment is to keep safety standards in derogation cases, not to lower the 500-birth threshold (“...con riferimento all'impatto delle chiusure dei punti nascita in relazione alla denatalità e allo spopolamento delle…”)
+  ARNALDO LOMUTI (M5S): Lomuti expressed deep disappointment that the government gave technical explanations rather than a political commitment, and asked where the updated criteria promised in 2023 are (“...e perché nascono sempre meno bambini. Ma quale politica per contrastare la denatalità noi possiamo immaginare, se to…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico#sed0757.stenografico.tit00020.sub00030.int00060)
 - **Debate** · debate-9424c752bb94 · 2 Dec · free speech and civil liberties · tier 1
   *Interventi di fine seduta*
   1 speech on our ground, each matched in its own words: DARIO CAROTENUTO.
-  DARIO CAROTENUTO (M5S): “...sufficiente dalla direzione di Rai News che, evidentemente, davanti a tanta libertà di stampa, sarà andata nel panico. Così, a poche ore dalla messa in onda del servizio, questo è stato rappezzato: domande tagliate tutte, tranne una, e al loro...”
+  _Judge 1/3: This end-of-session remark concerns RAI News editing a report. It is about public broadcaster practice, not online speech rules, so keep it as background._
+  DARIO CAROTENUTO (M5S): Carotenuto argued that Rai News edited a journalist's report on building abuses linked to a Fratelli d'Italia figure, and called this interference (“...sufficiente dalla direzione di Rai News che, evidentemente, davanti a tanta libertà di stampa, sarà andata nel panic…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0756&tipo=stenografico#sed0756.stenografico.tit00150.int00040)
 
 ### Regional councils

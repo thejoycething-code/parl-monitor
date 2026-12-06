@@ -1,0 +1,52 @@
+# Toledo Aceves Wendolin
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** PVEM; latest seen in the member list
+- **Source id:** `63/n:toledo-aceves-wendolin`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PVEM (first 15 October 2015, last 28 April 2017).
+
+## Votes on our ground (18)
+
+Recorded positions (18): “A favor” 10, “Ausente” 8.
+By area (every vote): abortion: “A favor” 2; sex-based rights: “Ausente” 8, “A favor” 7; marriage and family: “A favor” 1; prostitution and trafficking: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Apr 2017 | A favor | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman diversas disposiciones de la Ley General de Acceso de… | sex-based rights, tier 2 |
+| 27 Apr 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman diversas disposiciones de la Ley del Instituto Naciona… | sex-based rights, tier 2 |
+| 27 Apr 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 11 de la Ley General de Acceso de las Mujer… | sex-based rights, tier 2 |
+| 4 Apr 2017 | A favor | PVEM (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto por el que se reforman y adicionan los artículos 170 de la Ley Federa… | abortion, tier 2 |
+| 4 Apr 2017 | A favor | PVEM (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto por el que se reforman y adicionan los artículos 170 de la Ley Federa… | abortion, marriage and family, tier 2 |
+| 21 Mar 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 25 de la Ley General de Acceso de las Mujer… | sex-based rights, tier 2 |
+| 14 Mar 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 14 Mar 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 14 Mar 2017 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona una fracción V artículo 50 a la Ley General de Acceso… | sex-based rights, tier 2 |
+| 15 Dec 2016 | A favor | PVEM (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de las Leye… | sex-based rights, tier 2 |
+| 6 Dec 2016 | A favor | PVEM (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Justicia, con proyecto de decreto por el que se reforman y adicionan diversas disposic… | sex-based rights, tier 2 |
+| 8 Nov 2016 | A favor | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 13 Oct 2016 | A favor | PVEM (at the vote) | De las Comisiones Unidas de Asuntos Indígenas, y de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposicio… | sex-based rights, tier 2 |
+| 27 Apr 2016 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 27 Apr 2016 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones a la Ley General para la Igual… | sex-based rights, tier 2 |
+| 10 Mar 2016 | A favor | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 8 Mar 2016 | A favor | PVEM (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Cultura y Cinematografía, con proyecto de decreto por el que se reforman y adicionan d… | sex-based rights, tier 2 |
+| 14 Dec 2015 | A favor | PVEM (at the vote) | De la Comisión de Derechos de la Niñez, con proyecto de decreto por el que se declara el 19 de noviembre de cada año, Día Nacional contra e… | prostitution and trafficking, tier 2 |
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

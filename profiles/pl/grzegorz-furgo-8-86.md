@@ -13,9 +13,14 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
+- abortion (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-01-10; weak (automatic verdict, not signed off)).
 - assisted dying (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sejm): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-26; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+- parental rights and education (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-12-02; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-09-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -26,7 +31,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (306): “YES” 200, “NO” 77, “ABSENT” 15, “ABSTAIN” 14.
 By area (every vote): abortion: “YES” 5, “ABSENT” 1, “NO” 1; assisted dying: “YES” 1; gender medicine and children: “ABSENT” 1; conversion practices: “ABSENT” 1; sex-based rights: “YES” 3, “ABSENT” 1; parental rights and education: “YES” 129, “NO” 33, “ABSTAIN” 6, “ABSENT” 4; free speech and civil liberties: “YES” 23, “NO” 17, “ABSENT” 2, “ABSTAIN” 1; religious freedom: “YES” 17, “NO” 16, “ABSTAIN” 5, “ABSENT” 1; marriage and family: “YES” 18, “NO” 9, “ABSENT” 5, “ABSTAIN” 2; surrogacy and embryology: “YES” 1; prostitution and trafficking: “YES” 4, “NO” 3, “ABSENT” 1; organ donation: “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 277 vote(s): with their party's majority 272, against it 5.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 9, against us 6 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

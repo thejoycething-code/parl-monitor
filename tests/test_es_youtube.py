@@ -81,9 +81,6 @@ class Requests(unittest.TestCase):
         self.assertEqual(fc.named_country("clip X on 3 December, Castilla-La Mancha"), "es-cm")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 # Argentina, 5 December 2026: the chair names the member after "tiene la palabra" (the Legislatura del
 # Neuquén's sitting of 3 December 2026, as its captions read)
@@ -577,6 +574,39 @@ class RestOfLatinAmerica(unittest.TestCase):
             self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)
 
 
+class LatinAmericasLast(unittest.TestCase):
+    """Costa Rica, the Uruguayan and Bolivian senates, Nicaragua and Venezuela (5 December 2026)."""
+
+    def test_named(self):
+        for text, cc in (("clip X on 3 December, Costa Rica", "cr"), ("clip X on 2 December, Senado del Uruguay", "uy-sen"),
+                         ("clip X on 2 December, Uruguay", "uy"), ("clip X, Senado de Bolivia, 1 December", "bo-sen"),
+                         ("clip X on 20 May, Nicaragua", "ni"), ("clip X on 3 December, Venezuela", "ve")):
+            self.assertEqual(fc.named_country(text), cc, text)
+            self.assertIn(cc, yt.CHANNELS)
+            self.assertTrue(yt.name_after(cc))
+            self.assertIn(cc, fc.sources())
+
+    def test_titles_dated(self):
+        import datetime
+        cases = (("cr", "Plenario Legislativo, Sesión Ordinaria #104, 03 Diciembre 2026", datetime.date(2026, 12, 3)),
+                 ("cr", "Plenario Legislativo, Sesión Ordinaria #67, 17 Setiembre 2026", datetime.date(2026, 9, 17)),
+                 ("uy-sen", "Sesión de la Cámara de Senadores | 2/12/2026 | República Oriental del Uruguay",
+                  datetime.date(2026, 12, 2)),
+                 ("ni", "SESIÓN PLENARIA MIÉRCOLES 20 DE MAYO 2026", datetime.date(2026, 5, 20)),
+                 ("ve", "Sesión Ordinaria de la Asamblea Nacional de Venezuela - Jueves 03 de diciembre de 2026",
+                  datetime.date(2026, 12, 3)))
+        for cc, title, day in cases:
+            listed = [(i, t) for i, t in [("v", title)] if re.search(yt.SITTING[cc], t, re.I)]
+            self.assertEqual(yt.on_day(listed, day, cc), [("v", " ".join(title.split()))], cc)
+
+    def test_committees_and_news_are_not_sittings(self):
+        for cc, title in (("cr", "Comisión Permanente Ordinaria de Asuntos Hacendarios, 02 Diciembre 2026"),
+                          ("ni", "Noticias Asamblea TV - Viernes 04 de Diciembre 2026"),
+                          ("ve", "ASÍ LO VEMOS PODCAST EP #15")):
+            self.assertIsNone(re.search(yt.SITTING[cc], title, re.I), title)
+        self.assertIn("bo-sen", yt.UNDATED)          # "16ª sesion ordinaria": the video's own date
+
+
 class DevolvedRoles(unittest.TestCase):
 
     def test_msp_and_ms(self):
@@ -585,3 +615,196 @@ class DevolvedRoles(unittest.TestCase):
                          "SNP MSP Heather Anderson")
         self.assertEqual(lw.who_of({"name": "Rhun ap Iorwerth", "party": "Plaid Cymru", "house": "Senedd"}),
                          "Plaid Cymru MS Rhun ap Iorwerth")
+
+
+class Slovakia(unittest.TestCase):
+    """The National Council of the Slovak Republic, from the whole-day streams of its broadcast on "Skrátená
+    politika" (5 December 2026): the sitting of 4 December, captions trimmed to the stretches around each "nech
+    sa páči"."""
+
+    def words(self):
+        import json
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "sk_youtube", "captions-Urd1OmARnGU.json")
+        with open(path, encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def test_the_name_before_nech_sa_paci(self):
+        vanco = yt.turns_en(self.words(), "Jozef Vančo", marker=yt.MARKERS["sk"])
+        self.assertEqual([413, 2313, 4418, 6944], [round(a) for a, _b in vanco])
+        self.assertEqual(549, round(vanco[-1][1] - vanco[-1][0]))   # the rapporteur's turn, to the next handover
+
+    def test_a_speakers_own_paci_is_no_handover(self):
+        words = said("Pán poslanec Pročko, nech sa páči. >> Ďakujem. A bude robiť to, čo sa im páči. Koniec.", 0.0)
+        self.assertEqual(1, len([i for i in range(len(words)) if yt.mark_paci(words, i)]))
+
+    def test_the_day_is_the_streams_own(self):
+        listed = [("L", "LIVE: Národná rada Slovenskej republiky NRSR"),
+                  ("U", "Záznam: Národná rada Slovenskej republiky NRSR"),
+                  ("P", "Záznam: Národná rada Slovenskej republiky NRSR"),
+                  ("x", "Deň 04 - Nahrávka z Poľovníckej chaty v Čifároch")]
+        dates = {"L": datetime.date(2026, 12, 5), "U": datetime.date(2026, 12, 4), "P": datetime.date(2026, 12, 3)}
+        got = yt.speeches("sk", datetime.date(2026, 12, 4), "Jozef Vančo", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "U" else [],
+                          facts_fn=lambda v, _l=None: (dates.get(v), None))
+        self.assertEqual({"U"}, {g["video"] for g in got})
+        self.assertEqual(6944, round(got[0]["at"]))                     # the longest first
+
+    def test_named_and_credited_as_the_councils(self):
+        self.assertEqual("sk", fc.named_country("clip Jozef Vančo in the Slovak Parliament on 4 December"))
+        src = fc.sources()["sk"]
+        self.assertEqual(src["channel"], yt.CHANNELS["sk"][0])
+        self.assertEqual("Video: Národná rada SR", src["credit"])
+
+
+class ScheduledStreams(unittest.TestCase):
+    def test_a_stream_not_yet_started_is_passed_over(self):
+        listed = [("L", "LIVE: Národná rada Slovenskej republiky NRSR"),
+                  ("U", "Záznam: Národná rada Slovenskej republiky NRSR")]
+
+        def facts(video, _lang=None):
+            if video == "L":
+                raise OSError("ERROR: [youtube] L: Tento priamy prenos sa začne o 2 dni.")
+            return datetime.date(2026, 12, 4), None
+        got = yt.speeches("sk", datetime.date(2026, 12, 4), "Jozef Vančo", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: said("Pán poslanec Vančo, nech sa páči. Ďakujem za slovo.", 0.0),
+                          facts_fn=facts)
+        self.assertEqual({"U"}, {g["video"] for g in got})
+
+
+class CutRetry(unittest.TestCase):
+    """A cut the video host refuses once is tried again with fresh addresses (5 December 2026)."""
+
+    def run_cut(self, failures):
+        import subprocess
+        asked, cuts, waits = [], [], []
+
+        def run(args):
+            asked.append(args)
+            return "https://v/%d https://a/%d\n" % (len(asked), len(asked))
+
+        def cut(ff, v, a, lo, hi, out):
+            cuts.append(v)
+            if len(cuts) <= failures:
+                raise subprocess.CalledProcessError(8, [ff])
+        try:
+            yt.fetch_stretch("Urd1OmARnGU", 6940, 6960, "/tmp/x.mp4", "ffmpeg", run=run, cut=cut, sleep=waits.append)
+            return cuts, waits, None
+        except subprocess.CalledProcessError as e:
+            return cuts, waits, e
+
+    def test_a_refusal_is_tried_again_with_fresh_addresses(self):
+        cuts, waits, err = self.run_cut(1)
+        self.assertIsNone(err)
+        self.assertEqual(["https://v/1", "https://v/2"], cuts)
+        self.assertEqual([yt.CUT_BACKOFF], waits)
+
+    def test_two_refusals_give_up(self):
+        cuts, waits, err = self.run_cut(2)
+        self.assertIsNotNone(err)
+        self.assertEqual(2, len(cuts))
+
+    def test_a_good_cut_is_not_repeated(self):
+        cuts, waits, err = self.run_cut(0)
+        self.assertEqual((1, [], None), (len(cuts), waits, err))
+
+
+class Portugal(unittest.TestCase):
+    """The Assembleia da República, from the whole plenaries "Parlapier Político" posts (5 December 2026): the
+    plenary of 4 December, captions trimmed to the stretches around each handover."""
+
+    def words(self):
+        import json
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "pt_youtube", "captions-EjMXZWEBuKM.json")
+        with open(path, encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def test_the_name_before_faz_favor(self):
+        rocha = yt.turns_en(self.words(), "Rui Rocha", marker=yt.MARKERS["pt"])
+        self.assertEqual([2943, 3156], [round(a) for a, _b in rocha])
+
+    def test_the_name_after_a_palavra(self):
+        words = said("Para o segundo pedido de esclarecimento, dou a palavra à senhora deputada Ana Isabel "
+                     "Ferreira. >> Obrigada, senhor presidente.", 0.0)
+        self.assertEqual(1, len(yt.turns_en(words, "Ana Isabel Ferreira", marker=yt.MARKERS["pt"])))
+
+    def test_the_plenary_by_its_dated_title(self):
+        listed = [("E", "2026 12 04 - Reunião Plenária"), ("q", "2026 12 03 - Reunião Plenária"),
+                  ("h", "12/04/2026 - Petitioners' Hearing «Portuguese Nationality»")]
+        got = yt.speeches("pt", datetime.date(2026, 12, 4), "Rui Rocha", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "E" else [],
+                          facts_fn=lambda *_a: (None, None))
+        self.assertEqual({"E"}, {g["video"] for g in got})
+
+    def test_named_and_credited_as_artvs(self):
+        self.assertEqual("pt", fc.named_country("clip Rui Rocha in the Portuguese Parliament on 4 December"))
+        src = fc.sources()["pt"]
+        self.assertEqual(src["channel"], yt.CHANNELS["pt"][0])
+        self.assertIn("ARTV", src["credit"])
+
+class Queensland(unittest.TestCase):
+    """Queensland's Legislative Assembly, from "Queensland Parliament Live" (5 December 2026): the Speaker's
+    "I call the member for Redlands" in the morning sitting of 3 December, captions trimmed to four stretches,
+    and the seats from Wikipedia's list of members as read that day."""
+
+    HERE = __import__("os").path.join(__import__("os").path.dirname(__file__), "fixtures", "au_qld")
+
+    def words(self):
+        import json
+        import os
+        with open(os.path.join(self.HERE, "captions-VxT8z-XthO4.json"), encoding="utf-8") as fh:
+            return [tuple(w) for w in json.load(fh)]
+
+    def roster(self):
+        import os
+        from src import au_qld
+        with open(os.path.join(self.HERE, "wikipedia-members-2026-12-05.html"), encoding="utf-8") as fh:
+            return au_qld.parse(fh.read())
+
+    def test_the_roster(self):
+        got = self.roster()
+        self.assertEqual(93, len(got))
+        self.assertIn(("Rebecca Young", "Redlands", "LNP"), got)
+        self.assertIn(("David Crisafulli", "Broadwater", "LNP"), got)
+
+    def test_only_the_speakers_call_gives_the_floor(self):
+        seats = [s for _n, s, _p in self.roster()]
+        young = yt.turns_riding(self.words(), "Redlands", seats, called_only=True)
+        # the condolence (to "I call the member from Rochdale"), a question, her speech on the bill; not the
+        # Premier's "his leadership as the member for Redlands"
+        self.assertEqual([(514, 742), (4128, 4342), (9644, 10146)], [(round(a), round(b)) for a, b in young])
+        self.assertEqual([(6020, 6054)], [(round(a), round(b)) for a, b in
+                                          yt.turns_riding(self.words(), "Lockyer", seats, called_only=True)])
+
+    def test_a_days_sittings_by_their_titles(self):
+        listed = [("a", "Queensland Parliament - Legislative Assembly Live - Thursday 3rd December 2026 - Afternoon Sitting"),
+                  ("m", "Queensland Parliament - Legislative Assembly Live - Thursday 3rd December 2026 - Morning Sitting"),
+                  ("n", "Queensland Parliament - Legislative Assembly Live - Thursday 19th Nov 2026 - Morning"),
+                  ("x", "Queensland Parliament - Legislative Assembly Live")]
+        self.assertEqual({"a", "m"}, {i for i, _t in yt.on_day(listed, datetime.date(2026, 12, 3), "au-qld")})
+        self.assertEqual(["n"], [i for i, _t in yt.on_day(listed, datetime.date(2026, 11, 19), "au-qld")])
+        seats = [s for _n, s, _p in self.roster()]
+        got = yt.speeches("au-qld", datetime.date(2026, 12, 3), "Rebecca Young", list_fn=lambda _c: listed,
+                          captions_fn=lambda v, *_a: self.words() if v == "m" else [],
+                          facts_fn=lambda *_a: (None, None), riding="Redlands", ridings=seats)
+        self.assertEqual(("m", 9644), (got[0]["video"], round(got[0]["at"])))
+
+    def test_the_request_plays_as_broadcast(self):
+        self.assertEqual("au-qld", fc.named_country("clip Rebecca Young in the Queensland Parliament on 3 December"))
+        asked = []
+        req = fc.es_yt_floor({"text": "clip Rebecca Young in the Queensland Parliament on 3 December"}, None,
+                             today=datetime.date(2026, 12, 5), roster=self.roster,
+                             speeches=lambda cc, d, n, **kw: asked.append((cc, kw["riding"])) or [
+                                 {"video": "VxT8z-XthO4", "title": "Morning Sitting", "at": 9644.0, "end": 10146.0}])
+        self.assertEqual([("au-qld", "Redlands")], asked)
+        self.assertEqual(("es-youtube", "au-qld", "LNP"), (req["kind"], req["country"], req["member"]["party"]))
+        self.assertEqual(("playback", False, False), (req["settings"]["edits"], req["settings"]["crop"],
+                                                       req["settings"]["logo"]))
+        with self.assertRaises(ValueError):
+            fc.es_yt_floor({"text": "clip Nobody Here in the Queensland Parliament on 3 December"}, None,
+                           today=datetime.date(2026, 12, 5), roster=self.roster, speeches=lambda *a, **k: [])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (270): “NO” 150, “YES” 117, “ABSENT” 2, “ABSTAIN” 1.
 By area (every vote): abortion: “NO” 6, “YES” 1; gender medicine and children: “YES” 1; conversion practices: “YES” 1; sex-based rights: “YES” 3, “NO” 1; parental rights and education: “NO” 95, “YES” 54, “ABSTAIN” 1; free speech and civil liberties: “NO” 24, “YES” 16, “ABSENT” 1; religious freedom: “YES” 20, “NO” 19; marriage and family: “YES” 17, “NO” 6; surrogacy and embryology: “NO” 1; prostitution and trafficking: “YES” 6, “ABSENT” 1, “NO” 1; organ donation: “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 267 vote(s): with their party's majority 264, against it 3.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

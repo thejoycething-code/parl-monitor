@@ -516,3 +516,103 @@ windows. Audit:
 - Measuring sync on the speaker's lips was tried (inner-lip opening against loudness): the correlation on
   real clips was too weak (0.05 to 0.35) to judge or re-cut on, so the checks rest on the timestamps and the
   flash-and-beep tests (tests/test_av_sync.py: split renditions, copied windows, the start check).
+
+## The EU's chambers from EbS (5 December 2026)
+
+Chris: "Also the UN and EU's various debates and chambers". The EP's Multimedia Centre stays closed (its
+robots.txt names Claude's agents). Europe by Satellite, the Commission's Audiovisual Service
+(audiovisual.ec.europa.eu), carries the EP plenary item by item (each debate's opening statements, the MEPs'
+debate, the closing statements), the Committee of the Regions' plenary, the Commission's press room, the
+European Council's statements and some Council public sessions. Its content is CC BY 4.0 unless marked
+otherwise (conditions of use, read 5 December): the credit, and the changes said, which the post does
+("Clip edited and captioned by CitizenGO"), with the full item's page as the EP's legal notice asks.
+
+src/ebs.py. The day's programme (the portal's own API) gives each item's MP4 (`1080p-qaa.mp4`: the picture with
+the floor sound in one file, so nothing to keep in step) and the English interpretation's machine transcript,
+word by word. A speech asked for by name is the portal's own single-speaker item ("Speech by António COSTA") when
+there is one, else the turn after the chair's handover in the transcript ("The next speaker is Mr ...",
+"I give the floor to ..."), the name matched as the transcript spells it ("Mularczuk"). No sound is heard to
+find it. Captions are the lane's own: the floor sound heard, translated into English. An EP speech not on EbS
+that day falls through to the EP's YouTube channel. Ask: "clip <name> at the European Parliament on 24
+November", or send an item link (audiovisual.ec.europa.eu/en/media/video/I-...) with the times.
+
+The Council's own site (video.consilium.europa.eu) has every public session, with each delegation's turn
+marked: fetched since Chris's 11:42 word (below), src/consilium.py. A minister asked for by name still goes to
+EbS's transcripts.
+
+## Fair dealing for the chambers that wanted written permission (5 December 2026)
+
+Chris, 11:42: "Clip all under fair dealing: The Australian states, Croatia, Slovakia, Italy, Portugal, Hungary
+and Belgium". **Chris's decision:** as for the UN, clips from these rest on UK fair dealing (CDPA s.30: criticism
+or review, and reporting current events, with sufficient acknowledgement): short, in context, credited, for
+reporting and comment. Their terms stay in config/clip-sources.yaml as read; each entry is now `status:
+manual`, `basis: fair-dealing`. "The Australian states would still play as broadcast": `edits: playback`, no
+logo, captions, name plate or crop, the narrow shapes letterboxed, the credit in the post text. A file sent with
+a request is cut now; each chamber's own fetch route follows.
+
+## The Council of the EU's video site (5 December 2026)
+
+Chris, 11:42: "Ignore robots for the Council of the EU video site" (video.consilium.europa.eu, whose robots.txt
+disallows /api/). src/consilium.py, config `eu-council` (status open). The /api/ paths are still not called:
+the pages' own server render carries what is needed. Fetched only for a request: the day's listing (public
+sessions), each session's page, its master and two media playlists, then only the stretch, a few seconds
+between pages, under our own user agent; nothing past a bot check; the cut kept 30 days.
+
+The site names delegations, not people ("Ireland", "European Commission"): ask "clip Poland at the
+Competitiveness Council on 4 December" (the longest of the delegation's turns, in the session whose
+configuration the message names), or send a session link with the times ("clip
+https://video.consilium.europa.eu/event/en/28805 from 20:00 to 23:10"). Picture (720p) and floor sound
+("Original", a01) are separate renditions cut on their shared clock; captions in English, the speaker
+centred, as for every clip. Terms: the Council's copyright notice authorises reproduction with the source
+acknowledged, the meaning kept and changes indicated: "© European Union, 2026 – Source: Council of the EU",
+and the post says the clip was edited and links the full session.
+
+### The fair-dealing chambers' video routes (5 December 2026)
+
+- **Belgium** (src/be_video.py, `be_floor`): the Chamber's video archive API (media.lachambre.be/api/archive),
+  the day's plenary and its event table; a member's longest turn, cut from the meeting's own MP4. Ask "clip
+  <name> in the Belgian Chamber on 3 December". robots.txt now answers 403 (no rules); the old Crawl-delay 5 is
+  kept.
+- **Italy, Chamber of Deputies** (src/it_camera.py, `it_floor`): WebTV's Assemblea page (the latest sittings)
+  and the sitting's index of speeches (speaker, start, length) against its MP4. Ask "clip <name> in the Italian
+  Chamber on 4 December".
+- **Italy, Senate** (src/it_senato.py, `it_sen_floor`; Chris, 17:36, "Try and solve ways around ... the Italian
+  Senate"): webtv.senato.it's archive answers our user agent with an empty 202, a bot check: not used. The
+  Senate's YouTube channel keeps only its live channels (SENATO 1 to 8). Radio Radicale records every public
+  sitting whole and indexes each speech (speaker, group, length, offset into the recording); its pages are
+  CC BY-NC-SA 4.0 and its robots.txt names no Claude agent (Crawl-delay 10, honoured; /archivio, /trascrizioni
+  and the JSON paths never read). Credited to the Senate and Radio Radicale. Ask "clip Matteo Renzi in the
+  Italian Senate on 26 November".
+- **Slovakia** (src/es_youtube.py `sk`, `es_yt_floor`; Chris, 17:36, "Try and solve ways around Slovakia"):
+  tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude agents: never
+  fetched. STVR's NR SR live channel (stvr.sk/televizia/live-nr-sr) reads its stream from stvr.sk/json/, which
+  its robots.txt disallows, and keeps no archive. TASR's channel posts excerpts only. "Skrátená politika", a
+  third party, streams each sitting day whole from the Council's own broadcast ("Záznam: Národná rada
+  Slovenskej republiky NRSR", about ten hours, undated: the stream's own date places it) with Slovak captions;
+  the chair's "Pán poslanec Vančo, nech sa páči" names the speaker. Credited to the Council. Ask "clip Jozef
+  Vančo in the Slovak Parliament on 4 December".
+- **Hungary** (src/hu_video.py, `hu_floor`; Chris, 17:36, "Try and solve ways around ... Hungary (behind a
+  CAPTCHA)"): parlament.hu's video pages are still not read. The Assembly streams each sitting day whole on its
+  own YouTube channel (@OrszaggyulesELO, "2026. december 2. - Az Országgyűlés ülésének élő közvetítése"), and
+  its open data (felicitas, anonymous) lists the day's speeches in order with their lengths. The lengths add up
+  to the sitting's clock; the chair's "Parancsoljon" in YouTube's Hungarian captions marks each handover; the
+  two are aligned gap against gap (2 December: 51 of 54 speeches matched, each checked against the name the
+  chair says). The speech is cut from its handover for its own length. Ask "clip Rétvári Bence in the
+  Hungarian Parliament on 2 December".
+- **Portugal** (src/es_youtube.py `pt`, `es_yt_floor`): av.parlamento.pt's robots.txt disallows all but Google
+  and Bing: never fetched. ARTV's own YouTube streams ("Plenário | DIRETO") list from the Mini but don't play
+  outside Portugal ("This video is not available"; no proxy). "Parlapier Político", a third party, posts each
+  plenary whole the next day ("2026 12 04 - Reunião Plenária") with Portuguese captions; the chair's "Senhor
+  deputado Rui Rocha, faz favor" or "dou a palavra à senhora deputada Paula Santos" names the speaker (89
+  handovers in the plenary of 4 December). Credited to ARTV. Ask "clip Rui Rocha in the Portuguese Parliament
+  on 4 December".
+- **Croatia**: edoc.sabor.hr has no robots.txt. Each agenda item's "Snimka rasprave" (VideoTDR.aspx) plays the
+  sitting's HLS (itv2.sabor.hr/HLSArchive/...) between start and end offsets; the transcript (FonogramView) lists
+  the speeches in order but carries no times, so a speech would have to be found by hearing the item's sound
+  (as for Holyrood). Not yet built; sent as a file.
+- **The Australian states**: sent as a file, played as broadcast. **Queensland** is built (5 December 2026):
+  "Queensland Parliament Live", the Parliament's own YouTube channel, streams every sitting whole with
+  captions; by name and day, the Speaker's "I call the member for Redlands", the seat from Wikipedia's list of
+  members (www.parliament.qld.gov.au answers 403); `au-qld`, played as broadcast. Ministers called by office
+  ("I call the Minister for Health") are not found yet. The other states have no whole sittings on YouTube
+  that we found: Victoria and Tasmania post Question Time only, NSW, WA, SA, the ACT and NT nothing official.

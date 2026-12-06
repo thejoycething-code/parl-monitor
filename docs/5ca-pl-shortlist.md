@@ -1,6 +1,6 @@
 # Poland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/pl_stance.yaml` (0 proposed, 23 procedural, 107 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-06, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/pl_stance.yaml` (0 proposed, 23 procedural, 107 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -246,16 +246,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 ## By area (rank in the whole list)
 
 - **abortion** (26 waiting): #4 `pl-9-73-6` 2023-03-07, 69 pts; #5 `pl-9-43-20` 2021-12-02, 69 pts; #6 `pl-9-57-39` 2022-06-23, 64 pts
-- **gender medicine and children** (11 waiting): #12 `pl-7-55-23` 2013-12-06, 48 pts; #26 `pl-7-99-52` 2015-09-10, 38 pts; #41 `pl-7-97-17` 2015-07-23, 32 pts
-- **conversion practices** (4 waiting): #44 `pl-7-69-52` 2014-06-10, 31 pts; #48 `pl-7-15-20` 2012-05-25, 30 pts; #57 `pl-7-15-19` 2012-05-25, 28 pts
+- **gender medicine and children** (11 waiting): #12 `pl-7-55-23` 2013-12-06, 48 pts; #26 `pl-7-99-52` 2015-09-10, 38 pts; #42 `pl-7-97-17` 2015-07-23, 32 pts
+- **conversion practices** (4 waiting): #46 `pl-7-69-52` 2014-06-10, 31 pts; #51 `pl-7-15-20` 2012-05-25, 30 pts; #59 `pl-7-15-19` 2012-05-25, 28 pts
 - **sex-based rights** (20 waiting): #1 `pl-9-40-16` 2021-10-29, 72 pts; #12 `pl-7-55-23` 2013-12-06, 48 pts; #20 `pl-7-86-40` 2015-02-06, 42 pts
-- **parental rights and education** (7 waiting): #14 `pl-7-99-98` 2015-09-11, 47 pts; #15 `pl-8-26-17` 2016-09-23, 45 pts; #47 `pl-7-66-44` 2014-04-24, 30 pts
-- **free speech and civil liberties** (2 waiting): #68 `pl-8-57-12` 2018-01-26, 19 pts; #76 `pl-8-34-1` 2017-01-26, 16 pts
-- **religious freedom** (14 waiting): #2 `pl-9-69-1` 2022-12-15, 71 pts; #48 `pl-7-15-20` 2012-05-25, 30 pts; #53 `pl-7-75-39` 2014-09-26, 28 pts
+- **parental rights and education** (7 waiting): #14 `pl-7-99-98` 2015-09-11, 47 pts; #15 `pl-8-26-17` 2016-09-23, 45 pts; #50 `pl-7-66-44` 2014-04-24, 30 pts
+- **free speech and civil liberties** (2 waiting): #69 `pl-8-34-1` 2017-01-26, 23 pts; #79 `pl-8-57-12` 2018-01-26, 19 pts
+- **religious freedom** (14 waiting): #2 `pl-9-69-1` 2022-12-15, 71 pts; #51 `pl-7-15-20` 2012-05-25, 30 pts; #55 `pl-7-75-39` 2014-09-26, 28 pts
 - **marriage and family** (37 waiting): #3 `pl-9-38-172` 2021-10-01, 70 pts; #7 `pl-9-40-84` 2021-10-29, 52 pts; #13 `pl-7-32-49` 2013-01-25, 48 pts
 - **surrogacy and embryology** (28 waiting): #9 `pl-6-77-95` 2010-10-29, 51 pts; #10 `pl-6-77-99` 2010-10-29, 51 pts; #16 `pl-6-77-98` 2010-10-29, 45 pts
-- **migration** (3 waiting): #54 `pl-7-32-46` 2013-01-25, 28 pts; #106 `pl-7-98-1` 2015-08-04, -3 pts; #117 `pl-7-19-3` 2012-07-24, -9 pts
-- **organ donation** (13 waiting): #18 `pl-7-95-17` 2015-06-25, 42 pts; #19 `pl-7-95-7` 2015-06-25, 42 pts; #43 `pl-7-95-5` 2015-06-25, 31 pts
+- **migration** (3 waiting): #56 `pl-7-32-46` 2013-01-25, 28 pts; #96 `pl-7-98-1` 2015-08-04, 4 pts; #106 `pl-7-19-3` 2012-07-24, -2 pts
+- **organ donation** (13 waiting): #18 `pl-7-95-17` 2015-06-25, 42 pts; #19 `pl-7-95-7` 2015-06-25, 42 pts; #43 `pl-7-95-10` 2015-06-25, 32 pts
 
 ## How the points work
 

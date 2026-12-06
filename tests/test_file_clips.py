@@ -77,7 +77,7 @@ class Request(unittest.TestCase):
                 fc.request({"text": "clip Old Member", "files": [video(tmp)]}, store(), today=TODAY, src=SRC)
         self.assertIn("Which parliament", str(e.exception))
 
-    def test_australia_is_played_as_broadcast_and_its_states_refused(self):
+    def test_australia_and_its_states_are_played_as_broadcast(self):
         src = fc.sources()
         with tempfile.TemporaryDirectory() as tmp:
             req = fc.request({"text": "clip this from the House of Representatives, Australia",
@@ -85,10 +85,11 @@ class Request(unittest.TestCase):
             self.assertEqual((req["country"], req["settings"]["edits"]), ("au", "playback"))
             self.assertFalse(req["settings"]["logo"])
             self.assertEqual(len(req["paths"]), 2)                # back to back
-            with self.assertRaises(ValueError) as e:
-                fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
-                           today=TODAY, src=src)
-            self.assertIn("written permission", str(e.exception))
+            # the states under fair dealing since 5 December 2026 (Chris), still as broadcast
+            req = fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
+                             today=TODAY, src=src)
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("au-states", "playback"))
+            self.assertFalse(req["settings"]["logo"])
 
     def test_belgium_and_any_needs_agreement_parliament_need_permission_first(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -173,7 +174,7 @@ class Request(unittest.TestCase):
         src = fc.sources()
         self.assertEqual(src["ca"]["status"], "manual")
         self.assertEqual((src["au"]["status"], src["au"]["edits"]), ("manual", "playback"))
-        self.assertEqual(src["au-states"]["status"], "needs-agreement")
+        self.assertEqual((src["au-states"]["status"], src["au-states"]["edits"]), ("manual", "playback"))
         self.assertEqual(src["us"]["status"], "open")
 
 

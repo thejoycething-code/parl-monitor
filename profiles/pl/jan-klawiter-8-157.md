@@ -13,9 +13,15 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
+- abortion (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-01-10; weak (automatic verdict, not signed off)).
 - assisted dying (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-26; weak (automatic verdict, not signed off)).
-- marriage and family (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-26; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/pl-5ca-*.csv).
+- free speech and civil liberties (Sejm): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-06; weak (automatic verdict, not signed off)).
+- parental rights and education (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-10-21; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
+- surrogacy and embryology (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-09-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -25,7 +31,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 Recorded positions (306): “YES” 151, “NO” 145, “ABSENT” 5, “ABSTAIN” 5.
 By area (every vote): abortion: “NO” 5, “YES” 2; assisted dying: “YES” 1; gender medicine and children: “YES” 1; conversion practices: “YES” 1; sex-based rights: “YES” 3, “NO” 1; parental rights and education: “NO” 90, “YES” 75, “ABSENT” 4, “ABSTAIN” 3; free speech and civil liberties: “NO” 22, “YES” 19, “ABSENT” 1, “ABSTAIN” 1; religious freedom: “YES” 21, “NO” 18; marriage and family: “YES” 25, “NO” 8, “ABSTAIN” 1; surrogacy and embryology: “NO” 1; prostitution and trafficking: “YES” 6, “NO” 2; organ donation: “YES” 2.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

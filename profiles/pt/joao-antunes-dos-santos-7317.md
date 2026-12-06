@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 26 June 2025); Comissão de Orçamento, Finanças e Administração Pública (Suplente, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 26 June 2025).
+- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 26 November 2026); Comissão de Orçamento, Finanças e Administração Pública (Suplente, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 26 June 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Coreia do Sul (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Moçambique (Vice-Presidente, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (CGP, since 11 December 2025).
 
@@ -76,7 +76,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 123 of 134 sitting(s) (11 excused or with a reason given), 2025-06-03 to 2026-11-25.
+- **Plenary**: present at 126 of 137 sitting(s) (11 excused or with a reason given), 2025-06-03 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

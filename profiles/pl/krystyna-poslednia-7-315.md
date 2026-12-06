@@ -13,7 +13,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- abortion (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-09-27; weak (automatic verdict, not signed off)).
+- conversion practices (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-10-11; weak (automatic verdict, not signed off)).
+- sex-based rights (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (127): “ABSENT” 49, “YES” 42, “NO” 36.
 By area (every vote): abortion: “YES” 4, “NO” 1; gender medicine and children: “NO” 2, “ABSENT” 1; conversion practices: “NO” 2; sex-based rights: “NO” 4, “ABSENT” 1, “YES” 1; parental rights and education: “ABSENT” 31, “YES” 27, “NO” 20; free speech and civil liberties: “ABSENT” 8, “NO” 8, “YES” 3; religious freedom: “ABSENT” 6, “NO” 3, “YES” 2; marriage and family: “YES” 5, “ABSENT” 4, “NO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 78, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

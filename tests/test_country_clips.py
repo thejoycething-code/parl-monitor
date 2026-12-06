@@ -114,7 +114,11 @@ class Sources(unittest.TestCase):
         with self.assertRaises(cc.ClipRefused):
             cc.gate(self.src, "mx")
         # 3 December 2026: terms read; clipped from a sent file (src/file_clips.py) or after permission
-        self.assertEqual([self.src[c]["status"] for c in ("br", "es", "it")], ["manual", "manual", "needs-agreement"])
+        self.assertEqual([self.src[c]["status"] for c in ("br", "es", "it")], ["manual", "manual", "manual"])
+        # 5 December 2026, Chris: "Clip all under fair dealing" (the chambers that wanted written permission)
+        for c in ("au-states", "hr", "sk", "it", "pt", "hu", "be"):
+            self.assertEqual((self.src[c]["status"], self.src[c]["basis"]), ("manual", "fair-dealing"), c)
+        self.assertEqual(self.src["au-states"]["edits"], "playback")      # still as broadcast
         self.assertEqual(self.src["es"]["edits"], "trim-only")
         self.assertIs(self.src["br"]["crop"], False)
 
@@ -125,8 +129,9 @@ class Sources(unittest.TestCase):
             cc.gate(self.src, "nl")                                   # manual: needs --video
         self.assertIsNone(cc.gate(self.src, "nl", video="speech.mp4"))
         with self.assertRaises(cc.ClipRefused):
-            cc.gate(self.src, "be")                                   # no agreement recorded
-        src = dict(self.src, be=dict(self.src["be"], agreement="written reply of 1 Nov 2026"))
+            cc.gate(self.src, "be")                                   # fair dealing (5 December 2026): a video
+        self.assertIsNone(cc.gate(self.src, "be", video="speech.mp4"))
+        src = dict(self.src, be=dict(self.src["be"], status="needs-agreement", agreement="written reply of 1 Nov 2026"))
         self.assertIsNone(cc.gate(src, "be"))
         # France: agreement recorded 12 October 2026, status allowed.
         self.assertIsNone(cc.gate(self.src, "fr"))

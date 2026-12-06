@@ -1,12 +1,12 @@
 # Brazil 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 37 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 26 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-06, by rules, no AI call. **This list confirms nothing.** It ranks the 37 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 26 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 camara-2351506-95 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -227,27 +227,27 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.'): which side is ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-15460-176` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-15460-176 --by 'Christopher Joyce'`
 
-### 20. `camara-2351506-95` Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.
+### 20. `camara-2208720-68` Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.
 
-- **Why first (27 points):** procedural (lower); watched bill PEC 5/2023; split MDB, PDT, PL, PP and 3 more (15 against their group); meaning line ready; this year.
-- **When / result:** 2026-05-28; Câmara; rejected; Sim 102, Não 322, Abstain 2
-- **On:** Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.
-- **Area:** religious freedom
-- **Lobbies:** Sim: PT 57, PSOL 12, PCdoB 10, PV 5, PSB 3, PP 3, PSD 3, REDE 2, PDT 2, MDB 2, PL 1, REPUBLICANOS 1, MISSÃO 1. Não: PL 87, PSD 39, REPUBLICANOS 38, UNIÃO 37, PP 28, MDB 25, PODE 23, PSDB 17, PSB 9, SOLIDARIEDADE 5, AVANTE 5, NOVO 4, PDT 3, CIDADANIA 1, PRD 1. Abstain: MDB 1
-- Meaning: **Sim** = to approve a procedural request (requerimento) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.): it decides the timetable or the handling, not the substance, so neither lo)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2351506-95 --by 'Christopher Joyce'`
+- **Why first (30 points):** amendment-level (lower); tier 1; split CIDADANIA, MDB, PDT, PODE and 6 more (25 against their group); meaning line ready.
+- **When / result:** 2019-10-15; Câmara; rejected; Sim 114, Não 284, Abstain 1
+- **On:** Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 12.897, de 18 de dezembro de 2013, a Lei nº 9.613, de 3 de março de 1998, e a Lei nº 13.334, de 13 de se
+- **Area:** sex-based rights
+- **Lobbies:** Sim: PT 41, PDT 20, PSB 17, PSOL 9, CIDADANIA 7, PCdoB 6, PSDB 3, PROS 2, PSD 2, PV 2, PODE 2, MDB 1, SOLIDARIEDADE 1, REDE 1. Não: PSL 48, PL 32, PSD 28, MDB 27, PP 25, PSDB 20, REPUBLICANOS 19, DEM 17, PTB 11, SOLIDARIEDADE 11, PSB 7, NOVO 7, PSC 6, PDT 5, PODE 5, PROS 5, AVANTE 5, PATRIOTA 4, PV 
+- Meaning: **Sim** = voting Sim meant adopting amendment 72 to the bill reorganising the basic structure of the Presidency and ministries; **Não** = voting Não meant rejecting amendment 72, keeping it out of the bill reorganising the Presidency and ministries. _(read by the free session judge)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.'): which side is ours depends on its text, wh))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2208720-68` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2208720-68 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **abortion** (7 waiting): #1 `camara-2482078-57` 2025-11-05, 95 pts; #5 `camara-2553457-17` 2025-11-05, 43 pts; #22 `camara-2482078-49` 2025-11-05, 25 pts
-- **sex-based rights** (1 waiting): #25 `camara-2208720-68` 2019-10-15, 23 pts
+- **abortion** (7 waiting): #1 `camara-2482078-57` 2025-11-05, 95 pts; #5 `camara-2553457-17` 2025-11-05, 43 pts; #21 `camara-340812-208` 2016-04-27, 30 pts
+- **sex-based rights** (1 waiting): #20 `camara-2208720-68` 2019-10-15, 30 pts
 - **parental rights and education** (12 waiting): #6 `camara-534328-180` 2022-05-19, 40 pts; #7 `camara-534328-184` 2022-05-19, 40 pts; #8 `camara-534328-187` 2022-05-19, 40 pts
 - **free speech and civil liberties** (4 waiting): #2 `camara-2310837-8` 2023-04-25, 48 pts; #3 `senado-6147` 2020-06-30, 46 pts; #4 `senado-6148` 2020-06-30, 46 pts
-- **religious freedom** (4 waiting): #20 `camara-2351506-95` 2026-05-28, 27 pts; #32 `camara-2351506-102` 2026-05-28, 0 pts; #36 `camara-2351506-34` 2023-09-19, -17 pts
-- **marriage and family** (4 waiting): #24 `camara-346155-112` 2023-10-10, 25 pts; #29 `camara-597005-101` 2015-09-24, 15 pts; #30 `senado-4758` 2010-07-07, 12 pts
-- **prostitution and trafficking** (1 waiting): #33 `senado-5692` 2017-04-19, 0 pts
+- **religious freedom** (4 waiting): #22 `camara-2351506-95` 2026-05-28, 27 pts; #33 `camara-2351506-102` 2026-05-28, 0 pts; #36 `camara-2351506-34` 2023-09-19, -17 pts
+- **marriage and family** (4 waiting): #26 `camara-346155-112` 2023-10-10, 25 pts; #28 `senado-4758` 2010-07-07, 19 pts; #30 `camara-597005-101` 2015-09-24, 15 pts
+- **prostitution and trafficking** (1 waiting): #34 `senado-5692` 2017-04-19, 0 pts
 - **gambling and betting** (4 waiting): #16 `camara-2374400-58` 2023-09-13, 38 pts; #18 `senado-6797` 2023-12-12, 34 pts; #19 `camara-15460-176` 2022-02-24, 30 pts
 
 ## How the points work

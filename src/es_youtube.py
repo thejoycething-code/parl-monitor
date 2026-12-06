@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 
 from src import es_video as ev
 
@@ -149,6 +150,15 @@ LATAM_CHANNELS = {
     "bo": ("UCqdy6912wyJdrBjUx77PHhA", "Cámara de Diputados de Bolivia", "es"),
     "py-sen": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Senadores del Paraguay", "es"),
     "py-dip": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Diputados del Paraguay", "es"),
+    # and the rest (5 December 2026): Costa Rica ("Plenario Legislativo, Sesión Ordinaria #104, 03 Diciembre
+    # 2026"), the Uruguayan and Bolivian senates ("Sesión de la Cámara de Senadores | 2/12/2026", "16ª sesion
+    # ordinaria"), Nicaragua ("SESIÓN PLENARIA MIÉRCOLES 20 DE MAYO 2026") and Venezuela ("Sesión Ordinaria de
+    # la Asamblea Nacional de Venezuela - Jueves 03 de diciembre de 2026")
+    "cr": ("UCWN0rIWneMdqRmZ4yHs5GuA", "Asamblea Legislativa de Costa Rica", "es"),
+    "uy-sen": ("UCyM7oro5NhR5oPyMEFB_rUA", "Cámara de Senadores del Uruguay", "es"),
+    "bo-sen": ("UCLPWAY7_UfAmQu1FbJhBh_Q", "Cámara de Senadores de Bolivia", "es"),
+    "ni": ("UC-HfoNoaBRBYKTnPaNsncYA", "Asamblea Nacional de Nicaragua", "es"),
+    "ve": ("UCpqNgxhtBcCk4mVIqz26W2w", "Asamblea Nacional de Venezuela", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -160,6 +170,24 @@ EU_CHANNELS = {
     "eu": ("UCvU4p_w08osQsrNi_I4ZtDA", "European Parliament", "en"),
 }
 CHANNELS.update(EU_CHANNELS)
+# Slovakia's National Council (5 December 2026; Chris, 17:36: "Try and solve ways around Slovakia (its
+# robots.txt names Claude directly)"). nrsr.sk is never fetched, and STVR's NR SR live channel reads its stream
+# from /json/, which stvr.sk's robots.txt disallows. "Skrátená politika" streams every sitting day whole from
+# the Council's own broadcast ("Záznam: Národná rada Slovenskej republiky NRSR", ten hours, undated: the
+# stream's own date places it), with Slovak captions. Its chairs: "Pán poslanec Vančo, nech sa páči."
+SK_CHANNELS = {
+    "sk": ("UCQyZflelMIrwYVshNa-dUAw", "National Council of the Slovak Republic", "sk"),
+}
+CHANNELS.update(SK_CHANNELS)
+# Portugal's Assembleia da República (5 December 2026). av.parlamento.pt's robots.txt lets only Google and Bing
+# in, and ARTV's own YouTube streams ("Plenário | DIRETO") list but don't play outside Portugal ("This video is
+# not available"; no proxy). "Parlapier Político", a third party, posts each plenary whole the next day
+# ("2026 12 04 - Reunião Plenária"), with Portuguese captions. Its chairs: "Senhor deputado Rui Rocha, faz
+# favor", "Dou a palavra à senhora deputada Paula Santos".
+PT_CHANNELS = {
+    "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
+}
+CHANNELS.update(PT_CHANNELS)
 # Canadian provinces whose terms allow clips and who post every sitting on their own channel (5 December 2026):
 # Ontario ("2026-12-03 Question Period"), Alberta ("December 2nd, 2026 - Afternoon Session") and Manitoba
 # ("House Broadcast - November 23, 2026"). Their Speakers call a member by riding, not name ("I recognize the
@@ -168,7 +196,12 @@ RIDING_CHANNELS = {
     "ca-on": ("UCTj8uOe-T0TQmbe6Y3LuAXw", "Legislative Assembly of Ontario", "en"),
     "ca-ab": ("UCJI0dlZn0CiOjnS8MuKLFVA", "Legislative Assembly of Alberta", "en"),
     "ca-mb": ("UCHMLIqXccBvj2zH2g3WwXpw", "Legislative Assembly of Manitoba", "en"),
+    # "Queensland Parliament Live", the Parliament's own channel: each sitting whole, in parts ("Legislative
+    # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
+    # (src/au_qld.py)
+    "au-qld": ("UC5trk-kQZAcl_Jj-7U7OzIQ", "Queensland Legislative Assembly", "en"),
 }
+SEARCH_ALL = {"au-qld"}             # a day's sitting is posted in parts: each is searched
 CHANNELS.update(RIDING_CHANNELS)
 # the whole sitting's video, where a channel also posts its parts (the Bundestag's agenda items) or other
 # events: only these are searched, by the date in the title or else the video's own date
@@ -184,7 +217,11 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pa": r"pleno de la asamblea", "sv": r"sesi[oó]n plenaria|plenary session", "uy": r"\bsesi[oó]n\b",
            "bo": r"\bsesi[oó]n\b", "py-sen": r"sesi[oó]n.*(senadores|sala del congreso)",
            "py-dip": r"sesi[oó]n.*diputados",
-           "eu": r"."}       # every stream is a debate; the channel's videos (explainers) come after them
+           "cr": r"plenario legislativo", "uy-sen": r"sesi[oó]n de la c[aá]mara (de )?senadores|asamblea general",
+           "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
+           "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
+           "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
+           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
@@ -193,7 +230,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
-           "ar-c", "ar-b-sen"}
+           "ar-c", "ar-b-sen", "bo-sen"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -259,13 +296,23 @@ def date_forms(day, cc=""):
         return us_date_forms(day)
     if str(cc).startswith("gb-"):
         return uk_date_forms(day)
+    nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
+    if str(cc).startswith("au-"):    # "Thursday 3rd December 2026", "Thursday 19th Nov 2026"
+        return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
-        nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
+        return {day.strftime("%Y %m %d")}
     if cc == "br-senado":            # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     mes = MESES[day.month - 1]
+    if cc == "cr":                   # "03 Diciembre 2026", and Costa Rica's "Setiembre"
+        forms = set()
+        for m in {mes, mes.replace("septiembre", "setiembre")}:
+            forms |= {"%02d %s %d" % (day.day, m, day.year), "%d %s %d" % (day.day, m, day.year),
+                      "%02d de %s %d" % (day.day, m, day.year), "%d de %s de %d" % (day.day, m, day.year)}
+        return forms | date_forms(day)
     if cc in ("pe", "uy"):           # "04 DE DICIEMBRE", "Miércoles 02 de diciembre": no year
         return date_forms(day) | {"%02d de %s" % (day.day, mes), "%d de %s" % (day.day, mes)}
     return {"%d %s %d" % (day.day, mes, day.year),           # Chile's "Miércoles 4 noviembre 2026"
@@ -413,6 +460,22 @@ def mark_assembly_member(words, i):
     return (0, 4) if ">>" in near or any(_w(words, k) == "please" for k in range(i + 1, i + 5)) else None
 
 
+def mark_paci(words, i):
+    """A Slovak chair: "Pán poslanec Vančo, nech sa páči." (the name before), now and then "Nech sa páči, pani
+    poslankyňa Jurík" (after); a speaker's "čo sa im páči" is no handover."""
+    if _w(words, i) != "paci" or _w(words, i - 1) != "sa" or _w(words, i - 2) != "nech":
+        return None
+    return (8, 4)
+
+
+def mark_favor(words, i):
+    """A Portuguese chair: "Senhor deputado Rui Rocha da Iniciativa Liberal, faz favor" (the name before), or
+    "Dou a palavra à senhora deputada Paula Santos" (after: the Brazilian Senate's marker)."""
+    if _w(words, i) == "favor" and _w(words, i - 1) == "faz":
+        return (10, 0)
+    return mark_palavra(words, i)
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -420,7 +483,7 @@ def mark_change(words, i):
 
 
 MARKERS = {"eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
-           "br-senado": mark_palavra}
+           "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -488,14 +551,21 @@ def riding_score(heard, riding):
     return (sum(got) - 0.5 * sum(1 for g in got if not g), sum(got) / len(want)) if want else (-1.0, 0.0)
 
 
-def turns_riding(words, riding, ridings=()):
+def turns_riding(words, riding, ridings=(), called_only=False):
     """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
     >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
-    must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre")."""
+    must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre").
+    `called_only` (Queensland): only the Speaker's "I call the member for Redlands" gives the floor, since
+    members name each other's seats in debate ("the member for Springwood had very different priorities"),
+    and every other "I call" (the Premier, a minister, the Clerk) ends a turn."""
     marks = []
     for i in range(1, len(words)):
-        if _w(words, i) == "for" and _w(words, i - 1) == "member":
-            marks.append((i, True))
+        if _w(words, i) in (("for", "from") if called_only else ("for",)) and _w(words, i - 1) == "member":
+            if not called_only or any(_w(words, k) == "call" for k in range(max(0, i - 5), i - 1)):
+                marks.append((i, True))
+        elif called_only and _w(words, i) == "call" and _w(words, i - 1) == "i" and not any(
+                _w(words, k) == "member" for k in range(i + 1, i + 4)):
+            marks.append((i, False))
         elif words[i][1] == ">>" and any(_w(words, k) in HANDOVER_TITLES for k in range(i + 1, i + 4)):
             marks.append((i, False))
     found = set()
@@ -547,6 +617,15 @@ def own_video(listed, name):
     return None
 
 
+def _day_of(facts_fn, video, lang):
+    """A video's own date, or None when YouTube won't give it (5 December 2026: a stream only scheduled, "Tento
+    priamy prenos sa začne o 2 dni", stopped the Slovak search)."""
+    try:
+        return facts_fn(video, lang)[0]
+    except OSError:
+        return None
+
+
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=()):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
@@ -558,7 +637,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     days = on_day(listed, day, cc)
     if not days and (cc in UNDATED or cc in SITTING):
         looks = [(i, t) for i, t in listed if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)][:UNDATED_LOOKS]
-        days = [(i, t) for i, t in looks if facts_fn(i, lang)[0] == day]
+        days = [(i, t) for i, t in looks if _day_of(facts_fn, i, lang) == day]
     alone = own_video(days, name)
     if alone:
         secs = facts_fn(alone[0], lang)[1] or 600.0
@@ -567,12 +646,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         for video, title in days:
             heard = captions_fn(video, lang, folder)
-            got = (turns_riding(heard, riding, ridings) if cc in RIDING_CHANNELS
+            got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL) if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
-            if out and (cc in CALLED or cc in RIDING_CHANNELS):
+            if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))
@@ -602,13 +681,27 @@ def linked(text):
     return m.group(1), lo, hi
 
 
-def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720):
+CUT_TRIES = 2                       # 5 December 2026: googlevideo refused one read of a Slovak stream (ffmpeg exit 8)
+CUT_BACKOFF = 5.0                   # seconds before the second try, which asks YouTube for fresh addresses
+
+
+def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720, run=None, cut=None, sleep=time.sleep):
     """[lo, hi] seconds of the video: its picture and sound renditions cut on their shared clock and
-    re-encoded (src/avsync.cut_renditions; seeking each rendition apart can put the sound off the picture)."""
+    re-encoded (src/avsync.cut_renditions; seeking each rendition apart can put the sound off the picture).
+    A cut that fails (the video host refusing a read, or nothing read) is tried once more with fresh
+    addresses after a short wait."""
     from src import avsync
-    urls = _run(["-g", "-f", "bv*[height<=%d][vcodec^=avc1]+ba[ext=m4a]/bv*[height<=%d]+ba/b" % (height, height),
-                 "https://www.youtube.com/watch?v=%s" % video]).split()
-    avsync.cut_renditions(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
+    run, cut = run or _run, cut or avsync.cut_renditions
+    for n in range(CUT_TRIES):
+        urls = run(["-g", "-f", "bv*[height<=%d][vcodec^=avc1]+ba[ext=m4a]/bv*[height<=%d]+ba/b" % (height, height),
+                    "https://www.youtube.com/watch?v=%s" % video]).split()
+        try:
+            cut(ffmpeg, urls[0], urls[1] if len(urls) > 1 else None, lo, hi, out_path)
+            return
+        except (subprocess.CalledProcessError, ValueError):
+            if n + 1 == CUT_TRIES:
+                raise
+            sleep(CUT_BACKOFF * (n + 1))
 
 
 def linked_quietly(text):

@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “YES” 156, “NO” 118, “ABSENT” 36, “ABSTAIN” 26, “VOTE\_VALID” 2.
 By area (every vote): abortion: “YES” 2, “ABSENT” 1; sex-based rights: “NO” 4, “YES” 3, “ABSENT” 1; parental rights and education: “YES” 114, “NO” 75, “ABSTAIN” 18, “ABSENT” 4, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 27, “YES” 25, “ABSENT” 17, “ABSTAIN” 7, “VOTE\_VALID” 1; religious freedom: “NO” 4, “ABSENT” 3, “ABSTAIN” 1, “YES” 1; marriage and family: “YES” 5, “ABSENT” 4, “NO” 3; surrogacy and embryology: “ABSENT” 5; prostitution and trafficking: “YES” 5, “NO” 2; organ donation: “NO” 3, “ABSENT” 1, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 274 vote(s): with their party's majority 271, against it 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o pomocy osobom uprawnionym do…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=62) | marriage and family, tier 2 |
 | 28 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 19. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o świadczeniach rodzi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=61) | marriage and family, tier 2 |
 | 15 Jul 2011 | NO | SLD (at the vote) | [głosowanie nad odrzuceniem poprawki Senatu; on: Pkt 23. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=96&NrGlosowania=55) | parental rights and education, tier 2 |
-| 1 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) | abortion, tier 1 |
+| 1 Jul 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) · their vote meant: voting yes would have sent the citizens' bill amending the abortion and family planning law (print 4222) to the Social Policy and Family and Health committees (read by the free session judge) | abortion, tier 1 |
 
 318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

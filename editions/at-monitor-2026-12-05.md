@@ -18,6 +18,7 @@ _Nationalrat and Bundesrat. Edition 11, covering 29 November 2026 to 5 December 
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
+| Thu 3 Dec | NATIONALRAT | [XXVIII/J/7621](https://www.parlament.gv.at/gegenstand/XXVIII/J/7621): *Islamistische Radikalisierung in österreichischen Justizanstalten - Frist für die Beantwortung 03.02.2027 (FPÖ)* | The FPÖ has submitted a written question on Islamist radicalisation in Austrian prisons, dated Thursday 3 December, with an answer due by 3 February 2027. The record shows no answer yet, and the question bears on religious freedom, as it concerns Islamist radicalisation within prisons. |
 | Fri 27 Nov | NATIONALRAT | [XXVIII/AB/6389](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6389): *EU-weite Altersverifikation, mögliche Integration auf Betriebssystemebene und Auswirkungen auf die digitale Identität* | - |
 | Thu 19 Nov | NATIONALRAT | [XXVIII/J/7531](https://www.parlament.gv.at/gegenstand/XXVIII/J/7531): *Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027* | Written question 7531/J in the Austrian Nationalrat asks about 'chat control', the automated surveillance of private communication, and its effects on fundamental rights in Austria; the record does not name the minister addressed, and no answer is recorded yet. It matters for free speech and civil liberties, since automated monitoring of private messages bears directly on fundamental rights. |
 
@@ -46,7 +47,7 @@ _Nationalrat and Bundesrat. Edition 11, covering 29 November 2026 to 5 December 
 
 *25 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/at/bills.html).*
 
-> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. 3 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -57,6 +58,7 @@ _Nationalrat and Bundesrat. Edition 11, covering 29 November 2026 to 5 December 
 - **Question** · XXVIII/J/7621 · 3 Dec · religious freedom · tier 2
   *Islamistische Radikalisierung in österreichischen Justizanstalten - Frist für die Beantwortung 03.02.2027 (FPÖ)*
   Written question (schriftliche Anfrage), 7621/J; in progress (stage 3 of 5).
+  _Judge 2/3: An FPÖ written question on Islamist radicalisation in prisons, ties religious freedom to security and migration; the answer, due February 2027, will matter._
   No answer yet (due 3 Feb).
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/J/7621)
 
@@ -65,10 +67,12 @@ _Nationalrat and Bundesrat. Edition 11, covering 29 November 2026 to 5 December 
 - **Answer** · XXVIII/AB/6507 · 3 Dec · marriage and family · tier 2
   *Der schleppende ÖGK-Workflow beim Kinderbetreuungsgeld*
   Answer to a written question (Anfragebeantwortung), 6507/AB; concluded (stage 5 of 5).
+  _Judge 1/3: Operational answer on slow childcare-benefit processing at the ÖGK; it changes no family policy, so it is background only._
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6507)
 - **Answer** · XXVIII/AB/6462 · 2 Dec · prostitution and trafficking · tier 2
   *Folgeanfrage zu 6362/J "Maßnahmen zum Schutz von Sexarbeiterinnen und Sexarbeitern"*
   Answer to a written question (Anfragebeantwortung), 6462/AB; concluded (stage 5 of 5).
+  _Judge 1/3: Austrian follow-up on sex worker protection is outside our campaign areas; background only unless the measures reach trafficking or surrogacy._
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6462)
 
 ### Watchlist

@@ -33,13 +33,13 @@ Life
 
 ### 🔒 Background / Context
 
-What: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Entrada (last recorded event: 2026-11-26). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Anúncio (last recorded event: 2026-11-26). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 180 with us, 301 against, 230 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez (XVII/J/830)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
-- Stage: Entrada (2026-11-26)
+- Stage: Anúncio (2026-11-26)
 - Next date: none published
 - 5CA summary: 180 with us, 301 against, 230 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 529; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-26: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez, stage 'Entrada'.
+2026-11-26: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez, stage 'Anúncio'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -163,6 +163,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XVII/J/830`, https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420, areas 1 (abortion).
 - Store takeaway: Projeto de Lei 830/XVII; by L
+- Session judge: Bill extending lawyers' protection for childcare, bereavement and pregnancy termination leave, newly entered. Background only unless its abortion provisions widen.
 - Key dates: introduced 2026-11-26; last recorded event 2026-11-26; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-02; delivery 2026-12-23 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/J/830`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/J/830 --by NAME`.
@@ -175,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

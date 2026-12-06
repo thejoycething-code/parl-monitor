@@ -19,7 +19,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 21 October 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 9 November 2026).
 
 ## Votes on our ground (12)
 
@@ -32,7 +32,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Oct 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Oct 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: yes voted to approve the decree reforming the general law on human trafficking and victim protection, covering criminal recruitment, both overall and article by article (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 3 Mar 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 17 Feb 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 64 QUÁTER Y 64 QUINTUS DE LA LEY GENERAL DE RESPONSABILIDADES ADMINISTRATIVAS, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=225) | prostitution and trafficking, tier 2 |
 | 17 Feb 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE DELITO DE ACOSO SEXUAL Y DE ACECH…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=221) | prostitution and trafficking, tier 2 |
@@ -47,5 +47,5 @@ Every vote:
 
 ## Notes
 
-- Party: The party the SITL vote table names at each vote. Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -20,6 +20,13 @@ on:
         description: "The Mini's half only: Ticino's acts and forward agenda"
         type: boolean
         default: false
+      courts_github:
+        # The Mini asking (jobs/ch-weekly.sh, 5 December 2026): search.bger.ch
+        # answers the Mini 403, so this run reads the Federal Supreme Court's
+        # new decisions (with Ticino when ti_github is also set). Never by hand.
+        description: "The Mini's half only: the Federal Supreme Court's new decisions"
+        type: boolean
+        default: false
       reclassify:
         # After a taxonomy or watchlist-ch change: re-read the legislature's
         # businesses and re-derive every stored CH area before the pull.
@@ -52,7 +59,7 @@ jobs:
       job: CH_WEEKLY
       grace-minutes: 250
       # ti_github is only ever the Mini asking, holding its lane.
-      from-mini: ${{ inputs.ti_github == true && 'true' || 'false' }}
+      from-mini: ${{ (inputs.ti_github == true || inputs.courts_github == true) && 'true' || 'false' }}
 
   # The second slot is a retry, not a second pass (copied from us-weekly.yml):
   # when the 09:00 backup already ran today, 11:00 has nothing to do.
@@ -138,6 +145,7 @@ jobs:
           CH_PUBLISH: "false"
           CH_RECLASSIFY: ${{ inputs.reclassify }}
           CH_TI_GITHUB: ${{ inputs.ti_github }}
+          CH_COURTS_GITHUB: ${{ inputs.courts_github }}
         run: bash jobs/ch-weekly.sh | tee /tmp/ch-weekly.log
       - name: Stage the change for the Mini's save
         if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'

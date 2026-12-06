@@ -305,18 +305,33 @@ class Speeches(unittest.TestCase):
         self.assertEqual([u for u in client2.asked if u not in mc.LXIV_INDEXES], [INDEX])
 
     def test_lxiv_documents_walked_once_and_remembered(self):
-        est = mc.LXIV_INDEXES[0]
-        sub = "https://cronica.diputados.gob.mx/Estenografia/LXIV/index.html"
-        top = ('<html><a href="LXIV/index.html">Versiones estenograficas LXIV</a></html>').encode()
-        leg = ('<html><a href="2019/oct/20191001.html">1 oct</a>'
-               '<a href="2022/oct/20221004.html">LXV</a></html>').encode()
-        client = Client({est: top, sub: leg})
+        # The layout of the mx-weekly raw archive (5 December 2026): index ->
+        # legislature folders -> periods -> sittings.
+        est, dd = mc.LXIV_INDEXES
+        base = "https://cronica.diputados.gob.mx/"
+        top = ('<html><a href="66/index.html">LXVI</a><a href="65/index.html">LXV</a>'
+               '<a href="64/index.html">LXIV</a><a href="LXIII/index.html">LXIII</a></html>').encode()
+        leg = ('<html><a href="1er/1P/Ord/index.html">Primer Periodo Ordinario</a>'
+               '<a href="../../CSS/Cronica.css">css</a></html>').encode()
+        per = ('<html><a href="sep/20180904.html">4 sep</a>'
+               '<a href="oct/20181002.html">2 oct</a>'
+               '<a href="../../../../65/index.html">LXV</a></html>').encode()
+        dtop = '<html><a href="64/index.html">LXIV</a></html>'.encode()
+        dper = ('<html><a href="01L64A1P001.html">Año I, 4 de septiembre de 2018</a>'
+                '<a href="01L64A1P009.html">Año I, 9 de octubre de 2018</a></html>').encode()
+        client = Client({est: top, base + "Estenografia/64/index.html": leg,
+                         base + "Estenografia/64/1er/1P/Ord/index.html": per,
+                         dd: dtop, base + "DDebates/64/index.html": dper})
         conn = store()
         run = make_run(conn, client)
         state = {}
         got = mc.lxiv_documents(run, state)
-        self.assertEqual(got, {"https://cronica.diputados.gob.mx/Estenografia/LXIV/2019/oct/20191001.html":
-                               "2019-10-01"})
+        self.assertEqual(got, {
+            base + "Estenografia/64/1er/1P/Ord/sep/20180904.html": "2018-09-04",
+            base + "Estenografia/64/1er/1P/Ord/oct/20181002.html": "2018-10-02",
+            base + "DDebates/64/01L64A1P009.html": "2018-10-09"})
+        self.assertNotIn(base + "Estenografia/65/index.html", client.asked)
+        self.assertNotIn(base + "Estenografia/LXIII/index.html", client.asked)
         client.asked.clear()
         self.assertEqual(mc.lxiv_documents(run, state), got)
         self.assertEqual(client.asked, [])

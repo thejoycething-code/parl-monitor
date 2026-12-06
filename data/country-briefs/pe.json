@@ -35,6 +35,17 @@
   "sha": "314b9c3a511d001851d32019c1c6037dc762fe7165fa2dda935842138802d9d3",
   "title": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL CONTRA LA INSEGURIDAD CIUDADANA PARA COMBATIR LA EXTORSIÓN, SICARIATO Y TRATA DE PERSONAS"
  },
+ "pe-proposicion-legislativa-de-reforma-constituciona-01032-2026-2031-cd": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "724742f2da536a052a27a5276bd247ccf9ff26872efaeb4b4c0c0b055c94561c",
+  "generated": "2026-12-05",
+  "key": "01032-2026-2031-CD",
+  "ready": false,
+  "sha": "3aad58d0c9d6b424d6352aee6332cb06c1ed68df2745e2a010d366d0b8b25ce0",
+  "title": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL INCISO 3 DEL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, PARA ESTABLECER LAS CONDICIONES DE EJERCICIO DE LA LIBERTAD RELIGIOSA EN RESGUARDO DE LA CONVIVENCIA PACÍFICA, EL ORDEN DEMOCRÁTICO Y LOS DERECHOS FUNDAMENTALES."
+ },
  "pe-proposicion-legislativa-que-amplia-el-plazo-de-l-00177-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
@@ -111,13 +122,14 @@
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00094-2026-2031-cd": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0f95a4bfc9b57a43d79c8dc4ceb302dbfcf60093fcb360b34c68453d3bbdf6d5",
+  "content": "47e9174379086f0b83f31fd16b75463a90c23457b9805b57936d16a702215be9",
   "generated": "2026-10-21",
   "key": "00094-2026-2031-CD",
   "ready": false,
-  "sha": "327368731d8525a4faa0d34b5f90047eed05491d3d16ecdf1e4cfa356687db22",
+  "sha": "a7498a5c3c2dd1b164298a552d22227191559df19cf59ec121e617d5209cec06",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS."
  },
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00785-2026-2031-cd": {

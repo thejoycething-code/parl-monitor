@@ -1,13 +1,14 @@
 {
  "pt-alarga-a-protecao-dos-advogados-em-materia-de-as-xvii-j-830": {
   "changelog": [
-   "2026-11-28 tools/country_briefs.py drafted every cell"
+   "2026-11-28 tools/country_briefs.py drafted every cell",
+   "2026-12-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "cc99a1c4ceb07f04d00e3d72fdc263ab0b9b085fbe1583eb53526d75372065cf",
+  "content": "0b512cbb21bef95cac6a71166060929c70482b60eb2fe168e1979f1e2be94458",
   "generated": "2026-11-28",
   "key": "XVII/J/830",
   "ready": false,
-  "sha": "db5966aaaa09caa10c5a2962b02d7131a0122e11930b1f2441a5032ea844cceb",
+  "sha": "2f759257da08a4ec36a91806e044c3429eeddd33066379452b1da5163946af8d",
   "title": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
  },
  "pt-apresentacao-discussao-e-votacao-do-projeto-de-v-48445-14": {
@@ -67,6 +68,28 @@
   "ready": false,
   "sha": "1f97392c1a93ef04283d1475338ca9c4616d8c93355bb01e30214925e6a092b3",
   "title": "Definição da metodologia de apreciação, na especialidade, dos seguintes projetos de resolução:"
+ },
+ "pt-discussao-e-votacao-dos-relatorios-sobre-as-segu-48895-3": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2b0f54b57fd0fe95262b2b70cc36f4f1e5049bf9c395551ab95e884425a775c0",
+  "generated": "2026-12-05",
+  "key": "48895-3",
+  "ready": false,
+  "sha": "c6a1d9244869efdb9e3b6db30e2135bb27bb9e3f4ae28d33d620b7411d67b411",
+  "title": "Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:"
+ },
+ "pt-discussao-e-votacao-na-especialidade-do-projeto-48922-6": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "72f28df930003698f2c977ec461f081972e635c3be78c7f55b84188469cc4608",
+  "generated": "2026-12-05",
+  "key": "48922-6",
+  "ready": false,
+  "sha": "c591985006e7bb8c3a293069c4098dad320eecefca076d3b49bb57745dea6caa",
+  "title": "Discussão e votação, na especialidade, do Projeto de Resolução 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida»."
  },
  "pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202": {
   "changelog": [

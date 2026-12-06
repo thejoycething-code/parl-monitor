@@ -176,10 +176,51 @@ au:
   retention_days: 30
   language: en
 
-au-states:
+au-qld:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, ... The Australian
+  # states would still play as broadcast". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. Queensland's terms are those read for au-states (a breach of its
+  # Parliament's terms is a contempt there): kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Queensland Legislative Assembly
+  edits: playback         # as broadcast: no logo, captions, name plate or crop
+  logo: false
+  credit: "Video: Queensland Parliament"
+  post_credit: "Video: Queensland Parliament (its broadcast, Queensland Parliament Live on YouTube), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
   crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
-  status: needs-agreement
-  agreement: null
+  source: "Queensland Parliament Live, the Parliament's own YouTube channel: every sitting whole"
+  how: >-
+    By name and day ("clip Rebecca Young in the Queensland Parliament on 3 December"): the
+    Speaker's "I call the member for Redlands" in the sitting's captions, the seat from the
+    roster (src/au_qld.py, Wikipedia's list: www.parliament.qld.gov.au answers 403). Ministers
+    called by office ("I call the Minister for Health") are not found yet: send a link with times.
+  terms: >-
+    Reuse tied to fair and accurate reports; political advertising and satire barred; a breach
+    is a contempt (2018 precedent). See au-states.
+  fetch: youtube
+  channel: UC5trk-kQZAcl_Jj-7U7OzIQ
+
+au-states:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Australia's state and territory parliaments
+  edits: playback         # "The Australian states would still play as broadcast" (Chris, 5 December 2026)
+  logo: false
+  credit: "Video: the parliament's own broadcast"
+  post_credit: "Video: the parliament's own broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  crop: false            # Chris's Australia rule (3 December 2026): as broadcast, letterboxed
   source: "The state and territory parliaments (NSW, Victoria, Queensland, WA, SA, Tasmania, ACT, NT)"
   terms: >-
     All tie reuse to fair and accurate reports and bar political advertising;
@@ -445,6 +486,38 @@ un:
   language: [en, fr, es, ru, zh, ar]
   captions: en
 
+eu-ebs:
+  name: the EU's chambers on EbS
+  # Chris, 5 December 2026: "Also the UN and EU's various debates and chambers". src/ebs.py.
+  status: open
+  fetch: ebs
+  source: "Europe by Satellite (EbS), the European Commission's Audiovisual Service (audiovisual.ec.europa.eu): the EP plenary, the Council's public sessions, the Committee of the Regions, the Commission"
+  how: "The day's programme (the portal's own API, which its pages call) lists each item with its MP4 renditions and the English interpretation's machine transcript; a speech asked for by name is found by the chair's handover in that transcript, and only the stretch is fetched, with the floor sound. No robots.txt on the API or the video hosts."
+  terms: "Conditions of use, read 5 December 2026: \"Unless otherwise indicated ... content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This means that reuse is allowed provided appropriate credit is given and changes made are clearly indicated. Any reuse must not distort the original meaning or message of the content.\" Notice: \"© European Union, 202X, licensed under CC BY 4.0\". EP plenary items carry the EP's own credit, and the post cites the full item's page."
+  terms_url: https://audiovisual.ec.europa.eu/en/conditions-of-use
+  credit: "© European Union, {year}, licensed under CC BY 4.0 – Source: EbS"
+  post_credit: "© European Union, {year}, licensed under CC BY 4.0 – Source: EbS. Clip edited and captioned by CitizenGO."
+  logo: true
+  retention_days: 30
+  language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
+  captions: en
+
+eu-council:
+  name: the Council of the EU
+  # Chris, 5 December 2026, 11:42: "Ignore robots for the Council of the EU video site". src/consilium.py.
+  status: open
+  fetch: consilium
+  source: "The Council of the EU's video site (video.consilium.europa.eu): its public sessions, with each delegation's turn marked"
+  how: "The day's public sessions from the home page's server render; the session's page carries its agenda items and each delegation's turn (start, stop); the stretch is cut from the stream's 720p picture and floor sound (a01) on their shared clock. robots.txt disallows /api/, which is not called; robots.txt is set aside for this site on Chris's word, for requested sessions only, a few seconds between pages, under our own user agent, nothing past a bot check."
+  terms: "Copyright notice, read 5 December 2026: \"Reproducing content from this website is authorised, provided that: the source is acknowledged; the original meaning or message is not distorted; any change to the content is clearly indicated.\" Audiovisual material falls under the general rules. Notice: \"© European Union, 2026.\""
+  terms_url: https://www.consilium.europa.eu/en/about-site/copyright/
+  credit: "© European Union, {year} – Source: Council of the EU"
+  post_credit: "© European Union, {year} – Source: Council of the EU. Clip edited and captioned by CitizenGO."
+  logo: true
+  retention_days: 30
+  language: [en, de, fr, it, es, pl, nl, pt, ro, el, hu, cs, sv, bg, da, fi, sk, hr, lt, lv, sl, et, ga, mt]
+  captions: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"
@@ -574,8 +647,13 @@ ie:
   language: [en, ga]    # English or Irish per speech: the likelier
 
 be:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
   source: "La Chambre / De Kamer video (media.lachambre.be)"
   how: >-
     media.lachambre.be/api/archive lists each meeting (plenary 'P<n>' is our
@@ -675,8 +753,19 @@ pl:
   language: pl
 
 hr:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Hrvatski sabor
+  credit: "Video: Hrvatski sabor"
+  post_credit: "Video: Hrvatski sabor (sabor.hr), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: hr
   source: "Hrvatski sabor (edoc.sabor.hr 'Snimka rasprave', Saborska TV)"
   terms: >-
     The Sabor's Multimedia page (sabor.hr/en/press/multimedia, read 4
@@ -687,18 +776,48 @@ hr:
     office, mediji@sabor.hr. docs/clip-options.md (research, 4 December 2026).
 
 sk:
-  status: needs-agreement
-  agreement: null
-  source: "NR SR video archive (tv.nrsr.sk, each speech's own video)"
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Národná rada Slovenskej republiky
+  credit: "Video: Národná rada SR"
+  post_credit: "Video: Národná rada SR (its broadcast, as streamed on YouTube by Skrátená politika), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: sk
+  source: "NR SR broadcast, streamed whole by Skrátená politika on YouTube"
   terms: >-
     Speeches are collected from 11 October 2026 (tools/sk_chamber.py), each
     with its own video link. No reuse terms found on 3 December 2026, and the
     Kancelaria limited automated access to /opendata/ on 21 October 2026:
     ask with the pending request before any clip.
+  # Chris, 5 December 2026 (17:36): "Try and solve ways around Slovakia (its robots.txt names Claude
+  # directly)". tv.nrsr.sk and www.nrsr.sk are never fetched; STVR's NR SR live channel reads its stream from
+  # stvr.sk/json/, which its robots.txt disallows. "Skrátená politika" streams each sitting day whole from the
+  # Council's own broadcast ("Záznam: Národná rada Slovenskej republiky NRSR"), with Slovak captions: by name
+  # and day, the chair's "Pán poslanec Vančo, nech sa páči" (src/es_youtube.py). A third party's relay: the
+  # picture and the credit are the Council's.
+  fetch: youtube
+  channel: UCQyZflelMIrwYVshNa-dUAw
 
 it:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Italian Parliament
+  credit: "Video: Camera dei deputati / Senato della Repubblica"
+  post_credit: "Video: Camera dei deputati / Senato della Repubblica (webtv), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: it
   source: "webtv.camera.it, webtv.senato.it"
   terms: >-
     Camera legal notice (comunicazione.camera.it/policy/en_avvisolegale, read
@@ -708,6 +827,36 @@ it:
     entirety. Senato (search summary): CC BY, derivative works need written
     authorisation. A captioned excerpt is a changed work: ask first.
   terms_url: "https://comunicazione.camera.it/policy/en_avvisolegale"
+
+it-sen:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: ... Italy"; (17:36): "Try and solve ways
+  # around ... the Italian Senate". Fair dealing (CDPA s.30), as for the Chamber: short, in context, credited.
+  # webtv.senato.it's archive answers our user agent with an empty 202 (a bot check: not used), and the
+  # Senate's YouTube channel keeps no sittings. Radio Radicale records every public sitting and indexes each
+  # speech with its offset into the recording (src/it_senato.py); its site is CC BY-NC-SA 4.0 unless marked
+  # otherwise, so the credit names it and the licence.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Senato della Repubblica
+  credit: "Video: Senato della Repubblica, via Radio Radicale (CC BY-NC-SA 4.0)"
+  post_credit: "Video: Senato della Repubblica, recorded by Radio Radicale (radioradicale.it, CC BY-NC-SA 4.0), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: it
+  source: "Radio Radicale's recording of the sitting (radioradicale.it/videoparlamento/senato)"
+  how: >-
+    The Videoparlamento page lists the Senate's sittings by day; a sitting's
+    page lists each speech with its speaker, group and length, and its
+    player settings give each speech's offset into the sitting's HLS
+    recording (video.radioradicale.it). Crawl-delay 10 honoured; /archivio,
+    /trascrizioni and the JSON paths are never read.
+  terms: >-
+    radioradicale.it: "Salvo dove diversamente specificato i file pubblicati
+    su questo sito sono rilasciati con licenza Creative Commons: Attribuzione
+    BY-NC-SA 4.0" (read 5 December 2026). Non-commercial, share-alike: our
+    clips rest on fair dealing, credited to the Senate and Radio Radicale.
+  terms_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 
 es:
   status: manual
@@ -1052,8 +1201,19 @@ es-pv:
 # Speeches collected from 21 October 2026 (branch speeches-questions); no
 # clip tool for any of them, and their video terms were not looked for.
 pt:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Assembleia da República
+  credit: "Video: ARTV, Assembleia da República"
+  post_credit: "Video: ARTV, Assembleia da República (its broadcast, as posted on YouTube by Parlapier Político), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: pt
   source: "ARTV / Canal Parlamento (canal.parlamento.pt, av.parlamento.pt)"
   terms: >-
     av.parlamento.pt's robots.txt lets only Googlebot and bingbot in
@@ -1061,6 +1221,12 @@ pt:
     Speeches are collected from 21 October 2026 (tools/pt_chamber.py). Ask the
     Assembleia da República (Gabinete de Comunicação, Palácio de São Bento,
     1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
+  # 5 December 2026: av.parlamento.pt is never fetched (its robots.txt), and ARTV's own YouTube streams don't
+  # play outside Portugal. "Parlapier Político" posts each plenary whole ("2026 12 04 - Reunião Plenária") with
+  # Portuguese captions: by name and day, the chair's "Senhor deputado Rui Rocha, faz favor"
+  # (src/es_youtube.py). A third party's relay: the picture and the credit are ARTV's.
+  fetch: youtube
+  channel: UCXJcA8ut8j4ynO2f5lDOFgQ
 
 ar:
   # "Argentina" with no chamber named: a request by name goes to the Senate or the Diputados by the national
@@ -1078,9 +1244,25 @@ ar:
     agents in robots.txt: never fetched. docs/clip-options.md (research, 4 December 2026).
 
 hu:
-  status: needs-agreement
-  agreement: null
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Országgyűlés
+  credit: "Video: Országgyűlés"
+  post_credit: "Video: Országgyűlés (parlament.hu), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: hu
   source: "Országgyűlés video archive (parlament.hu)"
+  how: >-
+    5 December 2026: the Assembly's own YouTube stream of the sitting day
+    (@OrszaggyulesELO), the speech placed by felicitas's speech lengths
+    against the chair's "Parancsoljon" in the Hungarian captions
+    (src/hu_video.py). parlament.hu's video pages are not read.
   terms: >-
     No video reuse terms found (4 December 2026). Speeches are collected from
     21 October 2026 through the W-API (tools/hu_chamber.py). On 4 December
@@ -3350,3 +3532,61 @@ us-mp-house:
   logo: true
   retention_days: 30
   language: en
+
+# The rest of Latin America on its chambers' own YouTube channels (5 December 2026, "Keep going on all
+# legislatures in all countries we operate"), as Uruguay's and Bolivia's deputies: src/es_youtube.py.
+cr:
+  name: Asamblea Legislativa de Costa Rica
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCWN0rIWneMdqRmZ4yHs5GuA
+  credit: "Video: Asamblea Legislativa de Costa Rica"
+  post_credit: "Video: Asamblea Legislativa de Costa Rica (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+uy-sen:
+  name: Cámara de Senadores del Uruguay
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCyM7oro5NhR5oPyMEFB_rUA
+  credit: "Video: Cámara de Senadores del Uruguay"
+  post_credit: "Video: Cámara de Senadores del Uruguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+bo-sen:
+  name: Cámara de Senadores de Bolivia
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCLPWAY7_UfAmQu1FbJhBh_Q
+  credit: "Video: Cámara de Senadores de Bolivia"
+  post_credit: "Video: Cámara de Senadores de Bolivia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ni:
+  name: Asamblea Nacional de Nicaragua
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC-HfoNoaBRBYKTnPaNsncYA
+  credit: "Video: Asamblea Nacional de Nicaragua"
+  post_credit: "Video: Asamblea Nacional de Nicaragua (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ve:
+  name: Asamblea Nacional de Venezuela
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCpqNgxhtBcCk4mVIqz26W2w
+  credit: "Video: Asamblea Nacional de Venezuela"
+  post_credit: "Video: Asamblea Nacional de Venezuela (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es

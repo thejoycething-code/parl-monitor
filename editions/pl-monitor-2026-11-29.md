@@ -49,6 +49,8 @@ _Sejm. Edition 9, covering 23 November 2026 to 29 November 2026. Weekly, to Chri
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
+| Mon 23 Nov | SEJM | [I 10/21230](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21230), Dariusz Matecki (PiS): *Interpelacja w sprawie podstaw i kontroli przekazywania służbom materiałów o wypowiedziach internetowych przez instytucje zwalczające dezinformację* | On Monday 23 November Dariusz Matecki (PiS) submitted an interpellation to the minister of digitisation on the legal basis for, and control of, passing material on online statements to the security services by bodies that counter disinformation. The record shows no answer yet, and the question bears on free speech and civil liberties, as it concerns how material on people's online statements is handled. |
+| Mon 23 Nov | SEJM | [I 10/21223](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21223), Dariusz Matecki (PiS): *Interpelacja w sprawie uwzględniania świadczenia 800+ w ocenie zdolności kredytowej rodzin oraz stanowiska rządu wobec zapowiedzianych zmian ustawowych* | On Monday 23 November Dariusz Matecki (PiS) submitted an interpellation to the minister of finance and economy on taking the 800+ benefit into account in assessing families' creditworthiness, and on the government's position on announced statutory changes. The record shows no answer yet, and the question bears on marriage and family, as it concerns how a child benefit is treated in credit assessments. |
 | Thu 19 Nov | SEJM | [I 10/21174](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21174), Dorota Olko (Lewica): *Interpelacja w sprawie wspólnego rozliczania par jednopłciowych, które zawarły małżeństwo poza UE* | Dorota Olko (Lewica) has submitted an interpellation to the Minister of Finance and Economy on joint tax settlement for same-sex couples who married outside the EU, and no answer is recorded yet. It concerns how the tax system treats same-sex marriages concluded outside the EU. |
 | Fri 13 Nov | SEJM | [I 10/21036](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21036), Marek Tomasz Hok (KO): *Interpelacja w sprawie finansowania i monitorowania rządowego programu in vitro w kolejnych latach* | Marek Tomasz Hok (KO) has submitted an interpellation to the Minister of Health on the financing and monitoring of the government's in vitro fertilisation programme in coming years; no answer is recorded yet. It concerns public funding for assisted reproduction. |
 | Tue 10 Nov | SEJM | [I 10/20994](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20994), Waldemar Andzel and 34 other(s) (PiS): *Interpelacja w sprawie rzeczywistego stanu, struktury demograficznej oraz prognoz zapotrzebowania na kadry medyczne w Polsce* | Waldemar Andzel and 34 others (PiS) asked the health minister by interpellation about the actual state and demographic structure of medical staff in Poland, and about forecasts of demand for those staff, and no answer is recorded yet. It is filed under marriage and family, and prostitution and trafficking. |
@@ -69,7 +71,7 @@ _Sejm. Edition 9, covering 23 November 2026 to 29 November 2026. Weekly, to Chri
 
 *45 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/pl/bills.html).*
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -77,6 +79,7 @@ _Sejm. Edition 9, covering 23 November 2026 to 29 November 2026. Weekly, to Chri
 
 Leading:
 - Petition or consultation: *Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego* (religious freedom)
+- Question: *Interpelacja w sprawie podstaw i kontroli przekazywania służbom materiałów o wypowiedziach internetowych przez instytuc…* (free speech and civil liberties)
 
 ### Stage moves
 
@@ -88,6 +91,7 @@ Leading:
 - **Stage move** · 10/3278 · 27 Nov · parental rights and education · tier 2
   *Rządowy projekt ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia*
   Legislative process 10/3278, projekt ustawy; passed; latest stage on 27 November 2026. Status: “Ustawę przekazano Prezydentowi do podpisu”.
+  _Judge 1/3: Omnibus bill whose education wording is incidental to its labour-market content; it awaits presidential signature, so background only unless the education changes are checked._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3278)
 
 ### Petitions and consultations
@@ -103,14 +107,16 @@ Leading:
 
 ### Questions
 
-- **Question** · I 10/21223 · 23 Nov · marriage and family · tier 2
-  *Interpelacja w sprawie uwzględniania świadczenia 800+ w ocenie zdolności kredytowej rodzin oraz stanowiska rządu wobec zapowiedzianych zmian ustawowych*
-  Interpellation from Dariusz Matecki (PiS) to minister finansów i gospodarki; no answer recorded yet.
-  [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21223)
 - **Question** · I 10/21230 · 23 Nov · free speech and civil liberties · tier 2
   *Interpelacja w sprawie podstaw i kontroli przekazywania służbom materiałów o wypowiedziach internetowych przez instytucje zwalczające dezinformację*
   Interpellation from Dariusz Matecki (PiS) to minister cyfryzacji; no answer recorded yet.
+  _Judge 3/3: PiS interpellation challenges handover of online speech material from anti-disinformation bodies to security services; a direct free speech test, so track the minister's answer._
   [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21230)
+- **Question** · I 10/21223 · 23 Nov · marriage and family · tier 2
+  *Interpelacja w sprawie uwzględniania świadczenia 800+ w ocenie zdolności kredytowej rodzin oraz stanowiska rządu wobec zapowiedzianych zmian ustawowych*
+  Interpellation from Dariusz Matecki (PiS) to minister finansów i gospodarki; no answer recorded yet.
+  _Judge 2/3: An opposition interpellation on counting the 800+ family benefit in mortgage assessments, with the government's position still unrecorded; family policy is core ground for the edition._
+  [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21223)
 
 ### Regional assemblies
 
@@ -132,7 +138,7 @@ None of the 46 watched item(s) moved in this edition's period.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Dziennik Ustaw rozporządzenia and the government's draft regulations (mirrored from gov docs): read 2026-11-29, 1 in the window, 1 on our ground.
 - Big dates are rows the free session judge scored 3 (6 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 29 November 2026.
+- Store last read 5 December 2026.
 - The Senate is not collected (PL2: the gap is accepted).
 - The week ahead is the Sejm's agenda for its next sittings: a point is dated to its sitting's first day, and points the Marshal may add are marked.
 - The sixteen voivodeship assemblies (sejmiki) have their own section above, with its own coverage lines (docs/poland-regions-scope.md).

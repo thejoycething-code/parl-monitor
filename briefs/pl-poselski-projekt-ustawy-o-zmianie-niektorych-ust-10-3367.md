@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: Projekt wpłynął do Sejmu (last recorded event: 2026-10-29). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: Skierowano do I czytania na posiedzeniu Sejmu (last recorded event: 2026-10-29). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 216 with us, 236 against, 8 undecided or with no record (Sejm). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego (10/3367)
 - Who: [CAMPAIGNER: who brought it]; Sejm
-- Stage: Projekt wpłynął do Sejmu (2026-10-29)
+- Stage: Skierowano do I czytania na posiedzeniu Sejmu (2026-10-29)
 - Next date: none published
 - 5CA summary: 216 with us, 236 against, 8 undecided or with no record (Sejm).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 253; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-29: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego, stage 'Projekt wpłynął do Sejmu'.
+2026-10-29: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego, stage 'Skierowano do I czytania na posiedzeniu Sejmu'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-25; delivery 2026-12-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `10/3367`. Add a `bill_directions` line (direction with/against, why) to config/pl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pl --confirm-direction 10/3367 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: sejm religious freedom, from CONFIRMED readings only. Readings for area 8: 8 signed, 12 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sejm religious freedom, from CONFIRMED readings only. Readings for area 8: 8 signed, 18 unsigned; 8 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Polish.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-11-22 tools/country_briefs.py drafted every cell
 - 2026-11-29 tools/country_briefs.py refreshed by the builder
+- 2026-12-06 tools/country_briefs.py refreshed by the builder

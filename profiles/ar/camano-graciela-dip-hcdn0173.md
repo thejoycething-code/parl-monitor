@@ -25,13 +25,14 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 Recorded positions (39): “AUSENTE” 19, “AFIRMATIVO” 15, “NEGATIVO” 3, “ABSTENCION” 2.
 By area (every vote): abortion: “NEGATIVO” 1; assisted dying: “AFIRMATIVO” 1, “AUSENTE” 1; sex-based rights: “AUSENTE” 5, “AFIRMATIVO” 4, “ABSTENCION” 1, “NEGATIVO” 1; parental rights and education: “AFIRMATIVO” 1, “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 2, “AFIRMATIVO” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AUSENTE” 7, “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 7, “AUSENTE” 4, “ABSTENCION” 1; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 11, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 10 Nov 2022 | AUSENTE | Consenso Federal (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
-| 6 Jul 2022 | AFIRMATIVO | Consenso Federal (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
+| 6 Jul 2022 | AFIRMATIVO | Consenso Federal (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 12 Nov 2020 | AUSENTE | Consenso Federal (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AFIRMATIVO | Federal Unidos por una Nueva Argentina (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AFIRMATIVO | Federal Unidos por una Nueva Argentina (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |

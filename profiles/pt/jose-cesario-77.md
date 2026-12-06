@@ -79,7 +79,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 88 of 133 sitting(s) (45 excused or with a reason given), 2025-06-17 to 2026-11-25.
+- **Plenary**: present at 90 of 136 sitting(s) (45 excused or with a reason given), 2025-06-17 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

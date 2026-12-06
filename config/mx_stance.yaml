@@ -1050,3 +1050,60 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('De la Comisión de Población, Fronteras y Asuntos Migratorios, con proyecto de decreto que expide la Ley sobre Refugiados'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-06 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sen-65-4747012-4748987"
+    status: needs_reading
+    title: "Con proyecto de decreto que adiciona un tercer párrafo al artículo 314 y un tercer párrafo al artículo 1144 del Código Nacional de Procedimientos Civiles y Familiares (en materia de documentos de nacimiento que acrediten la nacionalidad e i"
+    dated: "2024-04-23"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 97, En contra 0"
+    lobbies: "A favor: Morena 48, PAN 17, MC 9, PRI 9, PVEM 5, PT 3, PES 3, Sin Partido 2, PRD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona un tercer párrafo al artículo 314 y un tercer párrafo al artículo 1144 del Código N'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "sen-65-4752143-4752491"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de Trata de personas y para la Protección y Asistencia a las Víctimas de estos delitos (en m"
+    dated: "2024-04-25"
+    chamber: "senado"
+    areas: [5, 12]
+    tier: 1
+    result: "A favor 97, En contra 0, Abstain 4"
+    lobbies: "A favor: Morena 48, PAN 15, PRI 8, MC 8, PVEM 5, PES 5, Sin Partido 3, PT 3, PRD 2. Abstain: PRD 1, Sin Partido 1, PAN 1, PRI 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancionar y Errad'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "sen-66-5036730-5037499"
+    status: needs_reading
+    title: "Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General para Prevenir, Sancionar y Erradicar los delitos en materia de trata de personas y para la Protección y asistencia a las ví"
+    dated: "2026-03-11"
+    chamber: "senado"
+    areas: [11, 12]
+    tier: 1
+    result: "A favor 112, En contra 0"
+    lobbies: "A favor: Morena 61, PAN 19, PVEM 13, PRI 9, MC 5, PT 4, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General par'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "sen-66-5146374-5147018"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que reforma y adiciona los artículos 82, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad única para el ejercicio de la titularidad de los Poderes Ejecutivos Fe"
+    dated: "2026-09-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 86, En contra 42"
+    lobbies: "A favor: Morena 66, PVEM 13, PT 6, Sin Partido 1. En contra: PAN 21, PRI 13, MC 6, PVEM 1, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que reforma y adiciona los artículos 82, 116 y 122 de la Constitución Política de los Est'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"

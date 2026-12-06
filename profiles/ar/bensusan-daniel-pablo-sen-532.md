@@ -14,8 +14,8 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; neutral (spoke, no stance)).
-- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/ar-5ca-*.csv): 2 of these 3 rest on speech readings.
 
@@ -37,7 +37,7 @@ Every vote:
 | 21 Aug 2025 | NEGATIVO | JUSTICIALISTA (at the vote) | [Decreto de Necesidad de Urgencia Nº 340/25 del Poder Ejecutivo Nacional, en los términos de la ley 26.122.; on: JEFATURA DE GABINETE: REMIT…](https://www.senado.gob.ar/votaciones/detalleActa/2568) · bill's areas | free speech and civil liberties |
 | 26 Sep 2024 | AUSENTE | JUSTICIALISTA (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2517) · bill's areas | prostitution and trafficking |
 | 26 Sep 2024 | AUSENTE | JUSTICIALISTA (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2516) · bill's areas | prostitution and trafficking |
-| 22 Aug 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) · **with us** (confirmed reading) · their vote meant: to approve the text “Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 22 Aug 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) · **with us** (confirmed reading) · their vote meant: yes voted to approve the bill amending the national Criminal Code on the abduction and sale of minors, both in general and article by article, in one vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Jul 2024 | AUSENTE | JUSTICIALISTA (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
@@ -52,7 +52,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 197 of 211 recorded vote(s) (14 absent), 2025-12-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 210 of 224 recorded vote(s) (14 absent), 2025-12-26 to 2026-11-26.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

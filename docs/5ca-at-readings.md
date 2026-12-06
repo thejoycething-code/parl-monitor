@@ -713,67 +713,67 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0226.html` Gesetzesvorschlag in dritter Lesung
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to pass the text “Gesetzesvorschlag in dritter Lesung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for meant passing the Violence Protection Act 2019 at its third reading, the final vote on the bill; **Dagegen** = voting against meant opposing the passage of the Violence Protection Act 2019 at its third reading. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0218.html` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Dagmar Belakowitsch, Kolleginnen und Kollegen betreffend Prüfung des legistischen Anpassungsbedarfs du
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Dr. Dagmar Belakowitsch…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 298/UEA, asking for a review of any legal adjustments needed after the 19 September 2019 decisions on long-term insured and heavy-labour workers; **Dagegen** = voting against opposed non-binding resolution 298/UEA, which sought a review of legal adjustments after the 19 September 2019 decisions. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0214.html` Unselbständiger Entschließungsantrag der Abgeordneten Josef Muchitsch, Kolleginnen und Kollegen betreffend abschlagsfreie Pensionen mit 540 Beitragsmonaten (297
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Josef Muchitsch, Kolleginnen und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 297/UEA, calling for pensions without reductions after 540 months of contributions; **Dagegen** = voting against opposed non-binding resolution 297/UEA, which called for pensions without reductions after 540 months of contributions. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0210.html` Unselbständiger Entschließungsantrag der Abgeordneten Mag. Michael Hammer, Kolleginnen und Kollegen betreffend Prüfung der Auswirkungen durch Beschlussfassungen
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Mag. Michael Hammer, Kolleginnen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 296/UEA, asking for an examination of the effects of the 19 September 2019 decisions on long-term insured and heavy-labour workers; **Dagegen** = voting against opposed non-binding resolution 296/UEA, which sought an examination of the effects of the 19 September 2019 decisions. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0203.html` Abänderungsantrag der Abgeordneten Alois Stöger, diplômé, Kolleginnen und Kollegen (AA-154)
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Alois Stöger and others to the text “Abänderungsantrag der Abgeordneten Alois Stöger, diplômé, Kolleginnen und Kollegen…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed amendment AA-154, moved by Alois Stöger and others, to the Violence Protection Act 2019; **Dagegen** = voting against kept the Violence Protection Act 2019 without amendment AA-154. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0195.html` Abänderungsantrag der Abgeordneten Josef Muchitsch, Kolleginnen und Kollegen (AA-152)
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Josef Muchitsch and others to the text “Abänderungsantrag der Abgeordneten Josef Muchitsch, Kolleginnen und Kollegen (AA-152)”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed amendment AA-152, moved by Josef Muchitsch and others, to the Violence Protection Act 2019; **Dagegen** = voting against kept the Violence Protection Act 2019 without amendment AA-152. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0190.html` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Irmgard Griss, Kolleginnen und Kollegen betreffend Pakt für den Rechtsstaat (295/UEA)
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Dr. Irmgard Griss, Kolleginnen und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 295/UEA, calling for a pact for the rule of law; **Dagegen** = voting against opposed non-binding resolution 295/UEA, which called for a pact for the rule of law. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0181.html` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Alfred J. Noll, Dr. Johannes Jarolim, Kolleginnen und Kollegen betreffend ein höheres Justizbudget für
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Dr. Alfred J. Noll, Dr. Johannes…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 294/UEA, calling for a higher justice budget to protect people from crime; **Dagegen** = voting against opposed non-binding resolution 294/UEA on a higher justice budget for protection against crime. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0152.html+2` Unselbständiger Entschließungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Harald Stefan, Kolleginnen und Kollegen betreffend Gewährleistung einer fun
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag.…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 293/UEA on guaranteeing a functioning and capable justice system; **Dagegen** = voting against opposed non-binding resolution 293/UEA on guaranteeing a functioning and capable justice system. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0152.html` Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Kolleginnen und Kollegen (AA-151)
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to the text “Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Kolleginnen und Kollegen…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed amendment AA-151, moved by Michaela Steinacker and others, to the Violence Protection Act 2019; **Dagegen** = voting against kept the Violence Protection Act 2019 without amendment AA-151. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/970@XXVI/NRSITZ/89#Seite_0147.html` Unselbständiger Entschließungsantrag der Abgeordneten Gabriele Heinisch-Hosek, Kolleginnen und Kollegen betreffend "Echte Verbesserungen im Gewaltschutz statt R
 
 - 2019-09-25; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag der Abgeordneten Gabriele Heinisch-Hosek…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voting for backed non-binding resolution 292/UEA, calling for real improvements to violence protection rather than setbacks for women and children; **Dagegen** = voting against opposed non-binding resolution 292/UEA on violence protection for women and children. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/AA/99@XXVI/NRSITZ/84#Seite_0175.html` Antrag
@@ -881,31 +881,31 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXV/A/612@XXV/NRSITZ/44#Seite_0083.html+2` Gesetzesvorschlag in dritter Lesung
 
 - 2014-10-22; Not placeable: Technical civil-status change: no settled position.
-- Meaning: **Dafür** = to pass the text “Personenstandsgesetz, Staatsbürgerschaftsgesetz, Änderung (SPÖ, ÖVP)” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes meant passing the bill amending the Civil Status Act and Citizenship Act at third reading; **Dagegen** = no meant opposing passing that bill at third reading. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/A/612@XXV/NRSITZ/44#Seite_0083.html` Gesetzesvorschlag in zweiter Lesung
 
 - 2014-10-22; Not placeable: Technical civil-status change: no settled position.
-- Meaning: **Dafür** = to pass the text “Personenstandsgesetz, Staatsbürgerschaftsgesetz, Änderung (SPÖ, ÖVP)” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes meant passing the bill amending the Civil Status Act and Citizenship Act at second reading; **Dagegen** = no meant opposing passing that bill at second reading. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/A/97@XXV/NRSITZ/36#Seite_0213.html+2` Entschließungsantrag
 
 - 2014-07-09; Not placeable: Outside CitizenGO's settled positions: animal cloning for food.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Verbot des Imports von geklonten Tieren und daraus hergestellten Lebensmitteln, sowie des…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes meant adopting the Greens' resolution on banning imports of cloned animals and food made from them, and of food from clones' offspring; **Dagegen** = no meant opposing the Greens' resolution on banning imports of cloned animals and food made from them, and of food from clones' offspring. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXV/A/97@XXV/NRSITZ/36#Seite_0213.html` Entschließungsantrag
 
 - 2014-07-09; Not placeable: Outside CitizenGO's settled positions: animal cloning for food.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Verbot des Imports von geklonten Tieren und daraus hergestellten Lebensmitteln, sowie des…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes meant adopting the Greens' resolution on banning imports of cloned animals and food made from them, and of food from clones' offspring; **Dagegen** = no meant opposing the Greens' resolution on banning imports of cloned animals and food made from them, and of food from clones' offspring. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1982@NR/2013-07-04#1` Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen
 
 - 2013-07-04; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to reject the text “Schließung der Schutzlücken im 2. Gewaltschutzgesetz zum Schutz und zur Sicherheit von…” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote agreed to take note of the committee report recommending rejection of the Greens' bill on closing protection gaps in the second Violence Protection Act; **Dagegen** = a No vote opposed taking note of the committee's report recommending rejection of the Greens' bill on closing protection gaps in the Violence Protection Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AEA/88@NR/2013-06-13#1` Antrag
@@ -917,7 +917,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/A/1381@NR/2013-04-26#1` Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen
 
 - 2013-04-26; Not placeable: Outside CitizenGO's settled positions: animal cloning for food.
-- Meaning: **Dafür** = to reject the text “Verbot des Klonens von Tieren zur Lebensmittelerzeugung (GRÜNE)” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes voted to take note of the committee's negative report, setting aside the Greens' proposal to ban cloning animals for food; **Dagegen** = no voted against taking note of the negative report, so the Greens' proposal to ban cloning animals for food stayed on the agenda. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AEA/82@NR/2013-02-28#1` Antrag
@@ -945,19 +945,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/I/1907@NR/2012-12-05#3` Gesetzesvorschlag in dritter Lesung
 
 - 2012-12-05; Not placeable: The 2013 civil-status law creating the central civil-status register: no settled position on civil registers. For Chris if privacy should cover it.
-- Meaning: **Dafür** = to pass the text “Personenstandsgesetz 2013; Staatsbügerschaftsgesetz, Meldegesetz u.a., Änderung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a vote to give final approval to the bill on civil status, citizenship and registration law as a whole, at third reading; **Dagegen** = a vote against final approval of the bill as a whole, so it would not be finally approved. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/I/1907@NR/2012-12-05#2` Gesetzesvorschlag in zweiter Lesung
 
 - 2012-12-05; Not placeable: The 2013 civil-status law creating the central civil-status register: no settled position on civil registers. For Chris if privacy should cover it.
-- Meaning: **Dafür** = to pass the text “Personenstandsgesetz 2013; Staatsbügerschaftsgesetz, Meldegesetz u.a., Änderung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a vote to approve the bill on civil status, citizenship and registration law at second reading, the article-by-article stage before the final vote; **Dagegen** = a vote against approving the bill's articles at second reading, so the bill would not advance at this stage. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/I/1907@NR/2012-12-05#1` Abänderungsantrag der Abgeordneten Otto Pendl, Günter Kößl, Kolleginnen und Kollegen (AA-283)
 
 - 2012-12-05; Not placeable: The 2013 civil-status law creating the central civil-status register: no settled position on civil registers. For Chris if privacy should cover it.
-- Meaning: **Dafür** = to adopt the amendment moved by Otto Pendl and others to the text “Personenstandsgesetz 2013; Staatsbügerschaftsgesetz, Meldegesetz u.a., Änderung”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a vote to adopt the amendment by Otto Pendl, Günter Kößl and colleagues to the bill on civil status, citizenship and registration law; **Dagegen** = a vote against the amendment, so the bill would proceed without that change. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/283@NR/2012-12-05#1` Antrag
@@ -981,13 +981,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/A/1666@NR/2011-12-06#2` Entschließungsantrag
 
 - 2011-12-06; Not placeable: Outside CitizenGO's settled positions: police relations with minorities.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Studie zum Verhältnis zwischen der Polizei und Angehörigen von ethnischen / sprachlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes voted to adopt the Greens' resolution calling for a study of police relations with ethnic, linguistic and religious minorities in Austria; **Dagegen** = a No vote meant opposing the Greens' resolution, so no study would be called for. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1666@NR/2011-12-06#1` Entschließungsantrag
 
 - 2011-12-06; Not placeable: Outside CitizenGO's settled positions: police relations with minorities.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Studie zum Verhältnis zwischen der Polizei und Angehörigen von ethnischen / sprachlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = yes voted to adopt the Greens' resolution calling for a study of police relations with ethnic, linguistic and religious minorities in Austria; **Dagegen** = a No vote meant opposing the Greens' resolution, so no study would be called for. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1557@NR/2011-12-06#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -1005,13 +1005,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/UEA/640@NR/2011-04-28#1` Unselbständiger Entschließungsantrag
 
 - 2011-04-28; Not placeable: Asks to evaluate how data retention was implemented: direction unclear without the text.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Evaluierung der legislativen Maßnahmen zur Umsetzung der Richtlinie über die…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote adopted the non-binding resolution on evaluating the legislation that implements the data retention directive; **Dagegen** = a No vote was against adopting that non-binding resolution. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/UEA/639@NR/2011-04-28#1` Unselbständiger Entschließungsantrag
 
 - 2011-04-28; Not placeable: Asks to revise the EU data-retention framework: whether it means less or more retention is unclear without the text.
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Überarbeitung des europäischen Rechtsrahmens für die Vorratsdatenspeicherung (SPÖ, ÖVP)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote adopted the non-binding resolution on revising the European legal framework for data retention; **Dagegen** = a No vote was against adopting that non-binding resolution. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/UEA/501@NR/2010-11-18#1` Unselbständiger Entschließungsantrag
@@ -1071,49 +1071,49 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 ### [ ] `XXIV/A/271@NR/2009-03-11#7` Gesetzesvorschlag in dritter Lesung
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to pass the text “Gesetzesvorschlag in dritter Lesung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote passed the second Protection from Violence Act as a whole at third reading; **Dagegen** = a No vote opposed passing the second Protection from Violence Act as a whole at third reading. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#6` Gesetzesvorschlag in zweiter Lesung
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to pass the text “Gesetzesvorschlag in zweiter Lesung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote approved the text of the second Protection from Violence Act at second reading; **Dagegen** = a No vote opposed approving the text of the second Protection from Violence Act at second reading. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#5` Abänderungsantrag der Abgeordneten Mag. Heribert Donnerbauer, Dr. Johannes Jarolim, Kolleginnen und Kollegen (AA-17)
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Mag. Heribert Donnerbauer and others to the text “Abänderungsantrag der Abgeordneten Mag. Heribert Donnerbauer, Dr. Johannes Jarolim…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported the Donnerbauer and Jarolim amendment to the second Protection from Violence Act, which was adopted; **Dagegen** = a No vote opposed that amendment to the second Protection from Violence Act, which was adopted. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#4` Abänderungsantrag der Abgeordneten Mag. Albert Steinhauser, Kolleginnen und Kollegen (AA-16)
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Mag. Albert Steinhauser and others to the text “Abänderungsantrag der Abgeordneten Mag. Albert Steinhauser, Kolleginnen und Kollegen…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported Albert Steinhauser's amendment to the second Protection from Violence Act; the chamber rejected it; **Dagegen** = a No vote opposed adopting that amendment to the second Protection from Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#3` Abänderungsantrag der Abgeordneten Mag. Harald Stefan, Kolleginnen und Kollegen (AA-15)
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Mag. Harald Stefan and others to the text “Abänderungsantrag der Abgeordneten Mag. Harald Stefan, Kolleginnen und Kollegen (AA-15)”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported Harald Stefan's amendment to the second Protection from Violence Act; the chamber rejected it; **Dagegen** = a No vote opposed adopting that amendment to the second Protection from Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#2` Abänderungsantrag der Abgeordneten Herbert Scheibner, Kolleginnen und Kollegen (AA-14)
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Herbert Scheibner and others to the text “Abänderungsantrag der Abgeordneten Herbert Scheibner, Kolleginnen und Kollegen (AA-14)”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported Herbert Scheibner's amendment to the second Protection from Violence Act; the chamber rejected it; **Dagegen** = a No vote opposed adopting that amendment to the second Protection from Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/271@NR/2009-03-11#1` Abänderungsantrag der Abgeordneten Dr. Peter Fichtenbauer, Kolleginnen und Kollegen (AA-13)
 
 - 2009-03-11; Not placeable: Outside CitizenGO's settled positions: domestic-violence protection.
-- Meaning: **Dafür** = to adopt the amendment moved by Dr. Peter Fichtenbauer and others to the text “Abänderungsantrag der Abgeordneten Dr. Peter Fichtenbauer, Kolleginnen und Kollegen…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported Peter Fichtenbauer's amendment to the second Protection from Violence Act; the chamber rejected it; **Dagegen** = a No vote opposed adopting that amendment to the second Protection from Violence Act. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/UEA/94@NR/2009-02-26#1` Unselbständiger Entschließungsantrag
 
 - 2009-02-26; Not placeable: Childcare-allowance repayment: family-benefit design has no settled position (as Hungary's family allowance, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Umwandlung des Zuschusses zum KBG in eine nicht rückzahlbare Familienförderung und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = a Yes vote supported the BZÖ resolution to make the childcare allowance subsidy non-repayable family support, cancelling past repayment duties; the chamber rejected it; **Dagegen** = a No vote opposed the BZÖ resolution to make the childcare allowance subsidy non-repayable family support and cancel repayment duties retrospectively. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ## Needs reading (no box: write the values first)

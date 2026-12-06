@@ -30,7 +30,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Sep 2011 | YES | PiS (at the vote) | [głosowanie nad niezwłocznym przystąpieniem do drugiego czytania obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty i ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=100&NrGlosowania=5) | parental rights and education, tier 2 |
-| 31 Aug 2011 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) | abortion, tier 1 |
+| 31 Aug 2011 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) · their vote meant: voting no kept that bill amending the abortion and family planning law (print 4222) under consideration (read by the free session judge) | abortion, tier 1 |
 | 31 Aug 2011 | YES | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o świadomym rodzicielstwie, zawartego w dru…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=169) | marriage and family, tier 2 |
 
 ## Notes

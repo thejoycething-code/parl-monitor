@@ -14,8 +14,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
-| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
+| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a No vote opposed appointing those two delegates to the citizen commission choosing civil society councillors and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
+| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a No vote opposed designating those delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
 | 11 Sep 2013 | ABSTENCION | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Orgánica… | parental rights and education, tier 2 |
 | 29 Aug 2013 | SI | not known (as listed, not at the vote) | Primer debate de los Proyectos de Ley Reformatorios a los artículos 10 y 117 de la Ley Orgánica de Educación Intercultural / Archivo de los… | parental rights and education, tier 2 |
 

@@ -1,0 +1,58 @@
+# Cabrera Lagunas Ma. del Carmen
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** ENCUENTRO; latest seen in the member list
+- **Constituency or region:** Guerrero, Dtto. 3
+- **Source id:** `64/92`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PES (first 13 September 2018, last 3 March 2021).
+
+## Votes on our ground (29)
+
+Recorded positions (29): “A favor” 23, “Ausente” 5, “En contra” 1.
+By area (every vote): sex-based rights: “A favor” 18, “Ausente” 5; free speech and civil liberties: “A favor” 4, “En contra” 1; marriage and family: “A favor” 3; prostitution and trafficking: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 3 Mar 2021 | A favor | PES (at the vote) | DECRETO POR EL QUE SE DECLARA EL DÍA 6 DE JUNIO DE CADA AÑO COMO EL DÍA DE LA PARIDAD DE GÉNERO (EN LO GENERAL Y EN LO PARTICULAR) | sex-based rights, tier 2 |
+| 3 Feb 2021 | A favor | PES (at the vote) | DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN LO GENER… | sex-based rights, tier 2 |
+| 8 Dec 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y… | sex-based rights, tier 2 |
+| 25 Nov 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN X AL ARTÍCULO 52 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN L… | sex-based rights, tier 2 |
+| 25 Nov 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XVI AL ARTÍCULO 45 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN… | sex-based rights, tier 2 |
+| 25 Nov 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LA MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 25 Nov 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACIÓN PÚBLIC… | sex-based rights, tier 2 |
+| 13 Oct 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 107 BIS Y 205 BIS DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE PRESCRIPCIÓN DE DELITOS SEXUALES EN… | prostitution and trafficking, tier 2 |
+| 29 Jul 2020 | Ausente | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA FEDERAL; DE LA LEY ORGÁNI… | sex-based rights, tier 2 |
+| 29 Jul 2020 | Ausente | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN, DE LA LEY G… | sex-based rights, tier 2 |
+| 29 Jul 2020 | Ausente | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DE DEFENSORÍA PÚBLICA, DE LA LEY GENERAL DE SALUD, DE L… | sex-based rights, tier 2 |
+| 29 Jul 2020 | Ausente | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, DE… | sex-based rights, tier 2 |
+| 18 Mar 2020 | A favor | PES (at the vote) | MINUTA CON PROYECTO DE DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA V… | sex-based rights, free speech and civil liberties, tier 2 |
+| 18 Mar 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 38 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN… | sex-based rights, tier 2 |
+| 18 Feb 2020 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA… | sex-based rights, tier 2 |
+| 10 Dec 2019 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, E… | sex-based rights, tier 2 |
+| 10 Dec 2019 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, E… | sex-based rights, tier 2 |
+| 5 Dec 2019 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 5 Dec 2019 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, free speech and civil liberties, tier 2 |
+| 28 Nov 2019 | A favor | PES (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA… | sex-based rights, tier 2 |
+
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
