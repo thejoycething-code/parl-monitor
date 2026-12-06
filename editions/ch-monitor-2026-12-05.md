@@ -17,7 +17,7 @@ _Nationalrat and Ständerat. Edition 11, covering 29 November 2026 to 5 December
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 16 Dec | CANTON SZ | [Petition Ursula Marty e.a.: Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der e-ID](https://www.sz.ch/behoerden/kantonsrat/kantonsratssitzungen/sitzung.html/8756-8758-8799-9204-9206/sitzung_guid/ec12608c263f47558daae60512ecf373), petition, Kantonsrat. *The cantonal council of Canton Sz considers a petition by Ursula Marty and others asking that the e-ID be legally guaranteed as fully voluntary, equally available and free of charge on Wednesday 16 December.* | free speech and civil liberties |
+| Wed 16 Dec | CANTON SZ | [Petition Ursula Marty e.a.: Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der e-ID](https://www.sz.ch/behoerden/kantonsrat/kantonsratssitzungen/sitzung.html/8756-8758-8799-9204-9206/sitzung_guid/ec12608c263f47558daae60512ecf373), petition, Kantonsrat | free speech and civil liberties |
 | Wed 16 Dec | CANTON BL | [Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des Dolmetschereinsatzes an Baselbieter Schulen](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=fa985d05faab4538aa596087d462d2df), chamber business, Landrat | parental rights and education |
 | Wed 16 Dec | CANTON GL | [Änderung des Einführungsgesetzes zum Bundesgesetz über Familienzulagen](https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238), bill stage, Landrat | marriage and family |
 | Thu 17 Dec | CANTON GE | [Projet de loi du Conseil d'Etat modifiant la loi sur les allocations familiales (LAF) (J 5 10)](https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152), bill stage, Grand Conseil | marriage and family |
@@ -248,7 +248,7 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Cantonal agendas marked bl, gl, so, sz: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-12-05, 0 in the window, 0 on our ground (gov docs last read 2026-12-05: as 184 listed, 1 on our ground; nsb 499 listed, 1 on our ground; vl 48 listed, 0 on our ground).
-- Big dates are rows the free session judge scored 3 (2 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (3 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 5 December 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.

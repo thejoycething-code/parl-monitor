@@ -102,14 +102,20 @@
 
 ### Debate on our ground (10 speeches, 6 debates)
 
-*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
+*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
 - **Senate**, [2026-11-25](https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e): Global Affairs - Human Rights in Türkiye. 3 speech(es) by Hon. Leo Housakos, Hon. Pierre Moreau, Senator Housakos. *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 1/3: Senate speeches on Turkish rights abuses, including religious freedom, are foreign-policy background with no Canadian action pending.*
 - **House**, [2026-11-25](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-172/hansard): Privilege - Ability of Member to Represent Constituents. 1 speech(es) by Hon. Pierre Poilievre (CPC 1). *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 1/3: Procedural debate on MPs' privilege to represent constituents; free speech appears only in passing, so no campaign response is needed.*
 - **House**, [2026-11-26](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard): Criminal Code (C-255). 2 speech(es) by Melissa Lantsman, Brad Redekopp (CPC 2). *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 2/3: Debate on Bill C-255 invokes freedom of religion and expression; check whether its Criminal Code changes restrict speech or protest near places of worship.*
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Privilege - Ability of Member to Represent Constituents. 1 speech(es) by Christine Normandin (BQ 1). *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 2/3: Bloc Québécois speech says a privilege outcome would infringe MPs' ability to represent constituents and citizens' freedom of expression; track any ruling.*
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Building Canada Strong Act (C-39). 1 speech(es) by Adam Chambers (CPC 1). *Areas: Parental rights education, Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 2/3: A Conservative MP says this bill, like C-9, limits free speech and removes religious exemptions; the omnibus title hides these provisions, so read the text.*
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Protecting Privacy and Consumer Data Act (C-36). 2 speech(es) by Leslyn Lewis, Leslie Church (CPC 1, Lib 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
+  - *Judge 2/3: Debate on a privacy bill that Conservative MPs tie to age verification and the Digital Safety Act; online-safety overreach on speech is live, so track the Senate stage.*
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 24 testimony)
 
@@ -171,6 +177,7 @@
 *Questions on the Order Paper, in the member's own words; the government has 45 days to respond. The response's text is on the House's Written Questions site.*
 
 - [Q-1736](https://www.ourcommons.ca/written-questions/45-1/q-1736) **Marc Dalton** (Conservative), 2026-11-25: With regard to fires at churches and other places of worship in Canada since January 1, 2016, broken down by year, by province or territory, and by religious denominatio… *No answer yet (due 25 Jan).* *Areas: Freedom of religion.*
+  - *Judge 2/3: Written question seeks data on church and place-of-worship fires since 2016; the answer may expose security gaps for religious freedom, so track it.*
 
 ### Coverage
 

@@ -60,7 +60,55 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (unanimous (A favor 206, Contra 0): it tells nobody apart)
 - **Sign:** `python3 tools/country_5ca.py --cc pt --confirm XV/114774 --by 'Christopher Joyce'`
 
-### 5. `XIII/84765` Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 de julho
+### 5. `XV/104635` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
+
+- **Why first (36 points):** watched bill XV/J/5; split PS, PSD (11 against their group); meaning line ready.
+- **When / result:** 2023-03-31; Assembleia da República; Aprovado
+- **On:** Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal
+- **Area:** assisted dying
+- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = a favor approved the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code; **Contra** = contra voted against the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/104635` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/104635 --by 'Christopher Joyce'`
+
+### 6. `XV/114978` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
+
+- **Why first (36 points):** watched bill XV/J/74; split PS, PSD (11 against their group); meaning line ready.
+- **When / result:** 2023-03-31; Assembleia da República; Aprovado
+- **On:** Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal
+- **Area:** assisted dying
+- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = a favor approved the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code; **Contra** = contra voted against the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114978` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114978 --by 'Christopher Joyce'`
+
+### 7. `XV/114981` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
+
+- **Why first (36 points):** watched bill XV/J/83; split PS, PSD (11 against their group); meaning line ready.
+- **When / result:** 2023-03-31; Assembleia da República; Aprovado
+- **On:** Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal
+- **Area:** assisted dying
+- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = a favor approved the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code; **Contra** = contra voted against the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114981` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114981 --by 'Christopher Joyce'`
+
+### 8. `XV/114984` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
+
+- **Why first (36 points):** watched bill XV/J/111; split PS, PSD (11 against their group); meaning line ready.
+- **When / result:** 2023-03-31; Assembleia da República; Aprovado
+- **On:** Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal
+- **Area:** assisted dying
+- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = a favor approved the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code; **Contra** = contra voted against the new decree, with the amendments introduced, on the bill making assisted death not punishable and amending the Penal Code. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114984` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114984 --by 'Christopher Joyce'`
+
+### 9. `XIII/84765` Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 de julho
 
 - **Why first (29 points):** tier 1; close-ish: 108-122; meaning line ready.
 - **When / result:** 2019-07-19; Assembleia da República; Rejeitado
@@ -72,7 +120,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do arti))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XIII/84765` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XIII/84765 --by 'Christopher Joyce'`
 
-### 6. `XV/104630` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
+### 10. `XV/104630` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/5; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -84,7 +132,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/104630` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/104630 --by 'Christopher Joyce'`
 
-### 7. `XV/104633` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
+### 11. `XV/104633` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/5; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -96,19 +144,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/104633` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/104633 --by 'Christopher Joyce'`
 
-### 8. `XV/104635` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
-
-- **Why first (26 points):** watched bill XV/J/5; split PS, PSD (11 against their group).
-- **When / result:** 2023-03-31; Assembleia da República; Aprovado
-- **On:** Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal
-- **Area:** assisted dying
-- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/104635` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/104635 --by 'Christopher Joyce'`
-
-### 9. `XV/114976` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
+### 12. `XV/114976` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/74; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -120,7 +156,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114976` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114976 --by 'Christopher Joyce'`
 
-### 10. `XV/114977` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
+### 13. `XV/114977` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/74; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -132,19 +168,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114977` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114977 --by 'Christopher Joyce'`
 
-### 11. `XV/114978` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
-
-- **Why first (26 points):** watched bill XV/J/74; split PS, PSD (11 against their group).
-- **When / result:** 2023-03-31; Assembleia da República; Aprovado
-- **On:** Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal
-- **Area:** assisted dying
-- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114978` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114978 --by 'Christopher Joyce'`
-
-### 12. `XV/114979` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
+### 14. `XV/114979` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/83; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -156,7 +180,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114979` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114979 --by 'Christopher Joyce'`
 
-### 13. `XV/114980` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
+### 15. `XV/114980` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/83; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -168,19 +192,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114980` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114980 --by 'Christopher Joyce'`
 
-### 14. `XV/114981` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
-
-- **Why first (26 points):** watched bill XV/J/83; split PS, PSD (11 against their group).
-- **When / result:** 2023-03-31; Assembleia da República; Aprovado
-- **On:** Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal
-- **Area:** assisted dying
-- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114981` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114981 --by 'Christopher Joyce'`
-
-### 15. `XV/114982` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
+### 16. `XV/114982` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/111; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -192,7 +204,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114982` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114982 --by 'Christopher Joyce'`
 
-### 16. `XV/114983` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
+### 17. `XV/114983` Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do P
 
 - **Why first (26 points):** amendment-level (lower); watched bill XV/J/111; split PS, PSD (11 against their group); meaning line ready.
 - **When / result:** 2023-03-31; Assembleia da República; Aprovado
@@ -204,62 +216,50 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114983` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114983 --by 'Christopher Joyce'`
 
-### 17. `XV/114984` Votação novo decreto: Votação do novo Decreto com as alterações introduzidas
-
-- **Why first (26 points):** watched bill XV/J/111; split PS, PSD (11 against their group).
-- **When / result:** 2023-03-31; Assembleia da República; Aprovado
-- **On:** Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal
-- **Area:** assisted dying
-- **Lobbies:** A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read t))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114984` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114984 --by 'Christopher Joyce'`
-
 ### 18. `XV/114933` Confirmação do decreto:
 
-- **Why first (15 points):** watched bill XV/J/5.
+- **Why first (25 points):** watched bill XV/J/5; meaning line ready.
 - **When / result:** 2023-05-12; Assembleia da República; Aprovado
 - **On:** Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal
 - **Area:** assisted dying
 - **Lobbies:** A favor: PSD 7. Contra: PS 4. Abstain: PSD 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **A favor** = a favor confirmed the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code, keeping it in force despite earlier vetoes; **Contra** = contra voted against confirming the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/114933` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/114933 --by 'Christopher Joyce'`
 
 ### 19. `XV/115438` Confirmação do decreto:
 
-- **Why first (15 points):** watched bill XV/J/74.
+- **Why first (25 points):** watched bill XV/J/74; meaning line ready.
 - **When / result:** 2023-05-12; Assembleia da República; Aprovado
 - **On:** Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal
 - **Area:** assisted dying
 - **Lobbies:** A favor: PSD 7. Contra: PS 4. Abstain: PSD 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **A favor** = a favor confirmed the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code, keeping it in force despite earlier vetoes; **Contra** = contra voted against confirming the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/115438` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/115438 --by 'Christopher Joyce'`
 
 ### 20. `XV/115439` Confirmação do decreto:
 
-- **Why first (15 points):** watched bill XV/J/83.
+- **Why first (25 points):** watched bill XV/J/83; meaning line ready.
 - **When / result:** 2023-05-12; Assembleia da República; Aprovado
 - **On:** Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal
 - **Area:** assisted dying
 - **Lobbies:** A favor: PSD 7. Contra: PS 4. Abstain: PSD 1
-- Meaning: none yet (no line from a person, the judge or the rules).
+- Meaning: **A favor** = a favor confirmed the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code, keeping it in force despite earlier vetoes; **Contra** = contra voted against confirming the decree on the assisted-dying bill, which makes medically assisted death not punishable and amends the Penal Code. _(read by the free session judge)_
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XV/115439` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XV/115439 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **assisted dying** (25 waiting): #6 `XV/104630` 2023-03-31, 26 pts; #7 `XV/104633` 2023-03-31, 26 pts; #8 `XV/104635` 2023-03-31, 26 pts
+- **assisted dying** (25 waiting): #5 `XV/104635` 2023-03-31, 36 pts; #6 `XV/114978` 2023-03-31, 36 pts; #7 `XV/114981` 2023-03-31, 36 pts
 - **conversion practices** (2 waiting): #3 `XV/114770` 2023-04-21, 55 pts; #4 `XV/114774` 2023-04-21, 55 pts
 - **sex-based rights** (2 waiting): #3 `XV/114770` 2023-04-21, 55 pts; #4 `XV/114774` 2023-04-21, 55 pts
 - **parental rights and education** (1 waiting): #2 `XVI/128404` 2025-02-14, 70 pts
 - **marriage and family** (1 waiting): #23 `XII/61683` 2012-09-21, 13 pts
-- **surrogacy and embryology** (3 waiting): #1 `XVII/193131` 2026-10-16, 75 pts; #5 `XIII/84765` 2019-07-19, 29 pts; #24 `XIV/92010` 2021-10-22, 5 pts
+- **surrogacy and embryology** (3 waiting): #1 `XVII/193131` 2026-10-16, 75 pts; #9 `XIII/84765` 2019-07-19, 29 pts; #24 `XIV/92010` 2021-10-22, 5 pts
 
 ## How the points work
 

@@ -102,7 +102,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 10/278, item:210516: CitizenGO's position on 'KONAČNI PR))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `hr-10-210516` in config/hr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hr --confirm hr-10-210516 --by 'Christopher Joyce'`
 
-### 9. `hr-10-210467` PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM USTANOVAMA U REPUBLI
+### 9. `hr-9-207602` PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;
+
+- **Why first (28 points):** a vote whose Yes rejects the text; tier 1; near-unanimous (81-3, lower); split SDP (1 against their group); meaning line ready.
+- **When / result:** 2019-03-01; Sabor; Na 11. sjednici 1. ožujka 2019. donesen je zaključak da se ne prihvaća Prijedlog zakona (81 glas "za", 3 "protiv“, 2 "su; Za 81, Protiv 3, A
+- **Area:** marriage and family
+- **Lobbies:** Za: HDZ 54, NZ 8, HNS 5, SDSS 3, GLAS 2, HDS 2, SDP 2, BM 365 2, Reformisti 1, HDSSB 1, HSLS 1. Protiv: Živi zid 2, SDP 1. Abstain: SDP 1, NLM 1
+- Meaning: **Za** = voting yes rejected the bill amending the Family Act at first reading, so it was not taken forward; **Protiv** = voting no opposed rejecting the bill amending the Family Act at first reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;' needs 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PR))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `hr-9-207602` in config/hr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hr --confirm hr-9-207602 --by 'Christopher Joyce'`
+
+### 10. `hr-10-210467` PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM USTANOVAMA U REPUBLI
 
 - **Why first (21 points):** tier 1; split NZ (6 against their group); meaning line ready.
 - **When / result:** 2022-07-15; Sabor; Zaključak nije donesen na 11. sjednici, 15. srpnja 2022. (38 glasova "za", 73 "protiv", 2 "suzdržana").; Za 38, Protiv 73, Abstain 2
@@ -112,17 +123,6 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM '): read the question put, then write yea/nay.
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `hr-10-210467` in config/hr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hr --confirm hr-10-210467 --by 'Christopher Joyce'`
-
-### 10. `hr-9-207602` PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;
-
-- **Why first (21 points):** a vote whose Yes rejects the text; tier 1; near-unanimous (81-3, lower); split SDP (1 against their group); meaning line quotes the source.
-- **When / result:** 2019-03-01; Sabor; Na 11. sjednici 1. ožujka 2019. donesen je zaključak da se ne prihvaća Prijedlog zakona (81 glas "za", 3 "protiv“, 2 "su; Za 81, Protiv 3, A
-- **Area:** marriage and family
-- **Lobbies:** Za: HDZ 54, NZ 8, HNS 5, SDSS 3, GLAS 2, HDS 2, SDP 2, BM 365 2, Reformisti 1, HDSSB 1, HSLS 1. Protiv: Živi zid 2, SDP 1. Abstain: SDP 1, NLM 1
-- Meaning: **Za** = to reject the text “PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 -…” (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;' needs 
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PR))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `hr-9-207602` in config/hr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hr --confirm hr-9-207602 --by 'Christopher Joyce'`
 
 ### 11. `hr-10-212128` PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagateljica: zastup
 
@@ -170,7 +170,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (2 waiting): #2 `hr-10-210323` 2022-05-13, 49 pts; #9 `hr-10-210467` 2022-07-15, 21 pts
+- **abortion** (2 waiting): #2 `hr-10-210323` 2022-05-13, 49 pts; #10 `hr-10-210467` 2022-07-15, 21 pts
 - **sex-based rights** (1 waiting): #6 `hr-9-205582` 2018-04-13, 37 pts
 - **free speech and civil liberties** (2 waiting): #1 `hr-11-213442` 2025-03-28, 50 pts; #4 `hr-11-212876` 2024-10-11, 45 pts
 - **religious freedom** (2 waiting): #11 `hr-10-212128` 2023-12-15, 20 pts; #14 `hr-9-207619` 2019-02-08, 18 pts

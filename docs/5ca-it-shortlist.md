@@ -241,12 +241,12 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **assisted dying** (9 waiting): #4 `camera-vs19_726_173` 2026-10-13, 34 pts; #29 `camera-vs19_748_004` 2026-11-18, 20 pts; #38 `camera-vs19_336_081` 2024-07-30, 17 pts
+- **assisted dying** (9 waiting): #4 `camera-vs19_726_173` 2026-10-13, 34 pts; #31 `camera-vs19_748_004` 2026-11-18, 20 pts; #38 `camera-vs19_336_081` 2024-07-30, 17 pts
 - **gender medicine and children** (1 waiting): #37 `camera-vs19_353_039` 2024-09-24, 17 pts
-- **sex-based rights** (7 waiting): #26 `camera-vs19_747_003` 2026-11-17, 23 pts; #28 `camera-vs19_185_036` 2023-10-26, 23 pts; #32 `camera-vs19_185_037` 2023-10-26, 20 pts
+- **sex-based rights** (7 waiting): #28 `camera-vs19_747_003` 2026-11-17, 23 pts; #30 `camera-vs19_185_036` 2023-10-26, 23 pts; #34 `camera-vs19_185_037` 2023-10-26, 20 pts
 - **parental rights and education** (30 waiting): #1 `camera-vs19_563_004` 2025-11-11, 80 pts; #2 `camera-vs19_563_003` 2025-11-11, 70 pts; #3 `camera-vs19_576_018` 2025-12-02, 35 pts
 - **free speech and civil liberties** (10 waiting): #7 `camera-vs19_747_051` 2026-11-17, 31 pts; #9 `camera-vs19_734_029` 2026-10-27, 31 pts; #12 `camera-vs19_735_007` 2026-10-28, 28 pts
-- **marriage and family** (10 waiting): #28 `camera-vs19_185_036` 2023-10-26, 23 pts; #30 `camera-vs19_726_020` 2026-10-13, 20 pts; #33 `camera-vs19_571_024` 2025-11-25, 18 pts
+- **marriage and family** (10 waiting): #30 `camera-vs19_185_036` 2023-10-26, 23 pts; #32 `camera-vs19_726_020` 2026-10-13, 20 pts; #35 `camera-vs19_571_024` 2025-11-25, 18 pts
 - **migration** (1 waiting): #43 `camera-vs19_344_031` 2024-09-11, 16 pts
 - **prostitution and trafficking** (3 waiting): #5 `camera-vs19_752_001` 2026-11-25, 31 pts; #50 `camera-vs19_384_002` 2024-11-20, 13 pts; #53 `camera-vs19_185_043` 2023-10-26, 9 pts
 

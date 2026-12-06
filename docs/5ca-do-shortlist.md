@@ -142,7 +142,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22508 --by 'Christopher Joyce'`
 
-### 12. `cd/21562` Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘Modificar el Artículo
+### 12. `cd/22519` Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las iniciativas números 06026-2024-2028-
+
+- **Why first (39 points):** watched bill 06038-2024-2028-CD; split PLD (2 against their group); meaning line ready; this year.
+- **When / result:** 2026-07-18; Cámara de Diputados; Sí 109, No 13
+- **On:** Sesión 041, Votación 019
+- **Area:** abortion, marriage and family
+- **Lobbies:** Sí: PRM 102, PLD 4, DXC-ALPAÍS 2, PRSC 1. No: FP 11, PLD 2
+- Meaning: **Sí** = a Yes approved the joint commission's report merging this Penal Code amendment bill with eight other related bills; **No** = a No rejected the joint commission's report merging this Penal Code amendment bill with eight other related bills. _(read by the free session judge)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las iniciativas núme'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta i))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/22519` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/22519 --by 'Christopher Joyce'`
+
+### 13. `cd/21562` Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘Modificar el Artículo
 
 - **Why first (39 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split DXC-ALPAÍS, PLD, PRM (21 against their group); meaning line ready.
 - **When / result:** 2025-07-31; Cámara de Diputados; Sí 21, No 119
@@ -154,7 +166,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Redrafts article 111 exemptions for interruption of pregnancy; full text truncated, so unclear whether it widens or narrows the abortion exc)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21562` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21562 --by 'Christopher Joyce'`
 
-### 13. `cd/22537` Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputa
+### 14. `cd/22537` Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputa
 
 - **Why first (38 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM (20 against their group); meaning line ready; this year.
 - **When / result:** 2026-07-20; Cámara de Diputados; Sí 23, No 69
@@ -166,7 +178,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22537 --by 'Christopher Joyce'`
 
-### 14. `cd/22509` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: “Modificar el párra
+### 15. `cd/22509` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: “Modificar el párra
 
 - **Why first (38 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PLD, PRM (14 against their group); meaning line ready; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 17, No 84
@@ -178,7 +190,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22509 --by 'Christopher Joyce'`
 
-### 15. `cd/21566` Sometida a votación la propuesta de modificación, leída por Secretaría, presentada por el diputado Adelso de Jesús Ruben Contreras, que dice
+### 16. `cd/21566` Sometida a votación la propuesta de modificación, leída por Secretaría, presentada por el diputado Adelso de Jesús Ruben Contreras, que dice
 
 - **Why first (38 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split DXC-ALPAÍS, FP, PRM (19 against their group); meaning line ready.
 - **When / result:** 2025-07-31; Cámara de Diputados; Sí 21, No 108
@@ -190,7 +202,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/21566 --by 'Christopher Joyce'`
 
-### 16. `cd/21539` Sometida a votación la propuesta de modificación presentada por el diputado Ramón Antonio Raposo Rodríguez, que dice: ‘Eliminar el artículo 
+### 17. `cd/21539` Sometida a votación la propuesta de modificación presentada por el diputado Ramón Antonio Raposo Rodríguez, que dice: ‘Eliminar el artículo 
 
 - **Why first (38 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split DXC-ALPAÍS, FP, PLD, PRM (12 against their group); meaning line ready.
 - **When / result:** 2025-07-30; Cámara de Diputados; Sí 14, No 114
@@ -202,7 +214,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21539` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21539 --by 'Christopher Joyce'`
 
-### 17. `cd/17206` Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ariza, que dice: ‘Del artículo 1
+### 18. `cd/17206` Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya Suárez Ariza, que dice: ‘Del artículo 1
 
 - **Why first (38 points):** amendment-level (lower); tier 1; contested: 52-70; split DXC-FA, FP, PLD, PRM and 1 more (39 against their group); meaning line ready.
 - **When / result:** 2021-12-16; Cámara de Diputados; Sí 52, No 70
@@ -214,7 +226,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Sometida a votación la propuesta de modificación al informe presentada por la diputada Nelsa Shoraya))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/17206` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/17206 --by 'Christopher Joyce'`
 
-### 18. `cd/22516` Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. Modificar el artículo 110 de la
+### 19. `cd/22516` Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. Modificar el artículo 110 de la
 
 - **Why first (37 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split DXC-ALPAÍS, PLD, PRM (7 against their group); meaning line ready; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 7, No 104
@@ -226,7 +238,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: abortion-related; text not found)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/22516` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/22516 --by 'Christopher Joyce'`
 
-### 19. `cd/22511` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: "Eliminar el párraf
+### 20. `cd/22511` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: "Eliminar el párraf
 
 - **Why first (36 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split DXC-ALPAÍS, PRM (10 against their group); meaning line ready; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 10, No 90
@@ -238,30 +250,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22511 --by 'Christopher Joyce'`
 
-### 20. `cd/21558` Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Augusto Castillo Casado, Heribert
-
-- **Why first (36 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split FP, PRM (20 against their group); meaning line ready.
-- **When / result:** 2025-07-31; Cámara de Diputados; Sí 42, No 75
-- **On:** Sesión 003, Votación 032
-- **Area:** abortion
-- **Lobbies:** Sí: PRM 17, FP 12, PLD 7, DXC-ALPAÍS 2, PLR-PCR 2, PRD-PQDC 1, PRSC 1. No: PRM 72, FP 3
-- Meaning: **Sí** = adding a paragraph to article 184 so that freedom of thought, conscience and religion is respected, including conscientious objection; **No** = rejecting the new paragraph on freedom of thought, conscience and religion, leaving article 184 without it. _(read by the free session judge)_
-- **Proposed:** nothing: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Augusto Casti'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21558` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21558 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
 - **abortion** (123 waiting): #1 `cd/19858` 2024-07-09, 74 pts; #2 `cd/22540` 2026-07-20, 49 pts; #3 `cd/22507` 2026-07-18, 49 pts
-- **sex-based rights** (12 waiting): #17 `cd/17206` 2021-12-16, 38 pts; #44 `cd/16481` 2021-06-30, 24 pts; #49 `cd/22506` 2026-07-18, 14 pts
-- **parental rights and education** (5 waiting): #107 `sen/156/004` 2023-02-08, 5 pts; #108 `sen/2023-02-08/156/004` 2023-02-08, 5 pts; #126 `sen/2025-07-21/63/033` 2025-07-21, 3 pts
-- **free speech and civil liberties** (17 waiting): #41 `cd/22505` 2026-07-18, 25 pts; #60 `cd/22513` 2026-07-18, 10 pts; #65 `sen/2025-07-21/63/114` 2025-07-21, 10 pts
-- **religious freedom** (8 waiting): #44 `cd/16481` 2021-06-30, 24 pts; #57 `cd/22542` 2026-07-20, 10 pts; #65 `sen/2025-07-21/63/114` 2025-07-21, 10 pts
+- **sex-based rights** (12 waiting): #18 `cd/17206` 2021-12-16, 38 pts; #45 `cd/16481` 2021-06-30, 24 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 20 pts
+- **parental rights and education** (5 waiting): #63 `sen/2023-02-08/156/004` 2023-02-08, 15 pts; #90 `sen/2025-07-21/63/033` 2025-07-21, 10 pts; #95 `sen/2025-07-18/62/027` 2025-07-18, 10 pts
+- **free speech and civil liberties** (17 waiting): #42 `cd/22505` 2026-07-18, 25 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 20 pts; #50 `sen/2025-07-17/61/016` 2025-07-17, 20 pts
+- **religious freedom** (8 waiting): #45 `cd/16481` 2021-06-30, 24 pts; #49 `sen/2025-07-21/63/114` 2025-07-21, 20 pts; #57 `sen/2024-07-09/223/003` 2024-07-09, 15 pts
 - **marriage and family** (44 waiting): #2 `cd/22540` 2026-07-20, 49 pts; #3 `cd/22507` 2026-07-18, 49 pts; #9 `cd/22538` 2026-07-20, 41 pts
-- **surrogacy and embryology** (1 waiting): #43 `cd/16478` 2021-06-30, 24 pts
-- **migration** (31 waiting): #23 `cd/21552` 2025-07-30, 34 pts; #44 `cd/16481` 2021-06-30, 24 pts; #45 `cd/17219` 2021-12-16, 23 pts
-- **prostitution and trafficking** (24 waiting): #67 `sen/2025-05-13/46/015` 2025-05-13, 10 pts; #68 `sen/2025-05-06/45/016` 2025-05-06, 10 pts; #69 `sen/2025-05-02/44/004` 2025-05-02, 10 pts
-- **organ donation** (1 waiting): #130 `sen/2025-07-18/62/004` 2025-07-18, 3 pts
+- **surrogacy and embryology** (1 waiting): #44 `cd/16478` 2021-06-30, 24 pts
+- **migration** (31 waiting): #24 `cd/21552` 2025-07-30, 34 pts; #45 `cd/16481` 2021-06-30, 24 pts; #46 `cd/17219` 2021-12-16, 23 pts
+- **prostitution and trafficking** (24 waiting): #51 `sen/2025-05-13/46/015` 2025-05-13, 20 pts; #52 `sen/2025-05-06/45/016` 2025-05-06, 20 pts; #53 `sen/2025-05-02/44/004` 2025-05-02, 20 pts
+- **organ donation** (1 waiting): #94 `sen/2025-07-18/62/004` 2025-07-18, 10 pts
 
 ## How the points work
 
