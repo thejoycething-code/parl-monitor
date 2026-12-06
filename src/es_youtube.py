@@ -168,6 +168,37 @@ LATAM_CHANNELS = {
     "ve": ("UCpqNgxhtBcCk4mVIqz26W2w", "Asamblea Nacional de Venezuela", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
+# Regional parliaments, 6 December 2026 (Chris: "Try and solve for all these now", the regional parliaments of
+# Germany, Belgium, Italy, Brazil and Mexico): each one's own channel, whose sittings stream whole with the
+# chair's handover in the captions (checked on the Mini that day: the handovers counted in one sitting each).
+REGIONAL_CHANNELS = {
+    "de-by": ("UCg1puBbgpt6gTFEQNlifwZA", "Bayerischer Landtag", "de"),       # e.g. "94. Plenarsitzung der 19. Wahlperiode | Bayerischer Landtag"; 51 handovers heard
+    "de-be": ("UCxQc6GwaiSanFM7v5DypbTA", "Abgeordnetenhaus von Berlin", "de"),       # e.g. "3. Plenarsitzung im Abgeordnetenhaus von Berlin, 26.11.2026"; 22 handovers heard
+    "de-bb": ("UCCPttRaDpZZ2Rg14A4R9BGg", "Landtag Brandenburg", "de"),       # e.g. "41. Sitzung des Landtags Brandenburg vom 26.11.26"; 44 handovers heard
+    "de-mv": ("UCF486pXlF6uvhDE1JAYGxpg", "Landtag Mecklenburg-Vorpommern", "de"),       # e.g. "2. Sitzung des Landtages am 16.11.2026"; 9 handovers heard
+    "de-rp": ("UCYyuA9UB-Q3A8hVmkC2Rwzw", "Landtag Rheinland-Pfalz", "de"),       # e.g. "11. Plenarsitzung der 19. Wahlperiode am Donnerstag, 26. Nov"; 51 handovers heard
+    "de-sl": ("UC6jprv6etIRFhVhyExnWavA", "Landtag des Saarlandes", "de"),       # e.g. "Christina Baltes (SPD) TOP31 | 53. Landtagssitzung | 17. Wah"; 99 handovers heard
+    "de-th": ("UCCAO9JctC_kraxU_vFb-Ibw", "Thüringer Landtag", "de"),       # e.g. "62. Sitzung des 8. Thüringer Landtags"; 10 handovers heard
+    "be-dg": ("UCXmJRBzwseW35z2uARTGP_g", "Parlament der Deutschsprachigen Gemeinschaft", "de"),       # e.g. "10.12.2026 Plenarsitzung des Parlaments vom 10. Dezember 202"; 6 handovers heard
+    "be-vl": ("UCigqCZwb36Mv-ivZjQQdybg", "Vlaams Parlement", "nl"),       # e.g. "18-11-2026 - middagvergadering"; 28 handovers heard
+    "be-wal": ("UCUuYqgfbrMsn2Qx4TLXb_9A", "Parlement de Wallonie", "fr"),       # e.g. "Séance plénière du 02/12/2026 à 14:00"; 33 handovers heard
+    "it-cm": ("UC9lEB256a-l0bFj98W4tRUA", "Consiglio regionale della Campania", "it"),       # e.g. "Seduta Consiliare del 18 novembre 2026"; 31 handovers heard
+    "it-um": ("UCPDMep0aleov5DpTwArHIBA", "Assemblea legislativa dell'Umbria", "it"),       # e.g. "Seduta dell'Assemblea legislativa dell'Umbria 3 Dicembre 202"; 55 handovers heard
+    "it-bs": ("UC5zorEE9SezfD3kqsxo-nlA", "Consiglio regionale della Basilicata", "it"),       # e.g. "Seduta Consiglio Regionale della Basilicata"; 13 handovers heard
+    "br-ms": ("UCEdaprsWfgfUDh5joar1hCA", "Assembleia Legislativa de Mato Grosso do Sul", "pt"),       # e.g. "Sessão Plenária - 03/12/2026"; 6 handovers heard
+    "br-es": ("UCWooZZntqkVthzzjdHq0VRg", "Assembleia Legislativa do Espírito Santo", "pt"),       # e.g. "SESSÃO ORDINÁRIA INICIO AS 15 - 30/11/2026"; 31 handovers heard
+    "br-mt": ("UCIxlLEYzjWPLb_CXpc-e74w", "Assembleia Legislativa de Mato Grosso", "pt"),       # e.g. "Sessão Ordinária - 03/12/2026"; 17 handovers heard
+    "mx-hid": ("UCaQJkOtJ-zsWMp2N8nlIoKw", "Congreso del Estado de Hidalgo", "es"),       # e.g. "Sesión Ordinaria número 247"; 13 handovers heard
+    "mx-cmx": ("UCeHl2Kt98TzVx5EKDkoVzMQ", "Congreso de la Ciudad de México", "es"),       # e.g. "🔴 #EnVivo | Sesión Ordinaria | 03 de Diciembre de 2026"; 9 handovers heard
+    "mx-jal": ("UCDD75VAtofeUecAadTrmicA", "Congreso del Estado de Jalisco", "es"),       # e.g. "📍EN VIVO: Sesión Extraordinaria No. 113 | 04.12.26."; 5 handovers heard
+    "mx-que": ("UCh0LaTgeBvOl5tznVFS_JJg", "Legislatura del Estado de Querétaro", "es"),       # e.g. "🏛️ / Sesión Ordinaria del Pleno de la LXI Legislatura."; 12 handovers heard
+    "mx-oax": ("UCQqFv1hvsB9JNV4EZzMJvmA", "Congreso del Estado de Oaxaca", "es"),       # e.g. "🔺#EnVivo l Sesión Ordinaria de la #LXVILegislatura del Congr"; 50 handovers heard
+    "mx-gua": ("UC9pBq1RfWyJUfQw1HuqjzIA", "Congreso del Estado de Guanajuato", "es"),       # e.g. "Sesión Ordinaria 03/12/26"; 56 handovers heard
+    "mx-mic": ("UCbHagpecZow3mB0qsvb3i7g", "Congreso del Estado de Michoacán", "es"),       # e.g. "Sigue en vivo la Sesión Ordinaria del miércoles 02 de diciem"; 45 handovers heard
+    "mx-ver": ("UCdDeVZvOFdb7rIb3-7vCpNw", "Congreso del Estado de Veracruz", "es"),       # e.g. "Decimocuarta Sesión Ordinaria, 3 de diciembre de 2026"; 47 handovers heard
+    "mx-chh": ("UCvrY2Vs-6xoRmiXPoxkg0bw", "Congreso del Estado de Chihuahua", "es"),       # e.g. "🟡 229 Sesión Ordinaria del I Periodo Ordinario de Sesiones d"; 10 handovers heard
+}
+CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
 # stream, in English (5 December 2026, the coordinator's relay of Chris's "the UN and EU's various debates and
 # chambers"). Undated titles ("MEPs address rising security threats ..."): the stream's own date places them.
@@ -235,6 +266,33 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
+SITTING.update({
+    "de-by": r"Plenarsitzung der \d+\. Wahlperiode",
+    "de-be": r"Plenarsitzung im Abgeordnetenhaus",
+    "de-bb": r"Sitzung des Landtags Brandenburg",
+    "de-mv": r"Sitzung des Landtages",
+    "de-rp": r"Plenarsitzung der \d+\. Wahlperiode",
+    "de-sl": r"Landtagssitzung",
+    "de-th": r"Sitzung des \d+\. Th[üu]ringer Landtags",
+    "be-dg": r"Plenarsitzung des Parlaments",
+    "be-vl": r"vergadering$",
+    "be-wal": r"s[ée]ance pl[ée]ni[èe]re",
+    "it-cm": r"seduta consiliare",
+    "it-um": r"seduta dell'assemblea legislativa",
+    "it-bs": r"seduta consiglio regionale",
+    "br-ms": r"sess[aã]o plen[aá]ria",
+    "br-es": r"sess[aã]o ordin",
+    "br-mt": r"sess[aã]o ordin",
+    "mx-hid": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-cmx": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-jal": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-que": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-oax": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-gua": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-mic": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-ver": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-chh": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+})
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
           for cc, v in US_CHANNELS.items() if sum(1 for w in US_CHANNELS.values() if w[0] == v[0]) > 1}
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
@@ -242,7 +300,8 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
-           "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip"}
+           "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
+            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -278,6 +337,12 @@ def _run(args, timeout=300, lang=None):
     return got.stdout
 
 
+MONATE = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+          "November", "Dezember")
+MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre",
+        "novembre", "dicembre")
+MESES_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
+            "novembro", "dezembro")
 MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
          "noviembre", "diciembre")
 
@@ -320,6 +385,17 @@ def date_forms(day, cc=""):
     if cc == "br-senado":            # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
+    if cc in REGIONAL_CHANNELS and CHANNELS[cc][2] in ("de", "it", "pt"):
+        # the regional parliaments' own titles (6 December 2026): "26. November 2026", "26.11.26",
+        # "24 NOVEMBRE 2026", "03 de Dezembro de 2026", and Paraná's yearless "AO VIVO – 01/12 |"
+        month = {"de": MONATE, "it": MESI, "pt": MESES_PT}[CHANNELS[cc][2]][day.month - 1]
+        own = {"%d. %s %d" % (day.day, month, day.year), "%02d. %s %d" % (day.day, month, day.year),
+               "%d %s %d" % (day.day, month, day.year), "%02d %s %d" % (day.day, month, day.year),
+               "%d de %s de %d" % (day.day, month, day.year), "%02d de %s de %d" % (day.day, month, day.year),
+               "%02d.%02d.%02d" % (day.day, day.month, day.year % 100), "%02d.%02d.%d" % (day.day, day.month, day.year)}
+        if cc == "br-pr":
+            own.add("– %02d/%02d" % (day.day, day.month))
+        return own | date_forms(day)
     mes = MESES[day.month - 1]
     if cc == "cr":                   # "03 Diciembre 2026", and Costa Rica's "Setiembre"
         forms = set()
@@ -500,6 +576,53 @@ def mark_izvolite(words, i):
     return None
 
 
+def mark_parola(words, i):
+    """An Italian chair: "Ha la parola il consigliere Rossi", "Do la parola alla consigliera Bianchi" (the name
+    after), or "Consigliere Rossi, prego, ha la parola." (before); "chiedo la parola" from the floor is none."""
+    if _w(words, i) != "parola" or _w(words, i - 1) != "la":
+        return None
+    if _w(words, i - 2) in ("chiedo", "chiede", "chiesto"):
+        return None
+    nxt = _w(words, i + 1)
+    if nxt in ("il", "la", "al", "alla", "all", "allo", "ai", "a", "per", "l", "lei"):
+        return (0, 10)
+    return (8, 0) if _w(words, i - 2) in ("ha", "prego") else (6, 8)
+
+
+def mark_parole(words, i):
+    """A Belgian (francophone) chair: "La parole est à M. Dupont", "Je donne la parole à Mme Durant" (after),
+    or "Monsieur Dupont, vous avez la parole." / "M. Dupont a la parole." (before)."""
+    if _w(words, i) != "parole" or _w(words, i - 1) != "la":
+        return None
+    if _w(words, i - 2) in ("demande", "demandez", "demander"):
+        return None
+    nxt = _w(words, i + 1)
+    if nxt in ("est", "a", "au", "aux", "pour"):
+        return (0, 10)
+    return (8, 0) if _w(words, i - 2) in ("avez", "a") else (6, 8)
+
+
+def mark_woord(words, i):
+    """A Flemish chair: "Het woord is aan de heer Peeters", "Ik geef het woord aan mevrouw Jansen" (after), or
+    "Mevrouw Jansen heeft het woord." (before); "ik vraag het woord" from the floor is none."""
+    if _w(words, i) != "woord" or _w(words, i - 1) != "het":
+        return None
+    if _w(words, i - 2) in ("vraag", "vraagt", "gevraagd"):
+        return None
+    if _w(words, i + 1) in ("is", "aan", "gaat", "voor"):
+        return (0, 10)
+    return (8, 0) if _w(words, i - 2) in ("heeft", "hebt") else (6, 8)
+
+
+def mark_voz(words, i):
+    """A Mexican state congress's chair: "se concede el uso de la voz al diputado Carlos Ruiz", "Se concede la
+    palabra a la diputada Cynthia Delgado", "tiene el uso de la palabra el diputado Roberto Medina" (the name
+    after); "si desean hacer uso de la voz" names no one."""
+    if _w(words, i) not in ("voz", "palabra") or _w(words, i - 1) != "la":
+        return None
+    return (0, 10) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -507,7 +630,8 @@ def mark_change(words, i):
 
 
 MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
-           "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor}
+           "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor,
+           "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

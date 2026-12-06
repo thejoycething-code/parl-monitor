@@ -639,3 +639,32 @@ sitting of the last week not yet heard, newest first, within five hours, and kee
 those words at once (src/es_youtube.py, cc "hr"); a sitting not yet heard is said so. Install once on the
 Mini: cp ops/launchd/net.citizengo.parlmonitor.hr-sabor-transcribe.plist to ~/Library/LaunchAgents, then
 launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.hr-sabor-transcribe.plist.
+
+## The regional parliaments by name (6 December 2026)
+
+Chris, 6 December 2026: "Try and solve for all these now", the regional parliaments included. Each one below
+streams its plenary sittings whole on its own YouTube channel, and one sitting each was checked on the Mini for
+the chair's handover in YouTube's captions (src/es_youtube.py `REGIONAL_CHANNELS`; the count is in the code).
+Asked by name and day ("clip Raymond Höppner on 26 November, Landtag Rheinland-Pfalz"), under fair dealing in
+house style, credited to the parliament. The handovers: German "erteile ich X das Wort" / "X hat das Wort"
+(mark_wort), Flemish "X heeft het woord" / "Het woord is aan X" (mark_woord), French "La parole est à X" /
+"X, vous avez la parole" (mark_parole), Italian "Concedo la parola al consigliere X" (mark_parola),
+Brazilian "Com a palavra o deputado X" (mark_palavra), Mexican "se concede el uso de la voz al diputado X"
+(mark_voz).
+
+- **Germany**: Bayern, Berlin (the Abgeordnetenhaus, in three parts a sitting), Brandenburg, Mecklenburg-
+  Vorpommern, Rheinland-Pfalz, Thüringen; the Saarland posts each speech as a video of its own ("Christina Baltes
+  (SPD) TOP31 | 53. Landtagssitzung | 19.11.2026"), so the whole video is the clip.
+- **Belgium**: the Flemish Parliament (its plenaries are the sittings with no committee suffix; its own site's
+  robots.txt names Claude's agents and is never read), Wallonia, the German-speaking Community.
+- **Italy**: Campania, Umbria, Basilicata (undated: the stream's own date).
+- **Brazil**: Espírito Santo, Mato Grosso, Mato Grosso do Sul.
+- **Mexico**: Mexico City, Hidalgo, Jalisco, Querétaro, Oaxaca, Guanajuato, Michoacán, Veracruz, Chihuahua.
+
+Found on their own channels but not built, because the sitting checked carried no captions (a long stream often
+gets none) or no handover heard: Hessen (per-item clips without captions), the Fédération Wallonie-Bruxelles,
+Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
+Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
+the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
+Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.

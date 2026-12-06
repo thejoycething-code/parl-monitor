@@ -1,0 +1,86 @@
+"""The regional parliaments by name (6 December 2026): each one's own channel, the chair's handover in its
+language (src/es_youtube.py REGIONAL_CHANNELS, the mark_* functions), routed by name (src/file_clips.NAMED)."""
+
+import datetime
+import unittest
+
+from src import es_youtube as yt
+from src import file_clips as fc
+
+
+def said(text, t0=0.0, step=0.5):
+    return [(t0 + k * step, w) for k, w in enumerate(text.split())]
+
+
+class Handovers(unittest.TestCase):
+    def one(self, cc, text, name):
+        got = yt.turns_en(said(text), name, marker=yt.MARKERS[cc])
+        self.assertEqual(1, len(got), (cc, got))
+        return got[0]
+
+    def test_german(self):   # Rheinland-Pfalz, 26 November 2026
+        self.one("de-rp", "Vielen Dank. Für die CDU-Fraktion erteile ich Raymond Höppner das Wort. Sehr geehrter Herr "
+                 + "Präsident, liebe Kolleginnen " * 8 + "Vielen Dank. Für die SPD hat jetzt Frau Anna Weber das Wort. Danke",
+                 "Raymond Höppner")
+
+    def test_flemish(self):   # Vlaams Parlement, 18 November 2026
+        self.one("be-vl", "Collega Blankart heeft het woord. Ja, dank u wel mevrouw de voorzitter "
+                 + "wonen is duur " * 20 + "Het woord is aan de heer Peeters. Dank u", "Ann Blankart")
+
+    def test_french(self):
+        a, _b = self.one("be-wal", "Merci. La parole est à M. Dupont. Monsieur le Président, chers collègues "
+                         + "la Wallonie " * 20 + "Merci. Madame Durant, vous avez la parole. Merci", "Jean Dupont")
+        self.assertGreater(a, 3)
+
+    def test_italian(self):   # Campania, 18 November 2026
+        self.one("it-cm", "Concedo la parola al consigliere Petracca per l'illustrazione. Grazie presidente "
+                 + "la sanità campana " * 20 + "Ha la parola la consigliera Bianchi. Grazie", "Maurizio Petracca")
+
+    def test_italian_floor_request_is_no_handover(self):
+        self.assertIsNone(yt.mark_parola(said("Presidente chiedo la parola"), 3))
+
+    def test_brazilian(self):   # Espírito Santo, 30 November 2026
+        self.one("br-es", "Com a palavra o deputado João Coser. Senhor Presidente, peço " + "a saúde " * 20
+                 + "Com a palavra o deputado Pazolini. Obrigado", "João Coser")
+
+    def test_mexican(self):   # Veracruz, 3 December 2026
+        self.one("mx-ver", "se le concede el uso de la voz al diputado Carlos Marcelo Ruiz Sánchez, hasta por cinco "
+                 "minutos " + "la seguridad " * 20 + "Se concede la palabra a la diputada Ana López. Gracias",
+                 "Carlos Marcelo Ruiz Sánchez")
+        self.assertIsNone(yt.mark_voz(said("si desean hacer uso de la voz sírvanse indicarlo"), 6))
+
+
+class Routing(unittest.TestCase):
+    def test_named_ahead_of_their_countries(self):
+        for text, cc in (("clip Raymond Höppner on 26 November, Landtag Rheinland-Pfalz", "de-rp"),
+                         ("clip Ann Blankart on 18 November, Vlaams Parlement", "be-vl"),
+                         ("clip Maurizio Petracca on 18 November, Campania regional council", "it-cm"),
+                         ("clip João Coser on 30 November, Espírito Santo assembly", "br-es"),
+                         ("clip Ana López on 3 December, Congreso de la Ciudad de México", "mx-cmx"),
+                         ("clip Ana López on 3 December, Mexico's Chamber of Deputies", "mx"),
+                         ("clip Ana López on 3 December, the Bundestag", "de")):
+            self.assertEqual(cc, fc.named_country(text), text)
+        self.assertNotEqual("mx-hid", fc.named_country("clip Anne Hidalgo on 3 December, Paris"))
+
+    def test_each_has_its_source_and_style(self):
+        src = fc.sources()
+        for cc, (channel, _house, lang) in yt.REGIONAL_CHANNELS.items():
+            self.assertEqual(("youtube", channel, lang), (src[cc]["fetch"], src[cc]["channel"], src[cc]["language"]))
+            self.assertIn(cc, yt.MARKERS)
+            self.assertIn(cc, yt.SITTING)
+            self.assertIn(cc, fc.NAMES)
+
+    def test_their_titles_dated(self):
+        d = datetime.date(2026, 11, 26)
+        for cc, title in (("de-rp", "11. Plenarsitzung der 19. Wahlperiode am Donnerstag, 26. November 2026, 09:30 Uhr"),
+                          ("de-bb", "41. Sitzung des Landtags Brandenburg vom 26.11.26"),
+                          ("it-cm", "Seduta Consiliare del 26 novembre 2026"),
+                          ("mx-gua", "Sesión Ordinaria  26/11/26")):
+            self.assertTrue(yt.on_day([("a", title)], d, cc), cc)
+        self.assertTrue(yt.on_day([("a", "18-11-2026 - middagvergadering")], datetime.date(2026, 11, 18), "be-vl"))
+        self.assertFalse([t for t in ["10-12-2026 - ochtendvergadering (ECO)"] if __import__("re").search(yt.SITTING["be-vl"], t, 2)])
+        self.assertFalse(__import__("re").search(yt.SITTING["mx-cmx"], "Sesión Ordinaria de la Comisión de Salud", 2))
+
+
+if __name__ == "__main__":
+    unittest.main()
