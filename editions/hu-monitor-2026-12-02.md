@@ -173,7 +173,7 @@ None of the 13 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-12-02, 106 in the window, 106 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-12-02, 407 in the window, 26 on our ground.
 - Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 2 December 2026.
+- Store last read 5 December 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.

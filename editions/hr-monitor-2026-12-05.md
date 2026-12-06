@@ -77,7 +77,7 @@ None of the 8 watched item(s) moved in this edition's period.
 - Classification reads agenda titles only: Criminal Code and Health Care Act amendments are title-blind, and opposition bills are scanned PDFs (OCR is a later phase, X7).
 - Amendments are not voted by roll call in the Sabor's service; items voted with no recorded vote (mostly unanimous) carry no positions.
 - The week ahead is the current session's agenda: items on our ground not yet voted.
-- Questions: 5 batch(es) read in the window, 14314 questions in them, 4 on our ground.
+- Questions: 6 batch(es) read in the window, 14205 questions in them, 4 on our ground.
 - Week ahead (the Sabor's announcements (Najave) and the plenary's agenda): read 5 December 2026, 29 point(s), 1 on our ground or watched; the agenda reaches 15 December 2026; next sitting 8 December 2026. 10 committee sitting(s) announced.
 - **Left out by the noise filters** (config/edition-noise-hr.yaml, config/edition-mute-hr.yaml; never a watched item): nothing.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).

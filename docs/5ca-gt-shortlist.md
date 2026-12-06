@@ -1,12 +1,38 @@
 # Guatemala 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 5 readings waiting in `config/gt_stance.yaml` (0 proposed, 0 procedural, 5 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-gt-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-06, by rules, no AI call. **This list confirms nothing.** It ranks the 21 readings waiting in `config/gt_stance.yaml` (2 proposed, 0 procedural, 19 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-gt-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
-## Top 5
+**All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-### 1. `gt-49415` APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607
+    python3 tools/country_5ca.py --cc gt --confirm gt-34613 gt-34598 --by 'Christopher Joyce'
+
+## Top 20
+
+### 1. `gt-34613` APROBACIÓN DE LA REDACCIÓN FINAL CON EL FONDO DE REVISIÓN INCORPORADO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (80 points):** a vote on the whole text; the last such vote on its bill; watched bill 5272; values proposed: one tick to sign; meaning line ready.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to pass 5272 (Ley para la Protección de la Vida y la Familia) as a whole; **En contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** A favor +2, En contra -2
+  - Voted A favor on 5272 (Ley para la Protección de la Vida y la Familia): for passing it, with CitizenGO's position.
+- **Auto-check:** left for a person: not placeable (no recorded tally)
+- **Sign:** `python3 tools/country_5ca.py --cc gt --confirm gt-34613 --by 'Christopher Joyce'`
+
+### 2. `gt-34598` APROBACIÓN EN TERCER DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (70 points):** a vote on the whole text; watched bill 5272; values proposed: one tick to sign; meaning line ready.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to pass 5272 (Ley para la Protección de la Vida y la Familia) as a whole; **En contra** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** A favor +2, En contra -2
+  - Voted A favor on 5272 (Ley para la Protección de la Vida y la Familia): for passing it, with CitizenGO's position.
+- **Auto-check:** left for a person: not placeable (no recorded tally)
+- **Sign:** `python3 tools/country_5ca.py --cc gt --confirm gt-34598 --by 'Christopher Joyce'`
+
+### 3. `gt-49415` APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607
 
 - **Why first (20 points):** watched bill 6607.
 - **When / result:** 2025-08-12; congreso; A favor 114, En contra 24
@@ -17,7 +43,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607'): rea))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49415` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49415 --by 'Christopher Joyce'`
 
-### 2. `gt-49416` APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607
+### 4. `gt-49416` APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607
 
 - **Why first (20 points):** watched bill 6607.
 - **When / result:** 2025-08-12; congreso; A favor 111, En contra 27
@@ -28,7 +54,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49416` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49416 --by 'Christopher Joyce'`
 
-### 3. `gt-49417` APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE D
+### 5. `gt-49417` APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE D
 
 - **Why first (20 points):** amendment-level (lower); watched bill 6607; meaning line ready.
 - **When / result:** 2025-08-12; congreso; A favor 112, En contra 29
@@ -39,7 +65,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON L))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49417` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49417 --by 'Christopher Joyce'`
 
-### 4. `gt-49418` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
+### 6. `gt-49418` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
 
 - **Why first (20 points):** amendment-level (lower); watched bill 6607; meaning line ready.
 - **When / result:** 2025-08-12; congreso; A favor 114, En contra 26
@@ -50,7 +76,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APRO))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49418` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49418 --by 'Christopher Joyce'`
 
-### 5. `gt-49419` APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
+### 7. `gt-49419` APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607
 
 - **Why first (20 points):** watched bill 6607.
 - **When / result:** 2025-08-12; congreso; A favor 109, En contra 31
@@ -61,9 +87,143 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-49419` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-49419 --by 'Christopher Joyce'`
 
+### 8. `gt-34599` APROBACIÓN DEL CAPÍTULO I QUE CONTIENE LOS ARTÍCULOS DEL 1 AL 2 INCLUSIVE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5
+
+- **Why first (15 points):** watched bill 5272.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('APROBACIÓN DEL CAPÍTULO I QUE CONTIENE LOS ARTÍCULOS DEL 1 AL 2 INCLUSIVE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DEL CAPÍTULO I QUE CONTIENE LOS ARTÍCULOS DEL 1 AL 2 INCLUSIVE DEL PROYECTO))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34599` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34599 --by 'Christopher Joyce'`
+
+### 9. `gt-34607` APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (15 points):** watched bill 5272.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34607` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34607 --by 'Christopher Joyce'`
+
+### 10. `gt-34611` APROBACIÓN DE MOCIÓN DE REVISIÓN 5272
+
+- **Why first (15 points):** watched bill 5272.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN DE REVISIÓN 5272'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN DE REVISIÓN 5272'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34611` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34611 --by 'Christopher Joyce'`
+
+### 11. `gt-34612` APROBACIÓN DE FONDO DE REVISIÓN DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (15 points):** watched bill 5272.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('APROBACIÓN DE FONDO DE REVISIÓN DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DE FONDO DE REVISIÓN DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIAT))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34612` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34612 --by 'Christopher Joyce'`
+
+### 12. `gt-9271` APROBACIÓN DE MOCIÓN PRIVILEGIADA (RETIRO DE DISCUSIÓN DE LA INICIATIVA 5272)
+
+- **Why first (15 points):** watched bill 5272.
+- **When / result:** 2018-02-20; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN PRIVILEGIADA (RETIRO DE DISCUSIÓN DE LA INICIATIVA 5272)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN PRIVILEGIADA (RETIRO DE DISCUSIÓN DE LA INICIATIVA 5272)'): read ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-9271` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-9271 --by 'Christopher Joyce'`
+
+### 13. `gt-34600` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 10 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 10 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 10 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 10 DEL PROYECTO DE DECRETO QUE DISPONE AP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34600` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34600 --by 'Christopher Joyce'`
+
+### 14. `gt-34601` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 12 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 12 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 12 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 12 DEL PROYECTO DE DECRETO QUE DISPONE AP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34601` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34601 --by 'Christopher Joyce'`
+
+### 15. `gt-34602` APROBACIÓN DEL CAPÍTULO II QUE CONTIENE LOS ARTÍCULOS DEL 3 AL 13 INCLUSIVE CON LAS ENMIENDAS INCORPORADAS DEL PROYECTO DE DECRETO QUE DISPO
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DEL CAPÍTULO II QUE CONTIENE LOS ARTÍCULOS DEL 3 AL 13…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DEL CAPÍTULO II QUE CONTIENE LOS ARTÍCULOS DEL 3 AL 13 INCLUSIVE CON LAS ENMIENDAS INCORPORADAS DEL PROYECTO '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DEL CAPÍTULO II QUE CONTIENE LOS ARTÍCULOS DEL 3 AL 13 INCLUSIVE CON LAS ENMIENDAS INCORP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34602` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34602 --by 'Christopher Joyce'`
+
+### 16. `gt-34603` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 15 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 15 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 15 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 15 DEL PROYECTO DE DECRETO QUE DISPONE AP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34603` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34603 --by 'Christopher Joyce'`
+
+### 17. `gt-34604` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 18 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 18 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 18 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 18 DEL PROYECTO DE DECRETO QUE DISPONE AP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34604` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34604 --by 'Christopher Joyce'`
+
+### 18. `gt-34605` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 19 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 19 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 19 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN PARCIAL AL ARTÍCULO 19 DEL PROYECTO DE DECRETO QUE DISPONE AP))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34605` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34605 --by 'Christopher Joyce'`
+
+### 19. `gt-34606` APROBACIÓN DEL CAPÍTULO III QUE CONTIENE LOS ARTÍCULOS DEL 14 AL 21 INCLUSIVE CON LAS ENMIENDAS INCORPORADAS DEL PROYECTO DE DECRETO QUE DIS
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DEL CAPÍTULO III QUE CONTIENE LOS ARTÍCULOS DEL 14 AL 21…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DEL CAPÍTULO III QUE CONTIENE LOS ARTÍCULOS DEL 14 AL 21 INCLUSIVE CON LAS ENMIENDAS INCORPORADAS DEL PROYECT'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DEL CAPÍTULO III QUE CONTIENE LOS ARTÍCULOS DEL 14 AL 21 INCLUSIVE CON LAS ENMIENDAS INCO))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34606` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34606 --by 'Christopher Joyce'`
+
+### 20. `gt-34609` APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 14 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 5272
+
+- **Why first (8 points):** amendment-level (lower); watched bill 5272; meaning line quotes the source.
+- **When / result:** 2022-03-08; congreso
+- **Area:** abortion, sex-based rights, parental rights and education, marriage and family
+- Meaning: **A favor** = to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 14 DEL…”) on 5272 (Ley para la Protección de la Vida y la Familia); **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 14 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA D'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 14 DEL PROYECTO DE DECRETO QUE DISPONE APR))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `gt-34609` in config/gt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc gt --confirm gt-34609 --by 'Christopher Joyce'`
+
 ## By area (rank in the whole list)
 
-- **religious freedom** (5 waiting): #1 `gt-49415` 2025-08-12, 20 pts; #2 `gt-49416` 2025-08-12, 20 pts; #3 `gt-49417` 2025-08-12, 20 pts
+- **abortion** (16 waiting): #1 `gt-34613` 2022-03-08, 80 pts; #2 `gt-34598` 2022-03-08, 70 pts; #8 `gt-34599` 2022-03-08, 15 pts
+- **sex-based rights** (16 waiting): #1 `gt-34613` 2022-03-08, 80 pts; #2 `gt-34598` 2022-03-08, 70 pts; #8 `gt-34599` 2022-03-08, 15 pts
+- **parental rights and education** (16 waiting): #1 `gt-34613` 2022-03-08, 80 pts; #2 `gt-34598` 2022-03-08, 70 pts; #8 `gt-34599` 2022-03-08, 15 pts
+- **religious freedom** (5 waiting): #3 `gt-49415` 2025-08-12, 20 pts; #4 `gt-49416` 2025-08-12, 20 pts; #5 `gt-49417` 2025-08-12, 20 pts
+- **marriage and family** (16 waiting): #1 `gt-34613` 2022-03-08, 80 pts; #2 `gt-34598` 2022-03-08, 70 pts; #8 `gt-34599` 2022-03-08, 15 pts
 
 ## How the points work
 

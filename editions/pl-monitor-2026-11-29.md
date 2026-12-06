@@ -132,7 +132,7 @@ None of the 46 watched item(s) moved in this edition's period.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Dziennik Ustaw rozporządzenia and the government's draft regulations (mirrored from gov docs): read 2026-11-29, 1 in the window, 1 on our ground.
 - Big dates are rows the free session judge scored 3 (6 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 29 November 2026.
+- Store last read 5 December 2026.
 - The Senate is not collected (PL2: the gap is accepted).
 - The week ahead is the Sejm's agenda for its next sittings: a point is dated to its sitting's first day, and points the Marshal may add are marked.
 - The sixteen voivodeship assemblies (sejmiki) have their own section above, with its own coverage lines (docs/poland-regions-scope.md).

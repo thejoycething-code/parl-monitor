@@ -107,7 +107,7 @@ Leading:
 - **Recorded vote** · 2026Z26461 · 1 Dec · religious freedom · tier 1
   *Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van goederen uit de Westelijke Jordaanoever*
   Motion 2026Z26461, in dossier 37020-XVII: Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027. Its areas come from the bill or dossier it belongs to, not its own words.
-  Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+  Meaning: **Voor** = a Yes supported a motion asking the government to explore exempting personal religious keepsakes from the West Bank import ban, during the 2027 budget debate; **Tegen** = a No voted against the motion, so the government was not asked to explore that exemption. _(read by the free session judge)_
   Tally: 42 for, 107 against (show of hands, seats); result as recorded: “Verworpen”
   By fractie (seats): for PVV (19), JA21 (9), Groep Markuszower (7), BBB (3), SGP (3), Keijzer (1); against D66 (26), VVD (22), PRO (20), CDA (18), FVD (7), ChristenUnie (3), DENK (3), PvdD (3), SP (3), 50PLUS (2).
   Member positions: 508 DERIVED from the group vote (fractie vote; every member the store lists under that fractie, former members included; X5), not recorded per member.

@@ -1,12 +1,12 @@
 # Mexico 5CA: readings to sign
 
-Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched and tier-1 votes, by rules, never by a model. **Nothing here places anyone until it is confirmed**: automatically on Chris's delegation when every check passes (11 October 2026, `--auto-confirm`), otherwise by a named person.
+Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched and tier-1 votes, by rules, never by a model. **Nothing here places anyone until it is confirmed**: automatically on Chris's delegation when every check passes (11 October 2026, `--auto-confirm`), otherwise by a named person. Senate roll calls from Gobernación's SIL. * One senator's vote on that division is unknown (SIL's list falls one short of its own tally); the names listed are trusted.
 
 **To amend any reading** (a signer for mx in `config/stance_signers.yaml`): `python3 tools/country_5ca.py --cc mx --amend KEY --yea N --nay N --by NAME --why "..."`, or `--take-out` instead of the values to put it out of play. An amended reading is never touched by the automation again.
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc mx --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/mx_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (0 automatically). 45 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 5 procedural (evidence only), 16 need reading, 0 confirmed (0 automatically). 47 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -51,6 +51,8 @@ Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (
 
 ## Needs reading (no box: write the values first)
 
+- `sen-66-5036730-5037499` 2026-03-11 Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley G [other]: The kind of vote could not be read from its wording ('Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General par'): read the question put, then write yea/nay.
+- `sen-65-4752143-4752491` 2024-04-25 Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancion [other]: The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancionar y Errad'): read the question put, then write yea/nay.
 - `dip-64-158` 2019-04-30 DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA DE PROHIB [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/1090: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA D
   - Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
 - `dip-64-23` 2018-11-28 DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/373: CitizenGO's position on 'DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA 
@@ -82,9 +84,11 @@ Counts: 1 proposed, 5 procedural (evidence only), 14 need reading, 0 confirmed (
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `sen-66-5146374-5147018` 2026-09-29 Con proyecto de decreto por el que reforma y adiciona los artículos 82, 116 y 122 de la Constitución Política 
 - `dip-66-299` 2026-09-22 DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS
 - `dip-66-298` 2026-09-22 DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS
 - `dip-66-281` 2026-04-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO
+- `sen-65-4747012-4748987` 2024-04-23 Con proyecto de decreto que adiciona un tercer párrafo al artículo 314 y un tercer párrafo al artículo 1144 de
 - `dip-64-734` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
 - `dip-64-733` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
 - `dip-64-709` 2021-03-25 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 2 Y 28 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO 
