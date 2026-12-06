@@ -58,8 +58,8 @@ _Národná rada Slovenskej republiky. Edition 11, covering 25 November 2026 to 1
   *66. schôdza NR SR (9. volebné obdobie) [Parlament SR / Civis Actum, automatický prepis]*
   2 speeches on our ground, each matched in its own words: Drucker, Tomáš, Dušenka, Igor.
   _Judge 2/3: Plenary speeches frame hate-speech rules as censorship and question the presumption of innocence. Identify the bill under debate before deciding its relevance._
-  Drucker, Tomáš: “Tento zákon pružne reaguje na schopnosť našich súčasných existujúcich inštitúcií oveľa lepšie medzi sebou spolupracovať. Tak ako som vám povedal viackrát, našou ambíciou nebolo vytvoriť nejakú novú organizáciu, novú štruktúru, ale využiť tých, ktorí v tomto...”
-  Dušenka, Igor (SLOVENSKO): “...šuflíka. A tu treba vidieť aj takú tú, neviem, ako to nazvať, dvojtvárnosť alebo cenzúru, keď rad-radom predstavitelia koalície donekonečna vykrikujú, že prezumpcia neviny, prezumpcia neviny, či je obvinený alebo obžalovaný, či už sa súd ťahá...”
+  Drucker, Tomáš: Argued that the law, which uses existing institutions rather than a new structure, is needed now to protect schools and children (“Tento zákon pružne reaguje na schopnosť našich súčasných existujúcich inštitúcií oveľa lepšie medzi sebou spolupracovať…”)
+  Dušenka, Igor (SLOVENSKO): Argued that the bill increases repression against Roma, who often cannot attend school or meet attendance requirements, and that the government uses repression against the most vulnerable (“...šuflíka. A tu treba vidieť aj takú tú, neviem, ako to nazvať, dvojtvárnosť alebo cenzúru, keď rad-radom predstavitel…”)
   [Source](http://tv.nrsr.sk/archiv/schodza/9/66?id=380995)
 
 ### Watchlist

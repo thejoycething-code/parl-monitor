@@ -33,7 +33,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 11, covering 26 N
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Sun 22 Nov | ORSZÁGGYŰLÉS | [A/1140](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D): *Hogyan segítik az egymásra épülő rendszerek a családokat?* | Ferenczi Gábor (TISZA) asked a state secretary at the Social and Family Affairs Ministry how interlinked support systems help families. The record lists the discussion as closed, and the question concerns family support, relevant to marriage and family policy. |
+| Sun 22 Nov | ORSZÁGGYŰLÉS | [A/1140](https://www.parlament.hu/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%222b8cdf09-9825-4fd4-8b9c-fcdd06f70aee%22%7D): *Hogyan segítik az egymásra épülő rendszerek a családokat?* | On 22 November 2026 Ferenczi Gábor (TISZA) submitted an urgent question, put to a state secretary of the Ministry of Social and Family Affairs, asking how interlinked systems help families. The record marks the question's discussion as closed on 2 December 2026 but gives no answer, and the question bears on marriage and family, as it concerns how systems support families. |
 
 ## Government publications
 

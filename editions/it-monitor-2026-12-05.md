@@ -122,20 +122,20 @@ Leading:
   *Discussione del disegno di legge: Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile (A.C. 3159-A ​)*
   1 speech on our ground, each matched in its own words: DEVIS DORI.
   _Judge 1/3: The juvenile crime decree mentions sex education only as an analogy for age of consent. No education measure is voted, so keep this as background._
-  DEVIS DORI (AVS): “...vita: ad esempio, mediante l'espressione del consenso per seguire le lezioni di educazione sessuale o di votare, ad esempio dai 16 anni in poi. Quindi, di fatto, è maturo da un punto di vista penale ma, sotto tanti altri punti di vista -fosse...”
+  DEVIS DORI (AVS): Dori argued that the government sent no minister to the debate on the juvenile crime decree, and that such decrees are ineffective and treat law as a threat (“...vita: ad esempio, mediante l'espressione del consenso per seguire le lezioni di educazione sessuale o di votare, ad…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico#sed0757.stenografico.tit00030.sub00010.int00200)
 - **Debate** · debate-675f8df47f35 · 4 Dec · marriage and family · tier 1
   *Svolgimento di interpellanze urgenti: Intendimenti e iniziative di competenza in merito alla rete dei punti nascita, con particolare riferimento alle aree interne e alla Regione Basilicata - n. 2-01001*
   2 speeches on our ground, each matched in its own words: PAOLO BARELLI, ARNALDO LOMUTI.
   _Judge 1/3: This interpellation on maternity unit closures touches birth rates only indirectly. Keep it as background for the Italian family file, as no bill or vote is attached._
-  PAOLO BARELLI, Sottosegretario di Stato alla Presidenza del Consiglio dei ministri: “...con riferimento all'impatto delle chiusure dei punti nascita in relazione alla denatalità e allo spopolamento delle aree interne, il Ministero precisa che i dati disponibili evidenziano un costante decremento delle nascite presso il punto nascita...”
-  ARNALDO LOMUTI (M5S): “...e perché nascono sempre meno bambini. Ma quale politica per contrastare la denatalità noi possiamo immaginare, se togliamo alle famiglie anche le garanzie fondamentali per affrontare una gravidanza o un parto? E attenzione, perché noi non...”
+  PAOLO BARELLI, Sottosegretario di Stato alla Presidenza del Consiglio dei ministri: Barelli said births at birth units are declining steadily, and the government's commitment is to keep safety standards in derogation cases, not to lower the 500-birth threshold (“...con riferimento all'impatto delle chiusure dei punti nascita in relazione alla denatalità e allo spopolamento delle…”)
+  ARNALDO LOMUTI (M5S): Lomuti expressed deep disappointment that the government gave technical explanations rather than a political commitment, and asked where the updated criteria promised in 2023 are (“...e perché nascono sempre meno bambini. Ma quale politica per contrastare la denatalità noi possiamo immaginare, se to…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0757&tipo=stenografico#sed0757.stenografico.tit00020.sub00030.int00060)
 - **Debate** · debate-9424c752bb94 · 2 Dec · free speech and civil liberties · tier 1
   *Interventi di fine seduta*
   1 speech on our ground, each matched in its own words: DARIO CAROTENUTO.
   _Judge 1/3: This end-of-session remark concerns RAI News editing a report. It is about public broadcaster practice, not online speech rules, so keep it as background._
-  DARIO CAROTENUTO (M5S): “...sufficiente dalla direzione di Rai News che, evidentemente, davanti a tanta libertà di stampa, sarà andata nel panico. Così, a poche ore dalla messa in onda del servizio, questo è stato rappezzato: domande tagliate tutte, tranne una, e al loro...”
+  DARIO CAROTENUTO (M5S): Carotenuto argued that Rai News edited a journalist's report on building abuses linked to a Fratelli d'Italia figure, and called this interference (“...sufficiente dalla direzione di Rai News che, evidentemente, davanti a tanta libertà di stampa, sarà andata nel panic…”)
   [Source](https://www.camera.it/leg19/410?idSeduta=0756&tipo=stenografico#sed0756.stenografico.tit00150.int00040)
 
 ### Regional councils
