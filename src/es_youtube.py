@@ -168,6 +168,18 @@ LATAM_CHANNELS = {
     "ve": ("UCpqNgxhtBcCk4mVIqz26W2w", "Asamblea Nacional de Venezuela", "es"),
 }
 CHANNELS.update(LATAM_CHANNELS)
+# National chambers on their own channels, 6 December 2026 (Chris: "Try and solve for all these now"), whose
+# automatic captions carry the chair's handover (checked on the Mini that day): the Senado ("Sesión Plenaria -
+# 30/09/2026 - 9 h - castellano", the floor sound in Spanish, not its "sonido sala"; 14 handovers heard in one
+# afternoon: "tiene la palabra el senador Hernando García", "senador Gaseni Blanch. Tiene la palabra."), the
+# Câmara dos Deputados ("Plenário - 3/12/26", or named by its business; 23 heard: "concedo a palavra à eminente
+# deputada Soraia Santos") and the Sénat (undated titles; 43 heard: "la parole est à monsieur Xavier Iacovelli")
+NATIONAL_CHANNELS = {
+    "es-senado": ("UCvux6CMNQuTBRZn3aaoTH7w", "Senado de España", "es"),
+    "br": ("UC-ZkSRh-7UEuwXJQ9UMCFJA", "Câmara dos Deputados", "pt"),
+    "fr-senat": ("UCK5wDULXMDasfob_yHPI2rQ", "Sénat", "fr"),
+}
+CHANNELS.update(NATIONAL_CHANNELS)
 # Regional parliaments, 6 December 2026 (Chris: "Try and solve for all these now", the regional parliaments of
 # Germany, Belgium, Italy, Brazil and Mexico): each one's own channel, whose sittings stream whole with the
 # chair's handover in the captions (checked on the Mini that day: the handovers counted in one sitting each).
@@ -274,6 +286,9 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "es-senado": r"sesi[oó]n plenaria(?!.*sonido sala)",
+    "br": r"plen[aá]rio|sess[aã]o (deliberativa|solene|ordin|extraordin)|\bc[aâ]mara (aprova|vota|analisa|debate)|\bdeputados (aprovam|votam|analisam|debatem)|\baprovad[ao]s?\b",
+    "fr-senat": r"^(?!.*(audition|hearing|press|conf[ée]rence|interview|entretien)).*(questions|discussion|s[ée]ance|projet de loi|proposition de loi|d[ée]bat|debate|\bbill\b|budget)",
     "de-he": r"Plenarsitzung",
     "mx-sin": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "mx-tam": r"sesi[oó]np[uú]blicaordinaria|sesi[oó]n p[uú]blica ordinaria",
@@ -315,7 +330,7 @@ RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
-            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax"}
+            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -408,7 +423,7 @@ def date_forms(day, cc=""):
         return {"%d %d %d" % (day.day, day.month, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
-    if cc == "br-senado":            # "7/12/26", "07/12/2026"
+    if cc in ("br-senado", "br"):    # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     if cc in REGIONAL_CHANNELS and CHANNELS[cc][2] in ("de", "it", "pt"):
@@ -478,6 +493,9 @@ def words_of(json3):
 def name_after(cc):
     """Argentina's chairs name the member after "tiene la palabra"; Spain's before it."""
     return str(cc).startswith("ar-") or cc in LATAM_CHANNELS
+
+
+BOTH_WAYS = {"es-senado"}           # "tiene la palabra el senador García" and "senador Blanch. Tiene la palabra."
 
 
 def turns(words, name, after=False):
@@ -688,7 +706,7 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor,
            "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
-           "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz}
+           "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -869,7 +887,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 heard = captions_fn(video, lang, folder)
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL) if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
-                   else turns_en(heard, name) if lang == "en" else turns(heard, name, after=name_after(cc)))
+                   else turns_en(heard, name) if lang == "en"
+                   else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS
+                   else turns(heard, name, after=name_after(cc)))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:

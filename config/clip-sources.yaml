@@ -686,9 +686,14 @@ br:
   status: manual
   source: "Camara dos Deputados (WebCamara, TV Camara, YouTube)"
   how: >-
-    Plenary transmissions only. No fetcher is built (camara.leg.br reset the
-    research connections on 3 December 2026), so a person downloads the
-    speech and attaches it to a James Bot message saying "Brazil".
+    Plenary transmissions only, by name and day from the Camara's own YouTube
+    channel (6 December 2026: the chair's "concedo a palavra a deputada ..." in
+    its automatic captions); camara.leg.br itself is not fetched (it reset the
+    research connections on 3 December 2026). A file attached to a James Bot
+    message saying "Brazil" still works.
+  fetch: youtube
+  channel: UC-ZkSRh-7UEuwXJQ9UMCFJA
+  post_credit: "Vídeo: Câmara dos Deputados (CC BY 4.0, YouTube)"
   terms: >-
     Videos of legislative transmissions are CC BY 4.0, and "A remoção da
     marca d'água é vedada": every shape keeps the whole picture, letterboxed,
@@ -1632,8 +1637,16 @@ gb-nir:
   terms_url: "https://www.niassembly.gov.uk/about-the-assembly/corporate-information/copyright-guidelines"
 
 fr-senat:
-  status: not-built
+  status: manual
   route: attached-file
+  # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the Senat's
+  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions; videos.senat.fr is
+  # still never fetched. Trim-only keeps the mentions legales: whole picture, logo kept, nothing retouched.
+  fetch: youtube
+  channel: UCK5wDULXMDasfob_yHPI2rQ
+  post_credit: "Images fournies par le Sénat français (YouTube)"
+  retention_days: 30
+  language: fr
   edits: trim-only
   logo: false
   crop: false
@@ -1719,8 +1732,17 @@ nl-ek:
   language: nl
 
 es-senado:
-  status: not-built
+  status: manual
   route: attached-file
+  # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the plenary on the
+  # Senado's own YouTube channel ("Sesion Plenaria - 30/09/2026 - 9 h - castellano"), the chair's "tiene la
+  # palabra" in its automatic captions; senado.es is not fetched. Trim-only until the reuse terms are read.
+  fetch: youtube
+  channel: UCvux6CMNQuTBRZn3aaoTH7w
+  credit: "Vídeo: Senado de España"
+  post_credit: "Vídeo: Senado de España (YouTube)"
+  retention_days: 30
+  language: es
   edits: trim-only
   logo: false
   source: "Senado de España (senado.es video; YouTube ElSenadoTV)"
