@@ -209,6 +209,15 @@ Chris, 5 December 2026: "Keep going on all legislatures in all countries we oper
 
 The cut keeps Scotland's rules: trim-only, verbatim captions, no logos, the Parliament's own end card. Committees stay attached-file.
 
+### Holyrood's committees by name (6 December 2026)
+
+A member who didn't speak in the chamber that day is looked for in the committees' own Official Report
+(data.parliament.scot/api/orscommitteemeeting, cached three hours like the plenary one) and cut from the
+meeting's video on Scottish Parliament TV ("criminal-justice-committee-december-2-2026"), the speech placed in
+the whole meeting and found by hearing its opening, as in the chamber. Live check: "clip Stephen Kerr on 2
+December, Holyrood" found him in the Criminal Justice Committee (Artificial Intelligence-generated Images).
+Same rules as the chamber: trim-only, verbatim captions, no logos, the Parliament's end card.
+
 ## Wales: the Senedd by name, link and times (5 December 2026)
 
 "clip <MS> on <day>, Senedd" is answered with the speech's own Senedd.tv link and its start and end

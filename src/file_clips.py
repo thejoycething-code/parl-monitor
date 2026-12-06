@@ -1497,7 +1497,7 @@ def msps(conn):
     return out
 
 
-def sct_floor(tag, conn, today=None, find_member=None, src=None, get=None, report=None):
+def sct_floor(tag, conn, today=None, find_member=None, src=None, get=None, report=None, committees=None):
     """An MSP's speech in the chamber by name and day, found through the Official Report and cut from
     Scottish Parliament TV (src/sp_tv.py) -> the request, or None when the message isn't about Holyrood."""
     from src import clip_describe as cd
@@ -1518,14 +1518,29 @@ def sct_floor(tag, conn, today=None, find_member=None, src=None, get=None, repor
     except OSError as e:
         raise ValueError("The Parliament's Official Report didn't answer (%s)." % e)
     got = sp_tv.contribution(rows, member["id"])
+    in_committee = False
     if not got:
-        raise ValueError("I couldn't find %s speaking in the chamber's Official Report for %s.%s"
+        # not in the chamber that day: in one of the committees (their own Official Report, one video a meeting)
+        if committees is None and report is None:
+            committees = lambda y, get=None: sp_tv.official_report(y, get=get, committees=True)  # noqa: E731
+        try:
+            crows = sp_tv.day_rows(committees(last.year, get=get), last) if committees else []
+        except OSError:
+            crows = []
+        got = sp_tv.contribution(crows, member["id"], whole_meeting=True)
+        in_committee = bool(got)
+        rows = rows or crows
+    if not got:
+        raise ValueError("I couldn't find %s speaking in the chamber's or the committees' Official Report for %s.%s"
                          % (member["name"], last.strftime("%-d %B"), "" if rows else
                             " The report for that day isn't out yet: try tomorrow, or attach the video."))
     row, frac = got
-    said, head = sp_tv.text_of(row), sp_tv.heading(row)
+    said = sp_tv.text_of(row)
+    head = sp_tv.committee(row) if in_committee else sp_tv.heading(row)
     try:
         slugs = sp_tv.ranked(head, sp_tv.items(last, get=get))[:3]
+        if in_committee:          # the meeting itself, not a chamber debate about the committee's report
+            slugs = [s for s in slugs if re.search(r"-committee-[a-z]+-\d+-\d{4}$", s)][:1]
         videos = [dict(m, slug=s) for s in slugs for m in [sp_tv.model(s, get=get)] if m and m.get("hlsStreamUrl")]
     except OSError as e:
         raise ValueError("Scottish Parliament TV didn't answer (%s)." % e)
@@ -1546,8 +1561,9 @@ def sct_floor(tag, conn, today=None, find_member=None, src=None, get=None, repor
            "topics": cd.topic_words(text, member), "whole": cd.whole(text), "shapes": cd.shapes(text),
            "clean": cd.clean(text), "settings": settings("gb-sct", (src if src is not None else sources()).get("gb-sct") or {}),
            "link": "https://www.scottishparliament.tv/meeting/%s" % videos[0]["slug"], "date": last.isoformat()}
-    req["found"] = "%s in the Scottish Parliament, %s (%s, Official Report)" % (
-        member["name"], last.strftime("%-d %B %Y"), head)
+    req["found"] = "%s in the Scottish Parliament%s, %s (%s, Official Report)" % (
+        member["name"], ", %s" % head if in_committee else "", last.strftime("%-d %B %Y"),
+        sp_tv.heading(row) if in_committee else head)
     return req
 
 

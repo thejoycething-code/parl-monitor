@@ -26,7 +26,10 @@ item matched to the day's videos by the item's heading, its rough place in the
 item from its place in the item's text, then low-resolution sound heard in
 twenty-minute stretches outward from there with a fast model until its
 opening words are found. Only the speech itself is then fetched at full size.
-Plenary only: committee meetings stay on the attached-file route.
+Committees (6 December 2026, the coordinator's relay of Chris's "try to solve every remaining gap"): the
+committees' Official Report (api/orscommitteemeeting, the same rows with Committee.Name) and their meetings on
+the same site ("health-care-and-sport-committee-december-2-2026"), one video a meeting. A member who did not
+speak in the chamber that day is looked for in the committees; the speech is placed in the whole meeting.
 """
 
 import datetime
@@ -39,6 +42,7 @@ import urllib.parse
 import urllib.request
 
 OR_URL = "https://data.parliament.scot/api/orsplenarymeeting?year={0}"
+COMMITTEE_URL = "https://data.parliament.scot/api/orscommitteemeeting?year={0}"
 TV = "https://www.scottishparliament.tv"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "data", "cache")
@@ -62,11 +66,11 @@ def _get(url, timeout=240):
         return fh.read()
 
 
-def official_report(year, get=_get, cache=CACHE, now=time.time):
-    """The year's plenary Official Report rows, cached for three hours."""
-    path = os.path.join(cache, "sp-or-%d.json" % year)
+def official_report(year, get=_get, cache=CACHE, now=time.time, committees=False):
+    """The year's plenary (or committees') Official Report rows, cached for three hours."""
+    path = os.path.join(cache, "sp-or-%s%d.json" % ("committees-" if committees else "", year))
     if not (os.path.exists(path) and now() - os.path.getmtime(path) < OR_FRESH):
-        body = get(OR_URL.format(year))
+        body = get((COMMITTEE_URL if committees else OR_URL).format(year))
         os.makedirs(cache, exist_ok=True)
         tmp = path + ".tmp"
         with open(tmp, "wb") as fh:
@@ -92,13 +96,22 @@ def heading(row):
     return ((row.get("ItemOfBusiness") or {}).get("Heading") or "").strip()
 
 
-def contribution(rows, person_id):
-    """The member's longest contribution of the day -> (row, fraction of the way through its item), or None."""
+def committee(row):
+    return ((row.get("Committee") or {}).get("Name") or "").strip()
+
+
+def meeting(row):
+    return (row.get("Meeting") or {}).get("ID")
+
+
+def contribution(rows, person_id, whole_meeting=False):
+    """The member's longest contribution of the day -> (row, fraction of the way through its item, or through
+    the whole meeting for a committee's), or None."""
     mine = [r for r in rows if str((r.get("Person") or {}).get("ID")) == str(person_id) and text_of(r)]
     if not mine:
         return None
     best = max(mine, key=lambda r: len(text_of(r)))
-    item = [r for r in rows if heading(r) == heading(best)]
+    item = [r for r in rows if (meeting(r) == meeting(best) if whole_meeting else heading(r) == heading(best))]
     total = sum(len(text_of(r)) for r in item) or 1
     done = 0
     for r in item:
