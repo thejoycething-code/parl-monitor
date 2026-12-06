@@ -200,6 +200,7 @@ REGIONAL_CHANNELS = {
     "it-ab": ("UCQmTZBbC3RuSy0aichxblIQ", "Consiglio regionale dell'Abruzzo", "it"),       # e.g. "Consiglio regionale del 30 novembre 2026"; the chair's 'prego' heard
     "it-mh": ("UCsClfIR-YrxazgrAQkLBzQg", "Consiglio regionale delle Marche", "it"),       # e.g. "Seduta n.40 - 1 Dicembre 2026 - XII Legislatura"; the chair's 'prego' heard
     "br-ce": ("UCs_2ckLAU6VOwkC-LJugWbQ", "Assembleia Legislativa do Ceará", "pt"),       # e.g. "98ª Sessão Ordinária da 4ª Sessão Legislativa da 31ª Legisla"; the chair's call to the tribune heard
+    "br-pa": ("UCro1jS-XicmxKQ-_YpPQpNA", "Assembleia Legislativa do Pará", "pt"),       # e.g. "Sessão Ordinária na Alepa 01/12/2026"; the chair's 'próximo orador inscrito' heard
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -270,6 +271,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "br-pa": r"sess[aã]o ordin",
     "it-ab": r"^consiglio regionale",
     "it-mh": r"^seduta n",
     "br-ce": r"sess[aã]o ordin",

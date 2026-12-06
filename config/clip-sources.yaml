@@ -4071,3 +4071,19 @@ br-ce:
   logo: true
   retention_days: 30
   language: pt
+
+br-pa:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Pará (its own YouTube channel, UCro1jS-XicmxKQ-_YpPQpNA)"
+  fetch: youtube
+  channel: UCro1jS-XicmxKQ-_YpPQpNA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Pará"
+  post_credit: "Video: Assembleia Legislativa do Pará (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
