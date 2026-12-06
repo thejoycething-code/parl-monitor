@@ -1,6 +1,6 @@
 # Uruguay: member profiles
 
-Store read 29 November 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 6 December 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
@@ -154,7 +154,7 @@ Store read 29 November 2026. 355 member(s) listed (sitting, or with a record), 2
 | GOÑI REYES, RODRIGO | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | GONZÁLEZ ALBANO, OMAR ANDRÉS | Nacional | Cámara de Representantes | Florida |  |  |  |
 | GONZALEZ BERGONZONI, ANTONIO | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
-| [GONZÁLEZ BERRO, DOLORES](gonzalez-berro-dolores.md) | Nacional | Cámara de Representantes | Montevideo |  |  | 4 |
+| [GONZÁLEZ BERRO, DOLORES](gonzalez-berro-dolores.md) | Nacional | Cámara de Representantes | Montevideo |  |  | 5 |
 | GONZÁLEZ CILIANO, RODRIGO GONZALO | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | GONZÁLEZ EVORA, JUAN MARCELO | Frente Amplio | Cámara de Representantes | Maldonado |  |  |  |
 | GONZALEZ PISSANO, FELIX OMAR | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
@@ -304,7 +304,7 @@ Store read 29 November 2026. 355 member(s) listed (sitting, or with a record), 2
 | SAFFORES VARELA, SANDRA ROSEMARY | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | SALABERRY TOJA, ANA CLARA | Frente Amplio | Cámara de Representantes | Colonia |  |  |  |
 | [SALLE LORIER, GUSTAVO ALBERTO](salle-lorier-gustavo-alberto.md) | Identidad Soberana | Cámara de Representantes | Canelones |  |  | 13 |
-| [SALLE PEREIRA, NICOLLE](salle-pereira-nicolle.md) | Identidad Soberana | Cámara de Representantes | Montevideo |  |  | 20 |
+| [SALLE PEREIRA, NICOLLE](salle-pereira-nicolle.md) | Identidad Soberana | Cámara de Representantes | Montevideo |  |  | 22 |
 | SÁNCHEZ AMARO, SILVIA ADRIANA | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | SÁNCHEZ PEREIRA, GONZALO SEBASTIÁN | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | SANDER MACHADO, RAÚL | Colorado | Cámara de Representantes | Rivera |  |  |  |

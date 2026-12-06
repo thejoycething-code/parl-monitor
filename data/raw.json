@@ -5739,7 +5739,7 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 111399202,
+      "bytes": 112108448,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
@@ -5757,6 +5757,7 @@
         "hr-questions",
         "hr-transcripts",
         "hu-wapi",
+        "latam-ministers",
         "member-intel",
         "ministers",
         "pl-agenda",
@@ -5773,14 +5774,16 @@
         "si",
         "stats",
         "uk",
+        "uy-rollcalls",
+        "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 13481,
-      "parts": 5,
+      "files": 13531,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-06T08:00:03Z",
-      "sha256": "2b76dd41519e6911a652465055276a67a3aa7f0de7495f334e10f237f8382e41"
+      "published_utc": "2026-12-06T08:16:10Z",
+      "sha256": "cfd6d0e62b4e0c676b437ca4362fe1d176803e83d2788990a2ef4881a494456a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
