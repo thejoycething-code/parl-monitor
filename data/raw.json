@@ -5739,7 +5739,7 @@
       "sha256": "b406e54635072f9bb677bd26cc2d54d4990f7be150bcd577ce9bf009c101f6f4"
     },
     "2026-12-06": {
-      "bytes": 117576113,
+      "bytes": 118234364,
       "feeds": [
         "ar-wayback-votes",
         "au-tas-wayback",
@@ -5762,6 +5762,7 @@
         "fr-chamber",
         "govuk",
         "hansard",
+        "hn-rollcalls",
         "hr-questions",
         "hr-transcripts",
         "hu-wapi",
@@ -5789,11 +5790,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14586,
-      "parts": 10,
+      "files": 14601,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-06T11:44:12Z",
-      "sha256": "4eac9e39794e2828fdc5d78c1b53873d78b9214b0f0b914dde24c49914bccdf7"
+      "published_utc": "2026-12-06T14:06:22Z",
+      "sha256": "81e5dc5762d12bb82ccc80c9f035fd2d5be4bb6c0aabe438934f7694ddff1dc5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
