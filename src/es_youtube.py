@@ -422,6 +422,15 @@ REFUSED_WEB = r"This video is not available|page needs to be reloaded"
 
 
 def _run(args, timeout=300, lang=None):
+    got = _proc(args, timeout, lang)
+    if got.returncode != 0:
+        raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
+    return got.stdout
+
+
+def _proc(args, timeout=300, lang=None):
+    """yt-dlp's finished process (stdout, stderr, returncode), asked once more as the Android client when the
+    web client calls the video unavailable."""
     # the channel's own language for titles: without it YouTube may hand back machine-translated English ones
     # ("ORDINARY SESSION - NOVEMBER 25, 2026"), whose dates the title match cannot read
     extra = ["--extractor-args", "youtube:lang=%s" % lang] if lang else []
@@ -435,9 +444,7 @@ def _run(args, timeout=300, lang=None):
             android.append("--ignore-no-formats-error")
         got = subprocess.run(_base() + android + args, capture_output=True, text=True, timeout=timeout,
                              stdin=subprocess.DEVNULL)
-    if got.returncode != 0:
-        raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
-    return got.stdout
+    return got
 
 
 MONATE = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
@@ -926,11 +933,22 @@ def closing(words, start, end):
     return end
 
 
-def captions(video, lang, folder):
-    _run(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang), "--sub-format", "json3",
-          "-o", os.path.join(folder, "%(id)s.%(ext)s"), "https://www.youtube.com/watch?v=%s" % video])
+class CaptionsRefused(OSError):
+    """YouTube answered the captions with 429 (too many requests): the sitting is heard on the Mini instead."""
+
+
+def captions(video, lang, folder, run=None):
+    """The video's automatic captions as [(seconds, word)], [] when it has none; raises CaptionsRefused when
+    YouTube refuses them (429), which yt-dlp reports only as a warning."""
+    got = (run or _proc)(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang),
+                          "--sub-format", "json3", "-o", os.path.join(folder, "%(id)s.%(ext)s"),
+                          "https://www.youtube.com/watch?v=%s" % video])
     files = sorted(glob.glob(os.path.join(folder, "%s.*.json3" % video)))
     if not files:
+        if re.search(r"\b429\b|Too Many Requests", got.stderr or ""):
+            raise CaptionsRefused("YouTube refused the captions (429)")
+        if got.returncode != 0:
+            raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
         return []
     with open(files[0], encoding="utf-8") as fh:
         return words_of(json.load(fh))
@@ -993,8 +1011,16 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     unheard.append(title)
                     continue
             else:
-                heard = captions_fn(video, lang, folder)
-                if not heard and cc in HEAR_ON_REQUEST and hear is not None:
+                try:
+                    heard = captions_fn(video, lang, folder)
+                except CaptionsRefused:
+                    if hear is None:
+                        raise
+                    heard = None                     # 7 December 2026: refused for a day: heard instead
+                    refused = True
+                else:
+                    refused = False
+                if not heard and (cc in HEAR_ON_REQUEST or refused) and hear is not None:
                     heard = hear(video, title)       # the words heard on the Mini, or raises heard.Queued
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
                    if cc in RIDING_CHANNELS

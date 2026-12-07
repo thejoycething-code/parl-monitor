@@ -1191,7 +1191,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
-        if cc in yt.HEAR_ON_REQUEST and speeches is None:      # no captions: heard on the Mini on request
+        if speeches is None:      # no captions (HEAR_ON_REQUEST), or YouTube refusing them: heard on the Mini
             from src import heard as hd
             extra["hear"] = lambda video, title: hd.words("yt-" + video) or hd.ask(
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
@@ -1351,6 +1351,7 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
     the sitting and placed by its open data's speech lengths (src/hu_video.py; fair dealing, Chris 5 December
     2026) -> the request, or None when the message isn't about the Assembly."""
     from src import clip_describe as cd
+    from src import heard
     from src import hu_video as hv
     text = tag.get("text") or ""
     if named_country(text) != "hu" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
@@ -1365,7 +1366,9 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
         raise ValueError("Which day? Give the sitting's date (\"clip %s in the Hungarian Parliament on 2 December\")."
                          % name)
     try:
-        got = (find or hv.find)(last, name)
+        got = find(last, name) if find else hv.find(last, name, captions_fn=lambda v: hv.captions(v, tag=tag))
+    except heard.Queued:
+        raise                   # YouTube refusing the captions: the sitting is being heard on the Mini
     except (OSError, ValueError) as e:
         raise ValueError("The Assembly's open data or its YouTube channel didn't answer for %s (%s)."
                          % (last.strftime("%-d %B"), e))

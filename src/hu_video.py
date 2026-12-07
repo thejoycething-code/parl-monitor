@@ -184,10 +184,17 @@ def listing():
     return [tuple(line.split("\t", 1)) for line in text.splitlines() if "\t" in line]
 
 
-def captions(video):
+def captions(video, tag=None):
+    """The sitting's captions; when YouTube refuses them (429), the words heard on the Mini, or raises
+    heard.Queued while it is being heard."""
     from src import es_youtube as yt
     with tempfile.TemporaryDirectory() as folder:
-        return yt.captions(video, "hu", folder)
+        try:
+            return yt.captions(video, "hu", folder)
+        except yt.CaptionsRefused:
+            from src import heard as hd
+            return hd.words("yt-" + video) or hd.ask("yt-" + video, {"youtube": video, "lang": "hu"},
+                                                      "the Országgyűlés's sitting (%s)" % video, tag=tag)
 
 
 def find(day, name, post=_post, list_fn=None, captions_fn=captions):
