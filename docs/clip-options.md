@@ -786,3 +786,20 @@ each names and times its own speeches, so nothing is heard:
   3 December 2026.
 The Bundesrat's Mediathek app ships a Kaltura admin secret in its JavaScript bundle; it is not used. Worth telling
 pressestelle@bundesrat.de.
+
+## Colorado, the Texas Senate and the Flemish Parliament (7 December 2026)
+
+From the search for routes around the sites that still refuse us (no bot check passed, nothing spoofed):
+- **Colorado House and Senate** (us-co-house, us-co-sen): Sliq Harmony's own keyless API names each day's floor
+  sessions and their HLS (src/us_floor_video.py). No captions, so the session is heard on the Mini on request and
+  the speech found by the chair's recognition, as Louisiana's is. Other Sliq legislatures' site ids are not known.
+- **Texas Senate** (us-tx-sen): its own archive (senate.texas.gov/av-archive.php) lists the floor sessions by
+  month, parts in order; each player page gives the HLS on CloudFront. Heard on the Mini the same way. The Texas
+  House stays attached-file: house.texas.gov is behind Cloudflare and its Granicus archive stops in July 2024.
+- **Vlaams Parlement** (be-vl): its open data (ws.vlpar.be) names each plenary's YouTube video, so the sitting
+  is found without listing the channel (which YouTube may refuse with a 429); the speech is then found in the
+  heard words as before (src/vl_video.py). The website itself is behind a Cloudflare challenge, not passed.
+- **European Parliament** (eu): the Multimedia Centre's video still refuses us (Akamai 403, an access check, not
+  passed). The EP's open data times every plenary speech to the millisecond (data.europarl.europa.eu/api/v2/speeches,
+  src/ep_speeches.py); those times now place an MEP's speech in the EbS item that broadcast it, so it is cut start
+  to end before any transcript is searched. Tested: Fabienne Keller, 26 November 2026.

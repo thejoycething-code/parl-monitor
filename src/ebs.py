@@ -297,7 +297,25 @@ def of_body(items, body):
     return [m for m in items if institution(m) == want]
 
 
-def speeches(body, day, name, get=_get, sleep=time.sleep):
+def ep_timed(items, day, name, timed=None):
+    """The MEP's speeches placed in the day's items by the EP's own speech times (src/ep_speeches.py), with
+    a second either side -> [{"media", "at", "end", "whole"}], or [] when the open data has none."""
+    from src import ep_speeches as eps
+    try:
+        spoken = (timed or eps.timed)(day, name)
+    except (OSError, ValueError):
+        return []
+    got = []
+    for start, end in spoken:
+        for m in items:
+            at = eps.in_item(m, start, end)
+            if at:
+                got.append({"media": m, "at": max(0.0, at[0] - 1.0), "end": at[1] + 1.0, "whole": True})
+                break
+    return sorted(got, key=lambda t: t["at"] - t["end"])
+
+
+def speeches(body, day, name, get=_get, sleep=time.sleep, timed=None):
     """The asked one's speeches in the body's items on `day` -> [{"media", "at", "end", "whole"}], the
     portal's own statement items first, then the turns heard in its debates' transcripts, longest first."""
     items = of_body(day_items(day, get), body) if body else day_items(day, get)
@@ -305,6 +323,10 @@ def speeches(body, day, name, get=_get, sleep=time.sleep):
     if own:
         return [{"media": m, "at": 0.0, "end": min(float(m.get("duration") or 0.0), LONGEST_TURN), "whole": True}
                 for m in own]
+    if body == "ep" and (timed is not None or get is _get):
+        got = ep_timed(items, day, name, timed)
+        if got:
+            return got
     got = []
     for m in items:
         if not any(s.get("language") == "EN" for s in m.get("subtitles") or []):

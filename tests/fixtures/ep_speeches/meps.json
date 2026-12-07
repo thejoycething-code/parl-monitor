@@ -1,0 +1,33 @@
+{
+"data": [
+{
+"id": "person/101039",
+"type": "Person",
+"identifier": "101039",
+"label": "Paolo BORCHIA",
+"familyName": "Borchia",
+"givenName": "Paolo",
+"sortLabel": "BORCHIA",
+"api:country-of-representation": "IT",
+"api:political-group": "PfE"
+},
+{
+"id": "person/22858",
+"type": "Person",
+"identifier": "22858",
+"label": "Fabienne KELLER",
+"familyName": "Keller",
+"givenName": "Fabienne",
+"sortLabel": "KELLER",
+"api:country-of-representation": "FR",
+"api:political-group": "Renew"
+}
+],
+"@context": [
+{
+"@base": "https://data.europarl.europa.eu/",
+"data": "@graph"
+},
+"https://data.europarl.europa.eu/api/v2/context.jsonld"
+]
+}
