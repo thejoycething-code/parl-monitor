@@ -4,68 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:eu-row-25e3d0debc-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Working group on the implementation of the Digital Services Act (DSA)
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Working group on Digital Services Act implementation is background only. Monitor for any move towards mandated content takedowns that would narrow free speech.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/IMCO(2026)1130_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-e317ef8a99-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Date: Deterring FIMI actors: from detection and monitoring to counter-responses\, with Matthew Reece\, Director for Policy Planning and Strategic Communications\, EEAS
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee sede
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/SEDE(2026)1130_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-3bb51e7808-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Big date: Petition No 1154/2020 by K.T. (Polish) on reviewing the decision of the Constitutional Court on abortion in Poland
-CATEGORIES:Abortion\,Free speech\, privacy and civil liberties
-DESCRIPTION:EU petitions committee debates a petition seeking review of Poland's Constitutional Court abortion ruling\; expect pressure for EU action\, so prepare a response.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/PETI(2026)1130_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-e7364af859-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Date: Public hearing on Promoting Freedom of expression in EU's external action(see separate draft programme)
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Foreign-affairs hearing on EU free-expression promotion abroad\; background only\, but track whether it endorses online speech regulation as an external priority.
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026)1130_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-334e744003-20261203@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Date: The Commission’s Rule of Law report - annual report 2026
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee afet
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/AFET(2026)1203_1
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-04601c7ea6-20261203@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Date: Gender mainstreaming in the European Parliament - annual report 2025
-CATEGORIES:Sex based rights
-DESCRIPTION:Committee budg
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/BUDG(2026)1203_1
-END:VEVENT
-BEGIN:VEVENT
 UID:eu-row-750d35e64c-20261209@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: Digital Services Act - Advertising Repository Guidelines
@@ -74,23 +14,43 @@ DESCRIPTION:Commission consultation on DSA advertising repository guidelines clo
 URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419
 END:VEVENT
 BEGIN:VEVENT
+UID:eu-row-ad934c4b01-20261215@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Date: Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast
+CATEGORIES:Parental rights education
+DESCRIPTION:Plenary
+URL:https://www.europarl.europa.eu/plenary/en/agenda.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-row-ebab797efd-20270122@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Closes: Evaluation of the Digital Services Act
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Feedback closes
+URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037
+END:VEVENT
+BEGIN:VEVENT
 UID:eu-row-3d39b7e846-20270125@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Commission Delegated Regulation supplementing Regulation (EU) 2024/1938 of the European Parliament and of the Council as regards obligations and procedures for establishments importing substances of human origin
 CATEGORIES:Surrogacy embryology
-DESCRIPTION:Objection period (counted) closes
+DESCRIPTION:This technical delegated act sets import procedures for human-origin substances\, which include gametes and embryos. Its objection period closes on 25 January\, but it is procedural\, so keep it as background.
 URL:https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3003(DEA)
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-row-c9317a1237-20270125@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Commission Delegated Regulation supplementing Regulation (EU) 2024/1938 of the European Parliament and of the Council as regards obligations and procedures for establishments importing substances of human origin
 CATEGORIES:Surrogacy embryology
-DESCRIPTION:Objection period (counted) closes
+DESCRIPTION:A technical delegated act on importers of tissues and cells\; it does not regulate surrogacy\, so background only\, with no objection expected.
 URL:https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3003(DEA)
 END:VEVENT
 END:VCALENDAR

@@ -4,63 +4,33 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:us-119-s-5289-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Senate markup: A bill to protect the right to the free exerc: Right to Worship Act
-CATEGORIES:Freedom of religion
-DESCRIPTION:Read twice and referred to the Committee on the Judiciary.
-URL:https://www.congress.gov/bill/119th-congress/senate-bill/5289
-END:VEVENT
-BEGIN:VEVENT
-UID:us-row-07aa7e5b9b-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: S 5012: Requires school districts to allow students enrolled in nonpublic schools and home education programs to participate in school-sponsored extracurricular activities
-CATEGORIES:Parental rights education
-DESCRIPTION:Bill stage\, senate education committee
-URL:http://www.njleg.state.nj.us/downloads.asp
-END:VEVENT
-BEGIN:VEVENT
-UID:us-row-9ddbe50046-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Closes: Federal Scholarship Tax Credit
-CATEGORIES:Parental rights education
-DESCRIPTION:Proposed federal rules on the school scholarship tax credit close for comment on 1 December. They shape how far families can fund school choice\, so parental rights groups should consider responding.
-URL:http://www.regulations.gov/commenton/IRS-2026-1354-0001
-END:VEVENT
-BEGIN:VEVENT
-UID:us-row-5baacff6b7-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Date: HB 945: Regards regulation of hospice care programs
-CATEGORIES:Assisted dying
-DESCRIPTION:Bill stage\, house health committee meeting
-URL:https://www.legislature.ohio.gov/schedules/calendar/events/cmte_h_health_1_2026-12-02-1000_1541
-END:VEVENT
-BEGIN:VEVENT
-UID:us-row-ddaa18d6a9-20261203@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Date: A 5375: Requires organ procurement organizations to verify and rely on MVC\, Donate Life NJ Registry\, or other authorized donor registry or data source organ donor designations
-CATEGORIES:Organ donation and transplant ethics
-DESCRIPTION:Bill stage\, assembly health committee
-URL:http://www.njleg.state.nj.us/downloads.asp
-END:VEVENT
-BEGIN:VEVENT
 UID:us-row-04237fc9d7-20261207@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Date: Briefing for the Judicial Department Independent Agencies (Office of State Public Defender/ Office of Alternate Defense Counsel/ Office of The Child's Representative/ Office of The Respondent Parents’ Counsel/ Office of
 CATEGORIES:Parental rights education
 DESCRIPTION:A budget briefing for Colorado's judicial independent agencies\, including child representation offices. It changes no parental rights\, so it is background only.
 URL:https://leg.colorado.gov/agenda/committee/2026111615160812
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-7c77acb3a2-20261210@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Date: Not If\, But When: Frontier AI\, Encryption Risks\, and America’s Readiness for a Major Incident
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:This cybersecurity hearing treats encryption as a risk\, not a lawful-access proposal. Keep it as background unless witnesses push backdoor mandates that threaten private communications.
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-d3c6e87ede-20270104@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: Removing Gender Ideology From National Standards To Prevent\, Detect\, and Respond to Prison Rape
+CATEGORIES:Sex based rights
+DESCRIPTION:The proposed rule removes gender ideology from prison rape standards\, with comments due 4 January 2027. Sex-based rights groups should file comments now.
+URL:http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001
 END:VEVENT
 END:VCALENDAR

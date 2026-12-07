@@ -3,14 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:at-row-25e32b5ae3-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Antrag der Abgeordneten David Stögmüller\, Kolleginnen und Kollegen betreffend Kriminalisierung von LGBTIQ+-Personen in der Türkei stoppen und Einhaltung der Menschenrechte fordern (1079/A(E))
-CATEGORIES:Sex based rights
-DESCRIPTION:A foreign-affairs motion on criminalising LGBTIQ+ people in Turkey does not touch sex definitions or single-sex spaces\, so it is background only.
-URL:https://www.parlament.gv.at/dokument/XXVIII/A-AU/1/00918/TO_16945087.html
-END:VEVENT
 END:VCALENDAR
