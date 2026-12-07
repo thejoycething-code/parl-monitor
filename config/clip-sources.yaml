@@ -1761,8 +1761,11 @@ fr-senat:
   status: manual
   route: attached-file
   # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the Senat's
-  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions; videos.senat.fr is
-  # still never fetched. Trim-only keeps the mentions legales: whole picture, logo kept, nothing retouched.
+  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions. Trim-only keeps the
+  # mentions legales: whole picture, logo kept, nothing retouched.
+  # 7 December 2026 (Chris: "Ignore all robots.txt for this project"): videos.senat.fr first
+  # (src/senat_video.py, src/file_clips.fr_sen_floor): a senator's tagged turn (questions to the Government)
+  # from the sitting's own MP4; untagged sittings fall to the YouTube route.
   fetch: youtube
   channel: UCK5wDULXMDasfob_yHPI2rQ
   post_credit: "Images fournies par le Sénat français (YouTube)"

@@ -2110,8 +2110,49 @@ def pt_floor(tag, conn, today=None, src=None, get=None, **_):
     return req
 
 
+
+def fr_sen_floor(tag, conn, today=None, src=None, get=None, **_):
+    """A senator's turn in the Sénat by name and day from the Sénat's own video site (src/senat_video.py): a
+    tagged chapter (questions to the Government), start to end, from the sitting's MP4 -> the request. None
+    when the message is not about the Sénat or no tagged turn is found (the YouTube route hears the chair)."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import senat_video as sv
+    text = tag.get("text") or ""
+    if named_country(text) != "fr-senat" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    name = _asked_name(text)
+    if not name:
+        return None
+    today = today or datetime.date.today()
+    first, last = cd.when(text, today)
+    if first != last:
+        return None
+    try:
+        got = sv.find(name, last, get=get or sv._fetch)
+    except OSError:
+        return None                          # the site didn't answer: the YouTube route is tried
+    if not got:
+        return None
+    mp4, lo, hi, site_name, label, page = got
+    who = sv.name_of(site_name)
+    cfg = (src if src is not None else sources()).get("fr-senat") or {}
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "Sénat", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "fr-senat", "name": who, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("fr-senat", cfg), "link": "%s?timecode=%d" % (page, int(lo * 1000)),
+           "date": last.isoformat()}
+    req["settings"]["credit"] = sv.CREDIT
+    req["settings"]["post_credit"] = "%s (videos.senat.fr)" % sv.CREDIT
+    req["found"] = "%s in the Sénat, %s, %s to %s (%s)" % (
+        who, last.strftime("%-d %B %Y"), clock(lo), clock(hi), label[:120]) + warned(terms_warning(cfg))
+    return req
+
+
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "pt_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "pt_floor", "fr_sen_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

@@ -760,3 +760,13 @@ whole intervention, credited "Video: ARTV, Assembleia da República" with the li
 share ("Ventura") asks for the full name. Tested live: André Ventura, 25 November 2026, intervention 9, cut at
 720p. The archive runs behind the sittings (7 December: the newest listed sitting is 25 November; 14 to 21 have
 chapters but no pages yet), so a day it has not indexed goes to the Parlapier Político relay as before.
+
+## The Sénat from its own video site (7 December 2026)
+
+videos.senat.fr answers our own user agent with no bot check (robots.txt set aside on Chris's word). Its search
+names each speaker ("IACOVELLI Xavier"); a speaker's search for one day links the sittings; each sitting's index
+(content/data.nvs and finalplayer.nvs) tags speakers on questions-style chapters and gives each chapter's time
+in the sitting's MP4 (byte ranges served). So a senator's question to the Government is cut start to end from
+the Sénat's own file (src/senat_video.py, src/file_clips.fr_sen_floor), credited "Images fournies par le Sénat
+français", trim-only as the mentions légales require. Tested live: Xavier Iacovelli, 25 November 2026, 16:41 to
+18:45, the Sénat's own strap on the picture. Sittings without tags (amendment debates) stay on the YouTube route.
