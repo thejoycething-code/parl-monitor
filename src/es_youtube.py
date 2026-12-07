@@ -838,6 +838,12 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         if first and not any(_near(f, _w(words, k)) for k in range(lo, hi) for f in first):
             continue
         last = max(i, max(hits))
+        # the chair may give the floor twice ("concedo a palavra à deputada Soraia Santos. Antes da deputada
+        # Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra.", the Câmara, 3
+        # December 2026): a handover that follows and names them again, by either name, is where they start
+        while n + 1 < len(marks) and _names_again(words, marks[n + 1], looks[marks[n + 1]], names):
+            n += 1
+            last = marks[n]
         start = words[min(last + 1, len(words) - 1)][0] + 0.5
         end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
@@ -849,6 +855,13 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
 
 
 FULL_NAME_MARKERS = (mark_palavra, mark_voz)
+
+
+def _names_again(words, i, look, names):
+    """The handover at word i names the member again, by first or last name."""
+    b, a = look
+    near = [_w(words, k) for k in range(max(0, i - b), min(len(words), i + 1 + a))]
+    return any(_near(n, h) for n in {names[0], names[-1]} if len(n) > 2 for h in near)
 
 
 def _near(a, b):

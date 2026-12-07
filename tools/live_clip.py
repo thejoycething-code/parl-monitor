@@ -1083,7 +1083,7 @@ def cut_file(req, ff, log=print):
             if req.get("must_find") and _h is None and _t is None:
                 raise ValueError("I fetched the video but couldn't hear that speech in it, so I haven't cut "
                                  "anything. Attach the video instead.")
-        if req.get("found"):         # fetched by name: the chair's handovers inside the stretch bound the turn
+        if req.get("name") and not req.get("whole_video"):     # by name: the chair's handovers bound the turn
             from src import turn_guard
             got = turn_guard.bound(words, a, b, (req.get("member") or {}).get("name") or req.get("name"))
             if got is None:

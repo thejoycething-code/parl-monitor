@@ -69,5 +69,21 @@ class FullNameHandoverTests(unittest.TestCase):
         self.assertGreater(got[0][0], 20)
 
 
+class TwiceGivenTests(unittest.TestCase):
+
+    def test_the_floor_given_twice_starts_after_the_second(self):
+        # the Câmara, 3 December 2026 (YouTube's captions): the clip was the President's words between the two
+        text = ("concedo a palavra à eminente deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu "
+                "parecer solicito às lideranças partidárias que convoquem os líderes ao plenário. Teremos uma pauta "
+                "extensa no dia de hoje. Deputada Soraia com a palavra. >> Gente, se me permite, eu vou fazer um "
+                "resumo muito rápido " + "dada a importância da matéria " * 20
+                + "concedo a palavra ao deputado Pedro Lupion")
+        words = [(n * 0.5, w) for n, w in enumerate(text.split())]
+        got = yt.turns_en(words, "Soraia Santos", marker=yt.mark_palavra)
+        second = next(t for t, w in words if w == "Soraia" and t > 10)
+        self.assertEqual(1, len(got))
+        self.assertGreater(got[0][0], second)
+
+
 if __name__ == "__main__":
     unittest.main()
