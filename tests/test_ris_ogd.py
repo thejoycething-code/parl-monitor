@@ -475,6 +475,16 @@ class CourtsTests(unittest.TestCase):
         self.assertTrue(all("data.bka.gv.at" not in u for u in served.asked))
         self.assertIn("RIS OGD (Vfgh) not asked: outside the RIS window", gaps[0])
 
+    def test_vfgh_reaches_back_for_late_headnotes(self):
+        # Headnotes reach RIS weeks after the decision: a four-week window
+        # read nothing from 31 October to 5 December 2026.
+        from src.court_sources import at as cat
+        served = Served([("Vfgh", {"OgdSearchResult": {"OgdDocumentResults": {"Hits": {"#text": "0"}}}})])
+        R.reset()
+        cat.read(ris(served, now=at_utc(2026, 12, 5, 3, 0)), "2026-11-07", "2026-12-05")
+        self.assertEqual(len(served.asked), 1)
+        self.assertIn("EntscheidungsdatumVon=2026-08-07", served.asked[0])
+
 
 if __name__ == "__main__":
     unittest.main()
