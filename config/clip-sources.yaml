@@ -665,9 +665,13 @@ ie:
   language: [en, ga]    # English or Irish per speech: the likelier
 
 ch-zh:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under fair
+  # dealing". Chris's decision: clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+  # current events, with sufficient acknowledgement): short, in context, credited. The terms below are kept as read.
   # Recapp's shareparl archive (src/recapp.py), found 6 December 2026: each speaker turn is marked by hand with
   # its offsets into the sitting's MP4, so the clip is the turn itself.
   status: manual
+  basis: fair-dealing
   route: attached-file
   source: "Kantonsrat Zürich, Audiovisuelles Archiv (zh.recapp.ch)"
   how: >-
@@ -685,16 +689,17 @@ ch-zh:
     and social media clips easier", but publishes no licence for it. No
     agreement with CitizenGO.
   terms_url: "https://www.kantonsrat.zh.ch/impressum"
-  warning: >-
-    The Kantonsrat's terms want written consent before its video is
-    reproduced, and CitizenGO has none. Check before posting.
   credit: "Kantonsrat Zürich"
   post_credit: "Video: Kantonsrat Zürich"
   logo: false
   retention_days: 30
   language: de
 ch-be:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under fair
+  # dealing". Chris's decision: clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+  # current events, with sufficient acknowledgement): short, in context, credited. The terms below are kept as read.
   status: manual
+  basis: fair-dealing
   route: attached-file
   source: "Grosser Rat des Kantons Bern, Tagblatt video (www.tagblatt.gr.be.ch)"
   how: >-
@@ -708,9 +713,6 @@ ch-be:
     allowed on request (contact in the Impressum). be.ch: reproduction needs
     the copyright holder's prior written consent. No agreement with CitizenGO.
   terms_url: "https://www.gr.be.ch/de/tools/rechtliches.html"
-  warning: >-
-    The Grosser Rat's terms say its video may not be used without its
-    permission, and CitizenGO has none. Check before posting.
   credit: "Grosser Rat des Kantons Bern"
   post_credit: "Video: Grosser Rat des Kantons Bern"
   logo: false

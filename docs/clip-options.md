@@ -677,3 +677,23 @@ robots.txt of its own (the Assembly's redirects to www.assembly.ca.gov's, which 
 recognition ("ASSEMBLY MEMBER PELLERIN, YOU ARE RECOGNIZED.", "SENATOR LAIRD THANK YOU, MR. PRESIDENT.") starts a
 turn; the next recognition, or the chair taking the floor back, ends it. The captions run about 4 s behind the
 sound. src/us_ca_video.py; file_clips.us_ca_floor; cut by tools/live_clip.py's `us-ca-floor`.
+
+## The Swiss cantons on Recapp, and South Carolina (6 and 7 December 2026)
+
+Zürich's Kantonsrat, Bern's Grosser Rat and Basel-Stadt's Grosser Rat run the same archive (Recapp's
+"shareparl": zh.recapp.ch, www.tagblatt.gr.be.ch, ratsprotokolle.grosserrat.bs.ch; robots.txt blocks only
+GPTBot and /editor). Its editors mark each speaker turn by hand with the member's name, group and offsets into
+the sitting's public MP4, so the clip is the turn itself. Ask "clip Tanja Bauer in the Grosser Rat Bern on 30
+November". src/recapp.py; file_clips.recapp_floor; cut by tools/live_clip.py's `recapp`.
+
+Basel-Stadt's own terms allow non-commercial online use and excerpts, credited "Grosser Rat Basel-Stadt"
+(`ch-bs`, status open). Zürich wants written consent and Bern says its video may not be used without
+permission: Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under
+fair dealing". **Chris's decision:** as for the chambers above, `ch-zh` and `ch-be` rest on UK fair dealing
+(`status: manual`, `basis: fair-dealing`), with no warning on the clip.
+
+South Carolina's Senate and House: the Legislative Services Agency's machine transcript of each floor session
+(rest.scstatehouse.gov/api/v1/transcripts) finds the member from the chair's recognition, but the video host
+(video.scstatehouse.gov) answers automated requests with Cloudflare's browser check, so the lane names the
+stretch and the archive page and asks for the MP4 attached ("clip Richard Cash in the South Carolina Senate from
+2:03:30 to 2:18:19"). src/us_sc_video.py; file_clips.us_sc_floor.
