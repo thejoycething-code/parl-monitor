@@ -732,3 +732,11 @@ Senado de la República", allowDownload true), under the same Reglamento art. 6 
 no Crónica in our store, so a requested session is heard on the Mini (src/heard.py) and the chair's "se
 concede el uso de la palabra a la senadora ..." found by surname. Ask "clip Lilly Téllez in the Mexican Senate
 on 2 December". file_clips.mx_sen_floor; cut by tools/live_clip.py's `isilive` from the 720p MP4.
+
+## The Brussels Parliament (7 December 2026)
+
+parlement.brussels answers again (it gave 403 before; robots.txt names only GPTBot), and its plenaries are on
+its own YouTube channel ("04/12/2026 - Séance plénière - Plenaire vergadering"). Heard on request on the Mini,
+since YouTube refuses the Mini captions, and the chair's handover read in French or Dutch ("La parole est à",
+"Het woord is aan"). Belgium is under Chris's fair-dealing rule. Ask "clip <name> in the Brussels Parliament on
+4 December".

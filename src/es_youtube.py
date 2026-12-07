@@ -241,6 +241,7 @@ REGIONAL_CHANNELS = {
     "br-am": ("UCbFN-xDJJJzbBqDhAZDH6Yg", "Assembleia Legislativa do Amazonas", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
     "br-sp": ("UCYnRWbd-tDDYf9zgCUlwxFw", "Assembleia Legislativa do Estado de São Paulo", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
     "br-pi": ("UCcVeBJf9jm5xgZbs7rrLUPQ", "Assembleia Legislativa do Piauí", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "be-bru": ("UCCTfsXVLt62S0pU9Lzrwc2A", "Parlement bruxellois", "fr"),       # e.g. "04/12/2026 - Séance plénière - Plenaire vergadering"; found 7 December 2026, heard on request
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -273,7 +274,7 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
-HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi"}
+HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru"}
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
@@ -337,6 +338,7 @@ SITTING.update({
     "br-am": r"sess[aã]o ordin",
     "br-sp": r"sess[aã]o (ordin|extraordin)",
     "br-pi": r"sess[aã]o plen[aá]ria",
+    "be-bru": r"s[ée]ance pl[ée]ni[èe]re",
     "mx-nle": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "au-hor": r"^House of Representatives \|",
     "au-sen": r"^Senate \|",
@@ -751,6 +753,12 @@ def mark_woord(words, i):
     return (8, 0) if _w(words, i - 2) in ("heeft", "hebt") else (6, 8)
 
 
+def mark_parole_woord(words, i):
+    """The Brussels Parliament's chair, in French or Dutch: "La parole est à M. Dupont", "Het woord is aan de
+    heer Peeters"."""
+    return mark_parole(words, i) or mark_woord(words, i)
+
+
 def mark_voz(words, i):
     """A Mexican state congress's chair: "se concede el uso de la voz al diputado Carlos Ruiz", "Se concede la
     palabra a la diputada Cynthia Delgado", "tiene el uso de la palabra el diputado Roberto Medina", Tamaulipas's
@@ -786,7 +794,8 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
            "nl": mark_woord, "au-sen": mark_au_senator,
            "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
-           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra}
+           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra,
+           "be-bru": mark_parole_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

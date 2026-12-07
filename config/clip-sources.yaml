@@ -4438,6 +4438,24 @@ br-to:
   retention_days: 30
   language: pt
 
+be-bru:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlement bruxellois / Brussels Parlement (its own YouTube channel, UCCTfsXVLt62S0pU9Lzrwc2A)"
+  fetch: youtube
+  channel: UCCTfsXVLt62S0pU9Lzrwc2A
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read (parlement.brussels answered again on 7
+    December 2026; its robots.txt names only GPTBot). Belgium is under Chris's fair-dealing rule of 6 December
+    2026 (requested clips only). Credit the parliament. Heard on request: YouTube refuses the Mini its
+    captions. The chair hands over in French or Dutch.
+  credit: "Parlement bruxellois / Brussels Parlement"
+  post_credit: "Video: Parlement bruxellois / Brussels Parlement (YouTube)"
+  logo: true
+  retention_days: 30
+  language: fr
+
 br-ba:
   status: manual
   agreement: null
