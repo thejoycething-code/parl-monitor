@@ -4430,6 +4430,142 @@ br-to:
   retention_days: 30
   language: pt
 
+br-ba:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa da Bahia (its own YouTube channel, UCSv_XzKsyDzIsOOHRpme_Ow)"
+  fetch: youtube
+  channel: UCSv_XzKsyDzIsOOHRpme_Ow
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa da Bahia"
+  post_credit: "Video: Assembleia Legislativa da Bahia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-rs:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Rio Grande do Sul (its own YouTube channel, UC9G3uMUKV9iMveYzX2pce1w)"
+  fetch: youtube
+  channel: UC9G3uMUKV9iMveYzX2pce1w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Rio Grande do Sul"
+  post_credit: "Video: Assembleia Legislativa do Rio Grande do Sul (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-df:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Câmara Legislativa do Distrito Federal (its own YouTube channel, UCq1lyhE02Q9I0x8gBDM9lOQ)"
+  fetch: youtube
+  channel: UCq1lyhE02Q9I0x8gBDM9lOQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Câmara Legislativa do Distrito Federal"
+  post_credit: "Video: Câmara Legislativa do Distrito Federal (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pr:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Paraná (its own YouTube channel, UCjUXQxdkK3l8UZdPykeLixA)"
+  fetch: youtube
+  channel: UCjUXQxdkK3l8UZdPykeLixA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Paraná"
+  post_credit: "Video: Assembleia Legislativa do Paraná (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-mg:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Minas Gerais (its own YouTube channel, UCLyH0n2yMR9mmkYvXkwJTTw)"
+  fetch: youtube
+  channel: UCLyH0n2yMR9mmkYvXkwJTTw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa de Minas Gerais"
+  post_credit: "Video: Assembleia Legislativa de Minas Gerais (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-am:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Amazonas (its own YouTube channel, UCbFN-xDJJJzbBqDhAZDH6Yg)"
+  fetch: youtube
+  channel: UCbFN-xDJJJzbBqDhAZDH6Yg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Amazonas"
+  post_credit: "Video: Assembleia Legislativa do Amazonas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-sp:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Estado de São Paulo (its own YouTube channel, UCYnRWbd-tDDYf9zgCUlwxFw)"
+  fetch: youtube
+  channel: UCYnRWbd-tDDYf9zgCUlwxFw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Estado de São Paulo"
+  post_credit: "Video: Assembleia Legislativa do Estado de São Paulo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pi:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Piauí (its own YouTube channel, UCcVeBJf9jm5xgZbs7rrLUPQ)"
+  fetch: youtube
+  channel: UCcVeBJf9jm5xgZbs7rrLUPQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Piauí"
+  post_credit: "Video: Assembleia Legislativa do Piauí (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
 mx-nle:
   status: manual
   agreement: null

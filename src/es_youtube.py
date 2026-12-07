@@ -233,6 +233,14 @@ REGIONAL_CHANNELS = {
     "it-tc": ("UCnjSQbEDDhs0ThfO1bZJ78w", "Consiglio regionale della Toscana", "it"),       # e.g. "Seduta del Consiglio regionale della Toscana n.47"; long sittings uncaptioned, heard on request
     "br-to": ("UCazFH1qIylYxjBNQhXpPamg", "Assembleia Legislativa do Tocantins", "pt"),       # e.g. "291ª Sessão Ordinária da 10ª Legislatura - 02/12/2026"; no captions, heard on request
     "mx-nle": ("UCilaIVnQ5M_4xUISqG8WN9Q", "Congreso del Estado de Nuevo León", "es"),       # e.g. "SESIÓN ORDINARIA DEL PLENO. 01 DE DICIEMBRE 2026"; no captions, heard on request
+    "br-ba": ("UCSv_XzKsyDzIsOOHRpme_Ow", "Assembleia Legislativa da Bahia", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-rs": ("UC9G3uMUKV9iMveYzX2pce1w", "Assembleia Legislativa do Rio Grande do Sul", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-df": ("UCq1lyhE02Q9I0x8gBDM9lOQ", "Câmara Legislativa do Distrito Federal", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-pr": ("UCjUXQxdkK3l8UZdPykeLixA", "Assembleia Legislativa do Paraná", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-mg": ("UCLyH0n2yMR9mmkYvXkwJTTw", "Assembleia Legislativa de Minas Gerais", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-am": ("UCbFN-xDJJJzbBqDhAZDH6Yg", "Assembleia Legislativa do Amazonas", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-sp": ("UCYnRWbd-tDDYf9zgCUlwxFw", "Assembleia Legislativa do Estado de São Paulo", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-pi": ("UCcVeBJf9jm5xgZbs7rrLUPQ", "Assembleia Legislativa do Piauí", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -265,7 +273,7 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
-HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle"}
+HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi"}
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
@@ -321,6 +329,14 @@ SITTING.update({
     "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
     "it-tc": r"seduta del consiglio regionale della toscana n",
     "br-to": r"sess[aã]o ordin",
+    "br-ba": r"sess[aã]o ordin",
+    "br-rs": r"sess[aã]o plen[aá]ria",
+    "br-df": r"sess[aã]o ordin",
+    "br-pr": r"\| plen[aá]rio|sess[aã]o plen[aá]ria",
+    "br-mg": r"reuni[aã]o (ordin|extraordin|especial)",
+    "br-am": r"sess[aã]o ordin",
+    "br-sp": r"sess[aã]o (ordin|extraordin)",
+    "br-pi": r"sess[aã]o plen[aá]ria",
     "mx-nle": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "au-hor": r"^House of Representatives \|",
     "au-sen": r"^Senate \|",
@@ -769,7 +785,8 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
            "nl": mark_woord, "au-sen": mark_au_senator,
-           "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz}
+           "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
+           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 

@@ -707,3 +707,10 @@ themselves, with the credit "Niedersächsischer Landtag". The player's own API (
 speaker's start and stop in the day's stream, and the stream server trims the HLS to the stretch. Ask "clip
 Julia Retzlaff in the Landtag Niedersachsen on 17 November". src/nds_plenartv.py; file_clips.nds_floor; cut by
 tools/live_clip.py's `nds-plenartv`.
+
+## Eight more Brazilian assemblies, heard on request (7 December 2026)
+
+Bahia, Rio Grande do Sul, the Distrito Federal, Paraná, Minas Gerais, Amazonas, São Paulo (ALESP) and Piauí,
+on their own YouTube channels. YouTube refuses the Mini their captions (429, still so on the 01:53 recheck), so
+a requested sitting is heard on the Mini (src/heard.py) and the chair's "com a palavra" handover found in the
+words, as for Tocantins (`HEAR_ON_REQUEST`). Fair dealing under Chris's rule of 6 December 2026.
