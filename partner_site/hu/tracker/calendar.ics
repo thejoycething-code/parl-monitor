@@ -3,24 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:hu-row-1c7ac836ba-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Closes: Társadalmi egyeztetés egyes szociális tárgyú kormányrendeletek módosításáról
-CATEGORIES:Parental rights education\,Marriage family
-DESCRIPTION:Public consultation on amendments to several social-policy government decrees\, led by the Ministry of Social and Family Affairs\, closes on 1 Dec.
-URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-egyes-szocialis-targyu-kormanyrendeletek-modositasarol
-END:VEVENT
-BEGIN:VEVENT
-UID:hu-row-b951ff6e28-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Társadalmi egyeztetés a hivatalos statisztikáról szóló 2016. évi CLV. törvény végrehajtásáról szóló 184/2017. (VII. 5.) Korm. rendelet módosításáról
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:A routine consultation on a decree amending official statistics rules. The civil-society match is incidental\, so this is background only.
-URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-hivatalos-statisztikarol-szolo-2016-evi-clv-torveny-vegrehajtasarol-szolo-184-2017-vii-5-korm-rendelet-modositasarol-1
-END:VEVENT
 END:VCALENDAR

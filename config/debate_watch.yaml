@@ -303,3 +303,37 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-12-11'
+  house: Lords
+  term: Regulated Professions (Freedom of Speech) Bill - second read
+  area: 7
+  note: 'auto: Legislation; freedom of speech'
+  source: auto
+- date: '2026-12-15'
+  house: Commons
+  term: Freedom of religion or belief for children and young people
+  area: 8
+  note: 'auto: Westminster Hall debate; freedom of religion or belief; freedom of
+    religion'
+  source: auto
+- date: '2026-12-15'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Committee stage (bill 4124)'
+  source: bill
+  bill: 4124
+  min_speakers: 8
+- date: '2026-12-15'
+  house: Lords
+  term: Health Bill - committee stage (day 9)
+  area: 3
+  note: 'auto: Legislation; tracker: Health Bill'
+  source: auto
+- date: '2027-01-06'
+  house: Lords
+  term: Immigration and Asylum Bill
+  area: 11
+  note: 'Immigration and Asylum Bill: 2nd reading (bill 4254)'
+  source: bill
+  bill: 4254

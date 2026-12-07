@@ -664,6 +664,80 @@ ie:
   retention_days: 30
   language: [en, ga]    # English or Irish per speech: the likelier
 
+ch-zh:
+  # Recapp's shareparl archive (src/recapp.py), found 6 December 2026: each speaker turn is marked by hand with
+  # its offsets into the sitting's MP4, so the clip is the turn itself.
+  status: manual
+  route: attached-file
+  source: "Kantonsrat Zürich, Audiovisuelles Archiv (zh.recapp.ch)"
+  how: >-
+    zh.recapp.ch/viewer/api/shareparl (the archive player's own JSON):
+    navigation/entry lists the month's sittings, navigation/object a sitting's
+    agenda items, segments an item's speaker turns (deputyFullname, group,
+    start and end seconds) with the sitting's MP4 (public, byte ranges). By
+    name and day; the longest turn. robots.txt blocks only GPTBot and /editor
+    (read 6 December 2026).
+  terms: >-
+    kantonsrat.zh.ch Impressum, Nutzungsbedingungen 3 (Urheberrechte): the
+    site's content, videos included, may be reproduced only with the rights
+    holder's prior written consent; commercial use needs permission. The
+    Kantonsrat also offers every sitting as a clean-feed download "to make TV
+    and social media clips easier", but publishes no licence for it. No
+    agreement with CitizenGO.
+  terms_url: "https://www.kantonsrat.zh.ch/impressum"
+  warning: >-
+    The Kantonsrat's terms want written consent before its video is
+    reproduced, and CitizenGO has none. Check before posting.
+  credit: "Kantonsrat Zürich"
+  post_credit: "Video: Kantonsrat Zürich"
+  logo: false
+  retention_days: 30
+  language: de
+ch-be:
+  status: manual
+  route: attached-file
+  source: "Grosser Rat des Kantons Bern, Tagblatt video (www.tagblatt.gr.be.ch)"
+  how: >-
+    The same Recapp shareparl API as Zürich (src/recapp.py), at
+    www.tagblatt.gr.be.ch/viewer/api/shareparl. A sitting is one agenda object
+    with all its speaker turns. robots.txt blocks only GPTBot and /editor
+    (read 6 December 2026). German or French per speech.
+  terms: >-
+    gr.be.ch Rechtliches, Immaterialgüterrechte: the site's audio, image and
+    video elements may not, as a rule, be used; use outside the site can be
+    allowed on request (contact in the Impressum). be.ch: reproduction needs
+    the copyright holder's prior written consent. No agreement with CitizenGO.
+  terms_url: "https://www.gr.be.ch/de/tools/rechtliches.html"
+  warning: >-
+    The Grosser Rat's terms say its video may not be used without its
+    permission, and CitizenGO has none. Check before posting.
+  credit: "Grosser Rat des Kantons Bern"
+  post_credit: "Video: Grosser Rat des Kantons Bern"
+  logo: false
+  retention_days: 30
+  language: [de, fr]
+ch-bs:
+  status: open
+  route: attached-file
+  source: "Grosser Rat Basel-Stadt, Audiovisuelles Archiv (ratsprotokolle.grosserrat.bs.ch)"
+  how: >-
+    The same Recapp shareparl API as Zürich (src/recapp.py), at
+    ratsprotokolle.grosserrat.bs.ch/viewer/api/shareparl. robots.txt blocks
+    only GPTBot and /editor (read 6 December 2026).
+  terms: >-
+    Nutzungsbedingungen Bilder, Audios und Videos (Parlamentsdienst 2024):
+    free download for information media and non-commercial purposes, including
+    online publication; no commercial or advertising use. Only colour
+    correction, excerpts and reductions in size; no montage or distortion, and
+    nothing shown in a context that changes its meaning. Credit "Grosser Rat
+    Basel-Stadt" next to the video. Spoken-word captions and a name plate do
+    not change the meaning; the CitizenGO logo is left off, as for ParlCH.
+  terms_url: "https://grosserrat.bs.ch/images/dateien/Nutzungsbedingungen_Video-Bild-Ton_2024.pdf"
+  credit: "Grosser Rat Basel-Stadt"
+  post_credit: "Video: Grosser Rat Basel-Stadt"
+  logo: false
+  retention_days: 30
+  language: de
 be:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
@@ -3262,6 +3336,13 @@ us-sc-sen:
   name: South Carolina Senate
   status: manual
   route: attached-file
+  how: >-
+    By name and day (src/us_sc_video.py, 6 December 2026): the floor session's
+    MP4 from rest.scstatehouse.gov's video feed, the member's turn from the
+    LSA's own machine transcript (rest.scstatehouse.gov/api/v1/transcripts),
+    after the chair gives them the floor. The video host answers automated
+    requests with a Cloudflare browser check (6 December 2026), so the lane
+    names the stretch and the MP4 is attached.
   host: as House
   credit: 'Source: South Carolina Senate'
   post_credit: 'Video: South Carolina Senate'
@@ -3272,6 +3353,13 @@ us-sc-house:
   name: South Carolina House
   status: manual
   route: attached-file
+  how: >-
+    By name and day (src/us_sc_video.py, 6 December 2026): the floor session's
+    MP4 from rest.scstatehouse.gov's video feed, the member's turn from the
+    LSA's own machine transcript (rest.scstatehouse.gov/api/v1/transcripts),
+    after the chair gives them the floor. The video host answers automated
+    requests with a Cloudflare browser check (6 December 2026), so the lane
+    names the stretch and the MP4 is attached.
   host: scstatehouse.gov/video/archives.php
   credit: 'Source: South Carolina House'
   post_credit: 'Video: South Carolina House'

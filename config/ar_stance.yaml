@@ -439,3 +439,127 @@ divisions:
     read_first: "The kind of vote could not be read from its wording (': Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.'): read the question put, then write yea/nay."
     reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-06 by tools/country_5ca.py (rules, no AI) ---
+  - key: "dip-vot-2636"
+    status: needs_reading
+    title: ": abortiva."
+    "on": "abortiva."
+    dated: "2006-06-28"
+    chamber: "diputados"
+    areas: [1]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 147, Negativo 41, Abstain 2"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 34, Unión Cívica Radical 6, A.R.I 5, Propuesta Republicana 2, Movimiento Popular Neuquino 1, Partido Nuevo Contra la Corrupción 1, Partido Socialista 1. Negativo: Peronista Federal 5, Justicialista Nacional 4, Propuesta Republicana 1, Demócrata de Mendoza 1. Abstain: Propuesta Republicana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': abortiva.'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-2587"
+    status: needs_reading
+    title: ": Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral. Creación"
+    "on": "Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral. Creación"
+    dated: "2006-08-16"
+    chamber: "diputados"
+    areas: [6]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 169, Negativo 1"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 37, Unión Cívica Radical 7, A.R.I 5, Justicialista Nacional 4, Propuesta Republicana 4, Peronista Federal 3, Movimiento Popular Neuquino 1, Convergencia 1, Partido Nuevo Contra la Corrupción 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for dip/2210-D-2005: CitizenGO's position on 'Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral. Creación' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-2362"
+    status: draft
+    title: ": Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad."
+    "on": "Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad."
+    dated: "2007-03-28"
+    chamber: "diputados"
+    areas: [6]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 120, Negativo 0, Abstain 15"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 20, Unión Cívica Radical 6, A.R.I 6, Peronista Federal 3, Renovador de Salta 1, Justicialista Nacional 1, Partido Nuevo Contra la Corrupción 1, Frente del Movimiento Popular 1, Partido Socialista 1, Movimiento Popular Neuquino 1, Demócrata de Mendoza 1, Propuesta Republicana 1. Abstain: Frente para la Victoria - PJ 1, Propuesta Republicana 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patri): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 6 (parental rights and education). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-2139"
+    status: draft
+    title: ": Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus víctimas. Establecimiento"
+    "on": "Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus víctimas. Establecimiento"
+    dated: "2008-04-09"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 157, Negativo 35, Abstain 6"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 62, De la Concertación 6, Frente Cívico por Santiago 5, Partido Socialista 5, Encuentro Popular y Social 4, Propuesta Republicana 4, Frente Justicia Unión y Libertad 3, A.R.I Autónomo 8 + 2, Unión Celeste y Blanca 2, Diálogo por Buenos Aires 1, Movimiento Popular Neuquino 1, Justicialista Nacional 1, Partido Liberal de Corrientes 1, Frente De Todos 1, Frente Cívico y Social 1, Renovador de Salta 1. Negativo: Coalición Cívica - ARI - GEN - UPT 14, Unión Cívica Radical 11, Proyecto Sur 1, Frente para la Victoria - PJ 1. Abstain: Frente para la Victoria -"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y a): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 12 (prostitution and trafficking). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-2094"
+    status: draft
+    title: ": Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votación en General."
+    "on": "Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votación en General."
+    dated: "2008-08-20"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 184, Negativo 1, Abstain 2"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 67, Coalición Cívica - ARI - GEN - UPT 11, Unión Cívica Radical 10, Propuesta Republicana 6, Frente Cívico por Santiago 4, Partido Socialista 4, Solidaridad e Igualdad (SI) - ARI (T.D.F 3, Frente Justicia Unión y Libertad 3, Consenso Federal 3, Encuentro Popular y Social 2, Movimiento Popular Neuquino 2, De la Concertación 2, Unión Celeste y Blanco 2, Justicialista Nacional 1, Partido Liberal de Corrientes 1, Frente De Todos 1, Renovador de Salta 1. Abstain: Frente para la Victoria - PJ 1, Coalición Cívica - ARI - GEN - UPT 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (: Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trat): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 12 (prostitution and trafficking). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-3901"
+    status: needs_reading
+    title: ": Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado \"Fondo de asistencia directa a víctimas de trata\" - Ley 26.364"
+    "on": "Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado \"Fondo de asistencia directa a víctimas de trata\" - Ley 26.364"
+    dated: "2019-06-26"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 183, Negativo 1"
+    lobbies: "Afirmativo: Pro 45, Unión Cívica Radical 37, Frente para la Victoria - PJ 36, Justicialista 13, Federal Unidos por una Nueva Argentina 12, Coalicion Civica 8, Frente Cívico por Santiago 4, Movimiento Evita 4, Evolucion Radical 3, Cordoba Federal 3, Unidad Justicialista 3, Red por Argentina 2, Fte. Cívico y Social de Catamarca 1, Partido Bloquista de San Juan 1, Somos Mendoza 1, Primero Argentina 1, Somos San Juan 1, Partido por la Justicia Social 1, Frente Progresista Cívico y Social 1, Elijo Catamarca 1, Justicialista por Tucumán 1, Nuevo Espacio Santafesino 1, Movimiento Popular Neuquino 1,"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-3932"
+    status: needs_reading
+    title: ": Expediente 1548-D-2019. De Ley. Institúyase el \"Dia de la Libertad Religiosa\", a celebrarse el 25 de Noviembre de cada año. Votación en General y Particular."
+    "on": "Expediente 1548-D-2019. De Ley. Institúyase el \"Dia de la Libertad Religiosa\", a celebrarse el 25 de Noviembre de cada año. Votación en General y Particular."
+    dated: "2019-11-20"
+    chamber: "diputados"
+    areas: [8]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 129, Negativo 1, Abstain 25"
+    lobbies: "Afirmativo: Frente para la Victoria - PJ 35, PRO 31, Unión Cívica Radical 18, Justicialista 7, Frente Cívico por Santiago 6, Federal Unidos por una Nueva Argentina 4, Frente de la Concordia Misionero 4, Consenso Federal 3, Movimiento Evita 3, Coalición Cívica 3, Red por Argentina 2, Evolución Radical 2, Justicialista por Tucumán 2, Córdoba Federal 1, Somos San Juan 1, Todos Juntos por San Juan 1, Frente Progresista Cívico y Social 1, Elijo Catamarca 1, Protectora 1, Unidad Justicialista 1, Movimiento Popular Neuquino 1, Trabajo y Dignidad 1. Negativo: Unión Cívica Radical 1. Abstain: Unión Cív"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for dip/1548-D-2019: CitizenGO's position on 'Expediente 1548-D-2019. De Ley. Institúyase el \"Dia de la Libertad Religiosa\", a celebrarse el 25 de Noviembre de cada año. Votación en Gene' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  - key: "dip-vot-4113"
+    status: needs_reading
+    title: ": OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO"
+    "on": "OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO"
+    dated: "2021-06-11"
+    chamber: "diputados"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 207, Negativo 11, Abstain 7"
+    lobbies: "Afirmativo: Frente De Todos 114, Unión Cívica Radical 41, Pro 18, Coalicion Civica 10, Cordoba Federal 4, Consenso Federal 3, Frente De La Concordia Misionero 3, Justicialista 2, Izquierda Socialista - Frente de Izquierda 2, Unidad y Equidad Federal 2, Acción Federal 2, Frente Cívico y Social de Catamarca 1, Frente Progresista Cívico y Social 1, Movimiento Popular Neuquino 1, Socialista 1, Juntos Somos Rio Negro 1. Negativo: Pro 11. Abstain: Pro 4, Unión Cívica Radical 1, Coalicion Civica 1, Produccion Y Trabajo 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording (': OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"

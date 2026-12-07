@@ -4,43 +4,23 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:pt-XVII-J-623-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Comissão de Saúde Reunião n.º 68: Audição do Conselho Nacion: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006\, de 26 de julho
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:Baixa comissão especialidade
-URL:https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786
-END:VEVENT
-BEGIN:VEVENT
-UID:pt-row-34b413a547-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Date: Audição do Conselho Nacional de Procriação Medicamente Assistida no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:The Health Committee hears the National Council for Medically Assisted Procreation on Bill 623/XVII/1 (PSD)\, which approves the council's statute and amends Law 32/2006.
-URL:https://agenda.parlamento.pt/
-END:VEVENT
-BEGIN:VEVENT
-UID:pt-row-1269662c09-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Date: Projeto de Lei n.º 176/XVII/1.ª (Cidadãos) - Alargamento da Licença Parental Inicial \;
-CATEGORIES:Marriage family
-DESCRIPTION:The Labour\, Social Security and Inclusion Committee considers Citizens' Bill 176/XVII/1\, which proposes extending initial parental leave\, a matter of family policy.
-URL:https://agenda.parlamento.pt/
-END:VEVENT
-BEGIN:VEVENT
-UID:pt-row-34749040d3-20261209@parl-monitor
-DTSTAMP:20261130T060000Z
+UID:pt-row-f77c89959f-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade\, doença grave e gravidez de risco
+SUMMARY:Date: Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:
 CATEGORIES:Marriage family
-DESCRIPTION:The Assembleia da República's plenary debates Bill 804/XVII/2.ª from the PSD on Wednesday 9 December\, which strengthens protection for lawyers in cases of parenthood\, serious illness and high-risk pregnancy.
+DESCRIPTION:Comissão de assuntos constitucionais\, direitos\, liberdades e garantias reunião n.º 112
+URL:https://agenda.parlamento.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-row-3e959cd593-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Date: Discussão e votação\, na especialidade\, do Projeto de Resolução 727/XVII/1.ª - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Comissão de saúde reunião n.º 69
 URL:https://agenda.parlamento.pt/
 END:VEVENT
 END:VCALENDAR

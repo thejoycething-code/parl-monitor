@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc do --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/do_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed (6 automatically). 27 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 64 procedural (evidence only), 93 need reading, 8 confirmed (6 automatically). 27 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -396,6 +396,10 @@ Counts: 0 proposed, 64 procedural (evidence only), 91 need reading, 8 confirmed 
 
 ## Needs reading (no box: write the values first)
 
+- `sen/2026-07-22/126/010` 2026-07-22 Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la I [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa '): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificaciones del Senador…”) on the text “Senado, acta 0126 del 2026-07-22, votación 010”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `sen/2026-07-22/126/008` 2026-07-22 Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la Iniciativ'): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificaciones del senador Omar…”) on the text “Senado, acta 0126 del 2026-07-22, votación 008”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `cd/22543` 2026-07-20 Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artí [amendment]: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, '): which side is ours depends on its text, which the store 
   - **Read, side unclear:** text not found
   - Meaning: **Sí** = adopted the amendment to article 121 of the Penal Code; the record does not say what it changed; **No** = rejected that amendment, so article 121 of the Penal Code stayed as the bill had it. _(read by the free session judge)_
