@@ -384,5 +384,17 @@ class Samples(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
 
 
+class Shards(unittest.TestCase):
+    """The speeches backfill side by side (7 December 2026): every sitting
+    falls in exactly one shard."""
+
+    def test_every_sitting_in_exactly_one_shard(self):
+        urls = ["https://cronica.diputados.gob.mx/Ve{0:02d}oct2022.html".format(d) for d in range(1, 29)]
+        for u in urls:
+            self.assertEqual(sum(mc.in_shard(u, (k, 4)) for k in range(4)), 1)
+            self.assertTrue(mc.in_shard(u, None))
+        self.assertGreater(len({k for u in urls for k in range(4) if mc.in_shard(u, (k, 4))}), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
