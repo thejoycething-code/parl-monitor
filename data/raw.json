@@ -3910,7 +3910,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 234766481,
+      "bytes": 234839573,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3985,9 +3985,10 @@
         "whatson"
       ],
       "files": 25556,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "8b87119acdc5f50ed60cbd94c659fe3b4a636ff9babe589a26273f6592aa87db"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
       "bytes": 187827460,
@@ -4546,7 +4547,7 @@
       "sha256": "666dda2f0b289aca8eadf2b48ddb977de4214ce7215a4543059a41193e9ee46a"
     },
     "2026-11-24": {
-      "bytes": 311920372,
+      "bytes": 312053309,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4635,12 +4636,13 @@
         "whatson"
       ],
       "files": 134167,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "0feca0499f98134b47000b53118736823029a8c835fe94875dc1e2da78c1bfdf"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 593733658,
+      "bytes": 593894292,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -4733,9 +4735,10 @@
         "whatson"
       ],
       "files": 121953,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "84f6f505a82caed0e29946995dde8774489301778ca57895541b1028cca3fbfb"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "3c8e51b647b6eaab8867f8c331ee3f9512db19de0d24bc41a0da061793da3343"
     },
     "2026-11-26": {
       "bytes": 594167312,
@@ -4818,7 +4821,7 @@
       "sha256": "7e7f715f9ac73ce256f4a01936c04f4bf09918d3a9a061c76ab3564db5da70ac"
     },
     "2026-11-27": {
-      "bytes": 578274188,
+      "bytes": 578329536,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -4918,9 +4921,10 @@
         "whatson"
       ],
       "files": 82123,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "8adcc894544526535fc9cf1e8b9f382072a40d2a10fab569fd35404a2242a710"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "87bd69b7adba6d2eb0572f76c09ce150c799cde414240fc80f3fe1893d7cbc7d"
     },
     "2026-11-28": {
       "bytes": 582364828,
@@ -5147,7 +5151,7 @@
       "sha256": "e5fc712b22e028cb44e0b6586586ad2b1a09f63abbca7a74793e97044045d2e3"
     },
     "2026-11-30": {
-      "bytes": 281460432,
+      "bytes": 281456014,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5229,12 +5233,13 @@
         "whatson"
       ],
       "files": 12666,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "1e1c54417e02f696c79a665ee08f33e73a7bec7da313b590996003841ddd66e8"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "abd3d570c0fdf7c6ff546f49f9c1d0e854926907874c521a62e40e1ff10d3b20"
     },
     "2026-12-01": {
-      "bytes": 345345454,
+      "bytes": 345417824,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5323,9 +5328,10 @@
         "whatson"
       ],
       "files": 20889,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "22240f61029baa0447c473955d461609483e92c104c2c8b8c7f1b859ddffc561"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "61d706a0af0ca2836f483c3bfd2df8796b8fca70f8992e0800d2cdaa94275611"
     },
     "2026-12-02": {
       "bytes": 284395086,
@@ -5518,7 +5524,7 @@
       "sha256": "5b8174bfab1e2158c99751129bbd3d9e0fb4bc4665c2630697f3fa6018e49589"
     },
     "2026-12-04": {
-      "bytes": 219397303,
+      "bytes": 219118860,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -5617,9 +5623,10 @@
         "whatson"
       ],
       "files": 14255,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T18:51:15Z",
-      "sha256": "453b3d8ee27c90ceb3cf4d59a3644bdaf6a1e95af387e3771b2eb646343354a3"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "66cd48180797753ccd2a458a42e98d29a2aebd75f1b3d79772cdb71b318d2ba6"
     },
     "2026-12-05": {
       "bytes": 295487959,
@@ -5841,7 +5848,7 @@
       "sha256": "90c87c69a9b8c0997e0fffe2ce978097276cb1d09455f8cc4f5c214e198120b4"
     },
     "2026-12-07": {
-      "bytes": 145299234,
+      "bytes": 145406160,
       "feeds": [
         "ar-wayback-votes",
         "bills",
@@ -5867,11 +5874,11 @@
         "uncal",
         "whatson"
       ],
-      "files": 15141,
-      "parts": 12,
+      "files": 15144,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-07T19:01:09Z",
-      "sha256": "6120b1b3e1f9e87b76ff9918439c6987e4776ac0ad694be9a7a66d43fb062c8c"
+      "published_utc": "2026-12-07T20:31:07Z",
+      "sha256": "0703155cb2bcc9fb81e5d57df996398144256033cea3f7f1881144fa1c8e80a7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
