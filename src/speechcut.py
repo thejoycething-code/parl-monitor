@@ -275,7 +275,8 @@ def ass_landscape(item):
 def srt(item):
     """A plain .srt of the same cards, for platforms that take their own captions."""
     def ts(t):
-        ms = int(round((t % 1) * 1000)); t = int(t)
+        ms = int(round(t * 1000))       # rounded whole: 0.9996 s is 00:00:01,000, never ",1000"
+        t, ms = divmod(ms, 1000)
         return "%02d:%02d:%02d,%03d" % (t // 3600, t % 3600 // 60, t % 60, ms)
     out = []
     for i, (lines, a, b) in enumerate(item["cards"], 1):

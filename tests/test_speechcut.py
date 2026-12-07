@@ -24,6 +24,15 @@ SPEECHES = [
 ]
 
 
+class SrtTests(unittest.TestCase):
+
+    def test_milliseconds_never_reach_a_thousand(self):
+        # Niedersachsen's demo of 7 December 2026: a card ending at 0.9999 s was written "00:00:00,1000"
+        out = spc.srt({"cards": [(["Schwerbehindertenvertretungen,"], 0.2, 0.9)]})
+        self.assertIn("00:00:00,200 --> 00:00:01,000", out)
+        self.assertNotIn(",1000", out)
+
+
 class PlanTests(unittest.TestCase):
     def test_onside_speeches_are_matched_to_the_nearest_span_and_interventions_skipped(self):
         todo = spc.plan(STATE, SPEECHES, lambda s: s["pass_read"].startswith("With us") and s["confirmed"] != "no")
