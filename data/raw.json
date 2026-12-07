@@ -5802,12 +5802,13 @@
       "sha256": "90c87c69a9b8c0997e0fffe2ce978097276cb1d09455f8cc4f5c214e198120b4"
     },
     "2026-12-07": {
-      "bytes": 145299190,
+      "bytes": 145299234,
       "feeds": [
         "ar-wayback-votes",
         "bills",
         "ch-pq-answers",
         "consultation",
+        "division",
         "hansard",
         "hr-pq-answers",
         "hr-questions",
@@ -5827,11 +5828,11 @@
         "uncal",
         "whatson"
       ],
-      "files": 15139,
-      "parts": 11,
+      "files": 15141,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-07T17:53:33Z",
-      "sha256": "7d320dab14000bc27eb1e2721a247fe0deff8ffc3b43cab874d11e82f9acb7cd"
+      "published_utc": "2026-12-07T19:01:09Z",
+      "sha256": "6120b1b3e1f9e87b76ff9918439c6987e4776ac0ad694be9a7a66d43fb062c8c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
