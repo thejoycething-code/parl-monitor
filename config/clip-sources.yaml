@@ -2662,6 +2662,8 @@ us-co-sen:
   name: Colorado Senate
   status: manual
   route: attached-file
+  fetch: us-floor-video
+  basis: fair-dealing
   host: as House
   credit: 'Source: Colorado Senate'
   post_credit: 'Video: Colorado Senate'
@@ -2672,7 +2674,11 @@ us-co-house:
   name: Colorado House
   status: manual
   route: attached-file
-  host: leg.colorado.gov "Watch and Listen" (Sliq Harmony; unverified). Route DL (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: leg.colorado.gov "Watch and Listen" on Sliq Harmony (site 00327); Harmony's own keyless API names each day's
+    floor sessions and their HLS, read since Chris's 7 December 2026 decision to ignore robots.txt; heard on the Mini
+    on request and found by the chair's recognition (src/us_floor_video.py)
   credit: 'Source: Colorado House'
   post_credit: 'Video: Colorado House'
   logo: true
@@ -3499,7 +3505,11 @@ us-tx-sen:
   name: Texas Senate
   status: manual
   route: attached-file
-  host: senate.texas.gov AV archive (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: senate.texas.gov AV archive (each month's page lists the floor sessions, parts in order; each player page
+    gives the session's HLS on CloudFront, checked 7 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py)
   credit: 'Source: Texas Senate'
   post_credit: 'Video: Texas Senate'
   logo: true
@@ -3979,7 +3989,8 @@ be-vl:
   status: manual
   agreement: null
   basis: fair-dealing
-  source: "Vlaams Parlement (its own YouTube channel, UCigqCZwb36Mv-ivZjQQdybg)"
+  source: "Vlaams Parlement (its own YouTube channel, UCigqCZwb36Mv-ivZjQQdybg); each plenary's video named by its open
+    data (ws.vlpar.be, src/vl_video.py), so the channel isn't listed"
   fetch: youtube
   channel: UCigqCZwb36Mv-ivZjQQdybg
   terms: >-
