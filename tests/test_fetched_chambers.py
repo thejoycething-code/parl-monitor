@@ -195,7 +195,7 @@ class Dispatch(unittest.TestCase):
         # the Senedd (wls_floor), South Carolina (us_sc_floor) and the off-YouTube US states (us_state_floor) only ever
         # answer in words
         self.assertEqual(fc.FETCHERS, ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor",
-                                       "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor", "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor",
+                                       "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor", "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor",
                                        "es_yt_floor"))
 
     def test_the_file_route_chambers(self):

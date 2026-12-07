@@ -1665,6 +1665,68 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     return req
 
 
+def us_la_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None):
+    """A member's speech in Louisiana's House or Senate by name and day: the floor session's own MP4s
+    (src/us_la_video.py), heard on the Mini on first request (src/heard.py) and read for the chair's
+    recognition by name -> the request, or raises heard.Queued while the session is being heard; None when
+    the message is about neither chamber."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import us_la_video as la
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in la.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = la.HOUSES[cc][0]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the member (\"clip <name> in the %s on 5 May\")." % house)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    try:
+        parts = la.sitting(cc, last, get=get or la._get)
+    except OSError as e:
+        raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    if not parts:
+        raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
+    label = "the %s's floor session of %s" % (house, last.strftime("%-d %B"))
+    heard_all, queued = [], None
+    for n, mp4 in enumerate(parts):
+        k = la.key(cc, last, n)
+        words = (heard_words or heard.words)(k)
+        if words is None:
+            try:
+                (ask or heard.ask)(k, {"url": mp4, "lang": "en"},
+                                   label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=None)
+            except heard.Queued as e:       # every unheard part queued at once; the first message answers
+                queued = queued or e
+            continue
+        heard_all.append((mp4, words))
+    if queued:
+        raise queued
+    got = [(t[1] - t[0], t, mp4) for mp4, words in heard_all for t in yt.turns_en(words, name)]
+    if not got:
+        raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
+                         "1:05:00\")." % (name, label))
+    _n, (lo, hi), mp4 = max(got, key=lambda g: g[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    part = parts.index(mp4)
+    req = {"kind": "isilive", "country": cc, "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        "session" if len(parts) == 1 else "session's part %d" % (part + 1),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=None):
     """A delegation's turn at a public session of the Council of the EU, from the Council's own video site
     (src/consilium.py): by the delegation and day ("clip Poland at the Competitiveness Council on 4
@@ -1938,7 +2000,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

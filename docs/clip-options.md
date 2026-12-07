@@ -714,3 +714,13 @@ Bahia, Rio Grande do Sul, the Distrito Federal, Paraná, Minas Gerais, Amazonas,
 on their own YouTube channels. YouTube refuses the Mini their captions (429, still so on the 01:53 recheck), so
 a requested sitting is heard on the Mini (src/heard.py) and the chair's "com a palavra" handover found in the
 words, as for Tocantins (`HEAR_ON_REQUEST`). Fair dealing under Chris's rule of 6 December 2026.
+
+## Louisiana's House and Senate (7 December 2026)
+
+Both chambers post each floor session as a public MP4 with byte ranges, listed on a page per month
+(house.louisiana.gov/H_Video/2026/May2026.aspx, the "HCHAM" row; senate.la.gov/s_video/2026/may.aspx, the
+"Chamber" row; a long day comes in parts). Neither robots.txt disallows them. There are no captions or
+transcripts, so a requested session is heard on the Mini (src/heard.py; every part queued at once) and the
+chair's recognition found by surname, as for the US chambers on YouTube. Ask "clip Beth Mizell in the Louisiana
+Senate on 28 May". src/us_la_video.py; file_clips.us_la_floor; cut by tools/live_clip.py's `isilive` (the
+stretch from the MP4). Fair dealing, as for California.

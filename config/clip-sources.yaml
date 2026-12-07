@@ -2873,7 +2873,11 @@ us-la-sen:
   name: Louisiana Senate
   status: manual
   route: attached-file
-  host: senate.la.gov video archive (unverified)
+  fetch: us-la-video
+  basis: fair-dealing
+  host: senate.la.gov/s_video (each month's page names the floor session's MP4s under /VOD/senate/, public with byte
+    ranges; robots.txt disallows only /private/, checked 7 December 2026); heard on the Mini on request and found by
+    the chair's recognition (src/us_la_video.py)
   credit: 'Source: Louisiana Senate'
   post_credit: 'Video: Louisiana Senate'
   logo: true
@@ -2883,7 +2887,11 @@ us-la-house:
   name: Louisiana House
   status: manual
   route: attached-file
-  host: house.louisiana.gov video archive player (unverified)
+  fetch: us-la-video
+  basis: fair-dealing
+  host: house.louisiana.gov/H_Video (each month's page names the floor session's MP4, the HCHAM row, under /VOD/house/,
+    public with byte ranges; no robots.txt, checked 7 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_la_video.py)
   credit: 'Source: Louisiana House'
   post_credit: 'Video: Louisiana House'
   logo: true
