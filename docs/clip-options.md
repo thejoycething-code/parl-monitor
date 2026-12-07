@@ -724,3 +724,11 @@ transcripts, so a requested session is heard on the Mini (src/heard.py; every pa
 chair's recognition found by surname, as for the US chambers on YouTube. Ask "clip Beth Mizell in the Louisiana
 Senate on 28 May". src/us_la_video.py; file_clips.us_la_floor; cut by tools/live_clip.py's `isilive` (the
 stretch from the MP4). Fair dealing, as for California.
+
+## Mexico's Senado (7 December 2026)
+
+The Canal del Congreso's VOD API already carries every Senado session ("02-12-2026 Sesión Ordinaria del
+Senado de la República", allowDownload true), under the same Reglamento art. 6 as the Cámara's. The Senado has
+no Crónica in our store, so a requested session is heard on the Mini (src/heard.py) and the chair's "se
+concede el uso de la palabra a la senadora ..." found by surname. Ask "clip Lilly Téllez in the Mexican Senate
+on 2 December". file_clips.mx_sen_floor; cut by tools/live_clip.py's `isilive` from the 720p MP4.

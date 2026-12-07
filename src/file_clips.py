@@ -603,6 +603,58 @@ def _speaker_people(conn, table, days=120):
     return [{"id": r[0], "name": r[0], "party": r[1] or "", "seat": "", "house": "", "x": ""} for r in rows if r[0]]
 
 
+def mx_sen_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None):
+    """A senator's speech in Mexico's Senado by name and day: the session's video on the Canal del Congreso
+    (src/mx_canal.py), heard on the Mini on first request (src/heard.py) and read for the chair's "tiene el uso
+    de la palabra la senadora ..." -> the request, or raises heard.Queued while the session is being heard;
+    None when the message is not about the Senado."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import mx_canal as mxc
+    text = tag.get("text") or ""
+    if named_country(text) != "mx" or not re.search(r"\b(senad[oa]s?|senate|senators?)\b", text, re.I) \
+            or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the senator (\"clip Lilly Téllez in the Mexican Senate on 2 December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the session's date (\"clip %s in the Mexican Senate on 2 December\")." % name)
+    try:
+        ses = mxc.session(last, get or mxc._get, chamber="Senado")
+    except (OSError, ValueError) as e:
+        raise ValueError("The Canal del Congreso didn't answer (%s)." % e)
+    if not ses:
+        raise ValueError("The Canal del Congreso has no video of the Senado's session of %s."
+                         % last.strftime("%-d %B"))
+    mp4 = mxc.stream(ses["id"])
+    k = "mx-sen-%s" % last.isoformat()
+    words = (heard_words or heard.words)(k)
+    if words is None:
+        (ask or heard.ask)(k, {"url": mp4, "lang": "es"}, "the Senado's session of %s" % last.strftime("%-d %B"),
+                           tag=tag, seconds=ses["duration"] or None)
+    got = sorted(set(yt.turns(words, name, after=True)) | set(yt.turns(words, name)))
+    if not got:
+        raise ValueError("I couldn't hear %s given the floor in the Senado's session of %s. Send the times instead "
+                         "(\"from 1:02:10 to 1:05:00\")." % (name, last.strftime("%-d %B")))
+    lo, hi = max(got, key=lambda t: t[1] - t[0])
+    hi = min(hi, lo + mxc.CAP)
+    cfg = (src if src is not None else sources()).get("mx") or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": "Senado de la República", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "mx", "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("mx", cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the Senado de la República, %s (Canal del Congreso), %s to %s into the session%s" % (
+        name, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "")
+    return req
+
+
 def mx_floor(tag, conn, today=None, find_member=None, src=None, get=None, place=None):
     """A request in words for a Mexican deputy's speech, cut from the Canal del Congreso's video of
     the session (src/mx_canal.py) -> the request, or None when the message isn't about Mexico."""
@@ -1999,7 +2051,7 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
             "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
