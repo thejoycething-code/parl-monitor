@@ -2055,8 +2055,63 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
+
+def pt_floor(tag, conn, today=None, src=None, get=None, **_):
+    """A member's speech in the Assembleia da República by name and day: the member's own intervention from
+    the Assembleia's archive (src/pt_av.py), cut start to end by its server -> the request. None when the
+    message is not about Portugal, or the archive has not indexed that day yet (the YouTube relay takes it)."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import pt_av
+    text = tag.get("text") or ""
+    if named_country(text) != "pt" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    name = _asked_name(text)
+    if not name:
+        return None
+    today = today or datetime.date.today()
+    first, last = cd.when(text, today)
+    if first != last:
+        return None
+    fetch = get or pt_av._get
+    try:
+        found = pt_av.sitting(last, get=fetch)
+    except (OSError, ValueError):
+        return None                          # the archive didn't answer: the relay is tried
+    if not found:
+        return None
+    leg, sl, n, chaps = found
+    mine = pt_av.pick(chaps, name)
+    if not mine:
+        raise ValueError("%s has no intervention in the Assembleia's archive of the sitting of %s (Reunião N.º %d)."
+                         % (name, last.strftime("%-d %B"), n))
+    num, lo, hi, speaker, party = max(mine, key=lambda c: c[2] - c[1])
+    page = pt_av.intervention_page(leg, sl, n, num)
+    try:
+        mp4 = pt_av.clip_url(fetch(page))
+    except OSError as e:
+        raise ValueError("The Assembleia's video archive didn't answer (%s)." % e)
+    if not mp4:
+        return None
+    cfg = (src if src is not None else sources()).get("pt") or {}
+    who = speaker.title() if speaker.isupper() else speaker
+    member = {"id": "", "name": who, "party": party, "seat": "", "house": "Assembleia da República", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "pt", "name": who, "member": member,
+           "source": {"mp4": mp4}, "from_s": 0.0, "to_s": hi - lo, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("pt", cfg), "link": page, "date": last.isoformat()}
+    # the archive's own video, not the relay's: credited to ARTV with a link to the intervention
+    req["settings"]["credit"] = pt_av.CREDIT
+    req["settings"]["post_credit"] = "%s (%s), used for reporting and comment." % (pt_av.CREDIT, page)
+    req["found"] = "%s (%s) in the Assembleia da República, %s, intervention %d of the sitting (Reunião N.º %d), %s to %s%s" % (
+        who, party, last.strftime("%-d %B %Y"), num, n, clock(lo), clock(hi),
+        " (%d interventions: the longest)" % len(mine) if len(mine) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "pt_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

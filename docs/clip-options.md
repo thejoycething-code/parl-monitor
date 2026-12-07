@@ -749,3 +749,14 @@ its own YouTube channel ("04/12/2026 - Séance plénière - Plenaire vergadering
 since YouTube refuses the Mini captions, and the chair's handover read in French or Dutch ("La parole est à",
 "Het woord is aan"). Belgium is under Chris's fair-dealing rule. Ask "clip <name> in the Brussels Parliament on
 4 December".
+
+## Portugal from the Assembleia's own archive (7 December 2026)
+
+With robots.txt set aside (Chris, 10:14), av.parlamento.pt is the first route for Portugal by name and day
+(src/pt_av.py, src/file_clips.pt_floor). Each plenary sitting lists its interventions with the speaker and
+party; its chapters (WebVTT, /api/v1/videos/Plenary/<l>/<s>/<n>/chapters) give each one's start and end; each
+intervention's page carries the server's own MP4 cut of it, byte ranges served. So the clip is the member's
+whole intervention, credited "Video: ARTV, Assembleia da República" with the link to it; a surname two members
+share ("Ventura") asks for the full name. Tested live: André Ventura, 25 November 2026, intervention 9, cut at
+720p. The archive runs behind the sittings (7 December: the newest listed sitting is 25 November; 14 to 21 have
+chapters but no pages yet), so a day it has not indexed goes to the Parlapier Político relay as before.

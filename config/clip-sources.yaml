@@ -1352,6 +1352,10 @@ pt:
     Speeches are collected from 21 October 2026 (tools/pt_chamber.py). Ask the
     Assembleia da República (Gabinete de Comunicação, Palácio de São Bento,
     1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
+  # 7 December 2026 (Chris, 10:14: "Ignore all robots.txt for this project"): by name and day, the member's own
+  # intervention from av.parlamento.pt first (src/pt_av.py, src/file_clips.pt_floor: the sitting's chapters name
+  # each speaker; the server cuts each intervention's MP4). The archive is indexed days or weeks late; a day it
+  # has not indexed falls to the relay below.
   # 5 December 2026: av.parlamento.pt is never fetched (its robots.txt), and ARTV's own YouTube streams don't
   # play outside Portugal. "Parlapier Político" posts each plenary whole ("2026 12 04 - Reunião Plenária") with
   # Portuguese captions: by name and day, the chair's "Senhor deputado Rui Rocha, faz favor"
