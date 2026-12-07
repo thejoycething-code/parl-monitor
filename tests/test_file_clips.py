@@ -303,11 +303,12 @@ class Cutting(unittest.TestCase):
                                  "logo": True, "language": "en"})
         clip = self.cut(cfg, start_in="0:03", end_in="0:09")
         out = clip["files"]["portrait"]
-        # the 16:9 picture letterboxed into 9:16: the top rows are the pad, black
+        # the whole 16:9 picture across the 9:16, over a blurred copy of itself: the top rows are picture,
+        # never a black pad (7 December 2026, the mock-up review: the Câmara's 4:5 "black bars")
         top = subprocess.run([self.ff, "-v", "error", "-ss", "2", "-i", out, "-frames:v", "1", "-vf",
                               "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
                              capture_output=True).stdout
-        self.assertLess(top[0], 30)
+        self.assertGreater(top[0], 30)
 
     def _top_row(self, out):
         import subprocess
@@ -323,10 +324,10 @@ class Cutting(unittest.TestCase):
                                          "language": "en"})
             clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
             self.assertGreater(self._top_row(clip["files"]["portrait"]), 30, edits)
-        # Australia (Chris's rule): as broadcast, letterboxed
+        # Australia (Chris's rule): as broadcast, the whole picture, over its own blur rather than black
         cfg = fc.settings("au", {"status": "manual", "edits": "playback", "crop": False, "language": "en"})
         clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
-        self.assertLess(self._top_row(clip["files"]["portrait"]), 30)
+        self.assertGreater(self._top_row(clip["files"]["portrait"]), 30)
 
     def test_a_kept_source_mark_goes_into_the_narrow_shapes(self):
         # Mexico (4 December 2026): filled like the others, the Canal's mark copied into the top right
