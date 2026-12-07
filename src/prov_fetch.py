@@ -359,6 +359,23 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
                           "it answers".format(host, last))
 
 
+ROBOTS_CONFIG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "robots.yaml")
+
+
+def obey_robots(path=None):
+    """Whether robots.txt is obeyed (config/robots.yaml `obey`; PARL_OBEY_ROBOTS=1 or 0 overrides it).
+    Chris, 7 December 2026 (10:14): "Ignore all robots.txt for this project", so the default is False."""
+    env = os.environ.get("PARL_OBEY_ROBOTS")
+    if env is not None and env.strip() != "":
+        return env.strip().lower() in ("1", "true", "yes")
+    try:
+        import yaml
+        with open(path or ROBOTS_CONFIG, encoding="utf-8") as fh:
+            return bool((yaml.safe_load(fh) or {}).get("obey", False))
+    except OSError:
+        return False
+
+
 class Context:
     def __init__(self, conn, client, prov, feed=None, since=None, until=None,
                  limit=None, budget=None, dry_run=False, refresh=False, log=print,
@@ -476,8 +493,13 @@ class Context:
 
     def refusal(self, url):
         """None when robots.txt allows `url`, else (reason, host_skipped):
-        host_skipped is True when robots.txt could not be read at all."""
+        host_skipped is True when robots.txt could not be read at all.
+        None always while the project ignores robots.txt (obey_robots()):
+        robots.txt is still read once per host, for its Crawl-delay."""
         if not self.robots:
+            return None
+        if not obey_robots():
+            self._parser(url)                 # its Crawl-delay is still honoured
             return None
         rp = self._parser(url)
         unreachable = getattr(rp, "unreachable", None)
@@ -509,6 +531,9 @@ class Context:
 
     def allowed(self, url):
         if not self.robots:
+            return True
+        if not obey_robots():
+            self._parser(url)                 # its Crawl-delay is still honoured
             return True
         rp = self._parser(url)
         if not (rp.can_fetch(self.client.user_agent, url) and rp.can_fetch("*", url)):

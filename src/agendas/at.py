@@ -126,6 +126,9 @@ def robots(client):
     # Redirect hops asked of robots.txt too (13 October 2026).
     from src import robots_guard
     robots_guard.check_redirects(client, FEED)
+    from src.prov_fetch import obey_robots
+    if not obey_robots():           # Chris, 7 December 2026: robots.txt ignored
+        return None
     rp = urllib.robotparser.RobotFileParser()
     try:
         rp.parse(client.get_text(ROBOTS, FEED, "robots", archive=False).splitlines())

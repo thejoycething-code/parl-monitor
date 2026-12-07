@@ -1169,7 +1169,10 @@ def fetch_at(conn, client, today, log=print, budget=None, **_):
     robots_guard.check_redirects(client, FEED)
     members = {str(a): b for a, b in conn.execute("SELECT pad, klub FROM at_members")}
     robots = None
+    from src.prov_fetch import obey_robots
     try:
+        if not obey_robots():       # Chris, 7 December 2026: robots.txt ignored
+            raise LookupError("robots.txt ignored by project setting")
         text = client.get_text("https://www.parlament.gv.at/robots.txt", FEED, "at-robots",
                                archive=False)
         robots = urllib.robotparser.RobotFileParser()

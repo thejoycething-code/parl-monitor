@@ -516,6 +516,9 @@ class Robots:
         if self.exempt and self._is_api(url, self.exempt):
             return True
         refused = self.guard.refusal(url)
+        from src.prov_fetch import obey_robots
+        if not obey_robots():           # Chris, 7 December 2026: robots.txt ignored
+            return True
         if urlsplit(url).netloc in self.refused_hosts:
             return False
         return refused is None

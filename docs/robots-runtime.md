@@ -7,6 +7,15 @@ of them requests, says which requests now ask robots.txt on every run, and
 lists the feeds whose robots.txt, read live from the laptop on 12 October
 2026, now refuses what we fetch or does not answer.
 
+> **7 December 2026: robots.txt is ignored project-wide.** Chris, 10:14: "Ignore all
+> robots.txt for this project". `config/robots.yaml` holds `obey: false`; set it to
+> `true` (or export `PARL_OBEY_ROBOTS=1`) to obey robots.txt again, and everything
+> below applies as written. While it is off, robots.txt is still read once per host
+> per run for its Crawl-delay, which is kept, with the honest CitizenGO user agent
+> and our own throttles. An owner's written limit (`src/robots_guard.OWNER_SCOPES`,
+> NR SR's "only /opendata/") is not robots.txt and still refuses. Nothing gets past a
+> bot check, a CAPTCHA, an IP block, a login or a player's access check.
+
 ## How it works
 
 - `src/robots_guard.guard(client, feed)` wraps a collector's `HttpClient` in one

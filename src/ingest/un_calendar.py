@@ -1151,6 +1151,9 @@ def robots_allows(client, url, agent="CitizenGO-ParlMonitor"):
     """
     import urllib.parse
     import urllib.robotparser
+    from src.prov_fetch import obey_robots
+    if not obey_robots():           # Chris, 7 December 2026: robots.txt ignored
+        return True
     parts = urllib.parse.urlsplit(url)
     robots = "{0}://{1}/robots.txt".format(parts.scheme, parts.netloc)
     try:

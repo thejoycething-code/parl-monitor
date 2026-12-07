@@ -13,6 +13,15 @@ or blocks every robot (Canada's ParlVU is the one exception Chris made, below).
 "Read" means the terms page was read on the day; "reported" means a search summary
 only, to check before relying on it.
 
+> **7 December 2026: robots.txt is ignored project-wide.** Chris, 10:14: "Ignore all
+> robots.txt for this project". `config/robots.yaml` holds `obey: false`; set it to
+> `true` (or export `PARL_OBEY_ROBOTS=1`) to obey robots.txt again, and the robots notes below
+> apply as written. While it is off, robots.txt is still read once per host
+> per run for its Crawl-delay, which is kept, with the honest CitizenGO user agent
+> and our own throttles. An owner's written limit (`src/robots_guard.OWNER_SCOPES`,
+> NR SR's "only /opendata/") is not robots.txt and still refuses. Nothing gets past a
+> bot check, a CAPTCHA, an IP block, a login or a player's access check.
+
 ## Routes
 
 - **open**: the tool fetches the speech and cuts it in the house style.

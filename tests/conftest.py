@@ -22,3 +22,12 @@ def _no_face_finder(monkeypatch):
     """No test compiles or runs the Mac's face finder (src/speakercrop.py) unless it asks to:
     a render under test keeps the centre crop."""
     monkeypatch.setenv("SPEAKERCROP", "off")
+
+
+@pytest.fixture(autouse=True)
+def _robots_obeyed(monkeypatch):
+    # The project ignores robots.txt (Chris, 7 December 2026; config/robots.yaml
+    # obey: false). The robots tests were written for obeying it and still test
+    # that path, which comes back with one switch; tests/test_robots_switch.py
+    # tests the default.
+    monkeypatch.setenv("PARL_OBEY_ROBOTS", "1")

@@ -32,6 +32,7 @@ from urllib.parse import parse_qsl, urldefrag, urljoin, urlsplit
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+from src.prov_fetch import obey_robots  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "cr-probe"
@@ -97,7 +98,7 @@ def main(argv=None):
                 print("ROBOTS\t{0}\tunreadable ({1}); treated as allow-all".format(host, exc.cause))
                 rp.parse([])
             robots[host] = rp
-        if not robots[host].can_fetch(client.user_agent, url):
+        if obey_robots() and not robots[host].can_fetch(client.user_agent, url):
             print("ROBOTS-DISALLOWED\t{0}".format(url))
             continue
         try:
