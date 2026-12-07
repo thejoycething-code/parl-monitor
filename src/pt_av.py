@@ -80,6 +80,13 @@ def clip_url(page):
     return m.group(0) if m else None
 
 
+def sitting_mp4(url):
+    """The whole sitting's MP4 behind an intervention's cut (".../2026_11_25_022.mp4/ClipFrom/.../ClipTo/..." ->
+    ".../2026_11_25_022.mp4"). The server's own cut starts its sound about 0.1 s before its picture (heard on
+    the Mini, 7 December 2026); the whole file, byte ranges served, is cut on one clock instead."""
+    return re.sub(r"(\.mp4)/ClipFrom/.*$", r"\1", url or "")
+
+
 def date_of(url):
     m = _PD_DATE.search(url or "")
     return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None

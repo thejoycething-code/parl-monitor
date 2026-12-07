@@ -2098,7 +2098,7 @@ def pt_floor(tag, conn, today=None, src=None, get=None, **_):
     member = {"id": "", "name": who, "party": party, "seat": "", "house": "Assembleia da República", "x": ""}
     clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
     req = {"kind": "isilive", "country": "pt", "name": who, "member": member,
-           "source": {"mp4": mp4}, "from_s": 0.0, "to_s": hi - lo, "start_s": 0.0, "end_s": 0.0,
+           "source": {"mp4": pt_av.sitting_mp4(mp4)}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings("pt", cfg), "link": page, "date": last.isoformat()}
     # the archive's own video, not the relay's: credited to ARTV with a link to the intervention

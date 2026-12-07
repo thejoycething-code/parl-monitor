@@ -68,9 +68,10 @@ class ByName(unittest.TestCase):
         self.assertEqual(req["kind"], "isilive")
         self.assertEqual(req["name"], "André Ventura")
         self.assertEqual(req["member"]["party"], "CH")
-        self.assertTrue(req["source"]["mp4"].endswith("/ClipFrom/3636508/ClipTo/4445878"))
-        self.assertEqual(req["from_s"], 0.0)
-        self.assertAlmostEqual(req["to_s"], 4445.877 - 3636.508, places=2)
+        # the whole sitting's file, cut on its own clock at the chapter's times
+        self.assertTrue(req["source"]["mp4"].endswith("/2026_11_25_022.mp4"), req["source"]["mp4"])
+        self.assertAlmostEqual(req["from_s"], 3636.508)
+        self.assertAlmostEqual(req["to_s"], 4445.877)
         self.assertIn("Reunião N.º 22", req["found"])
         self.assertIn("ARTV", req["settings"]["post_credit"])
         self.assertNotIn("YouTube", req["settings"]["post_credit"])
