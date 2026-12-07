@@ -5802,17 +5802,27 @@
       "sha256": "90c87c69a9b8c0997e0fffe2ce978097276cb1d09455f8cc4f5c214e198120b4"
     },
     "2026-12-07": {
-      "bytes": 253067,
+      "bytes": 99237166,
       "feeds": [
         "bills",
+        "ch-pq-answers",
+        "hr-pq-answers",
+        "hr-questions",
+        "hr-transcripts",
+        "hu-wapi",
         "members",
+        "niassembly",
+        "nl-chamber",
+        "pl-chamber",
+        "pt-dar",
         "scotland",
         "whatson"
       ],
-      "files": 106,
+      "files": 14162,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-07T04:05:46Z",
-      "sha256": "ee0e75f1b1cc3a64fd3622803d5d92e0dfb5ac48fbf7c42e07bdf47f50fc7b3d"
+      "published_utc": "2026-12-07T04:44:45Z",
+      "sha256": "4b1f00bb9d0fc05c0461694219dfd2af9e0ba09f46539f3a1f54ed9b66536b87"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
