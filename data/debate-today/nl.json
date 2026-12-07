@@ -4,54 +4,22 @@
    "areas": [
     5
    ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Impuls en voortgang Versterkte aanpak lhbtiq+- veiligheid 2026 - 2029",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=dd834495-58f0-46c3-92ad-ca8d90135768",
-   "watched": false
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
-   "time": "10:15",
-   "title": "Verslag schriftelijk overleg over ontwerpregeling gender- en lhbtiq+-gelijkheid 2027-2032 (Kamerstuk 30420-454)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=dd834495-58f0-46c3-92ad-ca8d90135768",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Digitale Zaken",
-   "time": "15:00",
-   "title": "Technische briefing over de Strategiebrief Online kinderrechten",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=e17bde31-6cc8-4029-8279-023ed7b7f1b6",
+   "body": "Plenary",
+   "time": null,
+   "title": "Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn (EU) 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van mannen en vrouwen voor gelijke of gelijkwaardige arbeid door middel van beloningstransparantie en handhavingsmechanismen (Wet implementatie Richtlijn loontransparantie mannen en vrouwen) (36949)",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=191480ec-f235-4721-94a2-724374fc5d32",
    "watched": false
   }
  ],
  "cc": "nl",
- "date": "2026-12-03",
- "debates": [
-  {
-   "agenda_point": false,
-   "areas": [],
-   "chamber": null,
-   "debate_id": "4a93884f0047",
-   "speakers": 2,
-   "speeches": 3,
-   "tier": 1,
-   "title": "Begroting Volkshuisvesting en Ruimtelijke Ordening (37020-XXII) voortzettting",
-   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(d432d70b-5554-48a2-baf2-6638e8343726)/resource"
-  }
- ],
- "documents": 1,
+ "date": "2026-12-07",
+ "debates": [],
+ "documents": 0,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
- "published": true,
- "read_at": "2026-12-03T16:48",
+ "published": false,
+ "read_at": "2026-12-07T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

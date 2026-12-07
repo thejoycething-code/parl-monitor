@@ -1,58 +1,14 @@
 {
  "agenda": [],
  "cc": "ch",
- "date": "2026-12-03",
- "debates": [
-  {
-   "agenda_point": false,
-   "areas": [
-    6,
-    9,
-    10
-   ],
-   "chamber": "Ständerat",
-   "debate_id": "3121877b0243",
-   "speakers": 6,
-   "speeches": 6,
-   "tier": 1,
-   "title": "24.419: Kinder unverheirateter Eltern. Für eine gemeinsame elterliche Sorge ab der Geburt",
-   "url": "https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83344"
-  },
-  {
-   "agenda_point": false,
-   "areas": [
-    5,
-    12
-   ],
-   "chamber": "Nationalrat",
-   "debate_id": "d766131540d4",
-   "speakers": 4,
-   "speeches": 7,
-   "tier": 1,
-   "title": "26.041: Voranschlag 2027 mit integriertem Aufgaben- und Finanzplan 2028-2030",
-   "url": "https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83336"
-  }
- ],
+ "date": "2026-12-07",
+ "debates": [],
  "documents": 2,
  "gaps": [],
- "key": {
-  "agenda_point": false,
-  "areas": [
-   6,
-   9,
-   10
-  ],
-  "chamber": "Ständerat",
-  "debate_id": "3121877b0243",
-  "speakers": 6,
-  "speeches": 6,
-  "tier": 1,
-  "title": "24.419: Kinder unverheirateter Eltern. Für eine gemeinsame elterliche Sorge ab der Geburt",
-  "url": "https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83344"
- },
+ "key": null,
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-12-03T16:48",
+ "read_at": "2026-12-07T16:48",
  "source": "Amtliches Bulletin (ws.parlament.ch, Transcript)"
 }
