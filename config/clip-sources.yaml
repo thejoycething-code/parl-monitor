@@ -664,6 +664,32 @@ ie:
   retention_days: 30
   language: [en, ga]    # English or Irish per speech: the likelier
 
+de-ni:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Accept the Niedersachsen video terms
+  # for clipping". Chris's decision: the notice was accepted, and clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  source: "Niedersächsischer Landtag, Plenar-TV (plenartv.landtag-niedersachsen.de)"
+  how: >-
+    Plenar-TV's own API (api.plenartv.de): the year's sessions, the day's
+    meeting, and per agenda subject the stream and each speaker's start and stop
+    in it (name, Fraktion, function). The stream (vod.plenartv.de, HLS) is
+    trimmed by the server to the stretch. By name and day; the longest speech.
+    src/nds_plenartv.py. robots.txt allows all (read 7 December 2026).
+  terms: >-
+    Plenar-TV Nutzungsbedingungen: only the speakers themselves have full
+    rights of use in the clips of their own speeches, in particular on their
+    own websites and social media; the source is credited "Niedersächsischer
+    Landtag", clearly attached to the material.
+  terms_url: "https://www.landtag-niedersachsen.de/plenar-tv-nutzungsbedingungen"
+  credit: "Niedersächsischer Landtag"
+  post_credit: "Video: Niedersächsischer Landtag"
+  logo: true
+  retention_days: 30
+  language: de
 ch-zh:
   # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under fair
   # dealing". Chris's decision: clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting

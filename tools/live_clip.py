@@ -1216,6 +1216,12 @@ def _fetch_be(req, path, ff, log):
     be_video.fetch_stretch(req["source"]["mp4"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_nds(req, path, ff, log):
+    """Niedersachsen's Plenar-TV: the server's own trim of the stream, then only the speech (src/nds_plenartv.py)."""
+    from src import nds_plenartv
+    nds_plenartv.fetch_stretch(req["source"]["hls"], req["source"]["start"], req["source"]["end"], path, ff)
+
+
 def _fetch_consilium(req, path, ff, log):
     """The Council of the EU's video site: only the stretch asked for, the 720p picture and the floor sound
     cut on their shared clock, fetched under our own user agent (src/consilium.py)."""
@@ -1255,7 +1261,8 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be),
            "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
            "isilive": ("the Legislature's own webcast", _fetch_be),
-           "recapp": ("the canton's Recapp video archive", _fetch_be)}
+           "recapp": ("the canton's Recapp video archive", _fetch_be),
+           "nds-plenartv": ("Plenar-TV", _fetch_nds)}
 
 
 def cut_fetched(req, ff, log=print):

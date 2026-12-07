@@ -697,3 +697,13 @@ South Carolina's Senate and House: the Legislative Services Agency's machine tra
 (video.scstatehouse.gov) answers automated requests with Cloudflare's browser check, so the lane names the
 stretch and the archive page and asks for the MP4 attached ("clip Richard Cash in the South Carolina Senate from
 2:03:30 to 2:18:19"). src/us_sc_video.py; file_clips.us_sc_floor.
+
+## Niedersachsen's Plenar-TV (7 December 2026)
+
+Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Accept the Niedersachsen video terms for
+clipping". **Chris's decision:** Plenar-TV's terms notice was accepted, and clips rest on UK fair dealing
+(`de-ni`, `status: manual`, `basis: fair-dealing`). Its terms give full rights of use only to the speakers
+themselves, with the credit "Niedersächsischer Landtag". The player's own API (api.plenartv.de) gives each
+speaker's start and stop in the day's stream, and the stream server trims the HLS to the stretch. Ask "clip
+Julia Retzlaff in the Landtag Niedersachsen on 17 November". src/nds_plenartv.py; file_clips.nds_floor; cut by
+tools/live_clip.py's `nds-plenartv`.
