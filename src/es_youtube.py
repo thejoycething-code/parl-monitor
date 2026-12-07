@@ -1010,13 +1010,31 @@ def _day_of(facts_fn, video, lang):
         return None
 
 
+OWN_INDEX = {"be-vl"}      # chambers whose own open data names each sitting's YouTube video
+
+
+def own_index(cc, day):
+    """[(video, title)] of the chamber's sittings from its own index, titled as its channel titles them."""
+    if cc == "be-vl":
+        from src import vl_video
+        return vl_video.listing(day)
+    return []
+
+
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None):
+             hear=None, own=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
     channel, _house, lang = CHANNELS[cc]
-    listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
+    listed = []
+    if own is not None or (cc in OWN_INDEX and list_fn is listing):
+        try:                     # the chamber's own index names the day's video: the channel isn't listed
+            listed = on_day((own or own_index)(cc, day), day, cc)
+        except (OSError, ValueError):
+            listed = []
+    if not listed:
+        listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
     if cc in SITTING:
         listed = [(i, t) for i, t in listed if re.search(SITTING[cc], t, re.I)]
     days = on_day(listed, day, cc)

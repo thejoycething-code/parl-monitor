@@ -1,0 +1,48 @@
+{
+"items": [
+{
+"vergadering": {
+"datumagendering": "2026-12-02T14:00:00+0100",
+"datumbegin": "2026-12-02T14:01:24+0100",
+"id": 2091493,
+"opname-start": "2026-12-02T13:50:57+0100",
+"status": "afgelopen",
+"type": "Plenair",
+"video-youtube-id": "tOHQYvXgY0k"
+}
+},
+{
+"vergadering": {
+"datumagendering": "2026-11-25T14:00:00+0100",
+"datumbegin": "2026-11-25T14:02:00+0100",
+"id": 2089465,
+"opname-start": "2026-11-25T13:50:52+0100",
+"status": "afgelopen",
+"type": "Plenair",
+"video-youtube-id": "snpxchde5k0"
+}
+},
+{
+"vergadering": {
+"datumagendering": "2026-11-18T14:00:00+0100",
+"datumbegin": "2026-11-18T14:02:48+0100",
+"id": 2088832,
+"opname-start": "2026-11-18T14:02:54+0100",
+"status": "afgelopen",
+"type": "Plenair",
+"video-youtube-id": "TKIxPk1xP48"
+}
+},
+{
+"vergadering": {
+"datumagendering": "2026-11-10T14:00:00+0100",
+"datumbegin": "2026-11-10T14:02:36+0100",
+"id": 2080491,
+"opname-start": "2026-11-10T14:02:40+0100",
+"status": "afgelopen",
+"type": "Plenair",
+"video-youtube-id": "MQO2pGY66-E"
+}
+}
+]
+}
