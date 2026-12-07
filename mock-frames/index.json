@@ -1,0 +1,918 @@
+{
+ "made": "2026-12-07",
+ "what": "Still frames from the 1-7 Dec 2026 clip-request demos, for mocking up caption and name-card styles.",
+ "frames": {
+  "src-01..05": "source window as broadcast at 10/30/50/70/90% of the window, width 1280, only black bars removed (none found)",
+  "card-NN": "broadcaster lower-third / identity graphics from the first 20 s of the clip (cut from the clip's -raw.mp4, which is the source framing upscaled to 1920x1080)",
+  "ours-01": "our 4:5 portrait render at 2 s (name plate)",
+  "ours-02": "our 4:5 render mid-clip (captions)",
+  "sheet-first20s": "contact sheet of the clip's first 20 s at 1 fps (left to right, top to bottom = 0..19 s)"
+ },
+ "not_on_disk": [
+  "Louisiana",
+  "Spanish Senado",
+  "Seanad Éireann",
+  "Senedd"
+ ],
+ "chambers": [
+  {
+   "slug": "pl-sejm",
+   "chamber": "Sejm (Poland)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-pl-sejm/windows/pl-slack-1796282638681241.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 154.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-pl/final/own-2638681241-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-pl/final/own-2638681241-portrait.mp4",
+   "speaker": "Łukasz Mejza",
+   "party": "niez.",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "No burnt-in graphics: clean feed, no logo, strap or ticker. Opens on 7 s of wide chamber shots, then the rostrum.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ch-zh-kantonsrat",
+   "chamber": "Kantonsrat Zürich",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-recapp/windows/recapp-slack-1796282638681849.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 513.7,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-zh/final/own-2638681849-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-zh/final/own-2638681849-portrait.mp4",
+   "speaker": "Alan David Sangines",
+   "party": "SP",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Permanent full-width white strap at the bottom: blue Kantonsrat Zürich logo at left, name + party + place in the middle, 'Traktandum 4' + Wortmeldungen count at right. Our portrait render crops it to a partial strap behind our captions.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ch-be-grosser-rat",
+   "chamber": "Grosser Rat Bern",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-recapp/windows/recapp-slack-1796282638681850.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 318.4,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-be/final/own-2638681850-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-be/final/own-2638681850-portrait.mp4",
+   "speaker": "Tanja Bauer",
+   "party": "SP",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Permanent white strap bottom-left (name; SP/PS Grossrätin/Députée), agenda ref 'Trakt.-Nr./No 48' + item number bottom-right, small Kanton Bern logo top-left.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ch-bs-grosser-rat",
+   "chamber": "Grosser Rat Basel-Stadt",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-recapp/windows/recapp-slack-1796282638681851.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 296.7,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-bs/final/own-2638681851-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ch-bs/final/own-2638681851-portrait.mp4",
+   "speaker": "Franziska Stier",
+   "party": "BastA!",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "White strap with teal top rule bottom-left (name (party) / Mitglied des Grossen Rates), 'Traktandum 37' + item number bottom-right, small parliament logo top-left. First 2 s show the President's strap; speaker walks in and is on camera from ~11 s.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "card-03.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "de-ni-landtag",
+   "chamber": "Landtag Niedersachsen",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-07-nds-plenartv/windows/nds-slack-1796282638681855.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 330.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-07-file-de-ni/final/own-2638681855-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-07-file-de-ni/final/own-2638681855-portrait.mp4",
+   "speaker": "Julia Retzlaff",
+   "party": "SPD",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "No broadcaster strap. Faint watermark top-right; 'NIEDERSÄCHSISCHER LANDTAG' is the physical lectern sign, not a graphic.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "es-congreso",
+   "chamber": "Congreso de los Diputados (Spain)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-es-congreso/windows/es-slack-1796282638681291.mp4",
+   "source_wxh": "640x360",
+   "source_duration_s": 371.0,
+   "cropdetect": {
+    "raw": "crop=640:360:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es/final/own-2638681291-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es/final/own-2638681291-portrait.mp4",
+   "speaker": null,
+   "party": null,
+   "speaker_source": null,
+   "graphics": "No burnt-in graphics in the clip; source is only 640x360. Cutaways to the benches at ~4-5 s.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "es-cantabria",
+   "chamber": "Parlamento de Cantabria",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-es-cantabria/windows/es-slack-1796282638681301.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 1807.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es-cb/final/own-2638681301-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es-cb/final/own-2638681301-portrait.mp4",
+   "speaker": "Leticia Díaz Rodríguez",
+   "party": "VOX",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Small parliament logo top-right and a tiny mark top-left; no name strap. NOTE: our render's name plate says Leticia Díaz Rodríguez (VOX) but the speaker on screen is a man.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "es-murcia",
+   "chamber": "Asamblea Regional de Murcia",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-es-youtube/windows/es-slack-1796282638681361.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 190.5,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es-mu/final/own-2638681361-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-es-mu/final/own-2638681361-portrait.mp4",
+   "speaker": "Rubén Martínez Alpañez",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "YouTube source with sign-language interpreter inset bottom-right and the broadcaster's own burnt-in subtitles (white, bottom-left of centre). No name strap. Clip opens on the President for ~2 s.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "be-chambre",
+   "chamber": "La Chambre / De Kamer (Belgium)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-be-chamber/windows/be-slack-1796282638681731.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 900.0,
+   "cropdetect": {
+    "raw": "crop=1280:718:0:2",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-be/final/own-2638681731-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-be/final/own-2638681731-portrait.mp4",
+   "speaker": "Wouter Vermeersch",
+   "party": "VB",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "No burnt-in graphics: clean feed. Speaker at the rostrum with the Bureau behind.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "br-camara",
+   "chamber": "Câmara dos Deputados (Brazil)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-es-youtube/windows/es-slack-1796282638681845.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 24.2,
+   "cropdetect": {
+    "raw": "crop=1280:714:0:6",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-br/final/own-2638681845-raw.mp4",
+   "clip_raw_crop_applied": "1920:1072:0:8",
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-br/final/own-2638681845-portrait.mp4",
+   "speaker": "Soraia Santos",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Heavy graphics: Câmara dos Deputados 'AO VIVO' logo top-right, sign-language inset bottom-right, blue strap (DEP. NAME | Party-UF | role), white bill line (PL 5742/26 ...), green bar with date, 'PLENÁRIO | SESSÃO DELIBERATIVA' and clock. First 2 s show camara.leg.br phone line instead of the name. NOTE: strap and picture show Hugo Motta (Presidente); our render's plate says Soraia Santos.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ie-dail",
+   "chamber": "Dáil Éireann",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-ie-dail-20261202/windows/req-slack-1796282638681159.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 100.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-ie-dail-20261202/final/own-2638681159-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-ie-dail-20261202/final/own-2638681159-portrait.mp4",
+   "speaker": "Mary Lou McDonald",
+   "party": "Sinn Féin",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Oireachtas TV: harp logo + date + 'Dáil Éireann' top-left; thin dark name bar (NAME | PARTY | CONSTITUENCY) for the first ~3 s above a business box (Irish 'Ceisteanna ó Cheannairí', switching to English 'Leaders' Questions' at ~16 s).",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "card-03.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "gb-commons",
+   "chamber": "House of Commons",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-b4c434ff/windows/req-slack-1796282638253139.mp4",
+   "source_wxh": "1920x1080",
+   "source_duration_s": 91.0,
+   "cropdetect": {
+    "raw": "crop=1920:1080:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-b4c434ff/final/own-2638253139-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-b4c434ff/final/own-2638253139-portrait.mp4",
+   "speaker": "Jas Athwal",
+   "party": "Labour",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "parliamentlive.tv: no strap or ticker; small portcullis watermark bottom-right. Westminster Hall style shot.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "gb-lords",
+   "chamber": "House of Lords",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-8f581755/windows/req-slack-1796299822034409.mp4",
+   "source_wxh": "1920x1080",
+   "source_duration_s": 806.0,
+   "cropdetect": {
+    "raw": "crop=1920:1080:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-8f581755/final/own-9822034409-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-03-arc-8f581755/final/own-9822034409-portrait.mp4",
+   "speaker": "Baroness Merron",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "parliamentlive.tv: no strap; small portcullis watermark bottom-right. Opens on 5 s of wide chamber shots.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "us-house",
+   "chamber": "US House of Representatives",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-us-house/windows/house-slack-1796282638681171.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 346.0,
+   "cropdetect": {
+    "raw": "crop=1280:718:0:2",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-us/final/own-2638681171-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-us/final/own-2638681171-portrait.mp4",
+   "speaker": "Steny H. Hoyer",
+   "party": "Democrat",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "House floor feed: no burnt-in graphics in this clip.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ca-house",
+   "chamber": "House of Commons (Canada)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-ca-parlvu/windows/ca-slack-1796282638681221.mp4",
+   "source_wxh": "1920x1080",
+   "source_duration_s": 771.8,
+   "cropdetect": {
+    "raw": "crop=1920:1076:0:4",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-ca/final/own-2638681221-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-ca/final/own-2638681221-portrait.mp4",
+   "speaker": "Leslyn Lewis",
+   "party": "Conservative",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "ParlVU/CPAC: House of Commons crest top-left; bilingual bill card bottom (GOVERNMENT ORDERS / ORDRES ÉMANANT DU GOUVERNEMENT, green 'C-36' box) for ~12 s, then centred name strap (NAME / Riding / blue bar 'CONSERVATIVE | CONSERVATEUR').",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "card-03.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ca-nb",
+   "chamber": "Legislative Assembly of New Brunswick",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-isilive/windows/isilive-slack-1796282638681841.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 900.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nb/final/own-2638681841-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nb/final/own-2638681841-portrait.mp4",
+   "speaker": "Megan Mitton",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Permanent small bilingual strip bottom-centre with the crest ('Legislative Assembly of New Brunswick / L'Assemblée législative du Nouveau-Brunswick'). No name strap.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ca-nu",
+   "chamber": "Legislative Assembly of Nunavut",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-isilive/windows/isilive-slack-1796282638681842.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 528.2,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nu/final/own-2638681842-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nu/final/own-2638681842-portrait.mp4",
+   "speaker": "Brian Koonoo",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Red and gold strap bottom-left with the Nunavut crest: Inuktitut syllabics for ~2 s, then 'Brian Koonoo / MLA - Tununiq'; gone after ~7 s.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "ca-nl",
+   "chamber": "House of Assembly Newfoundland and Labrador",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-es-youtube/windows/es-slack-1796282638681847.mp4",
+   "source_wxh": "640x360",
+   "source_duration_s": 555.2,
+   "cropdetect": {
+    "raw": "crop=640:360:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nl/final/own-2638681847-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-ca-nl/final/own-2638681847-portrait.mp4",
+   "speaker": null,
+   "party": null,
+   "speaker_source": null,
+   "graphics": "Permanent full-width green strap: crest, 'Bill 22', bill title, clock and date right, faint 'Second Reading' label above. No name. Source only 640x360.",
+   "frames": [
+    "card-01.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "au-senate",
+   "chamber": "Australian Senate",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-es-youtube/windows/es-slack-1796282638681848.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 902.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-au-sen/final/own-2638681848-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-au-sen/final/own-2638681848-portrait.mp4",
+   "speaker": "Jane Hume",
+   "party": "LP",
+   "speaker_source": "broadcaster strap (no name in our render)",
+   "graphics": "APH: no logo; from ~12 s a teal + grey strap bottom-left ('Hon. Jane Hume | LP' / 'DEPUTY LEADER OF THE OPPOSITION'). Opens on wide chamber shots.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "au-qld",
+   "chamber": "Queensland Parliament",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-es-youtube/windows/es-slack-1796282638681811.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 503.5,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-au-qld/final/own-2638681811-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-au-qld/final/own-2638681811-portrait.mp4",
+   "speaker": "Rebecca Young",
+   "party": "LNP",
+   "speaker_source": "broadcaster strap (no name in our render)",
+   "graphics": "Dense permanent green strap across the bottom: 'QUEENSLAND LEGISLATIVE ASSEMBLY', crest, 'MRS REBECCA YOUNG (LNP) / MEMBER FOR REDLANDS / role', 'SECOND READING', bill title, date and time.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "fr-senat",
+   "chamber": "Sénat (France)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-es-youtube/windows/es-slack-1796282638681846.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 128.9,
+   "cropdetect": {
+    "raw": "crop=1280:716:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-fr-senat/final/own-2638681846-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-06-file-fr-senat/final/own-2638681846-portrait.mp4",
+   "speaker": null,
+   "party": null,
+   "speaker_source": null,
+   "graphics": "Small 'SÉNAT' logo top-right; no name strap. Opens on the President, then a wide shot, speaker from ~7 s.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "pt-ar",
+   "chamber": "Assembleia da República (Portugal)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-es-youtube/windows/es-slack-1796282638681801.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 272.4,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-pt/final/own-2638681801-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-pt/final/own-2638681801-portrait.mp4",
+   "speaker": "Rui Rocha",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "ARTV: no burnt-in graphics in this clip.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "sk-nrsr",
+   "chamber": "Národná rada (Slovakia)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-es-youtube/windows/es-slack-1796282638681791.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 550.6,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-sk/final/own-2638681791-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-sk/final/own-2638681791-portrait.mp4",
+   "speaker": "Jozef Vančo",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Third-party rebroadcast (skratenapolitika.sk): red 'TVR SPRÁVY' news ticker across the top with date/time, small agenda tag ('Rozprava - Bod: 82 / Tlač: 1503') bottom-left, site watermark bottom-centre, scrolling agenda crawl at the very bottom.",
+   "frames": [
+    "card-01.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "hu-orszaggyules",
+   "chamber": "Országgyűlés (Hungary)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-es-youtube/windows/es-slack-1796282638681751.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 915.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-hu/final/own-2638681751-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-hu/final/own-2638681751-portrait.mp4",
+   "speaker": "Rétvári Bence",
+   "party": "KDNP",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "No burnt-in graphics: clean feed of the speaker standing at his bench.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "it-senato",
+   "chamber": "Senato della Repubblica (Italy)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-it-camera/windows/it-slack-1796282638681771.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 176.0,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-it-sen/final/own-2638681771-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-it-sen/final/own-2638681771-portrait.mp4",
+   "speaker": "Matteo Renzi",
+   "party": "IV-CR",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Senato TV 'S tv' logo top-right. Clip opens on another senator with a lower-third ('sen. Mario Alessandro Borghese ...') and a yellow headline crawl; Renzi is on camera from ~19 s.",
+   "frames": [
+    "card-01.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "un",
+   "chamber": "United Nations",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-un-webtv/windows/un-slack-1796282638681631.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 193.2,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-un/final/own-2638681631-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-un/final/own-2638681631-portrait.mp4",
+   "speaker": "the United Kingdom",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "UN Web TV: no broadcaster graphics; the speaker is identified only by the physical delegation nameplate ('UNITED KINGDOM').",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "eu-council",
+   "chamber": "Council of the EU",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-consilium/windows/consilium-slack-1796282638681741.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 189.8,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-eu-council/final/own-2638681741-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-eu-council/final/own-2638681741-portrait.mp4",
+   "speaker": "Poland",
+   "party": null,
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Council video: no broadcaster graphics; delegation identified by the physical 'POLSKA' placard on the desk.",
+   "frames": [
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "gb-holyrood",
+   "chamber": "Scottish Parliament (Holyrood)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-sp-tv/windows/sp-slack-1796282638681401.mp4",
+   "source_wxh": "480x270",
+   "source_duration_s": 103.1,
+   "cropdetect": {
+    "raw": "crop=480:270:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-gb-sct/final/own-2638681401-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-gb-sct/final/own-2638681401-portrait.mp4",
+   "speaker": null,
+   "party": null,
+   "speaker_source": null,
+   "graphics": "Scottish Parliament TV: thin purple bar along the bottom ('General Questions' left, 'Nov 26' centre). No name strap. Source only 480x270.",
+   "frames": [
+    "card-01.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "de-bundestag",
+   "chamber": "Bundestag",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-es-youtube/windows/es-slack-1796282638681471.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 219.8,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-de/final/own-2638681471-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-05-file-de/final/own-2638681471-portrait.mp4",
+   "speaker": "Ricarda Lang",
+   "party": "BÜNDNIS 90/DIE GRÜNEN",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Eagle logo top-left, 'live' + clock top-right, and a dark lower-third tied to the lectern ('Deutscher Bundestag' / 'Ricarda Lang, B90/Grüne'), on for the whole clip.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  },
+  {
+   "slug": "mx-diputados",
+   "chamber": "Cámara de Diputados (Mexico)",
+   "source_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-mx-canal/windows/mx-slack-1796282638681231.mp4",
+   "source_wxh": "1280x720",
+   "source_duration_s": 257.1,
+   "cropdetect": {
+    "raw": "crop=1280:720:0:0",
+    "applied": null,
+    "note": "bars cropped only if >= 8 px; none qualified"
+   },
+   "clip_raw_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-mx/final/own-2638681231-raw.mp4",
+   "clip_raw_crop_applied": null,
+   "render_4x5_file": "Mini:~/runner/lane-clip-requests/data/live/2026-12-04-file-mx/final/own-2638681231-portrait.mp4",
+   "speaker": "Laura Hernández García",
+   "party": "MC",
+   "speaker_source": "our render's name plate (.ass)",
+   "graphics": "Canal del Congreso: 'C' logo top-right, sign-language interpreter inset bottom-left, orange strap ('Diputada NAME' / 'Estado de México 5a Circunscripción') with 'DIPUTADOS 45.1' bug, MC party logo at right, date tag and a scrolling agenda line beneath.",
+   "frames": [
+    "card-01.jpg",
+    "card-02.jpg",
+    "ours-01.jpg",
+    "ours-02.jpg",
+    "sheet-first20s.jpg",
+    "src-01.jpg",
+    "src-02.jpg",
+    "src-03.jpg",
+    "src-04.jpg",
+    "src-05.jpg"
+   ]
+  }
+ ]
+}
