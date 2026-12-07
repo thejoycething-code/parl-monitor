@@ -390,8 +390,10 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             shape = lw.panel_filter(k, track) if panel and k != "landscape" else lw.frame_filter(k, track)
             if k in wide and not panel:
                 shape = speakercrop.wide_fill(frame[0], frame[1], "w" + k)
-            if keep_picture:
-                shape = lw.letterbox(frame[0], frame[1])
+            if keep_picture:            # the whole broadcast picture, over a blurred copy of itself, never on
+                # black (7 December 2026, the mock-up review: "black bars" on the Câmara's 4:5)
+                shape = (lw.letterbox(frame[0], frame[1]) if k == "landscape"
+                         else speakercrop.wide_fill(frame[0], frame[1], "w" + k))
             item = cclips.caption_item(name, party, dur, heard, passage, chars, words_per)
             items[k] = item
             if clean and not credit:
@@ -420,7 +422,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
             # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
             fit = lw.frame_filter(k, track) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
-            if k in wide and keep_picture is False and k != "landscape":
+            if k != "landscape" and (keep_picture or k in wide):     # whole picture over its own blur, not black
                 fit = speakercrop.wide_fill(w, h, "w" + k)
             if not cfg.get("trim_captions"):
                 graph.append("[s%s]%s[v%s]" % (k, fit, k))
@@ -1081,12 +1083,28 @@ def cut_file(req, ff, log=print):
             if req.get("must_find") and _h is None and _t is None:
                 raise ValueError("I fetched the video but couldn't hear that speech in it, so I haven't cut "
                                  "anything. Attach the video instead.")
+        if req.get("found"):         # fetched by name: the chair's handovers inside the stretch bound the turn
+            from src import turn_guard
+            got = turn_guard.bound(words, a, b, (req.get("member") or {}).get("name") or req.get("name"))
+            if got is None:
+                raise ValueError("I fetched %s's turn but heard the floor given to them only at its end, so it "
+                                 "holds someone else's speech; I haven't cut it. Send the times instead "
+                                 "(\"from 1:02:10 to 1:05:00\")." % (req.get("name") or "the member"))
+            if got != (a, b):
+                log("  request %s: the chair's handover bounds the turn to %.0f-%.0f s (was %.0f-%.0f)"
+                    % (rid, got[0], got[1], a, b))
+            a, b = got
         heard_all = [w for w in words if w[1] >= a - 0.05 and w[2] <= b + 0.3]
         quote = lw.best_quote(lw.text_of(heard_all, 0, len(heard_all)), patterns_for([]))
         start, end = cd.choose_span(words, a, b, req.get("topics") or [], quote=quote or "",
                                     whole_speech=bool(req.get("whole")))
         req["speech_seconds"] = round(b - a, 1)
     member = req.get("member") or own_member(req.get("name"), [])
+    from src import turn_guard
+    unsure = bool(member and member.get("name") and not turn_guard.plate_ok(words, start, end, member["name"]))
+    if unsure:      # the floor comes to them only inside the clip: what is before it is someone else's
+        log("  request %s: the clip hands the floor to %s inside it; no name plate" % (rid, member["name"]))
+        member = None
     said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
     cid = "own-" + rid[-10:]
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
@@ -1095,6 +1113,10 @@ def cut_file(req, ff, log=print):
             "date": req.get("date") or "", "from_file": True}
     if heard_note:
         clip["note"] = heard_note
+    if unsure:
+        clip["note"] = (clip["note"] + "; " if clip.get("note") else "") + (
+            "no name plate: the chair gives %s the floor partway through, so the opening is someone else's"
+            % (req.get("name") or "the member"))
     files = render(out_folder, clip, member, cfg, ff, words, [], source=(path, 0.0), log=log)
     if not files:
         raise ValueError("The cut failed.")

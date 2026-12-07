@@ -823,6 +823,10 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
     marks = sorted(looks)
     names = [w for w in ev.fold(name).replace("-", " ").split() if len(w) > 1]
     surname = set(names[-1:] or names)
+    # Latin American chairs give the floor by the member's whole parliamentary name ("Deputada Soraia Santos
+    # com a palavra"): there the first name must be heard too, since a common surname alone is anyone's
+    # (7 December 2026: "Santos" matched another deputy's handover, and the clip was the President's)
+    first = (set(names[:1]) if marker in FULL_NAME_MARKERS and len(names) > 1 else set())
     found = set()
     for n, i in enumerate(marks):
         b, a = looks[i]
@@ -830,6 +834,8 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         hi = min(marks[n + 1] if n + 1 < len(marks) else len(words), i + 1 + a)
         hits = [k for k in range(lo, hi) if surname & set(_w(words, k).replace("-", " ").split())]
         if not hits:
+            continue
+        if first and not any(_near(f, _w(words, k)) for k in range(lo, hi) for f in first):
             continue
         last = max(i, max(hits))
         start = words[min(last + 1, len(words) - 1)][0] + 0.5
@@ -840,6 +846,14 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
+
+
+FULL_NAME_MARKERS = (mark_palavra, mark_voz)
+
+
+def _near(a, b):
+    """A first name as the captions spell it ("Isalc" for Izalci, "Soraya" for Soraia)."""
+    return a == b or (min(len(a), len(b)) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
 
 
 RIDING_SKIP = {"and", "the", "of", "st", "ste", "de", "la", "le", "du", "des"}
