@@ -1,0 +1,336 @@
+{
+ "event_start": "2026-12-07T14:35:40+00:00",
+ "title": "Courts and Tribunals Bill",
+ "house": "Lords",
+ "date": "2026-12-07",
+ "ext_id": "EF0A32E6-EF53-41FC-8712-A6401AEFB1F5",
+ "event": "8fc87f28-cffb-4137-a3a8-7098362baa05",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://d29v48pe1zgac5.cloudfront.net/ukp/clr-premium/f995f4d0/index.m3u8",
+ "directions": {
+  "5382": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 1019,
+   "by": "session"
+  },
+  "4887": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 895,
+   "by": "session"
+  },
+  "4538": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 523,
+   "by": "session"
+  },
+  "2439": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 510,
+   "by": "session"
+  },
+  "3870": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 390,
+   "by": "session"
+  },
+  "3762": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 366,
+   "by": "session"
+  },
+  "2134": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 359,
+   "by": "session"
+  },
+  "1846": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 265,
+   "by": "session"
+  },
+  "4241": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 178,
+   "by": "session"
+  },
+  "5381": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 172,
+   "by": "session"
+  },
+  "3804": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 126,
+   "by": "session"
+  },
+  "4950": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 90,
+   "by": "session"
+  },
+  "957": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 88,
+   "by": "session"
+  },
+  "4699": {
+   "stance": 1,
+   "why": "Objects to repeal of the presumption of parental involvement, leaning toward family and parental rights.",
+   "words": 26,
+   "by": "session"
+  },
+  "5386": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 17,
+   "by": "session"
+  },
+  "Noble Lords": {
+   "stance": 0,
+   "why": "Speech on jury directions about rape myths; does not touch CitizenGO's areas.",
+   "words": 1,
+   "by": "session"
+  }
+ },
+ "areas": [
+  5,
+  6,
+  9
+ ],
+ "speakers": [
+  {
+   "key": "5382",
+   "name": "The Parliamentary Under-Secretary of State, Ministry of Justice",
+   "party": "Lab",
+   "seat": "Lord Lemos",
+   "spans": [
+    [
+     "2026-12-07T15:19:00+00:00",
+     "2026-12-07T15:22:36+00:00"
+    ],
+    [
+     "2026-12-07T15:52:59+00:00",
+     "2026-12-07T15:56:19+00:00"
+    ],
+    [
+     "2026-12-07T16:00:00+00:00",
+     "2026-12-07T16:00:08+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:19:00+00:00"
+  },
+  {
+   "key": "4887",
+   "name": "Baroness Fox of Buckley",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:22:36+00:00",
+     "2026-12-07T15:28:37+00:00"
+    ],
+    [
+     "2026-12-07T15:39:37+00:00",
+     "2026-12-07T15:39:45+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:22:36+00:00"
+  },
+  {
+   "key": "4538",
+   "name": "Lord Keen of Elie",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:49:24+00:00",
+     "2026-12-07T15:52:59+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:49:24+00:00"
+  },
+  {
+   "key": "2439",
+   "name": "Lord Phillips of Worth Matravers",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:32:42+00:00",
+     "2026-12-07T15:36:12+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:32:42+00:00"
+  },
+  {
+   "key": "3870",
+   "name": "Lord Pannick",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:30:00+00:00",
+     "2026-12-07T15:32:42+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:30:00+00:00"
+  },
+  {
+   "key": "3762",
+   "name": "Lord Sentamu",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:46:52+00:00",
+     "2026-12-07T15:49:24+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:46:52+00:00"
+  },
+  {
+   "key": "2134",
+   "name": "Lord Russell of Liverpool",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:37:08+00:00",
+     "2026-12-07T15:39:37+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:37:08+00:00"
+  },
+  {
+   "key": "1846",
+   "name": "Baroness Mallalieu",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:45:00+00:00",
+     "2026-12-07T15:46:52+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:45:00+00:00"
+  },
+  {
+   "key": "4241",
+   "name": "Baroness Brinton",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:42:56+00:00",
+     "2026-12-07T15:44:13+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:42:56+00:00"
+  },
+  {
+   "key": "5381",
+   "name": "Baroness Levitt",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:40:32+00:00",
+     "2026-12-07T15:41:46+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:40:32+00:00"
+  },
+  {
+   "key": "3804",
+   "name": "Baroness Butler-Sloss",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:36:12+00:00",
+     "2026-12-07T15:37:08+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:36:12+00:00"
+  },
+  {
+   "key": "4950",
+   "name": "Lord Murray of Blidworth",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:42:14+00:00",
+     "2026-12-07T15:42:56+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:42:14+00:00"
+  },
+  {
+   "key": "957",
+   "name": "Lord Waldegrave of North Hill",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:39:51+00:00",
+     "2026-12-07T15:40:32+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:39:51+00:00"
+  },
+  {
+   "key": "4699",
+   "name": "Baroness Meyer",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:41:46+00:00",
+     "2026-12-07T15:42:02+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:41:46+00:00"
+  },
+  {
+   "key": "5386",
+   "name": "Lord in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Lord Katz",
+   "spans": [
+    [
+     "2026-12-07T15:42:02+00:00",
+     "2026-12-07T15:42:14+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:42:02+00:00"
+  },
+  {
+   "key": "Noble Lords",
+   "name": "Noble Lords",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-12-07T15:39:45+00:00",
+     "2026-12-07T15:39:51+00:00"
+    ]
+   ],
+   "first": "2026-12-07T15:39:45+00:00"
+  }
+ ]
+}
