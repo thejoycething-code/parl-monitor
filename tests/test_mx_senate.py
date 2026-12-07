@@ -95,6 +95,55 @@ class Parsers(unittest.TestCase):
                          "sen/66/jose-antonio-cruz-alvarez-lima")
 
 
+class SettledWithoutRollCall(unittest.TestCase):
+    """Fewer requests per roll call (6 December 2026): a dictamen nobody spoke
+    to whose last trámite is Comuníquese or Archívese is not asked, in the
+    legislatures the rule was measured on (LXV, LXVI) only."""
+
+    def asked(self, name):
+        return {i["asunto"]: i for i in s.parse_asuntos(page(name)) if s.may_have_roll_call(i)}
+
+    def test_intervenciones_parsed(self):
+        lxvi = self.asked("sesion-senado-66-20261118.html")
+        self.assertEqual(lxvi[5200540]["intervenciones"], 8)
+        self.assertIsNone(self.asked("sesion-senado-61-20101214.html")[2725726]["intervenciones"])
+
+    def test_the_stored_roll_calls_are_still_asked(self):
+        for item in self.asked("sesion-senado-66-20261118.html").values():
+            self.assertFalse(s.settled_without_roll_call(66, item), item["asunto"])
+
+    def test_held_to_the_measured_legislatures(self):
+        item = self.asked("sesion-senado-61-20101214.html")[2725726]
+        self.assertTrue(item["tramite"].startswith("Archívese"))
+        self.assertTrue(s.settled_without_roll_call(66, item))
+        self.assertTrue(s.settled_without_roll_call(65, item))
+        for leg in (61, 62, 63, 64):
+            self.assertFalse(s.settled_without_roll_call(leg, item), leg)
+
+    def test_spoken_to_or_sent_on_is_asked(self):
+        base = {"asunto": 1, "heading": "Dictamen a discusión", "title": "", "intervenciones": None}
+        self.assertFalse(s.settled_without_roll_call(66, dict(base, tramite="Comuníquese", intervenciones=2)))
+        self.assertFalse(s.settled_without_roll_call(66, dict(base, tramite="Túrnese al Ejecutivo Federal")))
+        self.assertTrue(s.settled_without_roll_call(66, dict(base, tramite="Comuníquese")))
+
+    def test_the_walk_does_not_ask_it(self):
+        urls = []
+
+        def get_bytes(url, feed, slug, **_):
+            urls.append(url)
+            if "CveSesion=" in url:
+                return raw("sesion-senado-61-20101214.html")
+            return b"<html>no votacion nominal</html>"
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        run = s.Run(conn, mock.Mock(get_bytes=mock.Mock(side_effect=get_bytes)), "2026-12-06",
+                    drain.Budget(600), log=lambda *a: None)
+        s.read_session(run, 65, 2723536, "2010-12-14")
+        self.assertEqual(run.skipped, 1)
+        self.assertEqual(run.asked, 4)
+        self.assertFalse(any("ClaveAsunto=2725726" in u for u in urls))
+
+
 class Walk(unittest.TestCase):
     """One session: its dictámenes asked, the roll call stored, the session
     remembered; a list that does not add up is a gap, not a vote."""
