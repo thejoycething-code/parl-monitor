@@ -37,6 +37,31 @@ if [ -n "${MX_HISTORY_SHARD:-}" ]; then
   case "$MX_HISTORY_SHARD" in 0/*) ;; *) extra+=(--no-members --no-iniciativas) ;; esac
   echo "mx-history: shard $MX_HISTORY_SHARD"
 fi
+# SPEECHES (7 December 2026: Chris, "build an mx-chamber speeches backfill on
+# the Mini ... across four or so threads"): MX_HISTORY_WHAT=speeches reads the
+# Crónica's unread sittings back to 2018 (tools/mx_chamber.py, the same reader
+# as the fortnightly weekly) with no per-run cap, only the clock; with
+# MX_HISTORY_SHARD=K/N each run reads the sittings whose id's CRC-32 is K mod
+# N. Shard 0 alone keeps the remembered indexes (data/mx-chamber-state.json):
+# the others read from a copy, so side-by-side stages never write the same
+# file.
+if [ "${MX_HISTORY_WHAT:-votes}" = "speeches" ]; then
+  args=(--budget-seconds "$BUDGET" --max-docs 5000)
+  if [ -n "${MX_HISTORY_SHARD:-}" ]; then
+    args+=(--shard "$MX_HISTORY_SHARD")
+    case "$MX_HISTORY_SHARD" in
+      0/*) ;;
+      *) tmp_state=$(mktemp); cp data/mx-chamber-state.json "$tmp_state" 2>/dev/null || echo '{}' > "$tmp_state"
+         args+=(--state "$tmp_state") ;;
+    esac
+  fi
+  rc=0
+  python3 tools/mx_chamber.py "${args[@]}" || rc=$?
+  if [ "$rc" -eq 3 ]; then
+    echo "  [gap] mx-history: speeches recorded gaps; kept what it stored"; rc=0
+  fi
+  exit "$rc"
+fi
 failed=0
 for leg in $LEGS; do
   left=$(( BUDGET - SECONDS ))

@@ -4,73 +4,131 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:be-row-d63b6f204f-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Rapport d'activités de la Commission nationale pour les droits de l'enfant pour l'année
+UID:be-56-822-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Commissie voor Justitie: Wetsvoorstel (Caroline Désir\, Patri: Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire de grossesse.
+CATEGORIES:Abortion
+DESCRIPTION:PENDANT CHAMBRE
+END:VEVENT
+BEGIN:VEVENT
+UID:be-56-44-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Commissie voor Justitie: Wetsvoorstel (Katja Gabriëls\, Irina: Proposition de loi relative à l'interruption de grossesse.
+CATEGORIES:Abortion
+DESCRIPTION:PENDANT CHAMBRE
+END:VEVENT
+BEGIN:VEVENT
+UID:be-56-42-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Commissie voor Justitie: Wetsvoorstel (Sofie Merckx\, Greet D: Proposition de loi modifiant diverses dispositions légales en vue d'actualiser la législation relative à l'interruption volontaire de grossesse.
+CATEGORIES:Abortion
+DESCRIPTION:PENDANT CHAMBRE
+URL:https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0042
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-e580c6316b-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Vraag van Katleen Bury (VB) over "De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen" (56021144C)
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:On Tuesday 8 December the Health Committee takes up a question from Katleen Bury (VB) on the sperm donor problem and support for affected families\, which bears on surrogacy and embryology.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-4480594d4e-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Voorstel van resolutie (Jan Bertels\, Axel Weydts) wat betreft palliatieve sedatie en in het bijzonder continue diepe sedatie\, nr. 1887/1.
+CATEGORIES:Assisted dying
+DESCRIPTION:On Tuesday 8 December the Health Committee takes up a proposal for a resolution on palliative sedation\, in particular continuous deep sedation\, which bears on end-of-life care and on the assisted dying issue.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-c23f7b5a74-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Vraag van Sarah Schlitz (Ecolo-Groen) over "Het Interfederaal LGBTQI+-Actieplan en de studie over het welzijn op het werk van lgbtqi+'en" (56020183C)
+CATEGORIES:Sex based rights
+DESCRIPTION:Question on an LGBTQI+ action plan and workplace wellbeing study\; not a campaign area\, so background unless it reaches youth medicine or single-sex spaces.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=2&date=2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-9013a0ff00-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Vraag van Dieter Keuten (VB) over "De digitale identiteit " (56019883C)
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:Background only: a Vlaams Belang question on digital identity has no direct link to our campaign areas yet. Watch for any online ID-check proposal.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-94a5426333-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Verzoekschrift over de aangekondigde verlaging van de leeftijdsgrens voor het Groeipakket
+CATEGORIES:Marriage family
+DESCRIPTION:On Tuesday 8 December the committee takes up a petition about the announced lowering of the age limit for the Groeipakket child benefit\, which bears on family support.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2098362
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-7faab3c6a7-20261208@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez\, Vlaams minister van Welzijn en Armoedebestrijding\, Cultuur en Gelijke Kansen
+CATEGORIES:Assisted dying\,Marriage family
+DESCRIPTION:On Tuesday 8 December the committee considers a question from Jeremie Vaneeckhout to Flemish minister Caroline Gennez on aftercare for adoptees and first families after revelations about adoptions from Nepal\, which bears on family policy.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2098362
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-962c1b8416-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Big date: Wetsvoorstel (Katja Gabriëls\, Irina De Knop) betreffende de zwangerschapsafbreking\, nrs. 44/1 en 2.
+CATEGORIES:Abortion\,Sex based rights
+DESCRIPTION:On Wednesday 9 December the Justice Committee takes up the bill on abortion (interruption of pregnancy)\, with amendments\, which bears on abortion law.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-09
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-033a6adce4-20261209@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Date: Vraag van François De Smet (DéFI) over "Het verslag van de Défenseur des droits de l'enfant over seksueel geweld" (56021507C)
 CATEGORIES:Parental rights education
-DESCRIPTION:Annual report from Belgium's children's rights commission is routine accountability with no proposal attached\, so read it for recommendations on parental rights or school policy.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc60.pdf
+DESCRIPTION:Question on the children's rights ombudsman's report on sexual violence against children. Child protection background\; it becomes a trigger only if the report demands policy change.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=3&date=2026-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-0c417d24a8-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Big date: Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)
-CATEGORIES:Assisted dying\,Sex based rights\,Surrogacy embryology
-DESCRIPTION:The health committee takes a question by Irina De Knop (Anders.) on the draft law on euthanasia for people who have become unable to express their will\, which bears on assisted dying.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=3&date=2026-12-01
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-f9763fbee7-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Date: Contrat de gestion 2026-2030 de la Caisse publique wallonne d'allocations familiales (FAMIWAL)
-CATEGORIES:Sex based rights\,Marriage family
-DESCRIPTION:The Health\, Environment and Social Action Committee considers the 2026-2030 management contract of FAMIWAL\, the Walloon public family allowance fund\, which bears on family policy.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc64.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-56ac43130c-20261201@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Date: Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses\, déposée par M. Collignon\, Mme Dejardin\, M. Devin\, Mme De Rodder\,
-CATEGORIES:Freedom of religion
-DESCRIPTION:The Committee on Spatial Planning\, Mobility and Local Powers considers a proposed decree on religious worship\, which would amend the Local Democracy and Decentralisation Code and repeal various provisions.
-URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc62.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-b9d0a87d06-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Date: Vraag van Ellen Samyn (VB) over "Het echtscheidingspensioen voor ambtenaren" (56020671C)
+UID:be-row-8748263667-20261210@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Date: Wetsvoorstel (Nahima Lanjri) tot verlening van het recht op ouderschapsverlof tot het kind de leeftijd van 18 jaar heeft bereikt\, nr. 1746/1.
 CATEGORIES:Marriage family
-DESCRIPTION:The Social Affairs\, Work and Pensions committee takes a question by Ellen Samyn (VB) on the divorced spouse's pension for civil servants\, which bears on marriage and family.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-12-02
+DESCRIPTION:On Thursday 10 December the Chamber's plenary considers a bill by Nahima Lanjri granting the right to parental leave until a child reaches 18\, which bears on family policy.
+URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-4a797b3735-20261202@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Date: Vraag van Sam Van Rooy (VB) over "De omzeiling van het boerkaverbod" (56021320C)
-CATEGORIES:Freedom of religion
-DESCRIPTION:The Justice committee takes a question by Sam Van Rooy (VB) on how the burqa ban is circumvented\, which bears on religious freedom.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-02
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-fbc6660133-20261203@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Date: Wetsvoorstel (Nahima Lanjri) tot wijziging van de wet op de arbeidsovereenkomsten wat betreft het recht op geboorteverlof in geval van de geboorte van een meerling\, nr. 1749/1.
-CATEGORIES:Marriage family
-DESCRIPTION:The Chamber plenary has on its agenda Nahima Lanjri's bill amending the Employment Contracts Act on birth leave for multiple births\, document 1749/1\, a matter of family policy.
-URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-12-03
+UID:be-row-f7ae65eba7-20261210@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Big date: Vraag om uitleg van Hannelore Goeman aan Zuhal Demir\, Vlaams minister van Onderwijs\, Justitie en Werk\, over seksuele opvoeding in het secundair onderwijs
+CATEGORIES:Parental rights education
+DESCRIPTION:On Thursday 10 December the education committee takes up a request for explanation from Hannelore Goeman to Flemish minister Zuhal Demir on sex education in secondary schools\, which bears on parental rights in education.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2096516
 END:VEVENT
 END:VCALENDAR

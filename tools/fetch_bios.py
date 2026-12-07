@@ -194,7 +194,13 @@ def countries(args):
     ccs = [c for c in country_politicians.countries() if not only or c in only]
     old = country_bios.load()
     client = HttpClient(os.path.join(ROOT, "data", "raw"))
-    got = country_bios.fetch(client, conn, ccs, old=old, limit=args.limit)
+    # Saved after every country, and no country started in the job's last
+    # ten minutes, so a long run ends with what it read on disk for
+    # mini_run.sh to commit (5 December 2026: timed out, nothing kept).
+    budget = int(os.environ.get("JOB_TIMEOUT", "0") or 0)
+    deadline = time.time() + budget - 600 if budget > 600 else None
+    got = country_bios.fetch(client, conn, ccs, old=old, limit=args.limit, deadline=deadline,
+                             on_country=lambda part: country_bios.save({**old, **part}))
     # What a run did not reach (a chamber or chunk that failed, a country
     # refused) keeps what it had: a member's entry is only ever replaced.
     done = {k.split(":", 1)[0] for k in got}

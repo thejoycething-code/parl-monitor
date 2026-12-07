@@ -17,21 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 17 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (236)
 
 Recorded positions (236): “contre” 134, “pour” 91, “abstention” 11.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 80, “contre” 66, “abstention” 9; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 7, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 140, against it 85.
-With us or against us, on the 115 recorded vote(s) with a verdict: with us 87, against us 28 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 120 recorded vote(s) with a verdict: with us 88, against us 32 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +40,7 @@ The latest 20:
 |---|---|---|---|---|
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | contre | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Jul 2026 | contre | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: voting No meant not adopting amendment 310, so article 3 of the criminal justice and victims' respect bill stayed as it was (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 483 de Mme Gruet et l'amendement identique suivant à l'article 11 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7781) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 483 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7780) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -55,8 +56,8 @@ The latest 20:
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 573 de Mme Lorho à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7757) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 573 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 817 de Mme Vidal et l'amendement identique suivant à l'article 9 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7756) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 817 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 931 de M. Juvin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7755) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 931 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 117, tabled by M. Tesson, leaving article 4 of the bill as it stood (read by the free session judge) | parental rights and education, tier 1 |
+| 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: voting Yes adopted the Government's amendment 184 to article 3 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
 
 216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -89,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 95 of 315 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 317 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 56 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.

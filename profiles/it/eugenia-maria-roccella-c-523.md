@@ -15,22 +15,25 @@ Group spells, as the source dates them: POPOLO DELLA LIBERTA' (5 May 2008 to 14 
 
 ## 5CA placement
 
+- abortion (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
+- religious freedom (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+- From the sheets (data/5ca/it-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “mission” 246, “absent” 78, “no” 75, “aye” 44.
 By area (every vote): abortion: “mission” 11, “absent” 3, “no” 2; assisted dying: “mission” 15, “absent” 5; gender medicine and children: “mission” 1; sex-based rights: “no” 62, “aye” 38, “absent” 29, “mission” 4; parental rights and education: “mission” 70, “absent” 16, “no” 14; free speech and civil liberties: “absent” 18, “mission” 13, “aye” 2, “no” 2; religious freedom: “mission” 27; marriage and family: “mission” 68, “absent” 9, “no” 9, “aye” 1; surrogacy and embryology: “mission” 36, “no” 6, “aye” 2, “absent” 1; prostitution and trafficking: “mission” 12, “absent” 5, “aye” 3, “no” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 17, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,7 +44,7 @@ The latest 20:
 | 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
-| 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FDI (at the vote) | MOZ 1-611 NO CPV 1 DISP - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 | 17 Nov 2026 | absent | FDI (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | FDI (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
@@ -67,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 195 of 5524 recorded vote(s) (3087 absent, 2242 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 195 of 5484 recorded vote(s) (2854 absent, 2435 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

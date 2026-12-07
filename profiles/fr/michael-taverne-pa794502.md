@@ -18,26 +18,30 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (316)
+## Votes on our ground (317)
 
-Recorded positions (316): “pour” 192, “contre” 100, “abstention” 24.
-By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 178, “contre” 50, “abstention” 19; sex-based rights: “pour” 5, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 292 vote(s): with their party's majority 292, against it 0.
-With us or against us, on the 159 recorded vote(s) with a verdict: with us 154, against us 5 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (317): “pour” 193, “contre” 100, “abstention” 24.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 178, “contre” 50, “abstention” 19; sex-based rights: “pour” 5, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 293 vote(s): with their party's majority 292, against it 1.
+With us or against us, on the 164 recorded vote(s) with a verdict: with us 155, against us 9 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 2 Dec 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **against their party's majority** (derived from the roll call) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 13 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -56,13 +60,12 @@ The latest 20:
 | 24 Feb 2026 | contre | RN (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2187 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 2163 de M. Bazin et les sous-amendements identiques suivants à l'amendement n° 261 de M. Valletoux à l'article 17 (ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5702) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2163 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-296 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre suppléant, since 2 December 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 1 February 2025); Déserts médicaux et accès aux soins (Membre, since 13 January 2025); Polices municipales (Membre, since 13 January 2025); Ruralité (Membre, since 13 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 13 January 2025); Sécurité privée (Membre, since 13 January 2025); Sécurité routière (Membre, since 13 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
@@ -83,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 102 of 217 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 104 of 222 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-12-03.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 9 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s), 2024-10-22 to 2025-04-02.

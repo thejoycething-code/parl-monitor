@@ -18,9 +18,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +34,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (259): “contre” 210, “pour” 49.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 179, “pour” 26; sex-based rights: “pour” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 8; religious freedom: “pour” 4, “contre” 2; marriage and family: “pour” 2; surrogacy and embryology: “contre” 3, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 259 vote(s): with their party's majority 256, against it 3.
-With us or against us, on the 214 recorded vote(s) with a verdict: with us 37, against us 177 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 216 recorded vote(s) with a verdict: with us 38, against us 178 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 79 of 124 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 17 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-10-22.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 80 of 128 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 18 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-12-03.
 - **Commission des affaires économiques**: attended 5 of 9 sitting(s), 2025-03-25 to 2025-06-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 9 sitting(s), 2025-07-15 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 5 of 7 sitting(s), 2024-10-09 to 2026-06-24.

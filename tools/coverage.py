@@ -964,7 +964,10 @@ FEEDS += [("{0}_rulings".format(cc), "last_seen", days, 4,
               ("be", 14, "Cour constitutionnelle", "Belgium weekly"),
               ("at", 31, "Verfassungsgerichtshof", "Austria weekly"),
               ("ch", 7, "Bundesgericht", "Switzerland weekly"),
-              ("pl", 31, "Trybunał Konstytucyjny", "Poland weekly"),
+              # Poland 92 (5 December 2026): the Tribunal published no
+              # judgment from 22 September to 5 December; the reader was
+              # checked live that day (12 judgments parsed on page 1).
+              ("pl", 92, "Trybunał Konstytucyjny", "Poland weekly"),
               ("sk", 31, "Ústavný súd", "Slovakia weekly"),
               ("hr", 14, "Ustavni sud", "Croatia weekly"),
               ("hu", 7, "Alkotmánybíróság", "Hungary weekly"),
@@ -1488,11 +1491,16 @@ ON_DEMAND = {
                                         "(tools/esr_members.py), which the Spain weekly then reads each week",
     "Live clips": "Mac Mini only (jobs/live-clip.sh, weekdays 09:15, 28 November 2026): clips speeches "
                   "from the live stream on days flagged in config/debate_watch.yaml; never publishes the store",
+    "Sabor transcripts": "Mac Mini only (jobs/hr-sabor-transcribe.sh, nightly 00:45, 6 December 2026): hears "
+                         "the Croatian Sabor's new sittings for the clip lane; never publishes the store",
     "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "
                      "the clips staff ask for on the Key debate today page; never publishes the store",
     "Argentina Diputados backfill": "Mac Mini only, by hand (jobs/ar-argdatos-backfill.sh, "
                                     "27 November 2026): the Diputados roll calls from "
                                     "ArgentinaDatos, the read the Argentina weekly also runs",
+    "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
+                                        "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
+                                        "Machine's copies of the Chamber's vote pages",
     "Tasmania Wayback backfill": "Mac Mini only, by hand (jobs/au-tas-wayback-backfill.sh, "
                                  "2 December 2026): Tasmanian divisions from the Wayback Machine's copies "
                                  "of the Parliament's Votes and Proceedings and Hansard",
@@ -1515,10 +1523,10 @@ ON_DEMAND = {
                       "reads a refused or failed morning run left empty; a week "
                       "the morning run was not refused publishes nothing, so no "
                       "cadence is expected; mini_run.sh DMs its failures.",
-    "Mexico Senate backfill": "run by hand on the Mac Mini (jobs/mx-senate-backfill.sh, "
-                              "25 November 2026): the Senate's roll calls from Gobernación's "
-                              "SIL, 2009 onwards; runs only when asked, so no cadence is "
-                              "expected.",
+    "Mexico Senate backfill": "Mac Mini only (jobs/mx-senate-backfill.sh, 05:30, 11:30, 17:30 and 23:30 "
+                              "since 5 December 2026): the Senate's roll calls from "
+                              "Gobernación's SIL, 2009 onwards; SIL's block page ends a run "
+                              "early and the rest stays owed, so no cadence is expected.",
     "Mexico history": "dispatched by the Mac Mini by hand (jobs/mx-history-backfill.sh "
                       "-> .github/workflows/mx-history.yml, 13 November 2026): "
                       "the Chamber of Deputies' LXV and LXIV, on GitHub because "

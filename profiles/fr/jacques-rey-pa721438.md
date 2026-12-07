@@ -34,7 +34,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour gave final approval to the bill strengthening the right to abortion as a whole (read by the free session judge) | abortion, tier 1 |
 
 ## Notes
 

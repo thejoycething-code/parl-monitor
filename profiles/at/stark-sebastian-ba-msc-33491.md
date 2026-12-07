@@ -62,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Niederösterreichischer Jugendrat | Stellvertretender Vorsitzender | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Volkspartei Niederösterreich | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Capvise.ai FlexCo | Start-Up Gründer (ab 01.10.2026) | Vermögensvorteile (lit. b) |  |
-| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | STRABAG AG | Baukaufmann | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | STRABAG AG | Baukaufmann (bis 31.12.2026) | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 19 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+From the declaration lodged with the the register on 1 December 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

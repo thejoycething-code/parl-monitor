@@ -14,7 +14,12 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- abortion (Diputados): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
+- marriage and family (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Diputados): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Diputados): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Diputados): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ar-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 

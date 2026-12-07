@@ -13,10 +13,10 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- conversion practices (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- conversion practices (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
+- surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - From the sheets (data/5ca/be-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Votes on our ground (64)

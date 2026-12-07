@@ -13,7 +13,13 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- abortion (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-01-10; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-01-15; weak (automatic verdict, not signed off)).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-07-07; weak (automatic verdict, not signed off)).
+- parental rights and education (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-02-11; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-10-21; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-09-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (231): “NO” 137, “YES” 87, “ABSENT” 6, “ABSTAIN” 1.
 By area (every vote): abortion: “NO” 6, “YES” 1; gender medicine and children: “YES” 1; conversion practices: “YES” 1; sex-based rights: “YES” 3, “NO” 1; parental rights and education: “NO” 88, “YES” 31, “ABSENT” 1, “ABSTAIN” 1; free speech and civil liberties: “NO” 19, “YES” 13, “ABSENT” 4; religious freedom: “NO” 19, “YES” 19, “ABSENT” 1; marriage and family: “YES” 15, “NO” 5; surrogacy and embryology: “NO” 1; prostitution and trafficking: “YES” 6; organ donation: “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 223, against it 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +52,7 @@ The latest 20:
 | 22 Mar 2018 | YES | PiS (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy z druku nr 1928; on: Pkt 4. porz. dzien. Sprawozdanie Komisji o senackim projekcie usta…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=60&NrGlosowania=21) | free speech and civil liberties, tier 2 |
 | 22 Mar 2018 | NO | PiS (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 4. porz. dzien. Sprawozdanie Komisji o senackim projekcie ustawy o zmianie ustawy o radiofonii…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=60&NrGlosowania=20) | free speech and civil liberties, tier 2 |
 | 22 Mar 2018 | YES | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy z druku nr 2294; on: Pkt 20. porz. dzien. Pierwsze czyt…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=60&NrGlosowania=14) · bill's areas | free speech and civil liberties, tier 2 |
-| 26 Jan 2018 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie informacji ministra spraw wewnętrznych i administracji; on: Pkt 3. porz. dzien. Informacja M…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=57&NrGlosowania=12) | free speech and civil liberties, tier 1 |
+| 26 Jan 2018 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie informacji ministra spraw wewnętrznych i administracji; on: Pkt 3. porz. dzien. Informacja M…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=57&NrGlosowania=12) · their vote meant: a No vote opposed the motion to reject the Interior Minister's report on people and groups suspected of promoting totalitarian ideas or inciting hatred (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 10 Jan 2018 | YES | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 2060; on: Pkt 14. porz. dzien. Pie…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=55&NrGlosowania=9) | abortion, marriage and family, tier 2 |
 | 10 Jan 2018 | NO | PiS (at the vote) | [głosowanie nad odrzuceniem 10. poprawki; on: Pkt 17. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o ograniczeniu han…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=55&NrGlosowania=56) | religious freedom, tier 2 |
 | 10 Jan 2018 | NO | PiS (at the vote) | [głosowanie nad odrzuceniem 9. poprawki; on: Pkt 17. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o ograniczeniu hand…](https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=glosowania&NrKadencji=8&NrPosiedzenia=55&NrGlosowania=55) | religious freedom, tier 2 |

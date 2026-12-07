@@ -48,10 +48,10 @@ Every vote:
 | 11 Oct 2024 | abstained | Možemo! (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | for | Možemo! (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (11)
+## Committees and groups (9)
 
 - **Committees:** Odbor za europske poslove (Predsjednica); Odbor za poljoprivredu (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi); Odbor za vanjsku politiku (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

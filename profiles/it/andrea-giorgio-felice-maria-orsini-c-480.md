@@ -17,36 +17,37 @@ Group spells, as the source dates them: FORZA ITALIA (4 June 2001 to 27 April 20
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “absent” 280, “mission” 99, “no” 42, “aye” 21, “abstain” 1.
 By area (every vote): abortion: “absent” 8, “aye” 3, “mission” 3, “no” 2; assisted dying: “absent” 10, “no” 8, “aye” 1, “mission” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 122, “aye” 8, “no” 2, “mission” 1; parental rights and education: “mission” 48, “absent” 38, “no” 13, “abstain” 1; free speech and civil liberties: “absent” 19, “no” 10, “aye” 3, “mission” 3; religious freedom: “absent” 21, “aye” 4, “mission” 1, “no” 1; marriage and family: “absent” 41, “mission” 38, “no” 5, “aye” 2, “abstain” 1; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 12, “mission” 6, “aye” 2, “no” 2, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 62, against it 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 9, against us 8 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 13, against us 8 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-611 NO CPV 1 DISP - Votazione · bill's areas | prostitution and trafficking, tier 1 |
-| 17 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Nov 2026 | no | FI-PPE (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed non-binding order of the day 9/2830 E ABB/10 on the bill on combating antisemitism and adopting an operational definition of it (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed non-binding order of the day 9/2830 E ABB/5 on the bill on combating antisemitism and adopting an operational definition of it (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 17 Nov 2026 | no | FI-PPE (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | FI-PPE (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | sex-based rights, tier 1 |
 | 17 Nov 2026 | absent | FI-PPE (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 11 Nov 2026 | absent | FI-PPE (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas | parental rights and education, tier 1 |
@@ -70,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1218 of 5524 recorded vote(s) (4094 absent, 212 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 1221 of 5484 recorded vote(s) (4051 absent, 212 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

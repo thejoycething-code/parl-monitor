@@ -16,27 +16,30 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 November 2025, last 26 November 2026).
+- Recorded at votes in the store: HOR (first 13 November 2025, last 2 December 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (57)
 
-Recorded positions (54): “contre” 23, “pour” 23, “abstention” 8.
-By area (every vote): assisted dying: “pour” 20, “contre” 14, “abstention” 8; free speech and civil liberties: “pour” 1; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 34, against it 11.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 26, against us 9 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (57): “pour” 26, “contre” 23, “abstention” 8.
+By area (every vote): assisted dying: “pour” 20, “contre” 14, “abstention” 8; free speech and civil liberties: “pour” 1; religious freedom: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 37, against it 11.
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 26, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 2 Dec 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | HOR (at the vote) | [l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10284) · their vote meant: to adopt article 5 of the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | HOR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi autorisant le diagnostic…”) on the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 13 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -53,15 +56,12 @@ The latest 20:
 | 25 Feb 2026 | pour | HOR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | abstention | HOR (at the vote) | [l'amendement n° 2008 de M. Bentz à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5685) · **watched** | assisted dying, tier 1 |
 | 23 Feb 2026 | abstention | HOR (at the vote) | [l'amendement n° 2005 de M. Bentz à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5684) · **watched** | assisted dying, tier 1 |
-| 23 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 59 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5683) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 59 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Feb 2026 | abstention | HOR (at the vote) | [l'amendement n° 722 de M. Trébuchet à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5682) · **watched** | assisted dying, tier 1 |
-| 23 Feb 2026 | abstention | HOR (at the vote) | [l'amendement n° 42 de M. Hetzel et les amendements identiques suivants de suppression de l'article 17 (examen prioritaire) de la propositio…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5681) · **watched** | assisted dying, tier 1 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 17 July 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 3 December 2026).
 - **Cross-party groups:** Cheval (Membre, since 21 January 2026).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 21 November 2025).
 - **Other bodies:** Mission d'information sur l'avenir de la cavalerie (Co-rapporteur, since 8 April 2026); Mission d'information sur l'avenir de la cavalerie (Membre, since 8 April 2026).
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 56 of 87 sitting(s) (15 excused or with a reason given), 2025-11-19 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 56 of 88 sitting(s) (15 excused or with a reason given), 2025-11-19 to 2026-12-01.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 9 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-02-24 to 2026-09-30.
+- **Commission des affaires étrangères**: attended 3 of 4 sitting(s), 2026-02-24 to 2026-12-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-07-15 to 2026-07-16.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 

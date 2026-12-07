@@ -190,10 +190,13 @@ class EersteKamer(unittest.TestCase):
 class Dispatch(unittest.TestCase):
     def test_every_fetched_chamber_has_a_cutter(self):
         import tools.live_clip as lc
-        self.assertEqual(sorted(lc.FETCHED), ["ca-parlvu", "es-cantabria", "es-congreso", "es-regional", "es-youtube", "mx-canal", "nl-ek",
-                                              "pl-sejm", "us-house"])
-        self.assertEqual(fc.FETCHERS, ("es_link_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor",
-                                       "es_cb_floor", "es_reg_floor", "es_yt_floor"))
+        self.assertEqual(sorted(lc.FETCHED), ["be-chamber", "ca-parlvu", "consilium", "ebs", "es-cantabria", "es-congreso", "es-regional", "es-youtube", "isilive", "it-camera", "it-senato", "mx-canal", "nds-plenartv", "nl-ek",
+                                              "pl-sejm", "recapp", "sp-tv", "un-webtv", "us-ca-floor", "us-house"])
+        # the Senedd (wls_floor), South Carolina (us_sc_floor) and the off-YouTube US states (us_state_floor) only ever
+        # answer in words
+        self.assertEqual(fc.FETCHERS, ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor",
+                                       "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor", "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor",
+                                       "es_yt_floor"))
 
     def test_the_file_route_chambers(self):
         src = fc.sources()
@@ -201,7 +204,7 @@ class Dispatch(unittest.TestCase):
             self.assertEqual(src[cc]["status"], "manual")
             self.assertFalse(fc.settings(cc, src[cc])["logo"])
         self.assertEqual(fc.settings("gb-sct", src["gb-sct"])["edits"], "trim-only")
-        self.assertIsNone(fc.settings("gb-wls", src["gb-wls"])["language"])        # Welsh or English
+        self.assertEqual(fc.settings("gb-wls", src["gb-wls"])["language"], ["cy", "en"])   # Welsh or English
         self.assertEqual(fc.named_country("clip Stephen Kerr at Holyrood"), "gb-sct")
         self.assertEqual(fc.named_country("clip it, Senedd"), "gb-wls")
         self.assertEqual(fc.named_country("Bundestag speech"), "de")

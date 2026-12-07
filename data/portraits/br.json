@@ -12712,6 +12712,14 @@
    "sha256": "d8cf5a7aad6739fce37106dadc83125323010660d9ee018dbbcdb8e8a1e91f53",
    "bytes": 3810
   },
+  "senado-1206": {
+   "file": "a4a70d27c0cbfd4a.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1206.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/1206",
+   "fetched": "2026-12-06",
+   "sha256": "aca890ffddf581a6d921d420192030ca3688a79d8c429a1bcbcb503b50ccddde",
+   "bytes": 3041
+  },
   "senado-1249": {
    "file": "dbb38ffee47048bb.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1249.jpg",
@@ -12872,6 +12880,38 @@
    "sha256": "8a8ed398a76cd8b2a99fd6ba36a2a18623af893c49243944f318aa14aeb6747f",
    "bytes": 7493
   },
+  "senado-3373": {
+   "file": "a2f073c74d60fe78.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3373.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3373",
+   "fetched": "2026-12-06",
+   "sha256": "dfc00c6e56503e504718d248ed64038aa441f6d98c3718fce75899f0ef266b8f",
+   "bytes": 3405
+  },
+  "senado-3375": {
+   "file": "5a7db315c2b8f4ca.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3375.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3375",
+   "fetched": "2026-12-06",
+   "sha256": "caea8fde452f466ada4f3e2eb458bbc1d179fc9cd04f910244e7fa1e33987cdd",
+   "bytes": 3073
+  },
+  "senado-3392": {
+   "file": "e4921e4d55c0772f.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3392.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3392",
+   "fetched": "2026-12-06",
+   "sha256": "9abc6c304f08b4bbc06f30711685fb51f2ed1721ce1638000ab1ea32cd4f1ae8",
+   "bytes": 2946
+  },
+  "senado-3393": {
+   "file": "91795c4e8401779e.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3393.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3393",
+   "fetched": "2026-12-06",
+   "sha256": "bb8a98b6e0d58b463202b4e9dbb772f4dc5aa0715ffc3db9bf125f03246b7b54",
+   "bytes": 3533
+  },
   "senado-3394": {
    "file": "8f154febc44db0ab.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3394.jpg",
@@ -12879,6 +12919,14 @@
    "fetched": "2026-11-22",
    "sha256": "94d414c2af9cb90323a7ddde4ac69b19acef5c4c772d2609a23811637c5cea87",
    "bytes": 6833
+  },
+  "senado-3395": {
+   "file": "bab5c5d142461f8b.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3395.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3395",
+   "fetched": "2026-12-06",
+   "sha256": "0d8988aaf45dca054023719c905ad1d19f787b8b3ff1f109e977e9bb778d29df",
+   "bytes": 3169
   },
   "senado-3396": {
    "file": "8939472b1163cad7.jpg",
@@ -12888,6 +12936,14 @@
    "sha256": "6a917c516d0a0e5126fdd9a2b485878218b7ba121c82746c4fa7ff5128f1c429",
    "bytes": 3660
   },
+  "senado-3397": {
+   "file": "dc6d27637025fae8.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3397.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3397",
+   "fetched": "2026-12-06",
+   "sha256": "1c0c36bc3797c08aff3a3bd819b420d1cbb4519b281f6e3188a0f9912f4c618d",
+   "bytes": 3061
+  },
   "senado-3398": {
    "file": "9c261b564f2e8edf.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3398.jpg",
@@ -12895,6 +12951,38 @@
    "fetched": "2026-11-22",
    "sha256": "64190e95212c4990b09aa7af794453c493daf93138b9bfd4e21a426d13143036",
    "bytes": 3451
+  },
+  "senado-3399": {
+   "file": "3ed4cf044fc1534e.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3399.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3399",
+   "fetched": "2026-12-06",
+   "sha256": "d972daa2e0718a3c54fb04727ef13f985572e925446ea6d220ccf1901db7eeea",
+   "bytes": 7450
+  },
+  "senado-3400": {
+   "file": "c24a7b0ddcb880fc.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3400.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3400",
+   "fetched": "2026-12-06",
+   "sha256": "8d95732a29e9600cacd42774aeb10743af625159a9a8f65900f5ec9ffe9b582d",
+   "bytes": 3054
+  },
+  "senado-3432": {
+   "file": "df0bd7c334315876.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3432.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3432",
+   "fetched": "2026-12-06",
+   "sha256": "4e8e9dd5db1b8bc20bd00dc15b1f6970aeceaccb7f01c0ba6825a818b7e7a24f",
+   "bytes": 3253
+  },
+  "senado-3433": {
+   "file": "4a33b64a3a68283e.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3433.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3433",
+   "fetched": "2026-12-06",
+   "sha256": "0006fcbef6e787534d297baf9c6d7d2b0abb2e02a281ff0059deb0286e1bf36c",
+   "bytes": 2801
   },
   "senado-345": {
    "file": "b9fc394b569d59b4.jpg",
@@ -12920,6 +13008,46 @@
    "sha256": "d2d2fd3c1eeb1ce06a8498ff1139e80bdc3cf57e38b86ca5164fdd500b9ca376",
    "bytes": 3125
   },
+  "senado-3593": {
+   "file": "f606c9efde01bf7b.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3593.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3593",
+   "fetched": "2026-12-06",
+   "sha256": "dbd961de4ac231b0c110862a1e314614a19c4c86ee1b3dfc60f80c798ba16c9f",
+   "bytes": 3161
+  },
+  "senado-3595": {
+   "file": "2a1d501445a56e9c.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3595.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3595",
+   "fetched": "2026-12-06",
+   "sha256": "5ff73a37f7ada1d8a57d4a593560b1d8d4998bdcc91c4829ce35a50f436d21c5",
+   "bytes": 2779
+  },
+  "senado-3622": {
+   "file": "f760445c46b41ef3.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3622.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3622",
+   "fetched": "2026-12-06",
+   "sha256": "0f57a73c4cc71998bb44232518408ec265d63fc5e5fc568514dbbb37f6bedaf6",
+   "bytes": 2998
+  },
+  "senado-3629": {
+   "file": "00ca5f52dcf01551.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3629.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3629",
+   "fetched": "2026-12-06",
+   "sha256": "7c830b76846095553d044836689df7572e7ef7d947f6a2cfeafe7281d4f3f3bb",
+   "bytes": 3611
+  },
+  "senado-3631": {
+   "file": "a05e6039a7dc51bc.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3631.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3631",
+   "fetched": "2026-12-06",
+   "sha256": "714cdb3d7023a0991daf758798d9f92ee4348e44779bf5bb21f77f626c6c8171",
+   "bytes": 3341
+  },
   "senado-3634": {
    "file": "c9eb19d1c7ee533b.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3634.jpg",
@@ -12927,6 +13055,38 @@
    "fetched": "2026-11-22",
    "sha256": "6a87b2c832835ab10bc106eee503efec794e6be45997125a4c516cb74d4d186d",
    "bytes": 7093
+  },
+  "senado-3639": {
+   "file": "a1e676f8aa20b39c.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3639.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3639",
+   "fetched": "2026-12-06",
+   "sha256": "638acb05e049bfe8654331f75fc8d9c2fe613442e8ff10ec6447d21138480e92",
+   "bytes": 3234
+  },
+  "senado-3642": {
+   "file": "d7279471f4338eea.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3642.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3642",
+   "fetched": "2026-12-06",
+   "sha256": "91c6d85382ff896c01a35f3d3768052004597ec4ea13ffe70977fbbf9b4bad40",
+   "bytes": 3314
+  },
+  "senado-3644": {
+   "file": "1228a540500d736e.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3644.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3644",
+   "fetched": "2026-12-06",
+   "sha256": "dd3da6994ed9469c47f8180b92187b333aa563c3b63fb935c1fdabeb16680071",
+   "bytes": 3155
+  },
+  "senado-3652": {
+   "file": "8b1bb2b7fb6c70e6.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3652.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3652",
+   "fetched": "2026-12-06",
+   "sha256": "7967720f8be23fef742a8dafb8f465d42372fd1fd6c0b7d22d69befa37aa6d4e",
+   "bytes": 3189
   },
   "senado-3695": {
    "file": "77da5f9427859bbd.jpg",
@@ -12992,6 +13152,14 @@
    "sha256": "8bdd67cc8ed60c3ee5e991d3c53bfa5b307a8aca0b440125fd46920cda997819",
    "bytes": 3764
   },
+  "senado-3868": {
+   "file": "e824aff618c67a76.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3868.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3868",
+   "fetched": "2026-12-06",
+   "sha256": "ad59baa91a2f4bf4972b558ec293b8c87e766b1739cb1fedc1f0384bde90a4f4",
+   "bytes": 2900
+  },
   "senado-391": {
    "file": "fac91fd8751cd78a.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador391.jpg",
@@ -12999,6 +13167,14 @@
    "fetched": "2026-11-22",
    "sha256": "dbe6c5c8ba0d9abb72a871778dea25b78dd47e62bbd809314793cba890fbd308",
    "bytes": 3001
+  },
+  "senado-394": {
+   "file": "734d04a6dbcd3c54.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador394.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/394",
+   "fetched": "2026-12-06",
+   "sha256": "af2feae131936da67f1b0b4e0e3d5043e589a78987a97883ed25c3a4fecc5583",
+   "bytes": 3469
   },
   "senado-40": {
    "file": "4815d13980fbf101.jpg",
@@ -13040,6 +13216,14 @@
    "sha256": "8f0cc8d3a8e3cec1341c9f44a42a849a9d402638a9bf5235cfca3d2bb1f963a4",
    "bytes": 3920
   },
+  "senado-4535": {
+   "file": "27258ad44334f12d.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4535.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4535",
+   "fetched": "2026-12-06",
+   "sha256": "7b7c8429874d01eb3377705cd3fbfe2efa322f296a0bb8cbc43c59d3bbc72245",
+   "bytes": 3102
+  },
   "senado-4537": {
    "file": "3ba806888089c638.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4537.jpg",
@@ -13064,6 +13248,14 @@
    "sha256": "be4dfac7f43ef69e3f0ad0d6dae236bcb3f24208781a770b769ea8fb3e1d2b4c",
    "bytes": 4397
   },
+  "senado-4543": {
+   "file": "652d4beb18aea231.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4543.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4543",
+   "fetched": "2026-12-06",
+   "sha256": "20b3eb3895e0aa881bd13583d5b225d9ab79e8c1c5b62b3231a50b4cb0eb05eb",
+   "bytes": 3178
+  },
   "senado-4545": {
    "file": "017f9c1655e1192f.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4545.jpg",
@@ -13071,6 +13263,22 @@
    "fetched": "2026-11-01",
    "sha256": "7ecfd05295c39bcf48e09a52515aaa7f49acb7e58dd2957cc516fdf097d1f817",
    "bytes": 3609
+  },
+  "senado-4547": {
+   "file": "fd7729080a4c731d.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4547.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4547",
+   "fetched": "2026-12-06",
+   "sha256": "a8af012221c9c4d5d54e602d2bdfe00b1631826ca8b5ba69d429df79ec931bd6",
+   "bytes": 3399
+  },
+  "senado-4549": {
+   "file": "c5b5f0a3d06202a5.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4549.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4549",
+   "fetched": "2026-12-06",
+   "sha256": "1d0e1523f134cc02867a6e989062f25db5f7d5d985d76c172ada58b1010bea17",
+   "bytes": 3979
   },
   "senado-4558": {
    "file": "33f9415dfcc6fca4.jpg",
@@ -13520,6 +13728,14 @@
    "sha256": "3488e64f3712a39111462c2e5ba3d06ff4024e0c2204d1cb6f08c1630bf49ab7",
    "bytes": 3715
   },
+  "senado-527": {
+   "file": "e5491894bcd5d523.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador527.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/527",
+   "fetched": "2026-12-06",
+   "sha256": "0227ad350d73c6431af08cc36a8981eb32d7fbc062d438138c61cca7cb36dc55",
+   "bytes": 7155
+  },
   "senado-5281": {
    "file": "7b5b5b5577b37e9c.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5281.jpg",
@@ -13527,6 +13743,14 @@
    "fetched": "2026-11-01",
    "sha256": "bf2a98a6ca00a6a017226eefe5e1147aeb6f24c5c2532f8025addc1243791b66",
    "bytes": 3783
+  },
+  "senado-53": {
+   "file": "1bd7d95307fdf7a5.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador53.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/53",
+   "fetched": "2026-12-06",
+   "sha256": "1f0f7f76b53042d1879abc5072856c5175ee8202ff0f56f269ab6c068ce72931",
+   "bytes": 3477
   },
   "senado-5322": {
    "file": "f4731e7db8142189.jpg",
@@ -13599,6 +13823,14 @@
    "fetched": "2026-10-25",
    "sha256": "908634ab5339c8eec313b3b4d296cb110d796ed2327eee8845f832d4a00e7f46",
    "bytes": 3780
+  },
+  "senado-551": {
+   "file": "672d6b206ddfdfc8.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador551.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/551",
+   "fetched": "2026-12-06",
+   "sha256": "6d13096ceba0bd0bb00db6f599eb5b397aff06b71f54d74874a24eb23536c1f1",
+   "bytes": 3597
   },
   "senado-5523": {
    "file": "2ef97521f3ef6275.jpg",
@@ -13823,6 +14055,14 @@
    "fetched": "2026-10-25",
    "sha256": "1e7d9e79d81fd7a04d0b37b57668fd9ee02085dc1de1ca706473d6439ced95ba",
    "bytes": 3911
+  },
+  "senado-59": {
+   "file": "2ad63adf173494a5.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador59.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/59",
+   "fetched": "2026-12-06",
+   "sha256": "8ac57f4d1e8d1b68d8c86111b7e39602e69fe6eb03deea7f0e52ee8634193908",
+   "bytes": 3854
   },
   "senado-5902": {
    "file": "12a62333d4874123.jpg",
@@ -14256,6 +14496,22 @@
    "sha256": "6920a3e96ec5b9b7a77b5304f4343dad35aaaf2aaab1b4f18718647e155e67b9",
    "bytes": 3546
   },
+  "senado-66": {
+   "file": "f2d7cf64215251ad.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador66.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/66",
+   "fetched": "2026-12-06",
+   "sha256": "ddb45efd120280a9830796d8a681941fa0a57d444af0e84d594046ce9e50c5bc",
+   "bytes": 3009
+  },
+  "senado-670": {
+   "file": "5d853c69ae3242d1.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador670.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/670",
+   "fetched": "2026-12-06",
+   "sha256": "b4beaa857408623516fa597ca18ee5b51b585c4b923c7bafde2c59a004364aaf",
+   "bytes": 2861
+  },
   "senado-677": {
    "file": "74d13f0d18ef8008.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador677.jpg",
@@ -14279,6 +14535,14 @@
    "fetched": "2026-10-25",
    "sha256": "a9b1fdffad9e58470395f209e29d6799027546319a7e29ee2e156a7346c07a5a",
    "bytes": 3394
+  },
+  "senado-707": {
+   "file": "d3df711f163caf32.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador707.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/707",
+   "fetched": "2026-12-06",
+   "sha256": "6fd3fd9781030ff16eda9037f415746f6e3c27f970e113b6c0d88062fcda79ba",
+   "bytes": 3672
   },
   "senado-715": {
    "file": "45babbdd719f8b98.jpg",
@@ -14304,6 +14568,14 @@
    "sha256": "00f405f3c8644bd1279021c6e5524f3341ccdd4fc3a020a36bce0c1d9d6388e9",
    "bytes": 7193
   },
+  "senado-735": {
+   "file": "8eb43dc508a3493c.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador735.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/735",
+   "fetched": "2026-12-06",
+   "sha256": "8f6582d0701617840c44661945229b37a976f9d8d40320c484ffc0a624e2f070",
+   "bytes": 3342
+  },
   "senado-739": {
    "file": "52580f337badd139.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
@@ -14311,6 +14583,22 @@
    "fetched": "2026-10-25",
    "sha256": "c3038ac77d967c65eda9d9bb811d7a49413ff5f29877949f4d94bcb78f9a1237",
    "bytes": 3808
+  },
+  "senado-74": {
+   "file": "d9019768fae48c4f.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador74.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/74",
+   "fetched": "2026-12-06",
+   "sha256": "696f751c14152ce7b724d934691f02ad1f0f0d19995e14f27556c609a574bb97",
+   "bytes": 3831
+  },
+  "senado-740": {
+   "file": "90d0c06c5b90ad3a.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador740.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/740",
+   "fetched": "2026-12-06",
+   "sha256": "dff3294c05a55ee5e9c6217905979ac5f7412f7e83e4842f0d8b64c6091ad2ea",
+   "bytes": 3049
   },
   "senado-742": {
    "file": "ed91c1809bf9bbe3.jpg",
@@ -14344,6 +14632,14 @@
    "sha256": "406b7f242f82c87860a8a5767f1e13d1b64aa3beb7564f6f99e5dd48acb0dbc4",
    "bytes": 4335
   },
+  "senado-845": {
+   "file": "d30956feb360a6c0.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador845.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/845",
+   "fetched": "2026-12-06",
+   "sha256": "e6a821b996f783955dc593452e6c32bc3dd6b91c3d7e64d161e7301f34300b63",
+   "bytes": 3208
+  },
   "senado-846": {
    "file": "5e8d32515f21cfac.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador846.jpg",
@@ -14351,6 +14647,14 @@
    "fetched": "2026-12-02",
    "sha256": "02a8919176d24dad486c36e2b97066f4a84aaddce3e574b642e011270819fb48",
    "bytes": 3576
+  },
+  "senado-86": {
+   "file": "6aaa6bcaf54f3355.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador86.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/86",
+   "fetched": "2026-12-06",
+   "sha256": "94b9ff126e6c00bf0c8e4e562f9afda9f979112e0da164ec38724100d36971bb",
+   "bytes": 3239
   },
   "senado-87": {
    "file": "2024e880b438fa0d.jpg",
@@ -14376,6 +14680,14 @@
    "sha256": "07e0b9c8b3e3d9e321cb4acef3b08033850c89bc332520c4000bd9b9a9229e80",
    "bytes": 3767
   },
+  "senado-916": {
+   "file": "0f2b28de346ebdb8.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador916.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/916",
+   "fetched": "2026-12-06",
+   "sha256": "db255fba18ef2820418a3137f70799778b7fe47f01116025b0bc0d3534c9af71",
+   "bytes": 7403
+  },
   "senado-945": {
    "file": "2a0f782bc0984f10.jpg",
    "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador945.jpg",
@@ -14399,6 +14711,14 @@
    "fetched": "2026-12-02",
    "sha256": "5949665b7656a854bbb7cb4b85f8760ec4813bebf7d732dd13ce7a719c1f6c23",
    "bytes": 7252
+  },
+  "senado-982": {
+   "file": "556dc95d848ccb2f.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador982.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/982",
+   "fetched": "2026-12-06",
+   "sha256": "e7575898ec3cde4793618f57e59c5367580a310555f34efe0d88db25527119b8",
+   "bytes": 2862
   }
  },
  "missing": {},

@@ -16,10 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## 5CA placement
 
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -30,20 +32,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 Recorded positions (45): “pour” 36, “contre” 8, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 30, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 1 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 1 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 1 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 117, tabled by M. Tesson, leaving article 4 of the bill as it stood (read by the free session judge) | parental rights and education, tier 1 |
+| 1 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: voting Yes adopted the Government's amendment 184 to article 3 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Feb 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** | assisted dying, tier 2 |
 | 22 Jan 2026 | contre | LFI-NFP (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 18 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5105) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
-| 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: to adopt amendment 1624 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant adopting amendment 1624, added after Article 26 of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | LFI-NFP (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
@@ -85,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 42 of 204 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 42 of 205 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-03-12 to 2025-06-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2024-12-04 to 2026-06-10.
 - **Commission des affaires sociales**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2026-10-07 to 2026-11-10.

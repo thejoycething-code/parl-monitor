@@ -18,11 +18,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
@@ -34,14 +34,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (200): “contre” 139, “pour” 60, “abstention” 1.
 By area (every vote): abortion: “pour” 6; assisted dying: “contre” 53, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 38, “pour” 12; religious freedom: “pour” 8, “contre” 3; marriage and family: “contre” 15, “pour” 2; surrogacy and embryology: “contre” 29, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 195, against it 3.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 11, against us 82 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 94 recorded vote(s) with a verdict: with us 11, against us 83 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 14 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7796) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 2 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 2 February 2025); Attractivité économique et export (Membre, since 2 February 2025); Chasse et pêche (Membre, since 2 February 2025); Déserts médicaux et accès aux soins (Membre, since 2 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 30 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 2 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 2 February 2025); Industries du luxe (Membre, since 2 February 2025); Logement et écoconstruction (Membre, since 2 February 2025); Ruralité (Membre, since 2 February 2025); Simplification administrative (Membre, since 2 February 2025); Vigne, vin et œnologie (Membre, since 2 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 12 June 2026).
 
@@ -106,13 +106,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 43 of 102 sitting(s) (6 excused or with a reason given), 2025-02-19 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 43 of 106 sitting(s) (7 excused or with a reason given), 2025-02-19 to 2026-12-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 76 sitting(s), 2024-07-20 to 2026-11-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 45 sitting(s), 2025-11-12 to 2026-02-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 10 of 38 sitting(s) (8 excused or with a reason given), 2024-09-25 to 2025-06-10.
-- **Commission des affaires économiques**: attended 5 of 13 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-11-03.
+- **Commission des affaires économiques**: attended 5 of 14 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-12-01.
 - **Commission des affaires sociales**: attended 8 of 10 sitting(s), 2025-02-12 to 2026-10-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2024-09-11 to 2025-02-18.

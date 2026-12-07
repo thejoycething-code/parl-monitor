@@ -16,13 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 6 months ago; thin (only 1 evidence item on record)).
-- parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -33,7 +32,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 Recorded positions (231): “pour” 142, “contre” 77, “abstention” 12.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 126, “contre” 24, “abstention” 9; sex-based rights: “abstention” 2; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 35, “pour” 10; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 215, against it 1.
-With us or against us, on the 142 recorded vote(s) with a verdict: with us 130, against us 12 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 148 recorded vote(s) with a verdict: with us 132, against us 16 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +57,7 @@ The latest 20:
 | 22 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 622 de M. Sitzenstuhl à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7434) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 622 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 31 de M. Bentz et les amendements identiques suivants de suppression de l'article premier de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7433) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 31 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDR (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · **with us** (confirmed reading) · their vote meant: to reject DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 1 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: to adopt amendment 117 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 1 Jun 2026 | pour | UDR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes backed amendment 117, tabled by M. Tesson, to article 4 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
 
 211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -92,8 +91,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 74 of 207 sitting(s) (73 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Commission des affaires européennes**: attended 14 of 80 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 75 of 208 sitting(s) (73 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 14 of 81 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 11 sitting(s), 2025-04-29 to 2025-05-28.
 - **Commission des affaires économiques**: attended 2 of 8 sitting(s) (4 excused or with a reason given), 2025-03-12 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-04-08.

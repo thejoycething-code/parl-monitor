@@ -13,7 +13,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-10-08; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “NO” 194, “YES” 108, “ABSENT” 34, “VOTE\_VALID” 2.
 By area (every vote): abortion: “ABSENT” 1, “NO” 1, “YES” 1; sex-based rights: “NO” 5, “YES” 3; parental rights and education: “NO” 152, “YES” 54, “ABSENT” 5, “VOTE\_VALID” 1; free speech and civil liberties: “YES” 31, “NO” 23, “ABSENT” 22, “VOTE\_VALID” 1; religious freedom: “YES” 6, “NO” 2, “ABSENT” 1; marriage and family: “YES” 6, “ABSENT” 4, “NO” 2; surrogacy and embryology: “NO” 4, “YES” 1; prostitution and trafficking: “YES” 4, “NO” 2, “ABSENT” 1; organ donation: “NO” 3, “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 302 vote(s): with their party's majority 295, against it 7.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +52,7 @@ The latest 20:
 | 28 Jul 2011 | YES | PSL (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o pomocy osobom uprawnionym do…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=62) | marriage and family, tier 2 |
 | 28 Jul 2011 | NO | PSL (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 19. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o świadczeniach rodzi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=61) | marriage and family, tier 2 |
 | 15 Jul 2011 | NO | PSL (at the vote) | [głosowanie nad odrzuceniem poprawki Senatu; on: Pkt 23. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=96&NrGlosowania=55) | parental rights and education, tier 2 |
-| 1 Jul 2011 | YES | PSL (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) | abortion, tier 1 |
+| 1 Jul 2011 | YES | PSL (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) · their vote meant: voting yes would have sent the citizens' bill amending the abortion and family planning law (print 4222) to the Social Policy and Family and Health committees (read by the free session judge) | abortion, tier 1 |
 
 318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

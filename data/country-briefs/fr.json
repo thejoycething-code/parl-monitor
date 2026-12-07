@@ -1,13 +1,14 @@
 {
  "fr-audition-du-ccne-sur-son-avis-prealable-a-une-fu-ruanr5l17s2027idc461758": {
   "changelog": [
-   "2026-11-28 tools/country_briefs.py drafted every cell"
+   "2026-11-28 tools/country_briefs.py drafted every cell",
+   "2026-12-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "873fac42f8f4e012ce071b7232ad25ad58935275c163879e658d9a34dfa08e27",
+  "content": "78d8efeee0e528b5fcc0017bfc7fb15b2b6ecf4b1cbb98bb37d65da7e9709647",
   "generated": "2026-11-28",
   "key": "RUANR5L17S2027IDC461758",
   "ready": false,
-  "sha": "ee4b5b818761c1ac0aebc9495b64439f480f5836cf5b56b3223cbdf8d540f07f",
+  "sha": "900bda05bb8d9b1e19af905d38655b12386dfffd38cc7e42f052f4ca5277948b",
   "title": "Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique"
  },
  "fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079": {
@@ -15,13 +16,14 @@
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
-   "2026-11-07 tools/country_briefs.py refreshed by the builder"
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-12-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0917c5abbed39fdf89cbfcf4683cc76779825a75beaf6b9290a8bb15974affe9",
+  "content": "5d7cba1cc69ce747d647c4082d301f1a9498f24985a1fbc4ca3c20881bf38350",
   "generated": "2026-10-17",
   "key": "DLR5L17N55079",
   "ready": false,
-  "sha": "fa7b91cabc85f9508013062003681ab1a5dc71db09668be6335a42b23c33c05f",
+  "sha": "d80d4aa9c1f4ed9b3c1a3be93cb8deb686302ceb942f6f92e74a54f203b7911e",
   "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
  },
  "fr-discussion-de-la-proposition-de-loi-visant-a-aut-ruanr5l17s2027ids31104pt53673": {
@@ -74,13 +76,14 @@
  },
  "fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023": {
   "changelog": [
-   "2026-11-28 tools/country_briefs.py drafted every cell"
+   "2026-11-28 tools/country_briefs.py drafted every cell",
+   "2026-12-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "42d8f5ef59d20a30ff076352d313a11d610f0392b54f231eea4c0a918a1ea407",
+  "content": "25dc93ce4fd04682ac0a86659a11f1823dc5f1853ceded5ccc4877690fb3d029",
   "generated": "2026-11-28",
   "key": "DLR5L17N55023",
   "ready": false,
-  "sha": "94c1bb840da76a4564f742f3828c228b942ee6c2ddd31bef31ccbcd476dc7367",
+  "sha": "bcdf6e1d0d691fa19af52ba55f26f423879ebe7eff9edb86e8cfb6ea77f2ebb3",
   "title": "Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs"
  },
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {

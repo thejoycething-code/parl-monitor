@@ -13,7 +13,8 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (57): “NO” 22, “YES” 20, “ABSENT” 15.
 By area (every vote): parental rights and education: “ABSENT” 15, “NO” 1; free speech and civil liberties: “NO” 21, “YES” 19; prostitution and trafficking: “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 9 May 2008 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o odwołanie pani Ewy Barbary Sowińskiej ze stanowiska Rzecznika Praw Dziecka, zawartego w druku nr 455; o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=15&NrGlosowania=29) | parental rights and education, tier 2 |
 | 25 Apr 2008 | NO | PiS (at the vote) | [głosowanie nad odrzuceniem 2. poprawki Senatu; on: Pkt 9. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=14&NrGlosowania=9) | free speech and civil liberties, tier 2 |
 | 25 Apr 2008 | YES | PiS (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 1. i 5.; on: Pkt 9. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=14&NrGlosowania=8) | free speech and civil liberties, tier 2 |
-| 25 Apr 2008 | YES | PiS (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy w sprawie działań przeciwko handlowi ludźmi, sporzą…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=14&NrGlosowania=7) | prostitution and trafficking, tier 2 |
+| 25 Apr 2008 | YES | PiS (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy w sprawie działań przeciwko handlowi ludźmi, sporzą…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=14&NrGlosowania=7) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
 | 25 Apr 2008 | NO | PiS (at the vote) | [głosowanie nad odrzuceniem 33. poprawki Senatu; on: Pkt 9. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=14&NrGlosowania=27) | free speech and civil liberties, tier 2 |
 
 37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

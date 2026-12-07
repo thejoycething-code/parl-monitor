@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 Recorded positions (24): “Sim” 18, “Não” 6.
 By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 2, “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 16 Mar 2026 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
@@ -55,10 +55,10 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Comunicação (Titular, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão de Trabalho (Suplente, since 3 February 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (3º Vice-Presidente, since 26 August 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 86 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Saúde**: attended 41 of 54 sitting(s), 2026-02-04 to 2026-11-25.
+- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Comissão de Saúde**: attended 41 of 55 sitting(s), 2026-02-04 to 2026-12-02.
 - **Comissão de Trabalho**: attended 9 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
-- **Comissão de Comunicação**: attended 20 of 24 sitting(s), 2026-02-04 to 2026-11-25.
+- **Comissão de Comunicação**: attended 20 of 25 sitting(s), 2026-02-04 to 2026-12-02.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

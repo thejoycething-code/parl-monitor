@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1044)
 
 Recorded positions (1044): “favor” 585, “against” 335, “abstention” 124.
 By area (every vote): abortion: “favor” 117, “against” 55, “abstention” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 89, “against” 45, “abstention” 24; parental rights and education: “favor” 40, “abstention” 24, “against” 21; free speech and civil liberties: “favor” 439, “against” 275, “abstention” 92; religious freedom: “favor” 146, “against” 48, “abstention” 21; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 918 vote(s): with their party's majority 868, against it 50.
-With us or against us, on the 84 recorded vote(s) with a verdict: with us 65, against us 19 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 100 recorded vote(s) with a verdict: with us 75, against us 25 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 1024 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Tax Matters (FISC) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

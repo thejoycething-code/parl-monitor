@@ -2,8 +2,10 @@
 # Mexico: the SENATE's roll calls from Gobernación's SIL (tools/mx_senate.py,
 # 25 November 2026: Chris, "keep looking for alternates"), BY HAND on the Mac
 # Mini. sil.gobernacion.gob.mx answers UK addresses; the Senate's own site
-# refuses us everywhere. Not scheduled (no plist, no workflow) until the
-# history is read.
+# refuses us everywhere. Nightly at 23:30 London since 5 December 2026, and
+# at 05:30, 11:30, 17:30 and 23:30 since 6 December (SIL stops a run after
+# about 100 requests; ops/launchd/net.citizengo.parlmonitor.mx-senate-backfill.plist;
+# Chris: "Do 1, 2 and 4"); still runnable by hand:
 #
 #   cd ~ && MX_SENATE_LEGS="66 65 64 63 62 61" JOB_TIMEOUT=14400 \
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh mx-senate-backfill \
@@ -22,6 +24,9 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico Senate backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
+# Areas for every stored vote, offline, from SIL's titles (a taxonomy-es change
+# reaches the old votes too; 5 December 2026).
+python3 tools/mx_senate.py --reclassify || exit 1
 rc=0
 python3 tools/mx_senate.py --legislatures ${MX_SENATE_LEGS:-66 65 64 63 62 61} \
   --budget-seconds "${MX_SENATE_SECONDS:-10800}"

@@ -29,13 +29,31 @@ class JobTests(unittest.TestCase):
 
     def test_the_mini_asks_only_when_ticino_is_silent_and_then_leaves_it_out(self):
         self.assertIn('https://www4.ti.ch/robots.txt', JOB)
-        self.assertIn('github_half ch-weekly.yml -f ti_github=true', JOB)
+        self.assertIn('HALF_ARGS+=(-f ti_github=true)', JOB)
+        self.assertIn('github_half ch-weekly.yml "${HALF_ARGS[@]}"', JOB)
         self.assertIn('CH_CANTONS_ARGS=(--exclude ti)', JOB)
         self.assertIn('export REGIONAL_AGENDA_EXCLUDE=ti', JOB)
         self.assertIn('tools/ch_cantons.py "${CH_CANTONS_ARGS[@]}"', JOB)
         # Before anything that writes the store.
         self.assertLess(JOB.index("github_half ch-weekly.yml"),
                         JOB.index("tools/ch_rollcalls.py --budget-seconds"))
+
+
+class CourtsHalfTests(unittest.TestCase):
+    """5 December 2026: search.bger.ch answers the Mini 403."""
+
+    def test_the_mini_asks_github_for_the_court_and_skips_its_own_read(self):
+        self.assertIn("search.bger.ch/ext/eurospider", JOB)
+        self.assertIn('HALF_ARGS+=(-f courts_github=true)', JOB)
+        self.assertIn('if [ -n "$CH_COURTS_HERE" ]; then', JOB)
+        half = JOB.index('if [ "${CH_COURTS_GITHUB:-}" = "true" ]; then')
+        self.assertLess(half, JOB.index("tools/ch_rollcalls.py --budget-seconds"))
+        self.assertIn("tools/country_courts.py ch", JOB[half:JOB.index("\n  fi\n", half)])
+
+    def test_the_workflow_takes_the_input(self):
+        wf = yaml.safe_load(WF)
+        self.assertIn("courts_github", wf[True]["workflow_dispatch"]["inputs"])
+        self.assertIn("CH_COURTS_GITHUB: ${{ inputs.courts_github }}", WF)
 
 
 class WorkflowTests(unittest.TestCase):
@@ -47,7 +65,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("CH_TI_GITHUB: ${{ inputs.ti_github }}", WF)
         self.assertIn("collect_stage.py stage --job ch-weekly", WF)
         self.assertIn("name: half-stage", WF)
-        self.assertIn("from-mini: ${{ inputs.ti_github == true", WF)
+        self.assertIn("from-mini: ${{ (inputs.ti_github == true || inputs.courts_github == true)", WF)
 
     def test_a_staging_run_publishes_and_commits_nothing(self):
         for step in ("Publish the raw archive", "Publish the store", "Commit state"):

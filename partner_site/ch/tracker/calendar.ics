@@ -4,58 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ch-row-d67043b8ca-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Big date: Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen
-CATEGORIES:Assisted dying
-DESCRIPTION:The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide\, which goes to the question of whether and how assisted dying is regulated.
-URL:https://www.ratsinfo.sg.ch/sessionen/110
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-9b72afd78e-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+UID:ch-row-1a3187d1c9-20261207@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Date: Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und interdisziplinäre Reviews
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Cantonal chamber business on femicide monitoring and reviews concerns violence data rather than sex-based rights\, so it is background only.
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/2b0d5b61fae940879a6bb5a60001bef3-332/1/pdf
+CATEGORIES:Sex based rights
+DESCRIPTION:Chamber business\, kantonsrat
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/bfbf324a7dc041c2817a805c1e8214c7-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ch-row-1a98149f14-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Moscheen in St.Gallen: Religionsfreiheit ja - fremdstaatliche Einflussnahme nein
-CATEGORIES:Freedom of religion\,Marriage family
-DESCRIPTION:St Gallen cantonal council takes up business titled 'Mosques in St Gallen: religious freedom yes\, foreign state influence no'\, which concerns religious freedom.
-URL:https://www.ratsinfo.sg.ch/sessionen/110
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-eba04d31d5-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Big date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
+UID:ch-row-43768f4c3e-20261207@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
 CATEGORIES:Conversion practices
-DESCRIPTION:Zurich cantonal council holds a reduced debate on a Standesinitiative seeking an effective legal ban on conversion practices.
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/2b0d5b61fae940879a6bb5a60001bef3-332/1/pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-4e21736e68-20261203@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Date: Babyklappe und anonyme Kindesabgaben in der Region Basel - Versorgung\, Verantwortung und staatliche Zuständigkeit
-CATEGORIES:Abortion\,Sex based rights\,Parental rights education
-DESCRIPTION:On 3 December the Landrat takes up baby hatches and anonymous child surrender in the Basel region\, questions of care\, responsibility and state competence that bear on parental rights.
-URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=a13376ef72c348fc8a075518ed092663
+DESCRIPTION:Debate\, kantonsrat
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/bfbf324a7dc041c2817a805c1e8214c7-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-e2c681de70-20261208@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Date: Interpellation André Wyss (EVP\, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung
@@ -65,7 +35,7 @@ URL:https://ratsinfo.so.ch/sessionen/1
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-22f1fda690-20261208@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Date: Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der E-ID»
@@ -75,12 +45,52 @@ URL:https://ratsinfo.so.ch/sessionen/1
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-c01fb7dc85-20261216@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Petition Ursula Marty e.a.: Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der e-ID
 CATEGORIES:Free speech\, privacy and civil liberties
 DESCRIPTION:The cantonal council of Canton Sz considers a petition by Ursula Marty and others asking that the e-ID be legally guaranteed as fully voluntary\, equally available and free of charge on Wednesday 16 December.
 URL:https://www.sz.ch/behoerden/kantonsrat/kantonsratssitzungen/sitzung.html/8756-8758-8799-9204-9206/sitzung_guid/ec12608c263f47558daae60512ecf373
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-3717f2ff3b-20261216@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des Dolmetschereinsatzes an Baselbieter Schulen
+CATEGORIES:Parental rights education
+DESCRIPTION:Chamber business\, landrat
+URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=fa985d05faab4538aa596087d462d2df
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-34d5150cab-20261216@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Änderung des Einführungsgesetzes zum Bundesgesetz über Familienzulagen
+CATEGORIES:Marriage family
+DESCRIPTION:Bill stage\, landrat
+URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-5cef7c764d-20261217@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Date: Projet de loi du Conseil d'Etat modifiant la loi sur les allocations familiales (LAF) (J 5 10)
+CATEGORIES:Marriage family
+DESCRIPTION:Bill stage\, grand conseil
+URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-9b3699c535-20261217@parl-monitor
+DTSTAMP:20261207T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Date: Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci\, Sophie Bobillier\, David Martin\, Emilie Fernandez\, Marjorie de Chastonay\, Julien Nicolet-dit-Félix
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Motion\, grand conseil
+URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152
 END:VEVENT
 END:VCALENDAR

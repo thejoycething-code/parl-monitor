@@ -10,10 +10,10 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **Serving since:** 1 December 2003 (Nationalrat; G / FRAKTIONSLOS / M-E / GL; the current unbroken run of periods, as the source dates them)
+- **Serving since:** 1 December 2003 (Nationalrat; FRAKTIONSLOS / G / M-E / GL; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: G (1 December 2003 to 2 December 2007); FRAKTIONSLOS (1 December 2003 to 2 December 2007); M-E (3 December 2007 to 4 December 2011); GL (5 December 2011 to now).
+Group spells, as the source dates them: FRAKTIONSLOS (1 December 2003 to 2 December 2007); G (1 December 2003 to 2 December 2007); M-E (3 December 2007 to 4 December 2011); GL (5 December 2011 to now).
 
 Party spells, as the source dates them: GPS (1 December 2003 to 2 December 2007); glp (3 December 2007 to now).
 
@@ -23,16 +23,17 @@ Party spells, as the source dates them: GPS (1 December 2003 to 2 December 2007)
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 3 December 2007, last 30 September 2011); GL (first 5 December 2011, last 2 October 2026).
+- Recorded at votes in the store: M-E (first 3 December 2007, last 30 September 2011); GL (first 5 December 2011, last 3 December 2026).
 
 ## Votes on our ground (1041)
 
@@ -48,7 +49,7 @@ The latest 20:
 | 1 Oct 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
 | 24 Sep 2026 | Nein | GL (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
-| 22 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 22 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: voting Yes backed adopting the motion on clear integration duties against domestic violence in asylum, foreigners' and citizenship law (read by the free session judge) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | GL (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
 | 21 Sep 2026 | Ja | GL (at the vote) | [Adopter la motion; on: Aufnahme hormoneller Verhütungsmittel, die für die Behandlung einer Krankheit eingesetzt werden, in den Leistungskat…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244625) · bill's areas | abortion |
@@ -107,9 +108,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1199 of 1439 recorded vote(s) (240 absent), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 1327 of 1568 recorded vote(s) (241 absent), 2025-12-03 to 2026-12-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

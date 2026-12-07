@@ -18,7 +18,7 @@ Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 22 months ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 22 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 64 of 190 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 64 of 192 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

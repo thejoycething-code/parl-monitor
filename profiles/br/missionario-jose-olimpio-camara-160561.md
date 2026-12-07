@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 86 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 14 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 8 sitting(s), 2026-09-02 to 2026-11-25.
+- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 15 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 9 sitting(s), 2026-09-02 to 2026-12-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

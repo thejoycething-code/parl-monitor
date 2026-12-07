@@ -25,21 +25,21 @@ Group spells, as the source dates them: MISTO (27 March 2018 to 12 October 2022)
 
 ## Party history
 
-- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 12 November 2026); NM-M-C (first 16 January 2025, last 26 November 2026).
+- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “mission” 202, “no” 154, “aye” 44, “absent” 43.
 By area (every vote): abortion: “mission” 7, “no” 5, “absent” 3, “aye” 1; assisted dying: “mission” 11, “no” 7, “absent” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 71, “no” 34, “aye” 25, “absent” 3; parental rights and education: “mission” 63, “no” 24, “absent” 13; free speech and civil liberties: “absent” 16, “no” 10, “mission” 7, “aye” 2; religious freedom: “mission” 27; marriage and family: “no” 53, “mission” 17, “aye” 11, “absent” 6; surrogacy and embryology: “no” 35, “aye” 6, “mission” 3, “absent” 1; prostitution and trafficking: “mission” 13, “absent” 5, “no” 4, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 65, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 77 recorded vote(s) with a verdict: with us 67, against us 10 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -55,9 +55,9 @@ The latest 20:
 | 27 Oct 2026 | absent | NM-M-C (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | NM-M-C (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 14 Oct 2026 | no | NM(N-C-U-I)-M (at the vote) | Risoluzione n. 6-00300 ZIELLO EDOARDO (M-FNVF) ed altri - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
-| 13 Oct 2026 | no | NM-M-C (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 13 Oct 2026 | no | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 1 Oct 2026 | no | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Oct 2026 | no | NM-M-C (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without additional article 12.01000 (read by the free session judge) | assisted dying, tier 1 |
+| 13 Oct 2026 | no | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
+| 1 Oct 2026 | no | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
 423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1889 of 5524 recorded vote(s) (2101 absent, 1534 excused or on leave), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 1869 of 5484 recorded vote(s) (1889 absent, 1726 excused or on leave), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

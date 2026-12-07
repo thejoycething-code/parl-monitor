@@ -214,12 +214,19 @@ def langs_of(cc):
     return "en"
 
 
-def fetch(client, conn, countries, old=None, limit=0, log=print):
-    """{"<cc>:<key>": facts} for the countries given."""
+def fetch(client, conn, countries, old=None, limit=0, log=print, on_country=None, deadline=None):
+    """{"<cc>:<key>": facts} for the countries given.
+
+    on_country(out) runs after each country, so a run cut short keeps what it
+    read (5 December 2026: a 2-hour run read four countries and saved none).
+    deadline (time.time() value): no new country is started after it."""
     old = old or {}
     out = {}
     summaries = 0
     for cc in countries:
+        if deadline is not None and time.time() >= deadline:
+            log("  [gap] bios: out of time before {0}; the next run carries on".format(cc))
+            break
         want = match_country(client, conn, cc, log)
         by_qid = {}
         for k, q in want.items():
@@ -250,6 +257,8 @@ def fetch(client, conn, countries, old=None, limit=0, log=print):
                 summaries += 1
                 time.sleep(0.2)
         log("  bios {0}: {1} member(s) with Wikidata facts".format(cc, sum(1 for k in out if k.startswith(cc + ":"))))
+        if on_country:
+            on_country(out)
     return out
 
 

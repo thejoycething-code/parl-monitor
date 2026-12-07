@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (6 November 2014 to 1 July 2019); PP
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-18; consistent (2 items). 2023-10-18 SPEECH (passage) Fighting disinformation and dissemination of illegal content: "Mr President, ladies and gentlemen, Commissioner, I must congratulate you. I am very pleased that yo" [stance pass -1: Praises Commission action forcing platforms to remove illegal and terrorist content, leaning towards online safety regul; automatic, not signed off]; 2022-07-04 SPEECH (passage) Digital Services Act - Digital Markets Act (debate): "Mr President, Commissioners, ladies and gentlemen, we must not underestimate the historical importan" [stance pass -1: Celebrates Digital Services Act platform regulation and minors' protection; favours tighter online controls.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 

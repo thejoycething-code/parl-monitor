@@ -1,7 +1,7 @@
 # Austria: member profiles
 
-Store read 28 November 2026. 244 member(s) listed (sitting, or with a record), 242 with a record on our ground (a profile each); 485 vote(s) on our ground in the store.
-4211 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 5 December 2026. 244 member(s) listed (sitting, or with a record), 242 with a record on our ground (a profile each); 485 vote(s) on our ground in the store.
+4216 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -193,7 +193,7 @@ Store read 28 November 2026. 244 member(s) listed (sitting, or with a record), 2
 | [Schnabel Joachim, Mst.](schnabel-joachim-mst-5630.md) | ÖVP | Nationalrat | 6C Weststeiermark (St) | serving since 23 October 2019 | 185 | 1 | 1 | 9 area(s) (7 auto) |
 | [Schnedlitz Michael](schnedlitz-michael-64022.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 |  | 20 | 11 area(s) (5 auto) |
 | [Schroll Alois](schroll-alois-5644.md) | SPÖ | Nationalrat | 3C Mostviertel (N) | serving since 23 October 2019 | 185 |  |  | 11 area(s) (7 auto) |
-| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 56 |  | 28 | 8 area(s) (1 auto) |
+| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 56 |  | 29 | 8 area(s) (1 auto) |
 | [Schuh Harald, Mag.](schuh-harald-mag-30664.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 56 | 1 | 7 | 8 area(s) (1 auto) |
 | [Schwaighofer Sebastian](schwaighofer-sebastian-30969.md) | FPÖ | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) |  | 395 |  | 6 | 11 area(s) (5 auto) |
 | [Schwarz Jakob, Mag. Dr., BA](schwarz-jakob-mag-dr-ba-5677.md) | GRÜNE | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 185 |  |  | 10 area(s) (8 auto) |
@@ -285,7 +285,7 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-at.yaml (which wins); it is what the vote did, never whose side it was on.
 - Declared interests: the Parliament's own list under § 6 of the Unvereinbarkeits- und Transparenz-Gesetz (§ 9 BezBegrBVG): leading positions in companies, other paid activities, leading honorary positions and the yearly income category, as the member reported them (parlament.gv.at).
 - 5CA placement: the country's 5CA sheets (data/5ca/at-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; at-biografien read 28 November 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; at-biografien read 5 December 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 37910 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-11-28 (2858 row(s)); at-bilaterale-gruppen read 2026-11-28 (500 row(s)); at-unvtrans read 2026-11-28 (2209 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-12-05 (2866 row(s)); at-bilaterale-gruppen read 2026-12-05 (501 row(s)); at-unvtrans read 2026-12-05 (2209 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

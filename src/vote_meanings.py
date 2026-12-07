@@ -609,10 +609,11 @@ def division_rows(conn, cc, keys):
     spec = c5.SPECS[cc]
     keys = [str(k) for k in keys]
     out = {}
+    source = c5.div_source(conn, cc)
     for i in range(0, len(keys), 400):
         part = keys[i:i + 400]
         sql = "SELECT * FROM ({0}) WHERE CAST(key AS TEXT) IN ({1})".format(
-            spec.div_sql, ",".join("?" * len(part)))
+            source, ",".join("?" * len(part)))
         for r in c5._rows(conn, sql, part):
             r["key"] = str(r["key"])
             r["date"] = str(r.get("date") or "")[:10]

@@ -18,7 +18,7 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, children a la carte. Surrogate pregnancy is a eugenic practice that consists of div" [stance pass +2: Denounces surrogacy as eugenic and exploitative, strongly aligned with CitizenGO's opposition to commercial surrogacy.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (81)
 

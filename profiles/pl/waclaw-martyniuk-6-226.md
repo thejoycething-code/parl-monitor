@@ -13,7 +13,11 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-10-08; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-25; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,13 +28,14 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “YES” 127, “ABSENT” 98, “NO” 95, “ABSTAIN” 17, “VOTE\_VALID” 1.
 By area (every vote): abortion: “ABSENT” 2, “YES” 1; sex-based rights: “NO” 4, “YES” 3, “ABSENT” 1; parental rights and education: “YES” 83, “ABSENT” 68, “NO” 49, “ABSTAIN” 11, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 31, “YES” 21, “ABSENT” 19, “ABSTAIN” 6; religious freedom: “ABSENT” 4, “YES” 4, “NO” 1; marriage and family: “YES” 6, “ABSENT” 3, “NO” 3; surrogacy and embryology: “YES” 3, “NO” 2; prostitution and trafficking: “YES” 5, “ABSENT” 1, “NO” 1; organ donation: “NO” 4, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 216, against it 6.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Sep 2011 | NO | SLD (at the vote) | [głosowanie nad niezwłocznym przystąpieniem do drugiego czytania obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty i ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=100&NrGlosowania=5) · **against their party's majority** (derived from the roll call) | parental rights and education, tier 2 |
-| 31 Aug 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) | abortion, tier 1 |
+| 31 Aug 2011 | YES | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) · their vote meant: voting yes would have rejected, as a whole, the bill amending the abortion and family planning law (print 4222) (read by the free session judge) | abortion, tier 1 |
 | 31 Aug 2011 | NO | SLD (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o świadomym rodzicielstwie, zawartego w dru…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=169) | marriage and family, tier 2 |
 | 19 Aug 2011 | ABSENT | SLD (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 10. i 13.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=264) | parental rights and education, tier 2 |
 | 19 Aug 2011 | ABSENT | SLD (at the vote) | [głosowanie nad odrzuceniem poprawek 9. i 12.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=263) | parental rights and education, tier 2 |

@@ -7,7 +7,7 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 ## Length of service
 
-- Not in the service source read (do-roster, 29 November 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (do-roster, 6 December 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -26,9 +26,9 @@ The latest 20:
 |---|---|---|---|---|
 | 18 Jul 2024 | SI | PRM (at the vote) | Sometido a votación el informe de gestión, extensión de plazo, por seis (06) días, presentado por la Comisión Especial que estudia los proy… | abortion, tier 2 |
 | 17 Jul 2024 | Ausente para esta votación | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese dejado sobre la mesa hasta mañana, conjuntamente con las i… · **watched** | abortion |
-| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará la… · **watched** | abortion |
-| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará la… · **watched** | abortion |
-| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de una Comisión Especial, a plazo fijo h… · **watched** | abortion |
+| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará la… · **watched** · their vote meant: a Yes sent the Penal Code bill to the special commission studying initiatives 11466 and 11159, with a deadline of 17 July (read by the free session judge) | abortion |
+| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de la Comisión Especial que estudiará la… · **watched** · their vote meant: a Yes sent the Penal Code bill to the special commission studying initiative 11466-2020-2024-CD, with a deadline of 17 July (read by the free session judge) | abortion |
+| 11 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese enviado a estudio de una Comisión Especial, a plazo fijo h… · **watched** · their vote meant: a Yes sent the Penal Code bill to a special commission for study, with a deadline of 17 July (read by the free session judge) | abortion |
 | 9 Jul 2024 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, en primera discusión. · **watched** · their vote meant: to pass 11466-2020-2024-CD (The 2020-2024 Penal Code bill, left on the table at second reading when that period ended; the causales votes…) as a whole (by rule, from the vote's wording and the bill) | abortion |
 | 9 Jul 2024 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese liberado de los trámites de lectura y de estudio en comisi… · **watched** · their vote meant: to agree the procedural motion (“El diputado presidente propuso y sometió a votación que el…”) on 11466-2020-2024-CD (The 2020-2024 Penal Code bill, left on the table at second reading when that period ended; the causales votes…): the… (by rule, from the vote's wording and the bill) | abortion |
 | 9 Jul 2024 | SI | PRM (at the vote) | Sometido a votación el procedimiento presentado por la diputada Magda Alina Altagracia Rodríguez Azcona, para que el proyecto de resolución… | sex-based rights, tier 2 |

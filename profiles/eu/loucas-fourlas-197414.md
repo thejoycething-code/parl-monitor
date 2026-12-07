@@ -21,14 +21,14 @@ Party spells, as the source dates them: Democratic Rally (DI.SY.) (16 July 2024 
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (610)
 
 Recorded positions (610): “favor” 329, “against” 254, “abstention” 27.
 By area (every vote): abortion: “favor” 68, “against” 25, “abstention” 3; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 38, “against” 12, “abstention” 5; sex-based rights: “favor” 87, “against” 51, “abstention” 10; parental rights and education: “favor” 59, “against” 13, “abstention” 6; free speech and civil liberties: “favor” 269, “against” 229, “abstention” 20; religious freedom: “favor” 50, “against” 46, “abstention” 7; prostitution and trafficking: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 583 vote(s): with their party's majority 523, against it 60.
-With us or against us, on the 65 recorded vote(s) with a verdict: with us 20, against us 45 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 27, against us 49 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,16 +57,17 @@ The latest 20:
 
 590 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 31 May 2023 | [Child marriage](https://www.europarl.europa.eu/doceo/document/E-9-2023-001729_EN.html) | E-9-2023-001729 | written question | marriage and family |
+| 19 Oct 2022 | [Falling birth rates and ageing population](https://www.europarl.europa.eu/doceo/document/E-9-2022-003429_EN.html) | E-9-2022-003429 | written question | marriage and family |
+| 24 Jan 2022 | [New forms of online gender-based violence](https://www.europarl.europa.eu/doceo/document/E-9-2022-000290_EN.html) | E-9-2022-000290 | written question | sex-based rights |
 
-## Committees and groups (9)
+## Committees and groups (5)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Culture and Education (CULT) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 May 2025); Foreign Affairs (AFET) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

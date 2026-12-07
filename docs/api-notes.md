@@ -2188,3 +2188,45 @@ videoteca.parlamento-cantabria.es (no robots.txt; byte ranges answered 206).
   most every 28 days, raw archived, and nothing else on docm.jccm.es. Its "Relación de diputados que han
   obtenido escaño" lists all 33 by constituency as "D.ª Name (PARTY)": PSOE 17, PP 12, VOX 4, matching the
   Cortes' groups today; no party switch reported since (config/esr-member-changes.yaml, es-cm empty).
+
+## EbS, the Commission's Audiovisual Service (5 December 2026)
+
+- API (the portal's own, called by its pages): `https://8hwk2cyeyb.execute-api.eu-west-1.amazonaws.com/parrotfish-prod/`.
+  `ebs/grid?channelName=EBS|EBSPLUS&dateFrom=YYYYMMDD&dateTo=YYYYMMDD&withCompleteThesaurusData=true` -> a list of
+  `{date, channel, programs: [{titles, transmissions: [{media}]}]}`; `channelName` is required (a bare
+  `date=` answers 400). `media?reference=I-298111` -> one item. `media/search?keywords=...` also works.
+- Each media record carries `hls[].videos` (`1080p-qaa.mp4` muxed with the floor sound; `1080p.mp4`,
+  `720p.mp4`, `480p.mp4` picture only), `hls[].audios` (`qaa.mp4` floor, `eng.mp4` and the other interpretations)
+  and `subtitles[]` (AWS Transcribe JSON on s3.eu-west-1, one per language, machine-made).
+- No robots.txt on the API host (403), the video host (404) or the thumbnails host (404).
+- `1080p.mp4` is slow to probe (its index at the end); `1080p-qaa.mp4` probes at once.
+
+## The Council of the EU's video site (5 December 2026)
+
+video.consilium.europa.eu, a Remix app. robots.txt disallows /api/ (Chris set robots aside for this site;
+/api/ is still not called).
+
+- Listing: `/home/en?typeIds=<type>&from=YYYY-MM-DD&to=YYYY-MM-DD` (`page=N`, six to a page). `startDate` and
+  `endDate` are ignored. The server render (`window.__remixContext = {...};</script>`) has
+  `state.loaderData["routes/home.$locale"].archivedEvents.results[]`: publicId, eventType, scheduledStart,
+  title (localized). Public sessions: type `53f0bd20-a432-48e5-8a41-abc00d141cd9`. Several configurations can sit
+  on one day (4 December 2026: JHA 28803 and Competitiveness 28805, 28807, 28808).
+- Event: `/event/en/<publicId>`, `loaderData["routes/event.$locale.$publicId"]`: `event.chapters[]` (agenda
+  items) each with `interventions[]` {start, stop, speaker{name, localizedName}}, speakers being delegations;
+  `playUrl` (the master playlist), `categoryName`, `eventTitle`. Localized fields key English as
+  `895faff8-037e-4aec-aa7d-0b754cb9604f`. The delegations list's entries carry `name` here but only
+  `localizedName` on the home page.
+- Stream: streams.public.prd.counavservices.eu/event/<uuid>/index.m3u8: picture 360p to 1080p, sound a01
+  ("Original", LANGUAGE mul, the floor) and a02.. the interpretations. Media playlists are byte ranges into
+  one fragmented MP4 per rendition on vod.prd.counavservices.eu, each dated by #EXT-X-PROGRAM-DATE-TIME. For
+  28805 the 720p starts 08:43:19.541, a01 08:43:19.466; the renditions' timestamps keep the 75 ms step, so
+  turn times are counted from the earlier date and cut with avsync.cut_renditions.
+
+## Belgian Chamber and Italian Chamber video (5 December 2026)
+
+- www1.lachambre.be (the Chamber's MP4s) won't agree TLS with the lane's bundled ffmpeg (imageio-ffmpeg 7.1,
+  SecureTransport: "Unable to negotiate TLS/SSL session: -9806"). Homebrew's ffmpeg (OpenSSL) reads it,
+  byte ranges and all. src/be_video.fetch_stretch tries the system ffmpeg after a TLS refusal.
+- webtv.camera.it, 5 December 2026 afternoon: the sitting MP4 (/download/flash/...) timed out or answered 5XX,
+  and the site's own player showed "Cannot load M3U8: 502 Bad Gateway" in a browser. The pages and the speech
+  index answered. The outage is on the Chamber's side.

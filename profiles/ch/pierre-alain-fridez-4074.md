@@ -23,7 +23,7 @@ Party spells, as the source dates them: SP (5 December 2011 to 26 April 2026).
 - abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
 - assisted dying (Nationalrat): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-17; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
@@ -31,7 +31,7 @@ Party spells, as the source dates them: SP (5 December 2011 to 26 April 2026).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 11 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 11 rest on speech readings.
 
 ## Party history
 
@@ -49,7 +49,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Mar 2026 | Ja | S (at the vote) | [Vote final; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passes the bill allowing couples to use double-barrelled surnames when they marry, in the final vote (read by the free session judge) | marriage and family, tier 1 |
-| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the CN Vontobel's proposal (donner suite) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No backed Vontobel's proposal to take the matter forward, concerning Nagorno-Karabakh's annexation and the release of Azerbaijan's political prisoners (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 18 Mar 2026 | Nein | S (at the vote) | [Adopter la motion; on: Ablehnung des Entwurfes des CA+ der WHO und der Änderung der IGV 2005, welche die Souveränität der Schweiz verletzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243038) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 17 Mar 2026 | Ja | S (at the vote) | [Proposition de la majorité et du Conseil fédéral (adopter la motion); on: Dem Antisemitismusbericht Rechnung tragen und Massnahmen gegen Ra…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253807) · bill's areas | religious freedom |
 | 12 Mar 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Bekämpfung von Desinformation und Beeinflussungstätigkeiten. Der Bundesrat soll einen Antrag der Schweiz auf Beoba…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244626) · bill's areas | free speech and civil liberties |
@@ -83,9 +83,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 649 of 664 recorded vote(s) (15 absent), 2025-12-01 to 2026-03-20.
+- **Plenary votes** (derived): cast a vote in 629 of 644 recorded vote(s) (15 absent), 2025-12-03 to 2026-03-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -17,6 +17,14 @@
 #     MX_HISTORY_SECONDS  the GitHub run's clock (default 2700)
 #     MX_HISTORY_LEGS     legislatures, in order (default "65 64")
 #     MX_HISTORY_SHARD    K/N: this run's share of the votes (default all)
+#     MX_HISTORY_WHAT     votes (default) or speeches: the Crónica's unread
+#                         sittings back to 2018 (7 December 2026: Chris,
+#                         "build an mx-chamber speeches backfill on the Mini")
+#
+# SPEECHES, four side by side (about 830 sittings; each shard ~15 minutes):
+#     for k in 0 1 2 3; do MX_HISTORY_WHAT=speeches MX_HISTORY_SHARD=$k/4 \
+#       MINI_BACKFILL_LANES=4 JOB_TIMEOUT=6000 nohup tools/mini_run.sh mx-history-backfill \
+#       > ~/runner/logs/mx-speeches-shard-$k.log 2>&1 & sleep 180; done
 #
 # SIDE BY SIDE (15 November 2026: Chris, "Can we run these side by side"):
 # N runs, each with MX_HISTORY_SHARD=K/N, MINI_BACKFILL_LANES>=N, started a
@@ -36,7 +44,8 @@ cd "$(dirname "$0")/.."
 source tools/github_half.sh
 rc=0
 github_half mx-history.yml -f seconds="${MX_HISTORY_SECONDS:-2700}" \
-  -f legislatures="${MX_HISTORY_LEGS:-65 64}" -f shard="${MX_HISTORY_SHARD:-}" || rc=$?
+  -f legislatures="${MX_HISTORY_LEGS:-65 64}" -f shard="${MX_HISTORY_SHARD:-}" \
+  -f what="${MX_HISTORY_WHAT:-votes}" || rc=$?
 if [ "$rc" -ne 0 ]; then
   echo "mx-history: GitHub's run did not collect (tools/github_half.sh exit $rc)" >&2
   exit 1

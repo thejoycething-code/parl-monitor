@@ -17,28 +17,31 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (148)
 
 Recorded positions (148): “pour” 101, “contre” 42, “abstention” 5.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 27, “pour” 16, “abstention” 3; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 8, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 138, against it 3.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 26, against us 23 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 27, against us 26 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: to adopt amendment 684 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
+| 9 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt amendment 684 to article 68 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 15 Jul 2026 | contre | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | abstention | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
@@ -98,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 179 sitting(s) (105 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 67 of 181 sitting(s) (107 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.

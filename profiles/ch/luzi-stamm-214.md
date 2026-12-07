@@ -14,19 +14,20 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 - **Periods:** 25 November 1991 to 1 December 2019 (Nationalrat; RL / V)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: RL (25 November 1991 to 30 November 2003); V (4 December 1995 to 1 December 2019).
+Group spells, as the source dates them: RL (25 November 1991 to 3 December 1995); V (4 December 1995 to 30 November 2003); RL (4 December 1995 to 30 November 2003); V (1 December 2003 to 1 December 2019).
 
 Party spells, as the source dates them: FDP (25 November 1991 to 30 November 2003); SVP (1 December 2003 to 1 December 2019).
 
 ## 5CA placement
 
+- abortion (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-10; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -66,9 +66,9 @@ The latest 20:
 |---|---|---|---|---|
 | 6 Oct 2026 | [Garantir l'accès effectif à la formation professionnelle des bénéficiaires du congé parental d'éducation et à sécuriser leur retour à l'emp…](https://www.assemblee-nationale.fr/dyn/17/dossiers/_garantir_egal_acces_effectif_a_la_formation_professionnelle_des_beneficiaires_du_conge_parental_d_education_et_securiser_leur_retour_emploi_17e) | DLR5L17N54983 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (14)
+## Committees and groups (16)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Vice-président, since 4 November 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Vice-président, since 4 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Président, since 2 December 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 11 February 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Déserts médicaux et accès aux soins (Membre, since 11 February 2025); Élevage et pastoralisme (Membre, since 11 February 2025); Industries du luxe (Membre, since 11 February 2025); Logement et écoconstruction (Membre, since 11 February 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Ruralité (Membre, since 11 February 2025); Ruralité (Secrétaire, since 26 March 2025); Vigne, vin et œnologie (Membre, since 11 February 2025).
 - **Other bodies:** Comité de suivi de l'Agence française de l'adoption (Membre titulaire, since 6 November 2024).
 
@@ -92,13 +92,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 157 of 330 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 332 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires économiques**: attended 8 of 9 sitting(s), 2025-01-13 to 2026-11-03.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-05-07 to 2025-05-07.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

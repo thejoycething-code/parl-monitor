@@ -21,14 +21,14 @@ Party spells, as the source dates them: Bündnis Sahra Wagenknecht - Vernunft un
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (905)
 
 Recorded positions (905): “abstention” 364, “favor” 339, “against” 202.
 By area (every vote): abortion: “abstention” 113, “favor” 52, “against” 38; conversion practices: “abstention” 47, “against” 5, “favor” 2; sex-based rights: “abstention” 69, “favor” 10, “against” 8; parental rights and education: “abstention” 53, “favor” 20, “against” 10; free speech and civil liberties: “abstention” 276, “favor” 247, “against” 163; religious freedom: “abstention” 83, “favor” 53, “against” 35; marriage and family: “abstention” 5; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 20, “against” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 532 vote(s): with their party's majority 470, against it 62.
-With us or against us, on the 42 recorded vote(s) with a verdict: with us 33, against us 9 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 530 vote(s): with their party's majority 467, against it 63.
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 39, against us 12 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,13 @@ The latest 20:
 | 25 Nov 2026 | against | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 885 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Apr 2026 | [Children’s online safety - from bans to proactive protection](https://www.europarl.europa.eu/doceo/document/E-10-2026-001583_EN.html) | E-10-2026-001583 | written question | free speech and civil liberties |
+| 16 Apr 2026 | [Public launch of a European age verification app for online child protection](https://www.europarl.europa.eu/doceo/document/E-10-2026-001582_EN.html) | E-10-2026-001582 | written question | parental rights and education, free speech and civil liberties |
 
 ## Committees and groups (3)
 

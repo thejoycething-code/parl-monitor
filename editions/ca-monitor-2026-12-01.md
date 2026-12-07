@@ -102,14 +102,30 @@
 
 ### Debate on our ground (10 speeches, 6 debates)
 
-*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
+*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
 - **Senate**, [2026-11-25](https://sencanada.ca/en/content/sen/chamber/451/debates/106db_2026-11-25-e): Global Affairs - Human Rights in Türkiye. 3 speech(es) by Hon. Leo Housakos, Hon. Pierre Moreau, Senator Housakos. *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 1/3: Senate speeches on Turkish rights abuses, including religious freedom, are foreign-policy background with no Canadian action pending.*
+  - Hon. Leo Housakos: Argued that Türkiye under President Erdoğan restricts LGBTQ rights, religious freedom and opposition voices, and asked whether Canada's position on withdrawal from northern Cyprus has changed.
+  - Hon. Pierre Moreau: Argued that the government's position on Türkiye has not changed, and that it raises human rights, including labour rights and freedom of expression, with trading partners.
+  - Senator Housakos: Argued that trade with Türkiye should not come at the expense of Canadian values, and asked whether the Prime Minister raised LGBTQ rights and religious freedom in Ankara.
 - **House**, [2026-11-25](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-172/hansard): Privilege - Ability of Member to Represent Constituents. 1 speech(es) by Hon. Pierre Poilievre (CPC 1). *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 1/3: Procedural debate on MPs' privilege to represent constituents; free speech appears only in passing, so no campaign response is needed.*
+  - Hon. Pierre Poilievre (CPC): Argued that a government contractor is interfering with his ability to represent the Battle River-Crowfoot riding, and raised the matter as a question of privilege.
 - **House**, [2026-11-26](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-173/hansard): Criminal Code (C-255). 2 speech(es) by Melissa Lantsman, Brad Redekopp (CPC 2). *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 2/3: Debate on Bill C-255 invokes freedom of religion and expression; check whether its Criminal Code changes restrict speech or protest near places of worship.*
+  - Melissa Lantsman (CPC): Lantsman argued that Canada's freedom of religion has been built over generations, and that places of worship deserve protection from attack, as Bill C-255 proposes.
+  - Brad Redekopp (CPC): Redekopp backed Bill C-255, on protecting places of worship, arguing that damage to them undermines worshippers' sense of safety and belonging.
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Privilege - Ability of Member to Represent Constituents. 1 speech(es) by Christine Normandin (BQ 1). *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 2/3: Bloc Québécois speech says a privilege outcome would infringe MPs' ability to represent constituents and citizens' freedom of expression; track any ruling.*
+  - Christine Normandin (BQ): Normandin argued that a nurse who met the Opposition Leader at the CFB Wainwright fire site could face professional consequences that would be deplorable and unacceptable.
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Building Canada Strong Act (C-39). 1 speech(es) by Adam Chambers (CPC 1). *Areas: Parental rights education, Free speech, privacy and civil liberties, Freedom of religion.*
+  - *Judge 2/3: A Conservative MP says this bill, like C-9, limits free speech and removes religious exemptions; the omnibus title hides these provisions, so read the text.*
+  - Adam Chambers (CPC): Chambers argued that Bill C-39 is being fast-tracked and that its short title hides other provisions, as bills C-9 and C-34 did.
 - **House**, [2026-11-30](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-175/hansard): Protecting Privacy and Consumer Data Act (C-36). 2 speech(es) by Leslyn Lewis, Leslie Church (CPC 1, Lib 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
+  - *Judge 2/3: Debate on a privacy bill that Conservative MPs tie to age verification and the Digital Safety Act; online-safety overreach on speech is live, so track the Senate stage.*
+  - Leslyn Lewis (CPC): Lewis argued that Bill C-36 would move private-sector privacy oversight from the independent Privacy Commissioner to a new government body and leave many details to regulation.
+  - Leslie Church (Lib): Church supported Bill C-36, arguing that Canada's private-sector privacy law, over 25 years old, must adapt to new technology and recognise a fundamental right to privacy.
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 24 testimony)
 
@@ -171,6 +187,7 @@
 *Questions on the Order Paper, in the member's own words; the government has 45 days to respond. The response's text is on the House's Written Questions site.*
 
 - [Q-1736](https://www.ourcommons.ca/written-questions/45-1/q-1736) **Marc Dalton** (Conservative), 2026-11-25: With regard to fires at churches and other places of worship in Canada since January 1, 2016, broken down by year, by province or territory, and by religious denominatio… *No answer yet (due 25 Jan).* *Areas: Freedom of religion.*
+  - *Judge 2/3: Written question seeks data on church and place-of-worship fires since 2016; the answer may expose security gaps for religious freedom, so track it.*
 
 ### Coverage
 

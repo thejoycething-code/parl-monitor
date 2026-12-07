@@ -1154,12 +1154,19 @@ SPECS = {
     "mx": Spec(
         "mx", "SELECT member_key, name, party, 'Cámara de Diputados', TRIM(COALESCE(entidad, '') "
               "|| CASE WHEN distrito IS NOT NULL THEN ', ' || distrito ELSE '' END), NULL "
-              "FROM mx_members",
+              "FROM mx_members UNION ALL SELECT member_key, name, party, 'Senado', NULL, NULL "
+              "FROM mx_sen_members",
         sql_positions("SELECT v.member_key, m.name, v.party, v.position FROM mx_votes v "
-                      "LEFT JOIN mx_members m USING (member_key) WHERE v.division_key = ?"),
+                      "LEFT JOIN mx_members m USING (member_key) WHERE v.division_key = ?1 "
+                      "UNION ALL SELECT v.member_key, m.name, v.party, v.position FROM mx_sen_votes v "
+                      "LEFT JOIN mx_sen_members m USING (member_key) WHERE v.division_key = ?1"),
         vote_parties="SELECT v.member_key, NULL, v.party, MIN(d.date), MAX(d.date) FROM mx_votes "
-                     "v JOIN mx_divisions d USING (division_key) GROUP BY 1, 3",
-        party_note="The party the SITL vote table names at each vote. Initiatives name their "
+                     "v JOIN mx_divisions d USING (division_key) GROUP BY 1, 3 UNION ALL "
+                     "SELECT v.member_key, NULL, v.party, MIN(d.date), MAX(d.date) FROM mx_sen_votes "
+                     "v JOIN mx_sen_divisions d USING (division_key) GROUP BY 1, 3",
+        party_note="The party the vote table names at each vote (SITL for deputies, Gobernación's "
+                   "SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's "
+                   "list one short of its tally; the names listed trusted). Initiatives name their "
                    "presenter in a sentence, not linked to a member: authorship is not shown."),
     "cl": Spec(
         "cl", "SELECT member_key, name, party, chamber, TRIM(COALESCE(district, '') || CASE "

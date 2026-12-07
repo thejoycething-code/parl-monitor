@@ -18,21 +18,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 13 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 13 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (477)
 
 Recorded positions (477): “contre” 374, “pour” 102, “abstention” 1.
 By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 290, “pour” 47; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 34, “pour” 9; religious freedom: “pour” 15, “contre” 13; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 32, “pour” 20, “abstention” 1; organ donation: “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 474 vote(s): with their party's majority 454, against it 20.
-With us or against us, on the 229 recorded vote(s) with a verdict: with us 37, against us 192 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 231 recorded vote(s) with a verdict: with us 38, against us 193 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 12 May 2026); Commission de la défense nationale et des forces armées (Secrétaire, since 1 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 3 December 2026); Commission de la défense nationale et des forces armées (Secrétaire, since 3 December 2026).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 31 October 2024); Délégation française à l'Assemblée parlementaire de l'OTAN (Président, since 31 October 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 190 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 191 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-12-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 8 of 44 sitting(s) (1 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires étrangères**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2026-04-15 to 2026-05-11.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2026-04-15 to 2026-12-02.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-06-18 to 2026-06-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-21 to 2025-10-21.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

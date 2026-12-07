@@ -19,14 +19,16 @@ Party spells, as the source dates them: Tisztelet és Szabadság Párt (TISZA) (
 
 ## 5CA placement
 
-- Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (0 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (19)
 
 Recorded positions (19): “favor” 17, “abstention” 1, “against” 1.
 By area (every vote): parental rights and education: “favor” 7; free speech and civil liberties: “favor” 11, “abstention” 1, “against” 1; religious freedom: “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -44,7 +46,7 @@ Every vote:
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, free speech and civil liberties, tier 1 |
+| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, free speech and civil liberties, tier 1 |
 | 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
 | 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
 | 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |

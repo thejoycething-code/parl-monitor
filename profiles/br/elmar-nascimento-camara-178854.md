@@ -56,9 +56,9 @@ The latest 20:
 
 42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (22)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Cuidado das Mães de Crianças e Adolescentes com Deficiência, Autismo e Doenças Raras (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro).
 - **Other bodies:** 2ª Vice-Presidência da Câmara dos Deputados (2º Vice-Presidente, since 1 February 2025); Bancada do Partido União Brasil (Titular, since 16 December 2024); Mesa Diretora (2º Vice-Presidente, since 1 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 86 sitting(s), 2026-02-02 to 2026-11-26.
+- **Plenary**: present at 81 of 89 sitting(s), 2026-02-02 to 2026-12-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

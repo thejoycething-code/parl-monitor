@@ -18,27 +18,32 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 19 June 2012); S
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 3 July 2012, last 19 July 2012); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 19 July 2012); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 3 December 2026).
 
-## Votes on our ground (504)
+## Votes on our ground (509)
 
-Recorded positions (504): “contre” 374, “pour” 106, “abstention” 24.
-By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 360, “pour” 69, “abstention” 14; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 14, “contre” 9, “abstention” 5; religious freedom: “pour” 10, “abstention” 5, “contre” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 474, against it 6.
-With us or against us, on the 424 recorded vote(s) with a verdict: with us 45, against us 379 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (509): “contre” 379, “pour” 106, “abstention” 24.
+By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 360, “pour” 69, “abstention” 14; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 14, “contre” 9, “abstention” 5; religious freedom: “pour” 10, “abstention” 5, “contre” 2; surrogacy and embryology: “contre” 6, “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 485 vote(s): with their party's majority 479, against it 6.
+With us or against us, on the 429 recorded vote(s) with a verdict: with us 48, against us 381 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 2 Dec 2026 | contre | SOC (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | SOC (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | SOC (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | SOC (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | SOC (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -53,13 +58,8 @@ The latest 20:
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1200 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7774) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1048 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7772) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1197 (rect.) de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7771) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1196 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7769) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 934 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7768) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1475 de M. Odoul à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7767) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-484 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+489 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 51 of 176 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 51 of 178 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des affaires sociales**: attended 16 of 26 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 6 of 9 sitting(s), 2024-10-30 to 2025-05-28.

@@ -12,21 +12,21 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-21; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 26 November 2026).
+- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
 
 ## Votes on our ground (443)
 
 Recorded positions (443): “absent” 355, “aye” 67, “abstain” 12, “no” 9.
 By area (every vote): abortion: “absent” 9, “aye” 7; assisted dying: “absent” 16, “aye” 3, “abstain” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 120, “aye” 13; parental rights and education: “absent” 85, “aye” 12, “no” 2, “abstain” 1; free speech and civil liberties: “absent” 26, “aye” 7, “no” 2; religious freedom: “absent” 27; marriage and family: “absent” 42, “aye” 29, “abstain” 11, “no” 5; surrogacy and embryology: “absent” 43, “aye” 2; prostitution and trafficking: “absent” 18, “aye” 3, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 76, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 5, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
-| 25 Nov 2026 | aye | PD-IDP (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | PD-IDP (at the vote) | MOZ 1-611 CPV 1 DISP - Votazione · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 1 |
 | 25 Nov 2026 | aye | PD-IDP (at the vote) | MOZ 1-611 NO CPV 1 DISP - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [ODG 9/2830 E ABB/10 - Votazione Ordine del giorno 9/2830 E ABB/10; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione del…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [ODG 9/2830 E ABB/5 - Votazione Ordine del giorno 9/2830 E ABB/5; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
@@ -57,9 +57,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 384 of 5524 recorded vote(s) (5140 absent), 2025-11-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 407 of 5484 recorded vote(s) (5077 absent), 2025-12-02 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-26. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

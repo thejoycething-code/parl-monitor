@@ -54,8 +54,8 @@ Every vote:
 
 ## Committees and groups (8)
 
-- **Committees:** Odbor za turizam (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
+- **Committees:** Odbor za međuparlamentarnu suradnju (Članovi); Odbor za turizam (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

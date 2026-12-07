@@ -19,7 +19,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PVEM (first 1 February 2025, last 21 October 2026).
+- Recorded at votes in the store: PVEM (first 1 February 2025, last 9 November 2026).
 
 ## Votes on our ground (12)
 
@@ -32,7 +32,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Oct 2026 | A favor | PVEM (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Oct 2026 | A favor | PVEM (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: yes voted to approve the decree reforming the general law on human trafficking and victim protection, covering criminal recruitment, both overall and article by article (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | Ausente | PVEM (at the vote) | [DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 50 DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS ADOLESCENTES, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=286) | marriage and family, tier 2 |
 | 29 Apr 2026 | Ausente | PVEM (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | Ausente | PVEM (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
@@ -47,5 +47,5 @@ Every vote:
 
 ## Notes
 
-- Party: The party the SITL vote table names at each vote. Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

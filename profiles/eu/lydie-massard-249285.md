@@ -18,7 +18,7 @@ Group spells, as the source dates them: Verts/ALE (24 September 2023 to 15 July 
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 SPEECH (passage) Situation of Ukrainian women refugees, including access to S: "Mr President, the Russian invasion has led millions of people to seek refuge in Europe, and among th" [stance pass -1: Criticises Poland's restrictive reproductive health rules, which leave refugee women travelling to Ukraine for care.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 

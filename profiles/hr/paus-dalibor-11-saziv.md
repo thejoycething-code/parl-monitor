@@ -15,12 +15,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- IDS: 16 May 2024 to 20 November 2026 (the Sabor's transcripts, seen in debate 157 time(s))
+- IDS: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 159 time(s))
 
 ## Votes on our ground (7)
 

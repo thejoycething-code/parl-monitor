@@ -43,7 +43,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 39 of 62 sitting(s), 2026-04-14 to 2026-11-26.
+- **Plenary**: present at 39 of 65 sitting(s), 2026-04-14 to 2026-12-04.
 - **Comissão de Minas e Energia**: attended 14 sitting(s) (not a member), 2026-04-15 to 2026-07-15.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 10 sitting(s) (not a member), 2026-04-28 to 2026-08-11.
 - **Comissão de Comunicação**: attended 9 sitting(s) (not a member), 2026-04-29 to 2026-07-15.

@@ -16,26 +16,27 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 2 December 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
 ## Votes on our ground (340)
 
 Recorded positions (340): “pour” 239, “contre” 97, “abstention” 4.
 By area (every vote): assisted dying: “pour” 229, “contre” 48, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 34, “pour” 7; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 336, against it 0.
-With us or against us, on the 268 recorded vote(s) with a verdict: with us 253, against us 15 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 272 recorded vote(s) with a verdict: with us 253, against us 19 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 431 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7647) · **watched** · their vote meant: to adopt amendment 431 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -58,9 +59,9 @@ The latest 20:
 
 320 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (11)
 
-- **Committees:** Commission des affaires économiques (Membre, since 19 June 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 8 April 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 19 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 8 April 2025).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 19 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 20 January 2025); Ruralité (Membre, since 20 January 2025); Ruralité (Secrétaire, since 26 March 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -83,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 251 sitting(s), 2024-07-20 to 2026-11-04.
-- **Commission des affaires économiques**: attended 24 of 56 sitting(s), 2026-04-08 to 2026-11-25.
+- **Commission des affaires économiques**: attended 26 of 61 sitting(s), 2026-04-08 to 2026-12-02.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2025-01-28 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.
@@ -92,6 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-30.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-04-01 to 2026-04-01.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

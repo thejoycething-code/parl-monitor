@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation
 
-> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Readings of its votes awaiting confirmation: 14. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-17 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi en commission au fond (last recorded event: 2026-10-13). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi en commission au fond (last recorded event: 2026-12-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation (DLR5L17N55079)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
-- Stage: Renvoi en commission au fond (2026-10-13)
+- Stage: Renvoi en commission au fond (2026-12-03)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assemblée nationale: RN 121, EPR 90, LFI-NFP 70, SOC 68, DR 46, ECOS 38, DEM 37, HOR 35, LIOT 24, UDR 17, GDR 17, NI 11. seats in the Sénat: Les Républicains 124, UCI 63, SER 62, CRCE-K 18, RDSE 18, RDPI 16, GEST 15, UNT 15, Les Indépendants 14, NI 3.
+- 5CA summary: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 545; allies (++): 9; firm opponents (--): 20, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,13 +91,14 @@ All members of the Assemblée nationale (députés).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assemblée nationale: RN 121, EPR 90, LFI-NFP 70, SOC 68, DR 46, ECOS 38, DEM 37, HOR 35, LIOT 24, UDR 17, GDR 17, NI 11. seats in the Sénat: Les Républicains 124, UCI 63, SER 62, CRCE-K 18, RDSE 18, RDPI 16, GEST 15, UNT 15, Les Indépendants 14, NI 3.
-2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
+2. **Earlier votes:** 2026-12-02 'l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire de...' (Pour 99, Contre 27, Abst. 4); 2026-12-02 'l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneu...' (Pour 99, Contre 23, Abst. 3); 2026-12-02 'l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneup...' (Pour 121, Contre 26, Abst. 8)
+3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-13: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une dé..., stage 'Renvoi en commission au fond'.
+2026-12-03: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une dé..., stage 'Renvoi en commission au fond'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -151,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Assemblée nationale): ++ x9  + x54  0 x439  - x52  -- x20. Targets (Y): 545. The sheet is beside this file: fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -161,12 +163,34 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the FR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `DLR5L17N55079`, https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e, areas 10 (surrogacy and embryology).
-- Store takeaway: Proposition de loi ordinaire; latest act on 13 October 2026
+- Store takeaway: Proposition de loi ordinaire; latest act on 3 December 2026
 - Session judge: A new French bill would allow embryo screening for aneuploidies in IVF, widening embryo selection, and it now sits in committee for the embryology watch.
-- Key dates: introduced 2026-10-13; last recorded event 2026-10-13; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-12-03; last recorded event 2026-12-03; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55079`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55079 --by NAME`.
-- No watched or tier-1 vote on this bill in the store yet.
+- Readings of this bill's watched or tier-1 votes: 14 on file, 0 confirmed, 14 waiting.
+  - `an-17-10272` 2026-12-02 l'amendement n° 6 de M. Potier et les amendements identiques suivants de supp...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10273` 2026-12-02 l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10274` 2026-12-02 l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi a...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10275` 2026-12-02 l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10276` 2026-12-02 l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10277` 2026-12-02 l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'art...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10278` 2026-12-02 l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10279` 2026-12-02 l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10280` 2026-12-02 l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi a...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10281` 2026-12-02 l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10282` 2026-12-02 l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10283` 2026-12-02 l'article premier de la proposition de loi autorisant le diagnostic préimplan...: no entry yet (drafted on Sunday's 5CA step)
+  - and 2 more
+- Confirm in docs/5ca-fr-readings.md (tick, then `python3 tools/country_5ca.py --cc fr --sign-from-doc --by NAME`).
+- 5CA: an surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 128 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 11 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- Recorded votes on the bill (14), newest last:
+  - 2026-12-02 an 'l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant...' Pour 46, Contre 47, Abst. 2 rejeté
+  - 2026-12-02 an 'l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant...' Pour 43, Contre 48, Abst. 4 rejeté
+  - 2026-12-02 an 'l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de...' Pour 43, Contre 48, Abst. 3 rejeté
+  - 2026-12-02 an 'l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire de...' Pour 99, Contre 27, Abst. 4 adopté
+  - 2026-12-02 an 'l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneu...' Pour 99, Contre 23, Abst. 3 adopté
+  - 2026-12-02 an 'l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneup...' Pour 121, Contre 26, Abst. 8 adopté
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -177,3 +201,4 @@ Changelog:
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-07 tools/country_briefs.py refreshed by the builder
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

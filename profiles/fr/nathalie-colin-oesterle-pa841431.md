@@ -16,26 +16,27 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 26 November 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 2 December 2026).
 
 ## Votes on our ground (337)
 
 Recorded positions (337): “contre” 158, “pour” 138, “abstention” 41.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 144, “pour” 132, “abstention” 40; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 10; marriage and family: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 282 vote(s): with their party's majority 237, against it 45.
-With us or against us, on the 236 recorded vote(s) with a verdict: with us 147, against us 89 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 241 recorded vote(s) with a verdict: with us 148, against us 93 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -58,9 +59,9 @@ The latest 20:
 
 317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 20 July 2024)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 20 September 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 20 July 2024)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Membre titulaire, since 26 November 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants (Rapporteur, since 3 December 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires européennes (Membre, since 20 September 2024).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 4 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur la santé mentale des mineurs (Co-rapporteur, since 15 January 2025); Mission d'information sur la santé mentale des mineurs (Membre, since 15 January 2025).
 
@@ -82,16 +83,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 139 of 244 sitting(s), 2024-07-20 to 2026-11-25.
-- **Commission des affaires européennes**: attended 11 of 80 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires sociales**: attended 142 of 250 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 11 of 81 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Délégation aux droits des enfants**: attended 11 of 37 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-11-04.
+- **Délégation aux droits des enfants**: attended 12 of 38 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 2 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 10 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 10 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à doter la France d’une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires**: attended 0 of 1 sitting(s), 2026-07-01 to 2026-07-01.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants**: attended 1 of 1 sitting(s), 2026-12-03 to 2026-12-03.
 - **PO847238**: attended 1 of 1 sitting(s), 2026-03-25 to 2026-03-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

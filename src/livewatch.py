@@ -410,7 +410,17 @@ def counters(passage, side, limit=2, quote=""):
 PARTY_SHORT = {"Labour (Co-op)": "Labour", "Liberal Democrat": "Lib Dem", "Scottish National Party": "SNP",
                "Democratic Unionist Party": "DUP", "Social Democratic & Labour Party": "SDLP",
                "Ulster Unionist Party": "UUP", "Green Party": "Green", "Traditional Unionist Voice": "TUV",
-               "Independent Labour": "Independent", "Conservative Independent": "Independent"}
+               "Independent Labour": "Independent", "Conservative Independent": "Independent",
+               "Social Democratic and Labour Party": "SDLP", "Alliance Party": "Alliance",
+               "People Before Profit Alliance": "People Before Profit"}
+# a chamber's members by the words of its name, where the house is a chamber's own channel name
+# (src/es_youtube.CHANNELS): "Northern Ireland Assembly" -> MLA, "Georgia State Senate" -> Senator
+HOUSE_ROLES = ((r"scottish parliament|holyrood", "MSP"), (r"\bsenedd\b|welsh parliament", "MS"), (r"european parliament", "MEP"), (r"northern ireland assembly", "MLA"), (r"london assembly", "AM"), (r"bundestag", "MdB"), (r"bundesrat", "member"),
+               (r"senat\b|senado|senate|guam legislature", "Senator"), (r"house of delegates", "Delegate"),
+               (r"house of representatives|c[aá]mara de representantes", "Representative"),
+               (r"council of the district", "Councilmember"), (r"assembly of ontario", "MPP"),
+               (r"legislative assembly of (alberta|manitoba)", "MLA"), (r"\bassembly\b", "Assemblymember"),
+               (r"diputados|congreso de la rep", "deputy"), (r"legislatur", "legislator"))
 NO_PARTY = ("", "Bishops", "Speaker", "Lord Speaker", "niez.")      # niez.: the Sejm's unaffiliated MPs
 
 
@@ -434,9 +444,13 @@ def who_of(member):
             "Senate": "Senator", "Cámara de Diputados": "deputy", "Eerste Kamer": "senator",
             "Congreso": "deputy", "Parlamento de Cantabria": "deputy"}.get(member.get("house"))
     if role is None:   # Spain's regional chambers (src/file_clips.REGIONS): diputados
-        role = "deputy" if (member.get("house") or "").startswith(
-            ("Cortes de", "Parlamento de", "Parlamento Vasco", "Asamblea de", "Junta General", "Corts")) else "MP"
-    if party in NO_PARTY:
+        house = member.get("house") or ""
+        role = "deputy" if house.startswith(
+            ("Cortes de", "Parlamento de", "Parlamento Vasco", "Asamblea de", "Junta General", "Corts")) else \
+            next((r for pattern, r in HOUSE_ROLES if re.search(pattern, house, re.I)), "MP")
+    if member.get("title"):                 # an office, not a party (a UN ambassador, src/un_webtv.py)
+        who = "%s, %s" % (member["name"], member["title"])
+    elif party in NO_PARTY:
         who = member["name"]
     else:
         who = "%s %s %s" % (PARTY_SHORT.get(party, party), role, member["name"])
@@ -624,13 +638,20 @@ def panel_height(key):
     return int(round(PANEL_ROWS * w / float(crop or 1920))) // 2 * 2
 
 
+def _crop_x(anchor, crop):
+    """crop's x: `anchor` a share of the width (a fixed centre) or src/speakercrop.py's plan, [(second,
+    centre)] a shot, which keeps the speaker in the centre of each shot."""
+    from src import speakercrop
+    track = anchor if isinstance(anchor, (list, tuple)) else [(0.0, anchor)]
+    return speakercrop.x_expr(track, crop)
+
+
 def panel_filter(key, anchor=0.5):
     """ffmpeg filter for one narrow shape in Ireland's layout, from a 1920x1080 source."""
     (w, h), crop = HOUSE[key][0], HOUSE[key][1]
     crop = crop or 1920
-    x = int(max(0, min(1920 - crop, round(1920 * anchor - crop / 2.0))) // 2 * 2)
-    return ("crop=%d:%d:%d:0,scale=%d:%d:flags=lanczos,pad=%d:%d:0:0:color=%s,setsar=1"
-            % (crop, PANEL_ROWS, x, w, panel_height(key), w, h, PANEL_COLOUR))
+    return ("crop=%d:%d:%s:0,scale=%d:%d:flags=lanczos,pad=%d:%d:0:0:color=%s,setsar=1"
+            % (crop, PANEL_ROWS, _crop_x(anchor, crop), w, panel_height(key), w, h, PANEL_COLOUR))
 
 
 # Ireland's blurred-graphics layout (Chris, 3 December 2026, on the panel: "The top third zoom
@@ -666,12 +687,11 @@ def graphics_blur(regions=IE_GRAPHICS):
 
 
 def frame_filter(key, anchor=0.5):
-    """ffmpeg filter for one house-style shape, from a 1920x1080 source."""
+    """ffmpeg filter for one house-style shape, from a 1920x1080 source; `anchor` as _crop_x takes it."""
     (w, h), crop = HOUSE[key][0], HOUSE[key][1]
     if not crop:
         return "scale=%d:%d:flags=lanczos,setsar=1" % (w, h)
-    x = int(max(0, min(1920 - crop, round(1920 * anchor - crop / 2.0))) // 2 * 2)
-    return "crop=%d:1080:%d:0,scale=%d:%d:flags=lanczos,setsar=1" % (crop, x, w, h)
+    return "crop=%d:1080:%s:0,scale=%d:%d:flags=lanczos,setsar=1" % (crop, _crop_x(anchor, crop), w, h)
 
 
 def encoder(has_videotoolbox, key):

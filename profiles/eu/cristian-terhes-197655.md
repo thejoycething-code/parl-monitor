@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (835)
 
 Recorded positions (835): “favor” 424, “against” 343, “abstention” 68.
 By area (every vote): abortion: “against” 110, “favor” 67, “abstention” 9; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 45, “favor” 8, “abstention” 2; sex-based rights: “against” 78, “favor” 55, “abstention” 13; parental rights and education: “against” 60, “favor” 11, “abstention” 6; free speech and civil liberties: “favor” 307, “against” 249, “abstention” 57; religious freedom: “favor” 122, “against” 64, “abstention” 20; marriage and family: “favor” 11, “against” 3, “abstention” 1; surrogacy and embryology: “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 19, “against” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 765 vote(s): with their party's majority 676, against it 89.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 70, against us 10 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 766 vote(s): with their party's majority 676, against it 90.
+With us or against us, on the 94 recorded vote(s) with a verdict: with us 79, against us 15 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

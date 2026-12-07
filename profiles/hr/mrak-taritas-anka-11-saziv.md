@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- GLAS: 16 May 2024 to 24 November 2026 (the Sabor's transcripts, seen in debate 204 time(s))
+- GLAS: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 205 time(s))
 
 ## Votes on our ground (16)
 

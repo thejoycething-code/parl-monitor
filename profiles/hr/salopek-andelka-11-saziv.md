@@ -54,10 +54,10 @@ Every vote:
 | 21 Feb 2025 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-17?t=152949&tid=213367) | marriage and family, tier 2 |
 | 11 Oct 2024 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (6)
+## Committees and groups (5)
 
 - **Committees:** Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi); Odbor za ravnopravnost spolova (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kazahstan (Voditeljica).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Kazahstan (Voditeljica).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

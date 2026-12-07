@@ -1,0 +1,56 @@
+# Hernández Alcalá J. Guadalupe
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** PRD; latest seen in the member list
+- **Source id:** `63/n:hernandez-alcala-j-guadalupe`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PRD (first 15 October 2015, last 3 April 2018).
+
+## Votes on our ground (31)
+
+Recorded positions (31): “A favor” 25, “Ausente” 5, “En contra” 1.
+By area (every vote): abortion: “A favor” 1, “En contra” 1; sex-based rights: “A favor” 20, “Ausente” 5; free speech and civil liberties: “A favor” 1; religious freedom: “A favor” 1; marriage and family: “A favor” 2; prostitution and trafficking: “A favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 8 Mar 2018 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona la fracción V al artículo 29 de la Ley General de Acce… | sex-based rights, tier 2 |
+| 8 Mar 2018 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman las fracciones V del artículo 9, y XI y XII del artícu… | sex-based rights, tier 2 |
+| 8 Mar 2018 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 11 de la Ley General de Acceso de las Mujer… | sex-based rights, tier 2 |
+| 15 Feb 2018 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 13 de la Ley General de Acceso de las Mujer… | sex-based rights, prostitution and trafficking, tier 2 |
+| 14 Dec 2017 | A favor | PRD (at the vote) | De las Comisiones Unidas de Gobernación y de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas dispos… | sex-based rights, tier 2 |
+| 14 Dec 2017 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 14 Dec 2017 | A favor | PRD (at the vote) | De la Comisión de Gobernación, con proyecto de decreto por el que se declara el 18 de noviembre como Día Nacional para Erradicar la Violenc… | free speech and civil liberties, tier 2 |
+| 14 Dec 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona una fracción VI, y se recorren las demás en orden subs… | sex-based rights, tier 2 |
+| 12 Dec 2017 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona la fracción XIII al artículo 17 de la Ley General para… | sex-based rights, tier 2 |
+| 12 Dec 2017 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona el artículo 26 Bis a la Ley General de Acceso de las M… | sex-based rights, tier 2 |
+| 12 Dec 2017 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adiciona una fracción XV al artículo 42, con lo que se recorre… | sex-based rights, tier 2 |
+| 5 Dec 2017 | A favor | PRD (at the vote) | De la Comisión de Gobernación, con proyecto de decreto por el que se declara el 25 de septiembre como Día del Estado Laico (en lo general y… | religious freedom, tier 2 |
+| 28 Nov 2017 | A favor | PRD (at the vote) | De la Comisión de Justicia, con proyecto de decreto por el que se reforman los artículos 264, fracción II, y 289; y se derogan el 158 y 334… | marriage and family, tier 2 |
+| 28 Apr 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman diversas disposiciones de la Ley General de Acceso de… | sex-based rights, tier 2 |
+| 27 Apr 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman diversas disposiciones de la Ley del Instituto Naciona… | sex-based rights, tier 2 |
+| 27 Apr 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 11 de la Ley General de Acceso de las Mujer… | sex-based rights, tier 2 |
+| 4 Apr 2017 | En contra | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto por el que se reforman y adicionan los artículos 170 de la Ley Federa… | abortion, tier 2 |
+| 4 Apr 2017 | A favor | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto por el que se reforman y adicionan los artículos 170 de la Ley Federa… | abortion, marriage and family, tier 2 |
+| 21 Mar 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 25 de la Ley General de Acceso de las Mujer… | sex-based rights, tier 2 |
+| 14 Mar 2017 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

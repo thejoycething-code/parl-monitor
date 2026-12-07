@@ -32,7 +32,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
+| 2 Dec 2021 | pour | GDR (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) · their vote meant: voting Yes supported the resolution aimed at fighting the trivialisation of hate speech in public debate (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 29 Jun 2021 | contre | GDR (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | GDR (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | GDR (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |

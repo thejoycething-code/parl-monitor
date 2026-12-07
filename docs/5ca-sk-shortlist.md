@@ -1,12 +1,24 @@
 # Slovakia 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-02, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/sk_stance.yaml` (0 proposed, 15 procedural, 115 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-06, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/sk_stance.yaml` (0 proposed, 15 procedural, 115 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 ## Top 20
 
-### 1. `50540` Nárh poslancov Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ, Jarmily HALGAŠOVEJ a Branislava GRÖHLlNGA na vydanie zákona, ktorý
+### 1. `42996` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU 
+
+- **Why first (86 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 28-30; split MOST - HÍD, SME RODINA, SMER - SD (5 against their group); meaning line ready.
+- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 28, Proti 30, Abstain 52
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej
+- **Area:** abortion
+- **Lobbies:** Za: ĽS Naše Slovensko 12, ? 6, SME RODINA 5, SMER - SD 3, OĽANO 1, MOST - HÍD 1. Proti: SaS 16, ? 7, MOST - HÍD 3, SMER - SD 2, SME RODINA 2. Abstain: SMER - SD 36, MOST - HÍD 6, SNS 4, ? 4, SME RODINA 2
+- Meaning: **Za** = voting for meant agreeing that the Kotleba group's bill amending the 1986 abortion law should be debated in second reading; **Proti** = voting against meant refusing to let the Kotleba group's bill amending the 1986 abortion law move on to second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1625: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU ' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1625: CitizenGO's position on 'Návrh poslancov Národne))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42996` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42996 --by 'Christopher Joyce'`
+
+### 2. `50540` Nárh poslancov Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ, Jarmily HALGAŠOVEJ a Branislava GRÖHLlNGA na vydanie zákona, ktorý
 
 - **Why first (83 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 44-45; split SME RODINA, SMER - SD (5 against their group); meaning line ready.
 - **When / result:** 2023-06-15; Národná rada; Návrh neprešiel; Za 44, Proti 45, Abstain 37
@@ -17,18 +29,6 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/1679: CitizenGO's position on 'Nárh poslancov Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ, Jarmily HALGAŠOVEJ a Branislava GRÖHLlNGA na vydanie zákona, ktorý' n
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1679: CitizenGO's position on 'Nárh poslancov Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `50540` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 50540 --by 'Christopher Joyce'`
-
-### 2. `42996` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU 
-
-- **Why first (79 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 28-30; split MOST - HÍD, SME RODINA, SMER - SD (5 against their group); meaning line quotes the source.
-- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 28, Proti 30, Abstain 52
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej
-- **Area:** abortion
-- **Lobbies:** Za: ĽS Naše Slovensko 12, ? 6, SME RODINA 5, SMER - SD 3, OĽANO 1, MOST - HÍD 1. Proti: SaS 16, ? 7, MOST - HÍD 3, SMER - SD 2, SME RODINA 2. Abstain: SMER - SD 36, MOST - HÍD 6, SNS 4, ? 4, SME RODINA 2
-- Meaning: **Za** = to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1625: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Jany NEHÉZOVEJ, Stanislava DROBNÉHO a Petra KRUPU ' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1625: CitizenGO's position on 'Návrh poslancov Národne))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42996` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42996 --by 'Christopher Joyce'`
 
 ### 3. `46134` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
 
@@ -54,7 +54,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 8/566: CitizenGO's position on 'Návrh poslancov Ná))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `46135` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 46135 --by 'Christopher Joyce'`
 
-### 5. `58530` Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň
+### 5. `44187` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO
+
+- **Why first (77 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 36-48; split OĽANO, SMER - SD (17 against their group); meaning line ready.
+- **When / result:** 2020-07-15; Národná rada; Návrh neprešiel; Za 36, Proti 48, Abstain 28
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KOČIŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon Sloven
+- **Area:** abortion
+- **Lobbies:** Za: OĽANO 16, ĽS Naše Slovensko 14, ? 4, SME RODINA 1, SMER - SD 1. Proti: OĽANO 22, SaS 10, ZA ĽUDÍ 10, SMER - SD 5, ? 1. Abstain: SMER - SD 11, ? 10, OĽANO 5, SME RODINA 2
+- Meaning: **Za** = a Yes vote was to send the MPs' bill (print 144), amending Slovakia's abortion act (Act 73/1986), on to second reading; **Proti** = a No vote was to stop that bill (print 144) from moving on to second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/144: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/144: CitizenGO's position on 'Návrh poslancov Národnej))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `44187` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 44187 --by 'Christopher Joyce'`
+
+### 6. `58530` Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň
 
 - **Why first (75 points):** a vote on the whole text; the last such vote on its bill; watched bill 9/1439; near-unanimous (90-0, lower); meaning line ready; feeds brief sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439 (NOT READY until signed); recent.
 - **When / result:** 2026-11-11; Národná rada; Návrh prešiel; Za 90, Proti 0, Abstain 60
@@ -65,19 +77,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, kt))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `58530` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 58530 --by 'Christopher Joyce'`
 
-### 6. `44187` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO
+### 7. `41735` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
 
-- **Why first (70 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 36-48; split OĽANO, SMER - SD (17 against their group); meaning line quotes the source.
-- **When / result:** 2020-07-15; Národná rada; Návrh neprešiel; Za 36, Proti 48, Abstain 28
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KOČIŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon Sloven
+- **Why first (71 points):** a vote on the whole text; tier 1; contested: 46-31; split MOST - HÍD, OĽANO, SME RODINA, SMER - SD (12 against their group); meaning line ready.
+- **When / result:** 2019-02-08; Národná rada; Návrh neprešiel; Za 46, Proti 31, Abstain 40
+- **On:** Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušení tehotenstva v znení nesko
 - **Area:** abortion
-- **Lobbies:** Za: OĽANO 16, ĽS Naše Slovensko 14, ? 4, SME RODINA 1, SMER - SD 1. Proti: OĽANO 22, SaS 10, ZA ĽUDÍ 10, SMER - SD 5, ? 1. Abstain: SMER - SD 11, ? 10, OĽANO 5, SME RODINA 2
-- Meaning: **Za** = to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/144: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO' ne
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/144: CitizenGO's position on 'Návrh poslancov Národnej))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `44187` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 44187 --by 'Christopher Joyce'`
+- **Lobbies:** Za: ĽS Naše Slovensko 13, SNS 11, OĽANO 10, SMER - SD 6, SME RODINA 3, ? 2, MOST - HÍD 1. Proti: SaS 10, SMER - SD 8, ? 6, SME RODINA 4, OĽANO 2, MOST - HÍD 1. Abstain: SMER - SD 32, MOST - HÍD 5, ? 2, SaS 1
+- Meaning: **Za** = a Yes vote was for sending Richard Vašečka's bill amending the act on artificial termination of pregnancy on to a second reading; **Proti** = a No vote was against sending that bill to a second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1258: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1258: CitizenGO's position on 'Návrh poslanca Národnej))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `41735` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 41735 --by 'Christopher Joyce'`
 
-### 7. `49722` Návrh poslancov Národnej rady Slovenskej republiky Jána SZŐLLŐSA, Anny ZÁBORSKEJ, Vojtecha TÓTHA, Petra VONSA a Jána KEREKRÉTIHO na vydanie 
+### 8. `49722` Návrh poslancov Národnej rady Slovenskej republiky Jána SZŐLLŐSA, Anny ZÁBORSKEJ, Vojtecha TÓTHA, Petra VONSA a Jána KEREKRÉTIHO na vydanie 
 
 - **Why first (69 points):** a vote on the whole text; the last such vote on its bill; tier 1; close-ish: 42-37; meaning line ready.
 - **When / result:** 2023-03-17; Národná rada; Návrh neprešiel; Za 42, Proti 37, Abstain 44
@@ -89,7 +101,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1483: CitizenGO's position on 'Návrh poslancov Národne))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `49722` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 49722 --by 'Christopher Joyce'`
 
-### 8. `47930` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
+### 9. `47930` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
 
 - **Why first (68 points):** a vote on the whole text; tier 1; close-ish: 43-38; split OĽANO, SME RODINA (6 against their group); meaning line ready.
 - **When / result:** 2022-05-06; Národná rada; Návrh neprešiel; Za 43, Proti 38, Abstain 25
@@ -101,7 +113,43 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/990: CitizenGO's position on 'Návrh poslanca Národnej ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `47930` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 47930 --by 'Christopher Joyce'`
 
-### 9. `50560` Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zákonov 
+### 10. `44186` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO
+
+- **Why first (68 points):** a vote on the whole text; tier 1; contested: 38-49; split OĽANO, SMER - SD (19 against their group); meaning line ready.
+- **When / result:** 2020-07-15; Národná rada; Návrh neprešiel; Za 38, Proti 49, Abstain 26
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KOČIŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon Sloven
+- **Area:** abortion
+- **Lobbies:** Za: OĽANO 17, ĽS Naše Slovensko 14, ? 4, SMER - SD 2, SME RODINA 1. Proti: OĽANO 21, SaS 10, ZA ĽUDÍ 10, SMER - SD 6, ? 2. Abstain: SMER - SD 10, ? 9, OĽANO 5, SME RODINA 2
+- Meaning: **Za** = a Yes vote was to send the MPs' bill (print 143), amending Slovakia's abortion act (Act 73/1986), on to second reading; **Proti** = a No vote was to stop that bill (print 143) from moving on to second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/143: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/143: CitizenGO's position on 'Návrh poslancov Národnej))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `44186` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 44186 --by 'Christopher Joyce'`
+
+### 11. `37068` Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje z
+
+- **Why first (67 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 19-14; split SMER – SD (2 against their group); meaning line ready.
+- **When / result:** 2015-12-10; Národná rada; Návrh neprešiel; Za 19, Proti 14, Abstain 65
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom preruš
+- **Area:** abortion
+- **Lobbies:** Za: KDH 11, OĽaNO 4, SMER – SD 2, ? 2. Proti: ? 7, SMER – SD 5, MOST-HÍD 2. Abstain: SMER – SD 58, MOST-HÍD 6, ? 1
+- Meaning: **Za** = voting yes would have sent the bill repealing the 1986 Slovak law on artificial termination of pregnancy on to a second reading; **Proti** = voting no opposed sending that bill, which would repeal the 1986 law on artificial termination of pregnancy, on to a second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/1842: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje z' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/1842: CitizenGO's position on 'Návrh poslancov Národne))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `37068` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 37068 --by 'Christopher Joyce'`
+
+### 12. `30255` Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2
+
+- **Why first (67 points):** a vote on the whole text; the last such vote on its bill; tier 1; split MOST-HÍD, OĽaNO, SDKÚ – DS (7 against their group); meaning line ready.
+- **When / result:** 2012-06-28; Národná rada; Návrh neprešiel; Za 17, Proti 37, Abstain 89
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v
+- **Area:** marriage and family
+- **Lobbies:** Za: SaS 10, OĽaNO 4, SDKÚ – DS 2, MOST-HÍD 1. Proti: KDH 12, MOST-HÍD 9, OĽaNO 8, SMER – SD 5, SDKÚ – DS 2, ? 1. Abstain: SMER – SD 77, SDKÚ – DS 5, MOST-HÍD 3, OĽaNO 3, KDH 1
+- Meaning: **Za** = yes voted to take the Droba and Poliačik bill amending the Family Act through to a second reading; **Proti** = no voted against taking the Droba and Poliačik bill amending the Family Act through to a second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/77: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2' nee
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/77: CitizenGO's position on 'Návrh poslancov Národnej ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `30255` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 30255 --by 'Christopher Joyce'`
+
+### 13. `50560` Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zákonov 
 
 - **Why first (66 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 35-45; split OĽANO (1 against their group); meaning line ready.
 - **When / result:** 2023-06-15; Národná rada; Návrh neprešiel; Za 35, Proti 45, Abstain 52
@@ -113,19 +161,55 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1663: CitizenGO's position on 'Návrh skupiny poslancov))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `50560` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 50560 --by 'Christopher Joyce'`
 
-### 10. `41735` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
+### 14. `42998` Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb.
 
-- **Why first (64 points):** a vote on the whole text; tier 1; contested: 46-31; split MOST - HÍD, OĽANO, SME RODINA, SMER - SD (12 against their group); meaning line quotes the source.
-- **When / result:** 2019-02-08; Národná rada; Návrh neprešiel; Za 46, Proti 31, Abstain 40
+- **Why first (66 points):** a vote on the whole text; the last such vote on its bill; tier 1; split MOST - HÍD, SME RODINA, SMER - SD (4 against their group); meaning line ready.
+- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 68, Proti 4, Abstain 63
+- **On:** Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušení tehotenstva v znení neskorších predpisov
+- **Area:** abortion
+- **Lobbies:** Za: SaS 16, ? 15, ĽS Naše Slovensko 12, OĽANO 9, SME RODINA 7, SMER - SD 5, SNS 3, MOST - HÍD 1. Proti: SMER - SD 2, MOST - HÍD 1, SME RODINA 1. Abstain: SMER - SD 35, SNS 9, ? 9, MOST - HÍD 8, SME RODINA 1, SaS 1
+- Meaning: **Za** = a Yes vote backed sending the bill, which would add to Slovakia's 1986 abortion law, on to a second reading; **Proti** = a No vote opposed sending the bill, which would add to Slovakia's 1986 abortion law, on to a second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1652: CitizenGO's position on 'Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb.' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1652: CitizenGO's position on 'Návrh skupiny poslancov))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42998` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42998 --by 'Christopher Joyce'`
+
+### 15. `32792` Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro
+
+- **Why first (65 points):** a vote on the whole text; the last such vote on its bill; tier 1; split KDH, MOST-HÍD, SMER – SD (3 against their group); meaning line ready.
+- **When / result:** 2013-09-24; Národná rada; Návrh neprešiel; Za 17, Proti 68, Abstain 52
+- **On:** Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorš
+- **Area:** marriage and family
+- **Lobbies:** Za: OĽaNO 12, KDH 3, MOST-HÍD 1, SMER – SD 1. Proti: SMER – SD 46, ? 6, MOST-HÍD 5, SaS 5, SDKÚ – DS 5, KDH 1. Abstain: SMER – SD 30, KDH 8, SDKÚ – DS 4, MOST-HÍD 4, ? 3, OĽaNO 3
+- Meaning: **Za** = za voted to send Škripek's bill amending the Family Act on to second reading; **Proti** = proti voted against sending Škripek's bill amending the Family Act on to second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/632: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/632: CitizenGO's position on 'Návrh poslanca Národnej ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `32792` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 32792 --by 'Christopher Joyce'`
+
+### 16. `42995` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
+
+- **Why first (64 points):** a vote on the whole text; the last such vote on its bill; tier 1; split SME RODINA, SMER - SD (6 against their group); meaning line ready.
+- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 45, Proti 29, Abstain 54
 - **On:** Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušení tehotenstva v znení nesko
 - **Area:** abortion
-- **Lobbies:** Za: ĽS Naše Slovensko 13, SNS 11, OĽANO 10, SMER - SD 6, SME RODINA 3, ? 2, MOST - HÍD 1. Proti: SaS 10, SMER - SD 8, ? 6, SME RODINA 4, OĽANO 2, MOST - HÍD 1. Abstain: SMER - SD 32, MOST - HÍD 5, ? 2, SaS 1
-- Meaning: **Za** = to pass the text “Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1258: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1258: CitizenGO's position on 'Návrh poslanca Národnej))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `41735` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 41735 --by 'Christopher Joyce'`
+- **Lobbies:** Za: ĽS Naše Slovensko 12, ? 9, SNS 8, OĽANO 6, SME RODINA 5, SMER - SD 4, MOST - HÍD 1. Proti: SaS 12, ? 9, SMER - SD 6, SME RODINA 2. Abstain: SMER - SD 33, MOST - HÍD 9, ? 6, SaS 2, SME RODINA 2, SNS 2
+- Meaning: **Za** = voting for meant agreeing that Richard Vašečka's bill amending the 1986 abortion law should be debated in second reading; **Proti** = voting against meant refusing to let Richard Vašečka's bill amending the 1986 abortion law move on to second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1580: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1580: CitizenGO's position on 'Návrh poslanca Národnej))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42995` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42995 --by 'Christopher Joyce'`
 
-### 11. `49573` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
+### 17. `31058` Návrh poslancov Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ, Juraja DROBU a Martina POLIAČIKA na vydanie zákona o registrovanom p
+
+- **Why first (64 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽaNO, SDKÚ – DS (6 against their group); meaning line ready.
+- **When / result:** 2012-11-06; Národná rada; Návrh neprešiel; Za 14, Proti 94, Abstain 20
+- **On:** Návrh poslancov Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ, Juraja DROBU a Martina POLIAČIKA na vydanie zákona o registrovanom partnerstve a o zmene a doplnení niektorých zákonov
+- **Area:** marriage and family
+- **Lobbies:** Za: SaS 6, OĽaNO 4, SDKÚ – DS 3, MOST-HÍD 1. Proti: SMER – SD 71, KDH 12, OĽaNO 7, SDKÚ – DS 2, ? 2. Abstain: SMER – SD 7, MOST-HÍD 7, SDKÚ – DS 3, OĽaNO 2, KDH 1
+- Meaning: **Za** = yes meant backing the bill on registered partnerships going on to a second reading in the National Council; **Proti** = no meant refusing to let the bill on registered partnerships go on to a second reading. _(read by the free session judge)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/208: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ, Juraja DROBU a Martina POLIAČIKA na vydanie zákona o registrovanom p' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/208: CitizenGO's position on 'Návrh poslancov Národnej))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `31058` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 31058 --by 'Christopher Joyce'`
+
+### 18. `49573` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
 - **When / result:** 2023-02-14; Národná rada; Návrh neprešiel; Za 24, Proti 42, Abstain 46
@@ -137,7 +221,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1369: CitizenGO's position on 'Návrh poslanca Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `49573` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 49573 --by 'Christopher Joyce'`
 
-### 12. `48542` Návrh poslanca Národnej rady Slovenskej republiky Tomáša VALÁŠKA na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zá
+### 19. `48542` Návrh poslanca Národnej rady Slovenskej republiky Tomáša VALÁŠKA na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zá
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
 - **When / result:** 2022-10-04; Národná rada; Návrh neprešiel; Za 31, Proti 53, Abstain 56
@@ -149,7 +233,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1124: CitizenGO's position on 'Návrh poslanca Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `48542` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 48542 --by 'Christopher Joyce'`
 
-### 13. `47928` Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA a Magdalény SULANOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zák
+### 20. `47928` Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA a Magdalény SULANOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zák
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
 - **When / result:** 2022-05-06; Národná rada; Návrh neprešiel; Za 24, Proti 39, Abstain 38
@@ -161,100 +245,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/982: CitizenGO's position on 'Návrh poslancov Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `47928` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 47928 --by 'Christopher Joyce'`
 
-### 14. `44186` Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO
-
-- **Why first (61 points):** a vote on the whole text; tier 1; contested: 38-49; split OĽANO, SMER - SD (19 against their group); meaning line quotes the source.
-- **When / result:** 2020-07-15; Národná rada; Návrh neprešiel; Za 38, Proti 49, Abstain 26
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KOČIŠA na vydanie zákona, ktorým sa mení a dopĺňa zákon Sloven
-- **Area:** abortion
-- **Lobbies:** Za: OĽANO 17, ĽS Naše Slovensko 14, ? 4, SMER - SD 2, SME RODINA 1. Proti: OĽANO 21, SaS 10, ZA ĽUDÍ 10, SMER - SD 6, ? 2. Abstain: SMER - SD 10, ? 9, OĽANO 5, SME RODINA 2
-- Meaning: **Za** = to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/143: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Rastislava SCHLOSÁRA, Magdalény SULANOVEJ, Miroslava URBANA a Eduarda KO' ne
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/143: CitizenGO's position on 'Návrh poslancov Národnej))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `44186` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 44186 --by 'Christopher Joyce'`
-
-### 15. `37068` Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje z
-
-- **Why first (60 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 19-14; split SMER – SD (2 against their group); meaning line quotes the source.
-- **When / result:** 2015-12-10; Národná rada; Návrh neprešiel; Za 19, Proti 14, Abstain 65
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom preruš
-- **Area:** abortion
-- **Lobbies:** Za: KDH 11, OĽaNO 4, SMER – SD 2, ? 2. Proti: ? 7, SMER – SD 5, MOST-HÍD 2. Abstain: SMER – SD 58, MOST-HÍD 6, ? 1
-- Meaning: **Za** = to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/1842: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a Jozefa MIKLOŠKA na vydanie zákona, ktorým sa zrušuje z' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/1842: CitizenGO's position on 'Návrh poslancov Národne))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `37068` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 37068 --by 'Christopher Joyce'`
-
-### 16. `30255` Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2
-
-- **Why first (60 points):** a vote on the whole text; the last such vote on its bill; tier 1; split MOST-HÍD, OĽaNO, SDKÚ – DS (7 against their group); meaning line quotes the source.
-- **When / result:** 2012-06-28; Národná rada; Návrh neprešiel; Za 17, Proti 37, Abstain 89
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v
-- **Area:** marriage and family
-- **Lobbies:** Za: SaS 10, OĽaNO 4, SDKÚ – DS 2, MOST-HÍD 1. Proti: KDH 12, MOST-HÍD 9, OĽaNO 8, SMER – SD 5, SDKÚ – DS 2, ? 1. Abstain: SMER – SD 77, SDKÚ – DS 5, MOST-HÍD 3, OĽaNO 3, KDH 1
-- Meaning: **Za** = to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/77: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Juraja DROBU a Martina POLIAČIKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2' nee
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/77: CitizenGO's position on 'Návrh poslancov Národnej ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `30255` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 30255 --by 'Christopher Joyce'`
-
-### 17. `42998` Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb.
-
-- **Why first (59 points):** a vote on the whole text; the last such vote on its bill; tier 1; split MOST - HÍD, SME RODINA, SMER - SD (4 against their group); meaning line quotes the source.
-- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 68, Proti 4, Abstain 63
-- **On:** Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušení tehotenstva v znení neskorších predpisov
-- **Area:** abortion
-- **Lobbies:** Za: SaS 16, ? 15, ĽS Naše Slovensko 12, OĽANO 9, SME RODINA 7, SMER - SD 5, SNS 3, MOST - HÍD 1. Proti: SMER - SD 2, MOST - HÍD 1, SME RODINA 1. Abstain: SMER - SD 35, SNS 9, ? 9, MOST - HÍD 8, SME RODINA 1, SaS 1
-- Meaning: **Za** = to pass the text “Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1652: CitizenGO's position on 'Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona, ktorým sa dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb.' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1652: CitizenGO's position on 'Návrh skupiny poslancov))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42998` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42998 --by 'Christopher Joyce'`
-
-### 18. `48818` Návrh poslankyne Národnej rady Slovenskej republiky Kataríny HATRÁKOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o 
-
-- **Why first (58 points):** a vote on the whole text; the last such vote on its bill; tier 1; split SME RODINA (1 against their group); meaning line ready.
-- **When / result:** 2022-11-08; Národná rada; Návrh prešiel; Za 104, Proti 8, Abstain 27
-- **On:** Návrh poslankyne Národnej rady Slovenskej republiky Kataríny HATRÁKOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení nesko
-- **Area:** marriage and family
-- **Lobbies:** Za: OĽANO 36, SMER - SD 26, ? 19, SaS 18, SME RODINA 5. Proti: ? 7, SME RODINA 1. Abstain: SME RODINA 14, OĽANO 8, ? 5
-- Meaning: **Za** = a vote to let Katarína Hatráková's bill amending the Family Act move on to a second reading; **Proti** = a vote to stop Katarína Hatráková's bill amending the Family Act from moving on to a second reading. _(read by the free session judge)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/1230: CitizenGO's position on 'Návrh poslankyne Národnej rady Slovenskej republiky Kataríny HATRÁKOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1230: CitizenGO's position on 'Návrh poslankyne Národn))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `48818` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 48818 --by 'Christopher Joyce'`
-
-### 19. `32792` Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro
-
-- **Why first (58 points):** a vote on the whole text; the last such vote on its bill; tier 1; split KDH, MOST-HÍD, SMER – SD (3 against their group); meaning line quotes the source.
-- **When / result:** 2013-09-24; Národná rada; Návrh neprešiel; Za 17, Proti 68, Abstain 52
-- **On:** Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorš
-- **Area:** marriage and family
-- **Lobbies:** Za: OĽaNO 12, KDH 3, MOST-HÍD 1, SMER – SD 1. Proti: SMER – SD 46, ? 6, MOST-HÍD 5, SaS 5, SDKÚ – DS 5, KDH 1. Abstain: SMER – SD 30, KDH 8, SDKÚ – DS 4, MOST-HÍD 4, ? 3, OĽaNO 3
-- Meaning: **Za** = to pass the text “Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 6/632: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro' ne
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/632: CitizenGO's position on 'Návrh poslanca Národnej ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `32792` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 32792 --by 'Christopher Joyce'`
-
-### 20. `42995` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
-
-- **Why first (57 points):** a vote on the whole text; the last such vote on its bill; tier 1; split SME RODINA, SMER - SD (6 against their group); meaning line quotes the source.
-- **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 45, Proti 29, Abstain 54
-- **On:** Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušení tehotenstva v znení nesko
-- **Area:** abortion
-- **Lobbies:** Za: ĽS Naše Slovensko 12, ? 9, SNS 8, OĽANO 6, SME RODINA 5, SMER - SD 4, MOST - HÍD 1. Proti: SaS 12, ? 9, SMER - SD 6, SME RODINA 2. Abstain: SMER - SD 33, MOST - HÍD 9, ? 6, SaS 2, SME RODINA 2, SNS 2
-- Meaning: **Za** = to pass the text “Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona…” as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 7/1580: CitizenGO's position on 'Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady' n
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1580: CitizenGO's position on 'Návrh poslanca Národnej))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42995` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42995 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (20 waiting): #1 `50540` 2023-06-15, 83 pts; #2 `42996` 2019-09-25, 79 pts; #3 `46134` 2021-06-29, 78 pts
-- **sex-based rights** (7 waiting): #23 `48666` 2022-10-18, 55 pts; #32 `43453` 2019-11-28, 51 pts; #62 `48664` 2022-10-18, 24 pts
-- **parental rights and education** (2 waiting): #5 `58530` 2026-11-11, 75 pts; #56 `36390` 2015-09-29, 33 pts
-- **religious freedom** (26 waiting): #7 `49722` 2023-03-17, 69 pts; #24 `47740` 2022-03-24, 55 pts; #27 `38194` 2017-01-31, 55 pts
-- **marriage and family** (78 waiting): #5 `58530` 2026-11-11, 75 pts; #9 `50560` 2023-06-15, 66 pts; #12 `48542` 2022-10-04, 63 pts
-- **surrogacy and embryology** (1 waiting): #5 `58530` 2026-11-11, 75 pts
-- **migration** (1 waiting): #5 `58530` 2026-11-11, 75 pts
-- **prostitution and trafficking** (2 waiting): #5 `58530` 2026-11-11, 75 pts; #56 `36390` 2015-09-29, 33 pts
+- **abortion** (20 waiting): #1 `42996` 2019-09-25, 86 pts; #2 `50540` 2023-06-15, 83 pts; #3 `46134` 2021-06-29, 78 pts
+- **sex-based rights** (7 waiting): #29 `43453` 2019-11-28, 58 pts; #35 `48666` 2022-10-18, 55 pts; #67 `48664` 2022-10-18, 24 pts
+- **parental rights and education** (2 waiting): #6 `58530` 2026-11-11, 75 pts; #54 `36390` 2015-09-29, 40 pts
+- **religious freedom** (26 waiting): #8 `49722` 2023-03-17, 69 pts; #24 `38194` 2017-01-31, 62 pts; #32 `38074` 2016-11-30, 58 pts
+- **marriage and family** (78 waiting): #6 `58530` 2026-11-11, 75 pts; #12 `30255` 2012-06-28, 67 pts; #13 `50560` 2023-06-15, 66 pts
+- **surrogacy and embryology** (1 waiting): #6 `58530` 2026-11-11, 75 pts
+- **migration** (1 waiting): #6 `58530` 2026-11-11, 75 pts
+- **prostitution and trafficking** (2 waiting): #6 `58530` 2026-11-11, 75 pts; #54 `36390` 2015-09-29, 40 pts
 
 ## How the points work
 

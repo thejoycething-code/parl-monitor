@@ -21,14 +21,14 @@ Party spells, as the source dates them: Staatkundig Gereformeerde Partij (SGP) (
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1135)
 
 Recorded positions (1135): “favor” 494, “against” 487, “abstention” 154.
 By area (every vote): abortion: “against” 144, “favor” 67, “abstention” 26; assisted dying: “favor” 3; conversion practices: “against” 45, “favor” 8, “abstention” 2; sex-based rights: “against” 81, “favor” 66, “abstention” 20; parental rights and education: “against” 59, “favor” 22, “abstention” 6; free speech and civil liberties: “favor” 391, “against” 341, “abstention” 120; religious freedom: “favor” 111, “against” 68, “abstention” 38; marriage and family: “against” 7, “favor” 5, “abstention” 3; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 979 vote(s): with their party's majority 883, against it 96.
-With us or against us, on the 110 recorded vote(s) with a verdict: with us 87, against us 23 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 125 recorded vote(s) with a verdict: with us 95, against us 30 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,11 +57,15 @@ The latest 20:
 
 1115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 12 May 2026 | [Commissioner Lahbib’s urgent request to MEPs to lobby for abortion in Member States](https://www.europarl.europa.eu/doceo/document/E-10-2026-001971_EN.html) | E-10-2026-001971 | written question | abortion |
+| 28 Nov 2022 | [Special Envoy for freedom of religion or belief](https://www.europarl.europa.eu/doceo/document/P-9-2022-003837_EN.html) | P-9-2022-003837 | priority question | religious freedom |
+| 2 Jul 2021 | [Organ harvesting in China](https://www.europarl.europa.eu/doceo/document/E-9-2021-003418_EN.html) | E-9-2021-003418 | written question | organ donation |
+| 19 Apr 2021 | [The new GSP+-status of Uzbekistan and the safeguarding of human rights, including freedom of religion or belief](https://www.europarl.europa.eu/doceo/document/E-9-2021-002087_EN.html) | E-9-2021-002087 | written question | religious freedom |
+| 19 Feb 2021 | [Appointment of an EU Special Envoy for the promotion of freedom of religion or belief outside the EU](https://www.europarl.europa.eu/doceo/document/O-9-2021-000009_EN.html) | O-9-2021-000009 | oral question | religious freedom |
 
 ## Committees and groups (6)
 

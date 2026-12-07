@@ -66,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 26 June 2025); Comissão de Economia e Coesão Territorial (Suplente, since 26 June 2025); Comissão de Negócios Estrangeiros e Comunidades Portuguesas (Efetivo, since 26 June 2025).
+- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Suplente, since 27 November 2026); Comissão de Economia e Coesão Territorial (Suplente, since 26 June 2025); Comissão de Negócios Estrangeiros e Comunidades Portuguesas (Efetivo, since 26 June 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Andorra (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - Panamá (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - São Tomé e Príncipe (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Uruguai (Membro, since 19 December 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (Efetivo, since 11 December 2025).
 
@@ -74,7 +74,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 127 of 134 sitting(s) (7 excused or with a reason given), 2025-06-03 to 2026-11-25.
+- **Plenary**: present at 130 of 137 sitting(s) (7 excused or with a reason given), 2025-06-03 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

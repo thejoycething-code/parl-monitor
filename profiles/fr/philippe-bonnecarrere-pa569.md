@@ -20,21 +20,21 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 October 2024, last 24 November 2026).
+- Recorded at votes in the store: NI (first 23 October 2024, last 2 December 2026).
 
 ## Votes on our ground (162)
 
 Recorded positions (162): “contre” 97, “pour” 63, “abstention” 2.
 By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “contre” 56, “pour” 52; free speech and civil liberties: “contre” 28, “pour” 7; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 46, against it 21.
-With us or against us, on the 118 recorded vote(s) with a verdict: with us 69, against us 49 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 120 recorded vote(s) with a verdict: with us 69, against us 51 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 13 Oct 2026 | abstention | NI (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas | prostitution and trafficking, tier 1 |
-| 6 Oct 2026 | pour | NI (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 6 Oct 2026 | pour | NI (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | NI (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 41 of 117 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 41 of 122 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-12-03.
 - **Commission de la défense nationale et des forces armées**: attended 35 of 90 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 8 of 52 sitting(s) (5 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.

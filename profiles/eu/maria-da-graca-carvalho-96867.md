@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (14 July 2009 to 30 April 2014); PPE
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (1 with, 3 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (37)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 28 Feb 2024 | against | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 24/2: the words ‘notes, with great concern, the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 May 2021 | [Meaningful intellectual property rights for the audiovisual sector in the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2021-002676_EN.html) | E-9-2021-002676 | written question | free speech and civil liberties |
 
 ## Notes
 

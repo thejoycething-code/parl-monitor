@@ -13,7 +13,8 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-06-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Votes on our ground (34)
 
@@ -39,7 +40,7 @@ The latest 20:
 | 28 Jun 2019 | for | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O DRŽAVLJANIMA DRŽAVA ČLANICA EUROPSKOG GOSPODARSKOG PROSTORA I ČLANOVIMA NJIHOVIH OBITELJI, drugo čitanje, P.Z.E.…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-drzavljanima-drzava-clanica-europskog-gospodarskog?t=110154&tid=207923) | marriage and family, tier 2 |
 | 9 May 2019 | for | SDP (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2018. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2018-godinu-podnositeljica?t=109329&tid=207797) | parental rights and education, tier 2 |
 | 5 Apr 2019 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O DRŽAVLJANIMA DRŽAVA ČLANICA EUROPSKOG GOSPODARSKOG PROSTORA I ČLANOVIMA NJIHOVIH OBITELJI, prvo čitanje, P.Z.E. br. 602…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-drzavljanima-drzava-clanica-europskog-gospodarskog-prostora-i?t=108617&tid=207720) | marriage and family, tier 2 |
-| 8 Feb 2019 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagatelj: Klub zas…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakljucaka-o-pokretanju-postupka-pregovora-o-izmjenama-ugovora-izmedu-2?t=107289&tid=207619) | religious freedom, tier 1 |
+| 8 Feb 2019 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagatelj: Klub zas…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakljucaka-o-pokretanju-postupka-pregovora-o-izmjenama-ugovora-izmedu-2?t=107289&tid=207619) · their vote meant: yes supported opening negotiations to amend the agreement between the Holy See and Croatia; the conclusion was not adopted (read by the free session judge) | religious freedom, tier 1 |
 | 8 Feb 2019 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 305 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-7?t=107237&tid=207593) | marriage and family, tier 2 |
 | 14 Dec 2018 | abstained | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čitanje, P.Z. br. 451 - predlagat…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-udzbenicima-i-drugim-obrazovnim-materijalima-za-osnovnu?t=100549&tid=207471) | parental rights and education, tier 2 |
 | 31 Oct 2018 | against | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, prvo čitanje, P.Z. br. 451 - predlagateljica: V…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-udzbenicima-i-drugim-obrazovnim-materijalima-za-osnovnu-i-0?t=46340&tid=205996) | parental rights and education, tier 2 |

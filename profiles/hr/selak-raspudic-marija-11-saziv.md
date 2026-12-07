@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 ## Party history
 
 - Nezavisni: 16 May 2024 to 15 July 2026 (the Sabor's transcripts, seen in debate 80 time(s))
-- DRITO: 20 August 2026 to 21 August 2026 (the Sabor's transcripts, seen in debate 2 time(s))
+- DRITO: 20 August 2026 to 26 November 2026 (the Sabor's transcripts, seen in debate 4 time(s))
 
 ## Votes on our ground (7)
 
@@ -40,10 +40,10 @@ Every vote:
 | 11 Oct 2024 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | against | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (19)
+## Committees and groups (15)
 
-- **Committees:** Odbor za europske poslove (Članovi); Odbor za prostorno uređenje i graditeljstvo (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi).
+- **Committees:** Odbor za europske poslove (Članovi); Odbor za prostorno uređenje i graditeljstvo (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

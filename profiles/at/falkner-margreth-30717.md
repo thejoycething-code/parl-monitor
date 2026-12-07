@@ -56,9 +56,9 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (14)
 
-- **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Sportausschuss (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025).
+- **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Sportausschuss (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025); Unterausschuss des Außenpolitischen Ausschusses: Südtirol (Mitglied, since 2 December 2026).
 - **Cross-party groups:** Parlamentarische Gruppe Österreich-Irland (Mitglied); Parlamentarische Gruppe Österreich-Vereinigtes Königreich Großbritannien, Nordirland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

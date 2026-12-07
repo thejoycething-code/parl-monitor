@@ -57,10 +57,11 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (28)
+## Questions on our ground (29)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Islamistische Radikalisierung in österreichischen Justizanstalten - Frist für die Beantwortung 03.02.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7621) | XXVIII/J/7621 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 13 Jul 2026 | [Aufwendungen, Kosten und Ressourceneinsatz im Rahmen des "Pride Month" 2026 - beantwortet durch 6019/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6626) | XXVIII/J/6626 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 13 Jul 2026 | [Aufwendungen, Kosten und Ressourceneinsatz im Rahmen des "Pride Month" 2026 - beantwortet durch 6016/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6625) | XXVIII/J/6625 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 13 Jul 2026 | [Aufwendungen, Kosten und Ressourceneinsatz im Rahmen des "Pride Month" 2026 - beantwortet durch 6006/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6624) | XXVIII/J/6624 | named on the item (Schriftliche Anfrage) | sex-based rights |
@@ -80,9 +81,8 @@ The latest 20:
 | 25 Nov 2025 | [NGO-Business: LGBTIQ-Maßnahmen Ihres Ressorts - beantwortet durch 3506/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4028) | XXVIII/J/4028 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 25 Nov 2025 | [NGO-Business: LGBTIQ-Maßnahmen Ihres Ressorts - beantwortet durch 3541/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4027) | XXVIII/J/4027 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 25 Nov 2025 | [NGO-Business: LGBTIQ-Maßnahmen Ihres Ressorts - beantwortet durch 3534/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4026) | XXVIII/J/4026 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 25 Nov 2025 | [NGO-Business: LGBTIQ-Maßnahmen Ihres Ressorts - beantwortet durch 3502/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4025) | XXVIII/J/4025 | named on the item (Schriftliche Anfrage) | sex-based rights |
 
-8 earlier item(s) are in the store.
+9 earlier item(s) are in the store.
 
 ## Committees and groups (12)
 

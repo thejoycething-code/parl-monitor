@@ -103,7 +103,9 @@ def not_due(conn, region, today):
     every = (BULLETIN.get(region) or {}).get("every_days")
     if not every or conn is None:
         return False
-    got = conn.execute("SELECT last_seen FROM esr_reads WHERE source=?", ("members-" + region,)).fetchone()
+    # the bulletin's own rows, not esr_reads: a region read before from another source (Wikidata) is due
+    got = conn.execute("SELECT MAX(last_seen) FROM esr_members WHERE region=? AND source='bulletin' AND current=1",
+                       (region,)).fetchone()
     if not got or not got[0]:
         return False
     return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(got[0][:10])).days < every
@@ -151,7 +153,7 @@ def main(argv=None):
                 conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                              (today, FEED, "%s: %s" % (region, str(exc)[:200])))
             continue
-        for ch in esm.apply_changes(rows, changes.get(region)):
+        for ch in (esm.apply_changes(rows, changes.get(region)) if rows else []):   # nothing read: no warning
             gaps += 1
             print("  [gap] esr-members %s: the change for %s fits no one deputy; check %s"
                   % (region, ch.get("name"), os.path.relpath(CHANGES, ROOT)))

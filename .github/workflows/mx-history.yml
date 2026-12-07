@@ -28,6 +28,13 @@ on:
         description: "Legislatures to read, in order"
         type: string
         default: "65 64"
+      what:
+        # 7 December 2026 (Chris, speeches backfill): "votes" (the
+        # legislatures' roll calls) or "speeches" (the Crónica's sittings
+        # back to 2018, tools/mx_chamber.py).
+        description: "votes or speeches"
+        type: string
+        default: "votes"
       shard:
         # Side by side (15 November 2026: Chris, "Can we run these side by
         # side"): K/N reads only the votes whose number is K mod N.
@@ -47,7 +54,7 @@ defaults:
 # its lock), so shards asked by the Mini's lanes run side by side, each in a
 # group of its own.
 concurrency:
-  group: ${{ inputs.stage_only == true && format('mx-history-stage-{0}', inputs.shard) || 'parl-monitor-state' }}
+  group: ${{ inputs.stage_only == true && format('mx-history-stage-{0}-{1}', inputs.what, inputs.shard) || 'parl-monitor-state' }}
   cancel-in-progress: false
 
 jobs:
@@ -85,6 +92,7 @@ jobs:
           MX_HISTORY_SECONDS: ${{ inputs.seconds }}
           MX_HISTORY_LEGS: ${{ inputs.legislatures }}
           MX_HISTORY_SHARD: ${{ inputs.shard }}
+          MX_HISTORY_WHAT: ${{ inputs.what }}
           COLLECT_PHASE: ${{ inputs.stage_only == true && 'collect' || '' }}
         run: bash jobs/mx-history-collect.sh | tee /tmp/mx-history.log
       - name: Stage the change for the Mini's save
@@ -103,7 +111,7 @@ jobs:
           {
             echo "## Mexico history"
             echo '```'
-            grep -hE "mx-history:|mx-rollcalls:|store:|\[gap\]" /tmp/mx-history.log 2>/dev/null | head -60 || echo "(no summary lines)"
+            grep -hE "mx-history:|mx-rollcalls:|mx-chamber:|store:|\[gap\]" /tmp/mx-history.log 2>/dev/null | head -60 || echo "(no summary lines)"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Publish the raw archive

@@ -530,18 +530,50 @@ class LisMap:
                                      "WHERE lis_id IS NOT NULL"))
 
     def get(self, lis):
+        # A senator sworn in since the store's last members pull (4 December
+        # 2026: Kevin Hern, S442, dropped from 14 votes on GitHub's Senate-only
+        # half, which runs --no-members) is in the CURRENT file, so that is
+        # asked first, then the historical one.
         if lis not in self.map and not self.loaded_history:
             self.loaded_history = True
-            try:
-                records = self.client.get_json(MEMBERS_HISTORICAL, FEED,
-                                               "legislators-historical", archive=False)
-            except (FetchError, ValueError):
-                records = []
-            for r in records or []:
-                ids = r.get("id") or {}
-                if ids.get("lis") and ids.get("bioguide"):
-                    self.map.setdefault(ids["lis"], ids["bioguide"])
+            for url, slug in ((MEMBERS, "legislators-current"),
+                              (MEMBERS_HISTORICAL, "legislators-historical")):
+                try:
+                    records = self.client.get_json(url, FEED, slug, archive=False)
+                except (FetchError, ValueError):
+                    records = []
+                for r in records or []:
+                    ids = r.get("id") or {}
+                    if ids.get("lis") and ids.get("bioguide"):
+                        self.map.setdefault(ids["lis"], ids["bioguide"])
+                if lis in self.map:
+                    break
         return self.map.get(lis)
+
+
+def short_senate_votes(conn, congress, session, lis_map):
+    """Rolls of the session stored with fewer positions than their totals
+    whose missing senator was recorded as an unknown LIS ID that now resolves."""
+    out = set()
+    prefix = "senate {0}-{1} vote ".format(congress, session)
+    rows = conn.execute(
+        "SELECT detail FROM gaps WHERE feed=? AND detail LIKE ? AND detail LIKE '%no Bioguide for %'",
+        (FEED, prefix + "%")).fetchall()
+    for (detail,) in rows:
+        hit = re.match(r"senate \d+-\d+ vote (\d+): no Bioguide for (.+)$", detail)
+        if not hit:
+            continue
+        roll, ids = int(hit.group(1)), [x.strip() for x in hit.group(2).split(",")]
+        if not all(lis_map.get(x) for x in ids):
+            continue
+        row = conn.execute(
+            "SELECT COALESCE(yeas,0)+COALESCE(nays,0)+COALESCE(present,0)+COALESCE(not_voting,0), "
+            "(SELECT COUNT(*) FROM us_votes v WHERE v.division_key=d.division_key) "
+            "FROM us_divisions d WHERE chamber='senate' AND congress=? AND session=? AND roll=? "
+            "AND record_source IS NULL", (congress, session, roll)).fetchone()
+        if row and row[1] < row[0]:
+            out.add(roll)
+    return out
 
 
 def resolve_senators(d, lis_map):
@@ -600,6 +632,9 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
         have = {r for (r,) in conn.execute(
             "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=? "
             "AND record_source IS NULL", (congress, session))}
+        # A vote stored short because a senator's LIS ID was unknown is read
+        # again once the ID resolves; the re-store replaces its positions.
+        have -= short_senate_votes(conn, congress, session, lis_map)
         for n in sorted(n for n in numbers if n not in have):
             if limit is not None and stored >= limit:
                 log("  fetch cap ({0}) reached; the rest lands on the next run "

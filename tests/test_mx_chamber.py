@@ -278,24 +278,63 @@ class Speeches(unittest.TestCase):
         self.assertNotIn(mc.CRONICA, client2.asked)
         self.assertNotIn(DOC, client2.asked)
 
-    def test_backlog_is_read_after_the_window_newest_first_and_never_before_the_lxvi(self):
+    def test_backlog_is_read_after_the_window_newest_first_and_never_before_the_lxiv(self):
         # 7 November 2026: the first run read 8 of 36 sittings and the next
         # run's window would have started past the other 28. They stay owed.
+        # 5 December 2026: back to the LXIV (LXIV_FROM), never before it.
         base = "https://cronica.diputados.gob.mx/Estenografia/LXVI/"
         listing = ('<html><body><a href="2026/oct/20261028.html">a</a>'
                    '<a href="2026/sep/20260916.html">b</a><a href="2026/sep/20260930.html">c</a>'
-                   '<a href="2024/abr/20240430.html">LXV</a></body></html>').encode()
+                   '<a href="2024/abr/20240430.html">LXV</a>'
+                   '<a href="2021/abr/20210430.html">LXIV</a>'
+                   '<a href="2017/abr/20170430.html">LXIII</a></body></html>').encode()
         quiet = b"<html><p>La presidenta diputada Kenia L\xc3\xb3pez Rabad\xc3\xa1n: Se abre.</p></html>"
         client = Client({INDEX: listing, DOC: quiet, base + "2026/sep/20260916.html": quiet,
-                         base + "2026/sep/20260930.html": quiet})
+                         base + "2026/sep/20260930.html": quiet, base + "2024/abr/20240430.html": quiet,
+                         base + "2021/abr/20210430.html": quiet})
         conn = store()
-        mc.collect(make_run(conn, client), {"indexes": [INDEX]})
-        docs = [u for u in client.asked if u != INDEX]
-        self.assertEqual(docs, [DOC, base + "2026/sep/20260930.html", base + "2026/sep/20260916.html"])
-        # Every one is read once: the next run asks only the index.
+        state = {"indexes": [INDEX]}
+        mc.collect(make_run(conn, client), state)
+        docs = [u for u in client.asked if u != INDEX and u not in mc.LXIV_INDEXES]
+        self.assertEqual(docs, [DOC, base + "2026/sep/20260930.html", base + "2026/sep/20260916.html",
+                                base + "2024/abr/20240430.html", base + "2021/abr/20210430.html"])
+        # Every one is read once: the next run asks only the index (and the
+        # history indexes, which listed nothing here).
         client2 = Client({INDEX: listing})
         mc.collect(make_run(conn, client2), {"indexes": [INDEX]})
-        self.assertEqual(client2.asked, [INDEX])
+        self.assertEqual([u for u in client2.asked if u not in mc.LXIV_INDEXES], [INDEX])
+
+    def test_lxiv_documents_walked_once_and_remembered(self):
+        # The layout of the mx-weekly raw archive (5 December 2026): index ->
+        # legislature folders -> periods -> sittings.
+        est, dd = mc.LXIV_INDEXES
+        base = "https://cronica.diputados.gob.mx/"
+        top = ('<html><a href="66/index.html">LXVI</a><a href="65/index.html">LXV</a>'
+               '<a href="64/index.html">LXIV</a><a href="LXIII/index.html">LXIII</a></html>').encode()
+        leg = ('<html><a href="1er/1P/Ord/index.html">Primer Periodo Ordinario</a>'
+               '<a href="../../CSS/Cronica.css">css</a></html>').encode()
+        per = ('<html><a href="sep/20180904.html">4 sep</a>'
+               '<a href="oct/20181002.html">2 oct</a>'
+               '<a href="../../../../65/index.html">LXV</a></html>').encode()
+        dtop = '<html><a href="64/index.html">LXIV</a></html>'.encode()
+        dper = ('<html><a href="01L64A1P001.html">Año I, 4 de septiembre de 2018</a>'
+                '<a href="01L64A1P009.html">Año I, 9 de octubre de 2018</a></html>').encode()
+        client = Client({est: top, base + "Estenografia/64/index.html": leg,
+                         base + "Estenografia/64/1er/1P/Ord/index.html": per,
+                         dd: dtop, base + "DDebates/64/index.html": dper})
+        conn = store()
+        run = make_run(conn, client)
+        state = {}
+        got = mc.lxiv_documents(run, state)
+        self.assertEqual(got, {
+            base + "Estenografia/64/1er/1P/Ord/sep/20180904.html": "2018-09-04",
+            base + "Estenografia/64/1er/1P/Ord/oct/20181002.html": "2018-10-02",
+            base + "DDebates/64/01L64A1P009.html": "2018-10-09"})
+        self.assertNotIn(base + "Estenografia/65/index.html", client.asked)
+        self.assertNotIn(base + "Estenografia/LXIII/index.html", client.asked)
+        client.asked.clear()
+        self.assertEqual(mc.lxiv_documents(run, state), got)
+        self.assertEqual(client.asked, [])
 
     def test_a_long_page_with_no_turn_is_a_gap(self):
         conn = store()
@@ -343,6 +382,18 @@ class Samples(unittest.TestCase):
         # The GraphQL endpoint answered 403 (30 October 2026): never queried.
         self.assertNotIn("https://micrositios.diputados.gob.mx:4001/graphql", client.asked)
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
+
+
+class Shards(unittest.TestCase):
+    """The speeches backfill side by side (7 December 2026): every sitting
+    falls in exactly one shard."""
+
+    def test_every_sitting_in_exactly_one_shard(self):
+        urls = ["https://cronica.diputados.gob.mx/Ve{0:02d}oct2022.html".format(d) for d in range(1, 29)]
+        for u in urls:
+            self.assertEqual(sum(mc.in_shard(u, (k, 4)) for k in range(4)), 1)
+            self.assertTrue(mc.in_shard(u, None))
+        self.assertGreater(len({k for u in urls for k in range(4) if mc.in_shard(u, (k, 4))}), 1)
 
 
 if __name__ == "__main__":

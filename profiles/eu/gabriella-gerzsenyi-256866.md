@@ -20,15 +20,15 @@ Party spells, as the source dates them: Tisztelet és Szabadság Párt (TISZA) (
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (4 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (10 with, 4 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (214)
 
 Recorded positions (214): “favor” 114, “against” 87, “abstention” 13.
 By area (every vote): parental rights and education: “favor” 13, “against” 3; free speech and civil liberties: “favor” 85, “against” 67, “abstention” 11; religious freedom: “favor” 12, “against” 10; prostitution and trafficking: “favor” 1; organ donation: “against” 14, “favor” 7, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 201 vote(s): with their party's majority 197, against it 4.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

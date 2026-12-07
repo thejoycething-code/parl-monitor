@@ -20,14 +20,14 @@ Party spells, as the source dates them: Les Écologistes (16 July 2024 to now).
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (585)
 
 Recorded positions (585): “favor” 337, “against” 242, “abstention” 6.
 By area (every vote): abortion: “favor” 50, “against” 4; conversion practices: “favor” 51, “against” 4; sex-based rights: “favor” 51, “against” 4; parental rights and education: “favor” 75, “against” 7, “abstention” 1; free speech and civil liberties: “favor” 285, “against” 229, “abstention” 5; religious freedom: “against” 50, “favor” 23; surrogacy and embryology: “favor” 1; organ donation: “favor” 19, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 579 vote(s): with their party's majority 563, against it 16.
-With us or against us, on the 66 recorded vote(s) with a verdict: with us 16, against us 50 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 21, against us 57 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

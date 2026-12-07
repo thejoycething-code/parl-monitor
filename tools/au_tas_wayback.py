@@ -17,7 +17,8 @@ kinds of archived record are read:
     the tas-votes reader's own parse_tas.
 
 The Wayback CDX index lists the captures (one query per path); each file is
-read once, from its latest capture, through the raw (id_) form, and noted in
+read once, from its latest capture that serves (older captures, under any
+listed path, when the newest is missing), through the raw (id_) form, and noted in
 aus_reads as 'tas-wayback:<file name>'. A sitting day another route already
 read (the tas-votes reader's Hansard) is never stored twice: its divisions
 keep that record. Divisions are stored as the tas-votes reader's are
@@ -54,6 +55,7 @@ CDX = "https://web.archive.org/cdx/search/cdx"
 RAW = "https://web.archive.org/web/{ts}id_/{url}"
 THROTTLE_S = 5.0
 MAX_FILES = 120
+MAX_CAPTURES = 4
 QUERIES = (
     ("www.parliament.tas.gov.au/ha/proceedings/", r".*/[Vv]otes/.*\.pdf"),
     ("www.parliament.tas.gov.au/lc/proceedings/", r".*/[Vv]otes/.*\.pdf"),
@@ -96,10 +98,15 @@ def candidates(rows):
             item = {"kind": "votes", "house": house, "date": None}
         else:
             continue
-        key = "{0}-{1}".format(item["house"], name)
+        key = "{0}-{1}".format(item["house"], name.lower())
+        caps = out[key]["captures"] if key in out else []
+        caps.append((ts, url))
         if key not in out or ts > out[key]["ts"]:
             item.update(ts=ts, url=url, name=name)
             out[key] = item
+        out[key]["captures"] = caps
+    for item in out.values():
+        item["captures"] = sorted(set(item["captures"]), reverse=True)
     return out
 
 
@@ -114,7 +121,7 @@ def pdf_text(raw):
 
 
 def read_files(conn):
-    return {r[0][len("tas-wayback:"):] for r in conn.execute(
+    return {r[0][len("tas-wayback:"):].lower() for r in conn.execute(
         "SELECT source FROM aus_reads WHERE source LIKE 'tas-wayback:%'")}
 
 
@@ -143,9 +150,27 @@ def store_file(conn, tax, item, divs, date, today):
     return "ok", ours
 
 
+def fetch(client, item, tries=MAX_CAPTURES):
+    """The file's bytes from its newest capture that serves; an older capture
+    (under the same or another path) when the newest is missing, and the
+    newest once more at the end. The capture used goes into the item."""
+    caps = item.get("captures") or [(item["ts"], item["url"])]
+    order = caps[:tries] + caps[:1]
+    slug = "tas-wayback-" + re.sub(r"[^A-Za-z0-9.-]+", "-", item["name"])
+    err = None
+    for ts, url in order:
+        try:
+            raw = client.get_bytes(RAW.format(ts=ts, url=url), FEED, slug, archive=False)
+        except FetchError as e:
+            err = e
+            continue
+        item.update(ts=ts, url=url)
+        return raw
+    raise err
+
+
 def read_one(conn, client, tax, item, today):
-    raw = client.get_bytes(RAW.format(ts=item["ts"], url=item["url"]), FEED,
-                           "tas-wayback-" + re.sub(r"[^A-Za-z0-9.-]+", "-", item["name"]), archive=False)
+    raw = fetch(client, item)
     if item["kind"] == "hansard":
         divs, date = votes.parse_tas(votes.docx_body(raw)), item["date"]
     else:
@@ -176,7 +201,7 @@ def run(conn, client, tax, today, budget, max_files):
             return None
     todo = candidates(rows)
     seen = read_files(conn)
-    left = sorted((k for k in todo if k not in seen), key=lambda k: (todo[k]["kind"], todo[k]["ts"]))
+    left = sorted((k for k in todo if k.lower() not in seen), key=lambda k: (todo[k]["kind"], todo[k]["ts"]))
     stats = {"files": len(todo), "read": 0, "divisions": 0, "ours": 0, "held": 0, "gaps": 0}
     for key in left[:max_files]:
         if budget.exhausted():

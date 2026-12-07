@@ -66,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Suplente, since 26 June 2025); Comissão de Economia e Coesão Territorial (Efetivo, since 26 June 2025); Comissão de Educação e Ciência (Suplente, since 26 June 2025).
+- **Committees:** Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 27 November 2026); Comissão de Economia e Coesão Territorial (Efetivo, since 26 June 2025); Comissão de Educação e Ciência (Suplente, since 26 June 2025).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Alemanha (Membro, since 17 July 2025).
 - **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (Efetivo, since 14 October 2026).
 - **Other bodies:** Grupo de Trabalho - Parlamento dos Jovens (Efetivo, since 16 July 2025).
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 119 of 134 sitting(s) (14 excused or with a reason given), 2025-06-03 to 2026-11-25.
+- **Plenary**: present at 121 of 137 sitting(s) (14 excused or with a reason given), 2025-06-03 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

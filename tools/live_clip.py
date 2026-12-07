@@ -259,7 +259,7 @@ def _closing(card, k, frame):
                     "[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k)]
 
 
-def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None):
+def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, wide=()):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
     logos must be available minutes after a speech has been made"). The
@@ -278,6 +278,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     else:
         start, end = clip["start"], clip["end"]                 # a custom clip: exactly as asked
     dur = round(end - start, 3)
+    source_arg = source
     plan = None if source else lw.concat_plan(chunks, start, end)
     if source:
         # a whole file of our own (a video attached in Slack, src/file_clips.py): (path, time of its start)
@@ -347,8 +348,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     unbox = lw.borders(ff, source_file, offset + min(5.0, dur / 4.0), min(20.0, max(2.0, dur)))
     if unbox:
         log("  %s: black borders in the source; cropping them off (%s)" % (cid, unbox))
-    base = ("[0:v]%sscale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
-            "pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,format=yuv420p" % (unbox + "," if unbox else ""))
+    picture = ("%sscale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
+               "pad=1920:1080:(ow-iw)/2:(oh-ih)/2" % (unbox + "," if unbox else ""))
+    base = "[0:v]" + picture + ",fps=25,format=yuv420p"
+    # every cropped shape keeps the speaker in its centre, shot by shot (Chris, 5 December 2026: "We should
+    # always ensure the speaker is centre"; src/speakercrop.py); `wide`: shapes whose crop failed the check
+    # after the render, now the whole picture over a blurred copy of itself
+    from src import speakercrop
+    filled = [k for k in keys if k not in ("raw", "landscape")] if not keep_picture else []
+    track = (speakercrop.find(ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log)
+             if filled else [(0.0, 0.5)])
     # `keep_mark: [x, y, w, h]` (config/clip-sources.yaml, on the 1920x1080 picture): a mark the source's
     # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
     # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
@@ -378,7 +387,9 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             frame, _crop, pos, size, chars, words_per, (px, py), logo_w = lw.HOUSE[k]
             if panel and k == "landscape":
                 pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
-            shape = lw.panel_filter(k) if panel and k != "landscape" else lw.frame_filter(k)
+            shape = lw.panel_filter(k, track) if panel and k != "landscape" else lw.frame_filter(k, track)
+            if k in wide and not panel:
+                shape = speakercrop.wide_fill(frame[0], frame[1], "w" + k)
             if keep_picture:
                 shape = lw.letterbox(frame[0], frame[1])
             item = cclips.caption_item(name, party, dur, heard, passage, chars, words_per)
@@ -405,8 +416,14 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                 graph += _closing(card, k, frame)
         else:
             w, h = [f for f in lw.FORMATS if f[0] == k][0][3:5]
+            # every shape filled with picture, centre-cropped (Chris, 5 December 2026: "Holyrood isn't cropping
+            # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
+            # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
+            fit = lw.frame_filter(k, track) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
+            if k in wide and keep_picture is False and k != "landscape":
+                fit = speakercrop.wide_fill(w, h, "w" + k)
             if not cfg.get("trim_captions"):
-                graph.append("[s%s]%s[v%s]" % (k, lw.letterbox(w, h), k))
+                graph.append("[s%s]%s[v%s]" % (k, fit, k))
                 continue
             # trim-only with captions (config/clip-sources.yaml `edits: trim-only`, France's rule): the whole
             # picture letterboxed, the passage's captions and the credit, nothing else: no logo, no name plate
@@ -419,7 +436,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             with open(ass_path, "w", encoding="utf-8") as fh:
                 fh.write(cclips.with_credit(ass, credit, dur, 34 if frame[1] > frame[0] else 30, frame[0]))
             graph.append("[s%s]%s,ass='%s':fontsdir='%s',format=yuv420p%s[%s%s]"
-                         % (k, lw.letterbox(w, h), _esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "",
+                         % (k, fit, _esc(ass_path), _esc(fontsdir), ",setsar=1" if card else "",
                             "c" if card else "v", k))
             if card:
                 graph += _closing(card, k, frame)
@@ -449,6 +466,21 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out]
         outs[k] = out
     run(cmd, timeout=max(600, int(dur * 6)))
+    # the A/V check (Chris, 5 December 2026: "voice and mouth are also off"): every file's sound and picture
+    # start together, or the file is evened, their relation kept (src/avsync.even_starts; over 40 ms)
+    for k in keys:
+        try:
+            avsync.even_starts(ff, outs[k], log=log)
+        except Exception as e:                              # noqa: BLE001 - the clip as cut, said in the log
+            log("  %s: A/V check on %s failed (%s)" % (cid, k, e))
+    # the check: a face near the centre of every cropped shape, else that shape again, wider
+    if filled and not wide and not panel:
+        off = [k for k in filled if not speakercrop.check_centred(ff, outs[k], log=log)]
+        if off:
+            log("  %s: no face near the centre of %s; rendering %s again as the whole picture over a blur"
+                % (cid, ", ".join(off), "it" if len(off) == 1 else "them"))
+            return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
+                          source=source_arg, wide=tuple(off))
     if not items:
         items["landscape"] = cclips.caption_item(name, party, dur, heard, passage, speechcut.CAPTION_MAX_CHARS,
                                                  speechcut.CAPTION_MAX_WORDS)
@@ -1025,11 +1057,15 @@ def cut_file(req, ff, log=print):
     wdir = os.path.join(out_folder, "windows")
     os.makedirs(wdir, exist_ok=True)
     stem = os.path.join(wdir, "file-%s" % rid)
-    lang = cfg.get("language", "en")                       # None: detected (src/file_clips.settings)
+    lang = cfg.get("language", "en")                       # a list: the likeliest of the chamber's languages
     log("  request %s: hearing the file sent (%s)" % (rid, os.path.basename(path)))
+    alignclip.HEARD.clear()
     words = [tuple(w) for w in alignclip.transcribe(path, stem + ".wav", ff, model_size=cfg.get("whisper_model")
                                                      or "small.en", words_json=stem + ".words.json",
-                                                     log=lambda *_x: None, language=lang)]
+                                                     log=lambda *_x: None, language=lang,
+                                                     captions=cfg.get("captions"))]
+    heard_note = ("captions translated into English from %s by machine" % LANGUAGES.get(
+        alignclip.HEARD.get("language"), alignclip.HEARD.get("language"))) if alignclip.HEARD.get("translated") else ""
     if not words:
         raise ValueError("I couldn't hear any speech in the video you sent.")
     dur = _duration(ff, path) or words[-1][2]
@@ -1057,6 +1093,8 @@ def cut_file(req, ff, log=print):
             "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
             "post_credit": cfg.get("post_credit") or "", "house_name": "",
             "date": req.get("date") or "", "from_file": True}
+    if heard_note:
+        clip["note"] = heard_note
     files = render(out_folder, clip, member, cfg, ff, words, [], source=(path, 0.0), log=log)
     if not files:
         raise ValueError("The cut failed.")
@@ -1152,12 +1190,79 @@ def _fetch_youtube(req, path, ff, log):
     yt.fetch_stretch(req["video"], req["from_s"], req["to_s"], path, ff)
 
 
-FETCHED = {"us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
+LANGUAGES = {"de": "German", "fr": "French", "it": "Italian", "es": "Spanish", "pl": "Polish", "nl": "Dutch",
+             "pt": "Portuguese", "ro": "Romanian", "el": "Greek", "hu": "Hungarian", "cs": "Czech", "sv": "Swedish",
+             "bg": "Bulgarian", "da": "Danish", "fi": "Finnish", "sk": "Slovak", "hr": "Croatian", "lt": "Lithuanian",
+             "lv": "Latvian", "sl": "Slovenian", "et": "Estonian", "ga": "Irish", "mt": "Maltese", "ru": "Russian",
+             "zh": "Chinese", "ar": "Arabic", "cy": "Welsh"}
+
+
+def _fetch_un(req, path, ff, log):
+    """UN Web TV: only the stretch asked for, with the floor sound (src/un_webtv.py)."""
+    from src import un_webtv as un
+    un.fetch_stretch(req["entry"], req["from_s"], req["to_s"], path, ff)
+
+
+def _fetch_ebs(req, path, ff, log):
+    """EbS (the EU's chambers): only the stretch asked for, with the floor sound (src/ebs.py)."""
+    from src import ebs
+    ebs.fetch_stretch(req["source"], req["from_s"], req["to_s"], path, ff)
+
+
+def _fetch_be(req, path, ff, log):
+    """The Belgian Chamber, and the Italian Chamber's WebTV: only the stretch asked for from the sitting's own
+    MP4, one input (src/be_video.py)."""
+    from src import be_video
+    be_video.fetch_stretch(req["source"]["mp4"], req["from_s"], req["to_s"], path, ff)
+
+
+def _fetch_nds(req, path, ff, log):
+    """Niedersachsen's Plenar-TV: the server's own trim of the stream, then only the speech (src/nds_plenartv.py)."""
+    from src import nds_plenartv
+    nds_plenartv.fetch_stretch(req["source"]["hls"], req["source"]["start"], req["source"]["end"], path, ff)
+
+
+def _fetch_consilium(req, path, ff, log):
+    """The Council of the EU's video site: only the stretch asked for, the 720p picture and the floor sound
+    cut on their shared clock, fetched under our own user agent (src/consilium.py)."""
+    from src import avsync
+    from src.es_video import user_agent
+    avsync.cut_renditions(avsync.system_ffmpeg(ff), req["source"]["video"], req["source"].get("audio"),
+                          req["from_s"], req["to_s"], path, log=log, user_agent=user_agent())
+
+
+def _fetch_holyrood(req, path, ff, log):
+    """Holyrood: hear the item's sound outward from the speech's place in the Official Report until its
+    opening words are found, then fetch only the speech (src/sp_tv.py)."""
+    from src import sp_tv
+    for v in req["videos"]:
+        length = sp_tv.duration(v["audio"], ff) or sp_tv.duration(v["hls"], ff)
+        if not length:
+            continue
+        at = sp_tv.locate(v["audio"], length, req.get("fraction", 0.0) * length, req.get("speech_text") or "", ff,
+                          os.path.dirname(path), log=log)
+        if at is not None:
+            sp_tv.cut_stretch(v["hls"], at - 15, min(length, at + req["end_s"]), path, ff)
+            return
+    raise ValueError("I couldn't hear that speech in Scottish Parliament TV's video of the item. "
+                     "Attach the video, or give its time into the video.")
+
+
+FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("HouseLive", _fetch_houselive), "ca-parlvu": ("ParlVU", _fetch_parlvu),
            "mx-canal": ("the Canal del Congreso", _fetch_canal), "pl-sejm": ("the Sejm", _fetch_sejm),
            "nl-ek": ("the Eerste Kamer", _fetch_eerste_kamer), "es-congreso": ("the Congreso", _fetch_congreso),
            "es-cantabria": ("the Parlamento de Cantabria", _fetch_cantabria),
            "es-regional": ("a Spanish regional parliament", _fetch_cantabria),
-           "es-youtube": ("a Spanish chamber's YouTube channel", _fetch_youtube)}
+           "es-youtube": ("the chamber's YouTube channel", _fetch_youtube),
+           "un-webtv": ("UN Web TV", _fetch_un), "ebs": ("EbS", _fetch_ebs),
+           "consilium": ("the Council of the EU's video site", _fetch_consilium),
+           "be-chamber": ("the Belgian Chamber's video archive", _fetch_be),
+           "it-camera": ("the Italian Chamber's WebTV", _fetch_be),
+           "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be),
+           "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
+           "isilive": ("the Legislature's own webcast", _fetch_be),
+           "recapp": ("the canton's Recapp video archive", _fetch_be),
+           "nds-plenartv": ("Plenar-TV", _fetch_nds)}
 
 
 def cut_fetched(req, ff, log=print):
@@ -1230,7 +1335,7 @@ def serve(args):
                 print("  the content engine's requests are on")
         if slack_due(engine):
             engine_requests(engine, cfg, yt, ff, conn)
-            engine_suggest(engine)
+            engine_suggest(engine, conn=conn)
         if args.once:
             break
         time.sleep(30)
@@ -1349,8 +1454,10 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
         if prev:
             # a reply in a clip thread: the thread's request again, changed (sc.follow_up)
             req, change = sc.follow_up(tag["text"], prev)
-            if req is None and change:
+            if req is None and not (tag.get("files") or tag.get("file_error")):
                 # not a change to this thread's clip: a new speech asked for by name in the same thread?
+                # (also when it reads as a new request of its own: "clip Senator Perez on 4 December, Guam
+                # Legislature" went to the Commons reader, 5 December 2026)
                 from src import file_clips as fc
                 try:
                     fresh = (fc.fetched(tag, conn) if fc.named_country(tag["text"]) or fc.links_ours(tag["text"])
@@ -1994,7 +2101,7 @@ def engine_node(engine, *args, timeout=600, runner=subprocess.run):
         return last[0]
 
 
-def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
+def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, find=None, log=print):
     node = node or (lambda *a: engine_node(engine, *a))
     cut = cut or cut_request
     try:
@@ -2010,10 +2117,14 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
         except Exception as exc:                            # noqa: BLE001
             log("  engine %s: %s" % (rid, exc))
             continue
-        req = {"id": "eng-" + re.sub(r"[^a-z0-9]", "", rid.lower())[-24:], "kind": "archive", "link": r["url"],
+        req = {"id": "eng-" + re.sub(r"[^a-z0-9]", "", rid.lower())[-24:], "kind": "archive", "link": r.get("url") or "",
                "start_in": r.get("start") or "", "end_in": r.get("end") or "", "name": r.get("speaker") or "",
                "from": "engine"}
         try:
+            if r.get("kind") == "suggestion":
+                engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=find, log=log)
+                done.append((rid, "ready"))
+                continue
             clip = cut(req, cfg, yt, ff, conn)
             files = clip.get("files") or {}
             if r.get("kind") == "clip":
@@ -2037,6 +2148,53 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, log=print):
                 pass
             done.append((rid, "failed"))
     return done
+
+
+# Chris, 6 December 2026 ("Can we suggest videos for the content engine and have them be requested if
+# approved?", then "BUILD IT"): src/clip_suggest.py offers recent speeches on our issues from every chamber this
+# lane cuts by name; the desk's Approve turns one to "requested"; here it is found and cut exactly as the same
+# words sent to James Bot would be (the chamber's own reader, its house style, every shape, the speaker centred),
+# every shape is stored beside the request, and the clip goes on a new draft in the engine's Review with its text.
+ENGINE_SHAPES = (("reel", "vertical"), ("facebook", "portrait"), ("x", "landscape"))
+
+
+def engine_find(ask, conn, find=None, fetched=None, log=print):
+    """The approved suggestion's words -> the lane's request, as for a James Bot tag in words."""
+    from src import file_clips as fc
+    tag = {"text": ask, "ts": "0", "channel": "engine"}
+    req = (fetched or fc.fetched)(tag, conn)
+    if req is None:
+        req = (find or (lambda text: describe(text, conn, log=log)))(ask)
+    return req
+
+
+def engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=None, fetched=None, log=print):
+    """One approved suggestion: found, cut, its shapes stored, delivered as a draft in Review."""
+    from src import clip_suggest as cs
+    rid = r["id"]
+    if r.get("ask"):
+        got = engine_find(r["ask"], conn, find=find, fetched=fetched, log=log)
+        found = got.pop("found", "")
+        warning = got.pop("warning", "") if isinstance(got.get("warning"), str) else ""
+        req = dict(got, id=req["id"], **{"from": "engine"})
+    else:
+        found, warning = "", ""                     # a key-debate clip: its Parliament TV / Oireachtas TV span
+    clip = cut(req, cfg, yt, ff, conn)
+    files = clip.get("files") or {}
+    shapes = [(v, files.get(k)) for v, k in ENGINE_SHAPES if files.get(k)]
+    if not shapes:
+        raise ValueError("The cut made no shapes.")
+    team = r.get("team") or "uk"
+    for v, path in shapes:
+        node("upload", rid, team, v, path)
+    draft = cs.draft_text(dict(clip, found=found, warning=warning), r)
+    tmp = os.path.join(LIVE, "engine-draft-%s.json" % re.sub(r"[^a-z0-9-]", "-", rid.lower())[-60:])
+    os.makedirs(LIVE, exist_ok=True)
+    with open(tmp, "w") as fh:
+        json.dump(draft, fh, ensure_ascii=False)
+    main_file = files.get("portrait") or shapes[0][1]
+    node("deliver", rid, main_file, tmp)
+    return clip
 
 
 def _hms(secs):
@@ -2081,13 +2239,32 @@ def engine_clips(days=(), live=None):
     return out
 
 
-def engine_suggest(engine, node=None, today=None, log=print):
-    """Offer today's and yesterday's key-debate clips to the engine, each once."""
+RANK_EVERY = 3600          # seconds between looks for speeches to suggest (src/clip_suggest.py)
+_RANKED = {"at": 0.0}
+
+
+def ranked_suggestions(conn, today=None, now=None, log=print):
+    """Speeches to approve, from every chamber the lane cuts by name: at most once an hour."""
+    from src import clip_suggest as cs
+    now = time.time() if now is None else now
+    if conn is None or now - _RANKED["at"] < RANK_EVERY:
+        return []
+    _RANKED["at"] = now
+    try:
+        return cs.suggestions(conn, today=today, log=log)
+    except Exception as exc:                                # noqa: BLE001 - suggestions never stop the lane
+        log("  clip suggestions: %s" % exc)
+        return []
+
+
+def engine_suggest(engine, node=None, today=None, conn=None, log=print):
+    """Offer today's and yesterday's key-debate clips to the engine, and the hour's speeches to approve, each
+    once."""
     node = node or (lambda *a: engine_node(engine, *a))
     today = today or datetime.datetime.now(london()).date()
     days = [(today - datetime.timedelta(days=n)).isoformat() for n in (1, 0)]
     sent = set(json.load(open(ENGINE_SENT))) if os.path.exists(ENGINE_SENT) else set()
-    new = [c for c in engine_clips(days) if c["id"] not in sent]
+    new = [c for c in engine_clips(days) + ranked_suggestions(conn, today=today, log=log) if c["id"] not in sent]
     if not new:
         return 0
     tmp = os.path.join(LIVE, "engine-suggest.json")

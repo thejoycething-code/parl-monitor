@@ -40,7 +40,7 @@ only, to check before relying on it.
 | Australia | ParlView | not fetched | - | CC BY-NC-ND 4.0 | **playback**, attached file | - |
 | Australian states | own sites, YouTube | most 403 | - | no unauthorised use | needs-permission | - |
 | US House | HouseLive | yes | from captions | public domain (17 U.S.C. 105) | **open** (built today) | - |
-| US Senate | senate.gov | 403 to everyone | - | public domain | attached-file | - |
+| US Senate | senate.gov (403 to the Mini); Akamai CDN answers | - | hearing captions | public domain | attached-file; hearings readable (see United States below) | - |
 | US states | Sliq, Granicus, own, channels | mostly no | some | advocacy barred in FL, WA (read), AR, IN, WI, KY (reported) | attached-file / none | per state |
 | European Parliament | Multimedia Centre | robots bars Claude agents | yes | reuse with source and link to the full item (read) | attached-file | - |
 | Assemblée nationale | own | yes | yes | written agreement 12 Oct | **trim-only** | - |
@@ -68,7 +68,7 @@ only, to check before relying on it.
 | Mexico Cámara, Senado | Canal del Congreso VOD | **yes** (byte ranges) | whole sessions | public; cite the source, keep the Canal's logo (read, 2005 text) | **fetched on request**, Diputados (built 4 Dec); Senado by file | - |
 | Brazil Câmara | own | resets our connections | yes | CC BY 4.0, keep the watermark | attached-file | bancodeconteudo@camara.leg.br |
 | Brazil Senado | Senado Multimídia | allowed | yes | no political or ideological propaganda (read) | needs-permission | seacer@senado.leg.br |
-| Argentina | YouTube; hcdn.gob.ar bars Claude agents | no | no | none found | needs-permission | Senado TV, HCDN Prensa |
+| Argentina | each chamber's own YouTube channel; hcdn.gob.ar never fetched | no | no | none found | by name, link or file (Chris, 5 Dec) | none sent |
 | Dominican Republic | YouTube; senadord bars Claude agents | no | no | all rights reserved (read) | needs-permission | info@camaradediputados.gob.do |
 | Guatemala | Facebook, YouTube | Incapsula | no | none found | needs-permission | information request channel |
 | Colombia | YouTube, Facebook | no | no | Cámara: no reproduction without written consent (read) | needs-permission | atencionciudadanacongreso@senado.gov.co |
@@ -196,6 +196,236 @@ read the same day.
   intact; Canarias allows reproduction with the source; La Rioja and Andalucía ask
   prior written permission (covered by the override).
 
+## Scotland: Holyrood by name (5 December 2026)
+
+Chris, 5 December 2026: "Keep going on all legislatures in all countries we operate. That includes Holyrood and the Senedd."
+"clip <MSP> on <day>, Holyrood" now needs no attached file (src/sp_tv.py, src/file_clips.sct_floor):
+
+| Step | Source | Note |
+|---|---|---|
+| The speech | data.parliament.scot `orsplenarymeeting?year=` | Draft rows within a day. `Time.Start` is the meeting's start on every row, so it gives the item, not the time. The member's longest contribution that day is taken. |
+| The video | scottishparliament.tv `/archive?DateFrom=dd/mm/yyyy` then `/meeting/<slug>` then `/Player/PlaybackModel/<eventId>` | One video per item of business; the heading is matched to the slug; for split items the part whose `eventDescription` lists the member comes first. No robots.txt. |
+| The place | the audio-only HLS, heard 20 minutes at a time with Whisper tiny, outward from the speech's place in the item's text | Live test, Heather Anderson, 26 November: found at 494 s of General Questions (Part 2), cut in 94 s. |
+
+The cut keeps Scotland's rules: trim-only, verbatim captions, no logos, the Parliament's own end card. Committees stay attached-file.
+
+### Holyrood's committees by name (6 December 2026)
+
+A member who didn't speak in the chamber that day is looked for in the committees' own Official Report
+(data.parliament.scot/api/orscommitteemeeting, cached three hours like the plenary one) and cut from the
+meeting's video on Scottish Parliament TV ("criminal-justice-committee-december-2-2026"), the speech placed in
+the whole meeting and found by hearing its opening, as in the chamber. Live check: "clip Stephen Kerr on 2
+December, Holyrood" found him in the Criminal Justice Committee (Artificial Intelligence-generated Images).
+Same rules as the chamber: trim-only, verbatim captions, no logos, the Parliament's end card.
+
+## Wales: the Senedd by name, link and times (5 December 2026)
+
+"clip <MS> on <day>, Senedd" is answered with the speech's own Senedd.tv link and its start and end
+(src/senedd_tv.py, src/file_clips.wls_floor). record.senedd.wales (robots.txt allows all) exports each
+plenary's transcript XML (`XMLExport/?committee=908`, then `Download?meetingID=N&xmlDownloadType=EnglishTranscript`).
+Every contribution carries `ContributionTime` and a Senedd.tv link with `startPos`, its second into the video.
+The end is the next contribution's second.
+
+The video is not fetched. www.senedd.tv's page embeds `player.senedd.tv/Player/Index/<guid>`, and a direct
+request to that player is sent to `/Player/Error`. There is no PlaybackModel like Scottish Parliament TV's.
+Getting round an embed-only check would be getting round an access check, so we don't. Attached videos are
+still cut (trim-only). Live test, 2 December: Zaynub Akbar 11:04 to 12:09; Sioned Williams 12:09 to 14:25.
+
+## Northern Ireland: the Assembly by name (5 December 2026)
+
+"clip <MLA> on <day>, Northern Ireland Assembly" (or Stormont, or MLA) is cut from the Assembly's own YouTube
+channel (UCS9L9LsgGfUkXLVv2uIatzg), which posts every plenary ("Plenary Session - Tuesday 01 December 2026") and
+each committee. niassembly.tv (WordPress, robots.txt allows all) only embeds that channel. The day's plenary is
+heard first; the Speaker calls each member by name ("I call Cara Hunter to move the motion"), so a turn runs
+from the words after the name to the next "I call" (src/es_youtube.turns_en, `called`). Committees and the
+Question Time excerpts are only searched when the plenary has no turn. The party comes from ni_members.
+
+The Assembly's copyright guidelines want formal agreement from its Communications Office for any reproduction
+of its broadcasts, and we have none. Per Chris's rule (4 December, "Assume permission we don't need to
+email"), it is built anyway: trim-only, no logo, no crop, and every reply (by name or from an attached file)
+carries a one-line warning from the entry's `warning`. Live test, 1 December: Cara Hunter (SDLP), 2:03:07
+into the plenary, to the next call at 2:23:56.
+
+## The Bundestag, the Bundesrat, the Senat RP and the Senado Federal by name (5 December 2026)
+
+Each posts the whole sitting on its own YouTube channel, so a request by name and day is cut there
+(src/es_youtube.py, SECOND_CHANNELS): only the full sitting's video is searched (SITTING: "Sitzung des
+Bundestages", "Plenarsitzung des Bundesrates", "posiedzenie Senatu", and TV Senado's "Sessão", "Plenário" or
+"Senado analisa/vota ..."), by the date in its title or else the video's own date. The chair's handover word
+in the captions marks each turn, with the name on the side that chamber's chairs use (MARKERS):
+
+| Chamber | Channel | Handover heard | Name |
+|---|---|---|---|
+| Bundestag (`de`) | UCbh5D3EdIHP4YQA5X-eK1ug | "erteile ich der Abgeordneten Gerit Huy das Wort." | before "das Wort."; after "Das Wort hat ..." |
+| Bundesrat (`de-br`) | UCXC2CtPZ7PB0fD2UyxoSslQ | "Das Wort hat jetzt Herr Ministerpräsident Rhein" | after |
+| Senat RP (`pl-senat`) | UCQN_0-_3vSySNyF4uDa4Zbw | "Bardzo proszę, pan senator Brejza" / "senator Tomasz Lenz, bardzo proszę" | either side, a title word near ("proszę państwa" is no handover) |
+| Senado Federal (`br-senado`) | UCLgti7NuK0RuW9wty-fxPjQ | "Concedo a palavra ao senador Rogério Marinho" / "Senador Izalci Lucas. Com a palavra, Vossa Excelência." | after "ao"; before "Vossa Excelência" |
+
+Settings follow each chamber's terms: the Bundestag keeps its rules (no logo, no crop; name plate and captions
+allowed; the party from de_members). The Bundesrat allows nothing beyond colour, cropping and resizing
+without consent, so it is played as broadcast (`edits: playback`). The Senat RP is built under Chris's Poland
+rule ("Email for permission but build regardless"). TV Senado's use policy bars political propaganda, so
+every Senado reply carries the warning line. Live tests: Ricarda Lang, Bundestag 27 November (1:20:59 to
+1:24:37); Boris Rhein, Bundesrat 20 November; Krzysztof Brejza, Senat 26 November; Izalci Lucas, Senado
+2 December. The Spanish Senado stays file-only: senado.es answers 403 and its channel carries no plenaries.
+
+## The Dominican Republic and Guatemala by name (5 December 2026)
+
+Both chambers post every sitting on their own YouTube channels: the Cámara de Diputados RD
+(UCG3gW8j5ILGpBN0EoO0yOJg, "Sesión Ordinaria No.028, miércoles 02 de diciembre 2026", and a video per floor
+speech) and the Congreso de Guatemala (UCg27KalFYqF2nRpR129L4Nw, "#SesiónExtraordinaria ... 04/12/2026").
+Their chairs name the member after "tiene la palabra", as Argentina's do. Built without asking under Chris's
+rule; the Cámara's site says "Todos los derechos reservados", so every Dominican reply carries the warning.
+Live tests: Wandy Batista and José David Báez, 2 December; José Chic, Guatemala, 4 December.
+
+Still to do by this route, once a chamber's own channel is confirmed: Croatia's Internet TV Hrvatskoga sabora
+(UCZPtjvmbCqm2Wbl2FCsXb4Q) posts every sitting day ("1 12 2026 - 13. sjednica") but without captions, so it
+needs the Sabor's own timed record instead.
+
+## Ontario, Alberta and Manitoba by name (5 December 2026)
+
+Each posts every sitting on its own YouTube channel, with captions: Ontario (UCTj8uOe-T0TQmbe6Y3LuAXw, "2026-12-03
+Question Period"), Alberta (UCJI0dlZn0CiOjnS8MuKLFVA, "December 2nd, 2026 - Afternoon Session") and Manitoba
+(UCHMLIqXccBvj2zH2g3WwXpw, "House Broadcast - November 23, 2026"). Their Speakers call members by riding ("I
+recognize the member for Parkdale-High Park"), so the member's riding comes from the provincial roster
+(prov_members) and the turn runs to the next call or a minister's ("Minister of Education."). The captions
+mishear ridings ("Ottawa West Virginia", "Hester Dundas"), so the riding heard must fit the member's better than
+any other riding on the roster. A test on one sitting each found 10 Ontario, 13 Alberta and 24 Manitoba members.
+Ministers answering, whom the Speaker calls by portfolio, aren't found by name yet. Terms as before: Alberta and
+Manitoba trim-only, Ontario crediting the Assembly.
+
+## The rest of Latin America by name (5 December 2026)
+
+Each chamber's own YouTube channel, the chair's "tiene la palabra" with the member named after (as Argentina's
+and Guatemala's): Chile's Cámara (UCYd5k2TyOyOmUJNx0SH17KA) and Senado (UC4GJ43VNn4AYfiYa0RBCHQg), Colombia's
+Cámara (UCzescUFTh2jiZkYIx9uZtqA) and Senado (Canal Congreso, UCJfKMFp7dtO8mpHT56X0kJQ), Peru
+(UC9HLcODpEZuBRLSKXZx5igw), Ecuador (UCtNaMr4K4bZgpvz2bzcyjjw), Honduras (UCguBXb_wIEfgOh5R3lHCSJw), Panama
+(UCt2lW_EYkj8swSLv6-Ec8Qg), El Salvador (UC-2FS9wRyGWheaIxYuC19Iw), Uruguay's Cámara (UCUxioxgZ7obrP3wVJApAK1w),
+Bolivia's Cámara (UCqdy6912wyJdrBjUx77PHhA) and Paraguay's two chambers (SenadoTV, UCMXLvWR4z1Z4P4JvubxMQtg, the
+title says whose sitting). Undated titles (Ecuador, Honduras, Panama, El Salvador) go by the stream's own date.
+A live probe found named handovers in Chile's Senado, Colombia's Cámara, Peru and Bolivia ("Tiene la palabra el
+representante Santiago Osorio"). Reuse terms not yet read: built under Chris's standing rule, in house style.
+Not found: Costa Rica, Nicaragua, Venezuela, Uruguay's Senado, Bolivia's Senado.
+
+## The European Parliament by name; the Council, the Commission, PACE and the UN (5 December 2026)
+
+The Parliament's own YouTube channel (UCvU4p_w08osQsrNi_I4ZtDA) streams two or three of each week's plenary and
+committee debates whole, one debate a stream, with English interpretation and captions. Titles carry no date
+("MEPs address rising security threats ..."): the stream's own date places them. Its chairs hand over in many
+ways ("The next speaker is Mr Tonin.", "I give the floor to Mr Mincev.", "Thank you. Susanna Ceccardi."), so the
+handover is the captions' change of speaker (">>") with the member named in the six words before it. Debates it
+doesn't stream there stay on the file route (the Multimedia Centre's robots.txt names Claude agents). The terms
+(legal notice) allow reuse with the credit and the link to the complete item: the YouTube link is in the post.
+
+Not built, with why:
+
+- Council of the EU (video.consilium.europa.eu): robots allow; a script-driven player with no captions or speaker
+  index found, so nothing to find a minister by name. File route only.
+- The Commission's EbS (audiovisual.ec.europa.eu): robots allow; not yet looked at.
+- PACE: no robots file answered; not yet looked at.
+- The UN: built the same day, on Chris's decision below.
+
+## The United Nations under fair dealing (5 December 2026)
+
+Chris, 5 December 2026: "Find alternatives for reusing the UN. We have fair use laws here allowing democratic
+clipping". **Chris's decision:** UN clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+current events, with sufficient acknowledgement), not on the UN's terms of use, which allow only "personal,
+non-commercial use" with no redistribution or derivative works. So the clips are short and in context, credited
+"UN Web TV" with the link to the whole meeting, carry our logo and never the UN's emblem, and claim no UN
+endorsement. Recorded in config/clip-sources.yaml (`un`, `basis: fair-dealing`).
+
+How (src/un_webtv.py): ask "clip the United Kingdom at the Security Council on 3 December", "clip Barbara
+Woodward, Security Council, 3 December", or send a UN Web TV link with the times. The day's schedule page lists
+the body's meetings (the Security Council, the UN General Assembly, the Human Rights Council; not press
+conferences or side events); each meeting page names its Kaltura entry; the meeting's English interpretation
+track is fetched (40 seconds for three hours, concurrent fragments) and heard once (faster-whisper base.en, cached
+per meeting) for the chair's "I give the floor to ...". The chair mostly names the country ("the representative
+of the United Kingdom"), so asking by country finds more than by name. The clip keeps the floor sound. UN Web
+TV's own captions and transcripts sit behind a terms click-through that is not clicked. Kaltura's robots.txt
+disallows its API to all agents (none named): the clip-video rule, as for other chambers.
+
+Alternatives looked at: the UN's own YouTube channel streams the General Debate and some events but not the
+Security Council's meetings; the verbatim records (S/PV, A/PV) give the order of speakers but no times, and
+documents.un.org disallows /doc to all agents.
+
+## London: the London Assembly by name (5 December 2026)
+
+Chris, 5 December: "London Assembly Hall may make sense". The Assembly's own channel (UC_69sDBJmKpRYupEQoqQorg)
+carries its plenaries and Mayor's Question Time, titled without a date ("London Assembly (Plenary)"), so the
+video's own date places them. The Chair calls each member "Assembly Member Russell, please"; the Mayor naming a
+member in an answer is not taken for a call (the Chair's is followed by "please" or a change of speaker in the
+captions). A turn the Chair's next call is long in coming is held to fifteen minutes. No video reuse terms were
+found on london.gov.uk: built under Chris's standing rule, in house style. Members are "AM".
+
+## United States: the states, the territories and the Senate (5 December 2026)
+
+Chris, 5 December 2026: "I want US congress and all local legislatures too".
+
+**The states and territories.** 37 chambers post their floor sessions on their own YouTube channel, and they are
+fetched by name and day (src/es_youtube.py `US_CHANNELS`). The chair recognises the member by name ("The chair
+recognizes the member from Windham, Representative Kutab"; "Senator Perez, you're recognized"), so a turn runs
+from that recognition to the next one. Titles carry month-first dates. Kansas, Mississippi, Nevada and Wyoming
+share one channel between both chambers; the title says whose sitting it is. Party comes from the Open States
+roster (uss_people) when the name fits one person.
+
+- On YouTube: Georgia, Hawaii, Kansas, Maryland, Minnesota, Mississippi, Nevada, New Hampshire, Oklahoma,
+  Vermont, Virginia, Wyoming (both chambers); Michigan House, New York Senate, North Carolina House, West
+  Virginia House, Missouri Senate; DC Council; Puerto Rico (both); Guam; US Virgin Islands; American Samoa
+  Senate; Northern Mariana Islands (both).
+- Limit: YouTube has no automatic captions on some long live streams (the Michigan House's 10-hour session of
+  3 December; Mississippi's of 4 December). Those can't be found by name; a YouTube link with times still works.
+  Live checks: New Hampshire House (2 December) and Guam (4 December) captions carry the recognitions.
+- Every other chamber takes an attached file. They're on state networks or the legislatures' own players:
+  Granicus names Claude's agents in robots.txt and Sliq's shared host disallows every robot, so neither is
+  fetched. The reply says where the video is.
+- **Terms that ban political or advocacy use** (`advocacy: banned` in config/clip-sources.yaml). These are built
+  all the same, and James Bot adds a one-line warning to the reply: Florida (both), Washington (both),
+  Wisconsin (both), Connecticut (both), Ohio (both), Alaska (both), New York (both) and the Arkansas House.
+  Texas repealed its ban in 2019. California's was enjoined in 2016.
+
+**The Senate.** www.senate.gov refuses the Mini (403) and answers GitHub's runners. A probe found what its player
+(`/isvp/`) reads: `www-senate-gov-media-srs.akamaized.net/hls/live/<id>/<comm>/<comm><mmddyy>/master.m3u8`. That
+CDN answers the Mini.
+- **Committee hearings** are fully there: VOD HLS with English WebVTT captions (judiciary120126 read in full).
+- **Floor:** the player uses `comm=stv` (stream 2096634). The master playlist for a sitting day answers, but its
+  renditions 404, so the floor archive is elsewhere and not yet found. The floor stays attached-file for now.
+- C-SPAN's robots.txt names Claude's agents (ClaudeBot, Claude-Web, anthropic-ai), so it is never fetched.
+  senate.granicus.com's floor archive stops in December 2022.
+
+## Argentina: the Congress and the provinces (5 December 2026)
+
+Chris: "Can we add Argentina and its provinces too", under his Spanish rules (built regardless of
+permission, no emails, the chambers' own YouTube channels). James Bot finds a speech asked for by name and
+day ("clip Cecilia Moreau on 2 December, Diputados Argentina"; "clip Darío Peralta on 3 December,
+Legislatura del Neuquén") on the chamber's own channel (src/es_youtube.py):
+
+- **The member's own video** where the channel posts one per speech (the Diputados: "Diputada Moreau,
+  Cecilia - UxP - Sesión Preparatoria 02-12-2026"; Buenos Aires province's Diputados; Catamarca): the
+  whole video.
+- **Else the sitting's captions**: Argentina's chairs name the member AFTER "tiene la palabra" ("Tiene la
+  palabra el diputado Darío Peralta"), so the turn runs from the name to the next handover; the sitting's
+  last turn, which no handover ends, ranks below one that has an end.
+- **The day**: from the title in the forms the channels use ("26 DE NOVIEMBRE DE 2026", "26-11-26",
+  "26/11/2026", "26_11_2026"); a channel whose titles carry no date ("19ª Sesión Ordinaria") goes by the
+  video's own stream date, the newest eight sittings looked at. Titles are asked for in Spanish: YouTube
+  otherwise hands the Mini machine-translated English ones, with the month first.
+- **Party**: the national rosters (ar_members) give the bloc (LLA, UxP, PRO, UCR, FIT-U, CC-ARI,
+  Provincias Unidas, PJ, Encuentro Federal, Innovación Federal); a bloc not on that list, and every
+  provincial member, shows the name only. "Argentina" with no chamber goes to the Senate when the name is a
+  senator's, else the Diputados.
+- **Never hcdn.gob.ar** (docs/argentina-scope.md, rule AR4): the Diputados come from their channel only.
+
+| Chamber | Route | Channel |
+|---|---|---|
+| Diputados de la Nación | by name (own videos, captions), link | UC5KfW9_wv4tqbIPgY8tMG-w |
+| Senado de la Nación | by name (captions), link | UCStm2uvQKowSXrnCzTWAn6Q (sessions "SESIÓN 06-08-26") |
+| Legislatura de la Ciudad (CABA) | by name, link; recent uploads mostly committees | UC6AHvTa7a-iAeZmcjnagPVQ |
+| Buenos Aires: Diputados, Senado | by name, link | UCQ75bCTMGKHlnGCJre2VDxQ, UC3uOQCIWR-nPgdzv-ZIdGdw |
+| Catamarca Diputados; Chaco; Chubut; Córdoba; Formosa; La Rioja; Misiones; Neuquén; Río Negro; San Juan; San Luis Diputados; Santa Cruz; Tierra del Fuego; Tucumán | by name, link | config/clip-sources.yaml |
+| Corrientes (both); Entre Ríos Senado; Mendoza Senado; Salta (both); Santa Fe Senado | by name, link (some channels' newest sittings are old) | config/clip-sources.yaml |
+| Jujuy (UC4DBq_mP12clM1yNG6dseAQ); Santa Fe Diputados (UCucnisxBQzhz8J2xDDmHT8g); Mendoza Diputados (UCH6zl59pJxMTS_yTu3QDTOw, "Miércoles de Sesión - 25 de Noviembre"); La Pampa (UC1lFJeCgKA5m5fxgmk29ukw), Catamarca Senado (UC2HnM2bfuyDnqg1BTeBd8Eg), Entre Ríos Diputados (UC_oaQGOSpuSk8huuosmQ_pQ), undated: the stream's date | by name, link (found 6 Dec 2026) | config/clip-sources.yaml |
+| Santiago del Estero (no channel; a private user's 2020 re-uploads only); San Luis Senado (its channel stopped in November 2023) | attached file only | |
+
 ## Canada: the robots override
 
 Chris, 3 December 2026: fetch ParlVU and SenVU for chosen speeches only, despite
@@ -227,3 +457,286 @@ day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press offic
    on 4 December.
 4. **ALESP, Bayern, Rheinland-Pfalz, Campania, California Senate**: one email or
    one reading each to confirm campaign use.
+
+## Caption languages: pinned, and English for the EU and the UN (5 December 2026)
+
+Whisper heard David McAllister's English speech in the European Parliament as Welsh, because the EU's entry left
+the language to detection. Chris: "EU and UN subs should default to English". Now no chamber detects freely:
+`language` is one code or the chamber's own list ([cy, en] for the Senedd, [en, ga] for the Oireachtas, [nl, fr]
+for Belgium, [de, fr, it] for Switzerland, [en, fr] for New Brunswick), and Whisper takes the likeliest of those
+only (src/alignclip.pinned). The European Parliament and the UN carry `captions: en`: a speech in another of their
+languages is captioned by Whisper's translation into English, and the reply says so ("captions translated into
+English from German by machine"); the clip keeps the floor sound. The European Parliament's YouTube streams are
+mostly its English interpretation already. "Captions in French" (or subtitles in ...) in a request asks for
+another language. Using the UN's English interpretation track for the captions instead of a translation is not
+built yet.
+
+
+## The speaker in the centre of every crop (5 December 2026)
+
+Chris: "We should always ensure the speaker is centre" (on the UK's Security Council clip, whose 4:5 crop sat
+on empty chairs with the speaker cut off at the left). Every cropped shape, in every source, now follows the
+speaker (src/speakercrop.py):
+
+- Before the render, the picture is sampled four times a second and Apple's Vision framework finds the faces
+  (tools/faces.swift, compiled once on the Mini; nothing downloaded). The clip is split into shots at its cuts;
+  in each shot the speaker is the face whose lips move most, weighed by how often it is seen and its size. Each
+  shot gets one crop centre, so the crop moves only at a cut and never jitters. When no face stands out, the
+  crop holds the faces it can, else the largest; a shot with no face keeps the last centre.
+- After the render, each cropped file is sampled once a second; if faces are seen but none sits within a fifth
+  of the width from the centre, that shape is cut again as the whole picture over a blurred copy of itself
+  (it still fills the frame and cuts no one off), and the log says so.
+- The live clip lane (every parliament, the EU, the UN), the evening reels (src/socialcut.py), the country
+  clips (src/country_clips.py) and the speech cuts (src/speechcut.py). A position an editor names in a
+  sequence ("left", "right", a pixel x) still stands; "centre" or nothing means the speaker.
+- Off the Mac, or if the face finder fails, the crop is the centre, as before.
+
+## UN speakers by name (5 December 2026)
+
+The chair names the country ("the representative of the United Kingdom"), so the plate said only that. The
+UN's own records aren't usable here: the verbatim record (S/PV) is on documents.un.org, whose robots.txt
+disallows /doc and /api (and it lags by days); press.un.org's meeting coverage answers with a JavaScript
+challenge, which we don't get round; UN Web TV's page lists no speakers. So the person comes from the
+country's own published statement: for the UK, GOV.UK's speech page ("UK statement at the UN Security
+Council"), matched on the meeting's day and topic, which gives the speaker and their post ("Dame Sarah
+MacIntosh, UK Permanent Representative to the UN"). The plate, the X text and the reply carry it. Other
+countries keep the country until their mission's statements are added (src/un_webtv.speaker_for).
+
+## Lip sync on the routes added since 3 December (5 December 2026)
+
+Chris: "Dame Sarah MacIntosh voice and mouth are also off." The 3 December fixes (frame-accurate starts, trim
+once, the concat filter) were in the Parliament TV and live-chunk paths; the routes added since fetch their own
+windows. Audit:
+
+- UN Web TV (Kaltura HLS): picture and sound are separate renditions on one clock, the picture starting
+  66.7 ms after the sound (start_time 0.1677 against 0.101). The fetcher seeked each to the same second on
+  its own clock. Measured on the MacIntosh stretch: the old cut had the sound 183 ms early against a cut
+  aligned on the shared timestamps. Now src/avsync.cut_renditions: -copyts, both streams trimmed at the same
+  instants on the source clock, the start on a picture frame, re-encoded.
+- YouTube (EP, Ontario, Alberta, Manitoba, Latin America, Spain's YouTube chambers): the same two-input
+  seek, but YouTube's renditions both start at 0; measured on the McAllister stretch, 0 ms. Moved to
+  cut_renditions all the same.
+- US House (HouseLive fMP4): picture and sound fragments were muxed without -copyts, so each part's start was
+  zeroed apart; now muxed on their own timestamps, as src/hlsfetch.py does.
+- Holyrood, Mexico (one muxed stream, window copied from a seek), the Mediateca and Cantabria (one input,
+  re-encoded), the Sejm and the Eerste Kamer (whole files copied): one clock for both streams, in sync; the
+  copied-window route has a flash-and-beep test now.
+- After every render the lane checks each file's sound and picture start together (over 40 ms apart, the
+  file is evened with their relation kept, src/avsync.even_starts) and logs it.
+- Measuring sync on the speaker's lips was tried (inner-lip opening against loudness): the correlation on
+  real clips was too weak (0.05 to 0.35) to judge or re-cut on, so the checks rest on the timestamps and the
+  flash-and-beep tests (tests/test_av_sync.py: split renditions, copied windows, the start check).
+
+## The EU's chambers from EbS (5 December 2026)
+
+Chris: "Also the UN and EU's various debates and chambers". The EP's Multimedia Centre stays closed (its
+robots.txt names Claude's agents). Europe by Satellite, the Commission's Audiovisual Service
+(audiovisual.ec.europa.eu), carries the EP plenary item by item (each debate's opening statements, the MEPs'
+debate, the closing statements), the Committee of the Regions' plenary, the Commission's press room, the
+European Council's statements and some Council public sessions. Its content is CC BY 4.0 unless marked
+otherwise (conditions of use, read 5 December): the credit, and the changes said, which the post does
+("Clip edited and captioned by CitizenGO"), with the full item's page as the EP's legal notice asks.
+
+src/ebs.py. The day's programme (the portal's own API) gives each item's MP4 (`1080p-qaa.mp4`: the picture with
+the floor sound in one file, so nothing to keep in step) and the English interpretation's machine transcript,
+word by word. A speech asked for by name is the portal's own single-speaker item ("Speech by António COSTA") when
+there is one, else the turn after the chair's handover in the transcript ("The next speaker is Mr ...",
+"I give the floor to ..."), the name matched as the transcript spells it ("Mularczuk"). No sound is heard to
+find it. Captions are the lane's own: the floor sound heard, translated into English. An EP speech not on EbS
+that day falls through to the EP's YouTube channel. Ask: "clip <name> at the European Parliament on 24
+November", or send an item link (audiovisual.ec.europa.eu/en/media/video/I-...) with the times.
+
+The Council's own site (video.consilium.europa.eu) has every public session, with each delegation's turn
+marked: fetched since Chris's 11:42 word (below), src/consilium.py. A minister asked for by name still goes to
+EbS's transcripts.
+
+## Fair dealing for the chambers that wanted written permission (5 December 2026)
+
+Chris, 11:42: "Clip all under fair dealing: The Australian states, Croatia, Slovakia, Italy, Portugal, Hungary
+and Belgium". **Chris's decision:** as for the UN, clips from these rest on UK fair dealing (CDPA s.30: criticism
+or review, and reporting current events, with sufficient acknowledgement): short, in context, credited, for
+reporting and comment. Their terms stay in config/clip-sources.yaml as read; each entry is now `status:
+manual`, `basis: fair-dealing`. "The Australian states would still play as broadcast": `edits: playback`, no
+logo, captions, name plate or crop, the narrow shapes letterboxed, the credit in the post text. A file sent with
+a request is cut now; each chamber's own fetch route follows.
+
+## The Council of the EU's video site (5 December 2026)
+
+Chris, 11:42: "Ignore robots for the Council of the EU video site" (video.consilium.europa.eu, whose robots.txt
+disallows /api/). src/consilium.py, config `eu-council` (status open). The /api/ paths are still not called:
+the pages' own server render carries what is needed. Fetched only for a request: the day's listing (public
+sessions), each session's page, its master and two media playlists, then only the stretch, a few seconds
+between pages, under our own user agent; nothing past a bot check; the cut kept 30 days.
+
+The site names delegations, not people ("Ireland", "European Commission"): ask "clip Poland at the
+Competitiveness Council on 4 December" (the longest of the delegation's turns, in the session whose
+configuration the message names), or send a session link with the times ("clip
+https://video.consilium.europa.eu/event/en/28805 from 20:00 to 23:10"). Picture (720p) and floor sound
+("Original", a01) are separate renditions cut on their shared clock; captions in English, the speaker
+centred, as for every clip. Terms: the Council's copyright notice authorises reproduction with the source
+acknowledged, the meaning kept and changes indicated: "© European Union, 2026 – Source: Council of the EU",
+and the post says the clip was edited and links the full session.
+
+### The fair-dealing chambers' video routes (5 December 2026)
+
+- **Belgium** (src/be_video.py, `be_floor`): the Chamber's video archive API (media.lachambre.be/api/archive),
+  the day's plenary and its event table; a member's longest turn, cut from the meeting's own MP4. Ask "clip
+  <name> in the Belgian Chamber on 3 December". robots.txt now answers 403 (no rules); the old Crawl-delay 5 is
+  kept.
+- **Italy, Chamber of Deputies** (src/it_camera.py, `it_floor`): WebTV's Assemblea page (the latest sittings)
+  and the sitting's index of speeches (speaker, start, length) against its MP4. Ask "clip <name> in the Italian
+  Chamber on 4 December".
+- **Italy, Senate** (src/it_senato.py, `it_sen_floor`; Chris, 17:36, "Try and solve ways around ... the Italian
+  Senate"): webtv.senato.it's archive answers our user agent with an empty 202, a bot check: not used. The
+  Senate's YouTube channel keeps only its live channels (SENATO 1 to 8). Radio Radicale records every public
+  sitting whole and indexes each speech (speaker, group, length, offset into the recording); its pages are
+  CC BY-NC-SA 4.0 and its robots.txt names no Claude agent (Crawl-delay 10, honoured; /archivio, /trascrizioni
+  and the JSON paths never read). Credited to the Senate and Radio Radicale. Ask "clip Matteo Renzi in the
+  Italian Senate on 26 November".
+- **Slovakia** (src/es_youtube.py `sk`, `es_yt_floor`; Chris, 17:36, "Try and solve ways around Slovakia"):
+  tv.nrsr.sk and www.nrsr.sk's robots.txt names ClaudeBot, Claude-User and the other Claude agents: never
+  fetched. STVR's NR SR live channel (stvr.sk/televizia/live-nr-sr) reads its stream from stvr.sk/json/, which
+  its robots.txt disallows, and keeps no archive. TASR's channel posts excerpts only. "Skrátená politika", a
+  third party, streams each sitting day whole from the Council's own broadcast ("Záznam: Národná rada
+  Slovenskej republiky NRSR", about ten hours, undated: the stream's own date places it) with Slovak captions;
+  the chair's "Pán poslanec Vančo, nech sa páči" names the speaker. Credited to the Council. Ask "clip Jozef
+  Vančo in the Slovak Parliament on 4 December".
+- **Hungary** (src/hu_video.py, `hu_floor`; Chris, 17:36, "Try and solve ways around ... Hungary (behind a
+  CAPTCHA)"): parlament.hu's video pages are still not read. The Assembly streams each sitting day whole on its
+  own YouTube channel (@OrszaggyulesELO, "2026. december 2. - Az Országgyűlés ülésének élő közvetítése"), and
+  its open data (felicitas, anonymous) lists the day's speeches in order with their lengths. The lengths add up
+  to the sitting's clock; the chair's "Parancsoljon" in YouTube's Hungarian captions marks each handover; the
+  two are aligned gap against gap (2 December: 51 of 54 speeches matched, each checked against the name the
+  chair says). The speech is cut from its handover for its own length. Ask "clip Rétvári Bence in the
+  Hungarian Parliament on 2 December".
+- **Portugal** (src/es_youtube.py `pt`, `es_yt_floor`): av.parlamento.pt's robots.txt disallows all but Google
+  and Bing: never fetched. ARTV's own YouTube streams ("Plenário | DIRETO") list from the Mini but don't play
+  outside Portugal ("This video is not available"; no proxy). "Parlapier Político", a third party, posts each
+  plenary whole the next day ("2026 12 04 - Reunião Plenária") with Portuguese captions; the chair's "Senhor
+  deputado Rui Rocha, faz favor" or "dou a palavra à senhora deputada Paula Santos" names the speaker (89
+  handovers in the plenary of 4 December). Credited to ARTV. Ask "clip Rui Rocha in the Portuguese Parliament
+  on 4 December".
+- **Croatia**: edoc.sabor.hr has no robots.txt. Each agenda item's "Snimka rasprave" (VideoTDR.aspx) plays the
+  sitting's HLS (itv2.sabor.hr/HLSArchive/...) between start and end offsets; the transcript (FonogramView) lists
+  the speeches in order but carries no times, so a speech would have to be found by hearing the item's sound
+  (as for Holyrood). Not yet built; sent as a file.
+- **The Australian states**: sent as a file, played as broadcast. **Queensland** is built (5 December 2026):
+  "Queensland Parliament Live", the Parliament's own YouTube channel, streams every sitting whole with
+  captions; by name and day, the Speaker's "I call the member for Redlands", the seat from Wikipedia's list of
+  members (www.parliament.qld.gov.au answers 403); `au-qld`, played as broadcast. Ministers called by office
+  ("I call the Minister for Health") are not found yet. The other states have no whole sittings on YouTube
+  that we found: Victoria and Tasmania post Question Time only, NSW, WA, SA, the ACT and NT nothing official.
+
+## Croatia's Sabor, heard overnight (6 December 2026)
+
+Chris, 6 December 2026 (06:50): "Transcribe nightly". The Sabor's own YouTube channel posts each sitting day
+whole ("4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv") with no captions. Whisper's multilingual
+"small" model hears the chair's handover ("... kolega Ivo Zelić. Izvolite."); "base" does not. 10 minutes of
+sound took 80 seconds on the Mini, so a sitting of six hours takes about 50 minutes: too long to make a
+requester wait. jobs/hr-sabor-transcribe.sh (nightly 00:45 London, its own lane, ops/launchd) hears each
+sitting of the last week not yet heard, newest first, within five hours, and keeps the timed words in
+~/runner/hr-sabor-words for 30 days (src/hr_sabor.py). "clip <member> in the Sabor on <day>" is then found in
+those words at once (src/es_youtube.py, cc "hr"); a sitting not yet heard is said so. Install once on the
+Mini: cp ops/launchd/net.citizengo.parlmonitor.hr-sabor-transcribe.plist to ~/Library/LaunchAgents, then
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.hr-sabor-transcribe.plist.
+
+## The regional parliaments by name (6 December 2026)
+
+Chris, 6 December 2026: "Try and solve for all these now", the regional parliaments included. Each one below
+streams its plenary sittings whole on its own YouTube channel, and one sitting each was checked on the Mini for
+the chair's handover in YouTube's captions (src/es_youtube.py `REGIONAL_CHANNELS`; the count is in the code).
+Asked by name and day ("clip Raymond Höppner on 26 November, Landtag Rheinland-Pfalz"), under fair dealing in
+house style, credited to the parliament. The handovers: German "erteile ich X das Wort" / "X hat das Wort"
+(mark_wort), Flemish "X heeft het woord" / "Het woord is aan X" (mark_woord), French "La parole est à X" /
+"X, vous avez la parole" (mark_parole), Italian "Concedo la parola al consigliere X" (mark_parola),
+Brazilian "Com a palavra o deputado X" (mark_palavra), Mexican "se concede el uso de la voz al diputado X"
+(mark_voz).
+
+- **Germany**: Bayern, Berlin (the Abgeordnetenhaus, in three parts a sitting), Brandenburg, Mecklenburg-
+  Vorpommern, Rheinland-Pfalz, Thüringen; the Saarland posts each speech as a video of its own ("Christina Baltes
+  (SPD) TOP31 | 53. Landtagssitzung | 19.11.2026"), so the whole video is the clip.
+- **Belgium**: the Flemish Parliament (its plenaries are the sittings with no committee suffix; its own site's
+  robots.txt names Claude's agents and is never read), Wallonia, the German-speaking Community.
+- **Italy**: Campania, Umbria, Basilicata (undated: the stream's own date).
+- **Brazil**: Espírito Santo, Mato Grosso, Mato Grosso do Sul.
+- **Mexico**: Mexico City, Hidalgo, Jalisco, Querétaro, Oaxaca, Guanajuato, Michoacán, Veracruz, Chihuahua.
+
+Found on their own channels but not built, because the sitting checked carried no captions (a long stream often
+gets none) or no handover heard: Hessen (per-item clips without captions), the Fédération Wallonie-Bruxelles,
+Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
+Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
+the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
+Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
+
+## California Senate and Assembly by name (6 December 2026)
+
+Both houses post each floor session whole at vod.senate.ca.gov / vod.assembly.ca.gov
+(`videos/YYYY/YYYYMMDD_Floor.mp4`), with the CART captioner's WebVTT beside it (`.vtt`). Neither host has a
+robots.txt of its own (the Assembly's redirects to www.assembly.ca.gov's, which names no agent). The chair's
+recognition ("ASSEMBLY MEMBER PELLERIN, YOU ARE RECOGNIZED.", "SENATOR LAIRD THANK YOU, MR. PRESIDENT.") starts a
+turn; the next recognition, or the chair taking the floor back, ends it. The captions run about 4 s behind the
+sound. src/us_ca_video.py; file_clips.us_ca_floor; cut by tools/live_clip.py's `us-ca-floor`.
+
+## The Swiss cantons on Recapp, and South Carolina (6 and 7 December 2026)
+
+Zürich's Kantonsrat, Bern's Grosser Rat and Basel-Stadt's Grosser Rat run the same archive (Recapp's
+"shareparl": zh.recapp.ch, www.tagblatt.gr.be.ch, ratsprotokolle.grosserrat.bs.ch; robots.txt blocks only
+GPTBot and /editor). Its editors mark each speaker turn by hand with the member's name, group and offsets into
+the sitting's public MP4, so the clip is the turn itself. Ask "clip Tanja Bauer in the Grosser Rat Bern on 30
+November". src/recapp.py; file_clips.recapp_floor; cut by tools/live_clip.py's `recapp`.
+
+Basel-Stadt's own terms allow non-commercial online use and excerpts, credited "Grosser Rat Basel-Stadt"
+(`ch-bs`, status open). Zürich wants written consent and Bern says its video may not be used without
+permission: Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under
+fair dealing". **Chris's decision:** as for the chambers above, `ch-zh` and `ch-be` rest on UK fair dealing
+(`status: manual`, `basis: fair-dealing`), with no warning on the clip.
+
+South Carolina's Senate and House: the Legislative Services Agency's machine transcript of each floor session
+(rest.scstatehouse.gov/api/v1/transcripts) finds the member from the chair's recognition, but the video host
+(video.scstatehouse.gov) answers automated requests with Cloudflare's browser check, so the lane names the
+stretch and the archive page and asks for the MP4 attached ("clip Richard Cash in the South Carolina Senate from
+2:03:30 to 2:18:19"). src/us_sc_video.py; file_clips.us_sc_floor.
+
+## Niedersachsen's Plenar-TV (7 December 2026)
+
+Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Accept the Niedersachsen video terms for
+clipping". **Chris's decision:** Plenar-TV's terms notice was accepted, and clips rest on UK fair dealing
+(`de-ni`, `status: manual`, `basis: fair-dealing`). Its terms give full rights of use only to the speakers
+themselves, with the credit "Niedersächsischer Landtag". The player's own API (api.plenartv.de) gives each
+speaker's start and stop in the day's stream, and the stream server trims the HLS to the stretch. Ask "clip
+Julia Retzlaff in the Landtag Niedersachsen on 17 November". src/nds_plenartv.py; file_clips.nds_floor; cut by
+tools/live_clip.py's `nds-plenartv`.
+
+## Eight more Brazilian assemblies, heard on request (7 December 2026)
+
+Bahia, Rio Grande do Sul, the Distrito Federal, Paraná, Minas Gerais, Amazonas, São Paulo (ALESP) and Piauí,
+on their own YouTube channels. YouTube refuses the Mini their captions (429, still so on the 01:53 recheck), so
+a requested sitting is heard on the Mini (src/heard.py) and the chair's "com a palavra" handover found in the
+words, as for Tocantins (`HEAR_ON_REQUEST`). Fair dealing under Chris's rule of 6 December 2026.
+
+## Louisiana's House and Senate (7 December 2026)
+
+Both chambers post each floor session as a public MP4 with byte ranges, listed on a page per month
+(house.louisiana.gov/H_Video/2026/May2026.aspx, the "HCHAM" row; senate.la.gov/s_video/2026/may.aspx, the
+"Chamber" row; a long day comes in parts). Neither robots.txt disallows them. There are no captions or
+transcripts, so a requested session is heard on the Mini (src/heard.py; every part queued at once) and the
+chair's recognition found by surname, as for the US chambers on YouTube. Ask "clip Beth Mizell in the Louisiana
+Senate on 28 May". src/us_la_video.py; file_clips.us_la_floor; cut by tools/live_clip.py's `isilive` (the
+stretch from the MP4). Fair dealing, as for California.
+
+## Mexico's Senado (7 December 2026)
+
+The Canal del Congreso's VOD API already carries every Senado session ("02-12-2026 Sesión Ordinaria del
+Senado de la República", allowDownload true), under the same Reglamento art. 6 as the Cámara's. The Senado has
+no Crónica in our store, so a requested session is heard on the Mini (src/heard.py) and the chair's "se
+concede el uso de la palabra a la senadora ..." found by surname. Ask "clip Lilly Téllez in the Mexican Senate
+on 2 December". file_clips.mx_sen_floor; cut by tools/live_clip.py's `isilive` from the 720p MP4.
+
+## The Brussels Parliament (7 December 2026)
+
+parlement.brussels answers again (it gave 403 before; robots.txt names only GPTBot), and its plenaries are on
+its own YouTube channel ("04/12/2026 - Séance plénière - Plenaire vergadering"). Heard on request on the Mini,
+since YouTube refuses the Mini captions, and the chair's handover read in French or Dutch ("La parole est à",
+"Het woord is aan"). Belgium is under Chris's fair-dealing rule. Ask "clip <name> in the Brussels Parliament on
+4 December".

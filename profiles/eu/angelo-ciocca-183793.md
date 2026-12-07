@@ -18,7 +18,7 @@ Group spells, as the source dates them: ENF (7 July 2016 to 1 July 2019); ID (2 
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-05-10; thin (only 1 evidence item on record). 2023-05-10 QUESTION Drop in birth rate and abandonment of new-born babies: "Drop in birth rate and abandonment of new-born babies" [stance pass +1: Raises concern about falling birth rates and abandoned newborns; family-focused framing leans towards CitizenGO's positi; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (32)
 

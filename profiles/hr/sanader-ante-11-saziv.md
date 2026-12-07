@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HDZ: 16 May 2024 to 20 November 2026 (the Sabor's transcripts, seen in debate 83 time(s))
+- HDZ: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 84 time(s))
 
 ## Votes on our ground (20)
 
@@ -54,8 +54,8 @@ Every vote:
 
 ## Committees and groups (4)
 
-- **Committees:** Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Voditelj).
+- **Committees:** Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi); Odbor za Ustav, Poslovnik i politički sustav (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Voditelj).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

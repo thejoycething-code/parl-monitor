@@ -195,8 +195,15 @@ if [ "$NEED_SENATE" = "true" ] || [ "$NEED_STATES" = "true" ]; then
   # One run for both halves (the Mini waits once), while the Mini holds its
   # lock: GitHub's run is the only store writer meanwhile (tools/github_half.sh).
   source tools/github_half.sh
+  GITHUB_HALF_KEPT=
   if github_half us-weekly.yml -f senate_only="$NEED_SENATE" -f states_github="$NEED_STATES"; then
     echo "GitHub published its half (senate $NEED_SENATE, states $NEED_STATES)"
+    if [ "$NEED_SENATE" = "true" ]; then EFD_DONE=1; fi
+    if [ "$NEED_STATES" = "true" ]; then GH_STATES_MODE=github; fi
+  elif [ -n "${GITHUB_HALF_KEPT:-}" ]; then
+    # The half ran and staged its reads, then ended non-zero (a [gap] in its
+    # log, e.g. a senator not yet known): what it read is saved with this run.
+    echo "  [gap] GitHub's half (senate $NEED_SENATE, states $NEED_STATES) ended with gaps; what it read is saved with this run (see its run's log)"
     if [ "$NEED_SENATE" = "true" ]; then EFD_DONE=1; fi
     if [ "$NEED_STATES" = "true" ]; then GH_STATES_MODE=github; fi
   else

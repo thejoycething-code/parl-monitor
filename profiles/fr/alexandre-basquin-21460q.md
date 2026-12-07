@@ -21,7 +21,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 27 November 2026).
+- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 4 December 2026).
 
 ## Votes on our ground (64)
 

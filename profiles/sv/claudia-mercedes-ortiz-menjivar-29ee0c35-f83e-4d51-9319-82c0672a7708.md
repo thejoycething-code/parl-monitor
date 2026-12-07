@@ -9,18 +9,20 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 24 November 2026).
+- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 2 December 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (61)
 
-Recorded positions (59): “No Votado” 28, “NO” 22, “SI” 7, “ABST” 2.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 4, “NO” 2, “ABST” 1; free speech and civil liberties: “NO” 20, “No Votado” 16, “ABST” 1; religious freedom: “No Votado” 4, “SI” 1; marriage and family: “No Votado” 3, “SI” 2, “ABST” 1.
+Recorded positions (61): “No Votado” 28, “NO” 24, “SI” 7, “ABST” 2.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 4, “NO” 2, “ABST” 1; free speech and civil liberties: “NO” 22, “No Votado” 16, “ABST” 1; religious freedom: “No Votado” 4, “SI” 1; marriage and family: “No Votado” 3, “SI” 2, “ABST” 1.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | NO | VAMOS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F6935B4E-C313-495E-9681-923272B304A0.pdf) | free speech and civil liberties, tier 2 |
+| 24 Nov 2026 | NO | VAMOS (at the vote) | [PIEZA 1 A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7F024434-6751-4E33-9DDA-042C967ACD11.pdf) | free speech and civil liberties, tier 2 |
 | 21 Oct 2026 | NO | VAMOS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ED14CBA1-3013-4DC8-99CA-15A213D9A8D0.pdf) | free speech and civil liberties, tier 2 |
 | 21 Oct 2026 | No Votado | VAMOS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ECD91536-B8F3-4E36-BF1B-A41382C6DF49.pdf) | free speech and civil liberties, tier 2 |
 | 21 Oct 2026 | No Votado | VAMOS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ide…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5019FAA9-E916-4231-862C-BD54483FA14D.pdf) | religious freedom, tier 2 |
@@ -39,10 +41,8 @@ The latest 20:
 | 26 Mar 2026 | NO | VAMOS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/41524C47-2215-4717-8922-2E204A74B861.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Mar 2026 | No Votado | VAMOS (at the vote) | [COMISION POLITICA DICTAMEN #15 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Just…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/15D3A87B-7DDF-4890-9052-F8AE9ADCCD0A.pdf) | sex-based rights, tier 2 |
 | 24 Feb 2026 | No Votado | VAMOS (at the vote) | [Pieza 2A Dispensa de Tramites: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9BC037B-E275-4AE9-BF91-7D191400212C.pdf) | free speech and civil liberties, tier 2 |
-| 24 Feb 2026 | NO | VAMOS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 23 Dec 2025 | NO | VAMOS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

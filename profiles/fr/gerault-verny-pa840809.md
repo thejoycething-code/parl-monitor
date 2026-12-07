@@ -16,8 +16,9 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -60,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 28 June 2025).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 7 April 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 27 October 2026); Industries de défense (Membre, since 7 April 2025); Vigne, vin et œnologie (Membre, since 7 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -90,6 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 3 of 13 sitting(s) (3 excused or with a reason given), 2025-06-03 to 2025-06-25.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-01-28 to 2025-02-19.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

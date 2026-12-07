@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Jan 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de… | free speech and civil liberties, tier 1 |
+| 26 Jan 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de… · their vote meant: yes: the Assembly confirmed its original text of articles 1 and 2 of the Communication Law reform, rejecting the President's objection (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 14 Feb 2019 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el al… | free speech and civil liberties, tier 1 |
 | 14 Feb 2019 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ra… | free speech and civil liberties, tier 1 |
 | 14 Feb 2019 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |

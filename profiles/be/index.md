@@ -1,6 +1,6 @@
 # Belgium: member profiles
 
-Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 537 with a record on our ground (a profile each); 223 vote(s) on our ground in the store.
+Store read 5 December 2026. 597 member(s) listed (sitting, or with a record), 537 with a record on our ground (a profile each); 223 vote(s) on our ground in the store.
 11 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
@@ -8,7 +8,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Aerts Staf](aerts-staf-07757.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 15 | 8 |  | 3 area(s) |
 | Alice Bernard | PVDA-PTB | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
 | Allessia Claes | N-VA | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
-| [Almaci Meyrem](almaci-meyrem-01189.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 56 | 118 | 8 |  | 7 area(s) (6 auto) |
+| [Almaci Meyrem](almaci-meyrem-01189.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 56 | 118 | 8 |  | 7 area(s) (2 speech, 4 auto) |
 | An Capoen | N-VA | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
 | Andries Gryffroy | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
 | Andy Pieters | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
@@ -108,7 +108,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [D'Amico Roberto](d-amico-roberto-07182.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 74 | 2 |  | 5 area(s) (1 speech, 2 auto) |
 | [D'Haese Christoph](d-haese-christoph-06907.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 145 | 9 |  | 9 area(s) (2 speech, 6 auto) |
 | [D'haeseleer Guy](d-haeseleer-guy-00912.md) |  | Chambre / Kamer |  | in the source: legislature 50, 51, 52, 53 | 52 |  |  | 6 area(s) (6 auto) |
-| [Daems Greet](daems-greet-07048.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 71 | 3 |  | 6 area(s) (2 speech, 2 auto) |
+| [Daems Greet](daems-greet-07048.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 71 | 4 |  | 6 area(s) (2 speech, 2 auto) |
 | [Daems Hendrik](daems-hendrik-00450.md) |  | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52 | 18 |  |  |  |
 | [Daenen Nele](daenen-nele-07991.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 17 |  |  | 4 area(s) (1 auto) |
 | [Daerden Frédéric](daerden-frederic-06731.md) | PS | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 67 | 1 |  | 7 area(s) (5 auto) |
@@ -142,7 +142,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [De Ridder Minneke](de-ridder-minneke-06146.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 12 |  |  | 3 area(s) (3 auto) |
 | [De Roover Peter](de-roover-peter-06588.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 136 | 2 |  | 8 area(s) (1 speech, 6 auto) |
 | [De Schamphelaere Mia](de-schamphelaere-mia-00956.md) |  | Chambre / Kamer |  | in the source: legislature 52 | 18 |  |  |  |
-| [De Smet François](de-smet-francois-07100.md) | DéFI | Chambre / Kamer |  | in the source: legislature 55, 56 | 77 | 21 |  | 9 area(s) (3 speech, 4 auto) |
+| [De Smet François](de-smet-francois-07100.md) | DéFI | Chambre / Kamer |  | in the source: legislature 55, 56 | 77 | 21 |  | 9 area(s) (4 speech, 3 auto) |
 | [De Spiegeleer Pieter](de-spiegeleer-pieter-07339.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 56 |  |  | 4 area(s) (4 auto) |
 | [De Vreese Maaike](de-vreese-maaike-07655.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 15 | 3 |  | 4 area(s) (1 speech, 1 auto) |
 | [De Vriendt Joris](de-vriendt-joris-o975.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 18 |  |  | 4 area(s) (1 speech, 3 auto) |
@@ -152,7 +152,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [De Wit Sophie](de-wit-sophie-06141.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 185 | 17 |  | 9 area(s) (8 auto) |
 | [De Witte Kim](de-witte-kim-07861.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 16 |  |  | 4 area(s) (2 auto) |
 | Debby Burssens | PVDA-PTB | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
-| [Deborsu Charlotte](deborsu-charlotte-08138.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 2 |  |  |  |
+| [Deborsu Charlotte](deborsu-charlotte-08138.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 2 |  |  | 1 area(s) (1 speech) |
 | [Dedecker Jean-Marie](dedecker-jean-marie-00954.md) | INDEP | Chambre / Kamer |  | in the source: legislature 52, 53, 55, 56 | 131 |  |  | 6 area(s) (2 speech, 3 auto) |
 | [Dedecker Peter](dedecker-peter-06027.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54 | 101 |  |  | 5 area(s) (5 auto) |
 | [Dedonder Ludivine](dedonder-ludivine-06336.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 32 | 15 |  | 3 area(s) (2 auto) |
@@ -179,7 +179,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Depraetere Melissa](depraetere-melissa-07494.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 59 |  |  | 5 area(s) (5 auto) |
 | [Dermagne Pierre-Yves](dermagne-pierre-yves-07674.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 13 | 8 |  | 2 area(s) (1 auto) |
 | [Deseyn Roel](deseyn-roel-01030.md) |  | Chambre / Kamer |  | in the source: legislature 50, 51, 52, 53, 54 | 97 |  |  | 7 area(s) (7 auto) |
-| [Désir Caroline](desir-caroline-01298.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 12 | 18 |  | 3 area(s) (1 auto) |
+| [Désir Caroline](desir-caroline-01298.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 12 | 18 |  | 4 area(s) (1 speech, 1 auto) |
 | [Destrebecq Olivier](destrebecq-olivier-01274.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53 | 59 |  |  | 5 area(s) (5 auto) |
 | [Detiège Maya](detiege-maya-01067.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54 | 99 |  |  | 7 area(s) (7 auto) |
 | [Devin Laurent](devin-laurent-06325.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54 | 111 |  |  | 8 area(s) (8 auto) |
@@ -204,7 +204,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Dufrane Anthony](dufrane-anthony-06327.md) | MR | Chambre / Kamer |  | in the source: legislature 53, 56 | 31 |  |  | 4 area(s) (2 auto) |
 | [Dumery Daphné](dumery-daphne-06086.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54 | 90 |  |  | 6 area(s) (6 auto) |
 | [Eerdekens Claude](eerdekens-claude-00057.md) |  | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52 | 14 |  |  |  |
-| [Eggermont Natalie](eggermont-natalie-08040.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 16 | 2 |  | 4 area(s) (1 auto) |
+| [Eggermont Natalie](eggermont-natalie-08040.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 16 | 3 |  | 5 area(s) (1 speech, 1 auto) |
 | [El Yakhloufi Achraf](el-yakhloufi-achraf-07733.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 16 | 2 |  | 5 area(s) (1 speech, 1 auto) |
 | Elhadj Moussa Diallo | Les Engagés | Sénat / Senaat | Door het Parlement van de Franse Gemeenschap uit de Franse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
 | [Emmery Isabelle](emmery-isabelle-06255.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 41 |  |  | 5 area(s) (5 auto) |
@@ -221,7 +221,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Frédéric André](frederic-andre-00889.md) |  | Chambre / Kamer |  | in the source: legislature 49, 50, 51, 52, 53, 54 | 120 |  |  | 8 area(s) (8 auto) |
 | [Freilich Michael](freilich-michael-07022.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 72 | 4 |  | 8 area(s) (2 speech, 3 auto) |
 | [Friart Benoît](friart-benoit-06663.md) |  | Chambre / Kamer |  | in the source: legislature 54, 55 | 68 |  |  | 4 area(s) (4 auto) |
-| [Gabriëls Katja](gabriels-katja-06885.md) | Anders. | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 134 | 15 |  | 8 area(s) (4 speech, 4 auto) |
+| [Gabriëls Katja](gabriels-katja-06885.md) | Anders. | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 134 | 15 |  | 8 area(s) (5 speech, 3 auto) |
 | Gaëtan Van Goidsenhoven | MR | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
 | [Galant Isabelle](galant-isabelle-06665.md) |  | Chambre / Kamer |  | in the source: legislature 54, 55 | 40 |  |  | 3 area(s) (3 auto) |
 | [Galant Jacqueline](galant-jacqueline-01057.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 53 | 68 |  |  | 6 area(s) (6 auto) |
@@ -272,7 +272,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | Ine Tombeur | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
 | [Ingels Yngvild](ingels-yngvild-07481.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 60 |  |  | 4 area(s) (4 auto) |
 | [Jabour Mohammed](jabour-mohammed-06256.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 34 |  |  | 6 area(s) (6 auto) |
-| [Jacquet Farah](jacquet-farah-08131.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 3 area(s) (1 auto) |
+| [Jacquet Farah](jacquet-farah-08131.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 3 area(s) (1 auto) |
 | [Jadin Kattrin](jadin-kattrin-01207.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55 | 138 | 14 |  | 7 area(s) (2 speech, 5 auto) |
 | [Jadot Eric](jadot-eric-01301.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53 | 49 |  |  | 6 area(s) (6 auto) |
 | [Jadoul Pierre](jadoul-pierre-08142.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 17 |  |  | 4 area(s) (1 auto) |
@@ -309,7 +309,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Lalieux Karine](lalieux-karine-00988.md) |  | Chambre / Kamer |  | in the source: legislature 50, 51, 52, 53, 54 | 128 |  |  | 9 area(s) (6 speech, 3 auto) |
 | [Lamarti Fatima](lamarti-fatima-07990.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 17 |  |  | 4 area(s) (1 auto) |
 | [Lambert Marie-Claire](lambert-marie-claire-01049.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 53 | 64 |  |  | 5 area(s) (5 auto) |
-| [Lambrecht Annick](lambrecht-annick-06785.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 54, 56 | 59 |  |  | 6 area(s) (3 auto) |
+| [Lambrecht Annick](lambrecht-annick-06785.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 54, 56 | 59 |  |  | 6 area(s) (1 speech, 2 auto) |
 | [Landuyt Renaat](landuyt-renaat-00639.md) |  | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 52, 53 | 66 |  |  | 6 area(s) (6 auto) |
 | [Lanjri Nahima](lanjri-nahima-01042.md) | cd&v | Chambre / Kamer |  | in the source: legislature 51, 53, 54, 55, 56 | 184 | 56 |  | 8 area(s) (1 speech, 7 auto) |
 | [Laruelle Sabine](laruelle-sabine-01058.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 53 | 4 |  |  | 2 area(s) (2 auto) |
@@ -351,7 +351,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | Mauro Michielsen | Vooruit | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
 | [Mayeur Yvan](mayeur-yvan-00542.md) |  | Chambre / Kamer |  | in the source: legislature 48, 50, 51, 52, 53 | 43 |  |  | 5 area(s) (5 auto) |
 | [Meire Laurence](meire-laurence-06333.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 35 |  |  | 6 area(s) (6 auto) |
-| [Merckx Sofie](merckx-sofie-07181.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 75 | 5 |  | 9 area(s) (4 speech, 3 auto) |
+| [Merckx Sofie](merckx-sofie-07181.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 75 | 6 |  | 9 area(s) (4 speech, 3 auto) |
 | [Mertens Peter](mertens-peter-07047.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 68 | 1 |  | 7 area(s) (1 speech, 4 auto) |
 | [Metsu Koen](metsu-koen-06591.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 126 | 6 |  | 6 area(s) (5 auto) |
 | [Meuleman Brent](meuleman-brent-06898.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 17 |  |  | 4 area(s) (1 auto) |
@@ -364,7 +364,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Moons Kurt](moons-kurt-07963.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 16 | 1 |  | 4 area(s) (1 auto) |
 | [Moriau Patrick](moriau-patrick-00786.md) |  | Chambre / Kamer |  | in the source: legislature 49, 50, 51, 52, 53 | 21 |  |  | 3 area(s) (3 auto) |
 | [Mortelmans Jan](mortelmans-jan-00914.md) |  | Chambre / Kamer |  | in the source: legislature 50, 51, 52 | 18 |  |  |  |
-| [Moscufo Nadia](moscufo-nadia-07270.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 54 | 5 |  | 5 area(s) (3 speech, 2 auto) |
+| [Moscufo Nadia](moscufo-nadia-07270.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 54 | 6 |  | 5 area(s) (3 speech, 2 auto) |
 | [Mouton Rosaline](mouton-rosaline-06108.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 34 |  |  | 6 area(s) (6 auto) |
 | [Moutquin Simon](moutquin-simon-06534.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 55 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Moyaers Bert](moyaers-bert-07220.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 14 |  |  |  |
@@ -415,10 +415,10 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Ramlot Carmen](ramlot-carmen-07288.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 16 | 4 |  | 4 area(s) (1 auto) |
 | [Raskin Wouter](raskin-wouter-06498.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 121 | 2 |  | 7 area(s) (6 auto) |
 | [Ravyts Kurt](ravyts-kurt-07485.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 72 |  |  | 4 area(s) (3 auto) |
-| [Reuter Florence](reuter-florence-01217.md) | MR | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 87 | 9 |  | 7 area(s) (5 auto) |
+| [Reuter Florence](reuter-florence-01217.md) | MR | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 87 | 9 |  | 8 area(s) (1 speech, 5 auto) |
 | [Reynaert Vicky](reynaert-vicky-07490.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 43 |  |  | 5 area(s) (4 speech, 1 auto) |
 | [Reynders Didier](reynders-didier-00742.md) |  | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52, 53, 54, 55 | 3 |  |  | 1 area(s) (1 auto) |
-| [Ribaudo Julien](ribaudo-julien-08170.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 17 | 1 |  | 4 area(s) (1 auto) |
+| [Ribaudo Julien](ribaudo-julien-08170.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 17 | 2 |  | 4 area(s) (1 auto) |
 | [Rigot Hervé](rigot-herve-07263.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 64 |  |  | 4 area(s) (2 speech, 2 auto) |
 | [Roggeman Tomas](roggeman-tomas-07369.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 62 |  |  | 4 area(s) (4 auto) |
 | [Rohonyi Sophie](rohonyi-sophie-07102.md) |  | Chambre / Kamer |  | in the source: legislature 55 | 61 |  |  | 3 area(s) (2 speech, 1 auto) |
@@ -431,7 +431,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Samyn Ellen](samyn-ellen-07076.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 60 | 7 |  | 9 area(s) (5 speech, 3 auto) |
 | [Schepmans Françoise](schepmans-francoise-01083.md) |  | Chambre / Kamer |  | in the source: legislature 54 | 61 |  |  | 5 area(s) (5 auto) |
 | [Schiltz Willem-Frederik](schiltz-willem-frederik-01218.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53 | 60 |  |  | 4 area(s) (4 auto) |
-| [Schlitz Sarah](schlitz-sarah-06722.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 75 | 14 |  | 9 area(s) (3 speech, 4 auto) |
+| [Schlitz Sarah](schlitz-sarah-06722.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 75 | 14 |  | 9 area(s) (5 speech, 2 auto) |
 | [Schoofs Bert](schoofs-bert-00915.md) |  | Chambre / Kamer |  | in the source: legislature 50, 51, 52, 53 | 60 |  |  | 5 area(s) (5 auto) |
 | [Schryvers Katrien](schryvers-katrien-01176.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52 | 8 |  |  |  |
 | [Schyns Marie-Martine](schyns-marie-martine-01272.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53 | 34 |  |  | 1 area(s) (1 auto) |
@@ -499,7 +499,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Van Daele Lieve](van-daele-lieve-01263.md) |  | Chambre / Kamer |  | in the source: legislature 52 | 18 |  |  |  |
 | [Van de Velde Robert](van-de-velde-robert-01239.md) |  | Chambre / Kamer |  | in the source: legislature 52, 54 | 60 |  |  | 3 area(s) (3 auto) |
 | [Van den Bergh Jef](van-den-bergh-jef-01131.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55 | 185 | 6 |  | 8 area(s) (8 auto) |
-| [Van den Bosch Annik](van-den-bosch-annik-08169.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 17 | 1 |  | 4 area(s) (1 auto) |
+| [Van den Bosch Annik](van-den-bosch-annik-08169.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 17 | 2 |  | 4 area(s) (1 auto) |
 | [Van den Bossche Freya](van-den-bossche-freya-01074.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52 | 12 |  |  |  |
 | [Van Den Ende Annick](van-den-ende-annick-06421.md) |  | Chambre / Kamer |  | in the source: legislature 53 | 7 |  |  | 2 area(s) (2 auto) |
 | [Van den Eynde Francis](van-den-eynde-francis-00658.md) |  | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52 | 13 |  |  |  |
@@ -596,7 +596,7 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 | [Wollants Bert](wollants-bert-06147.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 179 | 4 |  | 7 area(s) (6 auto) |
 | [Wouters Veerle](wouters-veerle-06401.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54 | 112 |  |  | 6 area(s) (1 speech, 5 auto) |
 | [Yalçin Hilâl](yalcin-hilal-01241.md) |  | Chambre / Kamer |  | in the source: legislature 52 | 8 |  |  |  |
-| [Yigit Ayse](yigit-ayse-07672.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 12 | 2 |  | 3 area(s) (1 auto) |
+| [Yigit Ayse](yigit-ayse-07672.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 12 | 3 |  | 3 area(s) (1 auto) |
 | [Yüksel Veli](yuksel-veli-06022.md) |  | Chambre / Kamer |  | in the source: legislature 54 | 55 |  |  | 4 area(s) (4 auto) |
 | Yves Buysse | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
 | [Yzermans Alain](yzermans-alain-o2433.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 8 | 2 |  | 3 area(s) (2 auto) |
@@ -612,5 +612,5 @@ Store read 28 November 2026. 597 member(s) listed (sitting, or with a record), 5
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-be.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/be-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; be-legislatures read 14 November 2026: the Chamber's member list of each legislature from the 48th; no seat dates). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; be-commissies read 2026-11-28 (1067 row(s)); be-ipu-sections read 2026-11-28 (132 row(s)); be-mandaten read 2026-11-28 (1066 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 4 row(s) named no listed member and are not shown.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; be-commissies read 2026-12-05 (1067 row(s)); be-ipu-sections read 2026-11-28 (132 row(s)); be-mandaten read 2026-12-05 (1066 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 4 row(s) named no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

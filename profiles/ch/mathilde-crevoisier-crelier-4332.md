@@ -19,7 +19,7 @@ Party spells, as the source dates them: SP (15 December 2022 to now).
 
 ## 5CA placement
 
-- assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
 - religious freedom (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-05; weak (automatic verdict, not signed off)).
@@ -74,16 +74,17 @@ The latest 20:
 
 ## Committees and groups (34)
 
-- **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Büro Ständerat (2. Vizepräsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Präsidium des Ständerates (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der französischen Sprache (Mitglied); RK-S Subkommission Einen Pacs für die Schweiz (Mitglied).
+- **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Büro Ständerat (1. Vizepräsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Präsidium des Ständerates (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der französischen Sprache (Mitglied); RK-S Subkommission Einen Pacs für die Schweiz (Mitglied).
 - **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Aktive Mobilität (Mitglied); Auslandschweizer (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Film (Mitglied); Frauen (Mitglied); Gebärdensprache (Président/e); Klima (Coprésident/e); Koloniale Schweiz (Mitglied); Konsumenteninformation und -schutz (Mitglied); Landesausstellung (Mitglied); Mehrsprachigkeit CH (Président/e); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Polarregionen (Mitglied); Schweiz - Armenien (Mitglied); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Sport (Mitglied); Uhrenindustrie (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Französischen Parlament (Präsident/in); Verwaltungsdelegation (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+| Stiftung | Fondation SemraPlus pour les enfants malades en République d'Arménie | Mitglied | ehrenamtlich |  |
 | Stiftung | Théatre du Jura | Mitglied | ehrenamtlich |  |
 | Verein | aeesuisse Jura | Präsident(in) | ehrenamtlich |  |
 | Verein | Parc naturel régional du Doubs | Präsident(in) | ehrenamtlich |  |
@@ -94,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 716 of 729 recorded vote(s) (13 absent), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 675 of 688 recorded vote(s) (13 absent), 2025-12-03 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

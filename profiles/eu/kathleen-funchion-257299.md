@@ -20,14 +20,14 @@ Party spells, as the source dates them: Sinn Féin (SF) (16 July 2024 to now).
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (851)
 
 Recorded positions (851): “favor” 474, “against” 323, “abstention” 54.
 By area (every vote): abortion: “favor” 140, “against” 40, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 1; sex-based rights: “favor” 77, “against” 35, “abstention” 19; parental rights and education: “favor” 71, “against” 3, “abstention” 1; free speech and civil liberties: “favor” 338, “against” 269, “abstention” 48; religious freedom: “against” 105, “favor” 75, “abstention” 13; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1; prostitution and trafficking: “against” 1; organ donation: “favor” 18, “against” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 797 vote(s): with their party's majority 781, against it 16.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 22, against us 47 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 29, against us 55 (83 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

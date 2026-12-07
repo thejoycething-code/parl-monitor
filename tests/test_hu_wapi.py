@@ -679,3 +679,35 @@ class Agenda(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RepairXmlTests(unittest.TestCase):
+    """3 December 2026: speech replies with HTML entities and bare ampersands."""
+
+    def test_html_entities_and_bare_ampersands_are_repaired(self):
+        import xml.etree.ElementTree as ET
+        from src import hu_wapi
+        raw = ('<?xml version="1.0" encoding="UTF-8"?><felszolalas><szoveg>'
+               'K&H-botrány &ndash; 5 &lt; 6 &nbsp;&amp; &#233; &bogus; \x0b'
+               '</szoveg></felszolalas>').encode("utf-8")
+        with self.assertRaises(ET.ParseError):
+            ET.fromstring(raw)
+        text = ET.fromstring(hu_wapi.repair_xml(raw)).find("szoveg").text
+        self.assertEqual(text, "K&H-botrány – 5 < 6  & é &bogus; ")
+
+
+class FlattenSpeechBodyTests(unittest.TestCase):
+    """6 December 2026: 446 speeches of the 2014-18 term carry page-number
+    spans opened and never closed inside the speech text."""
+
+    def test_the_real_reply_parses_once_its_body_is_flattened(self):
+        import xml.etree.ElementTree as ET
+        from src import hu_wapi
+        raw = fixture("felszolalas-ckl-40-uln-200-felsz-58-unclosed-span.xml", "rb")
+        with self.assertRaises(ET.ParseError):
+            ET.fromstring(hu_wapi.repair_xml(raw))
+        root = ET.fromstring(hu_wapi.repair_xml(hu_wapi.flatten_speech_body(raw)))
+        paras = [p.text for p in root.find("felsz_szovege")]
+        self.assertTrue(paras[0].startswith("MIRKÓCZKI ÁDÁM, a Jobbik képviselőcsoportja részéről"))
+        self.assertGreater(len(paras), 3)
+        self.assertEqual(root.findtext("felsz_oka"), "vezérszónoki felszólalás")

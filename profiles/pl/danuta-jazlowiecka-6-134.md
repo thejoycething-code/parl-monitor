@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (137): “NO” 84, “YES” 48, “ABSENT” 4, “VOTE\_VALID” 1.
 By area (every vote): parental rights and education: “NO” 64, “YES” 24, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 20, “YES” 20, “ABSENT” 3; marriage and family: “YES” 3, “ABSENT” 1; prostitution and trafficking: “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 131, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

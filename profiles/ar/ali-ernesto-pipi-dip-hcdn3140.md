@@ -1,15 +1,15 @@
-# ALI, ERNESTO "PIPI"
+# ALI, ERNESTO PIPI
 
 Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
 
-- **Party:** PRIMERO SAN LUIS; latest seen in the member list
+- **Party:** Primero San Luis; latest seen in the member list
 - **Constituency or region:** SAN LUIS
 - **Status:** sitting, on the source's current list
 - **Source id:** `dip/HCDN3140`
 
 ## Length of service
 
-- **Serving since:** at least 10 December 2023 (Cámara de Diputados; PRIMERO SAN LUIS; the current unbroken run of periods, as the source dates them)
+- **Serving since:** at least 31 January 2024 (Cámara de Diputados; Primero San Luis; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -25,15 +25,15 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Aug 2024 | NEGATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 13 AL 1…](https://votaciones.hcdn.gob.ar/pdf/acta/5294) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | AFIRMATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 12.](https://votaciones.hcdn.gob.ar/pdf/acta/5293) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | NEGATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 7 AL 11.](https://votaciones.hcdn.gob.ar/pdf/acta/5292) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | AFIRMATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 6.](https://votaciones.hcdn.gob.ar/pdf/acta/5291) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | NEGATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 5.](https://votaciones.hcdn.gob.ar/pdf/acta/5290) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | AFIRMATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 4.](https://votaciones.hcdn.gob.ar/pdf/acta/5289) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | AUSENTE | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | NEGATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
-| 14 Aug 2024 | NEGATIVO | PRIMERO SAN LUIS (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 13 AL 1…](https://votaciones.hcdn.gob.ar/pdf/acta/5294) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 12.](https://votaciones.hcdn.gob.ar/pdf/acta/5293) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ARTS. 7 AL 11.](https://votaciones.hcdn.gob.ar/pdf/acta/5292) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 6.](https://votaciones.hcdn.gob.ar/pdf/acta/5291) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 5.](https://votaciones.hcdn.gob.ar/pdf/acta/5290) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AFIRMATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 4.](https://votaciones.hcdn.gob.ar/pdf/acta/5289) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | AUSENTE | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
+| 14 Aug 2024 | NEGATIVO | Primero San Luis (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
 
 ## Attendance
 

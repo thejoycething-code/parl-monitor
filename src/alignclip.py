@@ -38,8 +38,42 @@ def _model(model_size):
     return _MODELS[model_size]
 
 
+HEARD = {}            # the last recording heard: {"language", "translated"} (for the reply's note)
+
+
+def choose_language(probs, allowed):
+    """Whisper's [(language, probability)] -> the likeliest of the chamber's languages (Whisper once heard
+    an English speech in the European Parliament as Welsh: detection is never left open)."""
+    allowed = [a for a in allowed if a]
+    ranked = sorted(probs or [], key=lambda lp: -lp[1])
+    return next((lang for lang, _p in ranked if lang in allowed), allowed[0])
+
+
+def pinned(model, wav_path, language, captions=None):
+    """-> (language, task) for Whisper. `language` is a code ("en"), the chamber's languages (["cy", "en"]:
+    the likeliest of them is taken, never one outside them) or None (any: the old detection). `captions`
+    "en" asks for English captions whatever is spoken: a speech in another language is translated."""
+    langs = [language] if isinstance(language, str) else list(language or [])
+    if len(langs) == 1 and not captions:
+        return langs[0], "transcribe"
+    if hasattr(model, "detect_language"):
+        _l, _p, probs = model.detect_language(_audio(wav_path))
+    else:
+        _segments, info = model.transcribe(wav_path, language=None, beam_size=1)
+        probs = getattr(info, "all_language_probs", None) or [(info.language, info.language_probability)]
+    spoken = choose_language(probs, langs) if langs else max(probs, key=lambda lp: lp[1])[0]
+    if captions and spoken != captions:
+        return spoken, "translate" if captions == "en" else "transcribe"
+    return spoken, "transcribe"
+
+
+def _audio(wav_path):
+    from faster_whisper.audio import decode_audio
+    return decode_audio(wav_path)
+
+
 def transcribe(media_path, wav_path, ffmpeg, model_size="small.en", words_json=None, log=print,
-               language="en"):
+               language="en", captions=None):
     """-> [(word, start_s, end_s)] for the whole recording; cached as JSON.
 
     `language` (additive, 11 October 2026, for the new countries' speech clips,
@@ -51,7 +85,9 @@ def transcribe(media_path, wav_path, ffmpeg, model_size="small.en", words_json=N
         return [tuple(w) for w in json.load(open(words_json))]
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", media_path, "-vn", "-ac", "1", "-ar", "16000", wav_path], check=True, stdin=subprocess.DEVNULL)
     model = _model(model_size)
-    segments, _info = model.transcribe(wav_path, word_timestamps=True, language=language, beam_size=3)
+    lang, task = pinned(model, wav_path, language, captions)
+    HEARD.update({"language": lang, "translated": task == "translate"})
+    segments, _info = model.transcribe(wav_path, word_timestamps=True, language=lang, beam_size=3, task=task)
     words = []
     for s in segments:
         for w in s.words or []:

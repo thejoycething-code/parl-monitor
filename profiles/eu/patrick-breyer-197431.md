@@ -17,8 +17,8 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 ## 5CA placement
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
-- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-05; thin (only 1 evidence item on record). 2023-11-03 QUESTION Chat Control 1.0 Regulation (EU) 2021/1232: "Chat Control 1.0 Regulation (EU) 2021/1232" [stance pass +0: Question on the Chat Control 1.0 interim regulation; the title alone gives no clear direction on the underlying question; automatic, not signed off]; 2023-10-05 SPEECH (passage) The new European strategy for a better internet for kids (BI: "Madam President, The best way to protect kids and teens online is to listen to them and respect thei" [stance pass +2: Rejects chat control scanning of private chats and age-based social media bans as censorship.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-05; thin (only 1 evidence item on record). 2023-11-03 QUESTION Chat Control 1.0 Regulation (EU) 2021/1232: "Chat Control 1.0 Regulation (EU) 2021/1232" [stance pass +0: Question on the Chat Control 1.0 interim regulation; the title alone gives no clear direction on the underlying question; automatic, not signed off]; 2023-10-05 SPEECH (passage) The new European strategy for a better internet for kids (BI: "Madam President, The best way to protect kids and teens online is to listen to them and respect thei" [stance pass +2: Rejects chat control scanning of private chats and age-based social media bans as censorship.; automatic, not signed off]; 2022-09-22 QUESTION Reporting obligations pursuant to Regulation (EU) 2021/1232 : "Reporting obligations pursuant to Regulation (EU) 2021/1232 on detected online child sexual abuse" [stance pass +0: Title only: procedural question on reporting duties for detected online abuse; no clear direction.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (82)
 
@@ -54,11 +54,15 @@ The latest 20:
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Nov 2023 | [Chat Control 1.0 Regulation (EU) 2021/1232](https://www.europarl.europa.eu/doceo/document/P-9-2023-003261_EN.html) | P-9-2023-003261 | priority question | free speech and civil liberties |
+| 22 Sep 2022 | [Reporting obligations pursuant to Regulation (EU) 2021/1232 on detected online child sexual abuse](https://www.europarl.europa.eu/doceo/document/E-9-2022-003150_EN.html) | E-9-2022-003150 | written question | parental rights and education |
+| 21 Oct 2021 | [Use of unsafe encryption standards in criminal law and police matters](https://www.europarl.europa.eu/doceo/document/E-9-2021-004790_EN.html) | E-9-2021-004790 | written question | free speech and civil liberties |
+| 11 Oct 2021 | [Platforms oppressing public interest research and data access and Article 31 of the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2021-004606_EN.html) | E-9-2021-004606 | written question | free speech and civil liberties |
+| 1 Jul 2021 | [Use of unsafe encryption standards](https://www.europarl.europa.eu/doceo/document/E-9-2021-003397_EN.html) | E-9-2021-003397 | written question | free speech and civil liberties |
 
 ## Notes
 

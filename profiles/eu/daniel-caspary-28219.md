@@ -10,7 +10,7 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 ## Length of service
 
 - **Last period ended:** 28 February 2026
-- **Periods:** 20 July 2004 to 28 February 2026 (European Parliament; term 6, 7, 8, 9, 10; PPE-DE / PPE)
+- **Periods:** 16 July 2024 to 28 February 2026 (European Parliament; term 10; PPE); 20 July 2004 to 1 July 2019 (European Parliament; term 6, 7, 8; PPE-DE / PPE)
 - **What the source covers:** every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: PPE-DE (20 July 2004 to 13 July 2009); PPE (14 July 2009 to 28 February 2026).
@@ -20,15 +20,15 @@ Party spells, as the source dates them: Christlich Demokratische Union Deutschla
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (9 with, 9 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (14 with, 13 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (209)
 
 Recorded positions (209): “against” 107, “favor” 96, “abstention” 6.
 By area (every vote): abortion: “against” 35, “abstention” 4, “favor” 3; conversion practices: “favor” 2; sex-based rights: “against” 7, “favor” 6; parental rights and education: “favor” 13, “against” 3; free speech and civil liberties: “favor” 71, “against” 61, “abstention” 2; religious freedom: “against” 3, “favor” 2; prostitution and trafficking: “favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 196, against it 7.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 9, against us 9 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 14, against us 13 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital G - Am 6; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital G - Am 5; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital F - Am 4; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital C - Am 3; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital C - Am 3; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After recital B - Am 1; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After § 53 - Am 17; on: Imp…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 18 Dec 2025 | against | PPE (on the day, dated spells) | [Implementation of the rule of law conditionality regime - A10-0240/2025 - Jean-Marc Germain, Monika Hohlmeier - After § 49 - Am 16; on: Imp…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-18-RCV_EN.html) | free speech and civil liberties, tier 1 |

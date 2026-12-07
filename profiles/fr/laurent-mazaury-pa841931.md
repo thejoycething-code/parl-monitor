@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 25 November 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 2 December 2026).
 
 ## Votes on our ground (156)
 
@@ -35,7 +35,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | pour | LIOT (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Oct 2026 | pour | LIOT (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
@@ -58,9 +58,9 @@ The latest 20:
 
 136 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (21)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires étrangères (Membre, since 16 May 2026); Commission des affaires européennes (Membre, since 20 September 2024); Commission des affaires européennes (Vice-Président, since 2 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires étrangères (Membre, since 16 May 2026); Commission des affaires européennes (Membre, since 20 September 2024); Commission des affaires européennes (Vice-Président, since 2 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 16 January 2025); Aéronautique et espace (Vice-Président, since 11 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Vice-Président, since 7 February 2025); Industries de défense (Co-Président, since 28 January 2025); Industries de défense (Membre, since 16 January 2025); Ouïghours (Membre, since 16 January 2025); Ouïghours (Vice-Président, since 12 March 2025); Polices municipales (Membre, since 7 July 2025); Prisons et conditions carcérales (Membre, since 16 January 2025); Villes et banlieues (Membre, since 16 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 123 of 189 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-11-25.
-- **Commission des affaires européennes**: attended 52 of 80 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 124 of 191 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires européennes**: attended 53 of 81 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s) (4 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.

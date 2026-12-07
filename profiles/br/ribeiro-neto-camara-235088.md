@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 49 of 84 sitting(s), 2026-02-09 to 2026-11-26.
+- **Plenary**: present at 49 of 87 sitting(s), 2026-02-09 to 2026-12-04.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 31 sitting(s) (not a member), 2026-02-10 to 2026-05-27.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 11 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 3 sitting(s) (not a member), 2026-03-10 to 2026-06-02.

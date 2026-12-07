@@ -21,14 +21,14 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (942)
 
 Recorded positions (942): “favor” 487, “against” 361, “abstention” 94.
 By area (every vote): abortion: “against” 100, “favor” 77, “abstention” 28; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 36, “favor” 10, “abstention” 9; sex-based rights: “favor” 79, “against” 57, “abstention” 22; parental rights and education: “against” 49, “favor” 14, “abstention” 12; free speech and civil liberties: “favor” 376, “against” 279, “abstention” 65; religious freedom: “favor” 142, “against” 56, “abstention” 12; marriage and family: “favor” 11, “against” 4; prostitution and trafficking: “against” 1; organ donation: “favor” 16, “abstention” 6, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 847 vote(s): with their party's majority 784, against it 63.
-With us or against us, on the 94 recorded vote(s) with a verdict: with us 83, against us 11 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 89, against us 16 (92 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

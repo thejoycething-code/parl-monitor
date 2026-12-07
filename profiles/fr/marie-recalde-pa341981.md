@@ -18,7 +18,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -30,7 +30,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 Recorded positions (180): “contre” 133, “pour” 41, “abstention” 6.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 133, “pour” 39, “abstention” 4; free speech and civil liberties: “abstention” 1; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 173, against it 1.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 8, against us 144 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 153 recorded vote(s) with a verdict: with us 8, against us 145 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 185 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 10 sitting(s), 2025-11-18 to 2026-05-13.

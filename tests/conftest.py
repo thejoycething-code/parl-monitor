@@ -15,3 +15,10 @@ import pytest
 @pytest.fixture(autouse=True)
 def _off_the_mini(monkeypatch):
     monkeypatch.delenv("TODAY_PAGE", raising=False)
+
+
+@pytest.fixture(autouse=True)
+def _no_face_finder(monkeypatch):
+    """No test compiles or runs the Mac's face finder (src/speakercrop.py) unless it asks to:
+    a render under test keeps the centre crop."""
+    monkeypatch.setenv("SPEAKERCROP", "off")

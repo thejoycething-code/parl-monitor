@@ -5,17 +5,19 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (21)
+## Votes on our ground (23)
 
-Recorded positions (21): “SI” 18, “No Votado” 3.
-By area (every vote): sex-based rights: “SI” 2; free speech and civil liberties: “SI” 14, “No Votado” 2; religious freedom: “SI” 2; marriage and family: “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+Recorded positions (23): “SI” 20, “No Votado” 3.
+By area (every vote): sex-based rights: “SI” 2; free speech and civil liberties: “SI” 16, “No Votado” 2; religious freedom: “SI” 2; marriage and family: “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F6935B4E-C313-495E-9681-923272B304A0.pdf) | free speech and civil liberties, tier 2 |
+| 24 Nov 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1 A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7F024434-6751-4E33-9DDA-042C967ACD11.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
 | 29 Apr 2026 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/745F1A57-EAD3-490C-AB3A-C58BEB8C16F2.pdf) | free speech and civil liberties, tier 2 |
@@ -34,10 +36,8 @@ The latest 20:
 | 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/490E1CBD-B22B-46FC-939C-123736814D42.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3122296F-F9C1-41DA-8C11-504483E36A9C.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A DT: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se aprueben reformas a la Ley de Instituto Salvado…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/811E204B-92E8-4A9A-8A1C-714B14191320.pdf) | sex-based rights, tier 2 |
-| 26 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A FS: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se aprueben reformas a la Ley de Instituto Salvado…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7CE57401-1A72-4DDE-B6F9-854C4FF44D46.pdf) | sex-based rights, tier 2 |
-| 16 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se exonere a la Iglesia Católica, Apostólica y Rom…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1FCB1052-D289-4158-864C-91471B5E7E14.pdf) | religious freedom, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

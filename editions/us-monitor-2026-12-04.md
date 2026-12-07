@@ -55,7 +55,7 @@
 - **[2]** [S. 5289](https://www.congress.gov/bill/119th-congress/senate-bill/5289) Right to Worship Act: reported or on the calendar.
 - **[1]** [S.Res. 973](https://www.congress.gov/bill/119th-congress/senate-resolution/973) A resolution designating November 2026 as "National Hospice and Palliative Care…: agreed.
 - 1 new bill(s) on our ground were introduced.
-- 6 floor speech(es) on our ground in the Congressional Record, among them Mary E. Miller (R-IL): HONORING RALPH NORMAN.
+- 6 floor speech(es) on our ground in the Congressional Record, among them Tim Walberg (R-MI) on H.R. 6392.
 - 3 executive action(s) on our ground in the Federal Register, among them final rule: Special Registrations for Telemedicine and Limited State Telemedicine Registrat….
 
 ### Dates that matter
@@ -88,7 +88,7 @@
 
 | Bill | Areas | Stage | Sponsor | Why it matters, or the latest action |
 |---|---|---|---|---|
-| · [S. 5823](https://www.congress.gov/bill/119th-congress/senate-bill/5823) James T. Woods Community Safety Act | Assisted dying, Free speech, privacy and civil liberties | Reported or on the calendar; floor 2 | Sen. Grassley (R-IA), 0 cosponsor(s) | Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 744. (2026-12-01) |
+| **[1]** [S. 5823](https://www.congress.gov/bill/119th-congress/senate-bill/5823) James T. Woods Community Safety Act | Assisted dying, Free speech, privacy and civil liberties | Reported or on the calendar; floor 2 | Sen. Grassley (R-IA), 0 cosponsor(s) | Senate bill on the calendar with no summary yet; background only until the text shows whether it touches CitizenGO areas. |
 
 ### Live beyond committee (110)
 
@@ -176,12 +176,12 @@ _...and 80 more._
 
 #### This week (6, from 3 day(s) of the Record)
 
-- · **Mary E. Miller (R-IL)**, House, 2026-12-02: "Mr. Speaker, I rise today to honor my colleague Congressman Ralph Norman. Ralph has been an exemplary public servant. Married to Elaine for 51 years, father to 4 children and Papa…" [172 Cong. Rec. H6488](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6488-2). *Areas: Parental rights education (matched on own words).*
-- · **Tim Walberg (R-MI)**, Extensions of Remarks, 2026-12-01 on [H.R. 6392](https://www.congress.gov/bill/119th-congress/house-bill/6392): "* Increases on-budget deficits in any of the four consecutive 10-year periods beginning in 2037? * Statutory pay-as-you-go procedures apply? Yes. Mandate Effects: Contains intergo…" [172 Cong. Rec. E1301](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgE1301). *Areas: Parental rights education (matched on own words).*
-- · **Thomas H. Kean, Jr. (R-NJ)**, Extensions of Remarks, 2026-12-01: "Mr. Speaker, I rise today to honor and commemorate Mayor Janet Hoven for her years of distinguished service to Chester Borough, Morris County, and the State of New Jersey. Through…" [172 Cong. Rec. E1303](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgE1303). *Areas: Parental rights education (matched on own words).*
-- · **Ilhan Omar (D-MN)**, Extensions of Remarks, 2026-11-30: "Mr. Speaker, I rise today to honor Katherine Meerse, who is retiring from the Minneapolis-based organization, Avenues for Youth, and celebrate her service. Katherine has spent her…" [172 Cong. Rec. E1295](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgE1295-3). *Areas: Abortion (matched on own words).*
+- **[2]** **Tim Walberg (R-MI)**, Extensions of Remarks, 2026-12-01 on [H.R. 6392](https://www.congress.gov/bill/119th-congress/house-bill/6392): CBO cost estimate for H.R. 6392 on recognising home school graduates; relevant to parental rights in education. Track for the weekly digest and any floor vote. [172 Cong. Rec. E1301](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgE1301). *Areas: Parental rights education (matched on own words).*
 - · **Russell Fry (R-SC)**, House, 2026-11-30 on [H.R. 3100](https://www.congress.gov/bill/119th-congress/house-bill/3100): "Mr. Speaker, I yield myself such time as I may consume. Mr. Speaker, H.R. 3100 is about keeping children and other vulnerable populations safe from those who would do them harm. N…" [172 Cong. Rec. H6361](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361). *Areas: Parental rights education (matched on its bill only).*
 - · **Jamie Raskin (D-MD)**, House, 2026-11-30 on [H.R. 3100](https://www.congress.gov/bill/119th-congress/house-bill/3100): "Mr. Speaker, I yield myself such time as I may consume. Mr. Speaker, I rise in support of the Comprehensive Health and Integrity in Licensing and Documentation Act, or the CHILD A…" [172 Cong. Rec. H6361](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361). *Areas: Parental rights education (matched on its bill only).*
+- **[1]** **Mary E. Miller (R-IL)**, House, 2026-12-02: A tribute speech that names life and parental rights in passing, with no bill or vote attached. Background only, so no campaign action is needed. [172 Cong. Rec. H6488](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6488-2). *Areas: Parental rights education (matched on own words).*
+- **[1]** **Thomas H. Kean, Jr. (R-NJ)**, Extensions of Remarks, 2026-12-01: A local honour speech with a religious education match; background only, with no bill or action for campaigners to take up. [172 Cong. Rec. E1303](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgE1303). *Areas: Parental rights education (matched on own words).*
+- **[1]** **Ilhan Omar (D-MN)**, Extensions of Remarks, 2026-11-30: A retirement tribute to a youth advocate whose Planned Parenthood past is mentioned in passing; no bill, vote or campaign action follows, so background only. [172 Cong. Rec. E1295](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgE1295-3). *Areas: Abortion (matched on own words).*
 
 #### Most often on our ground on the floor, 119th Congress
 
@@ -204,15 +204,18 @@ _...and 80 more._
 
 #### New on our ground this week (3)
 
-- · **Proposed rule**, 2026-12-03: [Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape). *Justice Department; areas: Sex based rights.* Comments close 2027-01-04.
-- · **Determination**, 2026-12-02: [Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons](https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking). *Executive Office of the President; areas: Prostitution, trafficking and sexual exploitation.*
-- · **Final rule**, 2026-12-02: [Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations). *Drug Enforcement Administration; areas: Assisted dying.*
+- **[3]** **Proposed rule**, 2026-12-03: [Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape). *Justice Department; areas: Sex based rights.* Comments close 2027-01-04.
+  - *This open proposed rule protects women's single-sex prison spaces and is open for comment until 4 January 2027. Submit comments now and mobilise supporters to respond.*
+- **[1]** **Determination**, 2026-12-02: [Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons](https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking). *Executive Office of the President; areas: Prostitution, trafficking and sexual exploitation.*
+  - *This annual trafficking determination names foreign governments but gives no detail here. Background only, though check it for organ trafficking references.*
+- **[0]** **Final rule**, 2026-12-02: [Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations). *Drug Enforcement Administration; areas: Assisted dying.*
+  - *This controlled substance telemedicine rule falls outside every CitizenGO area in this queue. No campaign action is needed.*
 
 #### Open for comment (1)
 
 *Proposed rules on our ground whose comment period has not closed: the one executive-branch step where anyone can put a view on the record.*
 
-- · closes 2027-01-04 (31 days): [Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape), Justice Department. [Comment](http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001). *Areas: Sex based rights.*
+- **[3]** closes 2027-01-04 (31 days): [Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape), Justice Department. [Comment](http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001). *Areas: Sex based rights.*
 
 ### Supreme Court
 
@@ -238,44 +241,57 @@ _...and 80 more._
 
 ### The states
 
-*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (88 bill(s)), the Missouri House's XML exports (19 bill(s)), the Texas Legislative Council's FTP (4 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
+*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (88 bill(s)), the Massachusetts Legislature's API (80 bill(s)), the Michigan Legislature's website (2 bill(s)), the Missouri House's XML exports (19 bill(s)), the New Jersey Legislature's data downloads (7 bill(s)), the Texas Legislative Council's FTP (4 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
 
 **0 signed into law, 2 passed a chamber, 56 introduced**, in 3 state(s).
 
 #### Ohio
 
-- · [OH HB 686](https://www.legislature.ohio.gov/legislation/136/hb686): Enact the Parker Kahle Act. *Passed in the House 2026-12-02; areas: Parental rights education.*
-- · [OH HB 945](https://www.legislature.ohio.gov/legislation/136/hb945): Regards regulation of hospice care programs. *Passed in the House 2026-12-02; areas: Assisted dying.*
+- **[1]** [OH HB 686](https://www.legislature.ohio.gov/legislation/136/hb686): Enact the Parker Kahle Act. *Passed in the House 2026-12-02; areas: Parental rights education.*
+  - *Ohio's passed Parker Kahle Act touches parental rights over disabled adult children. Background for the parental rights file; check how courts apply it.*
+- **[0]** [OH HB 945](https://www.legislature.ohio.gov/legislation/136/hb945): Regards regulation of hospice care programs. *Passed in the House 2026-12-02; areas: Assisted dying.*
+  - *Hospice licensing rules with no assisted dying or life provisions in the text. Outside the campaign areas, so no action is needed.*
 
 #### Missouri
 
-- · [MO HB 134](https://www.house.mo.gov/BillContent.aspx?bill=HB134&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
-- · [MO HB 139](https://www.house.mo.gov/BillContent.aspx?bill=HB139&year=2027&code=R&style=new): Establishes provisions relating to parental rights. *Introduced 2026-12-01; areas: Parental rights education.*
-- · [MO HB 140](https://www.house.mo.gov/BillContent.aspx?bill=HB140&year=2027&code=R&style=new): Modifies provisions relating to medication abortion. *Introduced 2026-12-01; areas: Abortion.*
-- · [MO HB 143](https://www.house.mo.gov/BillContent.aspx?bill=HB143&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
-- · [MO HB 262](https://www.house.mo.gov/BillContent.aspx?bill=HB262&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
-- · [MO HB 86](https://www.house.mo.gov/BillContent.aspx?bill=HB86&year=2027&code=R&style=new): Modifies provisions relating to abortion, including the importation and distribution of drugs used to induce… *Introduced 2026-12-01; areas: Abortion.*
-- · [MO HB 96](https://www.house.mo.gov/BillContent.aspx?bill=HB96&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
-- · [MO SB 125](https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=190): Modifies provisions relating to assisted reproductive technology. *Introduced 2026-12-01; areas: Abortion, Surrogacy embryology.*
+- **[3]** [MO HB 134](https://www.house.mo.gov/BillContent.aspx?bill=HB134&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
+  - *Modifies Missouri gender transition procedure rules for children, squarely opposed to paediatric transition. Mobilise parents and clinicians to back the bill now.*
+- **[3]** [MO HB 140](https://www.house.mo.gov/BillContent.aspx?bill=HB140&year=2027&code=R&style=new): Modifies provisions relating to medication abortion. *Introduced 2026-12-01; areas: Abortion.*
+  - *This bill changes the rules on medication abortion in Missouri, with no text published yet. Chemical abortion is a core target; contact representatives and track amendments closely.*
+- **[3]** [MO HB 143](https://www.house.mo.gov/BillContent.aspx?bill=HB143&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
+  - *This bill modifies rules on gender transition procedures for minors, with no text yet published. Youth gender medicine is a core campaign; watch closely and prepare calls to legislators.*
+- **[3]** [MO HB 262](https://www.house.mo.gov/BillContent.aspx?bill=HB262&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
+  - *Modifies Missouri gender transition procedure rules for minors, touching youth gender medicine. Mobilise parents and clinicians to press legislators on youth protections.*
+- **[3]** [MO HB 86](https://www.house.mo.gov/BillContent.aspx?bill=HB86&year=2027&code=R&style=new): Modifies provisions relating to abortion, including the importation and distribution of drugs used to induce… *Introduced 2026-12-01; areas: Abortion.*
+  - *Modifies abortion provisions, including importing and distributing abortion-inducing drugs, a live mail-order pill issue. Mobilise pro-life supporters to contact Missouri legislators.*
+- **[3]** [MO HB 96](https://www.house.mo.gov/BillContent.aspx?bill=HB96&year=2027&code=R&style=new): Modifies provisions relating to gender transition procedures. *Introduced 2026-12-01; areas: Gender medicine children.*
+  - *A prefiled Missouri bill amending gender transition procedures for children, a direct youth gender medicine trigger. Obtain the text and urge legislators to back restrictions.*
+- **[3]** [MO SB 125](https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=190): Modifies provisions relating to assisted reproductive technology. *Introduced 2026-12-01; areas: Abortion, Surrogacy embryology.*
+  - *This strips pre-implantation IVF embryos from the legal definition of unborn child, weakening protection for embryonic life. Mobilise pro-life supporters and oppose it before passage.*
+- **[3]** [MO SB 137](https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=560): Requires school districts and charter schools to provide instruction in human growth and development. *Introduced 2026-12-01; areas: Abortion.*
+  - *Missouri SB 137 would require abortion instruction and ultrasound videos in schools from third grade, enforceable by the Attorney General. Mobilise parents and pro-life supporters to back it.*
 - _...and 45 more in Missouri; the store holds them all._
 
 #### Texas
 
-- · [TX HB 1353](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1353): Relating to the right to assistive reproductive technology treatments and procedures, including in vitro fert… *Introduced 2026-12-02; areas: Surrogacy embryology.*
-- · [TX HB 1303](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1303): Relating to the assistance or cooperation of campus police departments, certain local governmental entities,… *Introduced 2026-11-30; areas: Freedom of religion.*
-- · [TX HB 1331](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1331): Relating to the entitlement to benefits for chaplains employed by certain fire departments, police department… *Introduced 2026-12-02; areas: Freedom of religion.*
+- **[2]** [TX HB 1303](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1303): Relating to the assistance or cooperation of campus police departments, certain local governmental entities,… *Introduced 2026-11-30; areas: Freedom of religion.*
+  - *Regulates cooperation between campus police, local bodies and places of worship and federal immigration officers, touching religious freedom and border integrity; monitor the text as filed.*
+- **[1]** [TX HB 1353](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1353): Relating to the right to assistive reproductive technology treatments and procedures, including in vitro fert… *Introduced 2026-12-02; areas: Surrogacy embryology.*
+  - *A filed IVF access right could later raise embryo and surrogacy questions. Monitor the text for life and surrogacy provisions before any action.*
+- **[1]** [TX HB 1331](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1331): Relating to the entitlement to benefits for chaplains employed by certain fire departments, police department… *Introduced 2026-12-02; areas: Freedom of religion.*
+  - *Extends workers' compensation benefits to chaplains in first responder agencies, a religious freedom margin only. Note it for the file and take no action.*
 
 ### Coverage
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 8 row(s) on our ground or watched to Sun 7 Feb; agenda read Fri 4 Dec (agenda run 2026-12-04), 16 point(s), 1 on our ground or watched.
 - Big dates are rows the free session judge scored 3 (4 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-12-04, 3367 in the window, 26 on our ground.
-- **Collected:** 136258 bills and resolutions (6515 on our ground), 10899 House and 6246 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-27.
+- **Collected:** 136258 bills and resolutions (6515 on our ground), 10899 House and 6252 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-04.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 463). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 8683 Federal Register documents since 20 January 2025 (70 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
 - **Floor debate** (tools/us_record.py): 3362 day(s) of the Congressional Record read (2010-01-05 to 2026-12-02), 340084 member speech(es) read, 13986 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21634 bills on our ground kept from 50 state(s), 28514 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-04.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21635 bills on our ground kept from 50 state(s), 28514 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-04.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).

@@ -1,0 +1,60 @@
+{
+ "cc": "fr",
+ "date": "2027-01-06",
+ "built": "2026-12-05",
+ "sample": false,
+ "subject": "agenda:RUANR5L17S2027IDS31145PT53831",
+ "title": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
+ "ids": [
+  "agenda:RUANR5L17S2027IDS31145PT53831"
+ ],
+ "areas": [
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "senat-2025-337",
+  "an-17-8431",
+  "an-17-5192",
+  "an-17-5156",
+  "an-16-2075",
+  "an-16-1108"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "RUANR5L17S2027IDS31145PT53831"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 14,
+ "members": 925,
+ "watch": [
+  "PA794008",
+  "PA842045",
+  "PA841067",
+  "PA841885",
+  "PA840983",
+  "PA841207",
+  "PA588884",
+  "PA796018",
+  "PA795876",
+  "PA795998",
+  "PA841351",
+  "PA793860",
+  "PA841183",
+  "PA721816",
+  "PA605745",
+  "PA721984",
+  "PA795076",
+  "PA840685"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "ASSEMBLÉE NATIONALE",
+  "matched_by": "agenda:RUANR5L17S2027IDS31145PT53831"
+ }
+}

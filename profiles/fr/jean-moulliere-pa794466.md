@@ -19,6 +19,7 @@ Group spells, as the source dates them: NI (28 October 2024 to 28 October 2024);
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -30,7 +31,7 @@ Group spells, as the source dates them: NI (28 October 2024 to 28 October 2024);
 Recorded positions (421): “contre” 305, “pour” 103, “abstention” 13.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 224, “pour” 87, “abstention” 13; free speech and civil liberties: “contre” 34, “pour” 9; religious freedom: “contre” 14, “pour” 1; marriage and family: “contre” 33, “pour” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 400 vote(s): with their party's majority 390, against it 10.
-With us or against us, on the 265 recorded vote(s) with a verdict: with us 62, against us 203 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 271 recorded vote(s) with a verdict: with us 63, against us 208 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -90,7 +90,7 @@ The latest 20:
 
 ## Committees and groups (54)
 
-- **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Mitglied)** (on our ground: the social security and health committee (SGK)); Geschäftsprüfungskommission Arbeitsgruppe Risikomanagement Bund (Vizepräsident/in); Geschäftsprüfungskommission Ständerat (Präsident/in); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Mitglied); GPK-NS Koordinationsgruppe (Vizepräsident/in); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied).
+- **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Mitglied)** (on our ground: the social security and health committee (SGK)); Geschäftsprüfungskommission Arbeitsgruppe Risikomanagement Bund (Präsident/in); Geschäftsprüfungskommission Ständerat (Präsident/in); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Mitglied); GPK-NS Koordinationsgruppe (Präsident/in); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied).
 - **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Co-Präsident/in); Berufsbildung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Bundeshaus-Band (Mitglied); Cleantech (Mitglied); Ernährungspolitik (Mitglied); Film (Präsident/in); Frauen (Mitglied); Friedensförderung (Mitglied); Gebärdensprache (Mitglied); Globale Gesundheit (Mitglied); Internationale Zusammenarbeit (Mitglied); Kinder- und Jugendmedizin (Präsident/in); Klima (Mitglied); Kommunalpolitik (Mitglied); Komplementärmedizin (Mitglied); Kultur (Mitglied); Landesausstellung (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Medizintechnik (Mitglied); Mehrsprachigkeit CH (Präsident/in); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Pferd (Mitglied); Pflege (Co-Präsident/in); Physiotherapie (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Armenien (Mitglied); Schweiz - Indien (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Tibet (Vizepräsident/in); Schweiz - Vereinte Nationen (Mitglied); Sport (Mitglied); Wandern (Mitglied); Weiterbildung (Präsident/in); World Winter Games Switzerland 2029 (WWG) (Mitglied); Zivildienst (Mitglied).
 - **Delegations:** Geschäftsprüfungsdelegation (Mitglied).
 
@@ -115,9 +115,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 718 of 729 recorded vote(s) (11 absent), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 677 of 688 recorded vote(s) (11 absent), 2025-12-03 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

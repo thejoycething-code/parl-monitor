@@ -18,7 +18,7 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-05-09; thin (only 1 evidence item on record). 2023-05-09 QUESTION Policies promoting smart working in the light of its benefic: "Policies promoting smart working in the light of its beneficial effects on birth rates" [stance pass +1: Asks about smart working policies to raise birth rates, leaning towards pro-family support.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (80)
 

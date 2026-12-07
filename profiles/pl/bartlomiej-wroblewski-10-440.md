@@ -18,19 +18,22 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PiS (first 13 November 2023, last 19 November 2026).
+- Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (423)
+## Votes on our ground (426)
 
-Recorded positions (423): “NO” 152, “YES” 124, “ABSENT” 100, “ABSTAIN” 47.
-By area (every vote): abortion: “NO” 15, “YES” 9, “ABSENT” 1; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 5, “YES” 1; sex-based rights: “ABSENT” 6, “NO” 5, “YES” 2; parental rights and education: “YES” 47, “NO” 43, “ABSTAIN” 27, “ABSENT” 19; free speech and civil liberties: “NO” 60, “YES” 36, “ABSENT” 21, “ABSTAIN” 18; religious freedom: “YES” 10, “NO” 3, “ABSENT” 1, “ABSTAIN” 1; marriage and family: “ABSENT” 56, “YES” 36, “NO” 34, “ABSTAIN” 2; surrogacy and embryology: “YES” 4, “NO” 2; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 273 vote(s): with their party's majority 271, against it 2.
+Recorded positions (426): “NO” 152, “YES” 125, “ABSENT” 102, “ABSTAIN” 47.
+By area (every vote): abortion: “NO” 15, “YES” 9, “ABSENT” 1; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 5, “YES” 1; sex-based rights: “ABSENT” 6, “NO” 5, “YES” 2; parental rights and education: “YES” 47, “NO” 43, “ABSTAIN” 27, “ABSENT” 19; free speech and civil liberties: “NO” 60, “YES” 36, “ABSENT” 21, “ABSTAIN” 18; religious freedom: “YES” 10, “NO” 3, “ABSENT” 1, “ABSTAIN” 1; marriage and family: “ABSENT” 58, “YES” 37, “NO” 34, “ABSTAIN” 2; surrogacy and embryology: “YES” 4, “NO” 2; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 274 vote(s): with their party's majority 272, against it 2.
 With us or against us, on the 63 recorded vote(s) with a verdict: with us 50, against us 13 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas | marriage and family, tier 2 |
+| 3 Dec 2026 | YES | PiS (at the vote) | [wniosek mniejszości 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=28) · bill's areas | marriage and family, tier 2 |
+| 3 Dec 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=27) · bill's areas | marriage and family, tier 2 |
 | 19 Nov 2026 | ABSENT | PiS (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas | marriage and family, tier 1 |
 | 19 Nov 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzecz…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=24) · bill's areas | assisted dying, tier 2 |
 | 19 Nov 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (dru…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=23) · bill's areas | assisted dying, tier 2 |
@@ -48,11 +51,8 @@ The latest 20:
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 2; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=237) | parental rights and education, tier 2 |
-| 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 1; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=236) | parental rights and education, tier 2 |
-| 22 Oct 2026 | YES | PiS (at the vote) | [poprawka 15; on: Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych z…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=136) · bill's areas · their vote meant: to adopt amendment 15 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 20 Oct 2026 | NO | PiS (at the vote) | [poprawka 2; on: Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=9) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+406 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -62,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1831 of 2598 recorded vote(s) (740 absent, 27 present, not voting), 2025-11-19 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 1893 of 2666 recorded vote(s) (745 absent, 28 present, not voting), 2025-12-04 to 2026-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

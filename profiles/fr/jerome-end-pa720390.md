@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 28 April 2026, last 26 November 2026).
+- Recorded at votes in the store: DR (first 28 April 2026, last 2 December 2026).
 
 ## Votes on our ground (4)
 
@@ -47,7 +47,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 41 of 60 sitting(s), 2026-04-28 to 2026-11-25.
+- **Commission des affaires sociales**: attended 46 of 66 sitting(s), 2026-04-28 to 2026-12-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 8 sitting(s), 2026-06-23 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2026-06-23 to 2026-11-10.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-09-22 to 2026-09-22.

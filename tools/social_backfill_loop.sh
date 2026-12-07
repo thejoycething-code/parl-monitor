@@ -24,6 +24,8 @@ fails=0
 idle_wait="${SOCIAL_IDLE_WAIT:-1800}"
 idle_max="${SOCIAL_IDLE_WAIT_MAX:-14400}"
 wait_s="$idle_wait"
+idle=0
+idle_stop="${SOCIAL_IDLE_STOP:-6}"
 for ((pass = 1; pass <= max; pass++)); do
   # Two kinds of pass (22 November 2026, Chris: "Make all three changes"):
   # while accounts are left, a finding pass of SOCIAL_BATCH accounts with
@@ -56,12 +58,22 @@ for ((pass = 1; pass <= max; pass++)); do
   [ "$fails" -ge 2 ] && { echo "social backfill: two failed passes in a row; stopping"; exit 1; }
   read -r accts unread < <(cd "$CLONE" && python3 tools/social_posts.py --left 2>/dev/null) || true
   echo "social backfill: ${accts:-?} account(s) still to backfill, ${unread:-?} link(s) unread"
-  if [ "$kind" = reading ] && [ -n "$unread_before" ] && [ "${unread:-}" = "$unread_before" ] \
-      && [ "${unread:-0}" != 0 ]; then
+  # "Nothing read" is the backlog not shrinking, not staying equal: the weekly
+  # adds new links meanwhile (28 Nov to 4 Dec 2026 the backlog grew 3,343 ->
+  # 3,493 while every pass hit X's 403 and the loop never backed off).
+  if [ "$kind" = reading ] && [[ "$unread_before" =~ ^[0-9]+$ ]] && [[ "${unread:-}" =~ ^[0-9]+$ ]] \
+      && [ "$unread" -ge "$unread_before" ] && [ "$unread" != 0 ]; then
+    idle=$((idle + 1))
+    # Stop after SOCIAL_IDLE_STOP idle passes in a row (default 6, about a day
+    # at the longest wait): X is refusing the Mini; the weekly keeps reading.
+    [ "$idle" -ge "$idle_stop" ] && {
+      echo "social backfill: $idle passes in a row read nothing (X refusing); stopping. The weekly keeps reading."
+      exit 0; }
     echo "social backfill: nothing read this pass; waiting ${wait_s}s before the next"
     sleep "$wait_s"
     wait_s=$((wait_s * 2)); [ "$wait_s" -gt "$idle_max" ] && wait_s="$idle_max"
   else
+    idle=0
     wait_s="$idle_wait"
   fi
   [ "${accts:-1}" = 0 ] && { [ "${SOCIAL_LOOP_READS:-1}" = 0 ] || [ "${unread:-1}" = 0 ]; } && {

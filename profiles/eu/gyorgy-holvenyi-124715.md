@@ -21,14 +21,14 @@ Party spells, as the source dates them: Kereszténydemokrata Néppárt (KDNP) (1
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (737)
 
 Recorded positions (737): “favor” 344, “against” 302, “abstention” 91.
 By area (every vote): abortion: “against” 96, “favor” 74, “abstention” 15; conversion practices: “against” 35, “favor” 9, “abstention” 4; sex-based rights: “against” 41, “favor” 23, “abstention” 11; parental rights and education: “against” 47, “favor” 23, “abstention” 8; free speech and civil liberties: “favor” 259, “against” 231, “abstention” 78; religious freedom: “favor” 48, “against” 33, “abstention” 30; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 19, “abstention” 2, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 645 vote(s): with their party's majority 576, against it 69.
-With us or against us, on the 60 recorded vote(s) with a verdict: with us 48, against us 12 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 51, against us 16 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

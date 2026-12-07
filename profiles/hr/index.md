@@ -1,6 +1,6 @@
 # Croatia: member profiles
 
-Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 658 with a record on our ground (a profile each); 95 vote(s) on our ground in the store.
+Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 658 with a record on our ground (a profile each); 95 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Ahmetović, Mirela](ahmetovic-mirela-10-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica |  | 26 |  |  |  |
 | [Ahmetović, Mirela](ahmetovic-mirela-11-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 18 |  |  |  |
 | [Ahmetović, Mirela](ahmetovic-mirela-9-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica |  | 2 |  |  |  |
-| [Aleksić, Goran](aleksic-goran-9-saziv.md) | SNAGA | Hrvatski sabor | I. izborna jedinica |  | 21 |  |  |  |
-| [Alfirev, Marija](alfirev-marija-9-saziv.md) | SDP | Hrvatski sabor | IX. izborna jedinica |  | 16 |  |  |  |
+| [Aleksić, Goran](aleksic-goran-9-saziv.md) | SNAGA | Hrvatski sabor | I. izborna jedinica |  | 21 |  |  | 1 area(s) (1 auto) |
+| [Alfirev, Marija](alfirev-marija-9-saziv.md) | SDP | Hrvatski sabor | IX. izborna jedinica |  | 16 |  |  | 1 area(s) (1 auto) |
 | [Ambrušec, Ljubica](ambrusec-ljubica-8-saziv.md) | Most | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
 | [Ambrušec, Ljubica](ambrusec-ljubica-9-saziv.md) | Most | Hrvatski sabor | II. izborna jedinica |  | 4 |  |  |  |
 | Andrić, Ivo | HDZ | Hrvatski sabor | XI. izborna jedinica |  |  |  |  |  |
@@ -40,7 +40,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Bajs, Damir](bajs-damir-10-saziv.md) | Fokus | Hrvatski sabor | II. izborna jedinica |  | 4 |  |  |  |
 | [Bakić, Damir](bakic-damir-10-saziv.md) | Možemo! | Hrvatski sabor | I. izborna jedinica |  | 22 |  |  |  |
 | [Bakić, Damir](bakic-damir-11-saziv.md) | Možemo! | Hrvatski sabor | I. izborna jedinica | serving since at least 16 May 2024 | 17 |  |  |  |
-| [Baksa, Ivica](baksa-ivica-11-saziv.md) | NPS | Hrvatski sabor | III. izborna jedinica | serving since at least 16 May 2024 | 8 |  |  | 1 area(s) (1 auto) |
+| [Baksa, Ivica](baksa-ivica-11-saziv.md) | NPS | Hrvatski sabor | III. izborna jedinica | serving since at least 16 May 2024 | 8 |  |  | 2 area(s) (2 speech) |
 | [Balić, Marijana](balic-marijana-10-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 28 |  |  |  |
 | [Balić, Marijana](balic-marijana-9-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 44 |  |  |  |
 | Baloević, Jakša | Novi val | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
@@ -140,7 +140,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Bulj, Miro](bulj-miro-11-saziv.md) | Most | Hrvatski sabor | IX. izborna jedinica | serving since at least 16 May 2024 | 2 |  |  |  |
 | [Bulj, Miro](bulj-miro-8-saziv.md) | Most | Hrvatski sabor | IX. izborna jedinica |  | 2 |  |  |  |
 | [Bulj, Miro](bulj-miro-9-saziv.md) | Most | Hrvatski sabor | IX. izborna jedinica |  | 20 |  |  |  |
-| [Bunjac, Branimir](bunjac-branimir-9-saziv.md) | Živi zid | Hrvatski sabor | III. izborna jedinica |  | 16 |  |  |  |
+| [Bunjac, Branimir](bunjac-branimir-9-saziv.md) | Živi zid | Hrvatski sabor | III. izborna jedinica |  | 16 |  |  | 1 area(s) (1 auto) |
 | Burić, Dinko | HDSSB | Hrvatski sabor | IV. izborna jedinica |  |  |  |  |  |
 | Burić, Dinko | HDSSB | Hrvatski sabor | IV. izborna jedinica |  |  |  |  |  |
 | [Burić, Majda](buric-majda-10-saziv.md) | HDZ | Hrvatski sabor | VII. izborna jedinica |  | 28 |  |  |  |
@@ -179,7 +179,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Čuljak, Tomislav | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | Čuljak, Tomislav | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | [Čuljak, Tomislav](culjak-tomislav-8-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 2 |  |  |  |
-| [Čuraj, Stjepan](curaj-stjepan-9-saziv.md) | HNS | Hrvatski sabor | IV. izborna jedinica |  | 41 |  |  |  |
+| [Čuraj, Stjepan](curaj-stjepan-9-saziv.md) | HNS | Hrvatski sabor | IV. izborna jedinica |  | 41 |  |  | 1 area(s) (1 auto) |
 | [Curiš Krok, Anita](curis-krok-anita-11-saziv.md) | SDP | Hrvatski sabor | III. izborna jedinica | serving since at least 16 May 2024 | 17 |  |  | 2 area(s) |
 | Cvjetović, Ljiljana | HSU | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
 | [Dabo, Ivan](dabo-ivan-11-saziv.md) | HDZ | Hrvatski sabor | VII. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
@@ -221,7 +221,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Đujić, Saša](dujic-sasa-11-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 15 |  |  |  |
 | Đujić, Saša | SDP | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
 | [Đujić, Saša](dujic-sasa-9-saziv.md) | SDP | Hrvatski sabor | VII. izborna jedinica |  | 21 |  |  |  |
-| [Dumbović, Darinko](dumbovic-darinko-9-saziv.md) | Reformisti | Hrvatski sabor | VI. izborna jedinica |  | 37 |  |  |  |
+| [Dumbović, Darinko](dumbovic-darinko-9-saziv.md) | Reformisti | Hrvatski sabor | VI. izborna jedinica |  | 37 |  |  | 1 area(s) (1 auto) |
 | Đurđević, Šimo | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | Đurđević, Šimo | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | Đurović, Dražen | HDSSB | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
@@ -365,7 +365,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Jerković, Romana | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
 | [Jerković, Romana](jerkovic-romana-9-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica |  | 9 |  |  |  |
 | [Josić, Tomislav](josic-tomislav-11-saziv.md) | DP | Hrvatski sabor | II. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
-| [Josić, Željka](josic-zeljka-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 45 |  |  |  |
+| [Josić, Željka](josic-zeljka-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 45 |  |  | 1 area(s) (1 auto) |
 | [Jovanović, Željko](jovanovic-zeljko-11-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica | in the source: saziv 6, 7, 8, 9, 11 | 5 |  |  |  |
 | Jovanović, Željko | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
 | Jovanović, Željko | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
@@ -435,7 +435,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Komparić Devčić, Ana](komparic-devcic-ana-9-saziv.md) | NZ | Hrvatski sabor | VIII. izborna jedinica |  | 17 |  |  |  |
 | [Končevski, Tomislav](koncevski-tomislav-8-saziv.md) | Hrvatski laburisti | Hrvatski sabor | III. izborna jedinica |  | 1 |  |  |  |
 | König, Sonja | HNS | Hrvatski sabor | III. izborna jedinica |  |  |  |  |  |
-| [Kopić, Vlatko](kopic-vlatko-9-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 45 |  |  |  |
+| [Kopić, Vlatko](kopic-vlatko-9-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 45 |  |  | 1 area(s) (1 auto) |
 | Koračević, Zlatko | HNS | Hrvatski sabor | III. izborna jedinica |  |  |  |  |  |
 | [Kordić, Martin](kordic-martin-11-saziv.md) | Hrvatski suverenisti | Hrvatski sabor | V. izborna jedinica | serving since at least 21 November 2025 | 4 |  |  | 1 area(s) (1 auto) |
 | Kosor, Darinko | HSLS | Hrvatski sabor | I. izborna jedinica |  |  |  |  |  |
@@ -503,11 +503,11 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Lesar, Dragutin | Hrvatski laburisti - Stranka rada | Hrvatski sabor | III. izborna jedinica |  |  |  |  |  |
 | Linić, Slavko | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
 | Linić, Slavko | NZ | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
-| [Lipošćak, Tomislav](liposcak-tomislav-9-saziv.md) | HDZ | Hrvatski sabor | VII. izborna jedinica |  | 45 |  |  |  |
+| [Lipošćak, Tomislav](liposcak-tomislav-9-saziv.md) | HDZ | Hrvatski sabor | VII. izborna jedinica |  | 45 |  |  | 1 area(s) (1 auto) |
 | [Lipovac Pehar, Dubravka](lipovac-pehar-dubravka-11-saziv.md) | DP | Hrvatski sabor | V. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
 | [Ljubić, Božo](ljubic-bozo-8-saziv.md) | HDZ | Hrvatski sabor | XI. izborna jedinica |  | 2 |  |  |  |
 | [Ljubić, Božo](ljubic-bozo-9-saziv.md) | HDZ | Hrvatski sabor | XI. izborna jedinica |  | 44 |  |  |  |
-| [Lončar, Davor](loncar-davor-9-saziv.md) | HDZ | Hrvatski sabor | IX. izborna jedinica |  | 44 |  |  |  |
+| [Lončar, Davor](loncar-davor-9-saziv.md) | HDZ | Hrvatski sabor | IX. izborna jedinica |  | 44 |  |  | 1 area(s) (1 auto) |
 | Lovrić Merzel, Marina | NZ | Hrvatski sabor | VI. izborna jedinica |  |  |  |  |  |
 | Lovrin, Ana | HDZ | Hrvatski sabor | IX. izborna jedinica |  |  |  |  |  |
 | [Lovrinović, Ivan](lovrinovic-ivan-8-saziv.md) | PH | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
@@ -529,7 +529,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Lukanović, Ivica](lukanovic-ivica-11-saziv.md) | SDP | Hrvatski sabor | VII. izborna jedinica | last period ended 5 June 2025 | 3 |  |  |  |
 | [Mačković, Marija](mackovic-marija-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 12 |  |  |  |
 | [Mađerić, Margareta](maderic-margareta-8-saziv.md) | HDZ | Hrvatski sabor | I. izborna jedinica |  | 2 |  |  |  |
-| [Madjer, Mladen](madjer-mladen-9-saziv.md) | BM 365 | Hrvatski sabor | II. izborna jedinica |  | 27 |  |  |  |
+| [Madjer, Mladen](madjer-mladen-9-saziv.md) | BM 365 | Hrvatski sabor | II. izborna jedinica |  | 27 |  |  | 1 area(s) (1 auto) |
 | [Maduna, Sanda Livia](maduna-sanda-livia-11-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
 | Majdenić, Nevenka | HDZ | Hrvatski sabor | IV. izborna jedinica |  |  |  |  |  |
 | [Makar, Božica](makar-bozica-8-saziv.md) | HNS | Hrvatski sabor | III. izborna jedinica |  | 2 |  |  |  |
@@ -582,7 +582,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Mesić, Jasen](mesic-jasen-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 9 |  |  |  |
 | [Mikulić, Andrija](mikulic-andrija-8-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
 | [Mikulić, Andrija](mikulic-andrija-9-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica |  | 30 |  |  |  |
-| [Mikulić, Domagoj](mikulic-domagoj-9-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 41 |  |  |  |
+| [Mikulić, Domagoj](mikulic-domagoj-9-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 41 |  |  | 1 area(s) (1 auto) |
 | [Milan, Dalibor](milan-dalibor-11-saziv.md) | HDZ | Hrvatski sabor | X. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
 | [Milanović Litre, Marko](milanovic-litre-marko-10-saziv.md) | Hrvatski suverenisti | Hrvatski sabor | X. izborna jedinica |  | 8 |  |  |  |
 | Milanović, Zoran | SDP | Hrvatski sabor | I. izborna jedinica |  |  |  |  |  |
@@ -652,7 +652,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Opačić, Milanka | SDP | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
 | [Opačić, Milanka](opacic-milanka-8-saziv.md) | SDP | Hrvatski sabor | VII. izborna jedinica |  | 2 |  |  |  |
 | [Opačić, Milanka](opacic-milanka-9-saziv.md) | BM 365 | Hrvatski sabor | VII. izborna jedinica |  | 24 |  |  |  |
-| [Orepić, Vlaho](orepic-vlaho-9-saziv.md) | HSS | Hrvatski sabor | I. izborna jedinica |  | 14 |  |  |  |
+| [Orepić, Vlaho](orepic-vlaho-9-saziv.md) | HSS | Hrvatski sabor | I. izborna jedinica |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Orešković, Dalija](oreskovic-dalija-10-saziv.md) | SsIP | Hrvatski sabor | I. izborna jedinica |  | 21 |  |  |  |
 | [Orešković, Dalija](oreskovic-dalija-11-saziv.md) | DO i SIP | Hrvatski sabor | I. izborna jedinica | serving since at least 16 May 2024 | 17 |  |  |  |
 | [Ostojić, Rajko](ostojic-rajko-10-saziv.md) | NZ | Hrvatski sabor | II. izborna jedinica |  | 4 |  |  |  |
@@ -753,7 +753,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Radojčić, Dušica](radojcic-dusica-11-saziv.md) | Možemo! | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 17 |  |  | 2 area(s) |
 | [Radolović, Sanja](radolovic-sanja-10-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica |  | 24 |  |  |  |
 | [Radolović, Sanja](radolovic-sanja-11-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 10 |  |  |  |
-| [Raguž, Željko](raguz-zeljko-9-saziv.md) | HDZ | Hrvatski sabor | XI. izborna jedinica |  | 43 |  |  |  |
+| [Raguž, Željko](raguz-zeljko-9-saziv.md) | HDZ | Hrvatski sabor | XI. izborna jedinica |  | 43 |  |  | 1 area(s) (1 auto) |
 | Rapo, Marija | HDZ | Hrvatski sabor | XI. izborna jedinica |  |  |  |  |  |
 | [Rašković, Mirko](raskovic-mirko-8-saziv.md) | NZ | Hrvatski sabor | XII. izborna jedinica |  | 2 |  |  |  |
 | [Raspudić, Nino](raspudic-nino-10-saziv.md) | Most | Hrvatski sabor | II. izborna jedinica |  | 16 |  |  |  |
@@ -800,7 +800,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Sanader, Ivo | NZ | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
 | Šantek, Ivan | HDZ | Hrvatski sabor | VI. izborna jedinica |  |  |  |  |  |
 | Šantek, Ivan | HDZ | Hrvatski sabor | VI. izborna jedinica |  |  |  |  |  |
-| [Šapina, Stipo](sapina-stipo-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 34 |  |  |  |
+| [Šapina, Stipo](sapina-stipo-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 34 |  |  | 1 area(s) (1 auto) |
 | [Šarić, Josip](saric-josip-10-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 28 |  |  |  |
 | [Šarić, Josip](saric-josip-11-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica | last period ended 19 September 2024 | 2 |  |  |  |
 | [Šašlin, Stipan](saslin-stipan-10-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 28 |  |  |  |
@@ -817,7 +817,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Šimac Bonačić, Tatjana | SDP | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
 | Šimac Bonačić, Tatjana | SDP | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
 | [Šimić, Hrvoje](simic-hrvoje-10-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Šimić, Marko](simic-marko-9-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 45 |  |  |  |
+| [Šimić, Marko](simic-marko-9-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 45 |  |  | 1 area(s) (1 auto) |
 | [Šimić, Miroslav](simic-miroslav-8-saziv.md) | Most | Hrvatski sabor | IV. izborna jedinica |  | 2 |  |  |  |
 | [Šimić, Miroslav](simic-miroslav-9-saziv.md) | Most | Hrvatski sabor | IV. izborna jedinica |  | 8 |  |  |  |
 | [Šimić, Petar](simic-petar-11-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica | last period ended 27 February 2026 | 12 |  |  | 1 area(s) (1 auto) |
@@ -829,12 +829,12 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | Šimunović, Ivan | HSP dr. Ante Starčević | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
 | Šimunović, Sonja | SDP | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | [Sinčić, Ivan](sincic-ivan-8-saziv.md) | Živi zid | Hrvatski sabor | VII. izborna jedinica |  | 2 |  |  |  |
-| [Sinčić, Ivan Vilibor](sincic-ivan-vilibor-9-saziv.md) | Živi zid | Hrvatski sabor | VII. izborna jedinica |  | 19 |  |  |  |
+| [Sinčić, Ivan Vilibor](sincic-ivan-vilibor-9-saziv.md) | Živi zid | Hrvatski sabor | VII. izborna jedinica |  | 19 |  |  | 1 area(s) (1 auto) |
 | Šipić, Ivan | HDZ | Hrvatski sabor | IX. izborna jedinica |  |  |  |  |  |
 | [Šipić, Ivan](sipic-ivan-9-saziv.md) | HDZ | Hrvatski sabor | IX. izborna jedinica |  | 45 |  |  |  |
 | Škare Ožbolt, Vesna | DC | Hrvatski sabor | VI. izborna jedinica |  |  |  |  |  |
 | Škaričić, Ivan | HDZ | Hrvatski sabor | X. izborna jedinica |  |  |  |  |  |
-| [Škibola, Marin](skibola-marin-9-saziv.md) | NLM | Hrvatski sabor | VIII. izborna jedinica |  | 30 |  |  |  |
+| [Škibola, Marin](skibola-marin-9-saziv.md) | NLM | Hrvatski sabor | VIII. izborna jedinica |  | 30 |  |  | 1 area(s) (1 auto) |
 | [Škorić, Petar](skoric-petar-8-saziv.md) | HDZ | Hrvatski sabor | X. izborna jedinica |  | 2 |  |  |  |
 | [Škorić, Petar](skoric-petar-9-saziv.md) | HDZ | Hrvatski sabor | X. izborna jedinica |  | 45 |  |  |  |
 | [Škoro, Miroslav](skoro-miroslav-10-saziv.md) | NZ | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
@@ -849,7 +849,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Sobota, Darko](sobota-darko-10-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica |  | 28 |  |  |  |
 | [Sobota, Darko](sobota-darko-11-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  |  |
 | Šoja, Deneš | NZ | Hrvatski sabor | XII. izborna jedinica |  |  |  |  |  |
-| [Sokol, Tomislav](sokol-tomislav-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 24 |  |  |  |
+| [Sokol, Tomislav](sokol-tomislav-9-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 24 |  |  | 1 area(s) (1 auto) |
 | [Sokolić, Tanja](sokolic-tanja-11-saziv.md) | SDP | Hrvatski sabor | II. izborna jedinica | serving since at least 16 May 2024 | 19 |  |  | 2 area(s) |
 | [Spajić, Daniel](spajic-daniel-10-saziv.md) | Domovinski pokret | Hrvatski sabor | IV. izborna jedinica |  | 9 |  |  | 1 area(s) (1 auto) |
 | [Špika, Milivoj](spika-milivoj-8-saziv.md) | BUZ | Hrvatski sabor | X. izborna jedinica |  | 2 |  |  |  |
@@ -892,7 +892,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Tomić, Damir](tomic-damir-8-saziv.md) | SDP | Hrvatski sabor | IV. izborna jedinica |  | 2 |  |  |  |
 | [Tomić, Damir](tomic-damir-9-saziv.md) | SDP | Hrvatski sabor | IV. izborna jedinica |  | 16 |  |  |  |
 | Tomljanović, Emil | HDZ | Hrvatski sabor | IX. izborna jedinica |  |  |  |  |  |
-| [Topolko, Bernarda](topolko-bernarda-9-saziv.md) | HNS | Hrvatski sabor | III. izborna jedinica |  | 45 |  |  |  |
+| [Topolko, Bernarda](topolko-bernarda-9-saziv.md) | HNS | Hrvatski sabor | III. izborna jedinica |  | 45 |  |  | 1 area(s) (1 auto) |
 | [Totgergeli, Miro](totgergeli-miro-10-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica |  | 28 |  |  |  |
 | [Totgergeli, Miro](totgergeli-miro-11-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  |  |
 | [Totgergeli, Miro](totgergeli-miro-8-saziv.md) | HDZ | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
@@ -915,11 +915,11 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Tušek, Žarko](tusek-zarko-8-saziv.md) | HDZ | Hrvatski sabor | III. izborna jedinica |  | 2 |  |  |  |
 | [Tušek, Žarko](tusek-zarko-9-saziv.md) | HDZ | Hrvatski sabor | III. izborna jedinica |  | 45 |  |  |  |
 | [Udović, Sanja](udovic-sanja-10-saziv.md) | NZ | Hrvatski sabor | VII. izborna jedinica |  | 16 |  |  | 3 area(s) (3 auto) |
-| [Varda, Kažimir](varda-kazimir-9-saziv.md) | BM 365 | Hrvatski sabor | II. izborna jedinica |  | 44 |  |  |  |
+| [Varda, Kažimir](varda-kazimir-9-saziv.md) | BM 365 | Hrvatski sabor | II. izborna jedinica |  | 44 |  |  | 1 area(s) (1 auto) |
 | Varga, Siniša | SDP | Hrvatski sabor | I. izborna jedinica |  |  |  |  |  |
 | [Varga, Siniša](varga-sinisa-9-saziv.md) | BM 365 | Hrvatski sabor | I. izborna jedinica |  | 28 |  |  |  |
 | [Vasić, Zoran](vasic-zoran-8-saziv.md) | SDP | Hrvatski sabor | VI. izborna jedinica |  | 2 |  |  |  |
-| [Vešligaj, Marko](vesligaj-marko-9-saziv.md) | SDP | Hrvatski sabor | III. izborna jedinica |  | 34 |  |  |  |
+| [Vešligaj, Marko](vesligaj-marko-9-saziv.md) | SDP | Hrvatski sabor | III. izborna jedinica |  | 34 |  |  | 1 area(s) (1 auto) |
 | [Vidaković, Antun](vidakovic-antun-8-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica |  | 2 |  |  |  |
 | [Vidović Krišto, Karolina](vidovic-kristo-karolina-10-saziv.md) | OIP | Hrvatski sabor | IX. izborna jedinica |  | 1 |  |  |  |
 | [Vidović, Davorko](vidovic-davorko-10-saziv.md) | Socijaldemokrati | Hrvatski sabor | VI. izborna jedinica |  | 25 |  |  |  |
@@ -937,7 +937,7 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 | [Vlašić Iljkić, Martina](vlasic-iljkic-martina-11-saziv.md) | SDP | Hrvatski sabor | V. izborna jedinica | serving since at least 16 May 2024 | 18 |  |  |  |
 | [Vojnić, Jasna](vojnic-jasna-11-saziv.md) | HDZ | Hrvatski sabor | XI. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  | 3 area(s) (1 auto) |
 | Vranić, Biserka | SDP | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
-| [Vranješ, Dragica](vranjes-dragica-9-saziv.md) | HDZ | Hrvatski sabor | X. izborna jedinica |  | 43 |  |  |  |
+| [Vranješ, Dragica](vranjes-dragica-9-saziv.md) | HDZ | Hrvatski sabor | X. izborna jedinica |  | 43 |  |  | 1 area(s) (1 auto) |
 | Vrbat Grgić, Tanja | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
 | [Vrbat Grgić, Tanja](vrbat-grgic-tanja-8-saziv.md) | SDP | Hrvatski sabor | VIII. izborna jedinica |  | 1 |  |  |  |
 | Vrbat, Tanja | SDP | Hrvatski sabor | VIII. izborna jedinica |  |  |  |  |  |
@@ -993,5 +993,5 @@ Store read 28 November 2026. 979 member(s) listed (sitting, or with a record), 6
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-hr.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/hr-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; hr-sazivi read 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici read 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hr-odbori read 2026-11-28 (360 row(s)); hr-povezana-drustva read 2026-11-28 (9 row(s)); hr-skupine-prijateljstva read 2026-11-28 (1521 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 6 row(s) named no listed member and are not shown.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hr-odbori read 2026-12-05 (387 row(s)); hr-povezana-drustva read 2026-12-05 (9 row(s)); hr-skupine-prijateljstva read 2026-12-05 (1421 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 6 row(s) named no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

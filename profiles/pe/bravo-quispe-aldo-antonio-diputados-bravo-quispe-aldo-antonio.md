@@ -19,12 +19,13 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 17 November 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 4 December 2026).
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 30 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LAS ADOPCIONES ESPECIALES, FORTALECE EL DERECHO A VIVIR EN FAMILIA Y ESTABLECE MEDIDAS INTEGRALES DE P… | 01000-2026-2031-CD | author | marriage and family |
 | 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS | 00785-2026-2031-CD | author | prostitution and trafficking |
 | 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORE… | 00609-2026-2031-CD | author | marriage and family |
 | 6 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y A… | 00522-2026-2031-CD | author | parental rights and education, **watched** |
@@ -35,9 +36,9 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 30 of 31 recorded vote(s) (1 absent), 2026-08-05 to 2026-11-17.
+- **Plenary votes** (derived): cast a vote in 58 of 59 recorded vote(s) (1 absent), 2026-08-05 to 2026-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

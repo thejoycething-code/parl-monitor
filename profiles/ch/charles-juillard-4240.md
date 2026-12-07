@@ -76,13 +76,13 @@ The latest 20:
 
 ## Committees and groups (49)
 
-- **Committees:** Büro Ständerat (Ersatzstimmenzähler/in); Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EFD/WBF (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
+- **Committees:** Büro Ständerat (Stimmenzähler/in); Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EFD/WBF (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
 - **Cross-party groups:** Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Bergbevölkerung (Mitglied); Berufsbildung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bürgergemeinden und Korporationen (Mitglied); Elektromobilität (Mitglied); Energieversorgungssicherheit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Genf International (Mitglied); Glasfasernetz Schweiz (Mitglied); Gutes Hören (Mitglied); Inlandbanken (PGI) (Mitglied); Kerngruppe Feuerwehr (Président/e); Klima (Coprésident/e); Kommunalpolitik (Mitglied); Künstliche Intelligenz (Mitglied); Landesausstellung (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Mehrsprachigkeit CH (Mitglied); Menschenrechte (Mitglied); Musik PGM (Mitglied); Pferd (Mitglied); Raumentwicklung (Mitglied); Schweiz - Armenien (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Libanon (Mitglied); Schweiz - Marokko (Mitglied); Sport (Mitglied); Startups und Unternehmertum (Mitglied); Tourismus PGT (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); Weinbau (Mitglied).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Mitglied); Delegation für die Beziehungen zum Französischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (7)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -90,7 +90,6 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Aktiengesellschaft | Forces motrices de la Goule, société d'électricité | Präsident(in) | bezahlt |  |
 | Genossenschaft | Suisse Grêle assurance, Zürich | Mitglied | bezahlt |  |
 | Keine Angaben | Comité consultatif concernant la gestion des déchets radioactifs | Mitglied | ehrenamtlich |  |
-| Keine Angaben | Comité d'organisation de l'Assemblée générale 2026 des Bourgeoisies de Suisse | Präsident(in) | ehrenamtlich |  |
 | Stiftung | Fondation 5R St-Ursanne | Mitglied | ehrenamtlich |  |
 | Verein | Arc express | Präsident(in) | ehrenamtlich |  |
 
@@ -98,9 +97,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 702 of 729 recorded vote(s) (26 absent, 1 excused or on leave), 2025-12-01 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 662 of 688 recorded vote(s) (25 absent, 1 excused or on leave), 2025-12-03 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

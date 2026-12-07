@@ -9,7 +9,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Length of service
 
-- **Serving since:** at least 10 December 2023 (Cámara de Diputados; INDEPENDENCIA; the current unbroken run of periods, as the source dates them)
+- **Serving since:** at least 10 December 2025 (Cámara de Diputados; INDEPENDENCIA; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement

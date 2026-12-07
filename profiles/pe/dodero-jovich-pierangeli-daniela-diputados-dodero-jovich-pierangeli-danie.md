@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026); FP (first 10 November 2026, last 17 November 2026).
+- Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026); FP (first 10 November 2026, last 4 December 2026).
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -30,9 +30,9 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 29 of 31 recorded vote(s) (1 absent, 1 present, not voting), 2026-08-05 to 2026-11-17.
+- **Plenary votes** (derived): cast a vote in 57 of 59 recorded vote(s) (1 absent, 1 present, not voting), 2026-08-05 to 2026-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

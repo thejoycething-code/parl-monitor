@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
@@ -25,12 +25,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1371)
+## Votes on our ground (1385)
 
-Recorded positions (1371): “nonVotant” 1300, “pour” 40, “contre” 31.
-By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 11, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “pour” 6, “contre” 5; religious freedom: “nonVotant” 17, “pour” 12, “contre” 9; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 5, “pour” 2; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
+Recorded positions (1385): “nonVotant” 1314, “pour” 40, “contre” 31.
+By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 11, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “pour” 6, “contre” 5; religious freedom: “nonVotant” 17, “pour” 12, “contre” 9; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 19, “pour” 2; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 70, against it 1.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 5, against us 14 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -38,28 +38,28 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10284) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10282) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10281) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10280) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10279) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10278) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10277) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas | free speech and civil liberties, tier 1 |
 | 7 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas | prostitution and trafficking, tier 1 |
-| 21 Jul 2026 | nonVotant | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 2 Jul 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas | surrogacy and embryology, tier 1 |
-| 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7818) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7817) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 117 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7816) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7815) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7814) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1154 de Mme Pollet l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7813) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7812) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7811) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** | assisted dying, tier 1 |
-| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** | assisted dying, tier 1 |
 
-1351 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1365 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 99 sitting(s) (88 excused or with a reason given), 2025-11-17 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 101 sitting(s) (89 excused or with a reason given), 2025-11-17 to 2026-12-02.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (17 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.

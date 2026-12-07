@@ -1,6 +1,6 @@
 # Argentina: member profiles
 
-Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 1093 with a record on our ground (a profile each); 56 vote(s) on our ground in the store.
+Store read 5 December 2026. 1258 member(s) listed (sitting, or with a record), 1100 with a record on our ground (a profile each); 56 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
@@ -15,8 +15,8 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [AGOST CARREÑO, OSCAR](agost-carreno-oscar-dip-hcdn3018.md) | Encuentro Federal | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 9 |  |  |  |
 | [AGOSTO, WALTER ALFREDO](agosto-walter-alfredo-dip-hcdn0971.md) | Peronismo Federal | Cámara de Diputados | Santa Fe | last period ended 9 December 2011 | 7 |  |  |  |
 | [AGUAD, OSCAR RAUL](aguad-oscar-raul-dip-hcdn0845.md) | Ucr | Cámara de Diputados | Cordoba | last period ended 9 December 2017 | 25 |  |  |  |
-| AGUERO, GUILLERMO CESAR | UCR - UNIN CVICA RADICAL | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
-| [AGUILAR, LINO WALTER](aguilar-lino-walter-dip-hcdn1232.md) | Compromiso Federal | Cámara de Diputados | San Luis | last period ended 9 December 2015 | 18 |  |  |  |
+| AGUERO, GUILLERMO CESAR | Ucr | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
+| [AGUILAR, LINO WALTER](aguilar-lino-walter-dip-hcdn1232.md) | Compromiso Federal | Cámara de Diputados | San Luis | last period ended 9 December 2015 | 18 |  |  | 3 area(s) (3 speech) |
 | [AGUIRRE, HILDA](aguirre-hilda-dip-hcdn0972.md) | UNIN POR LA PATRIA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2023 | 12 |  |  |  |
 | [AGUIRRE, MANUEL IGNACIO](aguirre-manuel-ignacio-dip-hcdn2959.md) | Democracia para Siempre | Cámara de Diputados | Corrientes | last period ended 9 December 2025 | 11 |  |  |  |
 | [AICEGA, JUAN](aicega-juan-dip-hcdn2349.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
@@ -30,23 +30,23 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [ALEGRE, GILBERTO OSCAR](alegre-gilberto-oscar-dip-hcdn1338.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 16 |  |  |  |
 | [ALFARO, GERMAN ENRIQUE](alfaro-german-enrique-dip-hcdn0973.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2011 | 2 |  |  |  |
 | [ALFONSIN, RICARDO LUIS](alfonsin-ricardo-luis-dip-hcdn1138.md) | Ucr | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 32 |  |  |  |
-| [ALI, ERNESTO "PIPI"](ali-ernesto-pipi-dip-hcdn3140.md) | PRIMERO SAN LUIS | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2023 | 9 |  |  |  |
+| [ALI, ERNESTO PIPI](ali-ernesto-pipi-dip-hcdn3140.md) | Primero San Luis | Cámara de Diputados | SAN LUIS | serving since at least 31 January 2024 | 9 |  |  |  |
 | [ALIANIELLO, EUGENIA](alianiello-eugenia-dip-hcdn2912.md) | Unión por la Patria | Cámara de Diputados | Chubut | last period ended 9 December 2025 | 11 |  |  |  |
 | [ALIZEGUI, ANTONIO ANIBAL](alizegui-antonio-anibal-dip-hcdn1222.md) | Frente para la Victoria - Pj | Cámara de Diputados | Entre Rios | last period ended 9 December 2011 | 7 |  |  |  |
 | [ALLENDE, WALBERTO](allende-walberto-dip-hcdn2350.md) | Unión por la Patria | Cámara de Diputados | San Juan | last period ended 9 December 2025 | 16 |  |  |  |
 | ALMEIDA, ROMINA MARÍA | LA LIBERTAD AVANZA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  |  |
 | ALMENA, CARLOS ALBERTO | LA LIBERTAD AVANZA | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
-| [ALMIRON, LISANDRO](almiron-lisandro-dip-hcdn3029.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [ALMIRON, LISANDRO](almiron-lisandro-dip-hcdn3029.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 | 9 |  |  | 8 area(s) (8 speech) |
 | [ALONSO, CONSTANZA MARIA](alonso-constanza-maria-dip-hcdn2937.md) | Unión por la Patria | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
 | [ALONSO, GUMERSINDO FEDERICO](alonso-gumersindo-federico-dip-hcdn0733.md) | Frente Civico - Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2013 | 16 |  |  |  |
 | [ALONSO, HORACIO FERNANDO](alonso-horacio-fernando-dip-hcdn1568.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 7 |  |  |  |
 | [ALONSO, LAURA](alonso-laura-dip-hcdn1139.md) | Union Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2017 | 29 |  |  |  |
-| ALONSO, LAURA V. | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 |  |  |  |  |
+| [ALONSO, LAURA V.](alonso-laura-v-dip-hcdn2351.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 4 |  |  |  |
 | [ALONSO, MARIA LUZ](alonso-maria-luz-dip-hcdn1233.md) | Frente para la Victoria - Pj | Cámara de Diputados | La Pampa | last period ended 9 December 2015 | 18 |  |  |  |
 | [ALUME SBODIO, KARIM AUGUSTO](alume-sbodio-karim-augusto-dip-hcdn2352.md) | Frente de Todos | Cámara de Diputados | San Luis | last period ended 9 December 2021 | 5 |  |  |  |
 | [ALVAREZ RIVERO, CARMEN](alvarez-rivero-carmen-sen-522.md) | LA LIBERTAD AVANZA | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 5 area(s) (4 speech) |
 | [ALVAREZ RODRIGUEZ, MARIA CRISTINA](alvarez-rodriguez-maria-cristina-dip-hcdn0846.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 12 |  |  |  |
-| ALVAREZ, CLAUDIO | ARGENTINA FEDERAL | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2023 |  |  |  |  |
+| ALVAREZ, CLAUDIO | Argentina Federal | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
 | [ALVAREZ, ELSA MARIA](alvarez-elsa-maria-dip-hcdn1140.md) | Ucr | Cámara de Diputados | Santa Cruz | last period ended 9 December 2013 | 16 |  |  |  |
 | [ALVAREZ, FELIPE](alvarez-felipe-dip-hcdn2790.md) | Ser - Somos Energia para Renovar | Cámara de Diputados | La Rioja | last period ended 9 December 2023 | 3 |  |  |  |
 | [ALVAREZ, JORGE MARIO](alvarez-jorge-mario-dip-hcdn1141.md) | Ucr | Cámara de Diputados | Santa Fe | last period ended 9 December 2013 | 16 |  |  |  |
@@ -57,7 +57,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | AMERI, JUAN EMILIO | Frente de Todos | Cámara de Diputados | Salta | last period ended 9 December 2021 |  |  |  |  |
 | ANDINO, CRISTIAN | UNIN POR LA PATRIA | Cámara de Diputados | SAN JUAN | serving since at least 10 December 2025 |  |  |  |  |
 | [ANDRADA, GUILLERMO EDUARDO](andrada-guillermo-eduardo-sen-519.md) | CONVICCIÓN FEDERAL | Senado | CATAMARCA | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
-| ANDRADE, JAVIER | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
+| ANDRADE, JAVIER | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | ANDREUSSI, BARBARA | LA LIBERTAD AVANZA | Cámara de Diputados | JUJUY | serving since at least 10 December 2025 |  |  |  |  |
 | [ANGELINI, FEDERICO](angelini-federico-dip-hcdn2793.md) | Pro | Cámara de Diputados | Santa Fe | last period ended 9 December 2023 | 3 |  |  |  |
 | [ANSALONI, PABLO](ansaloni-pablo-dip-hcdn2354.md) | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 14 |  |  |  |
@@ -84,7 +84,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [ARRIETA, GUSTAVO HECTOR](arrieta-gustavo-hector-dip-hcdn1581.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 7 |  |  |  |
 | [ARRIETA, LOURDES MICAELA](arrieta-lourdes-micaela-dip-hcdn3059.md) | PROVINCIAS UNIDAS | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 | 9 |  |  |  |
 | [ARROYO, DANIEL](arroyo-daniel-dip-hcdn2356.md) | Unión por la Patria | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 15 |  |  |  |
-| [ARRUA, ALBERTO](arrua-alberto-dip-hcdn3030.md) | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [ARRUA, ALBERTO](arrua-alberto-dip-hcdn3030.md) | Argentina Federal | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [ASCARATE, LIDIA INES](ascarate-lidia-ines-dip-hcdn2758.md) | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2023 | 3 |  |  |  |
 | [ASEF, DANIEL EDGARDO](asef-daniel-edgardo-dip-hcdn1224.md) | Nucleo Unidad Peronista | Cámara de Diputados | Cordoba | last period ended 9 December 2011 | 7 |  |  |  |
 | [ASENCIO, FERNANDO](asencio-fernando-dip-hcdn2441.md) | Red por Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 4 |  |  |  |
@@ -103,11 +103,11 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [AVOSCAN, HERMAN HORACIO](avoscan-herman-horacio-dip-hcdn1237.md) | Frente para la Victoria - Pj | Cámara de Diputados | Rio Negro | last period ended 9 December 2015 | 18 |  |  |  |
 | [AYALA, AIDA BEATRIZ MAXIMA](ayala-aida-beatriz-maxima-dip-hcdn2358.md) | Ucr | Cámara de Diputados | Chaco | last period ended 9 December 2021 | 5 |  |  |  |
 | [BACHEY, KARINA ETHEL](bachey-karina-ethel-dip-hcdn2947.md) | Pro | Cámara de Diputados | San Luis | last period ended 9 December 2025 | 11 |  |  |  |
-| BAHILLO, JUAN JOSE | Justicialista | Cámara de Diputados | Entre Rios | last period ended 9 December 2021 |  |  |  |  |
+| [BAHILLO, JUAN JOSE](bahillo-juan-jose-dip-hcdn2359.md) | Justicialista | Cámara de Diputados | Entre Rios | last period ended 9 December 2021 | 4 |  |  |  |
 | BAHL, ADÁN HUMBERTO | JUSTICIALISTA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  |  |
 | [BALBO, ELVA SUSANA](balbo-elva-susana-dip-hcdn1530.md) | Pro | Cámara de Diputados | Mendoza | last period ended 9 December 2019 | 7 |  |  |  |
 | [BALCEDO, MARIA ESTER](balcedo-maria-ester-dip-hcdn1238.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
-| [BALDASSI, HECTOR W.](baldassi-hector-w-dip-hcdn1364.md) | Pro | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 21 |  |  |  |
+| [BALDASSI, HECTOR W.](baldassi-hector-w-dip-hcdn1364.md) | Pro | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 32 |  |  |  |
 | [BALDATA, GRISELDA ANGELA](baldata-griselda-angela-dip-hcdn1034.md) | Coalicion Civica | Cámara de Diputados | Cordoba | last period ended 9 December 2011 | 7 |  |  |  |
 | BALLEJOS, NANCY | Pro | Cámara de Diputados | Entre Rios | last period ended 9 December 2025 |  |  |  |  |
 | [BANFI, KARINA](banfi-karina-dip-hcdn1447.md) | ADELANTE BUENOS AIRES | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 23 |  |  |  |
@@ -123,7 +123,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [BARRIOS, MIGUEL ANGEL](barrios-miguel-angel-dip-hcdn0977.md) | Partido Socialista | Cámara de Diputados | Santa Fe | last period ended 9 December 2011 | 7 |  |  |  |
 | [BASTEIRO, SERGIO ARIEL](basteiro-sergio-ariel-dip-hcdn0578.md) | Nuevo Encuentro Popular y Solidario | Cámara de Diputados | Buenos Aires | last period ended 9 December 2011 | 7 |  |  |  |
 | [BASTERRA, LUIS EUGENIO](basterra-luis-eugenio-dip-hcdn1240.md) | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 | 38 |  |  |  |
-| BASUALDO, ATILIO | LA LIBERTAD AVANZA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2025 |  |  |  |  |
+| BASUALDO, ATILIO | LA LIBERTAD AVANZA | Cámara de Diputados | FORMOSA | serving since at least 17 December 2025 |  |  |  |  |
 | [BASUALDO, CAROLINA](basualdo-carolina-dip-hcdn3209.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  | 2 |  |  |
 | [BASUALDO, ROBERTO GUSTAVO](basualdo-roberto-gustavo-sen-362.md) | PRODUCCIÓN Y TRABAJO | Senado | SAN JUAN |  | 2 |  |  |  |
 | [BAZZE, MIGUEL ANGEL](bazze-miguel-angel-dip-hcdn1241.md) | Ucr | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 32 |  |  |  |
@@ -161,7 +161,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [BIASI, VANINA](biasi-vanina-dip-hcdn3141.md) | Partido Obrero -Frente de Izquierda y de Trabajadores -Unida | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2025 | 9 |  |  |  |
 | [BIDEGAIN, GLORIA MERCEDES](bidegain-gloria-mercedes-dip-hcdn1070.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 25 |  |  |  |
 | BIELLA CALVET, BERNARDO JOSE | Udeso Salta | Cámara de Diputados | Salta | last period ended 9 December 2015 |  |  |  |  |
-| [BIELLA, BERNARDO](biella-bernardo-dip-hcdn3240.md) | ARGENTINA FEDERAL | Cámara de Diputados | SALTA | serving since at least 10 December 2025 | 18 |  |  |  |
+| [BIELLA, BERNARDO](biella-bernardo-dip-hcdn3240.md) | Argentina Federal | Cámara de Diputados | SALTA | serving since at least 10 December 2025 | 18 |  |  |  |
 | [BINNER, HERMES JUAN](binner-hermes-juan-dip-hcdn0855.md) | Partido Socialista | Cámara de Diputados | Santa Fe | last period ended 9 December 2017 | 16 |  |  |  |
 | [BLANCO DE PERALTA, BLANCA](blanco-de-peralta-blanca-dip-hcdn1150.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Cruz | last period ended 9 December 2013 | 16 |  |  |  |
 | [BLANCO, PABLO DANIEL](blanco-pablo-daniel-sen-511.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR |  | 8 |  |  | 1 area(s) |
@@ -178,7 +178,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [BORSANI, LUIS GUSTAVO](borsani-luis-gustavo-dip-hcdn0720.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2019 | 11 |  |  |  |
 | [BOSSIO, DIEGO LUIS](bossio-diego-luis-dip-hcdn1450.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
 | [BOUHID, GUSTAVO](bouhid-gustavo-dip-hcdn2932.md) | Ucr | Cámara de Diputados | Jujuy | last period ended 9 December 2025 | 2 |  |  |  |
-| [BOYADJIAN, GRACIELA EUNICE](boyadjian-graciela-eunice-dip-hcdn1425.md) | Mov Pop Fueguino | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2015 | 9 |  |  |  |
+| [BOYADJIAN, GRACIELA EUNICE](boyadjian-graciela-eunice-dip-hcdn1425.md) | Mov Pop Fueguino | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2015 | 9 |  |  | 7 area(s) (7 speech) |
 | [BRAGAGNOLO, SEBASTIAN](bragagnolo-sebastian-dip-hcdn2440.md) | Pro | Cámara de Diputados | Mendoza | last period ended 9 December 2019 | 4 |  |  |  |
 | [BRAMBILLA, SOFIA](brambilla-sofia-dip-hcdn2361.md) | Pro | Cámara de Diputados | Corrientes | last period ended 9 December 2025 | 16 |  |  |  |
 | [BRAWER, MARA](brawer-mara-dip-hcdn1244.md) | Frente de Todos | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2023 | 21 |  |  |  |
@@ -188,13 +188,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [BRILLO, JOSE RICARDO](brillo-jose-ricardo-dip-hcdn0858.md) | Mov Pop Neuquino | Cámara de Diputados | Neuquen | last period ended 9 December 2013 | 16 |  |  |  |
 | [BRITEZ, MARIA CRISTINA](britez-maria-cristina-dip-hcdn1479.md) | Frente de Todos | Cámara de Diputados | Misiones | last period ended 9 December 2023 | 14 |  |  |  |
 | [BRIZUELA DEL MORAL, EDUARDO SEGUNDO](brizuela-del-moral-eduardo-segundo-dip-hcdn0552.md) | Frente Civico y Social de Catamarca | Cámara de Diputados | Catamarca | last period ended 9 December 2021 | 21 |  |  |  |
-| [BRIZUELA Y DORIA DE CARA, OLGA INES](brizuela-y-doria-de-cara-olga-ines-dip-hcdn1245.md) | Ucr | Cámara de Diputados | La Rioja | last period ended 9 December 2015 | 9 |  |  |  |
+| [BRIZUELA Y DORIA DE CARA, OLGA INES](brizuela-y-doria-de-cara-olga-ines-dip-hcdn1245.md) | Ucr | Cámara de Diputados | La Rioja | last period ended 9 December 2015 | 9 |  |  | 1 area(s) (1 speech) |
 | BRIZUELA, ADRIAN | LA LIBERTAD AVANZA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2025 |  |  |  |  |
 | [BROMBERG, ISAAC BENJAMIN](bromberg-isaac-benjamin-dip-hcdn1246.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2015 | 18 |  |  |  |
 | [BROUWER DE KONING, GABRIELA](brouwer-de-koning-gabriela-dip-hcdn2956.md) | Ucr - Unión Cívica Radical | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 11 |  |  |  |
 | [BROWN, CARLOS RAMON](brown-carlos-ramon-dip-hcdn0586.md) | Fe | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
 | [BRUE, DANIEL AGUSTIN](brue-daniel-agustin-dip-hcdn0859.md) | Frente de Todos | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2023 | 19 |  |  |  |
-| BRUNO, ELIANA | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2023 |  |  |  |  |
+| BRUNO, ELIANA | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2025 |  |  |  |  |
 | [BUCCA, EDUARDO](bucca-eduardo-dip-hcdn2432.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
 | [BUIL, SERGIO OMAR](buil-sergio-omar-dip-hcdn1446.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
 | [BULLRICH, ESTEBAN JOSE](bullrich-esteban-jose-dip-hcdn0860.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2013 | 1 |  |  |  |
@@ -215,13 +215,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [CALLETTI, PAMELA](calletti-pamela-dip-hcdn2946.md) | Innovación Federal | Cámara de Diputados | Salta | last period ended 9 December 2025 | 11 |  |  |  |
 | [CAMAÑO, GRACIELA](camano-graciela-dip-hcdn0173.md) | Consenso Federal | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 39 |  |  |  |
 | [CAMPAGNOLI, MARCELA](campagnoli-marcela-dip-hcdn2362.md) | Coalicion Civica | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 16 |  |  |  |
-| [CAMPERO, MARIANO](campero-mariano-dip-hcdn3044.md) | LA LIBERTAD AVANZA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 | 9 |  |  |  |
+| [CAMPERO, MARIANO](campero-mariano-dip-hcdn3044.md) | Cambia Tucumán | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 | 9 |  |  |  |
 | [CAMPITELLI, CELIA](campitelli-celia-dip-hcdn3093.md) | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2023 | 9 |  |  |  |
 | CAMPO, JULIETA MARISOL | UNIN POR LA PATRIA | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
 | CAMPORA, LUCIA | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [CAMPOS, JAVIER](campos-javier-dip-hcdn2363.md) | Coalicion Civica | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
 | [CANELA, SUSANA MERCEDES](canela-susana-mercedes-dip-hcdn0862.md) | Frente para la Victoria - Pj | Cámara de Diputados | Salta | last period ended 9 December 2015 | 9 |  |  |  |
-| [CANO, JOSE MANUEL](cano-jose-manuel-dip-hcdn1130.md) | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2021 | 14 |  |  |  |
+| [CANO, JOSE MANUEL](cano-jose-manuel-dip-hcdn1130.md) | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2021 | 14 |  |  | 8 area(s) (8 speech) |
 | [CANTARD, ALBOR ANGEL](cantard-albor-angel-dip-hcdn2364.md) | Ucr | Cámara de Diputados | Santa Fe | last period ended 9 December 2021 | 5 |  |  |  |
 | CANTERO, CARLOS | Frente de Todos | Cámara de Diputados | Jujuy | last period ended 9 December 2023 |  |  |  |  |
 | [CAPARROS, MABEL LUISA](caparros-mabel-luisa-dip-hcdn0543.md) | Frente de Todos | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2023 | 3 |  |  |  |
@@ -250,17 +250,17 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [CASARETTO, MARCELO PABLO](casaretto-marcelo-pablo-dip-hcdn2778.md) | Frente de Todos | Cámara de Diputados | Entre Rios | last period ended 9 December 2023 | 3 |  |  |  |
 | [CASAS, SERGIO GUILLERMO](casas-sergio-guillermo-dip-hcdn2780.md) | UNIN POR LA PATRIA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2023 | 12 |  |  |  |
 | [CASELLES, GRACIELA MARIA](caselles-graciela-maria-dip-hcdn0982.md) | Frente de Todos | Cámara de Diputados | San Juan | last period ended 9 December 2023 | 39 |  |  |  |
-| [CASERIO, CARLOS ALBERTO](caserio-carlos-alberto-dip-hcdn0722.md) | Union por Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2017 | 9 |  |  |  |
+| [CASERIO, CARLOS ALBERTO](caserio-carlos-alberto-dip-hcdn0722.md) | Union por Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2017 | 9 |  |  | 5 area(s) (5 speech) |
 | [CASSINERIO, PAULO LEONARDO](cassinerio-paulo-leonardo-dip-hcdn2367.md) | Cordoba Federal | Cámara de Diputados | Cordoba | last period ended 9 December 2021 | 5 |  |  |  |
 | [CASTAGNETO, CARLOS DANIEL](castagneto-carlos-daniel-dip-hcdn1454.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 20 |  |  |  |
 | [CASTALDO, NORAH SUSANA](castaldo-norah-susana-dip-hcdn1117.md) | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2011 | 7 |  |  |  |
 | [CASTAÑON, HUGO](castanon-hugo-dip-hcdn1155.md) | Ucr | Cámara de Diputados | Rio Negro | last period ended 9 December 2013 | 16 |  |  |  |
 | CASTELNUOVO, GISELLE | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [CASTETS, LAURA CAROLINA](castets-laura-carolina-dip-hcdn2827.md) | Valores Republicanos | Cámara de Diputados | Santa Fe | last period ended 9 December 2023 | 3 |  |  |  |
-| [CASTILLO, CHRISTIAN](castillo-christian-dip-hcdn3066.md) | Pts-Frente de Izquierda Unidad | Cámara de Diputados | Buenos Aires | serving since at least 10 December 2023 | 9 |  |  |  |
+| [CASTILLO, CHRISTIAN](castillo-christian-dip-hcdn3066.md) | Pts-Frente de Izquierda Unidad | Cámara de Diputados | Buenos Aires | serving since at least 10 December 2023 | 9 |  |  | 8 area(s) (8 speech) |
 | CASTRO MOLINA, ENRIQUE ROBERTO | Compromiso con San Juan | Cámara de Diputados | San Juan | last period ended 9 December 2019 |  |  |  |  |
 | [CASTRO, SANDRA DANIELA](castro-sandra-daniela-dip-hcdn1395.md) | Frente para la Victoria - Pj | Cámara de Diputados | San Juan | last period ended 9 December 2021 | 20 |  |  |  |
-| [CATALAN MAGNI, JULIO CESAR](catalan-magni-julio-cesar-dip-hcdn1248.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2015 | 9 |  |  |  |
+| [CATALAN MAGNI, JULIO CESAR](catalan-magni-julio-cesar-dip-hcdn1248.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2015 | 9 |  |  | 2 area(s) (2 speech) |
 | [CATALFAMO, MARÍA EUGENIA](catalfamo-maria-eugenia-sen-488.md) | UNIDAD FEDERAL | Senado | SAN LUIS |  | 2 |  |  |  |
 | [CAVIGLIA, FRANCO AGUSTIN](caviglia-franco-agustin-dip-hcdn0403.md) | Juntos por Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 7 |  |  |  |
 | [CEJAS, JORGE ALBERTO](cejas-jorge-alberto-dip-hcdn0983.md) | Frente para la Victoria - Pj | Cámara de Diputados | Rio Negro | last period ended 9 December 2015 | 25 |  |  |  |
@@ -284,7 +284,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [CLERI, MARCOS](cleri-marcos-dip-hcdn1250.md) | Frente de Todos | Cámara de Diputados | Santa Fe | last period ended 9 December 2023 | 32 |  |  |  |
 | [CLOSS, MAURICE FABIAN](closs-maurice-fabian-dip-hcdn0934.md) | Misiones | Cámara de Diputados | Misiones | last period ended 9 December 2019 | 7 |  |  |  |
 | [CLOSS, MAURICE FABIÁN](closs-maurice-fabian-sen-359.md) | FRENTE NACIONAL Y POPULAR | Senado | MISIONES |  | 2 |  |  |  |
-| [COBOS, JULIO](cobos-julio-dip-hcdn1066.md) | Ucr - Unión Cívica Radical | Cámara de Diputados | Mendoza | last period ended 9 December 2025 | 20 |  |  |  |
+| [COBOS, JULIO](cobos-julio-dip-hcdn1066.md) | Ucr - Unión Cívica Radical | Cámara de Diputados | Mendoza | last period ended 9 December 2025 | 20 |  |  | 5 area(s) (5 speech) |
 | [COLETTA, MARIELA](coletta-mariela-dip-hcdn3034.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [COLI, MARCELA](coli-marcela-dip-hcdn2894.md) | Democracia para Siempre | Cámara de Diputados | La Pampa | last period ended 9 December 2025 | 11 |  |  |  |
 | COLLANTES, GENARO AURELIO | Ucr | Cámara de Diputados | Catamarca | last period ended 9 December 2013 |  |  |  |  |
@@ -336,7 +336,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [DE ANGELI, ALFREDO LUIS](de-angeli-alfredo-luis-sen-438.md) | FRENTE PRO | Senado | ENTRE RÍOS |  | 8 |  |  | 1 area(s) |
 | [DE FERRARI RUEDA, PATRICIA](de-ferrari-rueda-patricia-dip-hcdn1251.md) | Ucr | Cámara de Diputados | Cordoba | last period ended 9 December 2015 | 18 |  |  |  |
 | [DE GENNARO, VICTOR NORBERTO](de-gennaro-victor-norberto-dip-hcdn1252.md) | Unidad Popular | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
-| [DE LA ROSA, MARIA GRACIELA](de-la-rosa-maria-graciela-dip-hcdn0732.md) | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2025 | 7 |  |  |  |
+| [DE LA ROSA, MARIA GRACIELA](de-la-rosa-maria-graciela-dip-hcdn0732.md) | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2025 | 7 |  |  | 2 area(s) (2 speech) |
 | [DE LA SOTA, NATALIA](de-la-sota-natalia-dip-hcdn2928.md) | DEFENDAMOS CRDOBA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 | 11 |  |  |  |
 | [DE LAMADRID, ALVARO](de-lamadrid-alvaro-dip-hcdn2794.md) | Ucr | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2021 | 1 |  |  |  |
 | [DE LOREDO, RODRIGO](de-loredo-rodrigo-dip-hcdn2942.md) | Ucr - Unión Cívica Radical | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 11 |  |  |  |
@@ -353,7 +353,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [DEL CAMPILLO, HECTOR EDUARDO](del-campillo-hector-eduardo-dip-hcdn0989.md) | Ucr | Cámara de Diputados | Cordoba | last period ended 9 December 2011 | 7 |  |  |  |
 | [DEL CAO, NICOLAS](del-cao-nicolas-dip-hcdn1383.md) | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 25 |  |  |  |
 | [DEL CERRO, GONZALO PEDRO ANTONIO](del-cerro-gonzalo-pedro-antonio-dip-hcdn2372.md) | Ucr | Cámara de Diputados | Santa Fe | last period ended 9 December 2021 | 5 |  |  |  |
-| [DEL PLA, ROMINA](del-pla-romina-dip-hcdn2373.md) | PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 7 |  |  |  |
+| [DEL PLA, ROMINA](del-pla-romina-dip-hcdn2373.md) | Partido Obrero en el Frente de Izquierda y de Trabajadores-Unidad | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 7 |  |  |  |
 | [DELU, MELINA AIDA](delu-melina-aida-dip-hcdn2374.md) | Frente de Todos | Cámara de Diputados | La Pampa | last period ended 9 December 2021 | 5 |  |  |  |
 | [DEPETRI, EDGARDO FERNANDO](depetri-edgardo-fernando-dip-hcdn0875.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 31 |  |  |  |
 | [DERNA, VERONICA](derna-veronica-dip-hcdn2438.md) | Frente de la Concordia Misionero | Cámara de Diputados | Misiones | last period ended 9 December 2019 | 4 |  |  |  |
@@ -377,13 +377,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [DONKIN, CARLOS GUILLERMO](donkin-carlos-guillermo-dip-hcdn1228.md) | Frente para la Victoria - Pj | Cámara de Diputados | Formosa | last period ended 9 December 2015 | 24 |  |  |  |
 | [DUCLOS, OMAR ARNALDO](duclos-omar-arnaldo-dip-hcdn1255.md) | Gen | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
 | [DURAND CORNEJO, GUILLERMO MARIO](durand-cornejo-guillermo-mario-dip-hcdn1391.md) | Union Pro | Cámara de Diputados | Salta | last period ended 9 December 2017 | 16 |  |  |  |
-| [DURE, LUCILA BEATRIZ](dure-lucila-beatriz-dip-hcdn1559.md) | Partido Socialista | Cámara de Diputados | Formosa | last period ended 9 December 2017 | 7 |  |  |  |
+| [DURE, LUCILA BEATRIZ](dure-lucila-beatriz-dip-hcdn1559.md) | Partido Socialista | Cámara de Diputados | Formosa | last period ended 9 December 2017 | 7 |  |  | 6 area(s) (6 speech) |
 | [DURÉ, MARÍA EUGENIA](dure-maria-eugenia-sen-512.md) | UNIDAD CIUDADANA | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR |  | 8 |  |  | 1 area(s) |
 | [DUTTO, GUSTAVO ALBERTO](dutto-gustavo-alberto-dip-hcdn1227.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2011 | 6 |  |  |  |
 | [ECHEGARAY, ALEJANDRO CARLOS AUGUSTO](echegaray-alejandro-carlos-augusto-dip-hcdn1442.md) | Ucr | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
 | [EHCOSOR, MARIA AZUCENA](ehcosor-maria-azucena-dip-hcdn1341.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 16 |  |  |  |
 | [EL SUKARIA, SOHER](el-sukaria-soher-dip-hcdn2766.md) | Pro | Cámara de Diputados | Cordoba | last period ended 9 December 2023 | 3 |  |  |  |
-| ELIAS DE PEREZ, SILVIA BEATRIZ | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2017 |  |  |  |  |
+| ELIAS DE PEREZ, SILVIA BEATRIZ | Ucr | Cámara de Diputados | Tucuman | last period ended 9 December 2017 |  |  |  | 7 area(s) (7 speech) |
 | [ELICECHE, CARLOS TOMAS](eliceche-carlos-tomas-dip-hcdn1256.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chubut | last period ended 9 December 2015 | 5 |  |  |  |
 | [ELORRIAGA, OSVALDO ENRIQUE](elorriaga-osvaldo-enrique-dip-hcdn1257.md) | Frente para la Victoria - Pj | Cámara de Diputados | Entre Rios | last period ended 9 December 2015 | 18 |  |  |  |
 | [EMMA, NICOLAS](emma-nicolas-dip-hcdn3024.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 | 9 |  |  |  |
@@ -413,20 +413,20 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [FELETTI, ROBERTO JOSE](feletti-roberto-jose-dip-hcdn1258.md) | Frente para la Victoria - Pj | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
 | FELIX, EMIR | UNIN POR LA PATRIA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
 | [FELIX, OMAR CHAFI](felix-omar-chafi-dip-hcdn1167.md) | Frente de Todos | Cámara de Diputados | Mendoza | last period ended 9 December 2021 | 21 |  |  |  |
-| [FELLNER, EDUARDO ALFREDO](fellner-eduardo-alfredo-dip-hcdn1033.md) | Frente para la Victoria - Pj | Cámara de Diputados | Jujuy | last period ended 9 December 2011 | 7 |  |  |  |
+| [FELLNER, EDUARDO ALFREDO](fellner-eduardo-alfredo-dip-hcdn1033.md) | Frente para la Victoria - Pj | Cámara de Diputados | Jujuy | last period ended 9 December 2011 | 7 |  |  | 6 area(s) (6 speech) |
 | [FERNANDEZ BASUALDO, LUIS MARIA](fernandez-basualdo-luis-maria-dip-hcdn0991.md) | Frente para la Victoria - Pj | Cámara de Diputados | Formosa | last period ended 9 December 2011 | 1 |  |  |  |
 | [FERNANDEZ BLANCO, MARIA CRISTINA](fernandez-blanco-maria-cristina-dip-hcdn1436.md) | Ucr | Cámara de Diputados | Jujuy | last period ended 9 December 2015 | 2 |  |  |  |
 | [FERNANDEZ LANGAN, EZEQUIEL](fernandez-langan-ezequiel-dip-hcdn2375.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
 | [FERNANDEZ MENDIA, GUSTAVO RODOLFO](fernandez-mendia-gustavo-rodolfo-dip-hcdn1378.md) | Justicialista | Cámara de Diputados | La Pampa | last period ended 9 December 2017 | 16 |  |  |  |
 | [FERNANDEZ MOLERO, DAIANA](fernandez-molero-daiana-dip-hcdn3057.md) | PRO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
-| [FERNANDEZ PATRI, RAMIRO](fernandez-patri-ramiro-dip-hcdn2376.md) | Unión por la Patria | Cámara de Diputados | Formosa | last period ended 9 December 2025 | 12 |  |  |  |
+| [FERNANDEZ PATRI, RAMIRO](fernandez-patri-ramiro-dip-hcdn2376.md) | Unión por la Patria | Cámara de Diputados | Formosa | last period ended 9 December 2025 | 16 |  |  |  |
 | [FERNANDEZ SAGASTI, ANABEL](fernandez-sagasti-anabel-dip-hcdn1259.md) | Frente para la Victoria - Pj | Cámara de Diputados | Mendoza | last period ended 9 December 2015 | 18 |  |  |  |
 | [FERNÁNDEZ SAGASTI, ANABEL](fernandez-sagasti-anabel-sen-468.md) | JUSTICIALISTA | Senado | MENDOZA | serving since at least 10 December 2021 | 8 |  |  |  |
 | [FERNANDEZ, AGUSTIN](fernandez-agustin-dip-hcdn2903.md) | Independencia | Cámara de Diputados | Tucuman | last period ended 9 December 2025 | 11 |  |  |  |
 | FERNANDEZ, CARLOS A. | Ucr | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 |  |  |  |  |
 | [FERNANDEZ, CARLOS ALBERTO](fernandez-carlos-alberto-dip-hcdn2985.md) | Innovación Federal | Cámara de Diputados | Misiones | last period ended 9 December 2025 | 16 |  |  |  |
 | [FERNANDEZ, EDUARDO](fernandez-eduardo-dip-hcdn2815.md) | Frente de Todos | Cámara de Diputados | Cordoba | last period ended 9 December 2023 | 3 |  |  |  |
-| [FERNANDEZ, ELIA MARINA](fernandez-elia-marina-dip-hcdn3020.md) | INDEPENDENCIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 | 9 |  |  |  |
+| [FERNANDEZ, ELIA MARINA](fernandez-elia-marina-dip-hcdn3020.md) | INDEPENDENCIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2025 | 9 |  |  |  |
 | [FERNANDEZ, HECTOR](fernandez-hector-dip-hcdn2852.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 1 |  |  |  |
 | FERNANDEZ, JORGE | PRIMERO SAN LUIS | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
 | [FERNANDEZ, RODOLFO ALFREDO](fernandez-rodolfo-alfredo-dip-hcdn1168.md) | Ucr | Cámara de Diputados | Corrientes | last period ended 9 December 2013 | 16 |  |  |  |
@@ -434,7 +434,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | FERRAN, ABELARDO | UNIN POR LA PATRIA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2025 |  |  |  |  |
 | [FERRARI, GUSTAVO ALFREDO HORACIO](ferrari-gustavo-alfredo-horacio-dip-hcdn1169.md) | Frente Peronista | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
 | [FERRARO, MAXIMILIANO](ferraro-maximiliano-dip-hcdn2787.md) | COALICION CIVICA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 12 |  |  |  |
-| [FERREYRA, ALIDA](ferreyra-alida-dip-hcdn3139.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [FERREYRA, ALIDA](ferreyra-alida-dip-hcdn3139.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 31 January 2024 | 9 |  |  |  |
 | [FERREYRA, ARACELI](ferreyra-araceli-dip-hcdn1260.md) | Movimiento Evita | Cámara de Diputados | Corrientes | last period ended 9 December 2019 | 29 |  |  |  |
 | [FERREYRA, DANIEL JULIO](ferreyra-daniel-julio-dip-hcdn2819.md) | Frente de Todos | Cámara de Diputados | Jujuy | last period ended 9 December 2023 | 3 |  |  |  |
 | [FIAD, MARIO RAYMUNDO](fiad-mario-raymundo-dip-hcdn1170.md) | Ucr | Cámara de Diputados | Jujuy | last period ended 9 December 2017 | 25 |  |  |  |
@@ -443,10 +443,10 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [FIGUEROA CASAS, GERMANA](figueroa-casas-germana-dip-hcdn2888.md) | Pro | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 11 |  |  |  |
 | [FIGUEROA, ALCIRA ELSA](figueroa-alcira-elsa-dip-hcdn2864.md) | Frente de Todos | Cámara de Diputados | Salta | last period ended 9 December 2021 | 1 |  |  |  |
 | [FIGUEROA, ROLANDO](figueroa-rolando-dip-hcdn2882.md) | Movimiento Popular Neuquino | Cámara de Diputados | Neuquen | last period ended 9 December 2025 | 2 |  |  |  |
-| [FILMUS, DANIEL](filmus-daniel-dip-hcdn0705.md) | Frente de Todos | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2021 | 4 |  |  |  |
+| [FILMUS, DANIEL](filmus-daniel-dip-hcdn0705.md) | Frente de Todos | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2021 | 4 |  |  | 7 area(s) (7 speech) |
 | [FINOCCHIARO, ALEJANDRO](finocchiaro-alejandro-dip-hcdn2955.md) | PRO | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 11 |  |  |  |
 | [FIOL, PAULINA ESTHER](fiol-paulina-esther-dip-hcdn0746.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Fe | last period ended 9 December 2011 | 7 |  |  |  |
-| [FIORE VIÑUALES, MARIA CRISTINA DEL VALLE](fiore-vinuales-maria-cristina-del-valle-dip-hcdn1261.md) | Renovador de Salta | Cámara de Diputados | Salta | last period ended 9 December 2015 | 9 |  |  |  |
+| [FIORE VIÑUALES, MARIA CRISTINA DEL VALLE](fiore-vinuales-maria-cristina-del-valle-dip-hcdn1261.md) | Renovador de Salta | Cámara de Diputados | Salta | last period ended 9 December 2015 | 9 |  |  | 7 area(s) (7 speech) |
 | [FLORES, DANILO ADRIAN](flores-danilo-adrian-dip-hcdn2378.md) | Frente de Todos | Cámara de Diputados | La Rioja | last period ended 9 December 2021 | 5 |  |  |  |
 | [FLORES, HECTOR](flores-hector-dip-hcdn1074.md) | Coalicion Civica | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 12 |  |  |  |
 | FLORES, MARIA GABRIELA | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2025 |  |  |  |  |
@@ -507,13 +507,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [GIL LAVEDRA, RICARDO RODOLFO](gil-lavedra-ricardo-rodolfo-dip-hcdn0381.md) | Ucr | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
 | [GIL LOZANO, CLAUDIA FERNANDA](gil-lozano-claudia-fernanda-dip-hcdn0994.md) | Coalicion Civica | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2011 | 7 |  |  |  |
 | [GILL, MARTIN RODRIGO](gill-martin-rodrigo-dip-hcdn1366.md) | Frente para la Victoria - Pj | Cámara de Diputados | Cordoba | last period ended 9 December 2017 | 9 |  |  |  |
-| [GIMÉNEZ NAVARRO, MARÍA CELESTE](gimenez-navarro-maria-celeste-sen-562.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 7 area(s) (6 speech) |
+| [GIMÉNEZ NAVARRO, MARÍA CELESTE](gimenez-navarro-maria-celeste-sen-562.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
 | [GIMÉNEZ, NORA DEL VALLE](gimenez-nora-del-valle-sen-507.md) | UNIDAD CIUDADANA | Senado | SALTA |  | 8 |  |  | 1 area(s) |
 | [GIMENEZ, PATRICIA VIVIANA](gimenez-patricia-viviana-dip-hcdn1384.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2017 | 16 |  |  |  |
 | [GINOCCHIO, SILVANA MICAELA](ginocchio-silvana-micaela-dip-hcdn2382.md) | Unión por la Patria | Cámara de Diputados | Catamarca | last period ended 9 December 2025 | 16 |  |  |  |
 | [GIOJA, JOSE LUIS](gioja-jose-luis-dip-hcdn0298.md) | Frente de Todos | Cámara de Diputados | San Juan | last period ended 9 December 2023 | 14 |  |  |  |
 | [GIOJA, JUAN CARLOS](gioja-juan-carlos-dip-hcdn0752.md) | Frente para la Victoria - Pj | Cámara de Diputados | San Juan | last period ended 9 December 2011 | 7 |  |  |  |
-| [GIORDANO, JUAN CARLOS](giordano-juan-carlos-dip-hcdn2278.md) | IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD | Cámara de Diputados | BUENOS AIRES | last period ended 9 December 2025 | 5 |  |  |  |
+| [GIORDANO, JUAN CARLOS](giordano-juan-carlos-dip-hcdn2278.md) | Izquierda Socialista - Frente de Izquierda Unidad | Cámara de Diputados | BUENOS AIRES | serving since at least 26 August 2026 | 5 |  |  |  |
 | [GIORGI, MELINA](giorgi-melina-dip-hcdn3026.md) | Democracia para Siempre | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 9 |  |  |  |
 | [GIUBERGIA, MIGUEL ANGEL](giubergia-miguel-angel-dip-hcdn0427.md) | Ucr | Cámara de Diputados | Jujuy | last period ended 9 December 2015 | 23 |  |  |  |
 | [GIUDICI, SILVANA](giudici-silvana-dip-hcdn3043.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
@@ -535,15 +535,15 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [GONZÁLEZ RIOLLO, GABRIELA](gonzalez-riollo-gabriela-sen-542.md) | FRENTE PRO | Senado | SAN LUIS |  | 2 |  |  |  |
 | [GONZALEZ SELIGRA, NATHALIA INES](gonzalez-seligra-nathalia-ines-dip-hcdn2285.md) | Pts - Frente de Izquierda | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 7 |  |  |  |
 | [GONZALEZ, ALVARO](gonzalez-alvaro-dip-hcdn1466.md) | PRO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 23 |  |  |  |
-| GONZALEZ, DIOGENES IGNACIO | UCR - UNIN CVICA RADICAL | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2025 |  |  |  |  |
-| [GONZALEZ, GERARDO GUSTAVO](gonzalez-gerardo-gustavo-dip-hcdn3055.md) | ARGENTINA FEDERAL | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 | 9 |  |  |  |
+| GONZALEZ, DIOGENES IGNACIO | Ucr | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2025 |  |  |  |  |
+| [GONZALEZ, GERARDO GUSTAVO](gonzalez-gerardo-gustavo-dip-hcdn3055.md) | Argentina Federal | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 | 9 |  |  |  |
 | [GONZALEZ, GLADYS ESTHER](gonzalez-gladys-esther-dip-hcdn1178.md) | Union Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 27 |  |  |  |
 | [GONZÁLEZ, GLADYS ESTHER](gonzalez-gladys-esther-sen-494.md) | FRENTE PRO | Senado | BUENOS AIRES |  | 2 |  |  |  |
 | [GONZALEZ, GUSTAVO CARLOS MIGUEL](gonzalez-gustavo-carlos-miguel-dip-hcdn2979.md) | Unión por la Patria | Cámara de Diputados | Santa Cruz | last period ended 9 December 2025 | 11 |  |  |  |
 | [GONZALEZ, JOSEFINA VICTORIA](gonzalez-josefina-victoria-dip-hcdn1402.md) | Frente de Todos | Cámara de Diputados | Santa Fe | last period ended 9 December 2021 | 21 |  |  |  |
 | [GONZALEZ, JUAN DANTE](gonzalez-juan-dante-dip-hcdn0995.md) | Frente para la Victoria - Pj | Cámara de Diputados | Mendoza | last period ended 9 December 2015 | 25 |  |  |  |
 | [GONZÁLEZ, MARÍA TERESA MARGARITA](gonzalez-maria-teresa-margarita-sen-477.md) | JUSTICIALISTA | Senado | FORMOSA | serving since at least 10 December 2023 | 8 |  |  | 8 area(s) (7 speech) |
-| [GONZALEZ, NANCY SUSANA](gonzalez-nancy-susana-dip-hcdn0954.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chubut | last period ended 9 December 2013 | 16 |  |  |  |
+| [GONZALEZ, NANCY SUSANA](gonzalez-nancy-susana-dip-hcdn0954.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chubut | last period ended 9 December 2013 | 16 |  |  | 3 area(s) (3 speech) |
 | [GONZALEZ, PABLO GERARDO](gonzalez-pablo-gerardo-dip-hcdn1316.md) | Frente de Todos | Cámara de Diputados | Santa Cruz | last period ended 9 December 2023 | 1 |  |  |  |
 | [GONZALEZ, VERONICA](gonzalez-veronica-dip-hcdn1423.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2015 | 9 |  |  |  |
 | GRABOIS, JUAN | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
@@ -576,7 +576,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [HELLER, CARLOS](heller-carlos-dip-hcdn1180.md) | Unión por la Patria | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2025 | 44 |  |  |  |
 | [HERNANDEZ, ESTELA](hernandez-estela-dip-hcdn2829.md) | Frente de Todos | Cámara de Diputados | Chubut | last period ended 9 December 2023 | 3 |  |  |  |
 | [HERNANDEZ, MARTIN OSVALDO](hernandez-martin-osvaldo-dip-hcdn1523.md) | Ucr | Cámara de Diputados | Formosa | last period ended 9 December 2019 | 11 |  |  |  |
-| HERRERA AHUAD, OSCAR A. | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2025 |  |  |  |  |
+| HERRERA AHUAD, OSCAR A. | Argentina Federal | Cámara de Diputados | MISIONES | serving since at least 10 December 2025 |  |  |  |  |
 | [HERRERA, BERNARDO JOSE](herrera-bernardo-jose-dip-hcdn2445.md) | Unión por la Patria | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2025 | 13 |  |  |  |
 | [HERRERA, GRISELDA NOEMI](herrera-griselda-noemi-dip-hcdn0612.md) | Frente para la Victoria - Pj | Cámara de Diputados | La Rioja | last period ended 9 December 2015 | 18 |  |  |  |
 | [HERRERA, JOSE ALBERTO](herrera-jose-alberto-dip-hcdn0996.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2019 | 29 |  |  |  |
@@ -604,7 +604,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [INFANTE, HUGO ORLANDO](infante-hugo-orlando-dip-hcdn2384.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2021 | 3 |  |  |  |
 | [INSAURRALDE, MARTIN](insaurralde-martin-dip-hcdn1346.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 7 |  |  |  |
 | [IPARRAGUIRRE, ROGELIO](iparraguirre-rogelio-dip-hcdn2950.md) | Unión por la Patria | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
-| [IRRAZABAL, JUAN MANUEL](irrazabal-juan-manuel-dip-hcdn0760.md) | Frente para la Victoria - Pj | Cámara de Diputados | Misiones | last period ended 9 December 2011 | 7 |  |  |  |
+| [IRRAZABAL, JUAN MANUEL](irrazabal-juan-manuel-dip-hcdn0760.md) | Frente para la Victoria - Pj | Cámara de Diputados | Misiones | last period ended 9 December 2011 | 7 |  |  | 2 area(s) (2 speech) |
 | [ISA, EVITA NELIDA](isa-evita-nelida-dip-hcdn1392.md) | Justicialista | Cámara de Diputados | Salta | last period ended 9 December 2017 | 16 |  |  |  |
 | [ITURRASPE, NORA GRACIELA](iturraspe-nora-graciela-dip-hcdn1134.md) | Unidad Popular | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
 | JAIME QUIROGA, CARLOS GUSTAVO | PRODUCCION Y TRABAJO | Cámara de Diputados | SAN JUAN | serving since at least 10 December 2025 |  |  |  |  |
@@ -644,7 +644,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | LANESAN SANCHO, MOIRA | UNIN POR LA PATRIA | Cámara de Diputados | SANTA CRUZ | serving since at least 10 December 2025 |  |  |  |  |
 | [LARROQUE, ANDRES](larroque-andres-dip-hcdn1275.md) | Frente de Todos | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2023 | 29 |  |  |  |
 | [LASPINA, LUCIANO ANDRES](laspina-luciano-andres-dip-hcdn1433.md) | Pro | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 25 |  |  |  |
-| [LATORRE, JIMENA](latorre-jimena-dip-hcdn2749.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2023 | 3 |  |  |  |
+| [LATORRE, JIMENA](latorre-jimena-dip-hcdn2749.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2023 | 3 |  |  | 1 area(s) (1 speech) |
 | LAUMANN, ANDRES ARIEL | LA LIBERTAD AVANZA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
 | [LAVAGNA, MARCO](lavagna-marco-dip-hcdn1468.md) | Consenso Federal | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
 | [LEAVY, SERGIO NAPOLEON](leavy-sergio-napoleon-dip-hcdn2386.md) | Frente para la Victoria - Pj | Cámara de Diputados | Salta | last period ended 9 December 2021 | 4 |  |  |  |
@@ -698,7 +698,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [LOUSTEAU, MARTIN](lousteau-martin-dip-hcdn1043.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 | 13 |  |  |  |
 | [LOUSTEAU, MARTÍN](lousteau-martin-sen-497.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES |  | 8 |  |  |  |
 | [LOZANO, CLAUDIO RAUL](lozano-claudio-raul-dip-hcdn0799.md) | Unidad Popular | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2015 | 25 |  |  |  |
-| [LUNA DE MARCOS, ANA ZULEMA](luna-de-marcos-ana-zulema-dip-hcdn1003.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2011 | 7 |  |  |  |
+| [LUNA DE MARCOS, ANA ZULEMA](luna-de-marcos-ana-zulema-dip-hcdn1003.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2011 | 7 |  |  | 6 area(s) (6 speech) |
 | LUQUE, JUAN PABLO | UNIN POR LA PATRIA | Cámara de Diputados | CHUBUT | serving since at least 10 December 2025 |  |  |  |  |
 | [LUSQUIÑOS, LUIS BERNARDO](lusquinos-luis-bernardo-dip-hcdn0513.md) | Compromiso Federal | Cámara de Diputados | San Luis | last period ended 9 December 2017 | 3 |  |  |  |
 | [MAC ALLISTER, CARLOS JAVIER](mac-allister-carlos-javier-dip-hcdn1379.md) | Union Pro | Cámara de Diputados | La Pampa | last period ended 9 December 2017 | 9 |  |  |  |
@@ -711,7 +711,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MAJDALANI, SILVIA CRISTINA](majdalani-silvia-cristina-dip-hcdn1184.md) | Union Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 25 |  |  |  |
 | [MALDONADO, VICTOR HUGO](maldonado-victor-hugo-dip-hcdn1277.md) | Ucr | Cámara de Diputados | Chaco | last period ended 9 December 2015 | 18 |  |  |  |
 | [MANES, FACUNDO](manes-facundo-dip-hcdn2908.md) | Democracia para Siempre | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
-| MANGO, MARCELO | UNIN POR LA PATRIA | Cámara de Diputados | RIO NEGRO | serving since at least 10 December 2023 |  |  |  |  |
+| MANGO, MARCELO | UNIN POR LA PATRIA | Cámara de Diputados | RIO NEGRO | serving since at least 10 December 2025 |  |  |  |  |
 | [MANRIQUE, MARIO](manrique-mario-dip-hcdn3081.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [MANSUR, RICARDO ALFREDO](mansur-ricardo-alfredo-dip-hcdn1185.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2013 | 7 |  |  |  |
 | [MANZI, RUBEN](manzi-ruben-dip-hcdn2807.md) | Coalicion Civica | Cámara de Diputados | Catamarca | last period ended 9 December 2023 | 3 |  |  |  |
@@ -723,11 +723,11 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MARCOPULOS, JUAN FERNANDO](marcopulos-juan-fernando-dip-hcdn1424.md) | Frente para la Victoria - Pj | Cámara de Diputados | Corrientes | last period ended 9 December 2015 | 9 |  |  |  |
 | [MARCUCCI, HUGO MARIA](marcucci-hugo-maria-dip-hcdn1505.md) | Ucr | Cámara de Diputados | Santa Fe | last period ended 9 December 2019 | 11 |  |  |  |
 | [MARIN, VARINIA LIS](marin-varinia-lis-dip-hcdn2944.md) | UNIN POR LA PATRIA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2025 | 11 |  |  |  |
-| [MARINO, JUAN](marino-juan-dip-hcdn3007.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 10 |  |  |  |
+| [MARINO, JUAN](marino-juan-dip-hcdn3007.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 10 |  |  | 3 area(s) (3 speech) |
 | MARKS, ANA INÉS | JUSTICIALISTA | Senado | RÍO NEGRO | serving since at least 10 December 2025 |  |  |  |  |
 | [MARQUEZ, CLAUDIA GABRIELA](marquez-claudia-gabriela-dip-hcdn2848.md) | Cordoba Federal | Cámara de Diputados | Cordoba | last period ended 9 December 2021 | 1 |  |  |  |
 | [MARQUEZ, NADIA](marquez-nadia-dip-hcdn3063.md) | La Libertad Avanza | Cámara de Diputados | Neuquen | serving since at least 10 December 2023 | 9 |  |  |  |
-| MÁRQUEZ, NADIA JUDITH | LA LIBERTAD AVANZA | Senado | NEUQUÉN | serving since at least 10 December 2025 |  |  |  | 3 area(s) (3 speech) |
+| MÁRQUEZ, NADIA JUDITH | LA LIBERTAD AVANZA | Senado | NEUQUÉN | serving since at least 10 December 2025 |  |  |  | 6 area(s) (6 speech) |
 | [MARTIARENA, JOSE LUIS](martiarena-jose-luis-dip-hcdn2403.md) | Frente de Todos | Cámara de Diputados | Jujuy | last period ended 9 December 2021 | 5 |  |  |  |
 | [MARTIARENA, MARIO HUMBERTO](martiarena-mario-humberto-dip-hcdn1036.md) | Peronismo Jujeño | Cámara de Diputados | Jujuy | last period ended 9 December 2011 | 7 |  |  |  |
 | [MARTIN, JUAN](martin-juan-dip-hcdn2764.md) | Ucr | Cámara de Diputados | Santa Fe | last period ended 9 December 2023 | 3 |  |  |  |
@@ -738,7 +738,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MARTINEZ, ANA LAURA](martinez-ana-laura-dip-hcdn1498.md) | Union Pro | Cámara de Diputados | Santa Fe | last period ended 9 December 2019 | 7 |  |  |  |
 | [MARTINEZ, DARIO](martinez-dario-dip-hcdn1562.md) | Frente de Todos | Cámara de Diputados | Neuquen | last period ended 9 December 2023 | 11 |  |  |  |
 | [MARTINEZ, DOLORES](martinez-dolores-dip-hcdn2816.md) | Evolucion Radical | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2023 | 3 |  |  |  |
-| [MARTINEZ, ERNESTO FELIX](martinez-ernesto-felix-dip-hcdn1186.md) | Frente Civico - Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2013 | 16 |  |  |  |
+| [MARTINEZ, ERNESTO FELIX](martinez-ernesto-felix-dip-hcdn1186.md) | Frente Civico - Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2013 | 16 |  |  | 3 area(s) (3 speech) |
 | [MARTINEZ, GERMAN PEDRO](martinez-german-pedro-dip-hcdn2789.md) | UNIN POR LA PATRIA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 | 12 |  |  |  |
 | [MARTINEZ, JULIO CESAR](martinez-julio-cesar-dip-hcdn0770.md) | Ucr | Cámara de Diputados | La Rioja | last period ended 9 December 2017 | 25 |  |  |  |
 | [MARTÍNEZ, JULIO CÉSAR](martinez-julio-cesar-sen-482.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | LA RIOJA |  | 2 |  |  |  |
@@ -770,7 +770,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MENDOZA, SANDRA MARIELA](mendoza-sandra-mariela-sen-540.md) | CONVICCIÓN FEDERAL | Senado | TUCUMÁN | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
 | [MENEM, MARTIN](menem-martin-dip-hcdn3107.md) | LA LIBERTAD AVANZA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2023 | 9 |  |  |  |
 | [MENNA, GUSTAVO](menna-gustavo-dip-hcdn2394.md) | Ucr | Cámara de Diputados | Chubut | last period ended 9 December 2021 | 5 |  |  |  |
-| [MERA, DALMACIO](mera-dalmacio-dip-hcdn1190.md) | Frente para la Victoria - Pj | Cámara de Diputados | Catamarca | last period ended 9 December 2013 | 7 |  |  |  |
+| [MERA, DALMACIO](mera-dalmacio-dip-hcdn1190.md) | Frente para la Victoria - Pj | Cámara de Diputados | Catamarca | last period ended 9 December 2013 | 7 |  |  | 8 area(s) (8 speech) |
 | [MERCADO, VERONICA](mercado-veronica-dip-hcdn1470.md) | Frente para la Victoria - Pj | Cámara de Diputados | Catamarca | last period ended 9 December 2019 | 11 |  |  |  |
 | [MERCHAN, PAULA CECILIA](merchan-paula-cecilia-dip-hcdn1004.md) | Libres del Sur | Cámara de Diputados | Cordoba | last period ended 9 December 2011 | 7 |  |  |  |
 | [MERLO, MARIO RAUL](merlo-mario-raul-dip-hcdn1005.md) | Peronismo Federal | Cámara de Diputados | San Luis | last period ended 9 December 2011 | 7 |  |  |  |
@@ -778,13 +778,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [METAZA, MARIO ALFREDO](metaza-mario-alfredo-dip-hcdn1280.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Cruz | last period ended 9 December 2015 | 18 |  |  |  |
 | METRAL ASENSIO, JULIETA | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
 | MICHEL, GUILLERMO | UNIN POR LA PATRIA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
-| [MICHETTI, MARTA GABRIELA](michetti-marta-gabriela-dip-hcdn1191.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
+| [MICHETTI, MARTA GABRIELA](michetti-marta-gabriela-dip-hcdn1191.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2013 | 16 |  |  | 2 area(s) (2 speech) |
 | [MILEI, JAVIER GERARDO](milei-javier-gerardo-dip-hcdn2880.md) | La Libertad Avanza | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2025 | 2 |  |  |  |
 | [MILMAN, GERARDO](milman-gerardo-dip-hcdn1192.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 27 |  |  |  |
 | MIO, FERNANDA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [MIRABELLA, ROBERTO](mirabella-roberto-dip-hcdn2738.md) | Defendamos Santa Fe | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 11 |  |  |  |
+| [MIRABELLA, ROBERTO](mirabella-roberto-dip-hcdn2738.md) | Defendamos Santa Fe | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 11 |  |  | 2 area(s) (2 speech) |
 | [MIRANDA, PEDRO RUBEN](miranda-pedro-ruben-dip-hcdn1478.md) | Justicialista | Cámara de Diputados | Mendoza | last period ended 9 December 2019 | 11 |  |  |  |
-| [MIRKIN, BEATRIZ GRACIELA](mirkin-beatriz-graciela-dip-hcdn1281.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2015 | 5 |  |  |  |
+| [MIRKIN, BEATRIZ GRACIELA](mirkin-beatriz-graciela-dip-hcdn1281.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2015 | 5 |  |  | 8 area(s) (8 speech) |
 | [MOISES, MARIA CAROLINA](moises-maria-carolina-dip-hcdn0903.md) | Frente de Todos | Cámara de Diputados | Jujuy | last period ended 9 December 2023 | 7 |  |  |  |
 | [MOISES, MARÍA CAROLINA](moises-maria-carolina-sen-554.md) | CONVICCIÓN FEDERAL | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  |  |
 | [MOLAS, PEDRO OMAR](molas-pedro-omar-dip-hcdn1223.md) | Frente Civico y Social de Catamarca | Cámara de Diputados | Catamarca | last period ended 9 December 2013 | 16 |  |  |  |
@@ -803,7 +803,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MONTENEGRO, GUILLERMO](montenegro-guillermo-dip-hcdn3095.md) | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [MONTENEGRO, GUILLERMO TRISTAN](montenegro-guillermo-tristan-dip-hcdn2396.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 4 |  |  |  |
 | MONTENEGRO, JUAN PABLO | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 |  |  |  |  |
-| MONTERO, LAURA GISELA | Consenso Federal | Cámara de Diputados | Mendoza | last period ended 9 December 2011 |  |  |  |  |
+| MONTERO, LAURA GISELA | Consenso Federal | Cámara de Diputados | Mendoza | last period ended 9 December 2011 |  |  |  | 3 area(s) (3 speech) |
 | MONTEVERDE, AGUSTÍN ANÍBAL | LA LIBERTAD AVANZA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | [MONTI, FRANCISCO](monti-francisco-dip-hcdn2927.md) | Liga del Interior Eli | Cámara de Diputados | Catamarca | last period ended 9 December 2025 | 11 |  |  |  |
 | [MONTOTO, MARIA LUISA](montoto-maria-luisa-dip-hcdn2808.md) | Unión por la Patria | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2025 | 12 |  |  |  |
@@ -836,7 +836,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [MÜLLER, EDGAR RAUL](muller-edgar-raul-dip-hcdn1284.md) | Compromiso Federal | Cámara de Diputados | Cordoba | last period ended 9 December 2015 | 18 |  |  |  |
 | [MÜLLER, MABEL HILDA](muller-mabel-hilda-dip-hcdn0019.md) | Frente Renovador | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 9 |  |  |  |
 | [MUÑOZ, ROSA ROSARIO](munoz-rosa-rosario-dip-hcdn2434.md) | Frente de Todos | Cámara de Diputados | Chubut | last period ended 9 December 2021 | 5 |  |  |  |
-| MUOZ, GABRIELA LUCIANA | LA LIBERTAD AVANZA | Cámara de Diputados | NEUQUEN | serving since at least 10 December 2023 |  |  |  |  |
+| MUOZ, GABRIELA LUCIANA | LA LIBERTAD AVANZA | Cámara de Diputados | NEUQUEN | serving since at least 10 December 2025 |  |  |  |  |
 | [NAJUL, CLAUDIA](najul-claudia-dip-hcdn2399.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2021 | 5 |  |  |  |
 | [NANNI, MIGUEL](nanni-miguel-dip-hcdn1487.md) | Ucr | Cámara de Diputados | Salta | last period ended 9 December 2023 | 14 |  |  |  |
 | [NAVARRO, GRACIELA](navarro-graciela-dip-hcdn1285.md) | Frente de Todos | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2023 | 32 |  |  |  |
@@ -849,12 +849,12 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | NIVEYRO, MIRIAM | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [NOBLEGA, SEBASTIAN](noblega-sebastian-dip-hcdn3076.md) | ELIJO CATAMARCA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2023 | 9 |  |  |  |
 | NOGUERA, JAVIER | INDEPENDENCIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2025 |  |  |  |  |
-| [NUEZ, JOSE](nuez-jose-dip-hcdn1500.md) | PROVINCIAS UNIDAS | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 | 12 |  |  |  |
+| [NUEZ, JOSE](nuez-jose-dip-hcdn1500.md) | PROVINCIAS UNIDAS | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 | 23 |  |  |  |
 | [OBEID, ALEJANDRA DEL HUERTO](obeid-alejandra-del-huerto-dip-hcdn2788.md) | Frente de Todos | Cámara de Diputados | Santa Fe | last period ended 9 December 2023 | 3 |  |  |  |
 | [OBEID, JORGE ALBERTO](obeid-jorge-alberto-dip-hcdn0453.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Fe | last period ended 9 December 2017 | 7 |  |  |  |
 | [OBIGLIO, JULIAN MARTIN](obiglio-julian-martin-dip-hcdn0960.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2013 | 15 |  |  |  |
-| [OCAÑA, GRACIELA](ocana-graciela-dip-hcdn0454.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 12 |  |  |  |
-| OJEDA, JOAQUIN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
+| [OCAÑA, GRACIELA](ocana-graciela-dip-hcdn0454.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 16 |  |  |  |
+| OJEDA, JOAQUIN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | [OLALLA, STELLA MARIS](olalla-stella-maris-sen-503.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | ENTRE RÍOS |  | 8 |  |  | 1 area(s) |
 | [OLIVA, CRISTIAN RODOLFO](oliva-cristian-rodolfo-dip-hcdn0906.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2017 | 32 |  |  |  |
 | [OLIVARES, HECTOR ENRIQUE](olivares-hector-enrique-dip-hcdn1430.md) | Ucr | Cámara de Diputados | La Rioja | last period ended 9 December 2019 | 20 |  |  |  |
@@ -873,11 +873,11 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | ORTEGA, CARLOS | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 |  |  |  |  |
 | [ORTIZ CORREA, MARCIA SARA MARIA](ortiz-correa-marcia-sara-maria-dip-hcdn1287.md) | Frente para la Victoria - Pj | Cámara de Diputados | Catamarca | last period ended 9 December 2015 | 18 |  |  |  |
 | [ORTIZ, MARIELA](ortiz-mariela-dip-hcdn1288.md) | Frente para la Victoria - Pj | Cámara de Diputados | Jujuy | last period ended 9 December 2015 | 18 |  |  |  |
-| [OSUNA, BLANCA INES](osuna-blanca-ines-dip-hcdn0633.md) | UNIN POR LA PATRIA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2023 | 12 | 1 |  |  |
-| [OUTES, PABLO](outes-pablo-dip-hcdn3100.md) | ARGENTINA FEDERAL | Cámara de Diputados | SALTA | serving since at least 10 December 2023 | 9 |  |  |  |
+| [OSUNA, BLANCA INES](osuna-blanca-ines-dip-hcdn0633.md) | UNIN POR LA PATRIA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2023 | 12 | 1 |  | 1 area(s) (1 speech) |
+| [OUTES, PABLO](outes-pablo-dip-hcdn3100.md) | Argentina Federal | Cámara de Diputados | SALTA | serving since at least 10 December 2023 | 9 |  |  |  |
 | [PAGANO, MARCELA MARINA](pagano-marcela-marina-dip-hcdn3061.md) | COHERENCIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [PAGOTTO, JUAN CARLOS](pagotto-juan-carlos-sen-557.md) | LA LIBERTAD AVANZA | Senado | LA RIOJA |  | 6 |  |  | 1 area(s) |
-| [PAIS, JUAN MARIO](pais-juan-mario-dip-hcdn1009.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chubut | last period ended 9 December 2015 | 25 |  |  |  |
+| [PAIS, JUAN MARIO](pais-juan-mario-dip-hcdn1009.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chubut | last period ended 9 December 2015 | 25 |  |  | 6 area(s) (6 speech) |
 | [PALAZZO, SERGIO OMAR](palazzo-sergio-omar-dip-hcdn2904.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 11 |  |  |  |
 | PALLADINO, CLAUDIA MARIA | UNIN POR LA PATRIA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2025 |  |  |  |  |
 | [PANSA, SERGIO HORACIO](pansa-sergio-horacio-dip-hcdn1198.md) | Compromiso Federal | Cámara de Diputados | San Luis | last period ended 9 December 2013 | 16 |  |  |  |
@@ -888,7 +888,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | PAREJA, SEBASTIAN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [PAROLA, MARIA GRACIELA](parola-maria-graciela-dip-hcdn2784.md) | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 | 12 |  |  |  |
 | [PAROLI, RAUL OMAR](paroli-raul-omar-dip-hcdn1010.md) | Frente Civico y Social de Catamarca | Cámara de Diputados | Catamarca | last period ended 9 December 2011 | 7 |  |  |  |
-| [PARRILLI, NANCI MARIA AGUSTINA](parrilli-nanci-maria-agustina-dip-hcdn1048.md) | Frente para la Victoria - Pj | Cámara de Diputados | Neuquen | last period ended 9 December 2017 | 9 |  |  |  |
+| [PARRILLI, NANCI MARIA AGUSTINA](parrilli-nanci-maria-agustina-dip-hcdn1048.md) | Frente para la Victoria - Pj | Cámara de Diputados | Neuquen | last period ended 9 December 2017 | 9 |  |  | 6 area(s) (6 speech) |
 | [PARRILLI, OSCAR ISIDRO](parrilli-oscar-isidro-sen-504.md) | UNIDAD CIUDADANA | Senado | NEUQUÉN |  | 8 |  |  | 1 area(s) |
 | [PASINI, ARIEL OSVALDO ELOY](pasini-ariel-osvaldo-eloy-dip-hcdn1081.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 9 |  |  |  |
 | [PASSO, MARCELA FABIANA](passo-marcela-fabiana-dip-hcdn1460.md) | Unión por la Patria | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 22 |  |  |  |
@@ -911,35 +911,35 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [PEREYRA, JULIO](pereyra-julio-dip-hcdn2915.md) | Unión por la Patria | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
 | [PEREZ ARAUJO, HERNAN](perez-araujo-hernan-dip-hcdn2769.md) | Frente de Todos | Cámara de Diputados | La Pampa | last period ended 9 December 2023 | 3 |  |  |  |
 | [PEREZ PLAZA, EBER ALBANO](perez-plaza-eber-albano-dip-hcdn2871.md) | Frente de Todos | Cámara de Diputados | Mendoza | last period ended 9 December 2023 | 2 |  |  |  |
-| PEREZ, ADRIAN | Frente Renovador | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 |  |  |  |  |
+| [PEREZ, ADRIAN](perez-adrian-dip-hcdn0781.md) | Frente Renovador | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 16 |  |  |  |
 | [PEREZ, ALBERTO JOSE](perez-alberto-jose-dip-hcdn1200.md) | Compromiso Federal | Cámara de Diputados | San Luis | last period ended 9 December 2013 | 16 |  |  |  |
 | [PEREZ, JORGE RAUL](perez-jorge-raul-dip-hcdn1014.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2011 | 2 |  |  |  |
 | [PEREZ, MARTIN ALEJANDRO](perez-martin-alejandro-dip-hcdn1409.md) | Frente de Todos | Cámara de Diputados | Tierra del Fuego | last period ended 9 December 2021 | 20 |  |  |  |
 | [PEREZ, RAUL JOAQUIN](perez-raul-joaquin-dip-hcdn1462.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
 | [PERIE, HUGO RUBEN](perie-hugo-ruben-dip-hcdn0783.md) | Frente para la Victoria - Pj | Cámara de Diputados | Corrientes | last period ended 9 December 2011 | 1 |  |  |  |
 | [PERIE, JULIA ARGENTINA](perie-julia-argentina-dip-hcdn1039.md) | Frente para la Victoria - Pj | Cámara de Diputados | Misiones | last period ended 9 December 2015 | 25 |  |  |  |
-| [PEROTTI, OMAR ANGEL](perotti-omar-angel-dip-hcdn1289.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Fe | last period ended 9 December 2015 | 18 |  |  |  |
+| [PEROTTI, OMAR ANGEL](perotti-omar-angel-dip-hcdn1289.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Fe | last period ended 9 December 2015 | 18 |  |  | 5 area(s) (5 speech) |
 | [PERRONI, ANA MARIA](perroni-ana-maria-dip-hcdn1231.md) | Frente para la Victoria - Pj | Cámara de Diputados | Corrientes | last period ended 9 December 2015 | 24 |  |  |  |
 | [PERTILE, ELDA](pertile-elda-dip-hcdn2404.md) | Frente de Todos | Cámara de Diputados | Chaco | last period ended 9 December 2021 | 5 |  |  |  |
 | [PETCOFF NAIDENOFF, LUIS CARLOS](petcoff-naidenoff-luis-carlos-sen-355.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | FORMOSA |  | 2 |  |  |  |
 | [PETRI, LUIS](petri-luis-dip-hcdn1385.md) | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 | 21 |  |  |  |
-| PETROVICH, MARIA LORENA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
+| PETROVICH, MARIA LORENA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [PICAT, LUIS ALBINO](picat-luis-albino-dip-hcdn3051.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2023 | 9 |  |  |  |
 | [PICCOLOMINI, MARIA CARLA](piccolomini-maria-carla-dip-hcdn2405.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
-| [PICHETTO, MIGUEL ANGEL](pichetto-miguel-angel-dip-hcdn0022.md) | ENCUENTRO FEDERAL | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 | 1 |  |  |
+| [PICHETTO, MIGUEL ANGEL](pichetto-miguel-angel-dip-hcdn0022.md) | ENCUENTRO FEDERAL | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 | 1 |  | 7 area(s) (7 speech) |
 | [PICON MARTINEZ, NANCY VIVIANA](picon-martinez-nancy-viviana-dip-hcdn3050.md) | PRODUCCION Y TRABAJO | Cámara de Diputados | SAN JUAN | serving since at least 10 December 2023 | 9 |  |  |  |
 | [PIEMONTE, HECTOR HORACIO](piemonte-hector-horacio-dip-hcdn1201.md) | Coalicion Civica - Ari | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
 | [PIETRAGALLA CORTI, HORACIO](pietragalla-corti-horacio-dip-hcdn1290.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 22 |  |  |  |
 | [PILATTI VERGARA, MARIA INES](pilatti-vergara-maria-ines-dip-hcdn1202.md) | Frente para la Victoria - Pj | Cámara de Diputados | Chaco | last period ended 9 December 2013 | 16 |  |  |  |
 | [PILATTI VERGARA, MARÍA INÉS](pilatti-vergara-maria-ines-sen-435.md) | FRENTE NACIONAL Y POPULAR | Senado | CHACO |  | 8 |  |  |  |
-| [PINEDO, FEDERICO](pinedo-federico-dip-hcdn0785.md) | Pro y Union por entre Rios | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2015 | 25 |  |  |  |
+| [PINEDO, FEDERICO](pinedo-federico-dip-hcdn0785.md) | Pro y Union por entre Rios | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2015 | 25 |  |  | 3 area(s) (3 speech) |
 | [PINTO, SERGIO DAMIAN](pinto-sergio-damian-dip-hcdn1133.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2011 | 7 |  |  |  |
 | [PIPARO, CAROLINA](piparo-carolina-dip-hcdn2940.md) | La Libertad Avanza | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
 | [PITIOT, CARLA BETINA](pitiot-carla-betina-dip-hcdn1469.md) | Federal Unidos por una Nueva Argentina | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2019 | 11 |  |  |  |
-| PITROLA, NESTOR | Partido Obrero en el Frente de Izquierda y de Trabajadores | Cámara de Diputados | Buenos Aires | serving since at least 10 December 2023 |  |  |  |  |
+| PITROLA, NESTOR | Partido Obrero en el Frente de Izquierda y de Trabajadores | Cámara de Diputados | Buenos Aires | serving since at least 10 December 2025 |  |  |  |  |
 | [PITROLA, NESTOR ANTONIO](pitrola-nestor-antonio-dip-hcdn1348.md) | Frente de Izquierda y de los Trabajadores | Cámara de Diputados | Buenos Aires | last period ended 9 December 2019 | 10 |  |  |  |
 | [PLAINI, FRANCISCO OMAR](plaini-francisco-omar-dip-hcdn1203.md) | Cultura, Educacion y Trabajo | Cámara de Diputados | Buenos Aires | last period ended 9 December 2017 | 32 |  |  |  |
-| [POGGI, CLAUDIO JAVIER](poggi-claudio-javier-dip-hcdn0818.md) | Avanzar San Luis | Cámara de Diputados | San Luis | last period ended 9 December 2025 | 9 |  |  |  |
+| [POGGI, CLAUDIO JAVIER](poggi-claudio-javier-dip-hcdn0818.md) | Avanzar San Luis | Cámara de Diputados | San Luis | last period ended 9 December 2025 | 9 |  |  | 5 area(s) (5 speech) |
 | [POKOIK, LORENA](pokoik-lorena-dip-hcdn3082.md) | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [POLINI, JUAN CARLOS](polini-juan-carlos-dip-hcdn2929.md) | Democracia para Siempre | Cámara de Diputados | Chaco | last period ended 9 December 2025 | 11 |  |  |  |
 | [POLLEDO, CARMEN](polledo-carmen-dip-hcdn2353.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
@@ -1008,9 +1008,9 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | ROCA, GONZALO | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  |  |  |  |
 | [RODAS, ANTONIO JOSÉ](rodas-antonio-jose-sen-500.md) | FRENTE NACIONAL Y POPULAR | Senado | CHACO |  | 8 |  |  | 1 area(s) |
 | [RODENAS, ALEJANDRA](rodenas-alejandra-dip-hcdn2411.md) | Frente de Todos | Cámara de Diputados | Santa Fe | last period ended 9 December 2021 | 4 |  |  |  |
-| [RODRIGUEZ MACHADO, LAURA ELENA](rodriguez-machado-laura-elena-dip-hcdn1548.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 | 11 |  |  |  |
+| [RODRIGUEZ MACHADO, LAURA ELENA](rodriguez-machado-laura-elena-dip-hcdn1548.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 | 11 |  |  | 6 area(s) (6 speech) |
 | [RODRÍGUEZ SAÁ, ADOLFO](rodriguez-saa-adolfo-sen-365.md) | FRENTE NACIONAL Y POPULAR | Senado | SAN LUIS |  | 2 |  |  |  |
-| [RODRIGUEZ SAA, NICOLAS](rodriguez-saa-nicolas-dip-hcdn2845.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 1 |  |  |  |
+| [RODRIGUEZ SAA, NICOLAS](rodriguez-saa-nicolas-dip-hcdn2845.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 1 |  |  | 7 area(s) (7 speech) |
 | [RODRIGUEZ, ALEJANDRO TOPO](rodriguez-alejandro-topo-dip-hcdn2774.md) | Consenso Federal | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 3 |  |  |  |
 | [RODRIGUEZ, EVARISTO ARTURO](rodriguez-evaristo-arturo-dip-hcdn1046.md) | Frente para la Victoria - Pj | Cámara de Diputados | Santa Cruz | last period ended 9 December 2011 | 7 |  |  |  |
 | [RODRIGUEZ, MARCELA VIRGINIA](rodriguez-marcela-virginia-dip-hcdn0642.md) | Democracia Igualitaria y Participativa (D.i.p.) | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
@@ -1039,7 +1039,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [RUIZ ARAGON, JOSE ARNALDO](ruiz-aragon-jose-arnaldo-dip-hcdn1517.md) | Frente de Todos | Cámara de Diputados | Corrientes | last period ended 9 December 2023 | 12 |  |  |  |
 | [RUIZ, AIDA DELIA](ruiz-aida-delia-dip-hcdn1299.md) | Frente Civico por Santiago | Cámara de Diputados | Santiago del Estero | last period ended 9 December 2015 | 18 |  |  |  |
 | [RUIZ, RAMON](ruiz-ramon-dip-hcdn1084.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2011 | 1 |  |  |  |
-| [RUIZ, YAMILA](ruiz-yamila-dip-hcdn3036.md) | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [RUIZ, YAMILA](ruiz-yamila-dip-hcdn3036.md) | Argentina Federal | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [RUSSO, LAURA](russo-laura-dip-hcdn2414.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
 | [SAADI, GUSTAVO ARTURO](saadi-gustavo-arturo-dip-hcdn2415.md) | Elijo Catamarca | Cámara de Diputados | Catamarca | last period ended 9 December 2021 | 4 |  |  |  |
 | [SABBATELLA, MARTIN](sabbatella-martin-dip-hcdn1211.md) | Frente Nuevo Encuentro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2013 | 16 |  |  |  |
@@ -1059,12 +1059,12 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [SAND, NANCY](sand-nancy-dip-hcdn2817.md) | UNIN POR LA PATRIA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 | 12 |  |  |  |
 | [SANTILLAN JUAREZ BRAHIM, JULIANA](santillan-juarez-brahim-juliana-dip-hcdn3039.md) | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [SANTILLAN, WALTER MARCELO](santillan-walter-marcelo-dip-hcdn1301.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2019 | 29 |  |  |  |
-| [SANTILLI, DIEGO](santilli-diego-dip-hcdn2951.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
+| [SANTILLI, DIEGO](santilli-diego-dip-hcdn2951.md) | Pro | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  | 1 area(s) (1 speech) |
 | [SANTIN, EDUARDO](santin-eduardo-dip-hcdn0238.md) | Movimiento Nacional Alfonsinista | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
 | [SANTORO, LEANDRO](santoro-leandro-dip-hcdn2892.md) | Unión por la Patria | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
 | [SANTOS, GUSTAVO](santos-gustavo-dip-hcdn2939.md) | Pro | Cámara de Diputados | Cordoba | last period ended 9 December 2025 | 2 |  |  |  |
 | [SANTURIO, SANTIAGO](santurio-santiago-dip-hcdn3065.md) | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
-| [SAPAG, ALMA LILIANA](sapag-alma-liliana-dip-hcdn2418.md) | Mov Pop Neuquino | Cámara de Diputados | Neuquen | last period ended 9 December 2021 | 5 |  |  |  |
+| [SAPAG, ALMA LILIANA](sapag-alma-liliana-dip-hcdn2418.md) | Mov Pop Neuquino | Cámara de Diputados | Neuquen | last period ended 9 December 2021 | 5 |  |  | 7 area(s) (7 speech) |
 | [SAPAG, SILVIA ESTELA](sapag-silvia-estela-sen-251.md) | UNIDAD CIUDADANA | Senado | NEUQUÉN |  | 8 |  |  | 1 area(s) |
 | [SARAPURA, NATALIA SILVINA](sarapura-natalia-silvina-dip-hcdn3016.md) | Ucr - Unión Cívica Radical | Cámara de Diputados | Jujuy | last period ended 9 December 2025 | 9 |  |  |  |
 | [SARGHINI, JORGE EMILIO](sarghini-jorge-emilio-dip-hcdn0917.md) | Consenso Federal | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 1 |  |  |  |
@@ -1074,13 +1074,13 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [SCAGLIA, GISELA](scaglia-gisela-dip-hcdn1404.md) | PROVINCIAS UNIDAS | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 | 21 |  |  |  |
 | [SCALESI, JUAN CARLOS](scalesi-juan-carlos-dip-hcdn1040.md) | Consenso Federal | Cámara de Diputados | Rio Negro | last period ended 9 December 2011 | 7 |  |  |  |
 | [SCARPIN, DIONISIO FERNANDO](scarpin-dionisio-fernando-sen-537.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | SANTA FE |  | 2 |  |  |  |
-| [SCHIARETTI, JUAN](schiaretti-juan-dip-hcdn0646.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 | 9 |  |  |  |
-| [SCHIAVONI, ALFREDO OSCAR](schiavoni-alfredo-oscar-dip-hcdn2763.md) | Pro | Cámara de Diputados | Misiones | last period ended 9 December 2023 | 3 |  |  |  |
+| [SCHIARETTI, JUAN](schiaretti-juan-dip-hcdn0646.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 12 February 2026 | 9 |  |  |  |
+| [SCHIAVONI, ALFREDO OSCAR](schiavoni-alfredo-oscar-dip-hcdn2763.md) | Pro | Cámara de Diputados | Misiones | last period ended 9 December 2023 | 3 |  |  | 3 area(s) (3 speech) |
 | [SCHIAVONI, HUMBERTO LUIS ARTURO](schiavoni-humberto-luis-arturo-sen-485.md) | FRENTE PRO | Senado | MISIONES |  | 2 |  |  |  |
 | [SCHLERETH, DAVID PABLO](schlereth-david-pablo-dip-hcdn2419.md) | Pro | Cámara de Diputados | Neuquen | last period ended 9 December 2021 | 5 |  |  |  |
 | [SCHLOTTHAUER, MONICA LETICIA](schlotthauer-monica-leticia-dip-hcdn2444.md) | Izquierda Socialista Fit-Unidad | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 10 |  |  |  |
 | [SCHMIDT LIERMANN, CORNELIA](schmidt-liermann-cornelia-dip-hcdn1302.md) | Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2019 | 29 |  |  |  |
-| SCHNEIDER, DARIO | UCR - UNIN CVICA RADICAL | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
+| SCHNEIDER, DARIO | Ucr | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
 | SCHNEIDER, SILVANA LORENA | UCR - UNIÓN CÍVICA RADICAL | Senado | CHACO | serving since at least 10 December 2025 |  |  |  |  |
 | [SCHWINDT, MARIA LILIANA](schwindt-maria-liliana-dip-hcdn1350.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 17 |  |  |  |
 | [SCIOLI, DANIEL](scioli-daniel-dip-hcdn0240.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 4 |  |  |  |
@@ -1130,8 +1130,8 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [TABOADA, JORGE](taboada-jorge-dip-hcdn1477.md) | Cultura, Educacion y Trabajo | Cámara de Diputados | Chubut | last period ended 9 December 2019 | 11 |  |  |  |
 | [TACCETTA, MATIAS](taccetta-matias-dip-hcdn2981.md) | Pro | Cámara de Diputados | Chubut | last period ended 9 December 2023 | 2 |  |  |  |
 | [TAGLIAFERRI, GUADALUPE](tagliaferri-guadalupe-sen-499.md) | FRENTE PRO | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES |  | 8 |  |  | 1 area(s) |
-| TAIANA, JORGE | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [TAILHADE, RODOLFO](tailhade-rodolfo-dip-hcdn1455.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 12 |  |  |  |
+| TAIANA, JORGE | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  | 6 area(s) (6 speech) |
+| [TAILHADE, RODOLFO](tailhade-rodolfo-dip-hcdn1455.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 | 23 |  |  |  |
 | [TAPIA, MARÍA BELÉN](tapia-maria-belen-sen-491.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | SANTA CRUZ |  | 2 |  |  |  |
 | [TAVELA, DANYA](tavela-danya-dip-hcdn2895.md) | Democracia para Siempre | Cámara de Diputados | Buenos Aires | last period ended 9 December 2025 | 11 |  |  |  |
 | [TEJEDA, MARIA VICTORIA](tejeda-maria-victoria-dip-hcdn2920.md) | Evolucion Radical | Cámara de Diputados | Santa Fe | last period ended 9 December 2025 | 2 |  |  |  |
@@ -1162,7 +1162,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | TORRES, RUBEN DARIO | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [TORROBA, FRANCISCO JAVIER](torroba-francisco-javier-dip-hcdn1380.md) | Ucr | Cámara de Diputados | La Pampa | last period ended 9 December 2017 | 16 |  |  |  |
 | [TORTORIELLO, ANIBAL](tortoriello-anibal-dip-hcdn2924.md) | LA LIBERTAD AVANZA | Cámara de Diputados | RIO NEGRO | serving since at least 10 December 2025 | 11 |  |  |  |
-| [TOURNIER, JOSE FEDERICO](tournier-jose-federico-dip-hcdn3142.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [TOURNIER, JOSE FEDERICO](tournier-jose-federico-dip-hcdn3142.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CORRIENTES | serving since at least 14 August 2024 | 9 |  |  |  |
 | [TOVARES, RAMON ALBERTO](tovares-ramon-alberto-dip-hcdn2277.md) | Frente para la Victoria - Pj | Cámara de Diputados | San Juan | last period ended 9 December 2017 | 5 |  |  |  |
 | [TREFFINGER, CESAR](treffinger-cesar-dip-hcdn3102.md) | LA LIBERTAD AVANZA | Cámara de Diputados | CHUBUT | serving since at least 10 December 2023 | 9 |  |  |  |
 | [TRIACA, ALBERTO JORGE](triaca-alberto-jorge-dip-hcdn1216.md) | Union Pro | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2017 | 25 |  |  |  |
@@ -1183,9 +1183,9 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [VALENZUELA, MERCEDES GABRIELA](valenzuela-mercedes-gabriela-sen-525.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CORRIENTES | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
 | [VALINOTTO, JORGE ANSELMO](valinotto-jorge-anselmo-dip-hcdn1305.md) | Frente Civico - Cordoba | Cámara de Diputados | Cordoba | last period ended 9 December 2015 | 18 |  |  |  |
 | VALLEJOS, ALFREDO | Ucr - Unión Cívica Radical | Cámara de Diputados | Corrientes | serving since at least 10 December 2023 |  |  |  |  |
-| VALLEJOS, FERNANDA | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 |  |  |  |  |
+| [VALLEJOS, FERNANDA](vallejos-fernanda-dip-hcdn2424.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2021 | 5 |  |  |  |
 | [VALLONE, ANDRES ALBERTO](vallone-andres-alberto-dip-hcdn2437.md) | Unidad Justicialista | Cámara de Diputados | San Luis | last period ended 9 December 2019 | 4 |  |  |  |
-| [VANCSIK, DANIEL](vancsik-daniel-dip-hcdn3031.md) | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
+| [VANCSIK, DANIEL](vancsik-daniel-dip-hcdn3031.md) | Argentina Federal | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [VAQUIE, ENRIQUE ANDRES](vaquie-enrique-andres-dip-hcdn1306.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2015 | 18 |  |  |  |
 | [VARA, JORGE](vara-jorge-dip-hcdn2818.md) | Ucr | Cámara de Diputados | Corrientes | last period ended 9 December 2023 | 3 |  |  |  |
 | [VARGAS AIGNASSE, GERONIMO](vargas-aignasse-geronimo-dip-hcdn0796.md) | Frente para la Victoria - Pj | Cámara de Diputados | Tucuman | last period ended 9 December 2011 | 2 |  |  |  |
@@ -1197,11 +1197,11 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [VEGA, JUAN CARLOS](vega-juan-carlos-dip-hcdn1035.md) | Coalicion Civica | Cámara de Diputados | Cordoba | last period ended 9 December 2011 | 7 |  |  |  |
 | [VEGA, MARIA CLARA DEL VALLE](vega-maria-clara-del-valle-dip-hcdn1574.md) | Ucr | Cámara de Diputados | La Rioja | last period ended 9 December 2017 | 7 |  |  |  |
 | [VEGA, MARÍA CLARA DEL VALLE](vega-maria-clara-del-valle-sen-514.md) | HAY FUTURO ARGENTINA | Senado | LA RIOJA |  | 2 |  |  |  |
-| [VEGA, YOLANDA](vega-yolanda-dip-hcdn3038.md) | ARGENTINA FEDERAL | Cámara de Diputados | SALTA | serving since at least 10 December 2023 | 9 |  |  |  |
+| [VEGA, YOLANDA](vega-yolanda-dip-hcdn3038.md) | Argentina Federal | Cámara de Diputados | SALTA | serving since at least 10 December 2023 | 9 |  |  |  |
 | VELAZQUEZ, M. ELENA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [VERA GONZALEZ, ORIETA CECILIA](vera-gonzalez-orieta-cecilia-dip-hcdn2279.md) | Coalicion Civica | Cámara de Diputados | Catamarca | last period ended 9 December 2019 | 9 |  |  |  |
 | VERA, ANDREA FERNANDA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [VERASAY, PAMELA FERNANDA](verasay-pamela-fernanda-dip-hcdn1555.md) | UCR - UNIN CVICA RADICAL | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 | 11 |  |  |  |
+| [VERASAY, PAMELA FERNANDA](verasay-pamela-fernanda-dip-hcdn1555.md) | UCR - UNIN CVICA RADICAL | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 | 11 |  |  | 7 area(s) (7 speech) |
 | [VERON, JORGE GUILLERMO](veron-jorge-guillermo-dip-hcdn2866.md) | Frente de Todos | Cámara de Diputados | Santa Cruz | last period ended 9 December 2023 | 2 |  |  |  |
 | [VESSVESSIAN, PAOLA](vessvessian-paola-dip-hcdn2830.md) | Frente de Todos | Cámara de Diputados | Santa Cruz | last period ended 9 December 2023 | 3 |  |  |  |
 | [VIALE, LISANDRO ALFREDO](viale-lisandro-alfredo-dip-hcdn1023.md) | Partido Socialista | Cámara de Diputados | Entre Rios | last period ended 9 December 2011 | 7 |  |  |  |
@@ -1236,7 +1236,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [YAGÜE, LINDA CRISTINA](yague-linda-cristina-dip-hcdn1321.md) | Ucr | Cámara de Diputados | Neuquen | last period ended 9 December 2013 | 14 |  |  |  |
 | [YAMBRUN, LILIANA PATRICIA](yambrun-liliana-patricia-dip-hcdn2826.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 3 |  |  |  |
 | [YAPOR, LUCIO](yapor-lucio-dip-hcdn2876.md) | Frente de Todos | Cámara de Diputados | Buenos Aires | last period ended 9 December 2023 | 2 |  |  |  |
-| YARADE, FERNANDO | Frente para la Victoria - Pj | Cámara de Diputados | Salta | last period ended 9 December 2013 |  |  |  |  |
+| [YARADE, FERNANDO](yarade-fernando-dip-hcdn1220.md) | Frente para la Victoria - Pj | Cámara de Diputados | Salta | last period ended 9 December 2013 | 16 |  |  |  |
 | [YASKY, HUGO](yasky-hugo-dip-hcdn2429.md) | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 | 16 |  |  |  |
 | [YAZBEK, RUBEN DAVID](yazbek-ruben-david-dip-hcdn1323.md) | Frente para la Victoria - Pj | Cámara de Diputados | Catamarca | last period ended 9 December 2013 | 9 |  |  |  |
 | [YEDLIN, PABLO RAUL](yedlin-pablo-raul-dip-hcdn2431.md) | UNIN POR LA PATRIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 | 14 |  |  |  |
@@ -1249,6 +1249,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [ZAGO, OSCAR](zago-oscar-dip-hcdn3073.md) | MID - MOVIMIENTO DE INTEGRACIN Y DESARROLLO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [ZAMARBIDE, FEDERICO RAUL](zamarbide-federico-raul-dip-hcdn2387.md) | Ucr | Cámara de Diputados | Mendoza | last period ended 9 December 2021 | 5 |  |  |  |
 | [ZAMARREÑO, MARIA EUGENIA](zamarreno-maria-eugenia-dip-hcdn1331.md) | Frente para la Victoria - Pj | Cámara de Diputados | Buenos Aires | last period ended 9 December 2015 | 18 |  |  |  |
+| [ZAMORA, CLAUDIA](zamora-claudia-dip-vot1685.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | ZAMORA, GERARDO | FRENTE CÍVICO POR SANTIAGO | Senado | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | ZANGLA, MARIA JOSE | Frente de Todos | Cámara de Diputados | San Luis | last period ended 9 December 2025 |  |  |  |  |
 | [ZAPATA, CARLOS RAUL](zapata-carlos-raul-dip-hcdn2900.md) | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2025 | 11 |  |  |  |
@@ -1259,7 +1260,7 @@ Store read 28 November 2026. 1257 member(s) listed (sitting, or with a record), 
 | [ZIGARAN, MARIA INES](zigaran-maria-ines-dip-hcdn3182.md) | PROVINCIAS UNIDAS | Cámara de Diputados | JUJUY | serving since at least 10 December 2025 |  | 2 |  |  |
 | [ZILIOTTO, SERGIO RAUL](ziliotto-sergio-raul-dip-hcdn1527.md) | Justicialista | Cámara de Diputados | La Pampa | last period ended 9 December 2019 | 11 |  |  |  |
 | [ZIMMERMANN, VICTOR](zimmermann-victor-sen-501.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CHACO |  | 8 |  |  | 1 area(s) |
-| ZOTTOS, ANDRES | Justicialista | Cámara de Diputados | Salta | last period ended 9 December 2021 |  |  |  |  |
+| [ZOTTOS, ANDRES](zottos-andres-dip-hcdn0656.md) | Justicialista | Cámara de Diputados | Salta | last period ended 9 December 2021 | 5 |  |  |  |
 | [ZULLI, CHRISTIAN ALEJANDRO](zulli-christian-alejandro-dip-hcdn3077.md) | UNIN POR LA PATRIA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 | 9 |  |  |  |
 | [ZUVIC, MARIANA](zuvic-mariana-dip-hcdn2823.md) | Coalicion Civica | Cámara de Diputados | Ciudad de Buenos Aires | last period ended 9 December 2023 | 3 |  |  |  |
 
@@ -1305,6 +1306,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [ARCE, MARIO HORACIO](arce-mario-horacio-dip-hcdn2355.md) | Unión Cívica Radical | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [ARROYO, DANIEL](arroyo-daniel-dip-hcdn2356.md) | Federal Unidos por una Nueva Argentina | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [ASENCIO, FERNANDO](asencio-fernando-dip-hcdn2441.md) | Federal Unidos por una Nueva Argentina | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
+| [BAHILLO, JUAN JOSE](bahillo-juan-jose-dip-hcdn2359.md) | Justicialista | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [BARBIERI, MARIO LEANDRO](barbieri-mario-leandro-dip-hcdn1146.md) | Unión Cívica Radical | 1 | 3 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [BERTOL, PAULA MARIA](bertol-paula-maria-dip-hcdn0853.md) | Propuesta Republicana | 1 | 7 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [BERTONE, ROSANA ANDREA](bertone-rosana-andrea-dip-hcdn0581.md) | Frente para la Victoria - PJ | 1 | 2 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
@@ -1334,6 +1336,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [FADEL, PATRICIA SUSANA](fadel-patricia-susana-dip-hcdn0741.md) | Frente para la Victoria - PJ | 1 | 2 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [FELIX, OMAR CHAFI](felix-omar-chafi-dip-hcdn1167.md) | Frente para la Victoria - PJ | 1 | 2 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [FERNANDEZ BASUALDO, LUIS MARIA](fernandez-basualdo-luis-maria-dip-hcdn0991.md) | Frente para la Victoria - PJ | 1 | 1 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
+| [FERNANDEZ PATRI, RAMIRO](fernandez-patri-ramiro-dip-hcdn2376.md) | Frente para la Victoria - PJ | 1 | 2 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [FERRA DE BARTOL, MARGARITA](ferra-de-bartol-margarita-dip-hcdn0879.md) | Frente para la Victoria - PJ | 1 | 2 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [FORTE, ULISES UMBERTO JOSE](forte-ulises-umberto-jose-dip-hcdn1172.md) | Unión Cívica Radical | 1 | 6 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [FRANA, SILVINA PATRICIA](frana-silvina-patricia-dip-hcdn1491.md) | Frente para la Victoria - PJ | 1 | 6 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
@@ -1383,6 +1386,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [MOREAU, CECILIA](moreau-cecilia-dip-hcdn1463.md) | Federal Unidos por una Nueva Argentina | 1 | 7 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [MOYANO, JUAN FACUNDO](moyano-juan-facundo-dip-hcdn1283.md) | Federal Unidos por una Nueva Argentina | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [NANNI, MIGUEL](nanni-miguel-dip-hcdn1487.md) | Unión Cívica Radical | 1 | 10 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
+| [OCAÑA, GRACIELA](ocana-graciela-dip-hcdn0454.md) | PRO | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [OLIVARES, HECTOR ENRIQUE](olivares-hector-enrique-dip-hcdn1430.md) | Unión Cívica Radical | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [PANSA, SERGIO HORACIO](pansa-sergio-horacio-dip-hcdn1198.md) | Peronismo Federal | 1 | 6 | 30 Nov 2011: Derecho a la Identidad de Género. |
 | [PASTORI, LUIS MARIO](pastori-luis-mario-dip-hcdn1386.md) | Unión Cívica Radical | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
@@ -1422,6 +1426,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [WECHSLER, MARCELO GERMAN](wechsler-marcelo-german-dip-hcdn1465.md) | PRO | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [WISKY, SERGIO JAVIER](wisky-sergio-javier-dip-hcdn1485.md) | PRO | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [WOLFF, WALDO EZEQUIEL](wolff-waldo-ezequiel-dip-hcdn1448.md) | PRO | 1 | 11 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
+| [YARADE, FERNANDO](yarade-fernando-dip-hcdn1220.md) | Frente para la Victoria - PJ | 1 | 5 | 5 May 2010: Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio. |
 | [YEDLIN, PABLO RAUL](yedlin-pablo-raul-dip-hcdn2431.md) | Justicialista por Tucumán | 1 | 1 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [ZAMARBIDE, FEDERICO RAUL](zamarbide-federico-raul-dip-hcdn2387.md) | Unión Cívica Radical | 1 | 4 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
 | [ZILIOTTO, SERGIO RAUL](ziliotto-sergio-raul-dip-hcdn1527.md) | Justicialista | 1 | 8 | 14 Jun 2018: Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente… |
@@ -1435,7 +1440,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-ar.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/ar-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; ar-roster read 28 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ar-ddjj read 2026-11-28 (2562 row(s)); ar-senado-comisiones read 2026-11-28 (798 row(s)); ar-senado-grupos-amistad read 2026-11-28 (420 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 1549 row(s) named no listed member and are not shown.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; ar-roster read 5 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ar-ddjj read 2026-12-05 (2562 row(s)); ar-senado-comisiones read 2026-12-05 (798 row(s)); ar-senado-grupos-amistad read 2026-12-05 (420 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 1549 row(s) named no listed member and are not shown.
 - Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

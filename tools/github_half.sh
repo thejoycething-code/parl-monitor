@@ -174,6 +174,9 @@ github_half() {
           return 0
         fi
         echo "  github-half: run $run_id of $workflow: its pull job ended '$pulled'; what it staged is kept"
+        # The caller can say "partly" rather than "nothing" (4 December 2026:
+        # us-weekly said "no new Senate votes" while 21 were staged and saved).
+        GITHUB_HALF_KEPT=1
         return 1
       fi
       rm -rf "$got"

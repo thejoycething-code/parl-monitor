@@ -185,7 +185,9 @@ def parse_asuntos(page):
         um = re.search(r"&Uacute;ltimo Tr&aacute;mite:<br></font>\s*<font[^>]*>(.*?)(?:<BR>|</font>)",
                        block, re.S | re.I)
         tramite = clean(um.group(1)).rstrip(":").strip() if um else ""
-        out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite})
+        iv = re.search(r"Intervenciones:&nbsp;</font>\s*<font[^>]*>\s*(\d+)", block)
+        out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite,
+                    "intervenciones": int(iv.group(1)) if iv else None})
     return out
 
 
@@ -196,6 +198,26 @@ def may_have_roll_call(item):
         return False
     last = fold(item["tramite"]).lower()
     return not last.startswith("no se abord") and not last.startswith("se turno")
+
+
+# FEWER REQUESTS PER ROLL CALL (6 December 2026: Chris, "Do 1, 2 and 4"). SIL
+# refuses a run after about a hundred pages, and 268 of the 485 dictámenes
+# asked by then had no roll call: their DetalleVotacion page was a request
+# spent on nothing. Over those 485 (LXV and LXVI), a dictamen nobody spoke to
+# (no "Intervenciones" count on the session page) whose last trámite is
+# "Comuníquese" or "Archívese" never had one: 194 such, 0 roll calls. Those
+# are not asked. The rule is held to the legislatures it was measured on;
+# older ones are asked in full until their own pages show the same.
+SKIP_TESTED_LEGISLATURES = (65, 66)
+SKIP_LAST_TRAMITES = ("comuniq", "archiv")
+
+
+def settled_without_roll_call(leg, item):
+    """True for a dictamen the session page already shows was settled without a
+    roll call (the measured rule above), so its vote page is not asked."""
+    if leg not in SKIP_TESTED_LEGISLATURES or item.get("intervenciones") is not None:
+        return False
+    return fold(item["tramite"]).lower().startswith(SKIP_LAST_TRAMITES)
 
 
 def _ints(cells):
@@ -315,6 +337,43 @@ def held_back_dates(conn):
     return {m.group(1) for (d,) in rows for m in [HELD_BACK.match(d or "")] if m}
 
 
+# --- areas --------------------------------------------------------------------
+# A Senate vote is classified on SIL's own title (its denominación), as a
+# Chamber vote's own_areas are (tools/mx_rollcalls.classify: taxonomy-es over
+# the text and its accent-free copy). SIL names no iniciativa number for the
+# Chamber's watchlist, so the title is all there is.
+
+_TAX = []
+
+
+def taxonomy():
+    if not _TAX:
+        import mx_rollcalls
+        _TAX.append(mx_rollcalls.load_taxonomy())
+    return _TAX[0]
+
+
+def classify(title):
+    """(areas JSON, matched_terms JSON, tier) for a Senate vote's title."""
+    import mx_rollcalls
+    res = mx_rollcalls.classify(taxonomy(), title or "")
+    return (mx_store.dumps(res.issue_areas or []), mx_store.dumps(res.matched_terms or []),
+            res.tier)
+
+
+def reclassify(conn, log=print):
+    changed = 0
+    for key, title, areas in conn.execute(
+            "SELECT division_key, title, areas FROM mx_sen_divisions").fetchall():
+        new, terms, tier = classify(title)
+        changed += new != (areas or "[]")
+        conn.execute("UPDATE mx_sen_divisions SET areas=?, matched_terms=?, tier=? "
+                     "WHERE division_key=?", (new, terms, tier, key))
+    conn.commit()
+    log("mx-senate: reclassified; {0} vote(s) changed area".format(changed))
+    return changed
+
+
 # --- the walk ------------------------------------------------------------------
 
 class Refused(Exception):
@@ -330,7 +389,7 @@ class Run:
     def __init__(self, conn, client, today, budget, dry_run=False, log=print):
         self.conn, self.client, self.today, self.budget = conn, client, today, budget
         self.dry_run, self.log = dry_run, log
-        self.gaps = self.votes = self.sessions = self.asked = 0
+        self.gaps = self.votes = self.sessions = self.asked = self.skipped = 0
         self.stopped = self.refused = False
 
     def gap(self, detail):
@@ -361,7 +420,11 @@ def owed(conn, leg, session, date, today, held_back=()):
         if on and (on[0] or "") < ONE_UNKNOWN_SINCE:
             return True
     recent = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
-    return (date or "") >= recent
+    if (date or "") < recent:
+        return False
+    # Four runs a day (6 December 2026): a recent sitting is re-checked once a day.
+    on = conn.execute("SELECT read_on FROM mx_sen_reads WHERE session_key = ?", (key,)).fetchone()
+    return not (on and on[0] == today)
 
 
 def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, note=None):
@@ -380,6 +443,9 @@ def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, no
          detalle["abstencion"], aus, detalle["total"],
          json.dumps(detalle["groups"], ensure_ascii=False), lista_url(item["asunto"], tramite),
          today, note))
+    areas, terms, tier = classify(detalle["title"] or item["title"])
+    conn.execute("UPDATE mx_sen_divisions SET areas=?, matched_terms=?, tier=? WHERE division_key=?",
+                 (areas, terms, tier, key))
     for name, party, pos in rows:
         if pos is None:
             continue  # the one unknown: no vote is stored for that row
@@ -407,6 +473,9 @@ def read_session(run, leg, session, date):
     asked = stored = held = 0
     for item in items:
         if not may_have_roll_call(item):
+            continue
+        if settled_without_roll_call(leg, item):
+            run.skipped += 1
             continue
         if run.budget.exhausted():
             run.stopped = True
@@ -456,25 +525,72 @@ def read_session(run, leg, session, date):
     return done
 
 
-def read_legislature(run, leg):
+# HISTORY FIRST (6 December 2026): SIL lets a run ask a few hundred pages
+# before its refusal page, and on 5-6 December 17 of the 25 sessions read were
+# re-checks of the last RECENT_DAYS' sittings (already read; asked again in case
+# SIL added a vote late). So unread sessions come first, every legislature in
+# turn, and the re-checks take what is left, except on RECHECK_WEEKDAY
+# (Sunday's run), when they go first so a recent sitting is never more than a
+# week stale.
+RECHECK_WEEKDAY = 6
+
+
+def is_recheck(conn, leg, session):
+    row = read_state(conn, "sen-{0}-{1}".format(leg, session))
+    return bool(row) and row[0] in ("read", "short")
+
+
+def legislature_todo(run, leg):
+    """(unread, re-checks) of one legislature: [(session, date)] each."""
     try:
         page = run.get(sessions_url(leg), "sil-sesiones-{0}".format(leg))
     except FetchError as exc:
         run.gap("Senate sessions of the {0}th legislature unreadable: {1}".format(leg, str(exc)[:100]))
-        return
+        return [], []
     sessions = parse_sessions(page)
     held_back = held_back_dates(run.conn)
     todo = [(s, d) for s, d, _k in sessions if owed(run.conn, leg, s, d, run.today, held_back)]
-    run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} owed".format(
-        leg, len(sessions), len(todo)))
+    rechecks = [(s, d) for s, d in todo if is_recheck(run.conn, leg, s)]
+    unread = [(s, d) for s, d in todo if not is_recheck(run.conn, leg, s)]
+    run.log("mx-senate: legislature {0}: {1} session(s) listed, {2} unread, {3} recent re-check(s)"
+            .format(leg, len(sessions), len(unread), len(rechecks)))
     if not sessions:
         run.gap("Senate: SIL listed no session for the {0}th legislature".format(leg))
+    return unread, rechecks
+
+
+def read_sessions(run, leg, todo):
     for session, date in todo:
         if run.budget.exhausted():
             run.stopped = True
         if run.stopped:
             break
         read_session(run, leg, session, date)
+
+
+def read_legislature(run, leg):
+    unread, rechecks = legislature_todo(run, leg)
+    read_sessions(run, leg, rechecks + unread)
+
+
+def read_all(run, legislatures):
+    """Unread sessions of every legislature first, then the recent re-checks
+    (re-checks first on RECHECK_WEEKDAY)."""
+    weekly = datetime.date.fromisoformat(run.today).weekday() == RECHECK_WEEKDAY
+    later = []
+    for leg in legislatures:
+        if run.stopped:
+            break
+        unread, rechecks = legislature_todo(run, leg)
+        if weekly:
+            read_sessions(run, leg, rechecks)
+        else:
+            later.append((leg, rechecks))
+        read_sessions(run, leg, unread)
+    for leg, rechecks in later:
+        if run.stopped:
+            break
+        read_sessions(run, leg, rechecks)
 
 
 def main(argv=None):
@@ -485,6 +601,8 @@ def main(argv=None):
     ap.add_argument("--legislatures", nargs="+", type=int, default=[66, 65, 64, 63, 62, 61])
     ap.add_argument("--budget-seconds", type=float, default=3600.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and check; store nothing")
+    ap.add_argument("--reclassify", action="store_true",
+                    help="re-derive the stored votes' areas from their titles, offline")
     args = ap.parse_args(argv)
     bad = [x for x in args.legislatures if x not in LEGISLATURES]
     if bad:
@@ -492,22 +610,24 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     mx_store.ensure_schema(conn)
+    if args.reclassify:
+        reclassify(conn)
+        conn.close()
+        return 0
     run = Run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds),
               dry_run=args.dry_run)
-    for leg in args.legislatures:
-        if run.stopped:
-            break
-        try:
-            read_legislature(run, leg)
-        except Refused as exc:
-            run.stopped = run.refused = True
-            run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
-                    "stopped, the rest stays owed".format(str(exc)[-90:]))
+    try:
+        read_all(run, args.legislatures)
+    except Refused as exc:
+        run.stopped = run.refused = True
+        run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
+                "stopped, the rest stays owed".format(str(exc)[-90:]))
     conn.commit()
-    print("mx-senate: {0} session(s) read, {1} dictamen(es) asked, {2} roll call(s) stored, "
+    print("mx-senate: {0} session(s) read, {1} dictamen(es) asked ({5} settled without a roll "
+          "call, not asked), {2} roll call(s) stored, "
           "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
                                  "; " + run.budget.disclose("sessions", run.sessions)
-                                 if run.stopped and not run.refused else ""))
+                                 if run.stopped and not run.refused else "", run.skipped))
     return 3 if run.gaps else 0
 
 

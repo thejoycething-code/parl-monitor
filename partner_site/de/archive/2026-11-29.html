@@ -5,8 +5,128 @@
 <title>Germany Monitor - 2026-11-29</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/581e0907d26c.css" data-cgo-ext><link rel="stylesheet" href="/assets/ecefe9df0215.css" data-cgo-ext>
-<link rel="stylesheet" href="/assets/6528aa1040f1.css" data-cgo-ext></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <a class="logo" href="/de/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇩🇪</span><span><b>Germany</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -16,23 +136,165 @@
     <a href="/de/" class=""><span class="nic">◉</span>Home</a><a href="/de/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/de-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/de/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/de/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/de/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/de/5ca-sheets-bundestag.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/de/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/de/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/de/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/de/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/de/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/de/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#de" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/de/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/de/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/de/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/de/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/de/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/de/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <script src="/assets/d2c67206fbbb.js" data-cgo-ext></script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/de/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><link rel="stylesheet" href="/assets/2c6c99203c81.css" data-cgo-ext><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/de/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script src="/assets/9e67570da68e.js" data-cgo-ext></script><!--/gbar--><div class="cgo-page">
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/de/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/de/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Edition archive · Germany</div><h1 class="b-h1">German Monitor</h1></header>
 <h3>Week commencing Monday 2026-11-29 | Edition 17 | TAXONOMY v0.7 SIGNED OFF</h3>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
 <blockquote class="banner"><p><strong>How to read the areas.</strong> Every area on this page comes from `config/taxonomy-de.yaml` v0.7, drafted by Claude and <strong>signed off by Christopher on 29 September 2026 and read as German by Claude at his instruction on 28 October 2026; the German team may still refine it</strong>. The text is German and untranslated; the judge scoring it was given a German frame but reasons in English; the matcher is the same English-built one Westminster uses. If a German area looks wrong, say so: the correction goes back into the taxonomy.</p></blockquote>
-<p><em>Sitting this week:</em> Bundestag: no plenary on the published agenda this week, next plenary Wed 9 Dec · Bundesrat: no plenary on the published agenda this week, next plenary Fri 18 Dec · Landtag Hh: on its agenda Tue 1, Wed 2, Thu 3 and Fri 4 Dec</p>
+<p><em>Sitting this week:</em> Bundestag: no plenary on the published agenda this week, next plenary Wed 9 Dec · Bundesrat: no plenary on the published agenda this week, next plenary Fri 18 Dec · Landtag By: on its agenda Tue 1, Wed 2 and Thu 3 Dec · Landtag Hh: on its agenda Tue 1, Wed 2, Thu 3 and Fri 4 Dec</p>
 <h2>Big dates</h2>
-<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Wednesday 9 December</strong> · BUNDESTAG · organ donation</p><p><strong><a href="https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf">TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter Aumer, Julia-Christina Stange, Jens Spahn, Dr. Matthias Miersch, Ricarda Lang</a></strong>, plenary; also on the agenda: TOP 3 b: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit; TOP 3 c: - Zweite und dritte Beratung des vom Bundesrat eingebrachten Entwurfs eines …; TOP 3 d: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit.</p><p><em>Context:</em> From the Vorgang it takes up, <a href="https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-transplantationsgesetzes-und-einfue/325947">... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung</a>: A repeated attempt to legislate opt-out organ donation shows sustained political momentum against voluntary consent, warranting close monitoring.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Wednesday 9 December</strong> · BUNDESTAG · organ donation</p><p><strong><a href="https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf">TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter Aumer, Julia-Christina Stange, Jens Spahn, Dr. Matthias Miersch, Ricarda Lang</a></strong>, plenary; also on the agenda: TOP 3 b: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit; TOP 3 c: - Zweite und dritte Beratung des vom Bundesrat eingebrachten Entwurfs eines …; TOP 3 d: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit.</p><p><em>Context:</em> On Wednesday 9 December the Bundestag holds second and third readings of a bill to amend the Transplant Act by introducing an opt-out rule for organ donation, which changes the default position on consent.</p></blockquote>
 <h2>This week · Sun 29 November to Sun 6 December</h2>
-<p class="key">Nothing on our issues in the published agendas this week.</p>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Wed 2 Dec</td><td>LANDTAG BY</td><td><a href="https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&amp;sitzungsdatum=02.12.2026&amp;sitzungsnr=94&amp;nachtragsnr=0&amp;typ=pdf&amp;wp=19">Antrag der Abgeordneten Rene Dierkes, Dieter Arnold, Martin Böhm u.a. und Fraktion (AfD) Berichtsantrag zur Anwendung des § 188 StGB in Bayern Drs. 19/13904</a>, motion, Plenum</td><td>free speech and civil liberties</td></tr>
+<tr><td>Thu 3 Dec</td><td>LANDTAG BY</td><td><a href="https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=HA&amp;sitzungsdatum=03.12.2026&amp;sitzungsnr=114&amp;nachtragsnr=0&amp;typ=pdf&amp;wp=19">Änderungsantrag der Abgeordneten Ulrich Singer, Ferdinand Mang, Benjamin Nolte und Fraktion zum Gesetzentwurf der Staatsregierung zur Änderung des Bayerischen Rundfunkgesetzes hier</a>, bill stage, Ausschuss für Staatshaushalt und Finanzfragen</td><td>free speech and civil liberties</td></tr>
+</table></div>
 <h2>Further afield · Mon 7 December to 31 January</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
 <tr><td>Mon 7 Dec</td><td>BUNDESTAG</td><td><a href="https://www.bundestag.de/resource/blob/1238152/a13-37-TO.pdf">Bildung, Familie: 37. Sitzung am Montag, dem 7. Dezember 2026, 15:00 bis 16:45 Uhr - öffentlich</a>, Bildung, Familie</td><td>sex-based rights · prostitution and trafficking</td></tr>
-<tr><td><strong>Wed 9 Dec · BIG DATE</strong></td><td>BUNDESTAG</td><td><strong><a href="https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf">TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter Aumer, Julia-Christina Stange, Jens Spahn, Dr. Matthias Miersch, Ricarda Lang</a></strong>, plenary; also on the agenda: TOP 3 b: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit; TOP 3 c: - Zweite und dritte Beratung des vom Bundesrat eingebrachten Entwurfs eines …; TOP 3 d: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit. <em>From the Vorgang it takes up, <a href="https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-transplantationsgesetzes-und-einfue/325947">... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung</a>: A repeated attempt to legislate opt-out organ donation shows sustained political momentum against voluntary consent, warranting close monitoring.</em></td><td>organ donation</td></tr>
+<tr><td><strong>Wed 9 Dec · BIG DATE</strong></td><td>BUNDESTAG</td><td><strong><a href="https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf">TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar, Gitta Connemann, Dr. Armin Grau, Peter Aumer, Julia-Christina Stange, Jens Spahn, Dr. Matthias Miersch, Ricarda Lang</a></strong>, plenary; also on the agenda: TOP 3 b: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit; TOP 3 c: - Zweite und dritte Beratung des vom Bundesrat eingebrachten Entwurfs eines …; TOP 3 d: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Gesundheit. <em>On Wednesday 9 December the Bundestag holds second and third readings of a bill to amend the Transplant Act by introducing an opt-out rule for organ donation, which changes the default position on consent.</em></td><td>organ donation</td></tr>
 <tr><td>Thu 10 Dec</td><td>BUNDESTAG</td><td><a href="https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf">TOP 8 a: Beratung des Antrags der Fraktion der AfD Islamistische Netzwerke in Parteien erkennen und Mandatsträger schützen</a>, plenary</td><td>religious freedom</td></tr>
 <tr><td>Tue 29 Dec</td><td>DEADLINE</td><td><a href="https://epetitionen.bundestag.de/petitionen/_2026/_09/_17/Petition_209356.nc.html">Dauerhaft stärker finanzielle Entlastungen für Familien mit Kindern</a>, petition closes (co-signature). <em>The petition for lasting, stronger financial relief for families with children closes for co-signature on Tuesday 29 December and proposes an income-independent basic support for every child.</em></td><td>marriage and family</td></tr>
 <tr><td>Tue 29 Dec</td><td>DEADLINE</td><td><a href="https://epetitionen.bundestag.de/petitionen/_2026/_09/_11/Petition_208880.nc.html">Einführung einer verbindlichen Kinder- und Familienfolgenabschätzung</a>, petition closes (co-signature). <em>The petition for a binding child and family impact assessment of political decisions closes for co-signature on Tuesday 29 December, and seeks checks on effects for children and families.</em></td><td>marriage and family</td></tr>
@@ -43,7 +305,7 @@
 <p class="key">The most important questions on our issues from the last three weeks, Kleine and Große Anfragen and the questions the Federal Government answered, several from one Fraktion or member on one day as one row, each with the answer's key line where DIP's answer has been read. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
-<tr><td>Fri 13 Nov</td><td>BUNDESTAG</td><td><a href="https://dip.bundestag.de/vorgang/ueberarbeitung-der-handreichung-zur-bekaempfung-von-zwangsve/342130">342130</a>, Kerstin Przygodda (AfD): <em>Überarbeitung der Handreichung zur Bekämpfung von Zwangsverheiratung</em></td><td>answered 13 Nov by Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend: “Eine Neufassung der Handreichung für die Kinder- und Jugendhilfe ,,Zwangsverheiratung bekämpfen - Betroffene wirksam schützen" ist derzeit nicht vorgesehen.”</td></tr>
+<tr><td>Fri 13 Nov</td><td>BUNDESTAG</td><td><a href="https://dip.bundestag.de/vorgang/ueberarbeitung-der-handreichung-zur-bekaempfung-von-zwangsve/342130">342130</a>, Kerstin Przygodda (AfD): <em>Überarbeitung der Handreichung zur Bekämpfung von Zwangsverheiratung</em></td><td>answered 13 Nov by Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend: “Eine Neufassung der Handreichung für die Kinder- und Jugendhilfe ,,Zwangsverheiratung bekämpfen - Betroffene wirksam schützen" ist derzeit nicht vorgesehen.”; Government revises its guidance on combating forced marriage. Marriage and family item: check whether consent, family disputes and minors' protections change.</td></tr>
 </table></div>
 <h2>Petitions · open for co-signature (3)</h2>
 <p class="key">The only German section with a DATE TO ACT ON. A Bundestag e-petition open for co-signature closes on a published day; everything else in this edition reports what is happening rather than what can still be done about it.</p>
@@ -92,7 +354,7 @@
 </ul>
 <h3>Recorded votes · Bundestag (3)</h3>
 <p><strong>No verdicts.</strong> Tallies and Fraktion splits only. Which way a German division ran for us is a signed human judgement, never derived from a title -- the rule the Lords inversion taught.</p>
-<p class="key">21 older item(s) on our ground sit outside this section's window, the current legislature. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
+<p class="key">20 older item(s) on our ground sit outside this section's window, the current legislature. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Vote</th><th>Areas</th><th>House's result</th><th>Tally</th><th>By Fraktion (yes/no/other)</th></tr>
 <tr><td>2026-10-08</td><td>Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)</td><td>Abortion</td><td>accepted</td><td>511/24/31/64</td><td>CDU/CSU 189/1/18 · AfD 91/19/40 · SPD 102/4/14 · BÜNDNIS 90/­DIE GRÜNEN 74/0/11 · Die Linke 52/0/12 · fraktionslos 3/0/0</td></tr>
@@ -157,7 +419,7 @@
 <tr><td>2026-10-06</td><td>?</td><td>Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums</td><td>Abortion</td><td><a href="https://dserver.bundestag.de/btd/21/083/2108376.pdf">Drs. 21/8376</a></td></tr>
 </table></div>
 <h3>Committee reports and laid papers (9)</h3>
-<p class="key">177 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
+<p class="key">131 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
 <p class="key">A Beschlussempfehlung is the committee telling the House what to do with a bill, published BEFORE the vote -- the most actionable moment in a bill's life.</p>
 <div class="tablewrap"><table>
 <tr><th>Published</th><th>Committee</th><th>Areas</th><th>Report</th><th>Reports on</th></tr>
@@ -181,7 +443,7 @@
 <tr><td><a href="https://dip.bundestag.de/vorgang/verordnung-zur-umsetzung-des-gesetzes-ueber-die-selbstbestim/325316">Verordnung zur Umsetzung des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag im Meldewesen</a></td><td>Sex based rights</td><td>?</td><td>This regulation sets administrative detail for the Self-Determination Act, shaping how sex data is recorded and potentially affecting single-sex space enforcement.</td></tr>
 </table></div>
 <h3>Concluded and lapsed (29 concluded, 0 lapsed)</h3>
-<p class="key">924 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
+<p class="key">713 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.</p>
 <p class="key">Closed business, so it is below Coming up. An answered written question is here because the ANSWER is new -- it is the government stating a position on the record, which is worth reading even though the question itself is finished.</p>
 <div class="tablewrap"><table>
 <tr><th>Outcome</th><th>Vorgang</th><th>Areas</th><th>Why it mattered</th></tr>
@@ -199,31 +461,31 @@
 <tr><td>1 BvL 1/21</td><td>Erster Senat</td><td>Surrogacy embryology</td><td>?</td><td>Vorlagen des Kammergerichts, des Oberlandesgerichts Celle, der Amtsgerichte Brandenburg an der Havel und München sowie eine Verfassungsbeschwerde zur sogenannten Co-Mutte</td></tr>
 <tr><td>1 BvR 2229/21</td><td>Erster Senat</td><td>Parental rights education, Marriage family</td><td>?</td><td>Verfassungsbeschwerde, die die Frage betrifft, ob § 1680 Absatz 2 und Absatz 3 des Bürgerlichen Gesetzbuches ( BGB ) in seiner derzeitigen Fassung und in der in der Fachg</td></tr>
 </table></div>
-<h3>Parliamentarians on our issues (74)</h3>
+<h3>Parliamentarians on our issues (50)</h3>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Member</th><th>Fraktion</th><th>Areas</th><th>What they said</th></tr>
-<tr><td>2026-11-26</td><td>Carsten Müller (Braunschweig)</td><td>CDU/CSU</td><td>Sex based rights, Prostitution</td><td>Ich zitiere mal zwei Überschriften. Die eine Überschrift lautete: „Warum Hubigs Femizid-Reform nichts ändern wird“, und die zweite Überschrift lautete: „Justizministerin Hubig ändert, was fu</td></tr>
 <tr><td>2026-11-26</td><td>Robin Jünger</td><td>AfD</td><td>Free speech online safety</td><td>Auch in diesem Jahr wollen Sie die Organisation HateAid mit 600 000 Euro aus dem Justizetat bedenken, eine NGO, von der 33 Prozent der Geschäftsanteile von der linksextremen Campact-Organisa</td></tr>
-<tr><td>2026-11-26</td><td>Steffen Kotré</td><td>AfD</td><td>Free speech online safety</td><td>(Dr. Sandra Detzer [BÜNDNIS 90/DIE GRÜNEN]: Das ist Meinungsfreiheit! Man darf das sagen! Man muss es nicht glauben!)</td></tr>
-<tr><td>2026-11-26</td><td>Alexander Dobrindt</td><td>-</td><td>Prostitution</td><td>Ich bin übrigens von der Debatte und der Diskussion über das, was ein nächster Schritt im Kampf gegen illegale Migration ist – das Nutzen von Drittstaatskonzepten –, und die Wortmeldungen da</td></tr>
-<tr><td>2026-11-26</td><td>Kassem Taher Saleh</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Free speech online safety</td><td>„Correctiv“ hat die Remigrationspläne der rechtsextremen AfD aufgedeckt: Gelder gekürzt. HateAid kämpft gegen Hass im Netz: ebenfalls Gelder gekürzt.</td></tr>
-<tr><td>2026-11-26</td><td>Melanie Bernstein</td><td>CDU/CSU</td><td>Marriage family</td><td>Mit diesem Haushalt setzen wir konkrete Schwerpunkte. Die Bundesregierung und der Haushaltsausschuss haben zugleich wichtige Entscheidungen für die Verlässlichkeit gesetzlicher Familienleist</td></tr>
-<tr><td>2026-11-26</td><td>Jamila Schäfer _(not matched to a member)_</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Marriage family</td><td>Aber dann sinkt sie von 65 Prozent auf 50 Prozent. Wie Sie wissen, beziehen Frauen das Elterngeld im Schnitt fast 15 Monate und Männer knapp 4. Das heißt: Sie kürzen jetzt genau da, wo Fraue</td></tr>
-<tr><td>2026-11-26</td><td>Felix Döring</td><td>SPD</td><td>Marriage family</td><td>Und der Staat spart dabei Geld, weil er in den ersten Vaterschaftsmonaten nicht bezahlen müsste, und zwar bis zu einer halben Milliarde Euro. Das könnten wir ins Elterngeld stecken, um unter</td></tr>
-<tr><td>2026-11-26</td><td>Tamara Mazzi</td><td>Die Linke</td><td>Marriage family</td><td>Deshalb ist Ihre Elterngeldreform eine Verschlechterung für so viele Familien.</td></tr>
-<tr><td>2026-11-26</td><td>Karin Prien _(not matched to a member)_</td><td>-</td><td>Marriage family</td><td>Beim Elterngeld setzen wir ein klares Zeichen für junge Familien. Mindest- und Höchstbeträge steigen erstmals seit 20 Jahren. Eltern können weiterhin bis zu 14 Monate Basiselterngeld beziehe</td></tr>
-<tr><td>2026-11-26</td><td>Nyke Slawik</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Sex based rights, Prostitution</td><td>Ministerin Prien, Sie kündigten einen Schwerpunkt auf Prävention an. Doch in diesem Haushalt fehlen dafür die Mittel. Beim Gewaltschutz und der Bekämpfung des Menschenhandels wird sogar gekü</td></tr>
-<tr><td>2026-11-26</td><td>Kathrin Gebel</td><td>Die Linke</td><td>Marriage family</td><td>Vielen Dank. – Frau Präsidentin! Das Ministerium für Bildung, Familie, Senioren, Frauen und Jugend – und bürgerschaftliches Engagement – hat viele Aufgaben. Manche nennen es auch ganz liebev</td></tr>
-<tr><td>2026-11-26</td><td>Dr. Anja Weisgerber</td><td>CDU/CSU</td><td>Marriage family</td><td>Der Gesetzentwurf der Bundesregierung ist eine deutliche Verbesserung im Vergleich zu dem, was im Gespräch war. Er sieht vor, dass Elternpaare und Alleinerziehende weiterhin bis zu 14 Monate</td></tr>
-<tr><td>2026-11-26</td><td>Truels Reichardt</td><td>SPD</td><td>Marriage family</td><td>Beim Elterngeld geht es um ganz junge Familien – genau die, die häufig in vielen Reden hervorgehoben werden.</td></tr>
-<tr><td>2026-11-26</td><td>Oliver Pöpsel</td><td>CDU/CSU</td><td>Marriage family</td><td>Sehr geehrter Herr Präsident! Liebe Frau Ministerin! Liebe Kolleginnen und Kollegen! Elterngeld erhöht, Frühe Hilfen erhöht, Unterhaltsvorschuss gesichert, Kindersofortzuschlag erhalten, Woh</td></tr>
-<tr><td>2026-11-26</td><td>Wolfgang Dahler</td><td>CDU/CSU</td><td>Marriage family</td><td>Wir müssen uns aber auch vor Augen halten, dass rund 83 Prozent unseres Einzelplans gesetzlich oder vertraglich gebunden sind. Ein Großteil davon entfällt auf das Elterngeld, den Kinderzusch</td></tr>
-<tr><td>2026-11-26</td><td>Christoph Naser</td><td>CDU/CSU</td><td>Abortion</td><td>Im Einzelplan 17 – darum geht es nämlich heute; ich erinnere gerne daran – ist es gelungen, trotz schwieriger haushaltspolitischer Zeiten wichtige Prioritäten zu setzen. Es freut mich, ein p</td></tr>
-<tr><td>2026-11-26</td><td>Mirco Hanker</td><td>AfD</td><td>Free speech online safety</td><td>Deswegen wäre es im Sinne von Rechtsfrieden und Prävention, wenn Sie entsprechende Gesetzesvorlagen vorlegten und HateAid zum Beispiel die Gelder streichen würden.</td></tr>
-<tr><td>2026-11-26</td><td>Sonja Eichwede</td><td>SPD</td><td>Sex based rights</td><td>Das machen wir ebenso bei der Gesetzgebung. Liebe Stefanie Hubig, ich bin sehr, sehr dankbar für den Gesetzentwurf bezüglich der Femizide. Wer eine Frau tötet, weil sie eine Frau ist, wer ei</td></tr>
-<tr><td>2026-11-26</td><td>Christin Willnat</td><td>Die Linke</td><td>Free speech online safety</td><td>Werte Kolleginnen und Kollegen, wir reden hier über einen Bundeshaushalt von über einer halben Billion Euro. Für die Aufrüstung stellen Sie 110 Milliarden Euro bereit. Aber während Hetze und</td></tr>
+<tr><td>2026-11-26</td><td>Alexander Dobrindt</td><td>-</td><td>Prostitution</td><td>Alexander Dobrindt said he was irritated by the debate on third-country concepts as a next step against illegal migration, and by remarks made by Mr Eckert.</td></tr>
+<tr><td>2026-11-26</td><td>Kassem Taher Saleh</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Free speech online safety</td><td>Kassem Taher Saleh said funding has been cut for Correctiv, which exposed the far-right AfD's remigration plans, and for HateAid, which fights online hate.</td></tr>
+<tr><td>2026-11-26</td><td>Melanie Bernstein</td><td>CDU/CSU</td><td>Marriage family</td><td>Melanie Bernstein said the budget sets concrete priorities, and that the government and budget committee had made decisions to make statutory family benefits more reliable.</td></tr>
+<tr><td>2026-11-26</td><td>Jamila Schäfer _(not matched to a member)_</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Marriage family</td><td>Jamila Schäfer said the rate falls from 65 to 50 per cent, a cut that would fall on women, who on average take parental allowance for far longer than men.</td></tr>
+<tr><td>2026-11-26</td><td>Karin Prien _(not matched to a member)_</td><td>-</td><td>Marriage family</td><td>Karin Prien said the government is sending a clear signal to young families, with minimum and maximum parental allowance amounts rising for the first time in 20 years.</td></tr>
+<tr><td>2026-11-26</td><td>Dr. Anja Weisgerber</td><td>CDU/CSU</td><td>Marriage family</td><td>Anja Weisgerber said the government's bill is a clear improvement on what was under discussion, keeping up to 14 months of basic parental allowance and raising minimum and maximum amounts.</td></tr>
+<tr><td>2026-11-26</td><td>Oliver Pöpsel</td><td>CDU/CSU</td><td>Marriage family</td><td>Oliver Pöpsel said the budget raises parental allowance and early help, and keeps maintenance advances, the Kindersofortzuschlag child supplement and housing benefit.</td></tr>
+<tr><td>2026-11-26</td><td>Mirco Hanker</td><td>AfD</td><td>Free speech online safety</td><td>Mirco Hanker argued that legal peace and prevention would be served if the government submitted relevant bills and, for example, cut HateAid's funding.</td></tr>
+<tr><td>2026-11-26</td><td>Leon Eckert</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Prostitution</td><td>Leon Eckert criticised millions offered in deals with what he called Rwanda's dictator, and said the aim was state-organised human trafficking.</td></tr>
+<tr><td>2026-11-26</td><td>Stephan Brandner</td><td>AfD</td><td>Free speech online safety</td><td>Stephan Brandner called HateAid, which had just been raised in the debate, a catastrophe.</td></tr>
+<tr><td>2026-11-25</td><td>Dr. Alice Weidel</td><td>AfD</td><td>Sex based rights</td><td>Called for all illegal migrants to be turned back without exception, rigorous deportations, benefits in kind rather than cash for asylum seekers, and strict naturalisation criteria.</td></tr>
+<tr><td>2026-11-25</td><td>Sonja Eichwede</td><td>SPD</td><td>Sex based rights, Free speech online safety</td><td>Argued that the Digital Violence Protection Act, now before parliament, would make sexualised deepfakes punishable as part of tackling digital violence.</td></tr>
+<tr><td>2026-11-25</td><td>Ronald Gläser</td><td>AfD</td><td>Free speech online safety</td><td>Addressing other members, argued that they want more intelligence service and the suppression of press and freedom of opinion.</td></tr>
+<tr><td>2026-11-24</td><td>Ricarda Lang</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Free speech online safety</td><td>Argued that defending freedom of expression online requires protecting women from digital violence.</td></tr>
+<tr><td>2026-11-12</td><td>Desiree Becker</td><td>Die Linke</td><td>Prostitution</td><td>Irini soll Menschenhandel und Schleuserkriminalität</td></tr>
+<tr><td>2026-11-12</td><td>Dr. Anna Rathert _(not matched to a member)_</td><td>AfD</td><td>Marriage family</td><td>aufenthaltsrechtliche Einschränkungen für ausländische</td></tr>
+<tr><td>2026-11-12</td><td>Torben Braga</td><td>AfD</td><td>Abortion, Surrogacy embryology, Organ donation</td><td>Jahre 1990. Das Embryonenschutzgesetz und das</td></tr>
+<tr><td>2026-11-12</td><td>Christoph Naser</td><td>CDU/CSU</td><td>Surrogacy embryology</td><td>Leihmutterschaften im Ausland umgangen werden?</td></tr>
+<tr><td>2026-11-12</td><td>Helge Limburg</td><td>BÜNDNIS 90/DIE GRÜNEN</td><td>Surrogacy embryology</td><td>im Fall der Leihmutterschaft auch durch die</td></tr>
 </table></div>
-<p>_...and 54 more in the window._</p>
+<p>_...and 30 more in the window._</p>
 <p><strong>Where members sit, from their own words</strong> (+2 ally .. -2 opponent), PER AREA:</p>
 <div class="tablewrap"><table>
 <tr><th>Member</th><th>Fraktion</th><th>Area</th><th>Stance</th><th>Speeches</th></tr>
@@ -245,22 +507,21 @@
 <h3>Watching</h3>
 <div class="tablewrap"><table>
 <tr><th>Source</th><th>Collected</th><th>On our ground</th><th>Judged below the bar</th><th>Not yet judged</th></tr>
-<tr><td>Vorgänge (DIP)</td><td>2425</td><td>2181</td><td>504</td><td>688</td></tr>
+<tr><td>Vorgänge (DIP)</td><td>2425</td><td>2181</td><td>756</td><td>0</td></tr>
 <tr><td>Drucksachen (DIP)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>Recorded votes</td><td>1096</td><td>116</td><td>32</td><td>2</td></tr>
+<tr><td>Recorded votes</td><td>1096</td><td>116</td><td>33</td><td>0</td></tr>
 </table></div>
 <p><em>Drucksachen</em> read 0 because the weekly runs `de_documents.py --mode terms`, which drives DIP from the tier-1 German terms and writes Vorgänge only. The body-text layer is `--mode window`, which is not scheduled. That zero is a configuration choice, not a collector that failed.</p>
 <p><em>Judged below the bar</em> is the deliberate discard: the judge read it and scored it 0 or 1. <em>Not yet judged</em> is not a discard at all -- those rows are SHOWN above, unscored, because a row the judge has not reached is not a row the judge rejected.</p>
-<p><strong>747 item(s) matched on migration alone</strong> and are collated, never campaigned (Christopher's standing instruction), so they are not shown above. They are in the store. An item carrying migration AND another area does appear, under the other area.</p>
-<p><strong>690 matched row(s) await the judge.</strong> Run `python3 tools/de_triage.py`.</p>
-<p>Gaps: de-amendment-text: 25 more vote(s) whose amendment text could not be read (tools/amendment_text.py --cc de --report lists them); de-amendment-text: DE 1051 (2014-06-25): could not read amendment text (no roll call of 2014-06-25 in the House's record within 3 votes of the tally 513:66:8 (closest: 7 off)); de-amendment-text: DE 1055 (2014-07-03): could not read amendment text (no roll call of 2014-07-03 in the House's record within 3 votes of the tally 460:110:1 (closest: 1 off)); de-amendment-text: DE 1068 (2014-05-22): could not read amendment text (no roll call of 2014-05-22 in the House's record within 3 votes of the tally 458:106:0 (closest: 1 off)); de-amendment-text: DE 1069 (2014-06-27): could not read amendment text (no roll call of 2014-06-27 in the House's record within 3 votes of the tally 464:114:3 (closest: 1 off)); de-amendment-text: DE 1076 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 474:57:54 (closest: 0 off)); de-amendment-text: DE 1077 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 520:53:2 (closest: 2 off)); de-amendment-text: DE 1078 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 482:53:56 (closest: 1 off)); de-amendment-text: DE 1079 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 522:54:3 (closest: 2 off)); de-amendment-text: DE 1080 (2014-11-28): could not read amendment text (no roll call of 2014-11-28 in the House's record within 3 votes of the tally 474:112:1 (closest: 1 off)); de-amendment-text: DE 1082 (2014-12-19): could not read amendment text (no roll call of 2014-12-19 in the House's record within 3 votes of the tally 472:102:18); de-amendment-text: DE 1089 (2015-03-27): could not read amendment text (no roll call of 2015-03-27 in the House's record within 3 votes of the tally 56:410:53 (closest: 1 off)); de-amendment-text: DE 1094 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 527:64:7 (closest: 1 off)); de-amendment-text: DE 1095 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 532:59:7 (closest: 1 off)); de-amendment-text: DE 1097 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 528:64:4 (closest: 1 off)); de-amendment-text: DE 1104 (2015-07-02): could not read amendment text (no roll call of 2015-07-02 in the House's record within 3 votes of the tally 113:478:1 (closest: 1 off)); de-amendment-text: DE 1105 (2015-07-02): could not read amendment text (no roll call of 2015-07-02 in the House's record within 3 votes of the tally 112:469:2 (closest: 1 off)); de-amendment-text: DE 1142 (2015-11-06): could not read amendment text (no roll call of 2015-11-06 in the House's record within 3 votes of the tally 370:232:9 (closest: 11 off)); de-amendment-text: DE 1147 (2015-11-12): could not read amendment text (no roll call of 2015-11-12 in the House's record within 3 votes of the tally 517:58:2 (closest: 0 off)); de-amendment-text: DE 1148 (2015-11-12): could not read amendment text (no roll call of 2015-11-12 in the House's record within 3 votes of the tally 514:57:2 (closest: 0 off)); de-amendment-text: DE 1156 (2016-02-17): could not read amendment text (no roll call of 2016-02-17 in the House's record within 3 votes of the tally 456:123:1 (closest: 17 off)); de-amendment-text: DE 1157 (2016-04-13): could not read amendment text (no roll call of 2016-04-13 in the House's record within 3 votes of the tally 464:58:54); de-amendment-text: DE 1453 (2016-05-12): could not read amendment text (no roll call of 2016-05-12 in the House's record within 3 votes of the tally 117:453:2 (closest: 0 off)); de-amendment-text: DE 865 (2014-12-18): could not read amendment text (no roll call of 2014-12-18 in the House's record within 3 votes of the tally 456:109:0 (closest: 1 off)); de-amendment-text: DE 993 (2013-06-27): could not read amendment text (no roll call of 2013-06-27 in the House's record within 3 votes of the tally 200:319:66 (closest: 1 off)); de-amendment-text: DE 995 (2013-06-27): could not read amendment text (no roll call of 2013-06-27 in the House's record within 3 votes of the tally 498:73:5 (closest: 1 off)); de-pq-answers: 126 more question(s) whose answer could not be read (tools/pq_answers.py --cc de --report lists them); de-pq-answers: DE 257756 (2019-12-20): could not read the answer (question 105 not found in the Drucksache under Sven Lehmann); de-pq-answers: DE 290397 (2022-08-05): could not read the answer (question 100 not found in the Drucksache under Beatrix von Storch); de-pq-answers: DE 294146 (2022-11-25): could not read the answer (question 70 not found in the Drucksache under Matthias Helferich); de-pq-answers: DE 317789 (2024-11-08): could not read the answer (question 56 not found in the Drucksache under Nicole Höchst); de-pq-answers: DE 63014 (2014-09-19): could not read the answer (question 44 not found in the Drucksache under Hubert Hüppe); de-pq-answers: DE 63517 (2014-10-09): could not read the answer (question 48 not found in the Drucksache under Azize Tank); de-pq-answers: DE 63791 (2014-10-31): could not read the answer (question 22 not found in the Drucksache under Petra Pau); de-pq-answers: DE 64994 (2015-01-09): could not read the answer (question 43 not found in the Drucksache under Veronika Bellmann); de-pq-answers: DE 65056 (2014-12-19): could not read the answer (question 44 not found in the Drucksache under Jörn Wunderlich); de-pq-answers: DE 65372 (2015-01-23): could not read the answer (question 35 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 65373 (2015-01-23): could not read the answer (question 36 not found in the Drucksache under Dr. Harald Terpe); de-pq-answers: DE 65492 (2015-01-23): could not read the answer (question 56 not found in the Drucksache under Dr. Harald Terpe); de-pq-answers: DE 66020 (2015-03-25): could not read the answer (question 2 not found in the Drucksache under Hans-Christian Ströbele); de-pq-answers: DE 66253 (2015-04-22): could not read the answer (question 1 not found in the Drucksache under Hans-Christian Ströbele); de-pq-answers: DE 66254 (2015-04-22): could not read the answer (question 2 not found in the Drucksache under Katja Keul); de-pq-answers: DE 66255 (2015-04-22): could not read the answer (question 4 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 66256 (2015-04-22): could not read the answer (question 5 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 67261 (2015-06-10): could not read the answer (question 15 not found in the Drucksache under Kathrin Vogler); de-pq-answers: DE 67263 (2015-06-10): could not read the answer (question 16 not found in the Drucksache under Kathrin Vogler); de-pq-answers: DE 67416 (2015-05-08): could not read the answer (question 37 not found in the Drucksache under Jan Korte); de-pq-answers: DE 69541 (2015-08-28): could not read the answer (question 11 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69543 (2015-08-28): could not read the answer (question 12 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69556 (2015-08-21): could not read the answer (question 9 not found in the Drucksache under Peter Meiwald); de-pq-answers: DE 69575 (2015-08-28): could not read the answer (question 34 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69585 (2015-08-28): could not read the answer (question 35 not found in the Drucksache under Kordula Schulz-Asche)</p>
+<p><strong>706 item(s) matched on migration alone</strong> and are collated, never campaigned (Christopher's standing instruction), so they are not shown above. They are in the store. An item carrying migration AND another area does appear, under the other area.</p>
+<p>Gaps: de-amendment-text: 25 more vote(s) whose amendment text could not be read (tools/amendment_text.py --cc de --report lists them); de-amendment-text: DE 1051 (2014-06-25): could not read amendment text (no roll call of 2014-06-25 in the House's record within 3 votes of the tally 513:66:8 (closest: 7 off)); de-amendment-text: DE 1055 (2014-07-03): could not read amendment text (no roll call of 2014-07-03 in the House's record within 3 votes of the tally 460:110:1 (closest: 1 off)); de-amendment-text: DE 1068 (2014-05-22): could not read amendment text (no roll call of 2014-05-22 in the House's record within 3 votes of the tally 458:106:0 (closest: 1 off)); de-amendment-text: DE 1069 (2014-06-27): could not read amendment text (no roll call of 2014-06-27 in the House's record within 3 votes of the tally 464:114:3 (closest: 1 off)); de-amendment-text: DE 1076 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 474:57:54 (closest: 0 off)); de-amendment-text: DE 1077 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 520:53:2 (closest: 2 off)); de-amendment-text: DE 1078 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 482:53:56 (closest: 1 off)); de-amendment-text: DE 1079 (2014-11-13): could not read amendment text (no roll call of 2014-11-13 in the House's record within 3 votes of the tally 522:54:3 (closest: 2 off)); de-amendment-text: DE 1080 (2014-11-28): could not read amendment text (no roll call of 2014-11-28 in the House's record within 3 votes of the tally 474:112:1 (closest: 1 off)); de-amendment-text: DE 1082 (2014-12-19): could not read amendment text (no roll call of 2014-12-19 in the House's record within 3 votes of the tally 472:102:18); de-amendment-text: DE 1089 (2015-03-27): could not read amendment text (no roll call of 2015-03-27 in the House's record within 3 votes of the tally 56:410:53 (closest: 1 off)); de-amendment-text: DE 1094 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 527:64:7 (closest: 1 off)); de-amendment-text: DE 1095 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 532:59:7 (closest: 1 off)); de-amendment-text: DE 1097 (2015-06-19): could not read amendment text (no roll call of 2015-06-19 in the House's record within 3 votes of the tally 528:64:4 (closest: 1 off)); de-amendment-text: DE 1104 (2015-07-02): could not read amendment text (no roll call of 2015-07-02 in the House's record within 3 votes of the tally 113:478:1 (closest: 1 off)); de-amendment-text: DE 1105 (2015-07-02): could not read amendment text (no roll call of 2015-07-02 in the House's record within 3 votes of the tally 112:469:2 (closest: 1 off)); de-amendment-text: DE 1142 (2015-11-06): could not read amendment text (no roll call of 2015-11-06 in the House's record within 3 votes of the tally 370:232:9 (closest: 11 off)); de-amendment-text: DE 1147 (2015-11-12): could not read amendment text (no roll call of 2015-11-12 in the House's record within 3 votes of the tally 517:58:2 (closest: 0 off)); de-amendment-text: DE 1148 (2015-11-12): could not read amendment text (no roll call of 2015-11-12 in the House's record within 3 votes of the tally 514:57:2 (closest: 0 off)); de-amendment-text: DE 1156 (2016-02-17): could not read amendment text (no roll call of 2016-02-17 in the House's record within 3 votes of the tally 456:123:1 (closest: 17 off)); de-amendment-text: DE 1157 (2016-04-13): could not read amendment text (no roll call of 2016-04-13 in the House's record within 3 votes of the tally 464:58:54); de-amendment-text: DE 1453 (2016-05-12): could not read amendment text (no roll call of 2016-05-12 in the House's record within 3 votes of the tally 117:453:2 (closest: 0 off)); de-amendment-text: DE 865 (2014-12-18): could not read amendment text (no roll call of 2014-12-18 in the House's record within 3 votes of the tally 456:109:0 (closest: 1 off)); de-amendment-text: DE 993 (2013-06-27): could not read amendment text (no roll call of 2013-06-27 in the House's record within 3 votes of the tally 200:319:66 (closest: 1 off)); de-amendment-text: DE 995 (2013-06-27): could not read amendment text (no roll call of 2013-06-27 in the House's record within 3 votes of the tally 498:73:5 (closest: 1 off)); de-pq-answers: 126 more question(s) whose answer could not be read (tools/pq_answers.py --cc de --report lists them); de-pq-answers: DE 257756 (2019-12-20): could not read the answer (question 105 not found in the Drucksache under Sven Lehmann); de-pq-answers: DE 290397 (2022-08-05): could not read the answer (question 100 not found in the Drucksache under Beatrix von Storch); de-pq-answers: DE 294146 (2022-11-25): could not read the answer (question 70 not found in the Drucksache under Matthias Helferich); de-pq-answers: DE 317789 (2024-11-08): could not read the answer (question 56 not found in the Drucksache under Nicole Höchst); de-pq-answers: DE 63014 (2014-09-19): could not read the answer (question 44 not found in the Drucksache under Hubert Hüppe); de-pq-answers: DE 63517 (2014-10-09): could not read the answer (question 48 not found in the Drucksache under Azize Tank); de-pq-answers: DE 63791 (2014-10-31): could not read the answer (question 22 not found in the Drucksache under Petra Pau); de-pq-answers: DE 64994 (2015-01-09): could not read the answer (question 43 not found in the Drucksache under Veronika Bellmann); de-pq-answers: DE 65056 (2014-12-19): could not read the answer (question 44 not found in the Drucksache under Jörn Wunderlich); de-pq-answers: DE 65372 (2015-01-23): could not read the answer (question 35 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 65373 (2015-01-23): could not read the answer (question 36 not found in the Drucksache under Dr. Harald Terpe); de-pq-answers: DE 65492 (2015-01-23): could not read the answer (question 56 not found in the Drucksache under Dr. Harald Terpe); de-pq-answers: DE 66020 (2015-03-25): could not read the answer (question 2 not found in the Drucksache under Hans-Christian Ströbele); de-pq-answers: DE 66253 (2015-04-22): could not read the answer (question 1 not found in the Drucksache under Hans-Christian Ströbele); de-pq-answers: DE 66254 (2015-04-22): could not read the answer (question 2 not found in the Drucksache under Katja Keul); de-pq-answers: DE 66255 (2015-04-22): could not read the answer (question 4 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 66256 (2015-04-22): could not read the answer (question 5 not found in the Drucksache under Dr. Konstantin von Notz); de-pq-answers: DE 67261 (2015-06-10): could not read the answer (question 15 not found in the Drucksache under Kathrin Vogler); de-pq-answers: DE 67263 (2015-06-10): could not read the answer (question 16 not found in the Drucksache under Kathrin Vogler); de-pq-answers: DE 67416 (2015-05-08): could not read the answer (question 37 not found in the Drucksache under Jan Korte); de-pq-answers: DE 69541 (2015-08-28): could not read the answer (question 11 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69543 (2015-08-28): could not read the answer (question 12 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69556 (2015-08-21): could not read the answer (question 9 not found in the Drucksache under Peter Meiwald); de-pq-answers: DE 69575 (2015-08-28): could not read the answer (question 34 not found in the Drucksache under Kordula Schulz-Asche); de-pq-answers: DE 69585 (2015-08-28): could not read the answer (question 35 not found in the Drucksache under Kordula Schulz-Asche); de-regional-agenda: DE HE: not read: the step's time budget ran out; de-regional-agenda: DE HH: not read: the step's time budget ran out; de-regional-agenda: DE MV: not read: the step's time budget ran out; de-regional-agenda: DE NI: not read: the step's time budget ran out; de-regional-agenda: DE NW: not read: the step's time budget ran out; de-regional-agenda: DE RP: not read: the step's time budget ran out; de-regional-agenda: DE SH: not read: the step's time budget ran out; de-regional-agenda: DE SN: not read: the step's time budget ran out; de-regional-agenda: DE ST: not read: the step's time budget ran out; de-regional-agenda: DE TH: not read: the step's time budget ran out</p>
 <h3>Coverage notes</h3>
 <ul>
-<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/de.py: the Bundestag's plenary Tagesordnung, dated by its sitting days, and its committees' sittings), 7 row(s) on our ground to Sun 31 Jan; agenda read Sun 29 Nov (agenda run 2026-11-29). The committee feed's publication dates (de_agenda) no longer make the week ahead.</li>
+<li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/de.py: the Bundestag's plenary Tagesordnung, dated by its sitting days, and its committees' sittings), 9 row(s) on our ground to Sun 31 Jan; agenda read Sun 29 Nov (agenda run 2026-11-29). The committee feed's publication dates (de_agenda) no longer make the week ahead.</li>
 <li>The agenda's own state: Bundesrat 2026-12-18: Tagesordnung not yet published; Bundesrat 2027-01-29: Tagesordnung not yet published.</li>
 <li>Sitting days: no published calendar read for the Bundesrat (its plenary calendar is not collected), so the line leaves it out.</li>
 <li>Secondary legislation: Rechtsverordnungen in DIP: Bundesrat and Bundestag procedure, promulgation: read 2026-11-29, 110 in the window, 0 on our ground; The federal ministries' draft and made Verordnungen (mirrored from gov docs): read 2026-11-29, 0 in the window, 0 on our ground (gov docs last read 2026-11-29: bmfsfj 45 listed, 8 on our ground; bmg 20 listed, 0 on our ground; bmj 29 listed, 3 on our ground; breg 40 listed, 4 on our ground).</li>
-<li>Big dates are rows scored 3 (5 of 7 row(s) carry a score; 1 take it from the Vorgang whose papers they take up, until the free session judge reads the row itself); a row with no score shows on its tier and is never a big date.</li>
+<li>Big dates are rows scored 3 (7 of 9 row(s) carry a score; 0 take it from the Vorgang whose papers they take up, until the free session judge reads the row itself); a row with no score shows on its tier and is never a big date.</li>
 </ul>
 </div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });

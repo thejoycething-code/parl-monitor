@@ -21,14 +21,14 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to 5 February 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (4 of 22 Europe of Sovereign Nations Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (1040)
 
 Recorded positions (1040): “against” 475, “favor” 458, “abstention” 107.
 By area (every vote): abortion: “against” 126, “favor” 55, “abstention” 24; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 51, “favor” 3, “abstention” 1; sex-based rights: “against” 92, “favor” 57, “abstention” 8; parental rights and education: “against” 68, “favor” 9, “abstention” 8; free speech and civil liberties: “against” 371, “favor” 366, “abstention” 67; religious freedom: “favor” 116, “against” 70, “abstention” 29; marriage and family: “against” 8, “favor” 5, “abstention” 2; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 13, “abstention” 8, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 932 vote(s): with their party's majority 896, against it 36.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 77, against us 16 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 108 recorded vote(s) with a verdict: with us 86, against us 22 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

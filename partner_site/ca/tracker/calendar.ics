@@ -4,38 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ca-row-d27f082082-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Adjourned Debates: Bill No. 65 - The Protection From Human Trafficking Amendment Act\, 2026 be now read a second time. (Brent Blakley)
-CATEGORIES:Assisted dying\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Bill stage\, legislative assembly\; also on the agenda: adjourned debates: bill no. 73 - the medical assistance
-URL:https://docs.legassembly.sk.ca/legdocs/Assembly/Orders/30L3S/20261130Orders-HTML.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-row-0026bba483-20261130@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Date: Second Reading: Bill 132\, An Act to provide for the development of a provincial paediatric hospice palliative care strategy
-CATEGORIES:Assisted dying\,Free speech\, privacy and civil liberties
-DESCRIPTION:Bill stage\, legislative assembly\; also on the agenda: second reading: bill 137\, an act to create a committee respecting the online safety of\; second reading: bill 15\, an act to proclaim the month of october as kids’ online safety
-URL:https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-30/orders-notices
-END:VEVENT
-BEGIN:VEVENT
-UID:ca-doc-9d012d976c-20261206@parl-monitor
-DTSTAMP:20261130T060000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Closes: Share your thoughts: Proposed amendments to the Migratory Birds Regulations\, 2022 (MBR 2022)
-CATEGORIES:Assisted dying
-DESCRIPTION:Open
-URL:https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/notice-avis-eng.html#ne3
-END:VEVENT
-BEGIN:VEVENT
 UID:ca-doc-aab6e05877-20261218@parl-monitor
-DTSTAMP:20261130T060000Z
+DTSTAMP:20261207T060000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review

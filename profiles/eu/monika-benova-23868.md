@@ -21,14 +21,14 @@ Party spells, as the source dates them: SMER-Sociálna demokracia (SMER-SD) (16 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (776)
 
 Recorded positions (776): “favor” 478, “against” 198, “abstention” 100.
 By area (every vote): abortion: “favor” 110, “against” 45, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 29, “against” 19, “abstention” 7; sex-based rights: “favor” 85, “against” 41, “abstention” 31; parental rights and education: “favor” 42, “against” 25, “abstention” 14; free speech and civil liberties: “favor” 368, “against” 169, “abstention” 73; religious freedom: “favor” 101, “against” 50, “abstention” 19; marriage and family: “favor” 8, “abstention” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 19, “abstention” 2, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 658 vote(s): with their party's majority 575, against it 83.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 37, against us 17 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 654 vote(s): with their party's majority 570, against it 84.
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 39, against us 22 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | favor | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Apr 2021 | [Digital identity online](https://www.europarl.europa.eu/doceo/document/E-9-2021-002360_EN.html) | E-9-2021-002360 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

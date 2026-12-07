@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “YES” 161, “NO” 130, “ABSENT” 32, “ABSTAIN” 13, “VOTE\_VALID” 2.
 By area (every vote): abortion: “NO” 2, “ABSENT” 1; sex-based rights: “NO” 6, “YES” 2; parental rights and education: “YES” 99, “NO” 78, “ABSENT” 26, “ABSTAIN” 8, “VOTE\_VALID” 1; free speech and civil liberties: “YES” 37, “NO” 34, “ABSTAIN” 4, “ABSENT” 1, “VOTE\_VALID” 1; religious freedom: “YES” 5, “ABSENT” 2, “NO” 2; marriage and family: “YES” 8, “NO” 2, “ABSENT” 1, “ABSTAIN” 1; surrogacy and embryology: “YES” 3, “ABSENT” 1, “NO” 1; prostitution and trafficking: “YES” 5, “NO” 2; organ donation: “NO” 3, “YES” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 291 vote(s): with their party's majority 288, against it 3.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 28 Jul 2011 | ABSTAIN | PiS (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o świadczeniach rodzinnych oraz ustawy o pomocy osobom uprawnionym do…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=62) | marriage and family, tier 2 |
 | 28 Jul 2011 | YES | PiS (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 19. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o świadczeniach rodzi…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=97&NrGlosowania=61) | marriage and family, tier 2 |
 | 15 Jul 2011 | ABSTAIN | PiS (at the vote) | [głosowanie nad odrzuceniem poprawki Senatu; on: Pkt 23. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=96&NrGlosowania=55) | parental rights and education, tier 2 |
-| 1 Jul 2011 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) | abortion, tier 1 |
+| 1 Jul 2011 | NO | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzki…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=95&NrGlosowania=128) · their vote meant: voting no would have kept that citizens' bill (print 4222) from being referred to the Social Policy and Family and Health committees (read by the free session judge) | abortion, tier 1 |
 
 318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

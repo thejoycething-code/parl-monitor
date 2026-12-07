@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- Možemo!: 16 May 2024 to 20 November 2026 (the Sabor's transcripts, seen in debate 64 time(s))
+- Možemo!: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 65 time(s))
 
 ## Votes on our ground (17)
 

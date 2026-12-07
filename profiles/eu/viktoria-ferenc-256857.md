@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (792)
 
 Recorded positions (792): “favor” 351, “against” 337, “abstention” 104.
 By area (every vote): abortion: “against” 97, “favor” 56, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 39, “favor” 10, “abstention” 4; sex-based rights: “against” 63, “favor” 41, “abstention” 19; parental rights and education: “against” 52, “favor” 23, “abstention” 8; free speech and civil liberties: “favor” 276, “against” 262, “abstention” 84; religious freedom: “favor” 66, “against” 44, “abstention” 33; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 19, “abstention” 2, “against” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 687 vote(s): with their party's majority 634, against it 53.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 54, against us 10 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 71 recorded vote(s) with a verdict: with us 57, against us 14 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

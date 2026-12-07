@@ -57,6 +57,10 @@ COMMUNITY = "3107e7f1-581e-4c21-b667-62458fa3d03a"   # Actas Sesiones del Senado
 FIRST_YEAR = 2022            # the electronic voting system dates from April 2022
 HOST_THROTTLE_S = 2.0
 DISSENT = os.path.join(ROOT, "config", "do-senate-named-dissent.yaml")
+# the broadcast vote board read senator by senator (5 December 2026): one
+# JSON file per sitting date, keyed by division key (tools: see the file's
+# "method"). Ranks below the clerks' sheet and above deduced and press rows.
+BOARDS = os.path.join(ROOT, "data", "do", "senate-boards")
 SENATE_SEATS = 32
 LABEL_YES = "Sí (deducido del acta)"
 LABEL_NO = "No (deducido del acta y prensa)"
@@ -66,6 +70,7 @@ LABEL_PRESS_NOT_YES = "No o abstención (según la prensa)"
 LABEL_PRESS_YES = "Sí (según la prensa)"
 LABEL_SHEET = {"SI": "Sí (hoja de votación)", "NO": "No (hoja de votación)",
                "ABST": "Abstención (hoja de votación)", "NO_VOTO": "No votó (hoja de votación)"}
+LABEL_BOARD = {"SI": "Sí (tablero de votación)", "NO": "No (tablero de votación)"}
 
 
 def make_client():
@@ -154,6 +159,22 @@ def load_dissent(path=DISSENT):
     return {(str(int(r["acta"])), "%03d" % int(r["vote"])): r for r in rows}
 
 
+def load_boards(path=None):
+    """{division key: board entry} from every data/do/senate-boards/*.json,
+    leaving out a board marked "excluded" (the board and the acta disagree)."""
+    path = path or BOARDS
+    out = {}
+    if not os.path.isdir(path):
+        return out
+    for fn in sorted(os.listdir(path)):
+        if fn.endswith(".json"):
+            with open(os.path.join(path, fn), encoding="utf-8") as fh:
+                for key, b in (json.load(fh).get("boards") or {}).items():
+                    if not b.get("excluded"):
+                        out[key] = b
+    return out
+
+
 def division_key(date, num, n):
     """'sen/2026-07-22/127/002'. Acta numbers restart with each legislative
     period (acta 0110 is 4 May 2022 and 6 May 2026), so the sitting's date
@@ -193,9 +214,10 @@ def senator_key(name):
     return "sen/" + sa.member_key(name).replace(" ", "-")
 
 
-def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
+def store_acta(conn, acta, item, today, dissent, tax=None, wl=None, boards=None):
     """One parsed acta into do_sessions/do_divisions/do_votes. Returns
     (votes, proven, rows)."""
+    boards = load_boards() if boards is None else boards
     from tools import do_rollcalls as dr
     tax = tax if tax is not None else dr.load_taxonomy()
     wl = wl if wl is not None else dr.empty_watchlist()
@@ -255,6 +277,10 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
             rows += 1
         conn.execute("UPDATE do_divisions SET positions_read=1, positions=? WHERE division_key=?",
                      (len(positions), key))
+    for v in resolved:              # the vote board, over what was deduced or reported
+        key = division_key(date, num, v["n"])
+        if key in boards and not (acta.get("sheets") or {}).get(v["n"]):
+            rows += store_board(conn, acta, key, date, boards[key], today)
     # an upsert, so the watch's columns (last_modified, pdf_checksum,
     # sheet_found, sheet_votes) survive a re-store
     conn.execute("INSERT INTO do_senate_actas (item_uuid, acta, date, name, read_on, votes, proven, "
@@ -301,6 +327,45 @@ def store_named_only(conn, acta, num, v, key, date, named, today):
     # positions_read stays 0: only the named senators' positions are known
     conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (len(named["names"]), key))
     return len(named["names"])
+
+
+def store_board(conn, acta, key, date, board, today):
+    """One vote's named positions read off the broadcast vote board. Each
+    overwrites that senator's deduced or press row in place (nothing is
+    deleted) and never a vote-sheet row. A name not on the day's roll calls
+    is a gap. A senator the board shows as not voting gets no row; a row
+    that says otherwise (a deduced Sí, or a position the board contradicts)
+    is reported as a gap and left for a person to look at. Returns the rows
+    written."""
+    rolled = {sa.member_key(n): n for n in acta["opening"] + acta["late"] + acta["final"]}
+    sheet_labels = set(LABEL_SHEET.values())
+    n = 0
+    for p in board.get("positions") or []:
+        mk = sa.member_key(p["name"])
+        if mk not in rolled:
+            _gap(conn, today, "vote board {0}: {1} is not on the day's roll calls".format(key, p["name"]))
+            continue
+        name, pos = rolled[mk], p["position"]
+        old = conn.execute("SELECT position, label FROM do_votes WHERE division_key=? AND member_key=?",
+                           (key, senator_key(name))).fetchone()
+        if old and old[1] in sheet_labels:
+            continue
+        if old and (old[0] == "SI") != (pos == "SI"):
+            _gap(conn, today, "vote board {0}: {1} shows {2}, overwriting {3}".format(key, name, pos, old[1]))
+        conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
+                     "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, LABEL_BOARD[pos]))
+        _member(conn, name, date, today)
+        n += 1
+    for name in board.get("no_vote") or []:
+        mk = sa.member_key(name)
+        old = conn.execute("SELECT position, label FROM do_votes WHERE division_key=? AND member_key=?",
+                           (key, senator_key(rolled.get(mk, name)))).fetchone()
+        if old and old[0] == "SI" and old[1] not in sheet_labels:
+            _gap(conn, today, "vote board {0}: {1} had not voted when the board closed, but the store "
+                              "says {2}".format(key, name, old[1]))
+    count = conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0]
+    conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (count, key))
+    return n
 
 
 def _member(conn, name, date, today):
@@ -499,6 +564,7 @@ def run(conn, client, today, budget_s, log=print, notify=None):
     start, gaps = time.monotonic(), False
     dissent = load_dissent()
     apply_config_rows(conn, today, dissent, log=log)
+    apply_boards(conn, today, dissent, log=log)
     # Read already: everything except an incomplete acta parsed by an older
     # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
     seen, known = set(), {}
@@ -580,6 +646,25 @@ def apply_config_rows(conn, today, dissent, log=print):
     conn.commit()
     if n:
         log("do-senate-actas: applied named-dissent rows to {0} stored actas".format(n))
+    return n
+
+
+def apply_boards(conn, today, dissent, boards=None, log=print):
+    """Re-store each already-read acta a vote board points at, so a board
+    file added under data/do/senate-boards takes effect on the next weekly."""
+    boards = load_boards() if boards is None else boards
+    want = {(k.split("/")[1], k.split("/")[2]) for k in boards}
+    n = 0
+    for date, num in sorted(want):
+        for uuid, name, d, parsed in conn.execute(
+                "SELECT item_uuid, name, date, parsed FROM do_senate_actas WHERE acta=? AND date=? "
+                "AND parsed IS NOT NULL", (num, date)).fetchall():
+            store_acta(conn, json.loads(parsed), {"uuid": uuid, "name": name, "date": d}, today, dissent,
+                       boards=boards)
+            n += 1
+    conn.commit()
+    if n:
+        log("do-senate-actas: applied vote-board rows to {0} stored actas".format(n))
     return n
 
 

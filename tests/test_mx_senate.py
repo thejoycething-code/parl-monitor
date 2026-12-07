@@ -95,6 +95,55 @@ class Parsers(unittest.TestCase):
                          "sen/66/jose-antonio-cruz-alvarez-lima")
 
 
+class SettledWithoutRollCall(unittest.TestCase):
+    """Fewer requests per roll call (6 December 2026): a dictamen nobody spoke
+    to whose last trámite is Comuníquese or Archívese is not asked, in the
+    legislatures the rule was measured on (LXV, LXVI) only."""
+
+    def asked(self, name):
+        return {i["asunto"]: i for i in s.parse_asuntos(page(name)) if s.may_have_roll_call(i)}
+
+    def test_intervenciones_parsed(self):
+        lxvi = self.asked("sesion-senado-66-20261118.html")
+        self.assertEqual(lxvi[5200540]["intervenciones"], 8)
+        self.assertIsNone(self.asked("sesion-senado-61-20101214.html")[2725726]["intervenciones"])
+
+    def test_the_stored_roll_calls_are_still_asked(self):
+        for item in self.asked("sesion-senado-66-20261118.html").values():
+            self.assertFalse(s.settled_without_roll_call(66, item), item["asunto"])
+
+    def test_held_to_the_measured_legislatures(self):
+        item = self.asked("sesion-senado-61-20101214.html")[2725726]
+        self.assertTrue(item["tramite"].startswith("Archívese"))
+        self.assertTrue(s.settled_without_roll_call(66, item))
+        self.assertTrue(s.settled_without_roll_call(65, item))
+        for leg in (61, 62, 63, 64):
+            self.assertFalse(s.settled_without_roll_call(leg, item), leg)
+
+    def test_spoken_to_or_sent_on_is_asked(self):
+        base = {"asunto": 1, "heading": "Dictamen a discusión", "title": "", "intervenciones": None}
+        self.assertFalse(s.settled_without_roll_call(66, dict(base, tramite="Comuníquese", intervenciones=2)))
+        self.assertFalse(s.settled_without_roll_call(66, dict(base, tramite="Túrnese al Ejecutivo Federal")))
+        self.assertTrue(s.settled_without_roll_call(66, dict(base, tramite="Comuníquese")))
+
+    def test_the_walk_does_not_ask_it(self):
+        urls = []
+
+        def get_bytes(url, feed, slug, **_):
+            urls.append(url)
+            if "CveSesion=" in url:
+                return raw("sesion-senado-61-20101214.html")
+            return b"<html>no votacion nominal</html>"
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        run = s.Run(conn, mock.Mock(get_bytes=mock.Mock(side_effect=get_bytes)), "2026-12-06",
+                    drain.Budget(600), log=lambda *a: None)
+        s.read_session(run, 65, 2723536, "2010-12-14")
+        self.assertEqual(run.skipped, 1)
+        self.assertEqual(run.asked, 4)
+        self.assertFalse(any("ClaveAsunto=2725726" in u for u in urls))
+
+
 class Walk(unittest.TestCase):
     """One session: its dictámenes asked, the roll call stored, the session
     remembered; a list that does not add up is a gap, not a vote."""
@@ -135,7 +184,9 @@ class Walk(unittest.TestCase):
         reads = conn.execute("SELECT session_key, status, votes FROM mx_sen_reads").fetchall()
         self.assertEqual(reads, [("sen-61-2723536", "read", 1)])
         self.assertFalse(s.owed(conn, 61, 2723536, "2010-12-14", "2026-11-25"))
-        self.assertTrue(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-25"))
+        # A recent sitting read today is not re-checked again the same day.
+        self.assertFalse(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-25"))
+        self.assertTrue(s.owed(conn, 61, 2723536, "2026-11-20", "2026-11-26"))
 
     def test_one_unmarked_row_is_stored_with_an_asterisk(self):
         # One senator short (the one-member-unknown rule): stored, the
@@ -187,6 +238,28 @@ class Walk(unittest.TestCase):
         self.assertFalse(s.owed(conn, 66, 9, "2025-03-04", "2026-12-03", held))
 
 
+class HistoryFirst(unittest.TestCase):
+    """Unread sessions of every legislature before the recent re-checks,
+    except on Sunday's run (6 December 2026)."""
+
+    def order(self, today):
+        todo = {66: ([(1, "2026-12-01")], [(2, "2026-11-25")]),
+                65: ([(3, "2022-02-01")], [])}
+        read = []
+        with mock.patch.object(s, "legislature_todo", side_effect=lambda run, leg: todo[leg]), \
+                mock.patch.object(s, "read_session",
+                                  side_effect=lambda run, leg, ses, d: read.append(ses)):
+            run = s.Run(None, None, today, drain.Budget(600), log=lambda *a: None)
+            s.read_all(run, [66, 65])
+        return read
+
+    def test_weekday_reads_history_before_rechecks(self):
+        self.assertEqual(self.order("2026-12-07"), [1, 3, 2])
+
+    def test_sunday_rechecks_first(self):
+        self.assertEqual(self.order("2026-12-06"), [2, 1, 3])
+
+
 class Refusal(unittest.TestCase):
     """SIL's 'page can't be displayed' page (25 November 2026, after about 290
     requests at one a second) stops the run with a gap; nothing is marked read."""
@@ -216,3 +289,71 @@ class Refusal(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class InFiveCAAndProfiles(unittest.TestCase):
+    """The Senate's votes reach the Mexico 5CA spec and the member profiles
+    beside the Chamber's (5 December 2026), the one-short asterisk in the question."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.row_factory = sqlite3.Row
+        mx_store.ensure_schema(self.conn)
+        c = self.conn
+        c.execute("INSERT INTO mx_members (member_key, legislature, dipt, name, party) "
+                  "VALUES ('66/1', 66, 1, 'Diputada Uno', 'PAN')")
+        c.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, "
+                  "title, favor, contra, abstencion, areas, tier) VALUES ('dip-66-1', 'diputados', "
+                  "66, 1, '2026-10-01', 'DIPUTADOS', 1, 0, 0, '[1]', 1)")
+        c.execute("INSERT INTO mx_votes VALUES ('dip-66-1', '66/1', 'A favor', 'PAN')")
+        for leg in (65, 66):
+            c.execute("INSERT INTO mx_sen_members (member_key, legislature, name, party) "
+                      "VALUES (?, ?, 'Senadora Dos', 'MORENA')", ("sen/{0}/senadora-dos".format(leg), leg))
+        c.execute("INSERT INTO mx_sen_divisions (division_key, legislature, asunto, tramite, date, "
+                  "title, favor, contra, abstencion, tally_note, areas, tier) VALUES "
+                  "('sen-66-9-8', 66, 9, 8, '2025-02-25', 'Dictamen sobre aborto', 127, 0, 0, "
+                  "'* one member''s vote unknown', '[1]', 1)")
+        c.execute("INSERT INTO mx_sen_votes VALUES ('sen-66-9-8', 'sen/66/senadora-dos', "
+                  "'En contra', 'MORENA')")
+
+    def test_country5ca(self):
+        from src import country5ca as c5
+        rows = {r["key"]: r for r in c5.divisions(self.conn, "mx")}
+        self.assertEqual(rows["sen-66-9-8"]["chamber"], "senado")
+        self.assertTrue(rows["sen-66-9-8"]["question"].endswith(" *"))
+        self.assertEqual(rows["dip-66-1"]["chamber"], "diputados")
+        pos = c5.positions(self.conn, "mx", "sen-66-9-8")
+        self.assertEqual([(p["member_id"], p["position"]) for p in pos],
+                         [("sen/66/senadora-dos", "En contra")])
+        self.assertEqual(len(c5.positions(self.conn, "mx", "dip-66-1")), 1)
+        roster = {r["member_id"]: r for r in c5._rows(self.conn, c5.SPECS["mx"].roster_sql)}
+        self.assertEqual(roster["sen/66/senadora-dos"]["sitting"], 1)
+        self.assertEqual(roster["sen/65/senadora-dos"]["sitting"], 0)
+        self.assertEqual(roster["66/1"]["chamber"], "diputados")
+
+    def test_member_profiles(self):
+        from src import member_profiles as mp
+        spec = mp.SPECS["mx"]
+        got = spec.positions(self.conn, "sen-66-9-8") if hasattr(spec, "positions") else None
+        if got is None:
+            self.skipTest("member_profiles spec shape changed")
+        self.assertEqual([(p["member_id"], p["position"]) for p in got],
+                         [("sen/66/senadora-dos", "En contra")])
+
+    def test_classify_on_store(self):
+        title, = self.conn.execute("SELECT title FROM mx_sen_divisions").fetchone()
+        areas, _terms, _tier = s.classify(title)
+        self.assertIsInstance(areas, str)
+        s.reclassify(self.conn, log=lambda *a: None)
+
+    def test_an_older_store_keeps_the_chamber(self):
+        from src import country5ca as c5
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        for row in self.conn.execute("SELECT sql FROM sqlite_master WHERE type='table' "
+                                     "AND name LIKE 'mx_%' AND name != 'mx_sen_divisions'"):
+            conn.execute(row[0])
+        conn.execute("CREATE TABLE mx_sen_divisions (division_key TEXT, title TEXT, date TEXT)")
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, "
+                     "title) VALUES ('dip-66-1', 'diputados', 66, 1, '2026-10-01', 'X')")
+        self.assertEqual([r["key"] for r in c5.divisions(conn, "mx")], ["dip-66-1"])

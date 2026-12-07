@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
@@ -32,13 +32,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 Recorded positions (379): “contre” 267, “pour” 102, “abstention” 10.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 364 vote(s): with their party's majority 349, against it 15.
-With us or against us, on the 257 recorded vote(s) with a verdict: with us 49, against us 208 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 260 recorded vote(s) with a verdict: with us 50, against us 210 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: to adopt amendment 1160 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -68,9 +68,9 @@ The latest 20:
 | 29 Oct 2024 | [Instaurer une cérémonie de la laïcité dans les établissements scolaires](https://www.assemblee-nationale.fr/dyn/17/dossiers/ceremonie_laicite_etablissements_scolaires) | DLR5L17N50760 | first author (initiator of the dossier) | religious freedom |
 | 11 Apr 2024 | [Instaurer une cérémonie républicaine pour la laïcité dans les écoles, collèges et lycées](https://www.assemblee-nationale.fr/dyn/16/dossiers/ceremonie_laicite_ecole_colleges_lycees) | DLR5L16N49781 | first author (initiator of the dossier) | religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 19 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 3 December 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 3 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 30 June 2026)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 7 February 2025); Chasse et pêche (Secrétaire, since 3 March 2025); Économie, sécurité et souveraineté numériques (Membre, since 18 February 2025); Économie, sécurité et souveraineté numériques (Secrétaire, since 18 February 2025); Ruralité (Membre, since 14 January 2025); Ruralité (Vice-Président, since 26 March 2025); Vigne, vin et œnologie (Membre, since 14 January 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation).
 - **Other bodies:** Comité de massif du Massif central (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Haut conseil de l'évaluation de la recherche et de l'enseignement supérieur (Membre titulaire, since 2 October 2024).
@@ -109,7 +109,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 11 sitting(s), 2025-06-18 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-20 to 2025-06-18.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 10 sitting(s) (1 excused or with a reason given), 2025-03-11 to 2025-04-08.
-- **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2025-11-26 to 2026-11-18.
+- **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2025-11-26 to 2026-12-02.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 4 sitting(s), 2024-10-09 to 2026-06-29.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 3 sitting(s), 2026-06-23 to 2026-06-30.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2024-09-18 to 2024-11-06.

@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (14 October 2021 to 15 July 2024).
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-11-11; thin (only 1 evidence item on record). 2021-11-11 SPEECH (passage) The first anniversary of the de facto abortion ban in Poland: "Mr President! I voted today in favour of the European Parliament's motion for a resolution, which cr" [stance pass -2: Condemns Poland's abortion ban as interference and backs women's right to self-determined decisions.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

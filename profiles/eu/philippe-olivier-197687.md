@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (846)
 
 Recorded positions (846): “favor” 446, “against” 294, “abstention” 106.
 By area (every vote): abortion: “favor” 92, “against” 54, “abstention” 37; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 23, “abstention” 15, “against” 15; sex-based rights: “favor” 79, “against” 39, “abstention” 24; parental rights and education: “favor” 35, “abstention” 21, “against” 19; free speech and civil liberties: “favor” 342, “against” 234, “abstention” 78; religious freedom: “favor” 122, “against” 41, “abstention” 17; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 13, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 738 vote(s): with their party's majority 697, against it 41.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 51, against us 13 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 79 recorded vote(s) with a verdict: with us 61, against us 18 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,9 @@ The latest 20:
 
 826 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

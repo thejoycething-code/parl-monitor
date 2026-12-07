@@ -21,7 +21,8 @@ Party spells, as the source dates them: SVP (25 November 1991 to 29 November 201
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; consistent (2 items)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
+- marriage and family (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; consistent (2 items)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 

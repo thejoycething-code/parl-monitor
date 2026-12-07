@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 26 February 2019, last 18 November 2026); PSD (first 3 May 2022, last 1 April 2025); S/Partido (first 8 April 2025, last 8 April 2025).
+- Recorded at votes in the store: PP (first 26 February 2019, last 2 December 2026); PSD (first 3 May 2022, last 1 April 2025); S/Partido (first 8 April 2025, last 8 April 2025).
 
 ## Votes on our ground (13)
 

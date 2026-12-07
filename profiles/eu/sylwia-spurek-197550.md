@@ -18,7 +18,7 @@ Group spells, as the source dates them: S&D (2 July 2019 to 29 September 2020); 
 
 - Column: **--** (against us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-07-04; thin (only 1 evidence item on record). 2022-11-23 SPEECH (passage) Eliminating violence against Women (debate): "Madam President, I'm sorry. I would like to address the President of the Commission. Since you took " [stance pass +0: Demands Istanbul Convention action on violence against women; no clear direction on CitizenGO's stated positions.; automatic, not signed off]; 2022-10-19 SPEECH (passage) Fighting sexualised violence - The importance of the Istanbu: "On 16 July 2019, Ursula von der Leyen, then candidate for President of the European Commission, said" [stance pass +0: Calls for Istanbul Convention accession and criticises Commission delivery; no clear direction on CitizenGO's positions.; automatic, not signed off]; 2022-07-04 SPEECH (passage) US Supreme Court decision to overturn abortion rights in the: "Did you know that in many countries of the world, abortion is the only health service that has its o" [stance pass -2: Calls abortion a women's human right and condemns US restrictions as violating dignity and life.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (81)
 
@@ -53,6 +53,12 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Apr 2021 | [How the Commission is implementing the EU Gender Equality Strategy: EU network for the prevention of gender-based violence](https://www.europarl.europa.eu/doceo/document/E-9-2021-002100_EN.html) | E-9-2021-002100 | written question | sex-based rights |
 
 ## Notes
 

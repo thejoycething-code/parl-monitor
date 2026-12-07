@@ -15,7 +15,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 18 Dec 2018 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobaci… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 12 Mar 2018 | SI | not known (as listed, not at the vote) | Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la… | free speech and civil liberties, tier 1 |
+| 12 Mar 2018 | SI | not known (as listed, not at the vote) | Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la… · their vote meant: a Yes vote backed a motion to censure the former Superintendent of Information and Communication, Carlos Ochoa Hernández, and dismiss him from office (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 | 28 Nov 2017 | SI | not known (as listed, not at the vote) | Informe de la Comisión Especializada Permanente del Régimen Económico y Tributario y su Regulación y Control referente a la Proforma Presup… | sex-based rights, tier 2 |
 

@@ -14,19 +14,19 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## 5CA placement
 
 - free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-04; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 21 October 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 9 November 2026).
 
 ## Votes on our ground (16)
 
 Recorded positions (16): “A favor” 13, “Ausente” 3.
 By area (every vote): sex-based rights: “A favor” 8, “Ausente” 2; parental rights and education: “Ausente” 1; free speech and civil liberties: “Ausente” 1; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “A favor” 4, “Ausente” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,7 +34,7 @@ Every vote:
 |---|---|---|---|---|
 | 20 Oct 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 50 DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS ADOLESCENTES, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=286) | marriage and family, tier 2 |
-| 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 29 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes approved the decree changing the federal Penal Code and the anti-trafficking law over crimes using artificial intelligence and digital editing, in general and in particular (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
 | 21 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 73, FRACCIÓN XXI, INCISO A) DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATER…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=272) | sex-based rights, tier 2 |
 | 3 Mar 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
@@ -51,5 +51,5 @@ Every vote:
 
 ## Notes
 
-- Party: The party the SITL vote table names at each vote. Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

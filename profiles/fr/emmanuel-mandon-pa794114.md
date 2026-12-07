@@ -17,19 +17,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 14 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 14 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (124)
 
 Recorded positions (124): “pour” 69, “contre” 32, “abstention” 23.
 By area (every vote): abortion: “contre” 2; assisted dying: “pour” 66, “contre” 30, “abstention” 23; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 30, against it 66.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 66, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 73 recorded vote(s) with a verdict: with us 67, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (33)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 9 April 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Secrétaire, since 1 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 14 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Secrétaire, since 3 December 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 14 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 21 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 21 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 25 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Président, since 28 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Alzheimer et maladies neurodégénératives (Membre, since 22 September 2026); Amiante (Membre, since 22 September 2026); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 14 January 2025); Autisme (Membre, since 14 January 2025); Autisme (Vice-Président, since 18 February 2025); Condition et bien-être des animaux (Membre, since 14 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 21 March 2025); Déserts médicaux et accès aux soins (Membre, since 21 March 2025); Eau et biodiversité (Membre, since 5 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 21 March 2025); Groupe d'études à vocation internationale sur la Libye (Membre, since 26 January 2025); Handicap et inclusion (Membre, since 21 March 2025); Kurdes (Membre, since 21 March 2025); Langues et cultures régionales (Membre, since 21 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 18 March 2025); Montagne (Membre, since 21 March 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 22 September 2026); Prisons et conditions carcérales (Membre, since 14 January 2025); Ruralité (Membre, since 22 September 2026); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 14 January 2025); Villes et banlieues (Membre, since 18 March 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Comité des finances locales (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -124,8 +127,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 43 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 10 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2024-11-26 to 2026-12-02.
 - **Commission des affaires économiques**: attended 3 of 7 sitting(s), 2026-01-28 to 2026-04-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 7 sitting(s), 2024-11-26 to 2026-11-25.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 7 sitting(s), 2025-05-19 to 2025-07-09.
 - **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2024-10-21 to 2025-03-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2025-06-25 to 2025-10-08.

@@ -18,7 +18,7 @@ Group spells, as the source dates them: ALDE (20 July 2004 to 1 July 2019); Rene
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-10-13; thin (only 1 evidence item on record). 2023-10-13 QUESTION The Commission’s microtargeting campaign on X about its cont: "The Commission’s microtargeting campaign on X about its controversial chat control proposal" [stance pass +1: Questions Commission microtargeting promoting a controversial chat control proposal; implicitly wary of online-safety ov; automatic, not signed off]; 2023-07-31 QUESTION Swiss company hired by UAE for anti-Muslim disinformation ca: "Swiss company hired by UAE for anti-Muslim disinformation campaign" [stance pass +0: Concern about a disinformation campaign targeting Muslims; direction on CitizenGO's areas is unclear.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 

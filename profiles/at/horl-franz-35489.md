@@ -64,9 +64,9 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2866) | XXVII/A/2866 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
-- **Committees:** Ausschuss für Land- und Forstwirtschaft (Mitglied, since 30 October 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 19 February 2026); Rechnungshofausschuss (Mitglied, since 24 September 2025); Umweltausschuss (Mitglied, since 25 September 2025); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 19 February 2026).
+- **Committees:** Ausschuss für Land- und Forstwirtschaft (Mitglied, since 30 October 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 19 February 2026); Rechnungshofausschuss (Mitglied, since 24 September 2025); Umweltausschuss (Mitglied, since 25 September 2025); Unterausschuss des Außenpolitischen Ausschusses: Südtirol (Mitglied, since 2 December 2026); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 19 February 2026).
 - **Cross-party groups:** Parlamentarische Gruppe Österreich-Belgien, Niederlande, Luxemburg (Mitglied); Parlamentarische Gruppe Österreich-Estland, Lettland, Litauen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

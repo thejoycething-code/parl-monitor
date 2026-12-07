@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 35 of 267 sitting(s) (134 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires économiques**: attended 35 of 272 sitting(s) (138 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Délégation aux outre-mer**: attended 15 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 9 sitting(s), 2024-11-04 to 2026-10-26.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2024-10-30 to 2026-05-27.

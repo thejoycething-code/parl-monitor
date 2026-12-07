@@ -35,13 +35,13 @@ Family & Education
 
 What: PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522;. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: not yet debated (last recorded event: 2026-11-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 315 with us, 6 against, 586 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 315 with us, 7 against, 585 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522; (6/522)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: not yet debated (2026-11-20)
 - Next date: none published
-- 5CA summary: 315 with us, 6 against, 586 undecided or with no record (Sabor).
+- 5CA summary: 315 with us, 7 against, 585 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 315 with us, 6 against, 586 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 315 with us, 7 against, 585 undecided or with no record (Sabor).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x315  0 x586  - x0  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-obiteljskog-zakona-p-6-522-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x315  0 x585  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-obiteljskog-zakona-p-6-522-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
+- 2026-12-05 tools/country_briefs.py refreshed by the builder

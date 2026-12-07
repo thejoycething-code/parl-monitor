@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 3 December 2026).
 
 ## Votes on our ground (19)
 
@@ -60,9 +60,9 @@ Every vote:
 |---|---|---|---|---|
 | 28 Feb 2023 | [Proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales](https://www.assemblee-nationale.fr/dyn/16/dossiers/DLR5L16N46270) | DLR5L16N46270 | first author (initiator of the dossier) | sex-based rights |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** Commission des affaires économiques (Membre, since 9 November 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 9 November 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre suppléant, since 1 December 2026).
 - **Cross-party groups:** Cheval (Membre, since 25 February 2026); Condition et bien-être des animaux (Membre, since 26 February 2026); Logement et écoconstruction (Membre, since 13 November 2025); Villes et banlieues (Membre, since 25 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -114,9 +114,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 149 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires économiques**: attended 51 of 154 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2024-10-02 to 2024-10-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -4,31 +4,31 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 - **Party:** Renew Europe Group; the MEP's current political group, as listed, not party at the vote, X6
 - **Constituency or region:** Sweden
-- **National party:** Centerpartiet (C)
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `214839`
 
 ## Length of service
 
-- **Serving since:** 4 February 2021 (European Parliament; term 9, 10; Renew; the current unbroken run of periods, as the source dates them)
+- **Last period ended:** 3 December 2026
+- **Periods:** 16 July 2024 to 3 December 2026 (European Parliament; term 10; Renew)
 - **What the source covers:** every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties. Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: Renew (4 February 2021 to now).
+Group spells, as the source dates them: Renew (4 February 2021 to 3 December 2026).
 
-Party spells, as the source dates them: Centerpartiet (C) (16 July 2024 to now).
+Party spells, as the source dates them: Centerpartiet (C) (16 July 2024 to 3 December 2026).
 
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (888)
 
 Recorded positions (888): “favor” 467, “against” 411, “abstention” 10.
 By area (every vote): abortion: “favor” 144, “against” 69; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 107, “against” 59; parental rights and education: “favor” 64, “against” 8, “abstention” 1; free speech and civil liberties: “favor” 332, “against” 303, “abstention” 9; religious freedom: “against” 126, “favor” 81, “abstention” 1; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 878 vote(s): with their party's majority 847, against it 31.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 20, against us 73 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 100 recorded vote(s) with a verdict: with us 22, against us 78 (88 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,11 +57,11 @@ The latest 20:
 
 868 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Questions on our ground (1)
 
-- **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Fisheries (PECH) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 21 January 2026).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Feb 2022 | [Disinformation from state energy corporations](https://www.europarl.europa.eu/doceo/document/E-9-2022-000756_EN.html) | E-9-2022-000756 | written question | free speech and civil liberties |
 
 ## Notes
 

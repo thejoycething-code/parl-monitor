@@ -82,9 +82,22 @@ SKIP_SECTIONS = re.compile(r"^(ACTAS? DE LA|EFEM[ÉE]RIDES|INTERVENCI[ÓO]N DESD
 ISSUES = {}
 
 
+# The Chamber's legislatures start on 1 September of every third year.
+LEGISLATURE_FROM = ((66, "2024-09-01"), (65, "2021-09-01"), (64, "2018-09-01"),
+                    (63, "2015-09-01"), (62, "2012-09-01"), (61, "2009-09-01"))
+
+
+def leg_of(iso):
+    """The legislature sitting on an ISO date (the Gaceta files each issue under it)."""
+    for leg, start in LEGISLATURE_FROM:
+        if (iso or "") >= start:
+            return leg
+    return LEGISLATURE_FROM[-1][0]
+
+
 def day_url(iso):
     y, m, d = iso.split("-")
-    return "{0}/Gaceta/{1}/{2}/{3}/{2}{4}{5}.html".format(BASE, LEGISLATURE, y,
+    return "{0}/Gaceta/{1}/{2}/{3}/{2}{4}{5}.html".format(BASE, leg_of(iso), y,
                                                          MONTH_PATH[int(m) - 1], m, d)
 
 

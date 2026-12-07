@@ -17,7 +17,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -34,7 +35,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Feb 2022 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4403) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt article 1er of the text “l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4403) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour adopted article 1 bis of the bill strengthening the right to abortion at second reading (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | abstention | LAREM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4402) | abortion, tier 1 |
 | 23 Jul 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (lecture définitive).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3945) · bill's areas | religious freedom |
 | 23 Jul 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |

@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 28 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 3 June 2024); DEM (first 23 October 2024, last 26 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 28 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 3 June 2024); DEM (first 23 October 2024, last 3 December 2026).
 
 ## Votes on our ground (85)
 
 Recorded positions (85): “contre” 43, “pour” 34, “abstention” 8.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 12, “pour” 11, “abstention” 1; sex-based rights: “pour” 5, “contre” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 14, “pour” 8; religious freedom: “abstention” 7, “contre” 6, “pour” 3; marriage and family: “contre” 1; surrogacy and embryology: “contre” 6, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 61, against it 14.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 16, against us 19 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 16, against us 21 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 87 of 145 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 90 of 149 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 13 sitting(s), 2024-10-17 to 2026-11-04.
 - **PO853879**: attended 5 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2025-03-19 to 2026-02-04.

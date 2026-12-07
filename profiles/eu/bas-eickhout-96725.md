@@ -20,15 +20,15 @@ Party spells, as the source dates them: GroenLinks (16 July 2024 to 12 February 
 ## 5CA placement
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (9 with, 15 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- The grid's comment: AUTOMATIC (16 with, 23 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (321)
 
 Recorded positions (321): “favor” 191, “against” 125, “abstention” 5.
 By area (every vote): abortion: “favor” 75, “against” 53, “abstention” 3; conversion practices: “favor” 2; sex-based rights: “against” 12, “favor” 10; parental rights and education: “favor” 11, “against” 4; free speech and civil liberties: “favor” 101, “against” 70, “abstention” 2; religious freedom: “favor” 43, “against” 32, “abstention” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1, “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 316 vote(s): with their party's majority 314, against it 2.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 9, against us 15 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 16, against us 23 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

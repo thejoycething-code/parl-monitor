@@ -13,7 +13,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- abortion (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-09-27; weak (automatic verdict, not signed off)).
+- conversion practices (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-08-29; weak (automatic verdict, not signed off)).
+- sex-based rights (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (173): “YES” 79, “ABSENT” 43, “NO” 36, “ABSTAIN” 15.
 By area (every vote): abortion: “NO” 4, “ABSENT” 2; gender medicine and children: “YES” 4; conversion practices: “YES” 3; sex-based rights: “YES” 7, “ABSENT” 4, “NO” 1; parental rights and education: “YES” 46, “ABSENT” 28, “NO” 20, “ABSTAIN” 15; free speech and civil liberties: “YES” 16, “NO” 4, “ABSENT” 1; religious freedom: “ABSENT” 6, “YES” 6, “NO” 3; marriage and family: “NO” 5, “YES” 5, “ABSENT” 3; surrogacy and embryology: “ABSENT” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 92, against it 2.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

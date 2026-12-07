@@ -101,6 +101,58 @@ class HansardAndListingTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_votes").fetchone()[0], 22 + 22 + 22)
         self.assertIn(("2021-03-04", "House of Assembly"), W.done_days(conn))
 
+    def test_an_older_capture_serves_when_the_newest_is_missing(self):
+        from src.http import FetchError
+        new = "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0001/1/v29171018.pdf"
+        old = "https://www.parliament.tas.gov.au/ha/proceedings/2018/Votes/v29171018.pdf"
+        todo = W.candidates([("20250101000000", new), ("20230323190708", old)])
+        item = next(iter(todo.values()))
+        self.assertEqual([t for t, _ in item["captures"]], ["20250101000000", "20230323190708"])
+
+        class Client:
+            asked = []
+
+            def get_bytes(self, url, feed, slug, archive=True):
+                self.asked.append(url)
+                if "20250101000000" in url:
+                    raise FetchError(url, feed, slug, 3, "HTTP 404")
+                return b"pdf"
+
+        self.assertEqual(W.fetch(Client(), item), b"pdf")
+        self.assertEqual((item["ts"], item["url"]), ("20230323190708", old))
+        self.assertEqual(len(Client.asked), 2)
+
+    def test_captures_of_one_file_join_whatever_the_case_of_its_name(self):
+        todo = W.candidates([
+            ("20250101000000", "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0001/1/VOP004220824.pdf"),
+            ("20230314034236", "https://www.parliament.tas.gov.au/lc/proceedings/2022/Votes/vop004220824.pdf")])
+        self.assertEqual(len(todo), 1)
+        self.assertEqual(len(next(iter(todo.values()))["captures"]), 2)
+
+    def test_files_read_under_a_mixed_case_key_stay_read(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        W.note(conn, "LC-VOP031241120.pdf", "2026-12-05", 3, "ok")
+        self.assertIn("lc-vop031241120.pdf", W.read_files(conn))
+        todo = W.candidates([("20241120000000", "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0001/1/"
+                                                 "VOP031241120.pdf")])
+        self.assertEqual([k for k in todo if k.lower() not in W.read_files(conn)], [])
+
+    def test_the_last_error_is_raised_when_no_capture_serves(self):
+        from src.http import FetchError
+
+        class Client:
+            n = 0
+
+            def get_bytes(self, url, feed, slug, archive=True):
+                Client.n += 1
+                raise FetchError(url, feed, slug, 3, "HTTP 404")
+
+        item = {"ts": "1", "url": "u", "name": "v1.pdf", "captures": [("2", "u2"), ("1", "u")]}
+        with self.assertRaises(FetchError):
+            W.fetch(Client(), item)
+        self.assertEqual(Client.n, 3)
+
     def test_only_the_archive_is_asked(self):
         self.assertTrue(W.CDX.startswith("https://web.archive.org/"))
         self.assertTrue(W.RAW.startswith("https://web.archive.org/"))

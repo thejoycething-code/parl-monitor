@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 29 October 2024, last 12 November 2024); NI (first 26 November 2024, last 24 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 29 October 2024, last 12 November 2024); NI (first 26 November 2024, last 1 December 2026).
 
 ## Votes on our ground (102)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 89 of 169 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 91 of 171 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-12-02.
 - **Commission des affaires économiques**: attended 2 of 23 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2025-02-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 4 sitting(s), 2024-10-29 to 2024-11-13.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.

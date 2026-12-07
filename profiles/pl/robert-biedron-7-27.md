@@ -13,7 +13,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- abortion (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-09-27; weak (automatic verdict, not signed off)).
+- conversion practices (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- gender medicine and children (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-02-17; weak (automatic verdict, not signed off)).
+- sex-based rights (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-05-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (152): “YES” 84, “NO” 48, “ABSENT” 10, “ABSTAIN” 10.
 By area (every vote): abortion: “YES” 5, “ABSENT” 1; gender medicine and children: “NO” 4; conversion practices: “NO” 3; sex-based rights: “NO” 5, “ABSENT” 3; parental rights and education: “YES” 65, “NO” 15, “ABSTAIN” 8, “ABSENT” 6; free speech and civil liberties: “NO” 15, “YES” 5, “ABSTAIN” 1; religious freedom: “NO” 7, “YES” 6, “ABSTAIN” 1; marriage and family: “NO” 7, “YES” 5; surrogacy and embryology: “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 132, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,7 +37,7 @@ The latest 20:
 |---|---|---|---|---|
 | 5 Dec 2014 | ABSENT | TR (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie przedstawionego przez prezesa Rady Ministrów dokumentu: Informacja Rady Ministrów o realizac…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=81&NrGlosowania=28) | parental rights and education, tier 2 |
 | 7 Nov 2014 | YES | TR (at the vote) | [głosowanie nad przyjęciem w całości projektu uchwały w sprawie ustanowienia dnia 20 listopada Ogólnopolskim Dniem Praw Dziecka, w brzmieniu…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=79&NrGlosowania=13) | parental rights and education, tier 2 |
-| 26 Sep 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks karny, zawartego w…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=75&NrGlosowania=39) · bill's areas | religious freedom, tier 1 |
+| 26 Sep 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks karny, zawartego w…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=75&NrGlosowania=39) · bill's areas · their vote meant: a No vote opposed rejecting the MPs' Penal Code amendment bill at first reading, so it could move on to further stages (read by the free session judge) | religious freedom, tier 1 |
 | 26 Sep 2014 | ABSTAIN | TR (at the vote) | [głosowanie nad przyjęciem w całości projektu uchwały w sprawie ludobójstwa dokonywanego na chrześcijanach, jazydach, Kurdach oraz innych mn…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=75&NrGlosowania=37) | religious freedom, tier 2 |
 | 29 Aug 2014 | ABSTAIN | TR (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy o zmianie ustawy o systemie oświaty i ustawy o zmianie ustawy o syst…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=73&NrGlosowania=21) | parental rights and education, tier 2 |
 | 27 Aug 2014 | YES | TR (at the vote) | [głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat finansowa…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=73&NrGlosowania=4) | religious freedom, tier 2 |
@@ -44,7 +50,7 @@ The latest 20:
 | 11 Jul 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społ…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=67) · bill's areas | marriage and family, tier 2 |
 | 11 Jul 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem w całości projektu uchwały w sprawie sprawozdania Krajowej Rady Radiofonii i Telewizji z działalności w 2013 roku…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=65) | free speech and civil liberties, tier 2 |
 | 11 Jul 2014 | YES | TR (at the vote) | [głosowanie nad przyjęciem poprawki; on: Pkt 7. porz. dzien. Sprawozdanie Krajowej Rady Radiofonii i Telewizji z działalności w 2013 roku wr…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=71&NrGlosowania=64) | free speech and civil liberties, tier 2 |
-| 10 Jun 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks karny, zawartego w…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=69&NrGlosowania=52) · bill's areas | gender medicine and children, conversion practices, sex-based rights, tier 1 |
+| 10 Jun 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks karny, zawartego w…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=69&NrGlosowania=52) · bill's areas · their vote meant: a No vote opposed rejecting the MPs' Penal Code amendment bill at first reading, so it could move on to further stages (read by the free session judge) | gender medicine and children, conversion practices, sex-based rights, tier 1 |
 | 5 Jun 2014 | ABSENT | TR (at the vote) | [głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat postępu p…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=69&NrGlosowania=3) | sex-based rights, tier 1 |
 | 30 May 2014 | YES | TR (at the vote) | [głosowanie nad przyjęciem 1. i 2. wniosków mniejszości; on: Pkt 3. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy o zmianie us…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=9) | parental rights and education, tier 2 |
 | 30 May 2014 | NO | TR (at the vote) | [głosowanie nad przyjęciem poprawek od 2. do 22. oraz od 24. do 29.; on: Pkt 3. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy…](https://www.sejm.gov.pl/Sejm7.nsf/agent.xsp?symbol=glosowania&NrKadencji=7&NrPosiedzenia=68&NrGlosowania=8) | parental rights and education, tier 2 |

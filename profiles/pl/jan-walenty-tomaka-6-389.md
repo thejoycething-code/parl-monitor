@@ -13,7 +13,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+- marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-10-08; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-25; weak (automatic verdict, not signed off)).
+- religious freedom (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (215): “NO” 119, “YES” 85, “ABSENT” 9, “VOTE\_VALID” 2.
 By area (every vote): sex-based rights: “NO” 5, “YES” 2, “ABSENT” 1; parental rights and education: “NO” 67, “YES” 33, “ABSENT” 1, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 40, “YES” 35, “VOTE\_VALID” 1; religious freedom: “YES” 5, “NO” 2; marriage and family: “YES” 4, “ABSENT” 1; surrogacy and embryology: “ABSENT” 5; prostitution and trafficking: “YES” 5, “NO” 2; organ donation: “NO” 3, “ABSENT” 1, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 204, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +38,7 @@ The latest 20:
 | 25 Mar 2011 | YES | PO (at the vote) | [głosowanie nad odrzuceniem 11. poprawki Senatu; on: Pkt 12. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmiani…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=88&NrGlosowania=90) | free speech and civil liberties, tier 2 |
 | 25 Mar 2011 | YES | PO (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 10. i 15.; on: Pkt 12. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=88&NrGlosowania=89) | free speech and civil liberties, tier 2 |
 | 25 Mar 2011 | NO | PO (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu od 1. do 9., 14. oraz od 16. do 24.; on: Pkt 12. porz. dzien. Sprawozdanie Komisji o stanowisku…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=88&NrGlosowania=88) | free speech and civil liberties, tier 2 |
-| 18 Mar 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu rezolucji w sprawie wezwania Prezydenta Rzeczypospolitej Polskiej, Prezesa Rady Ministrów oraz…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=87&NrGlosowania=6) | religious freedom, tier 1 |
+| 18 Mar 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu rezolucji w sprawie wezwania Prezydenta Rzeczypospolitej Polskiej, Prezesa Rady Ministrów oraz…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=87&NrGlosowania=6) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting to adopt the resolution calling on the President, Prime Minister and Foreign Minister to act to protect persecuted Christians worldwide (read by the free session judge) | religious freedom, tier 1 |
 | 4 Mar 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem w całości projektu ustawy o zmianie ustawy o radiofonii i telewizji oraz niektórych innych ustaw, w brzmieniu pro…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=86&NrGlosowania=5) | free speech and civil liberties, tier 2 |
 | 4 Mar 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem 2. poprawki; on: Pkt 1. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy o zmianie ustawy o radiofonii…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=86&NrGlosowania=4) | free speech and civil liberties, tier 2 |
 | 4 Mar 2011 | NO | PO (at the vote) | [głosowanie nad przyjęciem 2. wniosku mniejszości; on: Pkt 1. porz. dzien. Sprawozdanie Komisji o pilnym projekcie ustawy o zmianie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=86&NrGlosowania=3) | free speech and civil liberties, tier 2 |

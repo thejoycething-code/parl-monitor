@@ -1,7 +1,7 @@
 # European Union: member profiles
 
-Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 1115 with a record on our ground (a profile each); 1240 vote(s) on our ground in the store.
-2 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 5 December 2026. 1274 member(s) listed (sitting, or with a record), 1128 with a record on our ground (a profile each); 1240 vote(s) on our ground in the store.
+3 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Adrian-George AXINIA](adrian-george-axinia-257117.md) | European Conservatives and Reformists Group | European Parliament | Romania | serving since 16 July 2024 | 999 |  |  | + |
 | Adriana MALDONADO LÓPEZ |  | European Parliament | Spain | last period ended 16 August 2023 |  |  |  | 0 |
 | [Afroditi LATINOPOULOU](afroditi-latinopoulou-256954.md) | Patriots for Europe Group | European Parliament | Greece | serving since 16 July 2024 | 803 |  | 2 | + |
-| Agnès EVREN |  | European Parliament | France | last period ended 23 September 2023 |  |  |  | 0 |
+| [Agnès EVREN](agnes-evren-197535.md) |  | European Parliament | France | last period ended 23 September 2023 |  |  | 1 | 0 |
 | [Agnes JONGERIUS](agnes-jongerius-125021.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 62 |  |  | - (auto) |
 | Aileen MCLEOD |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Alberico GAMBINO](alberico-gambino-257097.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 944 |  | 1 | + |
@@ -26,7 +26,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Alessandra MORETTI](alessandra-moretti-124799.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 2 July 2019; 1 earlier period(s) from 1 July 2014 | 1092 |  |  | - |
 | [Alessandra MUSSOLINI](alessandra-mussolini-28429.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 34 |  |  | - (auto) |
 | [Alessandro CIRIANI](alessandro-ciriani-257147.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 1015 |  |  | + |
-| [Alessandro PANZA](alessandro-panza-99283.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 46 |  |  | + (auto) |
+| [Alessandro PANZA](alessandro-panza-99283.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 46 |  | 1 | + (auto) |
 | [Alessandro ZAN](alessandro-zan-257106.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 990 |  |  | - |
 | [Alex AGIUS SALIBA](alex-agius-saliba-197403.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Malta | serving since 2 July 2019 | 882 |  |  | + |
 | [Alexander ALEXANDROV YORDANOV](alexander-alexandrov-yordanov-197836.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 82 |  |  | - (auto) |
@@ -41,13 +41,13 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Alexandre VARAUT](alexandre-varaut-5736.md) | Patriots for Europe Group | European Parliament | France | serving since 16 July 2024; 1 earlier period(s) from 17 December 1999 | 875 |  |  | + |
 | [Alexis GEORGOULIS](alexis-georgoulis-197819.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 52 |  |  | - (auto) |
 | [Alfred SANT](alfred-sant-124781.md) |  | European Parliament | Malta | last period ended 15 July 2024 | 47 |  |  | - (auto) |
-| [Alice KUHNKE](alice-kuhnke-197395.md) | Group of the Greens/European Free Alliance | European Parliament | Sweden | serving since 2 July 2019 | 1124 |  |  | - |
+| [Alice KUHNKE](alice-kuhnke-197395.md) | Group of the Greens/European Free Alliance | European Parliament | Sweden | serving since 2 July 2019 | 1124 |  | 2 | - |
 | [Alice TEODORESCU MÅWE](alice-teodorescu-mawe-257089.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Sweden | serving since 16 July 2024 | 835 |  |  | - |
 | [Alicia HOMS GINEL](alicia-homs-ginel-122978.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019 | 1127 |  |  | - |
 | [Alin MITUȚA](alin-mituta-212855.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Alma EZCURRA ALMANSA](alma-ezcurra-almansa-257035.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 16 July 2024 | 505 |  |  | - |
 | Álvaro AMARO |  | European Parliament | Portugal | last period ended 6 July 2023 |  |  |  | 0 |
-| [Alviina ALAMETSÄ](alviina-alametsa-204335.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
+| [Alviina ALAMETSÄ](alviina-alametsa-204335.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 87 |  | 1 | - (auto) |
 | [Alvise PÉREZ](alvise-perez-257019.md) | Non-attached Members | European Parliament | Spain | serving since 16 July 2024 | 667 |  |  | + |
 | Alyn SMITH |  | European Parliament | GBR | last period ended 12 December 2019 |  |  |  | 0 |
 | [Ana Catarina MENDES](ana-catarina-mendes-257053.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Portugal | serving since 16 July 2024 | 1012 |  |  | - |
@@ -75,17 +75,17 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Andreas SCHWAB](andreas-schwab-28223.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 20 July 2004 | 908 |  |  | - |
 | Andrew ENGLAND KERR |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Andrey KOVATCHEV](andrey-kovatchev-97968.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 24 August 2009 | 1088 |  |  | - |
-| [Andrey NOVAKOV](andrey-novakov-107212.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 24 November 2014 | 850 |  |  | - |
-| [Andrey SLABAKOV](andrey-slabakov-197849.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 87 |  |  | - (auto) |
+| [Andrey NOVAKOV](andrey-novakov-107212.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 24 November 2014 | 850 |  | 1 | - |
+| [Andrey SLABAKOV](andrey-slabakov-197849.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 87 |  | 1 | - (auto) |
 | [Andris AMERIKS](andris-ameriks-197783.md) |  | European Parliament | Latvia | last period ended 15 July 2024 | 66 |  |  | - (auto) |
 | [Andrius KUBILIUS](andrius-kubilius-197843.md) |  | European Parliament | Lithuania | last period ended 30 November 2024 | 59 |  |  | - (auto) |
 | [Andrus ANSIP](andrus-ansip-124696.md) |  | European Parliament | Estonia | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Andrzej BUŁA](andrzej-bula-257051.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 971 |  |  | - |
 | [Andrzej HALICKI](andrzej-halicki-197514.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 2 July 2019 | 1019 |  |  | - |
 | [Andżelika Anna MOŻDŻANOWSKA](andzelika-anna-mozdzanowska-197541.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Angel DZHAMBAZKI](angel-dzhambazki-124873.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 79 |  |  | ++ |
+| [Angel DZHAMBAZKI](angel-dzhambazki-124873.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 79 |  | 7 | ++ |
 | [Angelika NIEBLER](angelika-niebler-4289.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 20 July 1999 | 1105 |  |  | - |
-| [Angelika WINZIG](angelika-winzig-197652.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Austria | serving since 2 July 2019 | 1079 |  |  | - |
+| [Angelika WINZIG](angelika-winzig-197652.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Austria | serving since 2 July 2019 | 1079 |  | 1 | - |
 | [Angéline FURET](angeline-furet-256896.md) | Patriots for Europe Group | European Parliament | France | serving since 16 July 2024 | 950 |  |  | + |
 | [Angelo CIOCCA](angelo-ciocca-183793.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 32 |  | 1 | + |
 | [Anja ARNDT](anja-arndt-256951.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 1017 |  |  | + |
@@ -96,7 +96,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Anna BRYŁKA](anna-brylka-257064.md) | Patriots for Europe Group | European Parliament | Poland | serving since 16 July 2024 | 914 |  |  | + |
 | [Anna CAVAZZINI](anna-cavazzini-86793.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 2 July 2019 | 1132 |  | 1 | - |
 | [Anna DEPARNAY-GRUNENBERG](anna-deparnay-grunenberg-197453.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 80 |  |  | - (auto) |
-| [Anna FOTYGA](anna-fotyga-28353.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 88 |  |  | ++ |
+| [Anna FOTYGA](anna-fotyga-28353.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 88 |  | 1 | ++ |
 | [Anna Júlia DONÁTH](anna-julia-donath-197595.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 68 |  |  | - (auto) |
 | [Anna Maria CISINT](anna-maria-cisint-257131.md) | Patriots for Europe Group | European Parliament | Italy | serving since 16 July 2024 | 942 |  |  | + |
 | [Anna STROLENBERG](anna-strolenberg-256990.md) | Group of the Greens/European Free Alliance | European Parliament | Netherlands | serving since 16 July 2024 | 1045 |  |  | - |
@@ -118,7 +118,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Anthea MCINTYRE |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Anthony SMITH](anthony-smith-256910.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 16 July 2024 | 916 |  |  | - |
 | [Antonella SBERNA](antonella-sberna-257113.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 975 |  |  | + |
-| [Antoni COMÍN I OLIVERES](antoni-comin-i-oliveres-202352.md) | Non-attached Members | European Parliament | Spain | serving since 22 October 2026; 1 earlier period(s) from 2 July 2019 | 237 |  |  | - (auto) |
+| [Antoni COMÍN I OLIVERES](antoni-comin-i-oliveres-202352.md) | Non-attached Members | European Parliament | Spain | serving since 22 October 2026; 1 earlier period(s) from 2 July 2019 | 237 |  | 1 | - (auto) |
 | [Antonín STANĚK](antonin-stanek-272024.md) | Patriots for Europe Group | European Parliament | Czechia | serving since 4 October 2025 | 931 |  |  | + |
 | [Antonio DECARO](antonio-decaro-257122.md) |  | European Parliament | Italy | last period ended 1 February 2026 | 134 |  |  | - (auto) |
 | [Antonio LÓPEZ-ISTÚRIZ WHITE](antonio-lopez-isturiz-white-28399.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 20 July 2004 | 964 |  |  | - |
@@ -141,13 +141,13 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Attila ARA-KOVÁCS](attila-ara-kovacs-197587.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 82 |  |  | - (auto) |
 | [Auke ZIJLSTRA](auke-zijlstra-103246.md) | Patriots for Europe Group | European Parliament | Netherlands | serving since 16 July 2024; 2 earlier period(s) from 13 September 2011 | 868 |  |  | + |
 | [Aura SALLA](aura-salla-98219.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Finland | serving since 16 July 2024 | 822 |  |  | - |
-| [Aurélia BEIGNEUX](aurelia-beigneux-197680.md) |  | European Parliament | France | last period ended 15 July 2024 | 60 |  | 1 | + |
+| [Aurélia BEIGNEUX](aurelia-beigneux-197680.md) |  | European Parliament | France | last period ended 15 July 2024 | 60 |  | 2 | + |
 | [Aurelijus VERYGA](aurelijus-veryga-256811.md) | European Conservatives and Reformists Group | European Parliament | Lithuania | serving since 16 July 2024 | 808 |  |  | + |
 | [Aurore LALUCQ](aurore-lalucq-197697.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 2 July 2019 | 835 |  |  | - |
 | [Aušra SEIBUTYTĖ](ausra-seibutyte-197835.md) |  | European Parliament | Lithuania | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Axel VOSS](axel-voss-96761.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 14 July 2009 | 989 |  |  | - |
 | [Balázs HIDVÉGHI](balazs-hidveghi-124586.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 81 |  |  | - (auto) |
-| [Balázs ORBÁN](balazs-orban-280663.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 18 September 2026 | 158 |  |  | 0 |
+| [Balázs ORBÁN](balazs-orban-280663.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 18 September 2026 | 158 |  |  | + |
 | Barbara Ann GIBSON |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Barbara BONTE](barbara-bonte-256881.md) | Patriots for Europe Group | European Parliament | Belgium | serving since 16 July 2024 | 1044 |  |  | + |
 | [Barbara THALER](barbara-thaler-197667.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 70 |  |  | - |
@@ -161,10 +161,10 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Beata MAZUREK](beata-mazurek-197538.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 89 |  |  | + |
 | [Beata SZYDŁO](beata-szydlo-197553.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 2 July 2019 | 1033 |  |  | + |
 | [Beatrice COVASSI](beatrice-covassi-240478.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 48 |  |  | - (auto) |
-| [Beatrice TIMGREN](beatrice-timgren-257090.md) | European Conservatives and Reformists Group | European Parliament | Sweden | serving since 16 July 2024 | 1043 |  |  | + |
+| [Beatrice TIMGREN](beatrice-timgren-257090.md) | European Conservatives and Reformists Group | European Parliament | Sweden | serving since 16 July 2024 | 1043 |  | 1 | + |
 | Belinda DE LUCY |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | Ben HABIB |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Benedetta SCUDERI](benedetta-scuderi-257139.md) | Group of the Greens/European Free Alliance | European Parliament | Italy | serving since 16 July 2024 | 1036 |  |  | - |
+| [Benedetta SCUDERI](benedetta-scuderi-257139.md) | Group of the Greens/European Free Alliance | European Parliament | Italy | serving since 16 July 2024 | 1036 |  | 1 | - |
 | [Benoît BITEAU](benoit-biteau-197512.md) |  | European Parliament | France | last period ended 15 July 2024 | 56 |  |  | - (auto) |
 | [Benoit CASSART](benoit-cassart-256891.md) | Renew Europe Group | European Parliament | Belgium | serving since 16 July 2024 | 1036 |  |  | - |
 | [Benoît LUTGEN](benoit-lutgen-197458.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 40 |  |  | - (auto) |
@@ -172,7 +172,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Bernard GUETTA](bernard-guetta-197543.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019 | 1094 |  |  | -- |
 | [Bernd LANGE](bernd-lange-1909.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 14 July 2009; 1 earlier period(s) from 19 July 1994 | 1100 |  |  | - |
 | [Bernhard ZIMNIOK](bernhard-zimniok-197489.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 86 |  |  | ++ |
-| [Bert-Jan RUISSEN](bert-jan-ruissen-197773.md) | European Conservatives and Reformists Group | European Parliament | Netherlands | serving since 2 July 2019 | 1135 |  | 1 | + |
+| [Bert-Jan RUISSEN](bert-jan-ruissen-197773.md) | European Conservatives and Reformists Group | European Parliament | Netherlands | serving since 2 July 2019 | 1135 |  | 5 | + |
 | Bettina VOLLATH |  | European Parliament | Austria | last period ended 9 October 2022 |  |  |  | 0 |
 | [Biljana BORZAN](biljana-borzan-112748.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Croatia | serving since 1 April 2012 | 1015 |  |  | - |
 | Bill NEWTON DUNN |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
@@ -195,10 +195,10 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Camilla LAURETI](camilla-laureti-230085.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 12 January 2022 | 1048 |  |  | -- |
 | [Carina OHLSSON](carina-ohlsson-237779.md) |  | European Parliament | Sweden | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Carla TAVARES](carla-tavares-257071.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Portugal | serving since 16 July 2024 | 913 |  |  | - |
-| [Carles PUIGDEMONT I CASAMAJÓ](carles-puigdemont-i-casamajo-202351.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 70 |  | 2 | - (auto) |
+| [Carles PUIGDEMONT I CASAMAJÓ](carles-puigdemont-i-casamajo-202351.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 70 |  | 5 | - (auto) |
 | Carlo CALENDA |  | European Parliament | Italy | last period ended 12 October 2022 |  |  |  | 0 |
 | [Carlo CICCIOLI](carlo-ciccioli-257093.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 764 |  |  | + |
-| [Carlo FIDANZA](carlo-fidanza-96810.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019; 1 earlier period(s) from 14 July 2009 | 1065 |  |  | + |
+| [Carlo FIDANZA](carlo-fidanza-96810.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019; 1 earlier period(s) from 14 July 2009 | 1065 |  | 3 | + |
 | [Carlos COELHO](carlos-coelho-1892.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 88 |  |  | - (auto) |
 | [Carlos ZORRINHO](carlos-zorrinho-124739.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 53 |  |  | - (auto) |
 | [Carmen AVRAM](carmen-avram-197651.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 64 |  |  | - (auto) |
@@ -215,30 +215,30 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Catherine AMALRIC](catherine-amalric-247122.md) |  | European Parliament | France | last period ended 15 July 2024 | 80 |  |  | - (auto) |
 | Catherine BEARDER |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Catherine CHABAUD](catherine-chabaud-197505.md) |  | European Parliament | France | last period ended 15 July 2024 | 79 |  |  | - (auto) |
-| [Catherine GRISET](catherine-griset-94649.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1106 |  | 3 | + |
+| [Catherine GRISET](catherine-griset-94649.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1106 |  | 4 | + |
 | Catherine ROWETT |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Cecilia STRADA](cecilia-strada-257101.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 1030 |  |  | - |
 | [Céline IMART](celine-imart-256918.md) | Group of the European People's Party (Christian Democrats) | European Parliament | France | serving since 16 July 2024 | 958 |  |  | - |
 | [César LUENA](cesar-luena-197721.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019 | 1128 |  |  | - |
 | [Charles GOERENS](charles-goerens-840.md) | Renew Europe Group | European Parliament | Luxembourg | serving since 14 July 2009; 2 earlier period(s) from 15 January 1982 | 1113 |  |  | - |
-| [Charlie WEIMERS](charlie-weimers-123562.md) | European Conservatives and Reformists Group | European Parliament | Sweden | serving since 2 July 2019 | 1104 |  | 1 | + |
+| [Charlie WEIMERS](charlie-weimers-123562.md) | European Conservatives and Reformists Group | European Parliament | Sweden | serving since 2 July 2019 | 1104 |  | 2 | + |
 | [Chiara GEMMA](chiara-gemma-197794.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019 | 1067 |  |  | + |
 | [Chloé RIDEL](chloe-ridel-256904.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 16 July 2024 | 763 |  |  | -- |
 | Chris DAVIES |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Chris MACMANUS](chris-macmanus-205452.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 90 |  | 1 | - (auto) |
+| [Chris MACMANUS](chris-macmanus-205452.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 90 |  | 2 | - (auto) |
 | [Christel SCHALDEMOSE](christel-schaldemose-37312.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Denmark | serving since 15 October 2006 | 992 |  | 2 | - |
 | Christian ALLARD |  | European Parliament | France | last period ended 31 January 2020 |  |  |  | 0 |
 | [Christian DOLESCHAL](christian-doleschal-197473.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 2 July 2019 | 820 |  |  | - |
 | [Christian EHLER](christian-ehler-28226.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 20 July 2004 | 856 |  |  | - |
 | [Christian SAGARTZ](christian-sagartz-204368.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 34 |  |  | + (auto) |
 | Christina Sheila JORDAN |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Christine ANDERSON](christine-anderson-197475.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 2 July 2019 | 937 |  | 8 | ++ |
+| [Christine ANDERSON](christine-anderson-197475.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 2 July 2019 | 937 |  | 20 | ++ |
 | [Christine SCHNEIDER](christine-schneider-197422.md) |  | European Parliament | Germany | last period ended 25 May 2026 | 222 |  |  | - |
 | [Christine SINGER](christine-singer-256946.md) | Renew Europe Group | European Parliament | Germany | serving since 16 July 2024 | 1022 |  |  | + |
 | [Christophe BAY](christophe-bay-261797.md) | Patriots for Europe Group | European Parliament | France | serving since 27 September 2024 | 749 |  |  | + |
 | [Christophe CLERGEAU](christophe-clergeau-245018.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 2 June 2023 | 720 |  |  | - |
 | [Christophe GOMART](christophe-gomart-256919.md) | Group of the European People's Party (Christian Democrats) | European Parliament | France | serving since 16 July 2024 | 900 |  |  | - |
-| [Christophe GRUDLER](christophe-grudler-197557.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019 | 1065 |  |  | - |
+| [Christophe GRUDLER](christophe-grudler-197557.md) | Renew Europe Group | European Parliament | France | last period ended 15 July 2024 | 1065 |  |  | - |
 | Chrysoula ZACHAROPOULOU |  | European Parliament | Greece | last period ended 19 May 2022 |  |  |  | 0 |
 | [Ciarán CUFFE](ciaran-cuffe-197654.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 57 |  |  | - (auto) |
 | [Ciaran MULLOOLY](ciaran-mullooly-257298.md) | Renew Europe Group | European Parliament | Ireland | serving since 16 July 2024 | 754 |  |  | - |
@@ -246,8 +246,8 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Claire FITA](claire-fita-256906.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 16 July 2024 | 840 |  |  | - |
 | Claire FOX |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Clara AGUILERA](clara-aguilera-125045.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Clara PONSATÍ OBIOLS](clara-ponsati-obiols-204443.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 30 |  |  | + |
-| [Clare DALY](clare-daly-197731.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 88 |  |  | - (auto) |
+| [Clara PONSATÍ OBIOLS](clara-ponsati-obiols-204443.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 30 |  | 2 | + |
+| [Clare DALY](clare-daly-197731.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 88 |  | 1 | - (auto) |
 | [Claude GRUFFAT](claude-gruffat-204420.md) |  | European Parliament | France | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | Claude MORAES |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Claudia GAMON](claudia-gamon-197632.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 90 |  |  | - (auto) |
@@ -258,7 +258,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Colm MARKEY](colm-markey-209896.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 62 |  |  | - (auto) |
 | Constanze KREHL |  | European Parliament | Germany | last period ended 2 October 2022 |  |  |  | 0 |
 | [Corina CREȚU](corina-cretu-33997.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 69 |  |  | - (auto) |
-| [Cornelia ERNST](cornelia-ernst-96852.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Cornelia ERNST](cornelia-ernst-96852.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  | 2 | - (auto) |
 | [Costas MAVRIDES](costas-mavrides-124691.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Cyprus | serving since 1 July 2014 | 701 |  |  | - |
 | Cristian GHINEA |  | European Parliament | Romania | last period ended 22 December 2020 |  |  |  | 0 |
 | [Cristian TERHEŞ](cristian-terhes-197655.md) | European Conservatives and Reformists Group | European Parliament | Romania | serving since 2 July 2019 | 835 |  |  | + |
@@ -269,12 +269,12 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Csaba DÖMÖTÖR](csaba-domotor-260724.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 22 September 2024 | 914 |  |  | + |
 | [Csaba MOLNÁR](csaba-molnar-124722.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Hungary | serving since 1 July 2014 | 817 |  |  | -- |
 | [Cynthia NÍ MHURCHÚ](cynthia-ni-mhurchu-257301.md) | Renew Europe Group | European Parliament | Ireland | serving since 16 July 2024 | 555 |  |  | - |
-| [Cyrus ENGERER](cyrus-engerer-209091.md) |  | European Parliament | Malta | last period ended 15 July 2024 | 55 |  |  | - (auto) |
+| [Cyrus ENGERER](cyrus-engerer-209091.md) |  | European Parliament | Malta | last period ended 15 July 2024 | 55 |  | 1 | - (auto) |
 | [Dace MELBĀRDE](dace-melbarde-130256.md) |  | European Parliament | Latvia | last period ended 6 May 2024 | 59 |  |  | - (auto) |
 | [Dacian CIOLOŞ](dacian-ciolos-197631.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 81 |  |  | - (auto) |
 | [Dainius ŽALIMAS](dainius-zalimas-256807.md) | Renew Europe Group | European Parliament | Lithuania | serving since 16 July 2024 | 1028 |  |  | - |
 | [Damian BOESELAGER](damian-boeselager-197439.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 2 July 2019 | 1017 |  |  | - |
-| [Damien CARÊME](damien-careme-197574.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 2 July 2019 | 725 |  |  | - (auto) |
+| [Damien CARÊME](damien-careme-197574.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 2 July 2019 | 725 |  | 1 | - (auto) |
 | [Dan BARNA](dan-barna-257110.md) | Renew Europe Group | European Parliament | Romania | serving since 16 July 2024 | 1009 |  |  | + |
 | [Dan NICA](dan-nica-124784.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 1 July 2014 | 587 |  |  | -- |
 | [Dan-Ştefan MOTREANU](dan-stefan-motreanu-197647.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 2 July 2019 | 920 |  |  | - |
@@ -311,17 +311,17 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Diane DODDS |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Dick ERIXON](dick-erixon-257091.md) | European Conservatives and Reformists Group | European Parliament | Sweden | serving since 16 July 2024 | 1042 |  |  | + |
 | [Diego SOLIER](diego-solier-257021.md) | European Conservatives and Reformists Group | European Parliament | Spain | serving since 16 July 2024 | 958 |  |  | + |
-| [Dietmar KÖSTER](dietmar-koster-124822.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Dietmar KÖSTER](dietmar-koster-124822.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  | 2 | - (auto) |
 | [Dimitrios PAPADIMOULIS](dimitrios-papadimoulis-28586.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 76 |  |  | - (auto) |
 | [Dimitris TSIODRAS](dimitris-tsiodras-256950.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 16 July 2024 | 983 |  | 1 | - |
 | Dinesh DHAMIJA |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Dino GIARRUSSO](dino-giarrusso-197804.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 80 |  |  | - (auto) |
 | [Dirk GOTINK](dirk-gotink-97399.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Netherlands | serving since 16 July 2024 | 1024 |  |  | - |
 | [Dita CHARANZOVÁ](dita-charanzova-124708.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 90 |  |  | - (auto) |
-| [Dolors MONTSERRAT](dolors-montserrat-197711.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 924 |  |  | - |
+| [Dolors MONTSERRAT](dolors-montserrat-197711.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 924 |  | 1 | - |
 | [Domènec RUIZ DEVESA](domenec-ruiz-devesa-127096.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Dominik TARCZYŃSKI](dominik-tarczynski-204346.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 1 February 2020 | 664 |  |  | + |
-| [Dominique BILDE](dominique-bilde-124771.md) |  | European Parliament | France | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Dominique BILDE](dominique-bilde-124771.md) |  | European Parliament | France | last period ended 15 July 2024 | 89 |  | 3 | - (auto) |
 | [Dominique RIQUET](dominique-riquet-96885.md) |  | European Parliament | France | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Dóra DÁVID](dora-david-256862.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Hungary | serving since 16 July 2024 | 892 |  |  | - |
 | [Dorien ROOKMAKER](dorien-rookmaker-204733.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 89 |  |  | - (auto) |
@@ -334,7 +334,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Eider GARDIAZABAL RUBIAL](eider-gardiazabal-rubial-96991.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | Eija-Riitta KORHOLA |  | European Parliament | Finland | last period ended 15 July 2024 |  |  |  | 0 |
 | [Elena DONAZZAN](elena-donazzan-257095.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 1030 |  | 1 | + |
-| [Elena KOUNTOURA](elena-kountoura-197699.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Greece | serving since 2 July 2019 | 576 |  | 3 | - |
+| [Elena KOUNTOURA](elena-kountoura-197699.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Greece | serving since 2 July 2019 | 576 |  | 5 | - |
 | [Elena LIZZI](elena-lizzi-197611.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Elena NEVADO DEL CAMPO](elena-nevado-del-campo-257039.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 16 July 2024 | 551 |  |  | -- |
 | [Elena SANCHO MURILLO](elena-sancho-murillo-257001.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 16 July 2024 | 1043 |  |  | - |
@@ -347,20 +347,20 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Elisabeth GROSSMANN](elisabeth-grossmann-256830.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Austria | serving since 16 July 2024 | 1036 |  | 1 | - |
 | [Elisabetta DE BLASIS](elisabetta-de-blasis-239262.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 34 |  |  | - (auto) |
 | [Elisabetta GUALMINI](elisabetta-gualmini-197618.md) | Renew Europe Group | European Parliament | Italy | serving since 2 July 2019 | 878 |  |  | - |
-| [Elissavet VOZEMBERG-VRIONIDI](elissavet-vozemberg-vrionidi-125065.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 1 July 2014 | 901 |  |  | - |
+| [Elissavet VOZEMBERG-VRIONIDI](elissavet-vozemberg-vrionidi-125065.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 1 July 2014 | 901 |  | 1 | - |
 | Ellie CHOWNS |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Elsi KATAINEN](elsi-katainen-191693.md) | Renew Europe Group | European Parliament | Finland | serving since 1 March 2018 | 1133 |  |  | - |
+| [Elsi KATAINEN](elsi-katainen-191693.md) | Renew Europe Group | European Parliament | Finland | serving since 2 July 2019 | 1133 |  |  | - |
 | [Elżbieta Katarzyna ŁUKACIJEWSKA](elzbieta-katarzyna-lukacijewska-96791.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 14 July 2009 | 1024 |  |  | - |
 | [Elżbieta KRUK](elzbieta-kruk-197532.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
-| [Elżbieta RAFALSKA](elzbieta-rafalska-197544.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Emil RADEV](emil-radev-124850.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 1 July 2014 | 907 |  |  | - |
+| [Elżbieta RAFALSKA](elzbieta-rafalska-197544.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 89 |  | 1 | - (auto) |
+| [Emil RADEV](emil-radev-124850.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 1 July 2014 | 907 |  | 1 | - |
 | [Emma FOURREAU](emma-fourreau-256913.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 16 July 2024 | 933 |  |  | - |
 | [Emma RAFOWICZ](emma-rafowicz-256902.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 16 July 2024 | 705 |  |  | - |
-| [Emma YTTERELL](emma-ytterell-214839.md) | Renew Europe Group | European Parliament | Sweden | serving since 4 February 2021 | 888 |  |  | - |
-| [Emmanouil FRAGKOS](emmanouil-fragkos-198490.md) | European Conservatives and Reformists Group | European Parliament | Greece | serving since 10 July 2019 | 1074 |  | 1 | + |
-| [Emmanouil KEFALOGIANNIS](emmanouil-kefalogiannis-125068.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 1 July 2014 | 1060 |  |  | - |
+| [Emma YTTERELL](emma-ytterell-214839.md) | Renew Europe Group | European Parliament | Sweden | last period ended 3 December 2026 | 888 |  | 1 | - |
+| [Emmanouil FRAGKOS](emmanouil-fragkos-198490.md) | European Conservatives and Reformists Group | European Parliament | Greece | serving since 10 July 2019 | 1074 |  | 7 | ++ |
+| [Emmanouil KEFALOGIANNIS](emmanouil-kefalogiannis-125068.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 1 July 2014 | 1060 |  | 1 | - |
 | [Emmanuel MAUREL](emmanuel-maurel-24505.md) |  | European Parliament | France | last period ended 15 July 2024 | 80 |  |  | - (auto) |
-| [Engin EROGLU](engin-eroglu-197430.md) | Renew Europe Group | European Parliament | Germany | serving since 2 July 2019 | 1071 |  |  | - |
+| [Engin EROGLU](engin-eroglu-197430.md) | Renew Europe Group | European Parliament | Germany | last period ended 15 July 2024 | 1071 |  |  | - |
 | [Enikő GYŐRI](eniko-gyori-96830.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 2 July 2019; 1 earlier period(s) from 14 July 2009 | 951 |  | 1 | + |
 | Eric ANDRIEU |  | European Parliament | France | last period ended 1 June 2023 |  |  |  | 0 |
 | [Eric MINARDI](eric-minardi-236051.md) |  | European Parliament | France | last period ended 15 July 2024 | 23 |  |  | + (auto) |
@@ -380,13 +380,13 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Estrella GALÁN](estrella-galan-257012.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Spain | serving since 16 July 2024 | 860 |  |  | - |
 | [Eszter LAKOS](eszter-lakos-256865.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Hungary | serving since 16 July 2024 | 780 |  |  | - |
 | [Eugen JURZYCA](eugen-jurzyca-197767.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 90 |  |  | - (auto) |
-| [Eugen TOMAC](eugen-tomac-197672.md) | Renew Europe Group | European Parliament | Romania | serving since 2 July 2019 | 720 |  | 1 | - |
+| [Eugen TOMAC](eugen-tomac-197672.md) | Renew Europe Group | European Parliament | Romania | serving since 2 July 2019 | 720 |  | 6 | - |
 | [Eugenia RODRÍGUEZ PALOP](eugenia-rodriguez-palop-197785.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 81 |  |  | ++ |
 | [Eva KAILI](eva-kaili-125109.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 34 |  |  | - (auto) |
 | [Eva MAYDELL](eva-maydell-98341.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 1 July 2014 | 472 |  |  | -- |
 | [Eva-Maria Alexandrova POPTCHEVA](eva-maria-alexandrova-poptcheva-237320.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 56 |  |  | - |
 | [Evelyn REGNER](evelyn-regner-96998.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Austria | serving since 14 July 2009 | 1129 |  | 1 | - |
-| Evelyne GEBHARDT |  | European Parliament | France | last period ended 1 February 2022 |  |  |  | 0 |
+| [Evelyne GEBHARDT](evelyne-gebhardt-1913.md) |  | European Parliament | France | last period ended 1 February 2022 |  |  | 1 | 0 |
 | [Evin INCIR](evin-incir-197392.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Sweden | serving since 2 July 2019 | 1132 |  |  | - |
 | [Evžen TOŠENOVSKÝ](evzen-tosenovsky-96713.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Ewa KOPACZ](ewa-kopacz-197525.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 2 July 2019 | 1125 |  |  | - |
@@ -403,7 +403,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Flavio TOSI](flavio-tosi-124795.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 16 July 2024; 1 earlier period(s) from 1 July 2014 | 994 |  |  | - |
 | [Franc BOGOVIČ](franc-bogovic-125004.md) |  | European Parliament | Slovenia | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [France JAMET](france-jamet-189065.md) | Patriots for Europe Group | European Parliament | France | serving since 21 July 2017 | 1085 |  |  | + |
-| [Frances FITZGERALD](frances-fitzgerald-197720.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 80 |  |  | - |
+| [Frances FITZGERALD](frances-fitzgerald-197720.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 80 |  | 1 | - |
 | [Francesca DONATO](francesca-donato-197822.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 21 |  |  | + (auto) |
 | [Francesca PEPPUCCI](francesca-peppucci-243979.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 39 |  |  | - (auto) |
 | [Francesco TORSELLI](francesco-torselli-257163.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 1026 |  |  | + |
@@ -420,8 +420,8 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Frédérique RIES](frederique-ries-4253.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 71 |  |  | - (auto) |
 | [Fredis BELERIS](fredis-beleris-256947.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Greece | serving since 16 July 2024 | 858 |  |  | - |
 | Fredrick FEDERLEY |  | European Parliament | Sweden | last period ended 12 December 2020 |  |  |  | 0 |
-| [Friedrich PÜRNER](friedrich-purner-256969.md) | Non-attached Members | European Parliament | Germany | serving since 16 July 2024 | 905 |  |  | + |
-| [Fulvio MARTUSCIELLO](fulvio-martusciello-124828.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 1 July 2014 | 453 |  | 1 | - |
+| [Friedrich PÜRNER](friedrich-purner-256969.md) | Non-attached Members | European Parliament | Germany | serving since 16 July 2024 | 905 |  | 2 | + |
+| [Fulvio MARTUSCIELLO](fulvio-martusciello-124828.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 1 July 2014 | 453 |  | 2 | - |
 | [Gabriel MATO](gabriel-mato-96936.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 1 February 2020; 1 earlier period(s) from 14 July 2009 | 1030 |  |  | - |
 | [Gabriela FIREA](gabriela-firea-257098.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 16 July 2024 | 635 |  | 1 | - |
 | [Gabriele BISCHOFF](gabriele-bischoff-197435.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 2 July 2019 | 1131 |  |  | - |
@@ -429,7 +429,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Gaetano PEDULLA'](gaetano-pedulla-257126.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Italy | serving since 16 July 2024 | 1039 |  |  | + |
 | [Galato ALEXANDRAKI](galato-alexandraki-256956.md) | European Conservatives and Reformists Group | European Parliament | Greece | serving since 16 July 2024 | 888 |  |  | + |
 | [Geadis GEADI](geadis-geadi-256986.md) | European Conservatives and Reformists Group | European Parliament | Cyprus | serving since 16 July 2024 | 977 |  |  | + |
-| [Geert BOURGEOIS](geert-bourgeois-197467.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 80 |  |  | - (auto) |
+| [Geert BOURGEOIS](geert-bourgeois-197467.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 80 |  | 1 | - (auto) |
 | Geoffrey VAN ORDEN |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Geoffroy DIDIER](geoffroy-didier-190774.md) |  | European Parliament | France | last period ended 15 July 2024 | 17 |  | 1 | - (auto) |
 | [Georg MAYER](georg-mayer-38511.md) | Patriots for Europe Group | European Parliament | Austria | serving since 1 July 2014 | 1130 |  | 1 | + |
@@ -439,12 +439,12 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Georgios KYRTSOS](georgios-kyrtsos-125063.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 83 |  |  | - (auto) |
 | [Gerald HAUSER](gerald-hauser-256842.md) | Patriots for Europe Group | European Parliament | Austria | serving since 16 July 2024 | 1010 |  | 1 | + |
 | [Gerben-Jan GERBRANDY](gerben-jan-gerbrandy-96940.md) | Renew Europe Group | European Parliament | Netherlands | serving since 16 July 2024; 1 earlier period(s) from 14 July 2009 | 1036 |  |  | - |
-| [Gerolf ANNEMANS](gerolf-annemans-124973.md) | Patriots for Europe Group | European Parliament | Belgium | serving since 1 July 2014 | 1096 |  |  | + |
+| [Gerolf ANNEMANS](gerolf-annemans-124973.md) | Patriots for Europe Group | European Parliament | Belgium | serving since 1 July 2014 | 1096 |  | 2 | + |
 | [Gheorghe CÂRCIU](gheorghe-carciu-257100.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 16 July 2024 | 457 |  |  | -- |
 | [Gheorghe FALCĂ](gheorghe-falca-197649.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 2 July 2019 | 743 |  |  | - |
 | [Gheorghe PIPEREA](gheorghe-piperea-257115.md) | European Conservatives and Reformists Group | European Parliament | Romania | serving since 16 July 2024 | 990 |  |  | - (auto) |
 | [Gheorghe-Vlad NISTOR](gheorghe-vlad-nistor-202112.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 9 |  |  | 0 |
-| [Gianantonio DA RE](gianantonio-da-re-197608.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 49 |  | 2 | + (auto) |
+| [Gianantonio DA RE](gianantonio-da-re-197608.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 49 |  | 5 | ++ |
 | [Gianna GANCIA](gianna-gancia-197582.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 83 |  |  | - (auto) |
 | Gilbert COLLARD |  | European Parliament | France | last period ended 15 July 2024 |  |  |  | 0 |
 | [Gilles BOYER](gilles-boyer-197577.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019 | 1122 |  |  | - |
@@ -461,11 +461,11 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Giuseppe MILAZZO](giuseppe-milazzo-197824.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019 | 332 |  |  | + |
 | [Giusi PRINCI](giusi-princi-257128.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 16 July 2024 | 1040 |  |  | - |
 | [Gordan BOSANAC](gordan-bosanac-256995.md) | Group of the Greens/European Free Alliance | European Parliament | Croatia | serving since 16 July 2024 | 931 |  |  | - |
-| [Grace O'SULLIVAN](grace-o-sullivan-197889.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 90 |  |  | - (auto) |
+| [Grace O'SULLIVAN](grace-o-sullivan-197889.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 90 |  | 1 | - |
 | [Grégory ALLIONE](gregory-allione-256869.md) | Renew Europe Group | European Parliament | France | serving since 16 July 2024 | 925 |  |  | - |
 | [Grzegorz BRAUN](grzegorz-braun-257067.md) | Non-attached Members | European Parliament | Poland | serving since 16 July 2024 | 1014 |  |  | + |
 | [Grzegorz TOBISZOWSKI](grzegorz-tobiszowski-197559.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 89 |  |  | + (auto) |
-| [Guido REIL](guido-reil-197488.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 86 |  |  | - (auto) |
+| [Guido REIL](guido-reil-197488.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 86 |  | 1 | - (auto) |
 | [Guillaume PELTIER](guillaume-peltier-30123.md) | European Conservatives and Reformists Group | European Parliament | France | serving since 16 July 2024 | 1032 |  |  | + |
 | [Gunnar BECK](gunnar-beck-132191.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 83 |  |  | ++ |
 | [Günther SIDL](gunther-sidl-197677.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Austria | serving since 2 July 2019 | 1109 |  |  | - |
@@ -476,9 +476,9 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Hana JALLOUL MURO](hana-jalloul-muro-256992.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 16 July 2024 | 900 |  |  | - |
 | [Hanna GEDIN](hanna-gedin-257092.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Sweden | serving since 16 July 2024 | 1043 |  |  | - |
 | [Hanna GRONKIEWICZ-WALTZ](hanna-gronkiewicz-waltz-262021.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 10 October 2024 | 788 |  |  | - |
-| [Hannah NEUMANN](hannah-neumann-197464.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 2 July 2019 | 1038 |  |  | - |
+| [Hannah NEUMANN](hannah-neumann-197464.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 2 July 2019 | 1038 |  | 1 | - |
 | [Hannes HEIDE](hannes-heide-197682.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Austria | serving since 2 July 2019 | 933 |  |  | - |
-| [Hans NEUHOFF](hans-neuhoff-256944.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 792 |  |  | + |
+| [Hans NEUHOFF](hans-neuhoff-256944.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 792 |  | 1 | + |
 | [Harald VILIMSKY](harald-vilimsky-125001.md) | Patriots for Europe Group | European Parliament | Austria | serving since 1 July 2014 | 927 |  | 1 | + |
 | Heather ANDERSON |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Heidi HAUTALA](heidi-hautala-2054.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 75 |  |  | - (auto) |
@@ -496,38 +496,38 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Herbert DORFMANN](herbert-dorfmann-96787.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 14 July 2009 | 1132 |  |  | - |
 | [Hermann TERTSCH](hermann-tertsch-197831.md) | Patriots for Europe Group | European Parliament | Spain | serving since 2 July 2019 | 787 |  |  | + |
 | [Hervé JUVIN](herve-juvin-197626.md) |  | European Parliament | France | last period ended 15 July 2024 | 30 |  |  | + (auto) |
-| [Hilde VAUTMANS](hilde-vautmans-130100.md) | Renew Europe Group | European Parliament | Belgium | serving since 1 January 2015 | 1120 |  | 1 | - |
+| [Hilde VAUTMANS](hilde-vautmans-130100.md) | Renew Europe Group | European Parliament | Belgium | serving since 1 January 2015 | 1120 |  | 2 | - |
 | [Hildegard BENTELE](hildegard-bentele-197408.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 2 July 2019 | 956 |  |  | - |
 | [Hristo PETROV](hristo-petrov-257257.md) | Renew Europe Group | European Parliament | Bulgaria | serving since 16 July 2024 | 840 |  |  | - |
 | [Hynek BLAŠKO](hynek-blasko-197564.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 59 |  |  | + (auto) |
-| [Ibán GARCÍA DEL BLANCO](iban-garcia-del-blanco-197717.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 89 |  | 1 | + |
+| [Ibán GARCÍA DEL BLANCO](iban-garcia-del-blanco-197717.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 89 |  | 2 | + |
 | [Idoia MENDIA](idoia-mendia-256994.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 16 July 2024 | 1039 |  |  | - |
-| [Idoia VILLANUEVA RUIZ](idoia-villanueva-ruiz-197827.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 61 |  | 1 | + |
+| [Idoia VILLANUEVA RUIZ](idoia-villanueva-ruiz-197827.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 61 |  | 2 | + |
 | [Ignazio CORRAO](ignazio-corrao-124856.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Ignazio Roberto MARINO](ignazio-roberto-marino-257132.md) | Group of the Greens/European Free Alliance | European Parliament | Italy | serving since 16 July 2024 | 896 |  |  | - |
 | [Ilan DE BASSO](ilan-de-basso-228604.md) |  | European Parliament | Sweden | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Ilana CICUREL](ilana-cicurel-204416.md) |  | European Parliament | France | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Ilana CICUREL](ilana-cicurel-204416.md) |  | European Parliament | France | last period ended 15 July 2024 | 89 |  | 1 | - (auto) |
 | [Ilaria SALIS](ilaria-salis-257127.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Italy | serving since 16 July 2024 | 874 |  |  | -- |
 | [Ilhan KYUCHYUK](ilhan-kyuchyuk-124866.md) | Renew Europe Group | European Parliament | Bulgaria | serving since 1 July 2014 | 1031 |  |  | + |
 | [Ilia LAZAROV](ilia-lazarov-257261.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 16 July 2024 | 924 |  |  | - (auto) |
 | [Inese VAIDERE](inese-vaidere-28617.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Latvia | serving since 1 November 2014; 1 earlier period(s) from 20 July 2004 | 1082 |  |  | - |
 | [Ingeborg TER LAAK](ingeborg-ter-laak-256968.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Netherlands | serving since 16 July 2024 | 1041 |  |  | - |
 | [Inma RODRÍGUEZ-PIÑERO](inma-rodriguez-pinero-125043.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
-| [Ioan-Rareş BOGDAN](ioan-rares-bogdan-197636.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 2 July 2019 | 734 |  | 2 | - |
+| [Ioan-Rareş BOGDAN](ioan-rares-bogdan-197636.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 2 July 2019 | 734 |  | 3 | - |
 | Ioannis LAGOS |  | European Parliament | Greece | last period ended 15 July 2024 |  |  |  | 0 |
 | [Iratxe GARCÍA PÉREZ](iratxe-garcia-perez-28298.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 20 July 2004 | 1036 |  |  | - |
 | [Irena JOVEVA](irena-joveva-197447.md) | Renew Europe Group | European Parliament | Slovenia | serving since 2 July 2019 | 931 |  | 1 | - |
-| [Irene MONTERO](irene-montero-245770.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Spain | serving since 16 July 2024 | 695 |  | 1 | - |
+| [Irene MONTERO](irene-montero-245770.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Spain | serving since 16 July 2024 | 695 |  |  | - |
 | [Irene TINAGLI](irene-tinagli-197591.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 2 July 2019 | 1014 |  |  | - |
 | [Irène TOLLERET](irene-tolleret-197547.md) |  | European Parliament | France | last period ended 15 July 2024 | 51 |  |  | - (auto) |
 | Irina VON WIESE |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Irmhild BOSSDORF](irmhild-bossdorf-256945.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 1017 |  | 2 | + |
 | [Isabel BENJUMEA BENJUMEA](isabel-benjumea-benjumea-197679.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 1099 |  |  | - |
-| [Isabel CARVALHAIS](isabel-carvalhais-199996.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 90 |  |  | - (auto) |
+| [Isabel CARVALHAIS](isabel-carvalhais-199996.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 90 |  | 1 | - (auto) |
 | [Isabel GARCÍA MUÑOZ](isabel-garcia-munoz-197742.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Isabel SANTOS](isabel-santos-197650.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 89 |  |  | -- |
 | [Isabel SERRA SÁNCHEZ](isabel-serra-sanchez-257009.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Spain | serving since 16 July 2024 | 768 |  |  | - (auto) |
-| [Isabel WISELER-LIMA](isabel-wiseler-lima-197421.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Luxembourg | serving since 2 July 2019 | 1071 |  |  | - |
+| [Isabel WISELER-LIMA](isabel-wiseler-lima-197421.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Luxembourg | serving since 2 July 2019 | 1071 |  | 1 | - |
 | [Isabella ADINOLFI](isabella-adinolfi-124831.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 78 |  |  | - (auto) |
 | [Isabella LÖVIN](isabella-lovin-96675.md) | Group of the Greens/European Free Alliance | European Parliament | Sweden | serving since 16 July 2024; 1 earlier period(s) from 14 July 2009 | 1045 |  |  | - |
 | [Isabella TOVAGLIERI](isabella-tovaglieri-197580.md) | Patriots for Europe Group | European Parliament | Italy | serving since 2 July 2019 | 925 |  |  | + |
@@ -543,14 +543,14 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Ivars IJABS](ivars-ijabs-197624.md) | Renew Europe Group | European Parliament | Latvia | serving since 2 July 2019 | 1124 |  |  | - |
 | [Ivaylo VALCHEV](ivaylo-valchev-257258.md) | European Conservatives and Reformists Group | European Parliament | Bulgaria | serving since 16 July 2024 | 1001 |  |  | + |
 | [Ivo HRISTOV](ivo-hristov-197846.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 12 |  |  | - (auto) |
-| [Izabela-Helena KLOC](izabela-helena-kloc-197520.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 85 |  |  | ++ |
-| [Izaskun BILBAO BARANDICA](izaskun-bilbao-barandica-96922.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
+| [Izabela-Helena KLOC](izabela-helena-kloc-197520.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 85 |  | 1 | ++ |
+| [Izaskun BILBAO BARANDICA](izaskun-bilbao-barandica-96922.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  | 1 | - (auto) |
 | [Jaak MADISON](jaak-madison-197493.md) | European Conservatives and Reformists Group | European Parliament | Estonia | serving since 2 July 2019 | 982 |  |  | + |
 | [Jacek OZDOBA](jacek-ozdoba-257086.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 930 |  |  | + |
 | [Jacek PROTAS](jacek-protas-257041.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 1042 |  |  | - |
 | [Jacek SARYUSZ-WOLSKI](jacek-saryusz-wolski-28297.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 88 |  |  | + (auto) |
 | Jackie JONES |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Jadwiga WIŚNIEWSKA](jadwiga-wisniewska-124877.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 1 July 2014 | 1068 |  |  | + |
+| [Jadwiga WIŚNIEWSKA](jadwiga-wisniewska-124877.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 1 July 2014 | 1068 |  | 1 | + |
 | [Jagna MARCZUŁAJTIS-WALCZAK](jagna-marczulajtis-walczak-257082.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 1035 |  |  | - |
 | Jake PUGH |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Jakop G. DALUNDE](jakop-g-dalunde-183338.md) |  | European Parliament | Sweden | last period ended 15 July 2024 | 89 |  |  | - (auto) |
@@ -564,7 +564,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Jan-Christoph OETJEN](jan-christoph-oetjen-197432.md) | Renew Europe Group | European Parliament | Germany | serving since 2 July 2019 | 1123 |  |  | + |
 | [Jan-Peter WARNKE](jan-peter-warnke-256967.md) | Non-attached Members | European Parliament | Germany | serving since 16 July 2024 | 988 |  |  | - (auto) |
 | [Jana NAGYOVÁ](jana-nagyova-256843.md) | Patriots for Europe Group | European Parliament | Czechia | serving since 16 July 2024 | 1005 |  |  | + |
-| [Jana TOOM](jana-toom-124700.md) | Renew Europe Group | European Parliament | Estonia | serving since 1 July 2014 | 1045 |  |  | - |
+| [Jana TOOM](jana-toom-124700.md) | Renew Europe Group | European Parliament | Estonia | last period ended 15 July 2024 | 1045 |  |  | - |
 | Jane BROPHY |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Janina OCHOJSKA](janina-ochojska-197542.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 50 |  |  | - (auto) |
 | [Janusz LEWANDOWSKI](janusz-lewandowski-23781.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 1 July 2014; 1 earlier period(s) from 23 April 2003 | 970 |  |  | - |
@@ -574,14 +574,14 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Jarosław DUDA-LATOSZEWSKI](jaroslaw-duda-latoszewski-197510.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Jarosław KALINOWSKI](jaroslaw-kalinowski-96771.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 48 |  |  | - (auto) |
 | [Jaume ASENS LLODRÀ](jaume-asens-llodra-257015.md) | Group of the Greens/European Free Alliance | European Parliament | Spain | serving since 16 July 2024 | 824 |  |  | - |
-| [Javi LÓPEZ](javi-lopez-125042.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 1 July 2014 | 814 |  |  | - |
+| [Javi LÓPEZ](javi-lopez-125042.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 1 July 2014 | 814 |  | 2 | - |
 | [Javier MORENO SÁNCHEZ](javier-moreno-sanchez-28347.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019; 1 earlier period(s) from 20 July 2004 | 984 |  |  | - |
 | [Javier NART](javier-nart-125005.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 57 |  |  | - (auto) |
-| [Javier ZARZALEJOS](javier-zarzalejos-197606.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 1059 |  |  | - |
+| [Javier ZARZALEJOS](javier-zarzalejos-197606.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 1059 |  | 2 | - |
 | Jean-François JALKH |  | European Parliament | France | last period ended 15 July 2024 |  |  |  | 0 |
-| [Jean-Lin LACAPELLE](jean-lin-lacapelle-204421.md) |  | European Parliament | France | last period ended 15 July 2024 | 77 |  | 1 | - (auto) |
+| [Jean-Lin LACAPELLE](jean-lin-lacapelle-204421.md) |  | European Parliament | France | last period ended 15 July 2024 | 77 |  | 2 | - (auto) |
 | [Jean-Marc GERMAIN](jean-marc-germain-256901.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 16 July 2024 | 854 |  |  | -- |
-| [Jean-Paul GARRAUD](jean-paul-garraud-197628.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 976 |  | 6 | + |
+| [Jean-Paul GARRAUD](jean-paul-garraud-197628.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 976 |  | 11 | + |
 | [Jeannette BALJEU](jeannette-baljeu-257003.md) | Renew Europe Group | European Parliament | Netherlands | serving since 16 July 2024 | 1034 |  |  | - |
 | [Jens GEIER](jens-geier-96833.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 14 July 2009 | 1045 |  |  | - |
 | [Jens GIESEKE](jens-gieseke-124807.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 1 July 2014 | 1051 |  |  | - |
@@ -597,13 +597,13 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Jiří POSPÍŠIL](jiri-pospisil-125706.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 88 |  |  | - (auto) |
 | [Joachim KUHS](joachim-kuhs-197482.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 80 |  |  | - (auto) |
 | [Joachim SCHUSTER](joachim-schuster-124837.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 51 |  |  | - (auto) |
-| [Joachim Stanisław BRUDZIŃSKI](joachim-stanislaw-brudzinski-197501.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 2 July 2019 | 1028 |  |  | + |
+| [Joachim Stanisław BRUDZIŃSKI](joachim-stanislaw-brudzinski-197501.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 2 July 2019 | 1028 |  | 1 | + |
 | [Joachim STREIT](joachim-streit-256962.md) | Renew Europe Group | European Parliament | Germany | serving since 16 July 2024 | 789 |  |  | - |
-| [Joanna KOPCIŃSKA](joanna-kopcinska-197530.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 85 |  |  | - (auto) |
+| [Joanna KOPCIŃSKA](joanna-kopcinska-197530.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 85 |  | 1 | - (auto) |
 | [Joanna SCHEURING-WIELGUS](joanna-scheuring-wielgus-257084.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Poland | serving since 16 July 2024 | 1031 |  |  | - |
 | [João ALBUQUERQUE](joao-albuquerque-237224.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [João COTRIM DE FIGUEIREDO](joao-cotrim-de-figueiredo-257057.md) | Renew Europe Group | European Parliament | Portugal | serving since 16 July 2024 | 997 |  |  | - (auto) |
-| João FERREIRA |  | European Parliament | Portugal | last period ended 5 July 2021 |  |  |  | 0 |
+| [João FERREIRA](joao-ferreira-96706.md) |  | European Parliament | Portugal | last period ended 5 July 2021 |  |  | 1 | 0 |
 | [João OLIVEIRA](joao-oliveira-257083.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Portugal | serving since 16 July 2024 | 897 |  |  | + |
 | [João PIMENTA LOPES](joao-pimenta-lopes-136236.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 75 |  |  | - (auto) |
 | Joëlle MÉLIN |  | European Parliament | France | last period ended 28 July 2022 |  |  |  | 0 |
@@ -616,8 +616,8 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Jonás FERNÁNDEZ](jonas-fernandez-125046.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 1 July 2014 | 1121 |  |  | - |
 | [Jonas SJÖSTEDT](jonas-sjostedt-2268.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Sweden | serving since 16 July 2024; 1 earlier period(s) from 9 October 1995 | 1021 |  | 1 | - |
 | Jonathan BULLOCK |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Jordan BARDELLA](jordan-bardella-131580.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 797 |  |  | + |
-| [Jordi CAÑAS](jordi-canas-126644.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 62 |  | 1 | - (auto) |
+| [Jordan BARDELLA](jordan-bardella-131580.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 797 |  | 1 | + |
+| [Jordi CAÑAS](jordi-canas-126644.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 62 |  | 3 | - (auto) |
 | [Jordi SOLÉ](jordi-sole-185974.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Jörg MEUTHEN](jorg-meuthen-190518.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Jorge BUXADÉ VILLALBA](jorge-buxade-villalba-197829.md) | Patriots for Europe Group | European Parliament | Spain | serving since 2 July 2019 | 1042 |  | 2 | + |
@@ -650,10 +650,10 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Jytte GUTELAND |  | European Parliament | Sweden | last period ended 25 September 2022 |  |  |  | 0 |
 | [Kai TEGETHOFF](kai-tegethoff-256965.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 16 July 2024 | 1046 |  |  | - |
 | [Kamila GASIUK-PIHOWICZ](kamila-gasiuk-pihowicz-257032.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 1030 |  |  | - |
-| [Karen MELCHIOR](karen-melchior-197567.md) |  | European Parliament | Denmark | last period ended 15 July 2024 | 89 |  |  | -- |
+| [Karen MELCHIOR](karen-melchior-197567.md) |  | European Parliament | Denmark | last period ended 15 July 2024 | 89 |  | 1 | -- |
 | [Karima DELLI](karima-delli-96868.md) |  | European Parliament | France | last period ended 15 July 2024 | 55 |  |  | - |
 | [Karin KARLSBRO](karin-karlsbro-197401.md) | Renew Europe Group | European Parliament | Sweden | serving since 2 July 2019 | 1133 |  | 1 | - |
-| [Karlo RESSLER](karlo-ressler-197413.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Croatia | serving since 2 July 2019 | 889 |  |  | - |
+| [Karlo RESSLER](karlo-ressler-197413.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Croatia | serving since 2 July 2019 | 889 |  | 1 | - |
 | [Karol KARSKI](karol-karski-124887.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 43 |  |  | - (auto) |
 | [Karolin BRAUNSBERGER-REINHOLD](karolin-braunsberger-reinhold-226260.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 90 |  |  | -- |
 | Karoline EDTSTADLER |  | European Parliament | Austria | last period ended 6 January 2020 |  |  |  | 0 |
@@ -667,7 +667,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Kati PIRI |  | European Parliament | Netherlands | last period ended 30 March 2021 |  |  |  | 0 |
 | [Katri KULMUNI](katri-kulmuni-198084.md) | Renew Europe Group | European Parliament | Finland | serving since 16 July 2024 | 985 |  |  | - |
 | [Katrin LANGENSIEPEN](katrin-langensiepen-197461.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 2 July 2019 | 967 |  |  | - |
-| [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md) | Group of the Greens/European Free Alliance | European Parliament | Netherlands | serving since 2 July 2019 | 820 |  | 1 | -- |
+| [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md) | Group of the Greens/European Free Alliance | European Parliament | Netherlands | serving since 2 July 2019 | 820 |  | 5 | -- |
 | [Kinga GÁL](kinga-gal-28150.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 20 July 2004 | 780 |  |  | + |
 | [Kinga KOLLÁR](kinga-kollar-256861.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Hungary | serving since 16 July 2024 | 750 |  |  | - |
 | [Kira Marie PETER-HANSEN](kira-marie-peter-hansen-197573.md) | Group of the Greens/European Free Alliance | European Parliament | Denmark | serving since 2 July 2019 | 620 |  |  | - (auto) |
@@ -676,14 +676,14 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Klaus BUCHNER |  | European Parliament | Germany | last period ended 15 July 2020 |  |  |  | 0 |
 | [Klemen GROŠELJ](klemen-groselj-197452.md) |  | European Parliament | Slovenia | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Konstantinos ARVANITIS](konstantinos-arvanitis-197701.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Greece | serving since 2 July 2019 | 722 |  | 1 | + |
-| [Kosma ZŁOTOWSKI](kosma-zlotowski-124884.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 1 July 2014 | 1131 |  |  | + |
+| [Kosma ZŁOTOWSKI](kosma-zlotowski-124884.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 1 July 2014 | 1131 |  | 1 | + |
 | [Kostas PAPADAKIS](kostas-papadakis-125093.md) | Non-attached Members | European Parliament | Greece | serving since 1 July 2014 | 962 |  |  | + |
 | Kris PEETERS |  | European Parliament | Belgium | last period ended 11 January 2021 |  |  |  | 0 |
 | [Kris VAN DIJCK](kris-van-dijck-256884.md) | European Conservatives and Reformists Group | European Parliament | Belgium | serving since 16 July 2024 | 1027 |  |  | - |
 | [Kristian VIGENIN](kristian-vigenin-34232.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Bulgaria | serving since 16 July 2024; 1 earlier period(s) from 26 September 2005 | 877 |  |  | - |
 | [Kristoffer STORM](kristoffer-storm-257025.md) | European Conservatives and Reformists Group | European Parliament | Denmark | serving since 16 July 2024 | 1018 |  |  | + |
 | [Krzysztof BREJZA](krzysztof-brejza-251324.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 3 January 2024 | 1121 |  |  | - |
-| [Krzysztof HETMAN](krzysztof-hetman-124895.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024; 1 earlier period(s) from 1 July 2014 | 865 |  |  | - |
+| [Krzysztof HETMAN](krzysztof-hetman-124895.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024; 1 earlier period(s) from 1 July 2014 | 865 |  | 1 | - |
 | [Krzysztof JURGIEL](krzysztof-jurgiel-197518.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Krzysztof ŚMISZEK](krzysztof-smiszek-257085.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Poland | serving since 16 July 2024 | 1023 |  |  | - |
 | Kyriakos VELOPOULOS |  | European Parliament | Greece | last period ended 6 July 2019 |  |  |  | 0 |
@@ -695,8 +695,8 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Lars Patrick BERG](lars-patrick-berg-197478.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 70 |  |  | - (auto) |
 | [László TRÓCSÁNYI](laszlo-trocsanyi-197894.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 2 |  |  | + (auto) |
 | [Laura BALLARÍN CEREZA](laura-ballarin-cereza-247735.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 6 September 2023 | 962 |  | 1 | - |
-| [Laura FERRARA](laura-ferrara-124833.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 87 |  |  | - (auto) |
-| Laura HUHTASAARI |  | European Parliament | Finland | last period ended 11 April 2023 |  |  |  | 0 |
+| [Laura FERRARA](laura-ferrara-124833.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 87 |  | 1 | - (auto) |
+| [Laura HUHTASAARI](laura-huhtasaari-197594.md) |  | European Parliament | Finland | last period ended 11 April 2023 |  |  | 3 | 0 |
 | [Laurence FARRENG](laurence-farreng-197589.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019 | 1058 |  |  | - |
 | [Laurence SAILLIET](laurence-sailliet-249284.md) |  | European Parliament | France | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Laurence TROCHU](laurence-trochu-256925.md) | European Conservatives and Reformists Group | European Parliament | France | serving since 16 July 2024 | 1039 |  | 2 | + |
@@ -709,11 +709,11 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Lena SCHILLING](lena-schilling-256833.md) | Group of the Greens/European Free Alliance | European Parliament | Austria | serving since 16 July 2024 | 1041 |  |  | - |
 | [Leoluca ORLANDO](leoluca-orlando-2152.md) | Group of the Greens/European Free Alliance | European Parliament | Italy | serving since 16 July 2024; 1 earlier period(s) from 19 July 1994 | 859 |  |  | - |
 | [Leopoldo LÓPEZ GIL](leopoldo-lopez-gil-197777.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Leszek MILLER](leszek-miller-197540.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 90 |  |  | - |
+| [Leszek MILLER](leszek-miller-197540.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 90 |  | 1 | - |
 | [Letizia MORATTI](letizia-moratti-257151.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 16 July 2024 | 720 |  |  | - |
 | [Li ANDERSSON](li-andersson-256805.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Finland | serving since 16 July 2024 | 919 |  |  | - |
 | [Lídia PEREIRA](lidia-pereira-197738.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Portugal | serving since 2 July 2019 | 1101 |  |  | - |
-| [Liesbet SOMMEN](liesbet-sommen-256889.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Belgium | serving since 16 July 2024 | 1007 |  |  | - |
+| [Liesbet SOMMEN](liesbet-sommen-256889.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Belgium | serving since 16 July 2024 | 1007 |  | 1 | - |
 | Liesje SCHREINEMACHER |  | European Parliament | Netherlands | last period ended 9 January 2022 |  |  |  | 0 |
 | [Lina GÁLVEZ](lina-galvez-197702.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019 | 915 |  |  | - |
 | Linea SØGAARD-LIDELL |  | European Parliament | Denmark | last period ended 14 November 2022 |  |  |  | 0 |
@@ -722,12 +722,12 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Lívia JÁRÓKA](livia-jaroka-28141.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 28 |  |  | + (auto) |
 | [Ljudmila NOVAK](ljudmila-novak-28294.md) |  | European Parliament | Slovenia | last period ended 15 July 2024 | 50 |  |  | - (auto) |
 | [Loránt VINCZE](lorant-vincze-98582.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 2 July 2019 | 998 |  |  | - |
-| [Loucas FOURLAS](loucas-fourlas-197414.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Cyprus | serving since 2 July 2019 | 610 |  | 1 | - |
+| [Loucas FOURLAS](loucas-fourlas-197414.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Cyprus | serving since 2 July 2019 | 610 |  | 3 | - |
 | Louis STEDMAN-BRYCE |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Ľubica KARVAŠOVÁ](lubica-karvasova-257013.md) | Renew Europe Group | European Parliament | Slovakia | serving since 16 July 2024 | 770 |  |  | - |
 | [Ľuboš BLAHA](lubos-blaha-257005.md) | Non-attached Members | European Parliament | Slovakia | serving since 16 July 2024 | 1020 |  |  | + |
 | [Lucia ANNUNZIATA](lucia-annunziata-257123.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 905 |  |  | - |
-| [Lucia ĎURIŠ NICHOLSONOVÁ](lucia-duris-nicholsonova-197766.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 49 |  |  | -- |
+| [Lucia ĎURIŠ NICHOLSONOVÁ](lucia-duris-nicholsonova-197766.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 49 |  | 1 | -- |
 | [Lucia VUOLO](lucia-vuolo-197798.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 88 |  |  | - (auto) |
 | [Lucia YAR](lucia-yar-257011.md) | Renew Europe Group | European Parliament | Slovakia | serving since 16 July 2024 | 1042 |  |  | - |
 | Lucy Elizabeth HARRIS |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
@@ -737,7 +737,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Luis GARICANO |  | European Parliament | Spain | last period ended 1 September 2022 |  |  |  | 0 |
 | [Luis-Vicențiu LAZARUS](luis-vicentiu-lazarus-257118.md) | Non-attached Members | European Parliament | Romania | serving since 16 July 2024 | 830 |  |  | + |
 | Luisa PORRITT |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| Luisa REGIMENTI |  | European Parliament | Italy | last period ended 3 April 2023 |  |  |  | 0 |
+| [Luisa REGIMENTI](luisa-regimenti-197790.md) |  | European Parliament | Italy | last period ended 3 April 2023 |  |  | 1 | 0 |
 | [Lukas MANDL](lukas-mandl-190713.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Austria | serving since 30 November 2017 | 1090 |  | 1 | - |
 | [Lukas SIEPER](lukas-sieper-256971.md) | Renew Europe Group | European Parliament | Germany | serving since 16 July 2024 | 974 |  |  | - (auto) |
 | [Łukasz KOHUT](lukasz-kohut-197523.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 2 July 2019 | 1122 |  |  | - |
@@ -748,7 +748,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Magdalena ADAMOWICZ](magdalena-adamowicz-197490.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 2 July 2019 | 987 |  |  | - |
 | Magid MAGID |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | Mairead MCGUINNESS |  | European Parliament | Ireland | last period ended 11 October 2020 |  |  |  | 0 |
-| [Maite PAGAZAURTUNDÚA](maite-pagazaurtundua-125038.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 58 |  |  | - (auto) |
+| [Maite PAGAZAURTUNDÚA](maite-pagazaurtundua-125038.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 58 |  | 1 | + |
 | [Majbritt BIRKHOLM](majbritt-birkholm-277178.md) | Patriots for Europe Group | European Parliament | Denmark | serving since 16 April 2026 | 768 |  |  | + |
 | [Majdouline SBAI](majdouline-sbai-256917.md) | Group of the Greens/European Free Alliance | European Parliament | France | serving since 16 July 2024 | 585 |  |  | -- |
 | [Małgorzata GOSIEWSKA](malgorzata-gosiewska-257055.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 1038 |  |  | + |
@@ -758,13 +758,13 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Malte GALLÉE](malte-gallee-229352.md) |  | European Parliament | Germany | last period ended 10 March 2024 | 48 |  |  | - (auto) |
 | [Manfred WEBER](manfred-weber-28229.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 20 July 2004 | 868 |  |  | - |
 | [Manon AUBRY](manon-aubry-197533.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 2 July 2019 | 1097 |  |  | - |
-| [Manu PINEDA](manu-pineda-197828.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 69 |  |  | - (auto) |
+| [Manu PINEDA](manu-pineda-197828.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 69 |  | 1 | - (auto) |
 | Manuel BOMPARD |  | European Parliament | France | last period ended 28 July 2022 |  |  |  | 0 |
-| Manuel PIZARRO |  | European Parliament | Portugal | last period ended 9 September 2022 |  |  |  | 0 |
+| [Manuel PIZARRO](manuel-pizarro-197732.md) |  | European Parliament | Portugal | last period ended 9 September 2022 |  |  | 1 | 0 |
 | [Manuela RIPA](manuela-ripa-206158.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 16 July 2020 | 1039 |  |  | - |
 | Mara BIZZOTTO |  | European Parliament | Italy | last period ended 12 October 2022 |  |  |  | 0 |
 | [Maravillas ABADÍA JOVER](maravillas-abadia-jover-257043.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 16 July 2024 | 925 |  |  | - |
-| [Marc ANGEL](marc-angel-202073.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Luxembourg | serving since 10 December 2019 | 1118 |  |  | - |
+| [Marc ANGEL](marc-angel-202073.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Luxembourg | serving since 10 December 2019 | 1118 |  | 1 | - |
 | [Marc BOTENGA](marc-botenga-187917.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Belgium | serving since 2 July 2019 | 1032 |  |  | - |
 | [Marc JONGEN](marc-jongen-256942.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 965 |  |  | + |
 | [Marc TARABELLA](marc-tarabella-29579.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 90 |  |  | - (auto) |
@@ -782,14 +782,14 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Marek BELKA](marek-belka-197496.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 59 |  |  | - (auto) |
 | [Marek Paweł BALT](marek-pawel-balt-197495.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Margarida MARQUES](margarida-marques-197638.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 90 |  |  | - (auto) |
-| [Margarita DE LA PISA CARRIÓN](margarita-de-la-pisa-carrion-204414.md) | Patriots for Europe Group | European Parliament | Spain | serving since 1 February 2020 | 1131 |  | 2 | + |
+| [Margarita DE LA PISA CARRIÓN](margarita-de-la-pisa-carrion-204414.md) | Patriots for Europe Group | European Parliament | Spain | serving since 1 February 2020 | 1131 |  | 4 | + |
 | [Margrete AUKEN](margrete-auken-28161.md) |  | European Parliament | Denmark | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Maria Angela DANZÌ](maria-angela-danzi-239258.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Maria ARENA](maria-arena-124936.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 78 |  |  | - (auto) |
-| [Maria da Graça CARVALHO](maria-da-graca-carvalho-96867.md) |  | European Parliament | Portugal | last period ended 1 April 2024 | 37 |  |  | - (auto) |
-| [Maria GRAPINI](maria-grapini-124785.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 1 July 2014 | 1062 |  |  | - |
+| [Maria da Graça CARVALHO](maria-da-graca-carvalho-96867.md) |  | European Parliament | Portugal | last period ended 1 April 2024 | 37 |  | 1 | - (auto) |
+| [Maria GRAPINI](maria-grapini-124785.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 1 July 2014 | 1062 |  | 1 | - |
 | [Maria GUZENINA](maria-guzenina-256803.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Finland | serving since 16 July 2024 | 1036 |  |  | - |
-| [Maria NOICHL](maria-noichl-124836.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 1 July 2014 | 1086 |  |  | - |
+| [Maria NOICHL](maria-noichl-124836.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 1 July 2014 | 1086 |  | 1 | - |
 | [Maria OHISALO](maria-ohisalo-198076.md) | Group of the Greens/European Free Alliance | European Parliament | Finland | serving since 16 July 2024 | 953 |  |  | - |
 | [María Soraya RODRÍGUEZ RAMOS](maria-soraya-rodriguez-ramos-4344.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 88 |  | 1 | -- |
 | [Maria SPYRAKI](maria-spyraki-125064.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 11 |  |  | - (auto) |
@@ -817,7 +817,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Marit MAIJ](marit-maij-91636.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Netherlands | serving since 16 July 2024 | 1041 |  |  | - |
 | [Mariusz KAMIŃSKI](mariusz-kaminski-257056.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 956 |  | 1 | + |
 | [Marjan ŠAREC](marjan-sarec-256815.md) | Renew Europe Group | European Parliament | Slovenia | serving since 16 July 2024 | 817 |  |  | - |
-| [Markéta GREGOROVÁ](marketa-gregorova-197549.md) | Group of the Greens/European Free Alliance | European Parliament | Czechia | serving since 2 July 2019 | 1112 |  |  | - |
+| [Markéta GREGOROVÁ](marketa-gregorova-197549.md) | Group of the Greens/European Free Alliance | European Parliament | Czechia | serving since 2 July 2019 | 1112 |  | 1 | - |
 | [Marko VEŠLIGAJ](marko-vesligaj-260035.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Croatia | serving since 5 September 2024 | 811 |  |  | - |
 | [Markus BUCHHEIT](markus-buchheit-128483.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 2 July 2019 | 1043 |  |  | + |
 | [Markus FERBER](markus-ferber-1917.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 19 July 1994 | 1126 |  |  | - |
@@ -833,7 +833,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Martin HLAVÁČEK](martin-hlavacek-197526.md) |  | European Parliament | Czechia | last period ended 31 July 2024 | 87 |  |  | - (auto) |
 | [Martin HOJSÍK](martin-hojsik-197770.md) | Renew Europe Group | European Parliament | Slovakia | serving since 2 July 2019 | 1036 |  |  | - |
 | Martin HORWOOD |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Martin SCHIRDEWAN](martin-schirdewan-190517.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Germany | serving since 8 November 2017 | 1043 |  |  | - |
+| [Martin SCHIRDEWAN](martin-schirdewan-190517.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Germany | serving since 8 November 2017 | 1043 |  | 2 | - |
 | [Martin SONNEBORN](martin-sonneborn-124834.md) | Non-attached Members | European Parliament | Germany | serving since 1 July 2014 | 1025 |  | 1 | - (auto) |
 | Martina ANDERSON |  | European Parliament | Ireland | last period ended 31 January 2020 |  |  |  | 0 |
 | [Martina DLABAJOVÁ](martina-dlabajova-124709.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 88 |  |  | - (auto) |
@@ -842,11 +842,11 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Mārtiņš STAĶIS](martins-stakis-256916.md) | Group of the Greens/European Free Alliance | European Parliament | Latvia | serving since 16 July 2024 | 1034 |  |  | - |
 | [Márton GYÖNGYÖSI](marton-gyongyosi-198063.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 76 |  |  | - (auto) |
 | [Mary KHAN](mary-khan-256957.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 877 |  | 1 | + |
-| [Massimiliano SALINI](massimiliano-salini-125670.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 1 July 2014 | 1058 |  |  | + |
+| [Massimiliano SALINI](massimiliano-salini-125670.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 1 July 2014 | 1058 |  | 1 | + |
 | [Massimiliano SMERIGLIO](massimiliano-smeriglio-197791.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 49 |  |  | - (auto) |
 | [Massimo CASANOVA](massimo-casanova-197796.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 9 |  |  | 0 |
 | [Matej TONIN](matej-tonin-219652.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Slovenia | serving since 16 July 2024 | 1035 |  |  | - |
-| [Mathilde ANDROUËT](mathilde-androuet-197691.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1091 |  |  | + |
+| [Mathilde ANDROUËT](mathilde-androuet-197691.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1091 |  | 3 | + |
 | [Matjaž NEMEC](matjaz-nemec-233862.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Slovenia | serving since 18 May 2022 | 1050 |  |  | - |
 | Matt CARTHY |  | European Parliament | Ireland | last period ended 7 February 2020 |  |  |  | 0 |
 | [Matteo ADINOLFI](matteo-adinolfi-197826.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 36 |  |  | - (auto) |
@@ -874,7 +874,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Michaela ŠOJDROVÁ](michaela-sojdrova-124710.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 90 |  |  | + |
 | [Michał DWORCZYK](michal-dworczyk-257076.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 800 |  |  | + |
 | [Michał KOBOSKO](michal-kobosko-257037.md) | Renew Europe Group | European Parliament | Poland | serving since 16 July 2024 | 947 |  |  | - |
-| Michal ŠIMEČKA |  | European Parliament | Slovakia | last period ended 24 October 2023 |  |  |  | 0 |
+| [Michal ŠIMEČKA](michal-simecka-103746.md) |  | European Parliament | Slovakia | last period ended 24 October 2023 |  |  | 1 | 0 |
 | [Michał SZCZERBA](michal-szczerba-257026.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 1026 |  |  | - |
 | [Michał WAWRYKIEWICZ](michal-wawrykiewicz-257045.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Poland | serving since 16 July 2024 | 886 |  |  | - |
 | [Michal WIEZIK](michal-wiezik-197769.md) | Renew Europe Group | European Parliament | Slovakia | serving since 2 July 2019 | 1089 |  |  | - |
@@ -883,7 +883,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Michèle RIVASI |  | European Parliament | France | last period ended 29 November 2023 |  |  |  | 0 |
 | [Michiel HOOGEVEEN](michiel-hoogeveen-218349.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 79 |  |  | - (auto) |
 | [Mick WALLACE](mick-wallace-197817.md) |  | European Parliament | Ireland | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Mieke ANDRIESE](mieke-andriese-130881.md) | Patriots for Europe Group | European Parliament | Netherlands | serving since 20 November 2025 | 723 |  |  | + |
+| [Mieke ANDRIESE](mieke-andriese-130881.md) | Patriots for Europe Group | European Parliament | Netherlands | serving since 20 November 2025 | 723 |  | 1 | + |
 | [Miguel URBÁN CRESPO](miguel-urban-crespo-131507.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Mihai TUDOSE](mihai-tudose-198183.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 2 July 2019 | 729 |  |  | -- |
 | [Mika AALTOLA](mika-aaltola-256810.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Finland | serving since 16 July 2024 | 908 |  |  | - |
@@ -905,37 +905,37 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Molly SCOTT CATO |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Monica SEMEDO](monica-semedo-197418.md) |  | European Parliament | Luxembourg | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Mónica Silvana GONZÁLEZ](monica-silvana-gonzalez-197728.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 87 |  |  | - (auto) |
-| [Monika BEŇOVÁ](monika-benova-23868.md) | Non-attached Members | European Parliament | Slovakia | serving since 30 April 2003 | 776 |  |  | + |
+| [Monika BEŇOVÁ](monika-benova-23868.md) | Non-attached Members | European Parliament | Slovakia | serving since 30 April 2003 | 776 |  | 1 | + |
 | [Monika HOHLMEIER](monika-hohlmeier-96780.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 14 July 2009 | 1003 |  |  | - |
 | [Monika VANA](monika-vana-124934.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 90 |  |  | -- |
-| [Moritz KÖRNER](moritz-korner-197445.md) | Renew Europe Group | European Parliament | Germany | serving since 2 July 2019 | 1125 |  | 4 | - |
-| [Morten LØKKEGAARD](morten-lokkegaard-96709.md) | Renew Europe Group | European Parliament | Denmark | serving since 3 March 2016; 1 earlier period(s) from 14 July 2009 | 1076 |  |  | - |
+| [Moritz KÖRNER](moritz-korner-197445.md) | Renew Europe Group | European Parliament | Germany | last period ended 15 July 2024 | 1125 |  | 5 | - |
+| [Morten LØKKEGAARD](morten-lokkegaard-96709.md) | Renew Europe Group | European Parliament | Denmark | serving since 3 March 2016; 1 earlier period(s) from 14 July 2009 | 1076 |  | 1 | - |
 | [Morten PETERSEN](morten-petersen-124872.md) |  | European Parliament | Denmark | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Mounir SATOURI](mounir-satouri-197500.md) | Group of the Greens/European Free Alliance | European Parliament | France | serving since 2 July 2019 | 1013 |  |  | - |
 | [Murielle LAURENT](murielle-laurent-256899.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 16 July 2024 | 1008 |  |  | - |
 | [Nacho SÁNCHEZ AMOR](nacho-sanchez-amor-197722.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019 | 1019 |  |  | - |
 | [Nadine MORANO](nadine-morano-72779.md) | Group of the European People's Party (Christian Democrats) | European Parliament | France | serving since 1 July 2014 | 1009 |  |  | - |
 | Naomi LONG |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Nathalie COLIN-OESTERLÉ](nathalie-colin-oesterle-197536.md) |  | European Parliament | France | last period ended 15 July 2024 | 26 |  |  | -- |
+| [Nathalie COLIN-OESTERLÉ](nathalie-colin-oesterle-197536.md) |  | European Parliament | France | last period ended 15 July 2024 | 26 |  | 1 | -- |
 | [Nathalie LOISEAU](nathalie-loiseau-197494.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019 | 1006 |  |  | - |
 | Nathan GILL |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | Neena GILL |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Nela RIEHL](nela-riehl-256964.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 16 July 2024 | 892 |  |  | - |
 | [Niclas HERBST](niclas-herbst-197412.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 2 July 2019 | 1070 |  |  | - |
 | [Nico SEMSROTT](nico-semsrott-197423.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 79 |  |  | - (auto) |
-| Nicola BEER |  | European Parliament | Germany | last period ended 31 December 2023 |  |  |  | 0 |
+| [Nicola BEER](nicola-beer-197437.md) |  | European Parliament | Germany | last period ended 31 December 2023 |  |  | 1 | 0 |
 | [Nicola DANTI](nicola-danti-124821.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 60 |  |  | - (auto) |
 | [Nicola PROCACCINI](nicola-procaccini-197820.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019 | 862 |  |  | + |
 | [Nicola ZINGARETTI](nicola-zingaretti-28419.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024; 1 earlier period(s) from 20 July 2004 | 821 |  |  | -- |
 | [Nicolae ȘTEFĂNUȚĂ](nicolae-stefanuta-58766.md) | Group of the Greens/European Free Alliance | European Parliament | Romania | serving since 2 July 2019 | 962 |  |  | - |
-| [Nicolas BAY](nicolas-bay-124760.md) | European Conservatives and Reformists Group | European Parliament | France | serving since 1 July 2014 | 1100 |  |  | + |
+| [Nicolas BAY](nicolas-bay-124760.md) | European Conservatives and Reformists Group | European Parliament | France | serving since 1 July 2014 | 1100 |  | 1 | + |
 | [Nicolás GONZÁLEZ CASARES](nicolas-gonzalez-casares-197718.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 2 July 2019 | 1025 |  |  | - |
 | [Nicolás PASCUAL DE LA PARTE](nicolas-pascual-de-la-parte-257040.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 16 July 2024 | 922 |  |  | - |
 | Nicolas SCHMIT |  | European Parliament | Luxembourg | last period ended 30 November 2019 |  |  |  | 0 |
-| [Nicolaus FEST](nicolaus-fest-197480.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Nicolaus FEST](nicolaus-fest-197480.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 89 |  | 4 | + |
 | [Niels Flemming HANSEN](niels-flemming-hansen-257033.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Denmark | serving since 16 July 2024 | 1025 |  |  | - |
 | [Niels FUGLSANG](niels-fuglsang-101585.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Denmark | serving since 2 July 2019 | 991 |  |  | - |
-| [Niels GEUKING](niels-geuking-251874.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 5 February 2024 | 1122 |  |  | - |
+| [Niels GEUKING](niels-geuking-251874.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 5 February 2024 | 1122 |  | 1 | - |
 | Nigel FARAGE |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Niklas NIENASS](niklas-nienass-197465.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 52 |  |  | - (auto) |
 | [Nikola BARTŮŠEK](nikola-bartusek-256852.md) | European Conservatives and Reformists Group | European Parliament | Czechia | serving since 16 July 2024 | 882 |  |  | + |
@@ -950,17 +950,17 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Nils TORVALDS](nils-torvalds-114268.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 59 |  |  | - (auto) |
 | [Nils UŠAKOVS](nils-usakovs-197810.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Latvia | serving since 2 July 2019 | 932 |  |  | - |
 | [Nina CARBERRY](nina-carberry-257296.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Ireland | serving since 16 July 2024 | 970 |  | 1 | - |
-| [Niyazi KIZILYÜREK](niyazi-kizilyurek-197415.md) |  | European Parliament | Cyprus | last period ended 15 July 2024 | 47 |  |  | -- |
+| [Niyazi KIZILYÜREK](niyazi-kizilyurek-197415.md) |  | European Parliament | Cyprus | last period ended 15 July 2024 | 47 |  | 1 | -- |
 | [Nora JUNCO GARCÍA](nora-junco-garcia-257022.md) | European Conservatives and Reformists Group | European Parliament | Spain | serving since 16 July 2024 | 1032 |  |  | + |
 | [Nora MEBAREK](nora-mebarek-204418.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | France | serving since 1 February 2020 | 864 |  |  | - |
 | [Norbert HERHAMMER](norbert-herhammer-278406.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 11 June 2026 | 642 |  |  | - |
-| [Norbert LINS](norbert-lins-124808.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 1 July 2014 | 1124 |  |  | - |
+| [Norbert LINS](norbert-lins-124808.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 1 July 2014 | 1124 |  | 1 | - |
 | Norbert NEUSER |  | European Parliament | Germany | last period ended 10 January 2022 |  |  |  | 0 |
 | Nosheena MOBARIK |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Nuno MELO](nuno-melo-96978.md) |  | European Parliament | Portugal | last period ended 25 March 2024 | 1 |  |  | 0 |
 | [Oihane AGIRREGOITIA MARTÍNEZ](oihane-agirregoitia-martinez-256987.md) | Renew Europe Group | European Parliament | Spain | serving since 16 July 2024 | 1039 |  | 1 | - |
 | [Oliver SCHENK](oliver-schenk-256979.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 16 July 2024 | 1045 |  |  | - |
-| [Olivier CHASTEL](olivier-chastel-197463.md) | Renew Europe Group | European Parliament | Belgium | serving since 2 July 2019 | 1053 |  |  | -- |
+| [Olivier CHASTEL](olivier-chastel-197463.md) | Renew Europe Group | European Parliament | Belgium | serving since 2 July 2019 | 1053 |  | 1 | -- |
 | [Ondřej DOSTÁL](ondrej-dostal-256851.md) | Non-attached Members | European Parliament | Czechia | serving since 16 July 2024 | 982 |  |  | + |
 | [Ondřej KNOTEK](ondrej-knotek-197528.md) | Patriots for Europe Group | European Parliament | Czechia | serving since 2 July 2019 | 872 |  |  | + |
 | [Ondřej KOLÁŘ](ondrej-kolar-256846.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Czechia | serving since 16 July 2024 | 999 |  |  | - |
@@ -976,16 +976,16 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Paolo DE CASTRO](paolo-de-castro-96891.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Paolo INSELVINI](paolo-inselvini-257144.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 971 |  | 1 | + |
 | [Pär HOLMGREN](par-holmgren-197398.md) | Group of the Greens/European Free Alliance | European Parliament | Sweden | serving since 2 July 2019 | 1125 |  |  | - |
-| [Pascal ARIMONT](pascal-arimont-24922.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Belgium | serving since 1 July 2014 | 1074 |  |  | - |
-| [Pascal CANFIN](pascal-canfin-96711.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019; 2 earlier period(s) from 14 July 2009 | 1022 |  |  | - |
+| [Pascal ARIMONT](pascal-arimont-24922.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Belgium | serving since 1 July 2014 | 1074 |  | 1 | - |
+| [Pascal CANFIN](pascal-canfin-96711.md) | Renew Europe Group | European Parliament | France | serving since 2 July 2019; 1 earlier period(s) from 14 July 2009 | 1022 |  |  | - |
 | [Pascal DURAND](pascal-durand-124693.md) |  | European Parliament | France | last period ended 15 July 2024 | 60 |  |  | - (auto) |
 | [Pascale PIERA](pascale-piera-256877.md) | Patriots for Europe Group | European Parliament | France | serving since 16 July 2024 | 936 |  |  | + |
 | [Pasquale TRIDICO](pasquale-tridico-257133.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Italy | serving since 16 July 2024 | 975 |  |  | + |
 | [Patricia CARO MAYA](patricia-caro-maya-250572.md) |  | European Parliament | Spain | last period ended 15 July 2024 | 42 |  |  | - (auto) |
 | [Patricia CHAGNON](patricia-chagnon-236052.md) |  | European Parliament | France | last period ended 15 July 2024 | 58 |  |  | + (auto) |
-| [Patrick BREYER](patrick-breyer-197431.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 82 |  | 1 | ++ |
+| [Patrick BREYER](patrick-breyer-197431.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 82 |  | 5 | ++ |
 | [Patrizia TOIA](patrizia-toia-28340.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 66 |  |  | - (auto) |
-| [Patryk JAKI](patryk-jaki-197516.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 2 July 2019 | 930 |  |  | + |
+| [Patryk JAKI](patryk-jaki-197516.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 2 July 2019 | 930 |  | 1 | + |
 | [Paul TANG](paul-tang-125020.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 90 |  |  | - |
 | [Paulius SAUDARGAS](paulius-saudargas-256809.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Lithuania | serving since 16 July 2024 | 1042 |  |  | - |
 | [Paulo CUNHA](paulo-cunha-257078.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Portugal | serving since 16 July 2024 | 1028 |  |  | - |
@@ -997,14 +997,14 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Per CLAUSEN](per-clausen-257023.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Denmark | serving since 16 July 2024 | 1026 |  | 1 | - (auto) |
 | [Pernando BARRENA ARZA](pernando-barrena-arza-197684.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Spain | serving since 16 July 2024; 1 earlier period(s) from 2 July 2019 | 900 |  |  | - |
 | [Pernille WEISS-EHLER](pernille-weiss-ehler-197515.md) |  | European Parliament | Denmark | last period ended 15 July 2024 | 62 |  |  | - (auto) |
-| [Petar VITANOV](petar-vitanov-197844.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 21 |  |  | - (auto) |
+| [Petar VITANOV](petar-vitanov-197844.md) |  | European Parliament | Bulgaria | last period ended 15 July 2024 | 21 |  | 1 | - (auto) |
 | [Petar VOLGIN](petar-volgin-257260.md) | Europe of Sovereign Nations Group | European Parliament | Bulgaria | serving since 16 July 2024 | 983 |  |  | + |
 | [Peter AGIUS](peter-agius-113523.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Malta | serving since 16 July 2024 | 884 |  |  | + |
 | [Peter JAHR](peter-jahr-96772.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | Peter KOFOD |  | European Parliament | Denmark | last period ended 14 November 2022 |  |  |  | 0 |
 | [Peter LIESE](peter-liese-1927.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 19 July 1994 | 810 |  |  | - |
 | [Peter LUNDGREN](peter-lundgren-124996.md) |  | European Parliament | Sweden | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Péter MAGYAR](peter-magyar-256868.md) |  | European Parliament | Hungary | last period ended 8 May 2026 | 19 |  |  | 0 |
+| [Péter MAGYAR](peter-magyar-256868.md) |  | European Parliament | Hungary | last period ended 8 May 2026 | 19 |  |  | - (auto) |
 | [Peter POLLÁK](peter-pollak-197765.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 86 |  |  | - (auto) |
 | Peter VAN DALEN |  | European Parliament | Netherlands | last period ended 3 September 2023 |  |  |  | ++ |
 | [Petr BYSTRON](petr-bystron-256928.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 960 |  |  | + |
@@ -1028,19 +1028,19 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Pierre-Romain THIONNET](pierre-romain-thionnet-200345.md) | Patriots for Europe Group | European Parliament | France | serving since 16 July 2024 | 1017 |  |  | + |
 | [Pierrette HERZBERGER-FOFANA](pierrette-herzberger-fofana-197459.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 90 |  |  | - |
 | [Pietro BARTOLO](pietro-bartolo-197808.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 80 |  |  | - (auto) |
-| [Pietro FIOCCHI](pietro-fiocchi-197607.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019 | 877 |  |  | + |
+| [Pietro FIOCCHI](pietro-fiocchi-197607.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 2 July 2019 | 877 |  | 1 | + |
 | [Pilar DEL CASTILLO VERA](pilar-del-castillo-vera-28390.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 20 July 2004 | 716 |  |  | - |
 | [Pina PICIERNO](pina-picierno-124846.md) | Renew Europe Group | European Parliament | Italy | serving since 1 July 2014 | 772 |  |  | -- |
 | [Piotr MÜLLER](piotr-muller-257080.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 848 |  |  | + |
 | [Pirkko RUOHONEN-LERNER](pirkko-ruohonen-lerner-132366.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 59 |  |  | - (auto) |
-| [Predrag Fred MATIĆ](predrag-fred-matic-197441.md) |  | European Parliament | Croatia | last period ended 23 August 2024 | 90 |  |  | - (auto) |
+| [Predrag Fred MATIĆ](predrag-fred-matic-197441.md) |  | European Parliament | Croatia | last period ended 23 August 2024 | 90 |  | 2 | - (auto) |
 | [Rachel BLOM](rachel-blom-256998.md) | Patriots for Europe Group | European Parliament | Netherlands | serving since 16 July 2024 | 844 |  |  | + |
 | [Rada LAYKOVA](rada-laykova-257262.md) | Europe of Sovereign Nations Group | European Parliament | Bulgaria | serving since 16 July 2024 | 913 |  |  | + |
 | [Radan KANEV](radan-kanev-197839.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Bulgaria | serving since 2 July 2019 | 882 |  |  | - (auto) |
 | [Radka MAXOVÁ](radka-maxova-197522.md) |  | European Parliament | Czechia | last period ended 15 July 2024 | 90 |  |  | -- |
 | Radosław SIKORSKI |  | European Parliament | Poland | last period ended 12 December 2023 |  |  |  | 0 |
 | [Rafał ROMANOWSKI](rafal-romanowski-250538.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 79 |  |  | - (auto) |
-| Raffaele FITTO |  | European Parliament | Italy | last period ended 12 October 2022 |  |  |  | 0 |
+| [Raffaele FITTO](raffaele-fitto-4465.md) |  | European Parliament | Italy | last period ended 12 October 2022 |  |  | 1 | 0 |
 | [Raffaele STANCANELLI](raffaele-stancanelli-197825.md) | Patriots for Europe Group | European Parliament | Italy | serving since 2 July 2019 | 719 |  |  | + |
 | [Raffaele TOPO](raffaele-topo-257148.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 1015 |  |  | - |
 | [Rainer WIELAND](rainer-wieland-2323.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 80 |  |  | - (auto) |
@@ -1066,23 +1066,23 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Riho TERRAS](riho-terras-204449.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Estonia | serving since 1 February 2020 | 723 |  |  | + |
 | [Rima HASSAN](rima-hassan-256912.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | France | serving since 16 July 2024 | 865 |  |  | - (auto) |
 | [Rob ROOKEN](rob-rooken-197776.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 10 |  |  | + (auto) |
-| [Robert BIEDROŃ](robert-biedron-197498.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Poland | serving since 2 July 2019 | 1133 |  | 1 | - |
+| [Robert BIEDROŃ](robert-biedron-197498.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Poland | serving since 2 July 2019 | 1133 |  | 3 | - |
 | [Robert GABEL](robert-gabel-198471.md) | The Left group in the European Parliament - GUE/NGL | European Parliament | Germany | serving since 18 September 2026 | 317 |  |  | + |
 | [Robert HAJŠEL](robert-hajsel-34578.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 50 |  |  | - (auto) |
-| [Robert ROOS](robert-roos-197709.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 62 |  |  | ++ |
+| [Robert ROOS](robert-roos-197709.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 62 |  | 2 | ++ |
 | Robert ROWLAND |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | Roberta METSOLA | Group of the European People's Party (Christian Democrats) | European Parliament | Malta | serving since 25 April 2013 |  |  |  | 0 |
 | Roberto GUALTIERI |  | European Parliament | Italy | last period ended 5 September 2019 |  |  |  | 0 |
 | [Roberto VANNACCI](roberto-vannacci-257125.md) | Europe of Sovereign Nations Group | European Parliament | Italy | serving since 16 July 2024 | 1040 |  |  | + |
 | [Roberts ZĪLE](roberts-zile-28615.md) | European Conservatives and Reformists Group | European Parliament | Latvia | serving since 20 July 2004 | 941 |  |  | + |
 | [Rody TOLASSY](rody-tolassy-256888.md) | Patriots for Europe Group | European Parliament | France | serving since 16 July 2024 | 804 |  |  | + |
-| [Roman HAIDER](roman-haider-198176.md) | Patriots for Europe Group | European Parliament | Austria | serving since 2 July 2019 | 1135 |  |  | + |
+| [Roman HAIDER](roman-haider-198176.md) | Patriots for Europe Group | European Parliament | Austria | serving since 2 July 2019 | 1135 |  | 2 | + |
 | [Romana JERKOVIĆ](romana-jerkovic-112747.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Croatia | serving since 1 February 2020; 1 earlier period(s) from 1 April 2012 | 891 |  |  | - |
 | [Romana TOMC](romana-tomc-125104.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Slovenia | serving since 1 July 2014 | 1116 |  |  | - |
 | [Romeo FRANZ](romeo-franz-193273.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 48 |  |  | - (auto) |
 | Rory PALMER |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
 | [Rosa D'AMATO](rosa-d-amato-124835.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 14 July 2009 | 836 |  |  | - |
+| [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 14 July 2009 | 836 |  | 2 | - |
 | [Rosa SERRANO SIERRA](rosa-serrano-sierra-256999.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 16 July 2024 | 1041 |  |  | - |
 | [Rosanna CONTE](rosanna-conte-197616.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 80 |  |  | - (auto) |
 | [Rovana PLUMB](rovana-plumb-38595.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 69 |  |  | - (auto) |
@@ -1095,18 +1095,18 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Ryszard Antoni LEGUTKO](ryszard-antoni-legutko-96796.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 11 |  |  | + (auto) |
 | [Ryszard CZARNECKI](ryszard-czarnecki-28372.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 88 |  |  | - (auto) |
 | [Sabine VERHEYEN](sabine-verheyen-96756.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 14 July 2009 | 1100 |  |  | - |
-| [Sabrina PIGNEDOLI](sabrina-pignedoli-197619.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 90 |  |  | - (auto) |
+| [Sabrina PIGNEDOLI](sabrina-pignedoli-197619.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 90 |  | 1 | - (auto) |
 | [Sabrina REPP](sabrina-repp-256935.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 16 July 2024 | 1028 |  |  | - |
 | [Sakis ARNAOUTOGLOU](sakis-arnaoutoglou-256829.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Greece | serving since 16 July 2024 | 928 |  |  | - |
 | [Salima YENBOU](salima-yenbou-197511.md) |  | European Parliament | France | last period ended 15 July 2024 | 79 |  |  | - (auto) |
 | [Salvatore DE MEO](salvatore-de-meo-204333.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Italy | serving since 1 February 2020 | 909 |  |  | - |
-| [Samira RAFAELA](samira-rafaela-197868.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 51 |  |  | -- |
+| [Samira RAFAELA](samira-rafaela-197868.md) |  | European Parliament | Netherlands | last period ended 15 July 2024 | 51 |  | 2 | -- |
 | [Sander SMIT](sander-smit-125325.md) | European Conservatives and Reformists Group | European Parliament | Netherlands | serving since 16 July 2024 | 963 |  | 1 | + |
 | [Sándor RÓNAI](sandor-ronai-197584.md) |  | European Parliament | Hungary | last period ended 15 July 2024 | 81 |  |  | - (auto) |
 | [Sandra GÓMEZ LÓPEZ](sandra-gomez-lopez-256997.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Spain | serving since 16 July 2024 | 960 |  | 1 | - |
 | [Sandra KALNIETE](sandra-kalniete-96934.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Latvia | serving since 14 July 2009 | 1124 |  |  | - |
-| [Sandra PEREIRA](sandra-pereira-197754.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 75 |  |  | ++ |
-| [Sandro GOZI](sandro-gozi-204419.md) | Renew Europe Group | European Parliament | Italy | serving since 1 February 2020 | 1035 |  | 2 | - |
+| [Sandra PEREIRA](sandra-pereira-197754.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 75 |  | 4 | ++ |
+| [Sandro GOZI](sandro-gozi-204419.md) | Renew Europe Group | European Parliament | Italy | serving since 1 February 2020 | 1035 |  | 3 | - |
 | [Sandro RUOTOLO](sandro-ruotolo-257170.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 843 |  |  | -- |
 | [Sara CERDAS](sara-cerdas-197641.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Sara MATTHIEU](sara-matthieu-208722.md) | Group of the Greens/European Free Alliance | European Parliament | Belgium | serving since 8 October 2020 | 1047 |  |  | - |
@@ -1138,10 +1138,10 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Silvia MODIG](silvia-modig-197805.md) |  | European Parliament | Finland | last period ended 15 July 2024 | 77 |  |  | - (auto) |
 | [Silvia SARDONE](silvia-sardone-197578.md) | Patriots for Europe Group | European Parliament | Italy | serving since 2 July 2019 | 1069 |  | 1 | + |
 | Silvio BERLUSCONI |  | European Parliament | Italy | last period ended 12 October 2022 |  |  |  | 0 |
-| Simona BALDASSARRE |  | European Parliament | Italy | last period ended 2 April 2023 |  |  |  | ++ |
+| [Simona BALDASSARRE](simona-baldassarre-197789.md) |  | European Parliament | Italy | last period ended 2 April 2023 |  |  | 1 | ++ |
 | Simona BONAFÈ |  | European Parliament | Italy | last period ended 12 October 2022 |  |  |  | 0 |
 | Simone SCHMIEDTBAUER |  | European Parliament | Austria | last period ended 16 October 2023 |  |  |  | 0 |
-| Sira REGO |  | European Parliament | Spain | last period ended 20 November 2023 |  |  |  | 0 |
+| [Sira REGO](sira-rego-197681.md) |  | European Parliament | Spain | last period ended 20 November 2023 |  |  | 1 | 0 |
 | [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Finland | serving since 1 December 2024; 1 earlier period(s) from 4 April 2008 | 1005 |  |  | - |
 | [Ska KELLER](ska-keller-96734.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 90 |  |  | - (auto) |
 | [Sofie ERIKSSON](sofie-eriksson-257088.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Sweden | serving since 16 July 2024 | 1044 |  |  | - |
@@ -1156,10 +1156,10 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Stefan BERGER](stefan-berger-197410.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 2 July 2019 | 894 |  |  | - |
 | [Stefan KÖHLER](stefan-kohler-256973.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 16 July 2024 | 1036 |  |  | - |
 | [Ştefan MUŞOIU](stefan-musoiu-257103.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Romania | serving since 16 July 2024 | 738 |  | 1 | - |
-| [Stefania ZAMBELLI](stefania-zambelli-197586.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 89 |  |  | - (auto) |
+| [Stefania ZAMBELLI](stefania-zambelli-197586.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 89 |  | 1 | - (auto) |
 | [Stefano BONACCINI](stefano-bonaccini-257108.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Italy | serving since 16 July 2024 | 944 |  |  | - |
 | [Stefano CAVEDAGNA](stefano-cavedagna-257096.md) | European Conservatives and Reformists Group | European Parliament | Italy | serving since 16 July 2024 | 971 |  |  | + |
-| Stelios KOULOGLOU |  | European Parliament | Greece | last period ended 15 July 2024 |  |  |  | 0 |
+| [Stelios KOULOGLOU](stelios-kouloglou-130833.md) |  | European Parliament | Greece | last period ended 15 July 2024 |  |  | 1 | 0 |
 | [Stelios KYMPOUROPOULOS](stelios-kympouropoulos-197692.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 51 |  |  | - (auto) |
 | [Stéphane BIJOUX](stephane-bijoux-197551.md) |  | European Parliament | France | last period ended 15 July 2024 | 62 |  |  | - (auto) |
 | Stéphane SÉJOURNÉ |  | European Parliament | France | last period ended 11 January 2024 |  |  |  | 0 |
@@ -1168,19 +1168,19 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Stine BOSSE](stine-bosse-257020.md) | Renew Europe Group | European Parliament | Denmark | serving since 16 July 2024 | 1037 |  |  | - (auto) |
 | [Sunčana GLAVAK](suncana-glavak-202036.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Croatia | serving since 1 December 2019 | 1027 |  |  | - |
 | [Susana SOLÍS PÉREZ](susana-solis-perez-197784.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Spain | serving since 2 July 2019 | 946 |  |  | - |
-| [Susanna CECCARDI](susanna-ceccardi-197786.md) | Patriots for Europe Group | European Parliament | Italy | serving since 2 July 2019 | 1096 |  | 1 | + |
+| [Susanna CECCARDI](susanna-ceccardi-197786.md) | Patriots for Europe Group | European Parliament | Italy | serving since 2 July 2019 | 1096 |  | 2 | + |
 | Sven GIEGOLD |  | European Parliament | Germany | last period ended 15 December 2021 |  |  |  | 0 |
 | [Sven MIKSER](sven-mikser-197497.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Estonia | serving since 2 July 2019 | 1025 |  |  | - |
 | Sven SCHULZE |  | European Parliament | Germany | last period ended 28 September 2021 |  |  |  | 0 |
 | [Sven SIMON](sven-simon-197426.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Germany | serving since 2 July 2019 | 860 |  |  | - |
-| [Svenja HAHN](svenja-hahn-197444.md) | Renew Europe Group | European Parliament | Germany | serving since 2 July 2019 | 1018 |  |  | - |
-| [Sylvia LIMMER](sylvia-limmer-197483.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 77 |  |  | - (auto) |
+| [Svenja HAHN](svenja-hahn-197444.md) | Renew Europe Group | European Parliament | Germany | serving since 2 July 2019 | 1018 |  | 1 | - |
+| [Sylvia LIMMER](sylvia-limmer-197483.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 77 |  | 1 | - (auto) |
 | [Sylvie BRUNET](sylvie-brunet-197576.md) |  | European Parliament | France | last period ended 15 July 2024 | 12 |  | 1 | -- |
 | [Sylvie GUILLAUME](sylvie-guillaume-96952.md) |  | European Parliament | France | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Sylwia SPUREK](sylwia-spurek-197550.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 81 |  |  | -- |
+| [Sylwia SPUREK](sylwia-spurek-197550.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 81 |  | 1 | -- |
 | [Tamás DEUTSCH](tamas-deutsch-96826.md) | Patriots for Europe Group | European Parliament | Hungary | serving since 14 July 2009 | 483 |  |  | + |
 | [Taner KABILOV](taner-kabilov-257256.md) | European Conservatives and Reformists Group | European Parliament | Bulgaria | serving since 16 July 2024 | 796 |  |  | + |
-| Tanja FAJON |  | European Parliament | Slovenia | last period ended 12 May 2022 |  |  |  | 0 |
+| [Tanja FAJON](tanja-fajon-96911.md) |  | European Parliament | Slovenia | last period ended 12 May 2022 |  |  | 1 | 0 |
 | [Tatjana ŽDANOKA](tatjana-zdanoka-28619.md) |  | European Parliament | Latvia | last period ended 15 July 2024 | 71 |  |  | - (auto) |
 | [Teófilo SANTOS](teofilo-santos-254722.md) |  | European Parliament | Portugal | last period ended 15 July 2024 | 39 |  |  | - (auto) |
 | [Terry REINTKE](terry-reintke-103381.md) | Group of the Greens/European Free Alliance | European Parliament | Germany | serving since 1 July 2014 | 1086 |  |  | - |
@@ -1188,7 +1188,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Theodoros ZAGORAKIS](theodoros-zagorakis-125067.md) |  | European Parliament | Greece | last period ended 15 July 2024 | 41 |  |  | - (auto) |
 | [Theresa BIELOWSKI](theresa-bielowski-238674.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | Theresa GRIFFIN |  | European Parliament | GBR | last period ended 31 January 2020 |  |  |  | 0 |
-| [Thierry MARIANI](thierry-mariani-197623.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1061 |  | 1 | + |
+| [Thierry MARIANI](thierry-mariani-197623.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1061 |  | 3 | + |
 | [Thijs REUTEN](thijs-reuten-218347.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Netherlands | serving since 15 April 2021 | 1104 |  |  | - |
 | [Thomas BAJADA](thomas-bajada-256936.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Malta | serving since 16 July 2024 | 907 |  | 1 | - |
 | [Thomas GEISEL](thomas-geisel-256939.md) | Non-attached Members | European Parliament | Germany | serving since 16 July 2024 | 911 |  |  | - |
@@ -1203,11 +1203,11 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Tobias CREMER](tobias-cremer-256938.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 16 July 2024 | 999 |  |  | - |
 | [Tobiasz BOCHEŃSKI](tobiasz-bochenski-257073.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 1035 |  |  | + |
 | [Tom BERENDSEN](tom-berendsen-197778.md) |  | European Parliament | Netherlands | last period ended 22 February 2026 | 244 |  |  | - (auto) |
-| [Tom VANDENDRIESSCHE](tom-vandendriessche-185771.md) | Patriots for Europe Group | European Parliament | Belgium | serving since 2 July 2019 | 1131 |  |  | + |
+| [Tom VANDENDRIESSCHE](tom-vandendriessche-185771.md) | Patriots for Europe Group | European Parliament | Belgium | serving since 2 July 2019 | 1131 |  | 1 | + |
 | [Tom VANDENKENDELAERE](tom-vandenkendelaere-129164.md) |  | European Parliament | Belgium | last period ended 15 July 2024 | 89 |  |  | - |
 | [Tomáš KUBÍN](tomas-kubin-261038.md) | Patriots for Europe Group | European Parliament | Czechia | serving since 1 August 2024 | 952 |  |  | + |
 | [Tomas TOBÉ](tomas-tobe-197402.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Sweden | serving since 2 July 2019 | 1131 |  |  | - |
-| [Tomáš ZDECHOVSKÝ](tomas-zdechovsky-124713.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Czechia | serving since 1 July 2014 | 1076 |  |  | + |
+| [Tomáš ZDECHOVSKÝ](tomas-zdechovsky-124713.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Czechia | serving since 1 July 2014 | 1076 |  | 2 | + |
 | [Tomasz BUCZEK](tomasz-buczek-257072.md) | Patriots for Europe Group | European Parliament | Poland | serving since 16 July 2024 | 1021 |  |  | + |
 | [Tomasz FRANKOWSKI](tomasz-frankowski-197513.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 59 |  |  | - (auto) |
 | [Tomasz FROELICH](tomasz-froelich-190574.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 16 July 2024 | 1032 |  |  | + |
@@ -1215,7 +1215,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Tomislav SOKOL](tomislav-sokol-197417.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Croatia | serving since 2 July 2019 | 961 |  |  | + |
 | [Ton DIEPEVEEN](ton-diepeveen-256981.md) | Patriots for Europe Group | European Parliament | Netherlands | serving since 16 July 2024 | 791 |  |  | + |
 | [Tonino PICULA](tonino-picula-112744.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Croatia | serving since 1 April 2012 | 1121 |  |  | - |
-| [Traian BĂSESCU](traian-basescu-197671.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 77 |  |  | - (auto) |
+| [Traian BĂSESCU](traian-basescu-197671.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 77 |  | 1 | - (auto) |
 | [Tsvetelina PENKOVA](tsvetelina-penkova-197845.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Bulgaria | serving since 2 July 2019 | 816 |  |  | - |
 | [Tudor CIUHODARU](tudor-ciuhodaru-197657.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 43 |  |  | - (auto) |
 | [Udo BULLMANN](udo-bullmann-4267.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 20 July 1999 | 1037 |  |  | - |
@@ -1247,25 +1247,25 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | [Vilis KRIŠTOPANS](vilis-kristopans-256909.md) | Patriots for Europe Group | European Parliament | Latvia | serving since 16 July 2024 | 853 |  |  | + |
 | [Ville NIINISTÖ](ville-niinisto-197802.md) | Group of the Greens/European Free Alliance | European Parliament | Finland | serving since 2 July 2019 | 672 |  |  | - |
 | [Villy SØVNDAL](villy-sovndal-111412.md) | Group of the Greens/European Free Alliance | European Parliament | Denmark | serving since 16 July 2024 | 934 |  |  | - |
-| [Vincenzo SOFO](vincenzo-sofo-204334.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 4 |  |  | + (auto) |
+| [Vincenzo SOFO](vincenzo-sofo-204334.md) |  | European Parliament | Italy | last period ended 15 July 2024 | 4 |  | 2 | + (auto) |
 | [Viola VON CRAMON-TAUBADEL](viola-von-cramon-taubadel-197451.md) |  | European Parliament | Germany | last period ended 15 July 2024 | 59 |  |  | - (auto) |
 | [Virgil-Daniel POPESCU](virgil-daniel-popescu-257107.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Romania | serving since 16 July 2024 | 1007 |  |  | - |
-| [Virginie JORON](virginie-joron-197627.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1094 |  | 5 | + |
+| [Virginie JORON](virginie-joron-197627.md) | Patriots for Europe Group | European Parliament | France | serving since 2 July 2019 | 1094 |  | 10 | + |
 | [Virginijus SINKEVIČIUS](virginijus-sinkevicius-201945.md) | Group of the Greens/European Free Alliance | European Parliament | Lithuania | serving since 16 July 2024 | 898 |  |  | - |
 | [Vivien COSTANZO](vivien-costanzo-256937.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Germany | serving since 16 July 2024 | 1038 |  |  | - |
 | [Vlad GHEORGHE](vlad-gheorghe-209140.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 47 |  |  | - (auto) |
-| [Vlad VASILE-VOICULESCU](vlad-vasile-voiculescu-257112.md) | Renew Europe Group | European Parliament | Romania | serving since 16 July 2024 | 974 |  |  | - |
+| [Vlad VASILE-VOICULESCU](vlad-vasile-voiculescu-257112.md) | Renew Europe Group | European Parliament | Romania | serving since 16 July 2024 | 974 |  | 1 | - |
 | [Vlad-Marius BOTOŞ](vlad-marius-botos-197668.md) |  | European Parliament | Romania | last period ended 15 July 2024 | 89 |  |  | - (auto) |
-| [Vladimír BILČÍK](vladimir-bilcik-197771.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 88 |  |  | - (auto) |
+| [Vladimír BILČÍK](vladimir-bilcik-197771.md) |  | European Parliament | Slovakia | last period ended 15 July 2024 | 88 |  | 1 | - (auto) |
 | [Vladimir PREBILIČ](vladimir-prebilic-256813.md) | Group of the Greens/European Free Alliance | European Parliament | Slovenia | serving since 16 July 2024 | 1024 |  |  | - |
 | [Volker SCHNURRBUSCH](volker-schnurrbusch-267485.md) | Europe of Sovereign Nations Group | European Parliament | Germany | serving since 4 April 2025 | 985 |  |  | + |
 | [Vytenis Povilas ANDRIUKAITIS](vytenis-povilas-andriukaitis-119652.md) | Group of the Progressive Alliance of Socialists and Democrats in the European Parliament | European Parliament | Lithuania | serving since 16 July 2024 | 926 |  |  | - |
 | [Waldemar BUDA](waldemar-buda-99878.md) | European Conservatives and Reformists Group | European Parliament | Poland | serving since 16 July 2024 | 793 |  |  | + |
 | [Waldemar TOMASZEWSKI](waldemar-tomaszewski-96697.md) | European Conservatives and Reformists Group | European Parliament | Lithuania | serving since 14 July 2009 | 789 |  |  | + |
 | [Willemien KONING](willemien-koning-276060.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Netherlands | serving since 3 March 2026 | 879 |  |  | - |
-| [Witold Jan WASZCZYKOWSKI](witold-jan-waszczykowski-197566.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 90 |  |  | - (auto) |
+| [Witold Jan WASZCZYKOWSKI](witold-jan-waszczykowski-197566.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 90 |  | 1 | - (auto) |
 | [Witold PAHL](witold-pahl-250235.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 90 |  |  | - (auto) |
-| [Włodzimierz CIMOSZEWICZ](wlodzimierz-cimoszewicz-197507.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
+| [Włodzimierz CIMOSZEWICZ](wlodzimierz-cimoszewicz-197507.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  | 1 | - (auto) |
 | [Włodzimierz KARPIŃSKI](wlodzimierz-karpinski-250237.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 87 |  |  | - (auto) |
 | [Wolfram PIRCHNER](wolfram-pirchner-249443.md) |  | European Parliament | Austria | last period ended 15 July 2024 | 89 |  |  | - (auto) |
 | [Wouter BEKE](wouter-beke-256887.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Belgium | serving since 16 July 2024 | 1028 |  |  | - |
@@ -1277,7 +1277,7 @@ Store read 28 November 2026. 1274 member(s) listed (sitting, or with a record), 
 | Zbigniew KUŹMIUK |  | European Parliament | Poland | last period ended 18 October 2023 |  |  |  | 0 |
 | [Zdzisław KRASNODĘBSKI](zdzislaw-krasnodebski-124891.md) |  | European Parliament | Poland | last period ended 15 July 2024 | 59 |  |  | + (auto) |
 | [Željana ZOVKO](zeljana-zovko-185341.md) | Group of the European People's Party (Christian Democrats) | European Parliament | Croatia | serving since 24 October 2016 | 945 |  |  | - |
-| [Zoltán TARR](zoltan-tarr-256863.md) |  | European Parliament | Hungary | last period ended 8 May 2026 | 35 |  |  | + (auto) |
+| [Zoltán TARR](zoltan-tarr-256863.md) |  | European Parliament | Hungary | last period ended 8 May 2026 | 35 |  |  | - (auto) |
 | [Zsuzsanna BORVENDÉG](zsuzsanna-borvendeg-257457.md) | Europe of Sovereign Nations Group | European Parliament | Hungary | serving since 16 July 2024 | 1026 |  |  | + |
 
 ## Votes against their party's majority on our ground
@@ -1286,65 +1286,64 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 
 | Member | Party | Against | Of votes with a line | Latest |
 |---|---|---|---|---|
-| [Maria ZACHARIA](maria-zacharia-256955.md) | NI | 419 | 912 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
-| [Kostas PAPADAKIS](kostas-papadakis-125093.md) | NI | 304 | 745 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Lefteris NIKOLAOU-ALAVANOS](lefteris-nikolaou-alavanos-197734.md) | NI | 301 | 732 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Malika SOREL](malika-sorel-256871.md) | NI | 290 | 730 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
-| [Sibylle BERG](sibylle-berg-256960.md) | NI | 275 | 617 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
-| [Branko GRIMS](branko-grims-220908.md) | NI | 272 | 822 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Maria ZACHARIA](maria-zacharia-256955.md) | NI | 413 | 908 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Kostas PAPADAKIS](kostas-papadakis-125093.md) | NI | 298 | 741 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Lefteris NIKOLAOU-ALAVANOS](lefteris-nikolaou-alavanos-197734.md) | NI | 295 | 728 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Malika SOREL](malika-sorel-256871.md) | NI | 291 | 726 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Sibylle BERG](sibylle-berg-256960.md) | NI | 269 | 613 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Branko GRIMS](branko-grims-220908.md) | PfE | 267 | 824 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Miriam LEXMANN](miriam-lexmann-204336.md) | PPE | 266 | 947 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
-| [Taner KABILOV](taner-kabilov-257256.md) | ECR | 227 | 736 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Taner KABILOV](taner-kabilov-257256.md) | ECR | 228 | 737 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Christophe GOMART](christophe-gomart-256919.md) | PPE | 226 | 863 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Fernand KARTHEISER](fernand-kartheiser-256900.md) | NI | 225 | 865 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Fernand KARTHEISER](fernand-kartheiser-256900.md) | NI | 223 | 862 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Milan ZVER](milan-zver-96933.md) | PPE | 221 | 997 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Martin SONNEBORN](martin-sonneborn-124834.md) | NI | 212 | 701 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Martin SONNEBORN](martin-sonneborn-124834.md) | NI | 206 | 697 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Tomislav SOKOL](tomislav-sokol-197417.md) | PPE | 203 | 933 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Zala ČERNILEC TOMAŠIČ](zala-cernilec-tomasic-256814.md) | PPE | 196 | 873 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Alvise PÉREZ](alvise-perez-257019.md) | NI | 194 | 573 | 7 Oct 2026: Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans… |
 | [François-Xavier BELLAMY](francois-xavier-bellamy-197534.md) | PPE | 190 | 929 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Nikolaos ANADIOTIS](nikolaos-anadiotis-256858.md) | NI | 188 | 836 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Nikolaos ANADIOTIS](nikolaos-anadiotis-256858.md) | NI | 189 | 834 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Henrik DAHL](henrik-dahl-257028.md) | PPE | 180 | 996 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital W - A… |
-| [Grzegorz BRAUN](grzegorz-braun-257067.md) | NI | 170 | 624 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Grzegorz BRAUN](grzegorz-braun-257067.md) | NI | 171 | 622 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md) | PPE | 170 | 992 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Georgiana TEODORESCU](georgiana-teodorescu-257116.md) | ECR | 167 | 851 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Luis-Vicențiu LAZARUS](luis-vicentiu-lazarus-257118.md) | NI | 167 | 676 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Nadine MORANO](nadine-morano-72779.md) | PPE | 166 | 952 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Luis-Vicențiu LAZARUS](luis-vicentiu-lazarus-257118.md) | NI | 165 | 680 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Alice TEODORESCU MÅWE](alice-teodorescu-mawe-257089.md) | PPE | 162 | 804 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Assita KANKO](assita-kanko-197469.md) | ECR | 160 | 732 | 25 Nov 2026: Towards an EU strategy to protect and strengthen the international justice syst… |
 | [Massimiliano SALINI](massimiliano-salini-125670.md) | PPE | 160 | 1032 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - Recital… |
 | [Ondřej KNOTEK](ondrej-knotek-197528.md) | PfE | 160 | 712 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Kris VAN DIJCK](kris-van-dijck-256884.md) | ECR | 158 | 765 | 25 Nov 2026: Towards an EU strategy to protect and strengthen the international justice syst… |
 | [Romana TOMC](romana-tomc-125104.md) | PPE | 154 | 1088 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital W - A… |
-| [Fidias PANAYIOTOU](fidias-panayiotou-256989.md) | NI | 153 | 627 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
-| [Nikola BARTŮŠEK](nikola-bartusek-256852.md) | ECR | 151 | 807 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Nikola BARTŮŠEK](nikola-bartusek-256852.md) | ECR | 152 | 808 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Fidias PANAYIOTOU](fidias-panayiotou-256989.md) | NI | 151 | 624 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Emmanouil FRAGKOS](emmanouil-fragkos-198490.md) | ECR | 150 | 952 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Aurelijus VERYGA](aurelijus-veryga-256811.md) | ECR | 148 | 747 | 25 Nov 2026: Towards an EU strategy to protect and strengthen the international justice syst… |
 | [Ondřej KRUTÍLEK](ondrej-krutilek-256845.md) | ECR | 148 | 928 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
-| [Aurelijus VERYGA](aurelijus-veryga-256811.md) | ECR | 147 | 746 | 25 Nov 2026: Towards an EU strategy to protect and strengthen the international justice syst… |
-| [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md) | ECR | 144 | 869 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md) | ECR | 144 | 870 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Alex AGIUS SALIBA](alex-agius-saliba-197403.md) | S&D | 142 | 841 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Reinis POZŅAKS](reinis-poznaks-256907.md) | ECR | 141 | 926 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Veronika VRECIONOVÁ](veronika-vrecionova-197552.md) | ECR | 139 | 834 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Ilia LAZAROV](ilia-lazarov-257261.md) | PPE | 138 | 860 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Jessika VAN LEEUWEN](jessika-van-leeuwen-256983.md) | ECR | 138 | 872 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Branislav ONDRUŠ](branislav-ondrus-257018.md) | NI | 135 | 706 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Matej TONIN](matej-tonin-219652.md) | PPE | 135 | 1011 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
-| [Charlie WEIMERS](charlie-weimers-123562.md) | ECR | 131 | 966 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
+| [Branislav ONDRUŠ](branislav-ondrus-257018.md) | NI | 132 | 703 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Charlie WEIMERS](charlie-weimers-123562.md) | ECR | 131 | 967 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Jaroslav BŽOCH](jaroslav-bzoch-220840.md) | PfE | 131 | 781 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Rihards KOLS](rihards-kols-220871.md) | ECR | 130 | 921 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Jana NAGYOVÁ](jana-nagyova-256843.md) | PfE | 128 | 827 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Kristoffer STORM](kristoffer-storm-257025.md) | ECR | 128 | 896 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Beatrice TIMGREN](beatrice-timgren-257090.md) | ECR | 125 | 930 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
-| [Dick ERIXON](dick-erixon-257091.md) | ECR | 125 | 935 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
+| [Kristoffer STORM](kristoffer-storm-257025.md) | ECR | 128 | 897 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Beatrice TIMGREN](beatrice-timgren-257090.md) | ECR | 125 | 931 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
+| [Dick ERIXON](dick-erixon-257091.md) | ECR | 125 | 936 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Sander SMIT](sander-smit-125325.md) | ECR | 125 | 830 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Elena YONCHEVA](elena-yoncheva-197842.md) | ECR | 122 | 415 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Michael MCNAMARA](michael-mcnamara-257300.md) | Renew | 122 | 852 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Loránt VINCZE](lorant-vincze-98582.md) | PPE | 118 | 955 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Erik KALIŇÁK](erik-kalinak-257007.md) | NI | 117 | 862 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Judita LAŠŠÁKOVÁ](judita-lassakova-198373.md) | NI | 117 | 749 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Adrian-George AXINIA](adrian-george-axinia-257117.md) | ECR | 116 | 906 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Judita LAŠŠÁKOVÁ](judita-lassakova-198373.md) | NI | 116 | 753 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Niels Flemming HANSEN](niels-flemming-hansen-257033.md) | PPE | 116 | 982 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Ondřej DOSTÁL](ondrej-dostal-256851.md) | NI | 116 | 782 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
-| [Erik KALIŇÁK](erik-kalinak-257007.md) | NI | 115 | 865 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Jaroslava POKORNÁ JERMANOVÁ](jaroslava-pokorna-jermanova-256844.md) | PfE | 115 | 681 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Ondřej DOSTÁL](ondrej-dostal-256851.md) | NI | 115 | 778 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Nils UŠAKOVS](nils-usakovs-197810.md) | S&D | 114 | 917 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Sarah KNAFO](sarah-knafo-256924.md) | ESN | 114 | 873 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Enikő GYŐRI](eniko-gyori-96830.md) | PfE | 113 | 811 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
@@ -1354,15 +1353,15 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Céline IMART](celine-imart-256918.md) | PPE | 111 | 910 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Gheorghe PIPEREA](gheorghe-piperea-257115.md) | ECR | 111 | 873 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Kateřina KONEČNÁ](katerina-konecna-23699.md) | PfE | 111 | 880 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
-| [Katarína ROTH NEVEĎALOVÁ](katarina-roth-nevedalova-96653.md) | NI | 109 | 925 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Katarína ROTH NEVEĎALOVÁ](katarina-roth-nevedalova-96653.md) | NI | 110 | 922 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Nicolas BAY](nicolas-bay-124760.md) | ECR | 109 | 1026 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Laurence TROCHU](laurence-trochu-256925.md) | ECR | 107 | 967 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Galato ALEXANDRAKI](galato-alexandraki-256956.md) | ECR | 106 | 788 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
-| [Geadis GEADI](geadis-geadi-256986.md) | ECR | 104 | 900 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Geadis GEADI](geadis-geadi-256986.md) | ECR | 105 | 901 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Diana IOVANOVICI ŞOŞOACĂ](diana-iovanovici-sosoaca-257120.md) | NI | 102 | 418 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Isabelle LE CALLENNEC](isabelle-le-callennec-256920.md) | PPE | 102 | 911 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital W - A… |
 | [Johan VAN OVERTVELDT](johan-van-overtveldt-125106.md) | ECR | 102 | 592 | 25 Nov 2026: Towards an EU strategy to protect and strengthen the international justice syst… |
 | [Roberts ZĪLE](roberts-zile-28615.md) | ECR | 102 | 837 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Diana IOVANOVICI ŞOŞOACĂ](diana-iovanovici-sosoaca-257120.md) | NI | 101 | 421 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Klara DOSTALOVA](klara-dostalova-256853.md) | PfE | 101 | 606 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Ivan DAVID](ivan-david-197556.md) | ESN | 100 | 831 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Jörgen WARBORN](jorgen-warborn-197405.md) | PPE | 100 | 1101 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 37 -… |
@@ -1376,26 +1375,26 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Davor Ivo STIER](davor-ivo-stier-119435.md) | PPE | 94 | 908 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Petras GRAŽULIS](petras-grazulis-256808.md) | ESN | 93 | 775 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Željana ZOVKO](zeljana-zovko-185341.md) | PPE | 92 | 938 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Cristian TERHEŞ](cristian-terhes-197655.md) | ECR | 89 | 765 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
+| [Cristian TERHEŞ](cristian-terhes-197655.md) | ECR | 90 | 766 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Lukas SIEPER](lukas-sieper-256971.md) | Renew | 89 | 962 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Claudiu-Richard TÂRZIU](claudiu-richard-tarziu-257114.md) | ECR | 88 | 854 | 12 Nov 2026: Ukrainian children forcibly deported to Russia or living in Russian-occupied te… |
-| [Michael VON DER SCHULENBURG](michael-von-der-schulenburg-256966.md) | NI | 88 | 741 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Tomáš KUBÍN](tomas-kubin-261038.md) | PfE | 88 | 775 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Jan FARSKÝ](jan-farsky-256840.md) | PPE | 85 | 860 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Michael VON DER SCHULENBURG](michael-von-der-schulenburg-256966.md) | NI | 85 | 739 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Isabel BENJUMEA BENJUMEA](isabel-benjumea-benjumea-197679.md) | PPE | 84 | 1059 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Jan-Peter WARNKE](jan-peter-warnke-256967.md) | NI | 84 | 737 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Ruth FIRMENICH](ruth-firmenich-25758.md) | NI | 84 | 773 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Monika BEŇOVÁ](monika-benova-23868.md) | NI | 83 | 658 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Fabio DE MASI](fabio-de-masi-124858.md) | NI | 82 | 758 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Monika BEŇOVÁ](monika-benova-23868.md) | NI | 84 | 654 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Arba KOKALARI](arba-kokalari-197406.md) | PPE | 81 | 1034 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 37 -… |
+| [Jan-Peter WARNKE](jan-peter-warnke-256967.md) | NI | 81 | 735 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Ruth FIRMENICH](ruth-firmenich-25758.md) | NI | 81 | 771 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [András GYÜRK](andras-gyurk-23816.md) | PfE | 80 | 809 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Fabio DE MASI](fabio-de-masi-124858.md) | NI | 79 | 756 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Ľuboš BLAHA](lubos-blaha-257005.md) | NI | 79 | 822 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Pablo ARIAS ECHEVERRÍA](pablo-arias-echeverria-96808.md) | PPE | 79 | 1036 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Annamária VICSEK](annamaria-vicsek-256859.md) | PfE | 78 | 776 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Antoni COMÍN I OLIVERES](antoni-comin-i-oliveres-202352.md) | NI | 78 | 191 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Bartłomiej SIENKIEWICZ](bartlomiej-sienkiewicz-86057.md) | PPE | 78 | 917 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20 -… |
 | [Jadwiga WIŚNIEWSKA](jadwiga-wisniewska-124877.md) | ECR | 78 | 994 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Ľuboš BLAHA](lubos-blaha-257005.md) | NI | 78 | 825 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Marieke EHLERS](marieke-ehlers-192254.md) | PfE | 77 | 953 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Antoni COMÍN I OLIVERES](antoni-comin-i-oliveres-202352.md) | NI | 76 | 188 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Ernő SCHALLER-BAROSS](erno-schaller-baross-213330.md) | PfE | 76 | 676 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Gerolf ANNEMANS](gerolf-annemans-124973.md) | PfE | 76 | 959 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Christine SINGER](christine-singer-256946.md) | Renew | 75 | 970 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
@@ -1416,6 +1415,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Niels FUGLSANG](niels-fuglsang-101585.md) | S&D | 70 | 958 | 12 Nov 2026: Union Civil Protection Mechanism and Union support for health emergency prepare… |
 | [Sebastian KRUIS](sebastian-kruis-256996.md) | PfE | 70 | 898 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Alexandr VONDRA](alexandr-vondra-197537.md) | ECR | 69 | 802 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
+| [Elena YONCHEVA](elena-yoncheva-197842.md) | NI | 69 | 177 | 7 Jul 2026: Recommendation on the changing geopolitical situation in East Asia and the need… |
 | [Emil RADEV](emil-radev-124850.md) | PPE | 69 | 837 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - After § 37 -… |
 | [György HÖLVÉNYI](gyorgy-holvenyi-124715.md) | PfE | 69 | 645 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Jonas SJÖSTEDT](jonas-sjostedt-2268.md) | The Left | 69 | 930 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
@@ -1441,9 +1441,8 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Nicolás PASCUAL DE LA PARTE](nicolas-pascual-de-la-parte-257040.md) | PPE | 64 | 890 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Anna Maria CISINT](anna-maria-cisint-257131.md) | PfE | 63 | 847 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [David CASA](david-casa-28122.md) | PPE | 63 | 1102 | 8 Oct 2026: The need for an EU strategy to counter Islamist entryism and the influence of t… |
-| [Friedrich PÜRNER](friedrich-purner-256969.md) | NI | 62 | 532 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Friedrich PÜRNER](friedrich-purner-256969.md) | NI | 63 | 530 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Radan KANEV](radan-kanev-197839.md) | PPE | 62 | 794 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
-| [Thomas GEISEL](thomas-geisel-256939.md) | NI | 62 | 641 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Bart GROOTHUIS](bart-groothuis-197780.md) | Renew | 61 | 906 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Engin EROGLU](engin-eroglu-197430.md) | Renew | 61 | 1017 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Estelle CEULEMANS](estelle-ceulemans-256880.md) | S&D | 61 | 1007 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
@@ -1454,6 +1453,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Gabriel MATO](gabriel-mato-96936.md) | PPE | 60 | 1000 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Juan Carlos GIRAUTA VIDAL](juan-carlos-girauta-vidal-125052.md) | PfE | 60 | 807 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
 | [Loucas FOURLAS](loucas-fourlas-197414.md) | PPE | 60 | 583 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20 -… |
+| [Thomas GEISEL](thomas-geisel-256939.md) | NI | 60 | 639 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Dariusz JOŃSKI](dariusz-jonski-257031.md) | PPE | 59 | 1009 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Kamila GASIUK-PIHOWICZ](kamila-gasiuk-pihowicz-257032.md) | PPE | 59 | 1016 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Luděk NIEDERMAYER](ludek-niedermayer-124701.md) | PPE | 59 | 1037 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
@@ -1490,7 +1490,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [André ROUGÉ](andre-rouge-197690.md) | PfE | 52 | 930 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Andrey NOVAKOV](andrey-novakov-107212.md) | PPE | 52 | 801 | 25 Nov 2026: EU-Syria political relations - A10-0278/2026 - Nathalie Loiseau - Recital N - A… |
 | [Bartosz ARŁUKOWICZ](bartosz-arlukowicz-197492.md) | PPE | 52 | 972 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
-| [Jaak MADISON](jaak-madison-197493.md) | ECR | 52 | 909 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
+| [Jaak MADISON](jaak-madison-197493.md) | ECR | 52 | 910 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Li ANDERSSON](li-andersson-256805.md) | The Left | 52 | 888 | 12 Nov 2026: Ukrainian children forcibly deported to Russia or living in Russian-occupied te… |
 | [Rachel BLOM](rachel-blom-256998.md) | PfE | 52 | 778 | 8 Oct 2026: The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 7 - Am 10 |
 | [Susanna CECCARDI](susanna-ceccardi-197786.md) | PfE | 52 | 978 | 26 Nov 2026: Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao… |
@@ -1579,13 +1579,13 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Raffaele STANCANELLI](raffaele-stancanelli-197825.md) | PfE | 41 | 629 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Antonín STANĚK](antonin-stanek-272024.md) | PfE | 40 | 788 | 26 Nov 2026: Case of Paata Burchuladze and political prisoners under the Georgian Dream Regi… |
 | [Asger CHRISTENSEN](asger-christensen-197558.md) | Renew | 40 | 945 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Ivaylo VALCHEV](ivaylo-valchev-257258.md) | ECR | 40 | 891 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Kosma ZŁOTOWSKI](kosma-zlotowski-124884.md) | ECR | 40 | 1043 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Maria WALSH](maria-walsh-197863.md) | PPE | 40 | 571 | 8 Jul 2026: The impact of the 1974 Turkish invasion on Cypriot women and girls, and the cri… |
 | [Nora JUNCO GARCÍA](nora-junco-garcia-257022.md) | ECR | 40 | 923 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Vilis KRIŠTOPANS](vilis-kristopans-256909.md) | PfE | 40 | 753 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Anna ZALEWSKA](anna-zalewska-197572.md) | ECR | 39 | 1035 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Cecilia STRADA](cecilia-strada-257101.md) | S&D | 39 | 1000 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
-| [Ivaylo VALCHEV](ivaylo-valchev-257258.md) | ECR | 39 | 890 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Laurence FARRENG](laurence-farreng-197589.md) | Renew | 39 | 1046 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 29 -… |
 | [Liudas MAŽYLIS](liudas-mazylis-197841.md) | PPE | 39 | 971 | 17 Sep 2026: Impact of social media and the online environment on young people - A10-0220/20… |
 | [Mika AALTOLA](mika-aaltola-256810.md) | PPE | 39 | 903 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35/3:… |
@@ -1614,12 +1614,12 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Piotr MÜLLER](piotr-muller-257080.md) | ECR | 36 | 786 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Roberto VANNACCI](roberto-vannacci-257125.md) | ESN | 36 | 932 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 30 -… |
 | [Tonino PICULA](tonino-picula-112744.md) | S&D | 36 | 1103 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
+| [Beata SZYDŁO](beata-szydlo-197553.md) | ECR | 35 | 950 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Biljana BORZAN](biljana-borzan-112748.md) | S&D | 35 | 987 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Christian EHLER](christian-ehler-28226.md) | PPE | 35 | 850 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Inese VAIDERE](inese-vaidere-28617.md) | PPE | 35 | 1067 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Marc TARABELLA](marc-tarabella-29579.md) | NI | 35 | 84 | 24 Apr 2024: Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rul… |
 | [Maria Angela DANZÌ](maria-angela-danzi-239258.md) | NI | 35 | 79 | 24 Apr 2024: Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rul… |
-| [Beata SZYDŁO](beata-szydlo-197553.md) | ECR | 34 | 949 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Herbert DORFMANN](herbert-dorfmann-96787.md) | PPE | 34 | 1111 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35/3:… |
 | [Isabel WISELER-LIMA](isabel-wiseler-lima-197421.md) | PPE | 34 | 1043 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Peter LIESE](peter-liese-1927.md) | PPE | 34 | 804 | 16 Sep 2026: Gender inequalities in health, specifically as regards gender-specific conditio… |
@@ -1796,7 +1796,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Raphaël GLUCKSMANN](raphael-glucksmann-197694.md) | S&D | 21 | 735 | 7 Oct 2026: Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans… |
 | [Sandro GOZI](sandro-gozi-204419.md) | Renew | 21 | 1022 | 8 Oct 2026: The need for an EU strategy to counter Islamist entryism and the influence of t… |
 | [Stefan BERGER](stefan-berger-197410.md) | PPE | 21 | 881 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
-| [Stephen Nikola BARTULICA](stephen-nikola-bartulica-257000.md) | ECR | 21 | 866 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
+| [Stephen Nikola BARTULICA](stephen-nikola-bartulica-257000.md) | ECR | 21 | 867 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Willemien KONING](willemien-koning-276060.md) | PPE | 21 | 868 | 12 Nov 2026: Ukrainian children forcibly deported to Russia or living in Russian-occupied te… |
 | [Adnan DIBRANI](adnan-dibrani-257087.md) | S&D | 20 | 1005 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - Recital… |
 | [Clara PONSATÍ OBIOLS](clara-ponsati-obiols-204443.md) | NI | 20 | 28 | 24 Apr 2024: Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rul… |
@@ -1843,7 +1843,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Marc ANGEL](marc-angel-202073.md) | S&D | 18 | 1093 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Nicolás GONZÁLEZ CASARES](nicolas-gonzalez-casares-197718.md) | S&D | 18 | 998 | 25 Nov 2026: Speeding-up environmental assessments (Omnibus VIII on environmental legislatio… |
 | [Paulo CUNHA](paulo-cunha-257078.md) | PPE | 18 | 971 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 20 -… |
-| [Sergio BERLATO](sergio-berlato-4746.md) | ECR | 18 | 978 | 7 Oct 2026: Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans… |
+| [Sergio BERLATO](sergio-berlato-4746.md) | ECR | 18 | 979 | 7 Oct 2026: Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans… |
 | [Sofie ERIKSSON](sofie-eriksson-257088.md) | S&D | 18 | 1007 | 12 Nov 2026: Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - Recital… |
 | [Victor NEGRESCU](victor-negrescu-88882.md) | S&D | 18 | 772 | 25 Nov 2026: Placing on the market of genetically modified micro-organisms and the processin… |
 | [Waldemar TOMASZEWSKI](waldemar-tomaszewski-96697.md) | ECR | 18 | 729 | 8 Oct 2026: The need for an EU strategy to counter Islamist entryism and the influence of t… |
@@ -2277,11 +2277,11 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 
 Committees, cross-party groups and declared interests whose NAME the config reads as on our ground (config/member-intel-groups.yaml), with the members the parliament records in them. Membership is not a stance.
 
-- **Intergroup on Children’s Rights** (cross-party; the Intergroup on Children's Rights; 98 member(s)): [Adrián VÁZQUEZ LÁZARA](adrian-vazquez-lazara-204400.md), [Alberico GAMBINO](alberico-gambino-257097.md), [Alessandro ZAN](alessandro-zan-257106.md), [Alex AGIUS SALIBA](alex-agius-saliba-197403.md), [Angelika NIEBLER](angelika-niebler-4289.md), [Antonella SBERNA](antonella-sberna-257113.md), [Antonio LÓPEZ-ISTÚRIZ WHITE](antonio-lopez-isturiz-white-28399.md), [Aodhán Ó RÍORDÁIN](aodhan-o-riordain-257238.md), [Billy KELLEHER](billy-kelleher-197818.md), [Brando BENIFEI](brando-benifei-124867.md), [Camilla LAURETI](camilla-laureti-230085.md), [Carolina MORACE](carolina-morace-257140.md), [Catarina MARTINS](catarina-martins-257063.md), [Catarina VIEIRA](catarina-vieira-257437.md), [Caterina CHINNICI](caterina-chinnici-124861.md), [Cecilia STRADA](cecilia-strada-257101.md), [César LUENA](cesar-luena-197721.md), [Charles GOERENS](charles-goerens-840.md), [Christophe GRUDLER](christophe-grudler-197557.md), [David CASA](david-casa-28122.md), [David CORMAND](david-cormand-197503.md), [Denis NESCI](denis-nesci-239260.md), [Diana RIBA I GINER](diana-riba-i-giner-197832.md), [Dolors MONTSERRAT](dolors-montserrat-197711.md), [Elissavet VOZEMBERG-VRIONIDI](elissavet-vozemberg-vrionidi-125065.md), [Emma RAFOWICZ](emma-rafowicz-256902.md), [Esteban GONZÁLEZ PONS](esteban-gonzalez-pons-125027.md), [Estrella GALÁN](estrella-galan-257012.md), [Evelyn REGNER](evelyn-regner-96998.md), [Evin INCIR](evin-incir-197392.md), [Francisco José MILLÁN MON](francisco-jose-millan-mon-28400.md), [Giorgio GORI](giorgio-gori-257102.md), [Giorgos GEORGIOU](giorgos-georgiou-197416.md), [Hanna GEDIN](hanna-gedin-257092.md), [Heléne FRITZON](helene-fritzon-197391.md), [Hilde VAUTMANS](hilde-vautmans-130100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Ingeborg TER LAAK](ingeborg-ter-laak-256968.md), [Ioan-Rareş BOGDAN](ioan-rares-bogdan-197636.md), [Iratxe GARCÍA PÉREZ](iratxe-garcia-perez-28298.md), [Irene MONTERO](irene-montero-245770.md), [Isabel BENJUMEA BENJUMEA](isabel-benjumea-benjumea-197679.md), [Isabel SERRA SÁNCHEZ](isabel-serra-sanchez-257009.md), [Jeroen LENAERS](jeroen-lenaers-95074.md), [Jessica POLFJÄRD](jessica-polfjard-197404.md), [Juan Ignacio ZOIDO ÁLVAREZ](juan-ignacio-zoido-alvarez-197621.md), [Jussi SARAMO](jussi-saramo-127766.md), [Karin KARLSBRO](karin-karlsbro-197401.md), [Kathleen FUNCHION](kathleen-funchion-257299.md), [Katrin LANGENSIEPEN](katrin-langensiepen-197461.md), [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md), [Lara WOLTERS](lara-wolters-5392.md), [Laurence FARRENG](laurence-farreng-197589.md), [Leire PAJÍN](leire-pajin-256993.md), [Lena SCHILLING](lena-schilling-256833.md), [Li ANDERSSON](li-andersson-256805.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Loucas FOURLAS](loucas-fourlas-197414.md), [Lynn BOYLAN](lynn-boylan-124984.md), [Majdouline SBAI](majdouline-sbai-256917.md), [Manuela RIPA](manuela-ripa-206158.md), [Marco TARQUINIO](marco-tarquinio-257160.md), [Maria GUZENINA](maria-guzenina-256803.md), [Maria NOICHL](maria-noichl-124836.md), [Marie TOUSSAINT](marie-toussaint-97236.md), [Marion WALSMANN](marion-walsmann-197429.md), [Martin HOJSÍK](martin-hojsik-197770.md), [Matjaž NEMEC](matjaz-nemec-233862.md), [Merja KYLLÖNEN](merja-kyllonen-124736.md), [Mohammed CHAHIM](mohammed-chahim-197782.md), [Mounir SATOURI](mounir-satouri-197500.md), [Murielle LAURENT](murielle-laurent-256899.md), [Nathalie LOISEAU](nathalie-loiseau-197494.md), [Nicola PROCACCINI](nicola-procaccini-197820.md), [Nicola ZINGARETTI](nicola-zingaretti-28419.md), [Niels GEUKING](niels-geuking-251874.md), [Özlem DEMIREL](ozlem-demirel-197468.md), [Pasquale TRIDICO](pasquale-tridico-257133.md), [Pilar DEL CASTILLO VERA](pilar-del-castillo-vera-28390.md), [Pina PICIERNO](pina-picierno-124846.md), [Raquel GARCÍA HERMIDA-VAN DER WALLE](raquel-garcia-hermida-van-der-walle-256970.md), [Robert BIEDROŃ](robert-biedron-197498.md), [Romana TOMC](romana-tomc-125104.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Sandra GÓMEZ LÓPEZ](sandra-gomez-lopez-256997.md), [Sandro GOZI](sandro-gozi-204419.md), [Sandro RUOTOLO](sandro-ruotolo-257170.md), [Saskia BRICMONT](saskia-bricmont-197470.md), [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md), [Stefano BONACCINI](stefano-bonaccini-257108.md), [Stéphanie YON-COURTIN](stephanie-yon-courtin-197581.md), [Susana SOLÍS PÉREZ](susana-solis-perez-197784.md), [Thomas PELLERIN-CARLIN](thomas-pellerin-carlin-256903.md), [Thomas WAITZ](thomas-waitz-190464.md), [Tineke STRIK](tineke-strik-197772.md), [Tomas TOBÉ](tomas-tobe-197402.md), [Vicent MARZÀ IBÁÑEZ](vicent-marza-ibanez-257016.md), [Ville NIINISTÖ](ville-niinisto-197802.md).
-- **Intergroup on LGBTIQ+** (cross-party; the Intergroup on LGBTIQ+; 76 member(s)): [Alessandro ZAN](alessandro-zan-257106.md), [Alicia HOMS GINEL](alicia-homs-ginel-122978.md), [Ana MIRANDA PAZ](ana-miranda-paz-24942.md), [Anna STROLENBERG](anna-strolenberg-256990.md), [Annalisa CORRADO](annalisa-corrado-257169.md), [Aurore LALUCQ](aurore-lalucq-197697.md), [Benedetta SCUDERI](benedetta-scuderi-257139.md), [Birgit SIPPEL](birgit-sippel-96932.md), [Brando BENIFEI](brando-benifei-124867.md), [Carolina MORACE](carolina-morace-257140.md), [Catarina MARTINS](catarina-martins-257063.md), [Catarina VIEIRA](catarina-vieira-257437.md), [Cecilia STRADA](cecilia-strada-257101.md), [Christophe CLERGEAU](christophe-clergeau-245018.md), [Cynthia NÍ MHURCHÚ](cynthia-ni-mhurchu-257301.md), [Daniel ATTARD](daniel-attard-256934.md), [Danilo DELLA VALLE](danilo-della-valle-257155.md), [Dario TAMBURRANO](dario-tamburrano-124813.md), [Diana RIBA I GINER](diana-riba-i-giner-197832.md), [Eleonora MELETI](eleonora-meleti-256943.md), [Elisabeth GROSSMANN](elisabeth-grossmann-256830.md), [Elżbieta Katarzyna ŁUKACIJEWSKA](elzbieta-katarzyna-lukacijewska-96791.md), [Emma FOURREAU](emma-fourreau-256913.md), [Emma RAFOWICZ](emma-rafowicz-256902.md), [Estrella GALÁN](estrella-galan-257012.md), [Evelyn REGNER](evelyn-regner-96998.md), [Gaetano PEDULLA'](gaetano-pedulla-257126.md), [Giuseppe ANTOCI](giuseppe-antoci-257138.md), [Gordan BOSANAC](gordan-bosanac-256995.md), [Hanna GEDIN](hanna-gedin-257092.md), [Hilde VAUTMANS](hilde-vautmans-130100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Irene TINAGLI](irene-tinagli-197591.md), [Jussi SARAMO](jussi-saramo-127766.md), [Kai TEGETHOFF](kai-tegethoff-256965.md), [Karin KARLSBRO](karin-karlsbro-197401.md), [Kathleen VAN BREMPT](kathleen-van-brempt-5729.md), [Katrin LANGENSIEPEN](katrin-langensiepen-197461.md), [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md), [Kira Marie PETER-HANSEN](kira-marie-peter-hansen-197573.md), [Klára DOBREV](klara-dobrev-197579.md), [Lena SCHILLING](lena-schilling-256833.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Lucia YAR](lucia-yar-257011.md), [Lynn BOYLAN](lynn-boylan-124984.md), [Maria NOICHL](maria-noichl-124836.md), [Maria WALSH](maria-walsh-197863.md), [Maria ZACHARIA](maria-zacharia-256955.md), [Marianne VIND](marianne-vind-199941.md), [Marie TOUSSAINT](marie-toussaint-97236.md), [Marina KALJURAND](marina-kaljurand-197491.md), [Mario FURORE](mario-furore-197795.md), [Marko VEŠLIGAJ](marko-vesligaj-260035.md), [Matjaž NEMEC](matjaz-nemec-233862.md), [Merja KYLLÖNEN](merja-kyllonen-124736.md), [Michael BLOSS](michael-bloss-197449.md), [Moritz KÖRNER](moritz-korner-197445.md), [Pasquale TRIDICO](pasquale-tridico-257133.md), [Per CLAUSEN](per-clausen-257023.md), [Pina PICIERNO](pina-picierno-124846.md), [Raphaël GLUCKSMANN](raphael-glucksmann-197694.md), [Raquel GARCÍA HERMIDA-VAN DER WALLE](raquel-garcia-hermida-van-der-walle-256970.md), [Reinier VAN LANSCHOT](reinier-van-lanschot-256978.md), [Robert BIEDROŃ](robert-biedron-197498.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Saskia BRICMONT](saskia-bricmont-197470.md), [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md), [Sophie WILMÈS](sophie-wilmes-220801.md), [Terry REINTKE](terry-reintke-103381.md), [Thijs REUTEN](thijs-reuten-218347.md), [Thomas BAJADA](thomas-bajada-256936.md), [Tomas TOBÉ](tomas-tobe-197402.md), [Valentina PALMISANO](valentina-palmisano-257135.md), [Vicent MARZÀ IBÁÑEZ](vicent-marza-ibanez-257016.md), [Ville NIINISTÖ](ville-niinisto-197802.md), [Vivien COSTANZO](vivien-costanzo-256937.md).
-- **Intergroup on Demography** (cross-party; the Intergroup on Demography (family and birth-rate policy); 34 member(s)): [Andi CRISTEA](andi-cristea-40224.md), [Antonella SBERNA](antonella-sberna-257113.md), [Balázs ORBÁN](balazs-orban-280663.md), [Branko GRIMS](branko-grims-220908.md), [Carlo CICCIOLI](carlo-ciccioli-257093.md), [Carlo FIDANZA](carlo-fidanza-96810.md), [Chiara GEMMA](chiara-gemma-197794.md), [Daniel ATTARD](daniel-attard-256934.md), [Davor Ivo STIER](davor-ivo-stier-119435.md), [Dirk GOTINK](dirk-gotink-97399.md), [Elena DONAZZAN](elena-donazzan-257095.md), [Fernand KARTHEISER](fernand-kartheiser-256900.md), [Georgiana TEODORESCU](georgiana-teodorescu-257116.md), [Gheorghe CÂRCIU](gheorghe-carciu-257100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Jaak MADISON](jaak-madison-197493.md), [Jadwiga WIŚNIEWSKA](jadwiga-wisniewska-124877.md), [Laurence TROCHU](laurence-trochu-256925.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Mariateresa VIVALDINI](mariateresa-vivaldini-257143.md), [Marion MARÉCHAL](marion-marechal-256922.md), [Massimiliano SALINI](massimiliano-salini-125670.md), [Milan MAZUREK](milan-mazurek-249982.md), [Nicolas BAY](nicolas-bay-124760.md), [Niels GEUKING](niels-geuking-251874.md), [Oliver SCHENK](oliver-schenk-256979.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Romana TOMC](romana-tomc-125104.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Sabrina REPP](sabrina-repp-256935.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Sergio BERLATO](sergio-berlato-4746.md), [Stefano CAVEDAGNA](stefano-cavedagna-257096.md), [Vasile DÎNCU](vasile-dincu-33998.md).
-- **Intergroup on Christians in the Middle East** (cross-party; the Intergroup on Christians in the Middle East; 31 member(s)): [Alessandro CIRIANI](alessandro-ciriani-257147.md), [Barbara BONTE](barbara-bonte-256881.md), [Diana IOVANOVICI ŞOŞOACĂ](diana-iovanovici-sosoaca-257120.md), [Elisabeth DIERINGER](elisabeth-dieringer-256834.md), [Emmanouil FRAGKOS](emmanouil-fragkos-198490.md), [Enikő GYŐRI](eniko-gyori-96830.md), [Fulvio MARTUSCIELLO](fulvio-martusciello-124828.md), [Guillaume PELTIER](guillaume-peltier-30123.md), [Hans NEUHOFF](hans-neuhoff-256944.md), [Jaroslav KNOT](jaroslav-knot-270261.md), [Kinga GÁL](kinga-gal-28150.md), [Laurence TROCHU](laurence-trochu-256925.md), [Marcin SYPNIEWSKI](marcin-sypniewski-257070.md), [Marie DAUCHY](marie-dauchy-236050.md), [Marion MARÉCHAL](marion-marechal-256922.md), [Matthieu VALET](matthieu-valet-256875.md), [Nicolas BAY](nicolas-bay-124760.md), [Nikola BARTŮŠEK](nikola-bartusek-256852.md), [Nikos PAPANDREOU](nikos-papandreou-244571.md), [Ondřej DOSTÁL](ondrej-dostal-256851.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Philippe OLIVIER](philippe-olivier-197687.md), [Pierre PIMPIE](pierre-pimpie-256893.md), [Pierre-Romain THIONNET](pierre-romain-thionnet-200345.md), [Raffaele STANCANELLI](raffaele-stancanelli-197825.md), [Sarah KNAFO](sarah-knafo-256924.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Şerban Dimitrie STURDZA](serban-dimitrie-sturdza-257119.md), [Séverine WERBROUCK](severine-werbrouck-261796.md), [Stanislav STOYANOV](stanislav-stoyanov-257255.md), [Tomáš KUBÍN](tomas-kubin-261038.md).
-- **Intergroup on Freedom of Religion, Belief and Conscience** (cross-party; the Intergroup on Freedom of Religion, Belief and Conscience; 22 member(s)): [Alexandr VONDRA](alexandr-vondra-197537.md), [Antonio LÓPEZ-ISTÚRIZ WHITE](antonio-lopez-isturiz-white-28399.md), [Beatrice TIMGREN](beatrice-timgren-257090.md), [Bert-Jan RUISSEN](bert-jan-ruissen-197773.md), [Carlo FIDANZA](carlo-fidanza-96810.md), [Charlie WEIMERS](charlie-weimers-123562.md), [Cristian TERHEŞ](cristian-terhes-197655.md), [Davor Ivo STIER](davor-ivo-stier-119435.md), [Elena DONAZZAN](elena-donazzan-257095.md), [Fernand KARTHEISER](fernand-kartheiser-256900.md), [Lukas MANDL](lukas-mandl-190713.md), [Małgorzata GOSIEWSKA](malgorzata-gosiewska-257055.md), [Mariateresa VIVALDINI](mariateresa-vivaldini-257143.md), [Massimiliano SALINI](massimiliano-salini-125670.md), [Nathalie LOISEAU](nathalie-loiseau-197494.md), [Nikos PAPANDREOU](nikos-papandreou-244571.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Paulius SAUDARGAS](paulius-saudargas-256809.md), [Rasa JUKNEVIČIENĖ](rasa-jukneviciene-197840.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Tobiasz BOCHEŃSKI](tobiasz-bochenski-257073.md), [Vangelis MEIMARAKIS](vangelis-meimarakis-197662.md).
+- **Intergroup on Children’s Rights** (cross-party; the Intergroup on Children's Rights; 86 member(s)): [Adrián VÁZQUEZ LÁZARA](adrian-vazquez-lazara-204400.md), [Alberico GAMBINO](alberico-gambino-257097.md), [Alessandro ZAN](alessandro-zan-257106.md), [Alex AGIUS SALIBA](alex-agius-saliba-197403.md), [Angelika NIEBLER](angelika-niebler-4289.md), [Antonella SBERNA](antonella-sberna-257113.md), [Antonio LÓPEZ-ISTÚRIZ WHITE](antonio-lopez-isturiz-white-28399.md), [Aodhán Ó RÍORDÁIN](aodhan-o-riordain-257238.md), [Brando BENIFEI](brando-benifei-124867.md), [Camilla LAURETI](camilla-laureti-230085.md), [Carolina MORACE](carolina-morace-257140.md), [Catarina MARTINS](catarina-martins-257063.md), [Catarina VIEIRA](catarina-vieira-257437.md), [Caterina CHINNICI](caterina-chinnici-124861.md), [Cecilia STRADA](cecilia-strada-257101.md), [César LUENA](cesar-luena-197721.md), [Charles GOERENS](charles-goerens-840.md), [Damien CARÊME](damien-careme-197574.md), [David CASA](david-casa-28122.md), [Denis NESCI](denis-nesci-239260.md), [Diana RIBA I GINER](diana-riba-i-giner-197832.md), [Dolors MONTSERRAT](dolors-montserrat-197711.md), [Elissavet VOZEMBERG-VRIONIDI](elissavet-vozemberg-vrionidi-125065.md), [Emma RAFOWICZ](emma-rafowicz-256902.md), [Esteban GONZÁLEZ PONS](esteban-gonzalez-pons-125027.md), [Estrella GALÁN](estrella-galan-257012.md), [Evelyn REGNER](evelyn-regner-96998.md), [Evin INCIR](evin-incir-197392.md), [Francisco José MILLÁN MON](francisco-jose-millan-mon-28400.md), [Giorgio GORI](giorgio-gori-257102.md), [Giorgos GEORGIOU](giorgos-georgiou-197416.md), [Hanna GEDIN](hanna-gedin-257092.md), [Heléne FRITZON](helene-fritzon-197391.md), [Hilde VAUTMANS](hilde-vautmans-130100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Ingeborg TER LAAK](ingeborg-ter-laak-256968.md), [Iratxe GARCÍA PÉREZ](iratxe-garcia-perez-28298.md), [Irene MONTERO](irene-montero-245770.md), [Isabel SERRA SÁNCHEZ](isabel-serra-sanchez-257009.md), [Jeroen LENAERS](jeroen-lenaers-95074.md), [Jessica POLFJÄRD](jessica-polfjard-197404.md), [Juan Ignacio ZOIDO ÁLVAREZ](juan-ignacio-zoido-alvarez-197621.md), [Jussi SARAMO](jussi-saramo-127766.md), [Karin KARLSBRO](karin-karlsbro-197401.md), [Kathleen FUNCHION](kathleen-funchion-257299.md), [Katrin LANGENSIEPEN](katrin-langensiepen-197461.md), [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md), [Lara WOLTERS](lara-wolters-5392.md), [Leire PAJÍN](leire-pajin-256993.md), [Lena SCHILLING](lena-schilling-256833.md), [Li ANDERSSON](li-andersson-256805.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Lynn BOYLAN](lynn-boylan-124984.md), [Majdouline SBAI](majdouline-sbai-256917.md), [Manon AUBRY](manon-aubry-197533.md), [Manuela RIPA](manuela-ripa-206158.md), [Marco TARQUINIO](marco-tarquinio-257160.md), [Maria GUZENINA](maria-guzenina-256803.md), [Maria NOICHL](maria-noichl-124836.md), [Marie TOUSSAINT](marie-toussaint-97236.md), [Marion WALSMANN](marion-walsmann-197429.md), [Matjaž NEMEC](matjaz-nemec-233862.md), [Merja KYLLÖNEN](merja-kyllonen-124736.md), [Mohammed CHAHIM](mohammed-chahim-197782.md), [Mounir SATOURI](mounir-satouri-197500.md), [Murielle LAURENT](murielle-laurent-256899.md), [Nicola PROCACCINI](nicola-procaccini-197820.md), [Nicola ZINGARETTI](nicola-zingaretti-28419.md), [Özlem DEMIREL](ozlem-demirel-197468.md), [Pasquale TRIDICO](pasquale-tridico-257133.md), [Pilar DEL CASTILLO VERA](pilar-del-castillo-vera-28390.md), [Pina PICIERNO](pina-picierno-124846.md), [Robert BIEDROŃ](robert-biedron-197498.md), [Romana TOMC](romana-tomc-125104.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Sandra GÓMEZ LÓPEZ](sandra-gomez-lopez-256997.md), [Sandro RUOTOLO](sandro-ruotolo-257170.md), [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md), [Stefano BONACCINI](stefano-bonaccini-257108.md), [Susana SOLÍS PÉREZ](susana-solis-perez-197784.md), [Thomas PELLERIN-CARLIN](thomas-pellerin-carlin-256903.md), [Thomas WAITZ](thomas-waitz-190464.md), [Tineke STRIK](tineke-strik-197772.md), [Tomas TOBÉ](tomas-tobe-197402.md), [Vicent MARZÀ IBÁÑEZ](vicent-marza-ibanez-257016.md), [Ville NIINISTÖ](ville-niinisto-197802.md).
+- **Intergroup on LGBTIQ+** (cross-party; the Intergroup on LGBTIQ+; 68 member(s)): [Alessandro ZAN](alessandro-zan-257106.md), [Alicia HOMS GINEL](alicia-homs-ginel-122978.md), [Ana MIRANDA PAZ](ana-miranda-paz-24942.md), [Anna STROLENBERG](anna-strolenberg-256990.md), [Annalisa CORRADO](annalisa-corrado-257169.md), [Aurore LALUCQ](aurore-lalucq-197697.md), [Benedetta SCUDERI](benedetta-scuderi-257139.md), [Birgit SIPPEL](birgit-sippel-96932.md), [Brando BENIFEI](brando-benifei-124867.md), [Carolina MORACE](carolina-morace-257140.md), [Catarina MARTINS](catarina-martins-257063.md), [Catarina VIEIRA](catarina-vieira-257437.md), [Cecilia STRADA](cecilia-strada-257101.md), [Christophe CLERGEAU](christophe-clergeau-245018.md), [Cynthia NÍ MHURCHÚ](cynthia-ni-mhurchu-257301.md), [Daniel ATTARD](daniel-attard-256934.md), [Danilo DELLA VALLE](danilo-della-valle-257155.md), [Dario TAMBURRANO](dario-tamburrano-124813.md), [Diana RIBA I GINER](diana-riba-i-giner-197832.md), [Elisabeth GROSSMANN](elisabeth-grossmann-256830.md), [Elżbieta Katarzyna ŁUKACIJEWSKA](elzbieta-katarzyna-lukacijewska-96791.md), [Emma FOURREAU](emma-fourreau-256913.md), [Emma RAFOWICZ](emma-rafowicz-256902.md), [Estrella GALÁN](estrella-galan-257012.md), [Evelyn REGNER](evelyn-regner-96998.md), [Gaetano PEDULLA'](gaetano-pedulla-257126.md), [Giuseppe ANTOCI](giuseppe-antoci-257138.md), [Hanna GEDIN](hanna-gedin-257092.md), [Hilde VAUTMANS](hilde-vautmans-130100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Irene TINAGLI](irene-tinagli-197591.md), [Joanna SCHEURING-WIELGUS](joanna-scheuring-wielgus-257084.md), [Jussi SARAMO](jussi-saramo-127766.md), [Kai TEGETHOFF](kai-tegethoff-256965.md), [Karin KARLSBRO](karin-karlsbro-197401.md), [Kathleen VAN BREMPT](kathleen-van-brempt-5729.md), [Katrin LANGENSIEPEN](katrin-langensiepen-197461.md), [Kim VAN SPARRENTAK](kim-van-sparrentak-197870.md), [Kira Marie PETER-HANSEN](kira-marie-peter-hansen-197573.md), [Klára DOBREV](klara-dobrev-197579.md), [Lena SCHILLING](lena-schilling-256833.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Lynn BOYLAN](lynn-boylan-124984.md), [Maria NOICHL](maria-noichl-124836.md), [Maria WALSH](maria-walsh-197863.md), [Maria ZACHARIA](maria-zacharia-256955.md), [Marianne VIND](marianne-vind-199941.md), [Marie TOUSSAINT](marie-toussaint-97236.md), [Marina KALJURAND](marina-kaljurand-197491.md), [Mario FURORE](mario-furore-197795.md), [Marko VEŠLIGAJ](marko-vesligaj-260035.md), [Matjaž NEMEC](matjaz-nemec-233862.md), [Merja KYLLÖNEN](merja-kyllonen-124736.md), [Pasquale TRIDICO](pasquale-tridico-257133.md), [Per CLAUSEN](per-clausen-257023.md), [Pina PICIERNO](pina-picierno-124846.md), [Reinier VAN LANSCHOT](reinier-van-lanschot-256978.md), [Robert BIEDROŃ](robert-biedron-197498.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Sirpa PIETIKÄINEN](sirpa-pietikainen-40599.md), [Terry REINTKE](terry-reintke-103381.md), [Thijs REUTEN](thijs-reuten-218347.md), [Thomas BAJADA](thomas-bajada-256936.md), [Tomas TOBÉ](tomas-tobe-197402.md), [Valentina PALMISANO](valentina-palmisano-257135.md), [Vicent MARZÀ IBÁÑEZ](vicent-marza-ibanez-257016.md), [Ville NIINISTÖ](ville-niinisto-197802.md), [Vivien COSTANZO](vivien-costanzo-256937.md).
+- **Intergroup on Demography** (cross-party; the Intergroup on Demography (family and birth-rate policy); 35 member(s)): [Andi CRISTEA](andi-cristea-40224.md), [Antonella SBERNA](antonella-sberna-257113.md), [Aurelijus VERYGA](aurelijus-veryga-256811.md), [Balázs ORBÁN](balazs-orban-280663.md), [Carlo CICCIOLI](carlo-ciccioli-257093.md), [Carlo FIDANZA](carlo-fidanza-96810.md), [Chiara GEMMA](chiara-gemma-197794.md), [Daniel ATTARD](daniel-attard-256934.md), [Davor Ivo STIER](davor-ivo-stier-119435.md), [Dirk GOTINK](dirk-gotink-97399.md), [Elena DONAZZAN](elena-donazzan-257095.md), [Fernand KARTHEISER](fernand-kartheiser-256900.md), [Georgiana TEODORESCU](georgiana-teodorescu-257116.md), [Gheorghe CÂRCIU](gheorghe-carciu-257100.md), [Idoia MENDIA](idoia-mendia-256994.md), [Jaak MADISON](jaak-madison-197493.md), [Jadwiga WIŚNIEWSKA](jadwiga-wisniewska-124877.md), [Laurence TROCHU](laurence-trochu-256925.md), [Liesbet SOMMEN](liesbet-sommen-256889.md), [Mariateresa VIVALDINI](mariateresa-vivaldini-257143.md), [Marion MARÉCHAL](marion-marechal-256922.md), [Massimiliano SALINI](massimiliano-salini-125670.md), [Matthias ECKE](matthias-ecke-237465.md), [Milan MAZUREK](milan-mazurek-249982.md), [Nicolas BAY](nicolas-bay-124760.md), [Oliver SCHENK](oliver-schenk-256979.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Romana TOMC](romana-tomc-125104.md), [Rosa ESTARÀS FERRAGUT](rosa-estaras-ferragut-96811.md), [Sabrina REPP](sabrina-repp-256935.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Sergio BERLATO](sergio-berlato-4746.md), [Stefano CAVEDAGNA](stefano-cavedagna-257096.md), [Stephen Nikola BARTULICA](stephen-nikola-bartulica-257000.md), [Vasile DÎNCU](vasile-dincu-33998.md).
+- **Intergroup on Christians in the Middle East** (cross-party; the Intergroup on Christians in the Middle East; 21 member(s)): [Alessandro CIRIANI](alessandro-ciriani-257147.md), [Diana IOVANOVICI ŞOŞOACĂ](diana-iovanovici-sosoaca-257120.md), [Enikő GYŐRI](eniko-gyori-96830.md), [Fulvio MARTUSCIELLO](fulvio-martusciello-124828.md), [Guillaume PELTIER](guillaume-peltier-30123.md), [Hans NEUHOFF](hans-neuhoff-256944.md), [Jaroslav KNOT](jaroslav-knot-270261.md), [Kinga GÁL](kinga-gal-28150.md), [Laurence TROCHU](laurence-trochu-256925.md), [Marcin SYPNIEWSKI](marcin-sypniewski-257070.md), [Marion MARÉCHAL](marion-marechal-256922.md), [Nicolas BAY](nicolas-bay-124760.md), [Nikos PAPANDREOU](nikos-papandreou-244571.md), [Ondřej DOSTÁL](ondrej-dostal-256851.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Sarah KNAFO](sarah-knafo-256924.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Şerban Dimitrie STURDZA](serban-dimitrie-sturdza-257119.md), [Séverine WERBROUCK](severine-werbrouck-261796.md), [Stanislav STOYANOV](stanislav-stoyanov-257255.md), [Tomáš KUBÍN](tomas-kubin-261038.md).
+- **Intergroup on Freedom of Religion, Belief and Conscience** (cross-party; the Intergroup on Freedom of Religion, Belief and Conscience; 21 member(s)): [Alexandr VONDRA](alexandr-vondra-197537.md), [Antonio LÓPEZ-ISTÚRIZ WHITE](antonio-lopez-isturiz-white-28399.md), [Aurelijus VERYGA](aurelijus-veryga-256811.md), [Beatrice TIMGREN](beatrice-timgren-257090.md), [Bert-Jan RUISSEN](bert-jan-ruissen-197773.md), [Carlo FIDANZA](carlo-fidanza-96810.md), [Charlie WEIMERS](charlie-weimers-123562.md), [Cristian TERHEŞ](cristian-terhes-197655.md), [Davor Ivo STIER](davor-ivo-stier-119435.md), [Elena DONAZZAN](elena-donazzan-257095.md), [Fernand KARTHEISER](fernand-kartheiser-256900.md), [Lukas MANDL](lukas-mandl-190713.md), [Małgorzata GOSIEWSKA](malgorzata-gosiewska-257055.md), [Mariateresa VIVALDINI](mariateresa-vivaldini-257143.md), [Massimiliano SALINI](massimiliano-salini-125670.md), [Nikos PAPANDREOU](nikos-papandreou-244571.md), [Paolo INSELVINI](paolo-inselvini-257144.md), [Paulius SAUDARGAS](paulius-saudargas-256809.md), [Sebastian TYNKKYNEN](sebastian-tynkkynen-256806.md), [Stephen Nikola BARTULICA](stephen-nikola-bartulica-257000.md), [Tobiasz BOCHEŃSKI](tobiasz-bochenski-257073.md).
 
 ## Notes
 
@@ -2294,6 +2294,6 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - Declared conflicts of interest: the declarations of awareness of a conflict of interest that MEPs make as rapporteur, shadow rapporteur, chair or delegation officer (Code of Conduct, Article 3), the Member's own words, from the EP Open Data API. The Declarations of private interests are only on www.europarl.europa.eu, behind a bot check we do not work around: not read.
 - Committee seats: each MEP's current seats (member, substitute, chair, vice-chair) from the EP's own record of the MEP (open data; src/member_service.py, source eu-ep-committees), committees named by the EP's acronym and its English name.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; eu-ep-meps read 28 November 2026: every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; eu-dci read 2026-11-28 (37 row(s)); eu-ep-committees read 2026-11-28 (2258 row(s)); eu-intergroups read 2026-11-28 (1298 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; eu-ep-meps read 5 December 2026: every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; eu-dci read 2026-12-05 (37 row(s)); eu-ep-committees read 2026-12-05 (2256 row(s)); eu-intergroups read 2026-12-05 (1166 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

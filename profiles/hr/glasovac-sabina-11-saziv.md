@@ -50,7 +50,7 @@ Every vote:
 
 ## Committees and groups (2)
 
-- **Committees:** Odbor za obranu (Članovi); Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi).
+- **Committees:** Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi); Odbor za vanjsku politiku (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

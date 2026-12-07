@@ -18,7 +18,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -30,7 +30,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 Recorded positions (63): “contre” 29, “pour” 21, “abstention” 13.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 26, “pour” 14, “abstention” 11; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “abstention” 1; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 45, against it 4.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 8, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 9, against us 7 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 27 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 3 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
 
@@ -82,11 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 38 of 180 sitting(s) (132 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Commission des affaires sociales**: attended 38 of 182 sitting(s) (134 excused or with a reason given), 2024-07-20 to 2026-11-30.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 45 sitting(s), 2025-07-09 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 11 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s) (4 excused or with a reason given), 2025-02-19 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 9 sitting(s), 2024-10-21 to 2026-11-18.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 11 sitting(s), 2024-10-21 to 2026-12-02.
 - **Commission des affaires étrangères**: attended 0 of 7 sitting(s) (6 excused or with a reason given), 2025-10-22 to 2026-02-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2025-03-26.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 6 sitting(s) (4 excused or with a reason given), 2025-01-29 to 2026-11-25.

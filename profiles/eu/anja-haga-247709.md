@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (5 September 2023 to 13 September 202
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-09-19; thin (only 1 evidence item on record). 2023-09-19 QUESTION Protecting the human rights of Christians and all people in : "Protecting the human rights of Christians and all people in Pakistan from abusive blasphemy laws" [stance pass +2: Question defends Christians against abusive blasphemy laws in Pakistan, clearly aligning with freedom of religion.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

@@ -79,7 +79,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 29 Sep 2026 | [NGO-Business: Steuergeld-Millionen für links-woke Handlanger des politischen Islam? - Frist für die Beantwortung 29.11.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7030) | XXVIII/J/7030 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 29 Sep 2026 | [NGO-Business: Steuergeld-Millionen für links-woke Handlanger des politischen Islam? - beantwortet durch 6422/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7030) | XXVIII/J/7030 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 23 Mar 2026 | [NGO-Business: finanzielle Unterstützung für Werbung für Abtreibungen? - beantwortet durch 4854/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5407) | XXVIII/J/5407 | named on the item (Schriftliche Anfrage) | abortion |
 | 23 Mar 2026 | [NGO-Business: 55.000,00 € für Werbung für Abtreibungen? - beantwortet durch 4847/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5406) | XXVIII/J/5406 | named on the item (Schriftliche Anfrage) | abortion |
 | 23 Mar 2026 | [NGO-Business: 23.500,00 € für Werbung für Abtreibungen? - beantwortet durch 4852/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5405) | XXVIII/J/5405 | named on the item (Schriftliche Anfrage) | abortion |

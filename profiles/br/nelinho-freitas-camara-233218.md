@@ -4,7 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** CE
-- **Status:** not on the source's current list
+- **Status:** sitting, on the source's current list
 - **Source id:** `camara-233218`
 
 ## Length of service
@@ -36,6 +36,12 @@ Every vote:
 - **Cross-party groups:** Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 2 of 2 sitting(s), 2026-12-03 to 2026-12-04.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

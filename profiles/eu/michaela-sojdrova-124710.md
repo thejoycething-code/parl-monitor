@@ -18,7 +18,7 @@ Group spells, as the source dates them: PPE (1 July 2014 to 15 July 2024).
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, ladies and gentlemen, we are debating today the sensitive issue of surrogacy, in th" [stance pass +1: Insists no EU country should allow commercial surrogacy, aligning with CitizenGO's opposition to commercial surrogacy.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (90)
 

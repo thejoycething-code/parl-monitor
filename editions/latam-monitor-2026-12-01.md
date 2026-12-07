@@ -4,13 +4,15 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 
 > **How to read this edition.** Each country's items come from its own store, classified by the shared Spanish taxonomy (taxonomy-es v0.6, country-tagged terms, approved without a native read, X4) and the country's watchlist. The AI judge is off (X16), so nothing has been read for relevance by a model: items are ordered by tier (watched and tier 1 first) and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Migration is matched and stored but not shown. Procedural votes, the patterns in config/latam-noise.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 >
-> **The session judge.** 91 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
+> **The session judge.** 128 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
 
-*Sitting this week:* Colombia, Cámara: no plenary on the published agenda this week (published to Thu 19 Nov) · Chile, Cámara sitting (plenary Tue 1 and Wed 2 Dec) · Peru, Cámara: no plenary on the published agenda this week (published to Fri 27 Nov) · Peru, Senado: no plenary on the published agenda this week (published to Fri 27 Nov) · Dominican Republic, Cámara: no plenary on the published agenda this week · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 29 Nov)
+*Sitting this week:* Colombia, Cámara: no plenary on the published agenda this week (committees meeting Thu 3 Dec) (published to Thu 3 Dec) · Chile, Cámara: no plenary on the published agenda this week, next plenary Mon 14 Dec · Peru, Cámara sitting (plenary Tue 1 and Thu 3 Dec) · Peru, Senado sitting (plenary Wed 2 Dec) · Dominican Republic, Cámara: no plenary on the published agenda this week · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 29 Nov)
 
 ## This week · Tue 1 to Sun 13 December
 
-*Nothing on our issues in the published agendas this week.*
+| When | Where | What | Issue |
+|---|---|---|---|
+| Thu 3 Dec | PERU CÁMARA | [Proposiciones legislativas 94, 480 y 559. Se propone modificar el Código Penal, Decreto Legislativo 635, y el Código de Responsabilidad Penal de Adolescentes, Decreto Legislativo 1348](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/AGENDA-PLENO-DIPUTADOS-3-12-2026-1.pdf), Pleno de la Cámara de Diputados | prostitution and trafficking |
 
 ## Further afield · Mon 14 December to 7 February
 
@@ -22,6 +24,7 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 
 | Country | Instrument | Procedure | Status | Issue |
 |---|---|---|---|---|
+| Ecuador | [Resolución MSP-CGAJ-2026-0075-R: Se concede la personalidad jurídica y se aprueba el estatuto a la Fundación “Sebastián Luz de Vida”, con domicilio en el cantón Portoviejo, provincia de Manabí](https://www.registroficial.gob.ec/suplemento-no-419/) (regulation, Ministerio de Salud Pública) | none recorded | **Moved since the last edition.** Registered 2026-11-30 | religious freedom |
 | Ecuador | [Resolución MINEDEC-VD-2026-0273-R: Se otorga la personalidad jurídica y se aprueba el estatuto de la Fundación Deportiva “Sociedad La Aurora”, con domicilio en el cantón Daule, provincia del Guayas](https://www.registroficial.gob.ec/segundo-suplemento-no-418/) (regulation, Ministerio de Educación, Deporte y Cultura) | none recorded | **Moved since the last edition.** Registered 2026-11-27 | religious freedom |
 | Ecuador | [Resolución MINEDEC-CZ4-2026-01082-R: Se aprueba el estatuto y se concede personalidad jurídica de la Fundación Educativa para el Arte, la Cultura y el Deporte “Villa Nueva de Portoviejo”, domiciliada en el cantón Portoviejo, provincia de Manabí](https://www.registroficial.gob.ec/registro-oficial-no-418-20/) (regulation, Ministerio de Educación, Deporte y Cultura) | none recorded | **Moved since the last edition.** Registered 2026-11-27 | religious freedom |
 | Ecuador | [Resolución MSP-CGAJ-2026-0074-R: Se concede personalidad jurídica y se aprueba el estatuto de la Asociación de Obstetras Particulares del Ecuador ASOPEC, con domicilio en el cantón Guayaquil, provincia del Guayas](https://www.registroficial.gob.ec/tercer-suplemento-no-417/) (regulation, Ministerio de Salud Pública) | none recorded | **Moved since the last edition.** Registered 2026-11-26 | religious freedom |
@@ -29,7 +32,6 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 | Colombia | [Actualización política pública prevención reclutamiento, uso, utilización y violencia sexual contra niñas, niños y adolescentes por parte de grupos armados y grupos delictivos organizados y decretos normativos.](https://www.sucop.gov.co/entidades/coldeportes/Normativa?IDNorma=36030) (draft regulation, coldeportes) | none recorded | **Moved since the last edition.** Proposed 2026-11-19 | sex-based rights · prostitution and trafficking |
 | Ecuador | [Acuerdo MDG-SMS-2026-0205-A: Se aprueba el estatuto y se otorga personalidad jurídica a la Asociación Horizontes Diversos, domiciliada en el cantón Manta, provincia de Manabí](https://www.registroficial.gob.ec/suplemento-no-413/) (regulation, Ministerio de Gobierno) | none recorded | **Moved since the last edition.** Registered 2026-11-19 | religious freedom |
 | Ecuador | [Acuerdo MDG-SMS-2026-0203-A: Se aprueba el estatuto y se otorga personalidad jurídica a la Fundación Rompiendo El Silencio LGBTI+, domiciliada en el cantón Calceta, provincia de Manabí](https://www.registroficial.gob.ec/suplemento-no-413/) (regulation, Ministerio de Gobierno) | none recorded | **Moved since the last edition.** Registered 2026-11-19 | sex-based rights · religious freedom |
-| Ecuador | [Acuerdo MDG-SMS-2026-0202-A: Se aprueba el estatuto y se otorga personalidad jurídica a la Fundación Unión T, domiciliada en el cantón Ibarra, provincia de Imbabura](https://www.registroficial.gob.ec/suplemento-no-413/) (regulation, Ministerio de Gobierno) | none recorded | **Moved since the last edition.** Registered 2026-11-19 | religious freedom |
 
 *More in the store (sec_leg).*
 
@@ -37,13 +39,13 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 
 ### This month
 
-**107 item(s) on our ground in 8 countries**, 9 of them watched.
+**111 item(s) on our ground in 8 countries**, 9 of them watched.
 
 | Country | On our ground | Watched |
 |---|---|---|
 | [Bolivia](#bolivia) | 32 register updates | 5 |
-| [Chile](#chile) | 8 new bills, 18 recorded votes | - |
-| [Peru](#peru) | 17 new bills, 2 written questions | - |
+| [Chile](#chile) | 10 new bills, 18 recorded votes | - |
+| [Peru](#peru) | 19 new bills, 2 written questions | - |
 | [Dominican Republic](#dominican-republic) | 4 stage moves, 9 recorded votes | - |
 | [Colombia](#colombia) | 4 stage moves, 2 petitions and consultations | 4 |
 | [Honduras](#honduras) | 6 press items | - |
@@ -121,7 +123,7 @@ _Asamblea Legislativa Plurinacional. 32 register updates. Store last read 29 Nov
 
 ### Chile
 
-_Congreso Nacional. 8 new bills, 18 recorded votes. Store last read 30 November 2026._
+_Congreso Nacional. 10 new bills, 18 recorded votes. Store last read 3 December 2026._
 
 - **Recorded vote** · camara-91188 · 12 Nov · gender medicine and children · tier 2
   *Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agregar, entre las glosas comunes a los Servicios de Salud de la Partida 16, la siguiente glosa nueva. “La Subsecretaría de Redes Asistenciales informará semestralmente a la Comisión Especial Mixta de Presupuestos y a las Comisiones de Salud de ambas Cámaras, den…*
@@ -201,12 +203,16 @@ _Congreso Nacional. 8 new bills, 18 recorded votes. Store last read 30 November 
   Areas from the bill it names (18623-07), not the vote's own words.
   By party (for-against): IND 7-14, PDG 10-2, UDI 12-0, FA 0-11, PS 0-10, RN 9-0, DC 0-7, PC 0-6, PNL 6-0, PPD 0-4, EVOP 2-0, PL 0-2, unknown 0-1, DEM 1-0, FRVS 0-1, PAH 0-1, PCCH 1-0, PR 0-1
   155 member positions stored.
-- _And 14 more on our ground (7 new bills, 7 recorded votes), lower in the order; in the store._
+- _And 16 more on our ground (9 new bills, 7 recorded votes), lower in the order; in the store._
 
 ### Peru
 
-_Congreso de la República. 17 new bills, 2 written questions. Store last read 28 November 2026._
+_Congreso de la República. 19 new bills, 2 written questions. Store last read 5 December 2026._
 
+- **New bill** · 00923-2026-2031-CD · 23 Nov · marriage and family · tier 2
+  *PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL A FIN DE PROTEGER LOS DERECHOS PATRIMONIALES DERIVADOS DE LA UNIÓN DE HECHO EN LOS ACTOS A TÍTULO GRATUITO*
+  Status: “EN COMISIÓN”.
+  _Judge 2/3: Bill in committee would give cohabiting partners property rights over gifts, narrowing the gap with marriage; track it closely as it moves forward._
 - **New bill** · 00825-2026-2031-CD · 11 Nov · free speech and civil liberties · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES EN LOS MEDIOS DE COMUNICACIÓN Y PLATAFORMAS DIGITALES Y PROMUEVE CONTENIDOS EDUCATIVOS.*
   Status: “EN COMISIÓN”.
@@ -227,6 +233,12 @@ _Congreso de la República. 17 new bills, 2 written questions. Store last read 2
   *PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL, INCORPORA LOS ARTÍCULOS 326-A, 326-B, 326-C, 326-D, 326-E, 326-F, 326-G Y 326-H EN EL CÓDIGO CIVIL, Y EL ARTÍCULO 52-A EN LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, PARA RECONOCER EXPRESAMENTE LA FACULTAD DE LOS INTEGRANTES DE UNA UNIÓN DE HECHO DE ELEGIR Y SUSTITUIR SU RÉGIMEN PATRIMONIAL, CON GARAN…*
   Status: “EN COMISIÓN”.
   _Judge 2/3: Bill would let cohabiting couples choose and change their property regime before a notary, reshaping marriage and family law. Committee stage is the point to press for amendments._
+- **New bill** · 00991-2026-2031-CD · 30 Nov · abortion · tier 2
+  *PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA LICENCIA POR DUELO ANTE LA MUERTE FETAL O NEONATAL A FAVOR DE LA MADRE Y DEL PADRE TRABAJADORES*
+  Status: “EN COMISIÓN”.
+- **New bill** · 01000-2026-2031-CD · 30 Nov · marriage and family · tier 2
+  *PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LAS ADOPCIONES ESPECIALES, FORTALECE EL DERECHO A VIVIR EN FAMILIA Y ESTABLECE MEDIDAS INTEGRALES DE PROTECCIÓN, ACOMPAÑAMIENTO Y BIENESTAR.*
+  Status: “EN COMISIÓN”.
 - **New bill** · 00963-2026-2031-CD · 27 Nov · abortion · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE INCORPORA LOS ARTÍCULOS 4-A, 4-B, 4-C Y 4-D A LA LEY 26644, LEY QUE PRECISA EL GOCE DEL DERECHO DE DESCANSO PRENATAL Y POSTNATAL DE LA TRABAJADORA GESTANTE, PARA RECONOCER EL DERECHO A LA LICENCIA SIN GOCE DE HABER Y A LA REINCORPORACIÓN LABORAL A MEDIO TIEMPO DE LA MADRE TRABAJADORA*
   Status: “EN COMISIÓN”.
@@ -234,22 +246,16 @@ _Congreso de la República. 17 new bills, 2 written questions. Store last read 2
 - **New bill** · 00966-2026-2031-CD · 27 Nov · sex-based rights · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, PARA GARANTIZAR EL CAMBIO OPORTUNO DEL LUGAR DE TRABAJO DE LA VÍCTIMA Y SU PROTECCIÓN FRENTE A LA PERSONA AGRESORA.*
   Status: “EN COMISIÓN”.
+  _Judge 1/3: Committee-stage bill on moving domestic-violence victims' workplaces; it does not touch single-sex spaces or our other areas, so background only._
 - **New bill** · 00938-2026-2031-CD · 25 Nov · sex-based rights · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 30364. LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES Y LOS INTEGRANTES DEL GRUPO FAMILIAR, A EFECTOS DE FORTALECER LA RESPUESTA INSTITUCIONAL FRENTE A LA VIOLENCIA FACILITADA POR TECNOLOGÍAS DIGITALES.*
   Status: “EN COMISIÓN”.
+  _Judge 1/3: A committee bill on digitally facilitated violence against women; it targets victims' institutional response, not speech rules, so background only for now._
 - **New bill** · 00946-2026-2031-CD · 25 Nov · sex-based rights · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL RÉGIMEN DE GESTIÓN DEL RIESGO FEMINICIDA Y EL MECANISMO DE REVISIÓN DE FEMINICIDIOS*
   Status: “EN COMISIÓN”.
-- **New bill** · 00911-2026-2031-CD · 23 Nov · parental rights and education · tier 2
-  *PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA CONVIVENCIA ESCOLAR Y REGULA MEDIDAS PARA PREVENIR Y ATENDER LA VIOLENCIA EN LAS INSTITUCIONES EDUCATIVAS DE EDUCACIÓN BÁSICA.*
-  Status: “EN COMISIÓN”.
-- **New bill** · 00912-2026-2031-CD · 23 Nov · sex-based rights · tier 2
-  *PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROTECCIÓN PARA VÍCTIMAS DIRECTAS E INDIRECTAS DEL FEMINICIDIO*
-  Status: “EN COMISIÓN”.
-- **New bill** · 00923-2026-2031-CD · 23 Nov · marriage and family · tier 2
-  *PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL A FIN DE PROTEGER LOS DERECHOS PATRIMONIALES DERIVADOS DE LA UNIÓN DE HECHO EN LOS ACTOS A TÍTULO GRATUITO*
-  Status: “EN COMISIÓN”.
-- _And 7 more on our ground (5 new bills, 2 written questions), lower in the order; in the store._
+  _Judge 1/3: New femicide risk bill now in committee; violence against women is background, and no sex-based rights provision is visible yet._
+- _And 9 more on our ground (7 new bills, 2 written questions), lower in the order; in the store._
 
 ### Dominican Republic
 
@@ -319,11 +325,12 @@ _Congreso Nacional. 4 stage moves, 9 recorded votes. Store last read 29 November
 - **Stage move** · 06574-2024-2028-CD · 13 Nov · abortion · tier 2
   *Proyecto de ley orgánica que modifica el artículo 31 de la Ley núm. 44-26, del 27 de julio de 2026, que modifica varias disposiciones de la Ley Orgánica que instituye el Código Penal de la República Dominicana, núm. 74-25, del 3 de agosto de 2025. TÍTULO APROBADO: Ley orgánica que modifica el artículo 31 de la Ley núm. 44-26, del 27 de julio de 2026, que modifica varias disposiciones de la Ley Or…*
   Moved: “Promulgado”.
+  _Judge 1/3: A promulgated amendment to one article of the new Penal Code; the title never mentions abortion, so it is background unless article 31 touches it._
 - _And 1 more on our ground (1 stage move), lower in the order; in the store._
 
 ### Colombia
 
-_Congreso de la República. 4 stage moves, 2 petitions and consultations. Store last read 30 November 2026._
+_Congreso de la República. 4 stage moves, 2 petitions and consultations. Store last read 4 December 2026._
 
 - **Stage move** · camara/2026/367 · 26 Nov · sex-based rights, parental rights and education · tier 1 · **watched**
   *LEY ÉL ES ÉL Y ELLA ES ELLA*
@@ -366,8 +373,13 @@ _Asamblea General. 1 recorded vote, 2 pedidos, 1 law. Store last read 29 Novembe
   _Judge 2/3: Unanswered request on the 2024 sexuality education guidelines. Press for the reply and for confirmation that parents are informed of school content._
   Asked of Ministerio De Educación Y Cultura by Gustavo Salle Lorier.
   [Source](https://documentos.diputados.gub.uy/docs/L50/Oficio/08615.pdf)
+- **Law promulgated** · ley:20548 · 18 Nov · parental rights and education · tier 2
+  *Ley 20548: MODIFICACION DEL ART. 27 DEL CODIGO DE LA NIÑEZ Y LA ADOLESCENCIA*
+  _Judge 2/3: Enacted change to Article 27 of the Children's Code; the record does not show its content, so check whether it alters parental rights._
+  [Source](https://www.impo.com.uy/bases/leyes/20548-2026)
 - **Recorded vote** · Diario 4650 section 18 · 6 Oct · religious freedom · tier 2
   *100 años de la Iglesia Evangélica Armenia. (Ex posición verbal del señor*
+  _Judge 1/3: A procedural vote on a centenary tribute to an Armenian evangelical church; tributes are background at most, and no religious freedom issue arises._
   Uruguay's Diario de Sesiones prints totals only; no member's vote is recorded. Sitting of 2026-10-06.
   Se va a votar el trámite solicitado: 82 for; “AFIRMATIVA”.
 - **Pedido de informes** · L50/08673 · 24 Nov · sex-based rights · tier 2
@@ -376,9 +388,6 @@ _Asamblea General. 1 recorded vote, 2 pedidos, 1 law. Store last read 29 Novembe
   _Judge 1/3: Unanswered request to the Interior Ministry on an attempted femicide case is background only, unless the reply sets new violence policy._
   Asked of Ministerio Del Interior by Diego Echeverría Casanova.
   [Source](https://documentos.diputados.gub.uy/docs/L50/Oficio/08673.pdf)
-- **Law promulgated** · ley:20548 · 18 Nov · parental rights and education · tier 2
-  *Ley 20548: MODIFICACION DEL ART. 27 DEL CODIGO DE LA NIÑEZ Y LA ADOLESCENCIA*
-  [Source](https://www.impo.com.uy/bases/leyes/20548-2026)
 
 ### Honduras
 
@@ -389,10 +398,13 @@ _Congreso Nacional. 6 press items. Store last read 29 November 2026._
   _Judge 1/3: Honduran bill against political violence towards women reaches second debate, and as a protective rather than definitional measure it is background only._
 - **Congress press item** · press-6b08b7b6cbb7d3c1cf9ca4c3 · 26 Nov · religious freedom · tier 2
   *CN dona 300.000 lempiras para reparación de iglesia católica de Campamento, Olancho*
+  _Judge 1/3: A routine grant to repair a Catholic church roof; public funding of a building is not a religious freedom issue, so background only._
 - **Congress press item** · press-6b08bf218b8277bce1cc1d36 · 26 Nov · sex-based rights · tier 2
   *Diputados de todas las bancadas elogian resultados de operadores de justicia contra criminalidad*
+  _Judge 1/3: A general praise item on justice against crime; femicide is named only in passing, with no sex-based rights content, so background only._
 - **Congress press item** · press-6b06092823e815b86fb7561b · 24 Nov · free speech and civil liberties · tier 2
   *Zambrano: nuevo sistema de votación transparentará el trabajo legislativo*
+  _Judge 1/3: Honduran voting system announcement; the facial recognition match needs checking, as biometric monitoring of legislators is a civil liberties question._
 - **Congress press item** · press-6afbc7a123e815b86fb6e2c1 · 17 Nov · religious freedom · tier 2
   *Legislativo aprueba condecoración póstuma para obispo de Choluteca, monseñor Teodoro Gómez Rivera*
   _Judge 1/3: Congress awards a posthumous honour to Choluteca's bishop for religious and social work. A tribute; background only._
@@ -402,7 +414,7 @@ _Congreso Nacional. 6 press items. Store last read 29 November 2026._
 
 ### Ecuador
 
-_Asamblea Nacional. 1 court ruling. Store last read 28 November 2026._
+_Asamblea Nacional. 1 court ruling. Store last read 5 December 2026._
 
 - **Constitutional court** · ec:4-23-IN/26 · 26 Oct · sex-based rights, free speech and civil liberties · tier 2
   *Sentencia 4-23-IN/26: Las personas con discapacidad pueden decidir si su condición aparece en la cédula La Corte conoció una acción pública de inconstitucionalidad (IN) por el fondo…*
@@ -416,32 +428,38 @@ _Asamblea Nacional. 1 court ruling. Store last read 28 November 2026._
 _Asamblea Nacional. No recorded votes are published and the bill register stopped in 2022, so this is a keyword note on the Assembly's Legislativa news feed (tools/ve_news.py), not a parliamentary section (VE1-VE3)._
 
 - **Watched by hand: Reform of the Ley Constitucional contra el Odio.** Status as of 9 October 2026, by hand: “Special committee of 11 deputies drafting the reform; no text published”. 18 news item(s) this month mention it.
-- 54 news item(s) read this month; 22 on our ground:
+- 54 news item(s) read this month; 21 on our ground:
 
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-stali… · 27 Nov · free speech and civil liberties · tier 1 · **watched**
-  *Diputado Stalin González: Derogar Ley Simón Bolívar es una exigencia de amplios sectores de la sociedad*
-  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
-  [Source](https://www.asambleanacional.gob.ve/noticias/diputado-stalin-gonzalez-derogar-ley-simon-bolivar-es-una-exigencia-de-amplios-sectores-de-la-sociedad)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-derogara-le… · 26 Nov · free speech and civil liberties · tier 1 · **watched**
-  *AN derogará Ley Orgánica Libertador Simón Bolívar*
-  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
-  [Source](https://www.asambleanacional.gob.ve/noticias/an-derogara-ley-organica-libertador-simon-bolivar)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-jorge… · 26 Nov · free speech and civil liberties · tier 1 · **watched**
-  *Diputado Jorge Arreaza ratifica que Venezuela apuesta por la vía democrática para dirimir diferencias*
-  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
-  [Source](https://www.asambleanacional.gob.ve/noticias/diputado-jorge-arreaza-ratifica-que-venezuela-apuesta-por-la-via-democratica-para-dirimir-diferencias)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/mesa-de-dialog… · 24 Nov · free speech and civil liberties · tier 1 · **watched**
   *Mesa de Diálogo se suma a Consulta Pública de Reforma de Ley contra el Odio*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: Dialogue delegations join the public consultation on reforming the hate law, which regulates speech online. Track how the reform's text changes._
   [Source](https://www.asambleanacional.gob.ve/noticias/mesa-de-dialogo-se-suma-a-consulta-publica-de-reforma-de-ley-contra-el-odio)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputada-carol… · 20 Nov · free speech and civil liberties · tier 1 · **watched**
-  *Diputada Carola Chávez: Debate sobre Reforma de Ley contra el Odio supera mesas de diálogo tradicionales*
-  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
-  [Source](https://www.asambleanacional.gob.ve/noticias/diputada-carola-chavez-debate-sobre-reforma-de-ley-contra-el-odio-supera-mesas-de-dialogo-tradicionales)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputados-se-d… · 17 Nov · free speech and civil liberties, religious freedom · tier 1 · **watched**
   *Diputados se despliegan en La Guaira para consultar Reforma de Ley contra el Odio*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: Deputies consult on the hate-law reform in La Guaira, part of a national round. Watch whether the final text touches religious freedom._
   [Source](https://www.asambleanacional.gob.ve/noticias/diputados-se-despliegan-en-la-guaira-para-consultar-reforma-de-ley-contra-el-odio)
+- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-se-desplieg… · 14 Nov · free speech and civil liberties · tier 1 · **watched**
+  *AN se despliega por todo el país para someter a consulta pública la Reforma de Ley contra el Odio*
+  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: The National Assembly takes a nationwide public consultation on the hate-law reform, which restricts speech. Expect the text to move; track its content closely._
+  [Source](https://www.asambleanacional.gob.ve/noticias/an-se-despliega-por-todo-el-pais-para-someter-a-consulta-publica-la-reforma-de-ley-contra-el-odio)
+- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputada-carol… · 6 Nov · free speech and civil liberties · tier 1 · **watched**
+  *Diputada Carolys Pérez: la perspectiva de género es fundamental en la reforma de Ley Contra el Odio*
+  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: A deputy wants a gender perspective in the hate-law reform, signalling gender categories may enter speech rules. Monitor whether sex-based rights are addressed._
+  [Source](https://www.asambleanacional.gob.ve/noticias/diputada-carolys-perez-perspectiva-de-genero-es-fundamental-en-reforma-de-ley-contra-el-odio)
+- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/movimientos-de… · 6 Nov · sex-based rights, free speech and civil liberties · tier 1 · **watched**
+  *Movimientos de mujeres piden priorizar la prevención en Reforma de Ley contra el Odio*
+  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: Women's movements press the hate-law reform to prioritise prevention during a live consultation. Sex-based and sexual-orientation terms make the final text worth tracking._
+  [Source](https://www.asambleanacional.gob.ve/noticias/movimientos-de-mujeres-piden-priorizar-la-prevencion-en-reforma-de-ley-contra-el-odio)
+- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/organizaciones… · 6 Nov · sex-based rights, free speech and civil liberties · tier 1 · **watched**
+  *Organizaciones de mujeres presentan sus aportes para reforma de Ley contra el Odio*
+  Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: Women's organisations file submissions to the hate-law reform, with LGBTI terms matched. Sex-based rights may be shaped here; track the final text closely._
+  [Source](https://www.asambleanacional.gob.ve/noticias/organizaciones-de-mujeres-presentan-sus-aportes-para-reforma-de-ley-contra-el-odio)
 
 ### Nicaragua (La Gaceta)
 
@@ -452,30 +470,37 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 - **Gazette notice** · 2026/215/10 · 23 Nov · religious freedom · tier 2
   *12289 Serán causales de sanción por Faltas Leves : a) La inasistencia de la asociación miembro a través de sus tres representantes de forma continua e injustifi*
   In: “La Gaceta No. 215”.
+  _Judge 1/3: Internal disciplinary rules for a non-profit association, apparently sporting; no religious body is named, so background only._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-215-lunes-23-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/215/11 · 23 Nov · religious freedom · tier 2
   *12290 Revisión”. b) Ha lugar al Recurso de Revisión. La resolución de la Asamblea General agota la vía administrativa como procedimiento interno de la Asociació*
   In: “La Gaceta No. 215”.
+  _Judge 1/3: An internal appeals procedure for a sporting association, as the excerpt shows; no religious body or civil liberty is at stake, so background only._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-215-lunes-23-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/215/16 · 23 Nov · religious freedom · tier 2
   *12295 Disciplinario. i) Aprobar la disolución y/o liquidación de la Federación en Asamblea General Extraordinaria. j) Aprobar o rechazar la solicitud de pérdida*
   In: “La Gaceta No. 215”.
+  _Judge 1/3: Nicaraguan federation dissolution agenda; confirm whether it is a religious body, since such dissolutions bear directly on religious freedom._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-215-lunes-23-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/213/9 · 19 Nov · religious freedom · tier 2
   *12079 omisión de conformidad a las causales y al procedimiento establecido en los presentes estatutos y en el Reglamento Disciplinario. i) Aprobar la disolución*
   In: “La Gaceta No. 213”.
+  _Judge 1/3: Federation dissolution and disciplinary notice in Nicaragua's gazette; confirm whether it is a religious body before treating it as more than background._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-213-jueves-19-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/213/13 · 19 Nov · religious freedom · tier 2
   *12083 Segunda Instancia resolverá con fundamento legal administrativo y notificará de su resolución al o los recurrentes declarando: a) “Ha lugar al Recurso de*
   In: “La Gaceta No. 213”.
+  _Judge 1/3: Procedural revision-appeal ruling in Nicaragua's gazette; the excerpt shows no religious freedom content, so background only._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-213-jueves-19-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/206/6 · 10 Nov · religious freedom · tier 2
   *11374 presentes y/o participantes virtuales o en línea, tomando o adoptando sus resoluciones o acuerdos con el voto de la mitad más uno de los miembros concurre*
   In: “La Gaceta No. 206”.
+  _Judge 1/3: Routine quorum and virtual-voting rules for non-profit bodies; no direct bearing on religious freedom, so no action is needed._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-206-martes-10-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/206/10 · 10 Nov · religious freedom · tier 2
   *11378 constar en escritura pública y demás formalidades instituidas por la Federación, discutirse entre los miembros, reuniones ordinarias de asamblea general,*
   In: “La Gaceta No. 206”.
+  _Judge 1/3: Routine governance rules for non-profit federations' general assemblies; no direct bearing on religious freedom, so no action is needed._
   [Source](https://www.lagaceta.gob.ni/la-gaceta-no-206-martes-10-de-noviembre-de-2026/)
 - **Gazette notice** · 2026/203/7 · 5 Nov · religious freedom · tier 2
   *11118 convocatoria de manera inmediata y pasado este término de una hora se verificará nuevamente el quórum, de persistir la ausencia del Quórum de Ley, es deci*
@@ -492,18 +517,18 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 
 ### Coverage
 
-- Countdown: the tables read only what a source dates ahead: Honduras's scheduled sessions, and for every collected country the shared agenda, regional agendas, government consultations, secondary-legislation deadlines and petition closing dates; 0 row(s) on our ground or watched to Sun 7 Feb.
+- Countdown: the tables read only what a source dates ahead: Honduras's scheduled sessions, and for every collected country the shared agenda, regional agendas, government consultations, secondary-legislation deadlines and petition closing dates; 1 row(s) on our ground or watched to Sun 7 Feb (Peru 1).
 - Chambers' forward agendas are collected for Honduras (sessions), Colombia, Peru and the Dominican Republic (orders of the day) and Chile (the Cámara's sittings, no business); a country with nothing dated ahead has no rows; no date is inferred.
 - Left out of the tables: 2 items the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Colombia:** store last read 30 November 2026.
-- **Chile:** store last read 30 November 2026.
-- **Peru:** store last read 28 November 2026.
-- **Ecuador:** store last read 28 November 2026.
+- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- **Colombia:** store last read 4 December 2026.
+- **Chile:** store last read 3 December 2026.
+- **Peru:** store last read 5 December 2026.
+- **Ecuador:** store last read 5 December 2026.
 - **Bolivia:** store last read 29 November 2026.
 - **Uruguay:** store last read 29 November 2026.
-- **Guatemala:** store last read 28 November 2026.
-- **Panama:** store last read 28 November 2026.
+- **Guatemala:** store last read 3 December 2026.
+- **Panama:** store last read 5 December 2026.
 - **Honduras:** store last read 29 November 2026.
 - **El Salvador:** store last read 29 November 2026.
 - **Dominican Republic:** store last read 29 November 2026.
@@ -511,7 +536,7 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 - **Venezuela:** the Legislativa news feed, monthly; votes, bills and agendas are not published in a readable form (docs/venezuela-scope.md).
 - **Nicaragua:** La Gaceta only, monthly; the Assembly's votes are not followed (NI1).
 - **Guatemala** is collected fortnightly on GitHub (X9), so a month holds two pulls.
-- **Peru's regions** (PE4): the 25 regional governments' and Lima Metropolitana's ordenanzas, acuerdos and decretos, from El Peruano's Normas Legales and gob.pe, read weekly with the Peru collector; last read 28 November 2026, 1658 norm(s) held.
+- **Peru's regions** (PE4): the 25 regional governments' and Lima Metropolitana's ordenanzas, acuerdos and decretos, from El Peruano's Normas Legales and gob.pe, read weekly with the Peru collector; last read 5 December 2026, 1716 norm(s) held.
 - Stage moves for Colombia, Chile, Peru, Ecuador, Guatemala, Uruguay and El Salvador come from the alert pass, which sees a watched bill's status change between collections; their stores keep no change dates.
-- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Ecuador 1 (1 item the judge scored 0); Bolivia 4 (4 items the judge scored 0); Honduras 6 (6 items the judge scored 0); Dominican Republic 3 (2 items the judge scored 0, 1 procedural vote); Nicaragua 35 (35 items without the required context).
+- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Ecuador 1 (1 item the judge scored 0); Bolivia 4 (4 items the judge scored 0); Honduras 6 (6 items the judge scored 0); Dominican Republic 3 (2 items the judge scored 0, 1 procedural vote); Venezuela 1 (1 item the judge scored 0); Nicaragua 35 (35 items without the required context).
 - Specification and decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).

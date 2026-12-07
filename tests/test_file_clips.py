@@ -77,7 +77,7 @@ class Request(unittest.TestCase):
                 fc.request({"text": "clip Old Member", "files": [video(tmp)]}, store(), today=TODAY, src=SRC)
         self.assertIn("Which parliament", str(e.exception))
 
-    def test_australia_is_played_as_broadcast_and_its_states_refused(self):
+    def test_australia_and_its_states_are_played_as_broadcast(self):
         src = fc.sources()
         with tempfile.TemporaryDirectory() as tmp:
             req = fc.request({"text": "clip this from the House of Representatives, Australia",
@@ -85,10 +85,11 @@ class Request(unittest.TestCase):
             self.assertEqual((req["country"], req["settings"]["edits"]), ("au", "playback"))
             self.assertFalse(req["settings"]["logo"])
             self.assertEqual(len(req["paths"]), 2)                # back to back
-            with self.assertRaises(ValueError) as e:
-                fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
-                           today=TODAY, src=src)
-            self.assertIn("written permission", str(e.exception))
+            # the states under fair dealing since 5 December 2026 (Chris), still as broadcast
+            req = fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
+                             today=TODAY, src=src)
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("au-states", "playback"))
+            self.assertFalse(req["settings"]["logo"])
 
     def test_belgium_and_any_needs_agreement_parliament_need_permission_first(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -173,7 +174,7 @@ class Request(unittest.TestCase):
         src = fc.sources()
         self.assertEqual(src["ca"]["status"], "manual")
         self.assertEqual((src["au"]["status"], src["au"]["edits"]), ("manual", "playback"))
-        self.assertEqual(src["au-states"]["status"], "needs-agreement")
+        self.assertEqual((src["au-states"]["status"], src["au-states"]["edits"]), ("manual", "playback"))
         self.assertEqual(src["us"]["status"], "open")
 
 
@@ -211,6 +212,42 @@ class SlackRoute(unittest.TestCase):
         self.assertIn("say so in this thread", sent[1])           # the answer: no page for a sent file
         self.assertNotIn("on the page", sent[1])
         self.assertEqual(sent[2], "I couldn't download the video you attached.")
+
+
+    def test_a_new_request_by_name_in_a_clip_thread_goes_to_the_fetched_chambers(self):
+        """5 December 2026: "clip Senator Perez on 4 December, Guam Legislature" in a clip thread read as a new
+        request of its own, skipped the fetched chambers and went to the Commons reader."""
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE = tmp
+            box = os.path.join(tmp, "inbox")
+            os.makedirs(box)
+            threads = os.path.join(tmp, "threads.json")
+            with open(threads, "w") as fh:
+                json.dump({"D1/100.0": {"kind": "file", "country": "gb-sct", "name": "Heather Anderson"}}, fh)
+            with open(os.path.join(box, "1.json"), "w") as fh:
+                json.dump({"channel": "D1", "ts": "300.0", "thread_ts": "100.0",
+                           "text": "<@U0CLE85KQEQ> clip Senator Perez on 4 December, Guam Legislature"}, fh)
+            cuts, asked = [], []
+
+            def fetched(tag, conn, **kw):
+                asked.append(tag["text"])
+                return {"kind": "es-youtube", "country": "us-gu", "name": "Perez", "member": {"name": "Perez"},
+                        "link": "https://www.youtube.com/watch?v=v&t=10s", "found": "Perez in the Guam Legislature"}
+
+            def cut(req, *a, **k):
+                cuts.append(req)
+                return {"seconds": 62, "member": req["member"], "local_only": True, "files": {}, "link": req["link"]}
+            real = fc.fetched
+            fc.fetched = fetched
+            try:
+                lc.slack_requests({"token": None, "channels": [], "mention_ids": [], "inbox": box, "polls": False},
+                                  {}, None, None, store(), send=lambda ch, ts, text: None, cut=cut,
+                                  attach=lambda ch, ts, text, paths: True, log=lambda *a: None, threads_path=threads)
+            finally:
+                fc.fetched = real
+        self.assertEqual(len(asked), 1)
+        self.assertEqual([c["kind"] for c in cuts], ["es-youtube"])
 
 
 class Cutting(unittest.TestCase):
@@ -271,6 +308,25 @@ class Cutting(unittest.TestCase):
                               "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
                              capture_output=True).stdout
         self.assertLess(top[0], 30)
+
+    def _top_row(self, out):
+        import subprocess
+        return subprocess.run([self.ff, "-v", "error", "-ss", "2", "-i", out, "-frames:v", "1", "-vf",
+                               "crop=iw:40:0:0,scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                              capture_output=True).stdout[0]
+
+    def test_trim_only_and_as_broadcast_fill_the_shape_unless_crop_is_false(self):
+        # Chris, 5 December 2026: "Holyrood isn't cropping correctly" -> every shape filled with picture
+        for edits in ("trim-only", "playback"):
+            cfg = fc.settings("gb-sct", {"status": "manual", "credit": "Contains information licensed under the "
+                                         "Scottish Parliament Copyright Licence", "edits": edits, "logo": False,
+                                         "language": "en"})
+            clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
+            self.assertGreater(self._top_row(clip["files"]["portrait"]), 30, edits)
+        # Australia (Chris's rule): as broadcast, letterboxed
+        cfg = fc.settings("au", {"status": "manual", "edits": "playback", "crop": False, "language": "en"})
+        clip = self.cut(cfg, start_in="0:03", end_in="0:09", shapes=["portrait"])
+        self.assertLess(self._top_row(clip["files"]["portrait"]), 30)
 
     def test_a_kept_source_mark_goes_into_the_narrow_shapes(self):
         # Mexico (4 December 2026): filled like the others, the Canal's mark copied into the top right

@@ -82,6 +82,7 @@ import os
 import re
 import sys
 import urllib.parse
+import zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -106,6 +107,28 @@ MAX_DOCS = 80           # sitting documents read a run; the time budget is the r
 # LXVI_FROM) newest first, until the cap or the clock stops it. The 8 read on
 # 7 November took 16 seconds of a 300-second budget.
 LXVI_FROM = "2024-09-01"
+# Back to the LXV (5 December 2026, history probe run 47498237596): /hoy.html
+# lists the sittings from mid-2021 on (60 in 2021, then 90 to 120 a year) in
+# the same Ve<dd><mon><yyyy> form; the LXIV's (2018-21) are not in it. Each
+# speaker is matched to the deputies of the sitting's own legislature.
+HISTORY_FROM = "2021-09-01"
+# The LXIV (2018-21) is not in /hoy.html: the Crónica's index (/indice.html,
+# probe of 5 December 2026) links "Versiones estenográficas" at
+# /Estenografia/index.html and "Diario de los Debates Versiones HTML" at
+# /DDebates/index.html. Those list the legislatures ('64/index.html' for the
+# LXIV, mx-weekly raw archive of 5 December 2026); a legislature's page lists
+# its periods ('1er/1P/Ord/index.html', link text 'Primer Periodo Ordinario'),
+# and the periods list the sittings. So the walk follows only pages under the
+# LXIV's own folder ('/64/'), breadth first, at most LXIV_INDEX_PAGES pages per
+# index, and keeps the dated documents from LXIV_FROM to HISTORY_FROM. The
+# versiones estenográficas come first; the Diario adds only days they lack (no
+# sitting read twice). Found documents are remembered in the state file; the
+# backlog then reaches them after the LXV, newest first. A layout the reader
+# does not know shows as a 'layout not recognised' gap, never a silent skip.
+LXIV_FROM = "2018-09-01"
+LXIV_INDEXES = (CRONICA + "Estenografia/index.html", CRONICA + "DDebates/index.html")
+LXIV_FOLDER = "64"
+LXIV_INDEX_PAGES = 120
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -477,11 +500,11 @@ def party_of(paren):
     return paren if len(paren) <= 30 else None
 
 
-def member_parties(conn):
+def member_parties(conn, legislature=None):
     try:
         return {k: p for k, p in conn.execute(
             "SELECT member_key, party FROM mx_members WHERE legislature = ?",
-            (_mx_gaceta().LEGISLATURE,)).fetchall()}
+            (legislature or _mx_gaceta().LEGISLATURE,)).fetchall()}
     except Exception:                               # noqa: BLE001
         return {}
 
@@ -596,6 +619,76 @@ def find_documents(run, state):
     return docs
 
 
+def lxiv_pages(page, base, folder=LXIV_FOLDER):
+    """The links of an index page that lead into the LXIV's own folder
+    ('…/Estenografia/64/…', '…/DDebates/64/…') and are not dated documents:
+    the legislature's page, its periods and their month pages."""
+    out = []
+    for url, text in links(page, base):
+        url = url.split("#")[0]
+        if not _on_cronica(url) or date_of(url, text):
+            continue
+        parts = [x for x in urllib.parse.urlsplit(url).path.split("/") if x]
+        if folder not in parts[1:2]:
+            continue
+        ext = os.path.splitext(parts[-1])[1].lower() if parts else ""
+        if ext not in ("", ".html", ".htm") or "movil" in url.lower():
+            continue
+        if url not in out:
+            out.append(url)
+    return out
+
+
+def walk_lxiv(get, page, start, limit=LXIV_INDEX_PAGES, slug="lxiv"):
+    """Breadth first from an index page through the LXIV folder's pages, at
+    most `limit` pages. Returns {url: date} of the dated documents found."""
+    docs = document_links(page, start)
+    queue, asked = lxiv_pages(page, start), []
+    while queue and len(asked) < limit:
+        url = queue.pop(0)
+        if url in asked:
+            continue
+        asked.append(url)
+        got = get(url, "{0}-{1}".format(slug, len(asked)))
+        if got is None:
+            continue
+        docs.update(document_links(got, url))
+        for u in lxiv_pages(got, url):
+            if u not in asked and u not in queue:
+                queue.append(u)
+    return docs
+
+
+def lxiv_documents(run, state):
+    """{url: date} of the LXIV's sitting documents, walked once from
+    LXIV_INDEXES and remembered (state['lxiv_docs']); {} when none found, and
+    the walk is tried again next run."""
+    if state.get("lxiv_docs"):
+        return dict(state["lxiv_docs"])
+
+    def get(url, slug):
+        return _get(run, url, slug, "a Crónica history index page")
+
+    docs = {}
+    for i, start in enumerate(LXIV_INDEXES):
+        page = get(start, "lxiv-index-{0}".format(i))
+        if page is None:
+            continue
+        got = walk_lxiv(get, page, start, slug="lxiv-{0}".format(i))
+        got = {u: d for u, d in got.items() if LXIV_FROM <= d < HISTORY_FROM}
+        have = set(docs.values())
+        docs.update({u: d for u, d in got.items() if d not in have})
+    if docs:
+        state["lxiv_docs"] = docs
+        run.log("mx-chamber: {0} LXIV sitting document(s) found in the history indexes, "
+                "{1} to {2}".format(len(docs), min(docs.values()), max(docs.values())))
+    else:
+        run.gap("the Crónica's history indexes ({0}) list no LXIV sitting document; layout "
+                "not recognised (the pages are in the raw archive)".format(", ".join(LXIV_INDEXES)),
+                permanent=False)
+    return docs
+
+
 def read_sitting(run, url, date, members, parties):
     mg = _mx_gaceta()
     page = _get(run, url, "doc-" + date, "the record of " + date)
@@ -627,10 +720,24 @@ def read_sitting(run, url, date, members, parties):
     return True
 
 
-def collect(run, state):
+def in_shard(url, shard):
+    """True when the sitting is this run's share: shard is (k, n), the
+    document id's CRC-32 mod n == k (7 December 2026: Chris, speeches backfill
+    "across four or so threads"); None reads all."""
+    if not shard:
+        return True
+    k, n = shard
+    return zlib.crc32(doc_id(url).encode("utf-8")) % n == k
+
+
+def collect(run, state, max_docs=None, shard=None):
     docs = find_documents(run, state)
+    if docs:
+        for u, d in lxiv_documents(run, state).items():
+            docs.setdefault(u, d)
     unread = [(d, u) for u, d in docs.items()
-              if d >= LXVI_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
+              if d >= LXIV_FROM and in_shard(u, shard)
+              and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
     window = sorted((d, u) for d, u in unread if d >= run.since)
     backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)
     todo = window + backlog
@@ -638,17 +745,20 @@ def collect(run, state):
         if cs.read_state(run.conn, CC, doc_id(u))[1] == "read":
             cs.seen(run.conn, CC, doc_id(u), run.today)
     mg = _mx_gaceta()
-    members = mg.members_by_name(run.conn)
-    parties = member_parties(run.conn)
+    by_leg = {}
     done = 0
-    for date, url in todo[:MAX_DOCS]:
+    for date, url in todo[:max_docs or MAX_DOCS]:
         if run.out_of_time("Crónica sittings", done):
             break
+        leg = mg.mxa.leg_of(date)
+        if leg not in by_leg:
+            by_leg[leg] = (mg.members_by_name(run.conn, leg), member_parties(run.conn, leg))
+        members, parties = by_leg[leg]
         if read_sitting(run, url, date, members, parties):
             done += 1
     print("mx-chamber: {0} sitting document(s) listed, {1} to read since {2} and {3} older "
           "unread since {4}, {5} read this run{6}".format(
-              len(docs), len(window), run.since, len(backlog), LXVI_FROM, done,
+              len(docs), len(window), run.since, len(backlog), LXIV_FROM, done,
               "; the rest next run" if len(todo) > done else ""))
     state["last_run"] = run.today
     state["listed"] = len(docs)
@@ -807,9 +917,18 @@ def main(argv=None):
     ap.add_argument("--since", help="ISO date; default {0} days back".format(LOOKBACK_DAYS))
     ap.add_argument("--budget-seconds", type=float, default=300.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
+    ap.add_argument("--max-docs", type=int, help="sittings read a run (default {0}); the "
+                    "history backfill raises it".format(MAX_DOCS))
+    ap.add_argument("--shard", help="K/N: read only the sittings whose id's CRC-32 is K mod N")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
     ap.add_argument("--samples", metavar="DIR", help="the one-off sample fetch into DIR; no store")
     args = ap.parse_args(argv)
+    shard = None
+    if args.shard:
+        m = re.fullmatch(r"(\d+)/(\d+)", args.shard.strip())
+        if not m or not int(m.group(1)) < int(m.group(2)):
+            ap.error("--shard is K/N with K < N")
+        shard = (int(m.group(1)), int(m.group(2)))
     if args.samples:
         import tempfile
         client = make_client(tempfile.mkdtemp(prefix="mx-samples-raw-"))
@@ -833,7 +952,7 @@ def main(argv=None):
                  drain.Budget(args.budget_seconds), taxes, dry_run=args.dry_run)
     state = load_state(args.state)
     try:
-        collect(run, state)
+        collect(run, state, args.max_docs, shard)
     except Exception as exc:                        # noqa: BLE001
         run.gap("speeches failed: {0}: {1}".format(type(exc).__name__, str(exc)[:160]))
     if not args.dry_run:

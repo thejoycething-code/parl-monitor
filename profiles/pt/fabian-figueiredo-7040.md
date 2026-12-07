@@ -61,10 +61,11 @@ The latest 20:
 
 115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (18)
+## Bills and items on our ground they authored or introduced (19)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 27 Nov 2026 | [Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação de doença, incapacidade, luto…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377451) | XVII/J/849 | author | marriage and family |
 | 18 Aug 2026 | [Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377140) | XVII/R/1202 | author | abortion, **watched** |
 | 15 Apr 2026 | [Equipara as compensações devidas às vítimas de abusos sexuais no contexto da Igreja Católica a indemnizações fixadas por decisão judicial o…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356563) | XVII/J/566 | author | religious freedom, **watched** |
 | 6 Mar 2026 | [Altera a Lei n.º 38/2018, de 7 de agosto e estabelece o quadro jurídico da sua implementação](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356315) | XVII/J/493 | author | sex-based rights, **watched** |
@@ -94,7 +95,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 84 of 84 sitting(s), 2026-01-07 to 2026-11-25.
+- **Plenary**: present at 87 of 87 sitting(s), 2026-01-07 to 2026-12-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

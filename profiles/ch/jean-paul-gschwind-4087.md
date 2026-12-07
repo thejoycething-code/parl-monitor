@@ -46,7 +46,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Sep 2023 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: for adopting the text “Transplantationsgesetz. Änderung” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 29 Sep 2023 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230023) · their vote meant: voting Yes adopted the whole bill amending the Transplantation Act in the final vote (read by the free session judge) | organ donation, tier 1 |
 | 29 Sep 2023 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Bundesgesetz über das Gesichtsverhüllungsverbot](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220065) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2023 | Nein | M-E (at the vote) | [Annahme der Motion; on: Geschlechtergerechte Aussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223096) · bill's areas | sex-based rights |
 | 28 Sep 2023 | Ja | M-E (at the vote) | [Antrag der Mehrheit (Fristverlängerung); on: Regulierung des Cannabismarktes für einen besseren Jugend- und Konsumentenschutz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200473) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |

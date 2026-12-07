@@ -13,13 +13,14 @@
  "pl-poselski-projekt-ustawy-o-zmianie-niektorych-ust-10-3367": {
   "changelog": [
    "2026-11-22 tools/country_briefs.py drafted every cell",
-   "2026-11-29 tools/country_briefs.py refreshed by the builder"
+   "2026-11-29 tools/country_briefs.py refreshed by the builder",
+   "2026-12-06 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1b0e1a23c6061b1d4598b17a38909b937d358312696ebee6b0e9577ee8893ef0",
+  "content": "2ae5e6256f7768edf20a63a248ed0ccfd83fcb744d1f5964c31e0b0c295ae4ae",
   "generated": "2026-11-22",
   "key": "10/3367",
   "ready": false,
-  "sha": "b9b3c9c5ba01612dcd387791e287965818ee75ac5efeb0c7e5dede9547826ce9",
+  "sha": "6361c2d2e437140abe4b140422d6bf1bad6992a57b5b4ccde61836dc0fb0220c",
   "title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
  },
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {
@@ -110,6 +111,17 @@
   "ready": false,
   "sha": "29ba064fc55127ba39c0596d7ed76f43d017f47cee9fb72f204242b4e634d1d0",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
+ },
+ "pl-sprawozdanie-komisji-cyfryzacji-innowacyjnosci-i-72-13": {
+  "changelog": [
+   "2026-12-06 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0bbebc55919098cfcfadf23f23fccb22527bb2be42d510ca109b0f0e26ff2161",
+  "generated": "2026-12-06",
+  "key": "72-13",
+  "ready": false,
+  "sha": "a0440d66298cee69bf911635cbb8a125d81a8bbf988851393f69436fe049026a",
+  "title": "Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697 i )"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {
   "changelog": [

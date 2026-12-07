@@ -14,8 +14,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
-| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… | sex-based rights, tier 1 |
+| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a No vote opposed appointing those two delegates to the citizen commission choosing civil society councillors and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
+| 13 Jul 2016 | NO | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a No vote opposed designating those delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
 | 13 Oct 2015 | NO | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Reformatoria a la… | parental rights and education, tier 2 |
 | 30 Jun 2015 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural. / Aprobación del Proyecto de Ley Reformatoria… | parental rights and education, tier 2 |
 | 25 Nov 2014 | SI | not known (as listed, not at the vote) | Proyecto de Resolución referente al "Día Internacional de la Eliminación de la Violencia contra la Mujer" / Aprobación del Proyecto de Reso… | sex-based rights, tier 2 |

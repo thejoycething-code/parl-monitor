@@ -16,9 +16,9 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 ## 5CA placement
 
-- Column: **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
-- The grid's comment: AUTOMATIC (5 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
+- The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-10-14; thin (only 1 evidence item on record). 2023-12-14 QUESTION EU initiatives to prevent and combat gender-based violence: "EU initiatives to prevent and combat gender-based violence" [stance pass +0: Neutral title on EU gender-based violence initiatives; information-seeking, no direction shown.; automatic, not signed off]; 2023-10-17 QUESTION Dissemination of illegal content and disinformation on Tik T: "Dissemination of illegal content and disinformation on Tik Tok" [stance pass +0: Information-seeking question on illegal TikTok content and disinformation; no clear direction on the underlying question; automatic, not signed off]; 2022-10-14 QUESTION Religious freedom in Europe: Christian teacher arrested in I: "Religious freedom in Europe: Christian teacher arrested in Ireland for refusing to use a gender-neut" [stance pass +2: Frames arrest of a Christian teacher over pronoun refusal as a religious freedom violation.; automatic, not signed off].
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (49)
 
@@ -54,12 +54,15 @@ The latest 20:
 
 29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 14 Dec 2023 | [EU initiatives to prevent and combat gender-based violence](https://www.europarl.europa.eu/doceo/document/E-9-2023-003663_EN.html) | E-9-2023-003663 | written question | sex-based rights |
 | 17 Oct 2023 | [Dissemination of illegal content and disinformation on Tik Tok](https://www.europarl.europa.eu/doceo/document/E-9-2023-003062_EN.html) | E-9-2023-003062 | written question | free speech and civil liberties |
+| 14 Oct 2022 | [Religious freedom in Europe: Christian teacher arrested in Ireland for refusing to use a gender-neutral pronoun in addressing a transgender…](https://www.europarl.europa.eu/doceo/document/E-9-2022-003385_EN.html) | E-9-2022-003385 | written question | sex-based rights, religious freedom |
+| 10 May 2022 | [Appointment of a new Special Envoy for the promotion of freedom of religion or belief](https://www.europarl.europa.eu/doceo/document/E-9-2022-001724_EN.html) | E-9-2022-001724 | written question | religious freedom |
+| 8 Jun 2021 | [Clarification on the Commission's measures to combat disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2021-003019_EN.html) | E-9-2021-003019 | written question | free speech and civil liberties |
 
 ## Notes
 

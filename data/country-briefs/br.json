@@ -67,6 +67,17 @@
   "sha": "12b74a9a3657569f766c83e1fe6c62fff648b9d78a21036bab2a13cc42c79724",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-85616-47": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5f5b9fb17a669fe2ef4140e856b61501b82b274e4f629cd275a66b8ab5b2bdd9",
+  "generated": "2026-12-05",
+  "key": "camara-85616-47",
+  "ready": false,
+  "sha": "2153502f26c80e220d1c7fbfffae90b400a57ad69159d014311e60f63d424037",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
  "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
@@ -102,6 +113,17 @@
   "sha": "e691bcbc5e29a50d40585696fc7c4d092b385905ad648241b2c672cef09dbfc4",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
  },
+ "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-lei-camara-85582-6": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b7032e62aa962ba10a5920cec28682aa6cc1cd2d9c06f9c6307fd587ce8c7241",
+  "generated": "2026-12-05",
+  "key": "camara-85582-6",
+  "ready": false,
+  "sha": "4af897bb27668863cd3aaf494a69c8c37ee70c640975fa106c509127f4a50ec4",
+  "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
+ },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell"
@@ -135,5 +157,27 @@
   "ready": false,
   "sha": "00b5024b887e2c5500a241efa970585997bcd5d720dabd25970551cde88639fc",
   "title": "Institui a \"Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes contra os Perigos dos Jogos de Azar\" e dá outras providências."
+ },
+ "br-institui-o-programa-de-parentalidade-consciente-camara-85616-50": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "28ddb3d2eb40f0cf76424c94830fda212a1bd58c263746611a63025f36ed9b74",
+  "generated": "2026-12-05",
+  "key": "camara-85616-50",
+  "ready": false,
+  "sha": "54195e8f7760de240157781b9a348b8ef6f125ebeb0646004116b4ed95f15ab7",
+  "title": "Institui o Programa de Parentalidade Consciente, estabelece a obrigatoriedade de cursos de convivência parental em processos de divórcio e dissolução de união estável com filhos menores ou incapazes, e dá outras providências."
+ },
+ "br-institui-o-programa-nacional-de-protecao-integra-camara-85616-8": {
+  "changelog": [
+   "2026-12-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2628258d20470c5cf808693df03ca48accacf28a237b9bd35bba05d7b40a828b",
+  "generated": "2026-12-05",
+  "key": "camara-85616-8",
+  "ready": false,
+  "sha": "00700acf78daafab8985e140cff2f15c9521a117aca74b7e3350f14c565b2157",
+  "title": "Institui o Programa Nacional de Proteção Integral a Crianças e Adolescentes contra Crimes de Violencia Sexual e endurece pens para crimes de estupro de vulnerável, exploração sexual e escravidão sexual infantil."
  }
 }

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (797)
 
 Recorded positions (797): “favor” 450, “against” 236, “abstention” 111.
 By area (every vote): abortion: “favor” 115, “against” 58, “abstention” 41; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 15; sex-based rights: “favor” 80, “against” 34, “abstention” 23; parental rights and education: “favor” 40, “abstention” 19, “against” 19; free speech and civil liberties: “favor” 310, “against” 172, “abstention” 79; religious freedom: “favor” 129, “against” 39, “abstention” 20; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 14, “against” 6, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 684 vote(s): with their party's majority 639, against it 45.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 45, against us 14 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 73 recorded vote(s) with a verdict: with us 53, against us 20 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 25 Nov 2026 | favor | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
 777 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2021 | [EU funding of associations linked to Islamist networks](https://www.europarl.europa.eu/doceo/document/E-9-2021-003486_EN.html) | E-9-2021-003486 | written question | free speech and civil liberties |
 
 ## Committees and groups (1)
 

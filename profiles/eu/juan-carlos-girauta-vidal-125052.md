@@ -22,14 +22,14 @@ Party spells, as the source dates them: VOX (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (885)
 
 Recorded positions (885): “against” 412, “favor” 397, “abstention” 76.
 By area (every vote): abortion: “against” 116, “favor” 51, “abstention” 18; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 43, “abstention” 7, “favor” 5; sex-based rights: “against” 63, “favor” 56, “abstention” 16; parental rights and education: “against” 59, “favor” 14, “abstention” 11; free speech and civil liberties: “favor” 325, “against” 307, “abstention” 51; religious freedom: “favor” 119, “against” 66, “abstention” 10; marriage and family: “favor” 7, “against” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1; organ donation: “abstention” 10, “against” 9, “favor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 807 vote(s): with their party's majority 747, against it 60.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 66, against us 11 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 76, against us 16 (88 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

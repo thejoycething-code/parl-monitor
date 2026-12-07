@@ -21,14 +21,14 @@ Party spells, as the source dates them: Alianța pentru Unirea Românilor (AUR) 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 1, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (930)
 
 Recorded positions (930): “favor” 475, “against” 354, “abstention” 101.
 By area (every vote): abortion: “against” 105, “favor” 70, “abstention” 27; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 44, “abstention” 4, “favor” 4; sex-based rights: “favor” 67, “against” 65, “abstention” 22; parental rights and education: “against” 57, “favor” 11, “abstention” 4; free speech and civil liberties: “favor” 356, “against” 276, “abstention” 71; religious freedom: “favor” 128, “against” 57, “abstention” 25; marriage and family: “favor” 8, “abstention” 2, “against” 2; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 17, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 828 vote(s): with their party's majority 755, against it 73.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 74, against us 11 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 81, against us 18 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -24,13 +24,14 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 Recorded positions (338): “NO” 195, “YES” 111, “ABSENT” 30, “VOTE\_VALID” 2.
 By area (every vote): abortion: “ABSENT” 2, “YES” 1; sex-based rights: “NO” 5, “YES” 3; parental rights and education: “NO” 136, “YES” 52, “ABSENT” 23, “VOTE\_VALID” 1; free speech and civil liberties: “NO” 40, “YES” 36, “VOTE\_VALID” 1; religious freedom: “YES” 4, “ABSENT” 3, “NO” 2; marriage and family: “YES” 9, “NO” 3; surrogacy and embryology: “NO” 4, “YES” 1; prostitution and trafficking: “YES” 4, “ABSENT” 2, “NO” 1; organ donation: “NO” 4, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 305, against it 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Sep 2011 | NO | PO (at the vote) | [głosowanie nad niezwłocznym przystąpieniem do drugiego czytania obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty i ustawy…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=100&NrGlosowania=5) | parental rights and education, tier 2 |
-| 31 Aug 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) | abortion, tier 1 |
+| 31 Aug 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=170) · their vote meant: voting yes would have rejected, as a whole, the bill amending the abortion and family planning law (print 4222) (read by the free session judge) | abortion, tier 1 |
 | 31 Aug 2011 | YES | PO (at the vote) | [głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o świadomym rodzicielstwie, zawartego w dru…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=99&NrGlosowania=169) | marriage and family, tier 2 |
 | 19 Aug 2011 | NO | PO (at the vote) | [głosowanie nad odrzuceniem poprawek Senatu 10. i 13.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=264) | parental rights and education, tier 2 |
 | 19 Aug 2011 | NO | PO (at the vote) | [głosowanie nad odrzuceniem poprawek 9. i 12.; on: Pkt 50. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie…](https://www.sejm.gov.pl/Sejm6.nsf/agent.xsp?symbol=glosowania&NrKadencji=6&NrPosiedzenia=98&NrGlosowania=263) | parental rights and education, tier 2 |

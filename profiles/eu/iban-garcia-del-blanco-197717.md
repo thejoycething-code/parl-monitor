@@ -18,7 +18,7 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 
 - Column: **+** (with us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-07-06; thin (only 1 evidence item on record). 2023-07-06 QUESTION Cultural censorship in Spain: "Cultural censorship in Spain" [stance pass +1: Title only: frames cultural censorship as a concern, leaning towards defending free expression.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (89)
 
@@ -54,11 +54,12 @@ The latest 20:
 
 69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Jul 2023 | [Cultural censorship in Spain](https://www.europarl.europa.eu/doceo/document/E-9-2023-002145_EN.html) | E-9-2023-002145 | written question | free speech and civil liberties |
+| 7 Sep 2021 | [Censorship of documentaries on the Holocaust and the Second World War on YouTube](https://www.europarl.europa.eu/doceo/document/E-9-2021-004099_EN.html) | E-9-2021-004099 | written question | free speech and civil liberties |
 
 ## Notes
 

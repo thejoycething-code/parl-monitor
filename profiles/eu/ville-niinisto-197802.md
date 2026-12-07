@@ -21,14 +21,14 @@ Party spells, as the source dates them: Vihreä liitto (VIHR) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (672)
 
 Recorded positions (672): “favor” 359, “against” 299, “abstention” 14.
 By area (every vote): abortion: “favor” 91, “against” 58, “abstention” 2; conversion practices: “favor” 2; sex-based rights: “favor” 26, “against” 18; parental rights and education: “favor” 12, “against” 5; free speech and civil liberties: “favor” 227, “against” 226, “abstention” 11; religious freedom: “against” 86, “favor” 66, “abstention” 7; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “against” 1, “favor” 1; organ donation: “favor” 19, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 658 vote(s): with their party's majority 658, against it 0.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 21, against us 38 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 73 recorded vote(s) with a verdict: with us 28, against us 45 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

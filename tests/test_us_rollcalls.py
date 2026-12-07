@@ -123,6 +123,8 @@ class FakeClient:
         return page
 
     def get_json(self, url, feed, slug, archive=True, **kw):
+        if url == usr.MEMBERS and url not in self.json_pages:
+            return []  # the current legislators file, asked by LisMap
         return self.json_pages[url]
 
 
@@ -850,6 +852,35 @@ class VoteWatchTests(unittest.TestCase):
         self.assertEqual(row[0], "senate-118-2-325")
         self.assertEqual(row[1], "118/hr/5009")
         self.assertIn(3, json.loads(row[2]))
+
+    def test_a_vote_stored_short_for_an_unknown_senator_is_read_again_once_known(self):
+        # 4 December 2026: S442 (Kevin Hern) was missing from the store and the
+        # historical file, so 14 votes were stored without him. The current
+        # legislators file knows him; the next run re-reads those votes whole.
+        raw = fixture("vote_119_1_00011.xml")
+        lis = re.findall(rb"<lis_member_id>(S\d+)</lis_member_id>", raw)
+        self.assertTrue(lis)
+        pages = {usr.SENATE_MENU.format(119, 1): senate_menu(11),
+                 usr.SENATE_VOTE.format(119, 1, 11): raw}
+        conn = store()
+        client = FakeClient(pages, json_pages={usr.MEMBERS: [], usr.MEMBERS_HISTORICAL: []})
+        stored, _ours, gaps = usr.pull_senate(conn, client, "2025-06-01", congress=119, tax=TAX,
+                                              wl=WL, log=lambda *a: None)
+        self.assertEqual((stored, gaps), (1, 1))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM us_votes").fetchone()[0], 0)
+        current = [{"id": {"lis": x.decode(), "bioguide": "B{0:06d}".format(i)}}
+                   for i, x in enumerate(lis)]
+        client = FakeClient(pages, json_pages={usr.MEMBERS: current, usr.MEMBERS_HISTORICAL: []})
+        stored, _ours, gaps = usr.pull_senate(conn, client, "2025-06-02", congress=119, tax=TAX,
+                                              wl=WL, log=lambda *a: None)
+        self.assertEqual((stored, gaps), (1, 0))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM us_votes").fetchone()[0], len(lis))
+        # Whole now: a third run asks for no vote file.
+        client = FakeClient(pages, json_pages={usr.MEMBERS: current, usr.MEMBERS_HISTORICAL: []})
+        stored, _ours, _gaps = usr.pull_senate(conn, client, "2025-06-03", congress=119, tax=TAX,
+                                               wl=WL, log=lambda *a: None)
+        self.assertEqual(stored, 0)
+        self.assertNotIn(usr.SENATE_VOTE.format(119, 1, 11), client.asked)
 
     def test_the_real_vote_watchlist_is_keyed_by_division(self):
         for key, (areas, why) in us_store.vote_watchlist().items():

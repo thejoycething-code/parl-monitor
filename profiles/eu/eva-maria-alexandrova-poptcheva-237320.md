@@ -18,7 +18,7 @@ Group spells, as the source dates them: Renew (15 September 2022 to 15 July 2024
 
 - Column: **-** (against us): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-12; thin (only 1 evidence item on record). 2023-06-12 SPEECH (passage) Order of business: "Madam President, we would like to draw attention to the topical debate scheduled for this Wednesday " [stance pass -1: Defends children born through surrogacy and objects to the ECR debate title as biased.; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 102 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
 ## Votes on our ground (56)
 
