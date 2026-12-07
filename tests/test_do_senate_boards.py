@@ -45,6 +45,24 @@ class BoardFileTest(unittest.TestCase):
                 self.assertIn(sa.member_key(p["name"]), rolled, (key, p["name"]))
                 self.assertIn(p["confidence"], ("high", "medium"))
 
+    def test_every_tile_is_named_and_the_names_add_up_to_the_board(self):
+        """All 32 tiles are tied to a senator (the last eight from press photos,
+        7 December 2026), so on every loaded board the named Sí, No and
+        not-voted counts are the board's own totals."""
+        for key, b in tool.load_boards().items():
+            si = sum(p["position"] == "SI" for p in b["positions"])
+            no = sum(p["position"] == "NO" for p in b["positions"])
+            self.assertEqual(b["unnamed_tiles"], 0, key)
+            self.assertEqual((si, no, len(b["no_vote"])), (b["board_yes"], b["board_no"], b["board_no_vote"]), key)
+
+    def test_the_taveras_amendment_names_its_third_yes(self):
+        """126/010, 3-24: Sí from Taveras, Marte and the tile now named
+        Rivera Reyes."""
+        b = tool.load_boards()["sen/2026-07-22/126/010"]
+        yes = sorted(p["name"] for p in b["positions"] if p["position"] == "SI")
+        self.assertEqual(yes, ["Antonio Manuel Taveras Guzmán", "Casimiro Antonio Marte Familia",
+                               "Daniel Enrique de Jesús Rivera Reyes"])
+
 
 class StoreTest(unittest.TestCase):
     def setUp(self):
@@ -96,9 +114,9 @@ class StoreTest(unittest.TestCase):
             "SELECT division_key, member_key, position, label FROM do_votes"))
         self.assertTrue(set(before) <= set(after))              # nothing deleted
         board = {k: v for k, v in after.items() if v[1].endswith("(tablero de votación)")}
-        self.assertEqual(len(board), 487)
+        self.assertEqual(len(board), 702)
         confirmed = [k for k in board if k in before]
-        self.assertEqual(len(confirmed), 180)
+        self.assertEqual(len(confirmed), 252)
         self.assertEqual([k for k in confirmed if (before[k][0] == "SI") != (board[k][0] == "SI")], [])
 
     def test_the_sheet_outranks_the_board(self):

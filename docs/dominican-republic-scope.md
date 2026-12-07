@@ -592,15 +592,20 @@ route (thread "Find another route to Dominican Senate votes"):
   actas 0126 and 0127 were read; 20 of the 28 senators present were named,
   from their on-screen captions when they spoke, from acta 0126's
   late-arrival times against when each tile went live, and by elimination
-  (high or medium confidence each). 8 tiles stay unnamed: the Senate's own
-  photo pages are off limits (www.senadord.gob.do), and the store holds no
-  portraits. The read is in data/do/senate-boards/2026-07-22.json and is
+  (high or medium confidence each). The last 8 were named on 7 December
+  2026 (Chris: "Look for alternative ways") by comparing their tiles with
+  the senators' photos in Diario Libre's election coverage ("nuevos rostros
+  del Senado", 22 May 2024; the July 2025 piece on doctors in the Senate):
+  seven high, Lama Pérez medium (face and elimination). Wikidata and
+  Wikimedia Commons hold no portraits of them, and the Senate's own photo
+  pages are off limits (www.senadord.gob.do). The portraits were compared
+  on the laptop and deleted; the repo holds none. The read is in data/do/senate-boards/2026-07-22.json and is
   loaded by tools/do_senate_actas.store_board as "Sí/No (tablero de
   votación)", below a vote sheet and above deduced and press rows,
   overwriting them in place. A yellow tile stores nothing. 0127 vote 003 is
   left out: its board shows 25 Sí and the acta 24. On the acta fixtures it
-  writes 487 positions, 307 new and 180 confirming deduced rows, with none
-  contradicted. A contradiction, or a name off the day's roll calls, would
+  writes 702 positions, 450 new and 252 confirming deduced rows, with none
+  contradicted (487, 307 and 180 before the last 8 tiles were named). A contradiction, or a name off the day's roll calls, would
   be a gap.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
