@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <script defer data-domain="mediathek.buergerschaft-hh.de" src="https://plausible.io/js/script.js"></script>
+    <title>Aktuelle Plenarsitzungen - Online Mediathek Hamburgische Bürgerschaft</title>
+    
+<link rel="stylesheet" type="text/css" href="/static/content/bootstrap-custom.css" />
+<link rel="stylesheet" type="text/css" href="/static/content/site-tw.css" />
+<link rel="stylesheet" type="text/css" href="/static/content/sessionmenu.css" />
+<link rel="stylesheet" type="text/css" href="/static/selectator/fm.selectator.jquery.css" />
+<link rel="stylesheet" type="text/css" href="/static/toastr.min.css">
+<link rel="stylesheet" type="text/css" href="/static/content/focus.css" />
+
+<link rel="shortcut icon" type="image/png" href="/static/images/favicon.ico" />
+
+<script type="text/javascript" src="/static/jquery.min.js"></script>
+<script type="text/javascript" src="/static/jquery.mousewheel.js"></script>
+<script type="text/javascript" src="/static/bootstrap.min.js"></script>
+<script type="text/javascript" src="/static/scripts/accessibleSelectMenu.js"></script>
+<script type="text/javascript" src="/static/scripts/main.js"></script>
+<script type="text/javascript" src="/static/toastr.min.js"></script>
+<script type="text/javascript" src="/static/scripts/cookiealert.js"></script>
+
+
+    
+<link rel="stylesheet" type="text/css" href="/static/video-js.min.css" />
+
+<script type="text/javascript" src="/static/video.min.js"></script>
+<script type="text/javascript" src="/static/vjs-lang/de.js"></script>
+
+    
+
+</head>
+
+<body class="mx-auto focushighlight ">
+    <section aria-label="Cookie Banner" aria-live="polite" class="alert fixed-bottom d-flex row p-3 m-0 cookiealert focushighlight" role="dialog">
+            <p id="cookie-text" class=" pl-2 cookietext">Unsere Mediathek verwendet Cookies, um Ihre individuellen Einstellungen zu speichern und Ihre Nutzungserfahrung zu verbessern. 
+                Diese Cookies sind für die zentrale Funktionalität unserer Seite und zur Unterstützung der Barrierefreiheit unerlässlich. Durch die Nutzung unserer Seite stimmen Sie dem Einsatz dieser Cookies zu. 
+                Für weitere Informationen lesen Sie bitte unsere   <a href="https://www.hamburgische-buergerschaft.de/datenschutz/" target="_blank"><b>Datenschutz-Hinweise</b></a>.</p>
+        <div class="w-100">
+            <button role="button" class="button button-tl px-3 float-right border-0 acceptcookies">Verstanden</button>
+        </div>
+    </section>
+    <header class="p-0 d-flex flex-column justify-content-end  bg-plenary ">
+        
+            <div class="logo-wrap d-flex justify-content-between flex-fill pt-2 pt-sm-3 pt-md-4 px-2 px-md-4 flex-wrap-reverse flex-end" role="banner">
+                <div class="header-logo-h1 d-none d-md-block"><h1 class="sr-only">Online Mediathek</h1></div>
+                <div class="header-logo d-none d-md-block"></div>
+                <div class="header-logo-h1-mobile d-md-none mb-2 flex-h1"><h1 class="sr-only">Online Mediathek</h1></div>
+                <div class="header-logo-mobile d-md-none mb-3"></div>
+                <div class="header-logo-h1-mobile grid-h1 mb-2"><h1 class="sr-only">Online Mediathek</h1></div>
+            </div>
+        
+ <div class="actionbar container-fluid py-2 pl-2 pl-md-3 pr-2 pr-md-4">
+            <div class="row d-md-none">
+                <div class="button-wrap d-flex d-md-none px-2 w-100">
+                    <form action="/search/?" name="Suche" class="searchForm d-flex mr-2 w-100" role="search">
+                        <div class="searchInputWrap w-100" >
+                            <input class="searchInput full-width-input" type="text" name="q" placeholder="Suchbegriff" aria-label="Mediathek durchsuchen" value="" >
+                        </div>
+                        <button type="submit" class="button button-br button-width-square button-search flex-shrink-0 float-right border-0" title="Search" aria-hidden="true" tabindex="-1"></button>
+                    </form>
+                    <a class="button button-bl button-width-square button-home d-flex flex-shrink-0 float-right" title="Home" href="/"></a>
+                </div>
+            </div>
+            <div class="row d-md-none">
+                <div class="d-none d-sm-flex col-sm-1 justify-content-end pr-0">
+                    <div class="separator left"></div>
+                </div>
+                <div class="actionbar-content col-12 col-sm-11 d-flex flex-wrap justify-content-between pl-0">
+                    <div class="separator w-100"></div>
+                </div>
+            </div>
+            <div class="row mobile-padding">
+                <div class="spacer d-none d-md-block col-md-1">
+                </div>
+                <div class="actionbar-content col-12 d-flex flex-wrap justify-content-between px-2 px-md-0">
+                    <!--<div class="actionbarHeader d-none d-md-flex align-self-center"><h1 class="font-weight-bold m-0">Online Mediathek</h1></div>-->
+                    <nav class="sessionMenu-wrap align-self-md-center flex-1 flex-grow-1">
+                        
+                        <form name="sessionMenu" class="d-flex justify-content-between justify-content-md-start" id="sessionMenu">
+                            <input type="hidden" name="csrfmiddlewaretoken" value="kBxXrLFiaMNXcBjpw6C1Ghx7G0vO9RsxuSkR66LGaMdmXlpLS9HNRei8WMb7nbeI">
+                            <label id="sessionSelectLabel" class="align-self-center " aria-label="Sitzungsauswahl">Sitzung</label>
+                            <div class="sessionMenu-placeholder"></div>
+                            <div id="selectator_menuYear" class="d-flex position-relative menuYear ml-1 ml-md-2 ml-lg-4">
+                                
+
+<button id="yearselectbtn" class="select-css select_year select_button" aria-haspopup="true" aria-expanded="false" aria-labelledby="sessionSelectLabel" aria-describedby="yearselectbtn">Jahr</button>
+<label class="sr-only select_label" for="menuYear">Jahr</label>
+<select data-placeholder="Jahr" id="menuYear" name="menuYear" class="select-css select_year real_select menuYear" onclick="" onkeydown="" aria-label="Jahr auswählen" aria-expanded="true" style="display:none">
+	
+	<option value="2017" >2017</option>
+	
+	<option value="2018" >2018</option>
+	
+	<option value="2019" >2019</option>
+	
+	<option value="2020" >2020</option>
+	
+	<option value="2021" >2021</option>
+	
+	<option value="2022" >2022</option>
+	
+	<option value="2023" >2023</option>
+	
+	<option value="2024" >2024</option>
+	
+	<option value="2025" >2025</option>
+	
+	<option value="2026" >2026</option>
+	
+</select>
+
+
+<select data-placeholder="Jahr" id="mobileMenuYear" name="mobileMenuYear" class="select-css select_mobile" aria-label="Jahr auswählen" aria-expanded="false">
+    <option value="" disabled selected aria-hidden="true">Jahr</option>
+	
+	<option value="2017" >2017</option>
+	
+	<option value="2018" >2018</option>
+	
+	<option value="2019" >2019</option>
+	
+	<option value="2020" >2020</option>
+	
+	<option value="2021" >2021</option>
+	
+	<option value="2022" >2022</option>
+	
+	<option value="2023" >2023</option>
+	
+	<option value="2024" >2024</option>
+	
+	<option value="2025" >2025</option>
+	
+	<option value="2026" >2026</option>
+	
+</select>
+
+                            </div>
+                            <div class="sessionMenu-placeholder"></div>
+                            <div id="selectator_menuDate" class="d-flex position-relative menuDate ml-1 ml-md-2 ml-lg-4">
+                                
+
+<button id="dateselectbtn" class="select-css select_date select_button" aria-haspopup="true" aria-expanded="false" aria-labelledby="sessionSelectLabel" aria-describedby="dateselectbtn">Datum / Nr.</button>
+<label class="sr-only select_label" for="menuDate">Datum / Nummer</label>
+<select data-placeholder="Datum" id="menuDate" name="menuDate" class="select-css select_date real_select menuDate" onclick="" onkeydown="" aria-expanded="true" style="display: none;">
+	
+</select>
+
+
+<select data-placeholder="Datum" id="mobileMenuDate" name="mobileMenuDate" class="select-css select_mobile select_date" aria-label="Datum / Nummer auswählen" aria-expanded="false">
+    <option value="" disabled selected aria-hidden="true">Datum / Nr.</option>
+	
+</select>
+
+                            </div>
+                        </form>
+                        
+                    </nav>
+                    <div class="button-wrap d-none d-md-flex float-right pl-0 pl-md-2 pl-lg-4">
+                        
+                        <form action="/search/?" name="Suche" class="searchForm d-flex mr-sm-2" role="search">
+                            <div class="searchInputWrap" >
+                                <input class="searchInput" type="text" name="q" placeholder="Suchbegriff" aria-label="Mediathek durchsuchen" value="">
+                            </div>
+                            <button type="submit" class="button button-br button-width-square button-search border-0" title="Suche" aria-hidden="true" tabindex="-1"></button>
+                        </form>
+                        
+                        <a class="button button-bl button-width-square button-home d-none d-md-block" title="Home" href="/"></a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+
+
+<div class="row tw:mt-6">
+    <div class="col-sm-1"></div>
+    <ol aria-label="Breadcrumb" class="col-sm-11 tw:flex tw:gap-2 tw:items-center tw:flex-wrap">
+        <li>
+            <a title="Startseite" class="tw:group tw:flex tw:gap-2 tw:items-center tw:text-neutral-700! tw:hover:underline! tw:focus:text-white!" href="/">
+                <img alt="" class="tw:w-4.5 tw:h-4.5 tw:group-focus:hidden" src="/static/images/home-dark.svg" />
+                <img alt="" class="tw:w-4.5 tw:h-4.5 tw:hidden tw:group-focus:block" src="/static/images/home.svg" />
+                Startseite
+            </a>
+        </li>
+        
+        
+        <li class="tw:flex tw:gap-2 tw:items-center">
+            <img alt="" class="tw:w-4 tw:h-4" src="/static/images/chevron-right.svg" />
+            <span aria-current="page" class="tw:text-neutral-700! tw:focus:text-white!">Aktuelle Plenarsitzungen</span>
+        </li>
+        
+        
+    </ol>
+</div>
+<main class="container-fluid mt-5 pl-2 pl-md-3 pr-2 pr-md-4">
+    <div class="row">
+        <div class="d-none d-sm-flex col-1"></div>
+        <div class="col-12 col-sm-11 pl-2" aria-labelledby="latestSessions">
+            <h2 id="latestSessions">Aktuelle Plenarsitzungen</h2>
+            <div class="d-none d-sm-flex col-1 tw:h-4"></div>
+            <ul class="sessionList itemList tw:divide-slate-200 tw:divide-y-1" aria-labelledby="latestSessions">
+                
+                
+<li id="session-2e3cc7e6-1147-4300-ad5b-ba5613a855da">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/33/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 25.11.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 25.11.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-2e3cc7e6-1147-4300-ad5b-ba5613a855da" href="/sitzung/23/33/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 25.11.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-0345309f-2941-44c2-9330-a4963e31614b">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/32/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 11.11.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 11.11.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-0345309f-2941-44c2-9330-a4963e31614b" href="/sitzung/23/32/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 11.11.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-a0408a91-42f2-44bd-a64a-ec05aa2f4576">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/31/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 14.10.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 14.10.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-a0408a91-42f2-44bd-a64a-ec05aa2f4576" href="/sitzung/23/31/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 14.10.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-52cdd2a1-2ad8-4ef1-8689-aa94f6ba23da">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/30/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 30.09.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 30.09.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-52cdd2a1-2ad8-4ef1-8689-aa94f6ba23da" href="/sitzung/23/30/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 30.09.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-f6c955ea-0678-4ec6-9f23-7e5634a8123e">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/29/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 16.09.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 16.09.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-f6c955ea-0678-4ec6-9f23-7e5634a8123e" href="/sitzung/23/29/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 16.09.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-d9d1b551-e634-4c51-9de0-70bdb49fe593">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/28/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 02.09.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 02.09.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-d9d1b551-e634-4c51-9de0-70bdb49fe593" href="/sitzung/23/28/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 02.09.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+                
+<li id="session-a3a00310-3a13-4bac-b36a-984fc58a82f8">
+    <div class="tw:flex tw:flex-row tw:items-center tw:justify-between tw:py-5">
+        
+        
+<a id="cleanLink-{{session.pk}}" href="/sitzung/23/27/"
+    title="Zu Sitzung Bürgerschaftssitzung vom 01.07.2026 navigieren"
+    class="focushighlight sessionListItemLink tw:flex tw:gap-2 tw:md:gap-5 tw:items-start tw:group">
+        <span class="tw:h-6 tw:w-6 tw:md:h-7 tw:md:w-7 circle-play tw:shrink-0"></span>
+        <div class="tw:flex tw:flex-col tw:gap-2">
+            <div class="tw:flex tw:flex-col tw:gap-0">
+                
+                <span class="tw:group-hover:underline tw:text-lg tw:md:text-xl tw:text-slate-900 tw:leading-6 tw:group-focus:text-slate-50">Bürgerschaftssitzung vom 01.07.2026</span>
+            </div>
+            
+
+        </div>
+</a>
+        
+        
+        <a id="signButton-a3a00310-3a13-4bac-b36a-984fc58a82f8" href="/sitzung/23/27/"
+            title="Zu Sitzung Bürgerschaftssitzung vom 01.07.2026 mit Gebärden navigieren"
+            class="ghost-button focushighlight">
+            <span style="width: 20px; height: 20px; margin-right: 12px;" class="sign-dark flex-shrink-0"></span>
+            <div class="hidden d-md-flex">Gebärdensprache</div>
+        </a>
+        
+    </div>
+</li>
+                
+            </ul>
+        </div>
+    </div>
+</main>
+
+
+    <footer class="footer-menu container-fluid mt-5 pl-2 pl-md-3 pr-2 pr-md-4">
+        <div class="row">
+            <div class="d-none d-sm-flex col-1"></div>
+            <div class="tw:flex tw:justify-center col-12 col-sm-11 pl-md-0">
+                <form class="d-inline-block" method="post" action="/redaktion/logout/">
+                <hr class="mt-3 mb-2" aria-hidden="true"/>
+                    <a href="/nutzungsbedingungen/">Nutzungsbedingungen</a>
+                    <span class="d-inline-block px-1 px-sm-3">|</span>
+                    <a href="https://www.hamburgische-buergerschaft.de/datenschutz/">Datenschutz</a>
+                    <span class="d-inline-block px-1 px-sm-3">|</span>
+                    <a href="https://www.hamburgische-buergerschaft.de/impressum/">Impressum</a>
+                    <span class="d-inline-block px-1 px-sm-3">|</span>
+                    <a href="https://www.hamburgische-buergerschaft.de/service/kontakt/">Kontakt</a>
+                    <span class="px-1 px-sm-3 d-none">|</span>
+                    <a href="https://www.hamburgische-buergerschaft.de/barrierefreiheit/" class="d-none">Barrierefreiheit</a>
+                    
+                        </form>
+                    </div>
+                </div>
+            </footer>
+</body>
+</html>

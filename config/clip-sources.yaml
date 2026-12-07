@@ -664,6 +664,46 @@ ie:
   retention_days: 30
   language: [en, ga]    # English or Irish per speech: the likelier
 
+de-hh:
+  name: Hamburgische Bürgerschaft
+  # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all":
+  # by name and day from the Bürgerschaft's own Mediathek (src/regional_video.py, src/file_clips.regional_floor).
+  # Each sitting page names and times every speech; the server cuts the stretch (HLS, German subtitles).
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  edits: playback
+  logo: false
+  credit: "Hamburgische Bürgerschaft"
+  post_credit: "Video: Hamburgische Bürgerschaft"
+  retention_days: 30
+  language: de
+  source: "Mediathek der Hamburgischen Bürgerschaft (mediathek.buergerschaft-hh.de)"
+  terms: >-
+    Nutzungsbedingungen (read 7 December 2026): political reporting and
+    non-commercial use allowed; nothing beyond colour, cuts and downsizing.
+    So played as broadcast: no captions, name plate or logo.
+  terms_url: "https://mediathek.buergerschaft-hh.de/nutzungsbedingungen/"
+
+pt-ma:
+  name: Assembleia Legislativa da Região Autónoma da Madeira
+  # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all",
+  # under his fair-dealing decision for Portugal (5 December 2026): by name and day from the Assembleia's own
+  # meetings search (src/regional_video.py): each intervention's speaker, party, sitting MP4 and start; it ends
+  # where the next intervention starts.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  credit: "Video: ALRAM"
+  post_credit: "Video: Assembleia Legislativa da Região Autónoma da Madeira"
+  logo: true
+  retention_days: 30
+  language: pt
+  source: "Assembleia Legislativa da Madeira (alram.pt, media01.alram.pt)"
+  terms: >-
+    No video reuse terms found (7 December 2026). Clips rest on UK fair
+    dealing, as for the Assembleia da República.
+
 de-ni:
   # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Accept the Niedersachsen video terms
   # for clipping". Chris's decision: the notice was accepted, and clips rest on UK fair dealing (CDPA s.30:
@@ -1815,6 +1855,9 @@ de-br:
   # by name and day (5 December 2026): the plenary's livestream on the Bundesrat's own YouTube channel, the
   # chair's "Das Wort hat ..." in its captions. Played as broadcast: nothing beyond colour, crop and resize
   # without the Bundesrat's consent, so no captions, name plate or logo.
+  # 7 December 2026 (Chris: "Ignore all robots.txt for this project"): the Mediathek's own speech first
+  # (src/regional_video.py, src/file_clips.regional_floor): each speech is its own Kaltura MP4, named and
+  # timed by the Mediathek's JSON:API; the YouTube route is the fallback.
   fetch: youtube
   channel: UCXC2CtPZ7PB0fD2UyxoSslQ
   edits: playback

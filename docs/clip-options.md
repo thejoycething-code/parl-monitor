@@ -770,3 +770,19 @@ in the sitting's MP4 (byte ranges served). So a senator's question to the Govern
 the Sénat's own file (src/senat_video.py, src/file_clips.fr_sen_floor), credited "Images fournies par le Sénat
 français", trim-only as the mentions légales require. Tested live: Xavier Iacovelli, 25 November 2026, 16:41 to
 18:45, the Sénat's own strap on the picture. Sittings without tags (amendment debates) stay on the YouTube route.
+
+## The Bundesrat, Hamburg and Madeira from their own indexes (7 December 2026)
+
+Opened by Chris's "Ignore all robots.txt for this project" (src/regional_video.py, src/file_clips.regional_floor);
+each names and times its own speeches, so nothing is heard:
+- **Bundesrat**: the Mediathek's JSON:API lists sittings and speeches; each speech is its own Kaltura MP4. Played
+  as broadcast (the terms allow colour, crop and resize only). The YouTube route stays as the fallback.
+  Tested: Boris Rhein, 20 November 2026, 7:01.
+- **Hamburgische Bürgerschaft** (new, de-hh): each sitting page names every speech with its start and length in its
+  agenda item; the server cuts the stretch asked of it. Played as broadcast (its terms: colour, cuts and
+  downsizing only). Tested: Birgit Stöver, 25 November 2026, 5:30.
+- **Assembleia Legislativa da Madeira** (new, pt-ma): the meetings search gives each intervention's speaker, party,
+  sitting MP4 and start; a speech ends at the next one. Fair dealing, as for Portugal. Tested: Paulo Alves,
+  3 December 2026.
+The Bundesrat's Mediathek app ships a Kaltura admin secret in its JavaScript bundle; it is not used. Worth telling
+pressestelle@bundesrat.de.
