@@ -1691,6 +1691,9 @@ gb-wls:
   # by name and day (5 December 2026, src/senedd_tv.py): link and times only. The Record places the speech to
   # the second on Senedd.tv; its player refuses direct requests, so the reply is the speech's own link
   fetch: link-and-times
+  # Chris, 7 December 2026 (07:21): "Ignore robots for senedd.tv". Tried the same day: robots aside, the
+  # player (player.senedd.tv) still sends a direct request to /Player/Error, and the site's own download asks
+  # for a reCAPTCHA, an email address and the terms ticked. Neither is got round, so it stays link and times.
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
   credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
