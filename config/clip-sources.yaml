@@ -438,6 +438,38 @@ ca-terr:
   terms: >-
     No reuse terms found for any of the three on 3 December 2026.
 
+ca-yt:
+  status: manual
+  basis: fair-dealing
+  source: "Yukon Legislative Assembly (its own YouTube channel, UCkfXmEH90uJkCTGMa0wlK5A)"
+  terms: >-
+    No reuse terms found (3 December 2026). By name and day (8 December 2026): every sitting on the
+    Assembly's own YouTube channel, the Speaker's call by riding matched to the territorial roster
+    (prov_members). Built under Chris's rule of 6 December 2026 (fair dealing, requested clips only).
+  credit: "Video: Yukon Legislative Assembly"
+  fetch: youtube
+  channel: UCkfXmEH90uJkCTGMa0wlK5A
+  post_credit: "Video: Yukon Legislative Assembly (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
+
+ca-nt:
+  status: manual
+  basis: fair-dealing
+  source: "Legislative Assembly of the Northwest Territories (its own YouTube channel, UCIq8Byxm2nyaAjTZ_-8ovrA)"
+  terms: >-
+    No reuse terms found (3 December 2026). By name and day (8 December 2026): every sitting on the
+    Assembly's own YouTube channel, the Speaker's call by riding matched to the territorial roster
+    (prov_members). Built under Chris's rule of 6 December 2026 (fair dealing, requested clips only).
+  credit: "Video: Legislative Assembly of the Northwest Territories"
+  fetch: youtube
+  channel: UCIq8Byxm2nyaAjTZ_-8ovrA
+  post_credit: "Video: Legislative Assembly of the Northwest Territories (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
+
 eu:
   status: manual
   source: "European Parliament Multimedia Centre (multimedia.europarl.europa.eu, EP Live)"
@@ -1409,6 +1441,22 @@ es-cm:
     times served. Credit the chamber.
   credit: "Fuente: Cortes de Castilla-La Mancha"
   post_credit: "Video: Cortes de Castilla-La Mancha (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
+es-ex:
+  status: needs-agreement
+  agreement: null
+  source: "Asamblea de Extremadura (its own YouTube channel, UCDRei0Imqv9iV8mHQdYwGdQ)"
+  fetch: youtube
+  channel: UCDRei0Imqv9iV8mHQdYwGdQ
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the Asamblea's own read (8 December 2026). Credit the chamber.
+  credit: "Fuente: Asamblea de Extremadura"
+  post_credit: "Video: Asamblea de Extremadura (YouTube)"
   logo: true
   retention_days: 30
   language: es
@@ -4282,6 +4330,70 @@ it-cm:
   retention_days: 30
   language: it
 
+
+it-cl:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale della Calabria (its own YouTube channel, UCl4y7kJwFf38PnlJG9nYMPA)"
+  fetch: youtube
+  channel: UCl4y7kJwFf38PnlJG9nYMPA
+  terms: >-
+    YouTube's terms; no reuse terms of the council's own read (8 December 2026). Built under Chris's rule
+    of 6 December 2026 (fair dealing, requested clips only). Credit the council.
+  credit: "Consiglio regionale della Calabria"
+  post_credit: "Video: Consiglio regionale della Calabria (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-ve:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale del Veneto (its own YouTube channel, UCFHslvPxEQPsnBgbKvn4_kA)"
+  fetch: youtube
+  channel: UCFHslvPxEQPsnBgbKvn4_kA
+  terms: >-
+    YouTube's terms; no reuse terms of the council's own read (8 December 2026). Built under Chris's rule
+    of 6 December 2026 (fair dealing, requested clips only). Credit the council.
+  credit: "Consiglio regionale del Veneto"
+  post_credit: "Video: Consiglio regionale del Veneto (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-lz:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale del Lazio (its own YouTube channel, UC-QbSH0Jlh-M7BudHt9Q2nw)"
+  fetch: youtube
+  channel: UC-QbSH0Jlh-M7BudHt9Q2nw
+  terms: >-
+    YouTube's terms; no reuse terms of the council's own read (8 December 2026). Built under Chris's rule
+    of 6 December 2026 (fair dealing, requested clips only). Credit the council. Uncaptioned: heard on the Mini on request.
+  credit: "Consiglio regionale del Lazio"
+  post_credit: "Video: Consiglio regionale del Lazio (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
+
+it-ml:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Consiglio regionale del Molise (its own YouTube channel, UCb33n3wzcLMwihlXe0LugzQ)"
+  fetch: youtube
+  channel: UCb33n3wzcLMwihlXe0LugzQ
+  terms: >-
+    YouTube's terms; no reuse terms of the council's own read (8 December 2026). Built under Chris's rule
+    of 6 December 2026 (fair dealing, requested clips only). Credit the council. Uncaptioned: heard on the Mini on request.
+  credit: "Consiglio regionale del Molise"
+  post_credit: "Video: Consiglio regionale del Molise (YouTube)"
+  logo: true
+  retention_days: 30
+  language: it
 it-um:
   status: manual
   agreement: null
