@@ -25,6 +25,11 @@ A weekly parliamentary monitoring pipeline: ingest UK Parliament open data (plus
 - `ANTHROPIC_API_KEY` may be absent. Everything must run end to end with `TRIAGE=stub`.
 - **No paid AI** (16 October 2026): every model pass is scored by the free session judge on the Mac Mini (`tools/session_judge.sh`). A pass may call the paid API only when its own flag in `src/paid_ai.py` is `1`; a key is never consent, no workflow carries one, and no job sets a flag.
 - Rendered editions use British spelling and contain no em dashes.
+- **Assume permission; don't ask** (Chris, 8 December 2026): run what the work needs yourself rather than asking
+  Chris to run it or to confirm it. Commit, push, open the PR, and squash-merge it once its tests pass (the
+  full suite's known baseline failures aside), all without asking; then report the PR in one line. This does
+  not override a refusal by the safety check, the Mini rules below, or a decision the spec or Chris keeps for
+  himself (sign-offs, clip use under a source's terms, paid AI flags).
 - After a PR merges, remove its worktree and delete its local branch, and delete any other local branch with no commits outside `main`; do it without asking and say so in one line. (Chris, 22 November 2026.)
 - Small single-purpose commits with plain descriptive messages. Write tests alongside each ingester using the fixtures. Run the full test suite before reporting any build step complete.
 
