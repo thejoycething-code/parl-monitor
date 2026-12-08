@@ -1578,6 +1578,50 @@ def wa_floor(tag, conn, today=None, src=None, find=None, **_):
         " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
     return req
 
+def ut_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Utah House's or Senate's floor by name and day, found in the captions of the Legislature's
+    own recordings (src/ut_video.py) -> the request, or None when the message isn't about either house."""
+    from src import clip_describe as cd
+    from src import ut_video as ut
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in ut.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = ut.CHAMBERS[cc][2]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("utah", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Rosalba Dunnigan in the Utah House on 6 March\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the Utah House on 6 March\")." % name)
+    try:
+        got = (find or ut.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Utah Legislature's archive didn't answer for the %s on %s (%s)."
+                         % (house, last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The %s didn't sit on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s on %s. Send the times instead (\"from 1:02:10 "
+                         "to 1:05:00\") or the video file." % (name, house, last.strftime("%-d %B")))
+    lo, hi, vod = max(got["turns"], key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    try:
+        party = _us_state_party(conn, cc, name) if conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "utleg", "country": cc, "name": name, "member": member,
+           "source": {"vimeo": vod}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": vod, "date": last.isoformat()}
+    req["found"] = "%s in a floor session of the %s, %s, %s to %s into the recording%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
 
 def us_sc_floor(tag, conn, today=None, src=None, find=None):
     """A speech on the South Carolina Senate's or House's floor by name and day, found in the Legislative Services
@@ -2362,7 +2406,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

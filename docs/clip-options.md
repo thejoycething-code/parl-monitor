@@ -825,3 +825,13 @@ Chinese):". A person asked for is listened for by the country the record says th
 names both ("Fu Cong (China)"); a country asked for gets the name of whoever spoke for it (the UK's still from
 GOV.UK first, for the full name and post). The Human Rights Council keeps summary records only: left out. A
 Security Council record is out within about a week, a General Assembly one later; before that, as before.
+
+## Utah by name (8 December 2026)
+
+The Legislature's floor audio index (le.utah.gov/asp/audio/index.asp) dates every session day; its streaming
+page for a day (www.utleg.gov/event-streaming/floor/<session>/<H|S>/<day>) names the day's recordings, each a
+Vimeo player with bill and "Personal Privilege" markers. Vimeo's player config gives the HLS (signed for about
+twelve hours, so the cutter reads it again) and English captions, and the chair's handover is the same as
+Washington's ("Representative Dunnigan. Thank you Mr. Speaker."). src/ut_video.py, kind utleg. Tested live:
+Rosalba Dunnigan (House, 6 March 2026, 43:54 into the first recording) and Daniel McCay (Senate, the same day);
+a 15-second stretch came back at 720p with sound. Days before 2025 are MP4 files on le.utah.gov, not wired.

@@ -3529,7 +3529,10 @@ us-ut-sen:
   name: Utah Senate
   status: manual
   route: attached-file
-  host: le.utah.gov floor archive
+  fetch: utleg
+  host: the Legislature's own floor streaming archive (utleg.gov event-streaming, with bill and personal
+    privilege markers), each day's recordings on Vimeo with English captions; found by the chair's handover in
+    the captions (src/ut_video.py). Before 2025 the days are MP4 files on le.utah.gov, not wired
   credit: 'Source: Utah Senate'
   post_credit: 'Video: Utah Senate'
   logo: true
@@ -3539,7 +3542,10 @@ us-ut-house:
   name: Utah House
   status: manual
   route: attached-file
-  host: le.utah.gov floor archive (floorArchive.jsp with bill markers; video since 2008)
+  fetch: utleg
+  host: the Legislature's own floor streaming archive (utleg.gov event-streaming, with bill and personal
+    privilege markers), each day's recordings on Vimeo with English captions; found by the chair's handover in
+    the captions (src/ut_video.py). Before 2025 the days are MP4 files on le.utah.gov, not wired
   credit: 'Source: Utah House'
   post_credit: 'Video: Utah House'
   logo: true
