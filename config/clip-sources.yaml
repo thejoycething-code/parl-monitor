@@ -417,11 +417,20 @@ ca-pe:
   terms_url: "https://www.assembly.pe.ca/node/3662"
 
 ca-sk:
-  status: not-built
-  source: "Legislative Assembly of Saskatchewan (Sliq Harmony)"
+  status: manual
+  source: "Legislative Assembly of Saskatchewan (legassembly.sk.ca, Sliq Harmony site 00298)"
   terms: >-
     No current reuse terms found on 3 December 2026 (a 1988 Archives
-    checklist barred election-time use). Ask the Clerk.
+    checklist barred election-time use). Ask the Clerk. Built 8 December 2026
+    on Chris's standing word to clip every legislature: Harmony's keyless API
+    names each day's chamber sitting and its HLS, heard on the Mini on request
+    and read for the Speaker's call by riding (src/isilive_video.py).
+  credit: "Video: Legislative Assembly of Saskatchewan"
+  basis: fair-dealing
+  fetch: isilive
+  logo: true
+  retention_days: 30
+  language: en
 
 ca-terr:
   status: not-built
@@ -684,6 +693,47 @@ de-hh:
     non-commercial use allowed; nothing beyond colour, cuts and downsizing.
     So played as broadcast: no captions, name plate or logo.
   terms_url: "https://mediathek.buergerschaft-hh.de/nutzungsbedingungen/"
+
+de-bw:
+  name: Landtag von Baden-Württemberg
+  # 8 December 2026: by name and day from the Landtag's own Mediathek (src/regional_video.py,
+  # src/file_clips.regional_floor). Each sitting page carries the part's MP4 and a chapter for every speaker.
+  status: manual
+  route: attached-file
+  basis: terms
+  edits: playback
+  logo: false
+  credit: "Landtag von Baden-Württemberg"
+  post_credit: "Video: Landtag von Baden-Württemberg"
+  retention_days: 30
+  language: de
+  source: "Mediathek des Landtags von Baden-Württemberg (www.landtag-bw.de/de/mediathek/videos)"
+  terms: >-
+    Nutzungsbedingungen für die Mediathek (read 8 December 2026): downloaded
+    videos may be used for political reporting, online included, and for
+    non-commercial political education; no advertising; nothing beyond colour,
+    excerpts and downsizing, and never out of context; credit "Landtag von
+    Baden-Württemberg". So played as broadcast: no captions, name plate or logo.
+  terms_url: "https://www.landtag-bw.de/de/mediathek/nutzungsbedingungen-fuer-die-mediathek"
+
+de-st:
+  name: Landtag von Sachsen-Anhalt
+  # 8 December 2026: by name and day from the Landtag's own video archive (src/regional_video.py,
+  # src/file_clips.regional_floor). Every speech is its own MP4; the archive holds sittings from October 2026.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  edits: playback
+  logo: false
+  credit: "Landtag von Sachsen-Anhalt"
+  post_credit: "Video: Landtag von Sachsen-Anhalt"
+  retention_days: 30
+  language: de
+  source: "Landtag von Sachsen-Anhalt, Archiv der Plenarsitzungen (www.landtag.sachsen-anhalt.de/archiv)"
+  terms: >-
+    Read in the 2026 survey (docs/clip-options.md): playback only. So the
+    speech whole, as broadcast: no captions, name plate or logo. Older video
+    (to June 2026) is on request from the Landtagsarchiv.
 
 pt-ma:
   name: Assembleia Legislativa da Região Autónoma da Madeira
@@ -2583,7 +2633,11 @@ us-az-sen:
   name: Arizona Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: azleg.gov's own archive (archivedmeetings), whose filter lists each day's "Senate Floor Session" with its
+    Invintus MP4 (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Arizona Senate'
   post_credit: 'Video: Arizona Senate'
   logo: true
@@ -2593,7 +2647,11 @@ us-az-house:
   name: Arizona House
   status: manual
   route: attached-file
-  host: azleg.gov via Granicus (azleg.granicus.com). Route DL (Granicus MP4, unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: azleg.gov's own archive (archivedmeetings), whose filter lists each day's "House Floor Session" with its
+    Invintus MP4 (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Arizona House'
   post_credit: 'Video: Arizona House'
   logo: true
@@ -2746,7 +2804,8 @@ us-fl-sen:
   name: Florida Senate
   status: manual
   route: attached-file
-  host: Florida Channel; flsenate.gov media
+  fetch: flchannel
+  host: The Florida Channel (thefloridachannel.org), as the House (src/fl_video.py)
   advocacy: banned
   advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
   advocacy_source: https://thefloridachannel.org/termsofuse/
@@ -2759,7 +2818,10 @@ us-fl-house:
   name: Florida House
   status: manual
   route: attached-file
-  host: The Florida Channel (thefloridachannel.org); myfloridahouse.gov video. Route PO (editing/embedding prohibited)
+  fetch: flchannel
+  host: The Florida Channel (thefloridachannel.org), whose page for each day's session names its Kaltura
+    recording; Kaltura's public playManifest gives the HLS and the broadcast's captions; found by the chair's
+    recognition in the captions (src/fl_video.py). Editing and embedding are prohibited by its terms
   advocacy: banned
   advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
   advocacy_source: https://thefloridachannel.org/termsofuse/
@@ -3050,6 +3112,13 @@ us-mi-sen:
   name: Michigan Senate
   status: manual
   route: attached-file
+  how: >-
+    By name and day (src/mi_video.py, 8 December 2026): the session's
+    recording in the Senate's own Castus Cloud archive (cloud.castus.tv/vod/misenate),
+    the senator's turn from its English captions, after the President gives
+    them the floor. The archive's video host refuses the recordings here (403,
+    in a browser too, 8 December 2026), so the lane names the stretch and the
+    file is attached.
   host: Senate TV, senate.michigan.gov (player; duplication request form)
   credit: 'Source: Michigan Senate'
   post_credit: 'Video: Michigan Senate'
@@ -3343,7 +3412,11 @@ us-nd-sen:
   name: North Dakota Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Legislative Branch's own Harmony archive (video.ndlegis.gov), whose keyless API names each day's
+    "Senate Floor Session" and its HLS (measured 8 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py). The Assembly sits in odd years
   credit: 'Source: North Dakota Senate'
   post_credit: 'Video: North Dakota Senate'
   logo: true
@@ -3353,7 +3426,11 @@ us-nd-house:
   name: North Dakota House
   status: manual
   route: attached-file
-  host: ndlegis.gov video (Sliq; unverified). Route DL? (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Legislative Branch's own Harmony archive (video.ndlegis.gov), whose keyless API names each day's
+    "House Floor Session" and its HLS (measured 8 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py). The Assembly sits in odd years
   credit: 'Source: North Dakota House'
   post_credit: 'Video: North Dakota House'
   logo: true
@@ -3704,7 +3781,11 @@ us-wi-sen:
   name: Wisconsin Senate
   status: manual
   route: attached-file
-  host: WisconsinEye
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Senate Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/
@@ -3717,7 +3798,11 @@ us-wi-house:
   name: Wisconsin House
   status: manual
   route: attached-file
-  host: its own site
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Assembly Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/
@@ -3730,7 +3815,11 @@ us-wi-asm:
   name: Wisconsin Assembly
   status: manual
   route: attached-file
-  host: WisconsinEye (wiseye.org) archive
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Assembly Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/

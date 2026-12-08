@@ -141,6 +141,42 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual(3, len(uv.floor_events("us-nm-house", js("nm-20260212.json"))))
         self.assertEqual(2, len(uv.floor_events("us-nm-sen", js("nm-20260212.json"))))
 
+    def test_north_dakota_on_its_own_domain(self):
+        nd = __import__("json").loads(read("nd-20250415.json"))
+        self.assertEqual([34069], [i for i, _t in uv.floor_events("us-nd-house", nd)])
+        self.assertEqual([34077], [i for i, _t in uv.floor_events("us-nd-sen", nd)])
+        self.assertEqual("https://video.ndlegis.gov/en/api/PowerBrowserData/GetStreamData?id=34069",
+                         uv.stream_url("us-nd-house", 34069))
+
+    def test_arizona_archive(self):
+        day = datetime.date(2026, 3, 11)
+        posted = []
+
+        def get(url, data=None):
+            posted.append((url, data))
+            return read("az-%s-20260311.html" % ("house" if b"6656" in data else "sen"))
+        got = uv.sitting("us-az-house", day, get=get)
+        self.assertEqual(1, len(got))
+        self.assertTrue(got[0][0].startswith("https://m-download.invintus.com/6361162879/"))
+        self.assertIn(b"trip-start=2026-03-11", posted[0][1])
+        self.assertEqual("03/11/2026 - Senate Floor Session", uv.sitting("us-az-sen", day, get=get)[0][2])
+        self.assertEqual([], uv.az_sessions(read("az-sen-20260311.html"), "us-az-sen", datetime.date(2026, 3, 10)))
+
+    def test_wisconsin_eye(self):
+        day = datetime.date(2026, 3, 17)
+        asked = []
+
+        def event(body):
+            asked.append(__import__("json").loads(body))
+            return __import__("json").dumps({"data": {"private": False, "title": "Wisconsin State Senate Floor Session",
+                                                      "downloadLinks": {"videoDownloadURI": "https://m-download.invintus"
+                                                                        ".com/2789595964/x.mp4"}}})
+        get = lambda url: read("wi-20260317.json")
+        self.assertEqual(["https://m-download.invintus.com/2789595964/x.mp4"],
+                         [u for u, _s, _t in uv.wi_sitting("us-wi-sen", day, get, event=event)])
+        self.assertEqual([{"clientID": "2789595964", "eventID": "2026031039", "showDownloadLinks": True}], asked)
+        self.assertEqual([], uv.wi_sitting("us-wi-asm", day, get, event=event))
+
     def test_a_states_house_of_representatives_is_not_canberras(self):
         from src import file_clips as fc
         self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))

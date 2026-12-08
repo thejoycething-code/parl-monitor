@@ -9,10 +9,18 @@ chair's recognition by name, as Louisiana's is (src/us_la_video.py).
         [{Title "Colorado House 2026 Legislative Day 119", ActualStart, Id}];
       - an event's streams: /<site>/Harmony/en/api/PowerBrowserData/GetStreamData?id=<Id> -> [{Url (HLS),
         Duration}].
-    Only Colorado's site id (00327) is known: other Sliq legislatures' watch pages did not name theirs.
+    Colorado's site is 00327; others found 8 December 2026 are in SLIQ below (North Dakota runs Harmony on its
+    own domain).
   * The Texas Senate's own archive (senate.texas.gov/av-archive.php?sess=<legislature>&yr=&mo=): rows of date,
     programme ("Senate Session (Part II)") and player id; each player page gives the session's HLS on
     CloudFront (data-src). Committee hearings are left out.
+  * Arizona's own archive (azleg.gov/archivedmeetings/, 8 December 2026): its filter form, posted with the
+    "House Floor" or "Senate Floor" category and the day, lists each floor session with its Invintus MP4
+    (m-download.invintus.com/6361162879/...).
+  * Wisconsin from WisconsinEye (8 December 2026): its WordPress API names each day's "Wisconsin State Senate
+    Floor Session" / "Wisconsin State Assembly Floor Session" post and its Invintus event (acf.event_id); the
+    Invintus event API, read with the key the Invintus player carries (src/tvw_video.headers, as for TVW),
+    gives the session's MP4. WisconsinEye forbids political use: the clip carries that warning.
 
 Measured 7 December 2026 (tests/fixtures/us_floor_video/).
 """
@@ -41,10 +49,20 @@ SLIQ = {
     "us-ar-sen": ("https://sg001-harmony.sliq.net", "00284", r"^Senate Floor Session$"),
     "us-nm-house": ("https://sg001-harmony.sliq.net", "00293", r"^House - Chamber Meeting\b"),
     "us-nm-sen": ("https://sg001-harmony.sliq.net", "00293", r"^Senate Chamber$"),
+    "us-nd-house": ("https://video.ndlegis.gov", "", r"^House Floor Session$"),
+    "us-nd-sen": ("https://video.ndlegis.gov", "", r"^Senate Floor Session$"),
 }
 TX_SEN = "https://senate.texas.gov/"
+AZ_ARCHIVE = "https://www.azleg.gov/archivedmeetings/"
+WI_POSTS = "https://wiseye.org/wp-json/wp/v2/posts"
+WI_CLIENT = "2789595964"
+WI_FLOOR = {"us-wi-sen": "Wisconsin State Senate Floor Session", "us-wi-asm": "Wisconsin State Assembly Floor Session",
+            "us-wi-house": "Wisconsin State Assembly Floor Session"}
+AZ_FLOOR = {"us-az-house": ("House", ("6656", "5575")), "us-az-sen": ("Senate", ("5587",))}
 HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
-          "us-tx-sen": "Texas Senate", "us-mo-house": "Missouri House of Representatives",
+          "us-tx-sen": "Texas Senate", "us-az-house": "Arizona House of Representatives",
+          "us-az-sen": "Arizona Senate", "us-wi-sen": "Wisconsin Senate", "us-wi-asm": "Wisconsin State Assembly",
+          "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
           "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
@@ -54,26 +72,33 @@ HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colo
           "us-ia-sen": "Iowa Senate",
           "us-ar-sen": "Arkansas Senate",
           "us-nm-house": "New Mexico House of Representatives",
-          "us-nm-sen": "New Mexico Senate"}
+          "us-nm-sen": "New Mexico Senate",
+          "us-nd-house": "North Dakota House of Representatives", "us-nd-sen": "North Dakota Senate"}
 
 
-def _get(url):
+def _get(url, data=None):
     import urllib.request
     from src.es_video import user_agent
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": user_agent()}), timeout=60) as r:
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": user_agent()})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8", "replace")
 
 
 # --- Sliq Harmony (Colorado) ------------------------------------------------------------------------------------
 
-def day_url(cc, day):
+def _api(cc):
+    """A chamber's Harmony API: on Sliq's shared host by site number, or on the legislature's own domain (site
+    "": North Dakota's video.ndlegis.gov)."""
     host, site, _ = SLIQ[cc]
-    return "%s/%s/Harmony/en/api/Data/GetContentEntityByYMD/%s/-1" % (host, site, day.strftime("%Y%m%d"))
+    return "%s/%s/Harmony/en/api" % (host, site) if site else "%s/en/api" % host
+
+
+def day_url(cc, day):
+    return "%s/Data/GetContentEntityByYMD/%s/-1" % (_api(cc), day.strftime("%Y%m%d"))
 
 
 def stream_url(cc, event_id):
-    host, site, _ = SLIQ[cc]
-    return "%s/%s/Harmony/en/api/PowerBrowserData/GetStreamData?id=%d" % (host, site, event_id)
+    return "%s/PowerBrowserData/GetStreamData?id=%d" % (_api(cc), event_id)
 
 
 def floor_events(cc, doc):
@@ -139,6 +164,62 @@ def tx_sitting(day, get):
     return out
 
 
+# --- Arizona ---------------------------------------------------------------------------------------------------
+
+def az_form(cc, day):
+    """The archive's filter, as its own form posts it: the chamber's floor categories and the one day."""
+    import urllib.parse
+    pairs = [("subject[]", c) for c in AZ_FLOOR[cc][1]]
+    pairs += [("trip-start", day.isoformat()), ("trip-end", day.isoformat()), ("startpage", "1"), ("submit", "Submit")]
+    return urllib.parse.urlencode(pairs).encode()
+
+
+def az_sessions(page, cc, day):
+    """[(mp4, title)] of the chamber's floor sessions on `day` in an archive page, in its order (newest first,
+    so reversed)."""
+    want = "%s - %s Floor Session" % (day.strftime("%m/%d/%Y"), AZ_FLOOR[cc][0])
+    rows = re.findall(r"<td>(\d\d/\d\d/\d{4} - [^<]*)</td>.*?href='(https://m-download\.invintus\.com/[^']+\.mp4)'",
+                      page or "", re.S)
+    return [(mp4, html.unescape(t)) for t, mp4 in reversed(rows) if html.unescape(t).strip().startswith(want)]
+
+
+def az_sitting(cc, day, get):
+    return [(mp4, None, title) for mp4, title in az_sessions(get(AZ_ARCHIVE, az_form(cc, day)), cc, day)]
+
+
+# --- Wisconsin --------------------------------------------------------------------------------------------------
+
+def wi_day_url(day):
+    import urllib.parse
+    q = {"search": "floor session", "after": "%sT00:00:00" % day.isoformat(), "before": "%sT23:59:59" % day.isoformat(),
+         "per_page": 20, "_fields": "id,date,title,acf"}
+    return WI_POSTS + "?" + urllib.parse.urlencode(q)
+
+
+def wi_events(posts, cc):
+    """[event id] of the chamber's floor sessions in a day's WisconsinEye posts, in order of start."""
+    want = WI_FLOOR[cc].lower()
+    rows = [(p.get("date") or "", str((p.get("acf") or {}).get("event_id") or "")) for p in posts or []
+            if html.unescape((p.get("title") or {}).get("rendered") or "").strip().lower() == want]
+    return [e for _d, e in sorted(rows) if e]
+
+
+def _wi_event(body):
+    from src import tvw_video as tv
+    return tv._get(tv.EVENT_API, body, tv.headers())
+
+
+def wi_sitting(cc, day, get, event=_wi_event):
+    out = []
+    for eid in wi_events(json.loads(get(wi_day_url(day))), cc):
+        body = json.dumps({"clientID": WI_CLIENT, "eventID": eid, "showDownloadLinks": True}).encode()
+        d = json.loads(event(body)).get("data") or {}
+        mp4 = (d.get("downloadLinks") or {}).get("videoDownloadURI")
+        if mp4 and not d.get("private"):
+            out.append((mp4, None, d.get("title") or WI_FLOOR[cc]))
+    return out
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -147,6 +228,10 @@ def sitting(cc, day, get=_get):
         return sliq_sitting(cc, day, get)
     if cc == "us-tx-sen":
         return tx_sitting(day, get)
+    if cc in AZ_FLOOR:
+        return az_sitting(cc, day, get)
+    if cc in WI_FLOOR:
+        return wi_sitting(cc, day, get)
     raise KeyError(cc)
 
 

@@ -1,0 +1,22 @@
+[
+  {
+    "GlobalEssenceFormatId": 3,
+    "IsLive": false,
+    "Enabled": true,
+    "AudioOnly": false,
+    "VideoIndex": null,
+    "AudioIndex": null,
+    "StreamFormatId": 2,
+    "Url": "https://csg002-harmony.sliq.net/00298-vod/_definst_/2026/12/02/20261202Debates_2026-12-02-13.25.00_19698_2.mp4/playlist.m3u8",
+    "Lang": "",
+    "StreamAssemblerList": null,
+    "PreRoll": 0.0,
+    "Duration": 6606,
+    "Label": null,
+    "Description": null,
+    "IsHd": false,
+    "EnableCC": false,
+    "Id": 29961,
+    "Tag": "Video"
+  }
+]

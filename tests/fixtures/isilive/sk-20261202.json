@@ -1,0 +1,53 @@
+{
+  "ContentEntityDatas": [
+    {
+      "Title": "20261202Debates",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "Chamber",
+      "Description": "Meeting in House Chamber",
+      "ThumbnailUri": "/00298/Harmony/images/skarms_small.jpg",
+      "ScheduledStart": "2026-12-02T13:30:00",
+      "ScheduledEnd": "2026-12-02T18:00:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-12-02T13:25:00",
+      "ActualEnd": "2026-12-02T15:15:06",
+      "LastModifiedTime": "2026-12-02T15:23:54",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": null,
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 19698,
+      "Tag": null
+    },
+    {
+      "Title": "20261202Debates-IAJ",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "Room8",
+      "Description": "Intergovernmental Affairs and Justice",
+      "ThumbnailUri": "/00298/Harmony/images/skarms_small.jpg",
+      "ScheduledStart": "2026-12-02T16:30:00",
+      "ScheduledEnd": "2026-12-02T18:30:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-12-02T16:25:00",
+      "ActualEnd": "2026-12-02T17:39:47",
+      "LastModifiedTime": "2026-12-02T17:46:59",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": null,
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 19702,
+      "Tag": null
+    }
+  ],
+  "LastModifiedTime": "2026-12-08T09:13:25.298Z"
+}

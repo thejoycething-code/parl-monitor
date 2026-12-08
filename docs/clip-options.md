@@ -675,7 +675,8 @@ gets none) or no handover heard: Hessen (per-item clips without captions), the F
 Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
 Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
 the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
-Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg and Sachsen-Anhalt (both built 8
+December 2026, below), Sachsen,
 Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
 
 ## California Senate and Assembly by name (6 December 2026)
@@ -838,9 +839,70 @@ a 15-second stretch came back at 720p with sound. Days before 2025 are MP4 files
 
 ## Missouri House and Delaware on Sliq Harmony (8 December 2026)
 
-house.mo.gov (site 00325), legis.delaware.gov (site 00329) the West Virginia Senate (site 00289) Pennsylvania's House and Senate (site 00328), Maine (00281), Iowa (00285), the Arkansas Senate (00284) and New Mexico (00293) run the same Harmony archive as Colorado. Each day's
+house.mo.gov (site 00325), legis.delaware.gov (site 00329) the West Virginia Senate (site 00289) Pennsylvania's House and Senate (site 00328), Maine (00281), Iowa (00285), the Arkansas Senate (00284), New Mexico (00293) and North Dakota (on its own domain, video.ndlegis.gov) run the same Harmony archive as Colorado. Each day's
 floor sessions ("2026 Legislative Session - Day Thirty Seven", "House of Representatives Legislative Session",
 "Senate Legislative Session") and their HLS come from Harmony's keyless API, heard on the Mini on request and
 found by the chair's recognition, as Colorado's are (src/us_floor_video.py). A state's "House of
 Representatives" is no longer read as Canberra's unless the message says Australia. The New York Assembly's
 Granicus archive answers its listings but refuses the video itself (403), like the Texas House's.
+
+## Saskatchewan (8 December 2026)
+
+legassembly.sk.ca's "Watch Legislative Proceedings" is Sliq Harmony site 00298 (csg001-harmony.sliq.net). Its
+keyless API names each day's chamber sitting ("20261202Debates", location "Chamber") and its HLS. The sitting
+is heard on the Mini on request and read for the Speaker's call by riding, as New Brunswick's is
+(src/isilive_video.py). No reuse terms were found; the entry says so and asks that the Clerk be asked.
+
+## Arizona from its own archive (8 December 2026)
+
+azleg.gov/archivedmeetings/ lists every meeting with a direct Invintus MP4. Its own filter form, posted with
+the "House Floor" or "Senate Floor" category and one day, gives that day's floor sessions; the session is heard
+on the Mini on request and read for the chair's recognition (src/us_floor_video.py).
+
+## Wisconsin from WisconsinEye (8 December 2026)
+
+WisconsinEye's WordPress API names each day's "Wisconsin State Senate Floor Session" and "Wisconsin State
+Assembly Floor Session" with its Invintus event (acf.event_id). The Invintus event API, read with the same key
+the Invintus player carries that TVW's clips use, gives the MP4 (client 2789595964; no captions), heard on the
+Mini on request (src/us_floor_video.py). WisconsinEye forbids political use, so every clip carries that warning.
+
+## Florida from The Florida Channel (8 December 2026)
+
+Each day's House and Senate session has its own page (thefloridachannel.org/videos/3-12-26-house-session/),
+whose Kaltura player names the recording (partner 2593311). Kaltura's public playManifest gives the HLS and the
+broadcast's English captions, five-minute WebVTT segments on the session's clock, and the chair's recognition
+("Representative Eskamani, you are recognized") finds the speech (src/fl_video.py, kind flchannel). The Channel's
+terms forbid political, campaign or advocacy use and editing, so every clip carries that warning. Tested live:
+Anna Eskamani, House, 12 March 2026, cut at 720p with sound.
+
+## The Michigan Senate in words (8 December 2026)
+
+The Senate's own Castus Cloud archive (cloud.castus.tv/vod/misenate) names each sitting "Senate Session yy-mm-dd",
+found with the archive's own search, and the player's Download Captions call gives a signed link to its English
+captions: rolling three-line cues, unrolled to words, in which the President's recognition ("The president
+recognizes Senator Bellino") finds the speech (src/mi_video.py). The recordings themselves are refused here by the
+host's CloudFront (403 for the HLS and the MP4, in a browser too), so, as for South Carolina, the lane names the
+stretch and the page, and the file is attached (file_clips.mi_floor). Tested live: Dan Bellino, 25 June 2025,
+34:20 to 38:23. Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
+laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
+video (403); South Dakota publishes floor audio only, and Alabama live streams only.
+
+## Baden-Württemberg from the Landtag's Mediathek (8 December 2026)
+
+The video list's own filter (www.landtag-bw.de/ajax/filterlist/..., startdate and enddate) gives a day's
+plenary sitting pages, one per part. Each page carries the part's MP4 (ltbw-stream.babiel.com, about 3 GB for
+three hours) and a chapter list naming every speaker with role, party and start; a speech ends where the next
+chapter starts (src/regional_video.py, file_clips.regional_floor, cut by the `isilive` MP4 cutter). The
+Nutzungsbedingungen allow political reporting, online included, with nothing beyond colour, excerpts and
+downsizing, credited "Landtag von Baden-Württemberg": played as broadcast. Tested live: Sandro Scheer, 5 November
+2026, 2:12 to 5:04, 1080p with sound.
+
+## Sachsen-Anhalt from the Landtag's video archive (8 December 2026)
+
+The archive page (www.landtag.sachsen-anhalt.de/archiv) lists the 9th Wahlperiode's sitting periods, from
+October 2026; older video is on request from the Landtagsarchiv. Each period page has a tab per day and, under
+it, every speech as its own video, labelled with the speaker and party; the player
+(?videoSessions=videoAjax&videoId=<id>) gives the speech's MP4 at 1080p (app.vms.landtag-lsa.de) and its length
+(src/regional_video.py, file_clips.regional_floor). Its terms allow playback only, so the speech is clipped
+whole, as broadcast. Tested live: Gordon Köhler, 18 November 2026, 2 min 7 s at 1080p with sound.
+

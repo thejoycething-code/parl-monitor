@@ -1,0 +1,116 @@
+<!-- Videoplayer Start -->
+
+<div class="mod_player" style="position: relative; width: 462px; height: 260px">
+    <div class="player_viewport"  >
+        <div class="player_wrapper jsb_FlashPlayer" data-jsb="{&quot;id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;swf_path&quot;:&quot;typo3conf\/ext\/lsa_videos\/Resources\/Public\/swf\/player.swf&quot;,&quot;flash_vars&quot;:{&quot;id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;ids&quot;:&quot;{\&quot;videoplayer_id\&quot;:\&quot;player_f8b1c880402d3f967ed663397e079f45\&quot;,\&quot;playlist_id\&quot;:\&quot;playlist_f8b1c880402d3f967ed663397e079f45\&quot;,\&quot;internal_id\&quot;:\&quot;player_f8b1c880402d3f967ed663397e079f45\&quot;}&quot;,&quot;buffer_time&quot;:&quot;10&quot;,&quot;isMobile&quot;:false,&quot;initial_quality&quot;:&quot;mp4_1080p&quot;,&quot;is_restart&quot;:false,&quot;debug&quot;:true},&quot;flash_params&quot;:{&quot;allowfullscreen&quot;:true,&quot;allowscriptaccess&quot;:&quot;always&quot;,&quot;wmode&quot;:&quot;transparent&quot;},&quot;flash_gateway_options&quot;:{&quot;videoplayer_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;}}">
+
+            <div class="video_wrapper jsb_ jsb_VideoPlayer" data-jsb="{&quot;videoplayer_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;auto_play&quot;:false}">
+                <!-- Abspielen -->
+                <div class="big-play-button" role="button" aria-label="Abspielen">
+                    <span class="ico ico_play_right" aria-hidden="true"></span>
+                </div>
+            </div>
+            </div>
+
+            <div class="flash-player-big-play-button" role="button" aria-label="Abspielen">
+                <span class="ico ico_play_right" aria-hidden="true"></span>
+            </div>
+
+            <div class="mod_videocontrols jsb_ jsb_VideoControls user-interacting" data-jsb="{&quot;videoplayer_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;internal_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;id&quot;:&quot;playlist_f8b1c880402d3f967ed663397e079f45&quot;,&quot;qualities&quot;:[{&quot;quality&quot;:&quot;mp4_1080p&quot;,&quot;label&quot;:&quot;MP4 1080p&quot;},{&quot;quality&quot;:&quot;mp4_720p&quot;,&quot;label&quot;:&quot;MP4 720p&quot;},{&quot;quality&quot;:&quot;mp4_360p&quot;,&quot;label&quot;:&quot;MP4 360p&quot;}]}">
+                <div class="player_controls_wrapper">
+                    <div class="player_controls">
+                        <!-- start elementare player controls -->
+
+                        <div class="player_controls_elementary">
+                            <!-- Abspielen -->
+
+                            <button class="control_button play" type="button" role="button" aria-label="Abspielen">
+                                <span class="ico ico_play_right" aria-hidden="true"></span>
+                                <div class="tooltip">Abspielen</div>
+                            </button>
+
+                            <!-- Anhalten -->
+                            <button class="control_button pause" type="button" role="button" aria-label="Anhalten">
+                                <span class="ico ico_pause" aria-hidden="true"></span>
+                                <div class="tooltip">Anhalten</div>
+                            </button>
+
+                            <div class="progress_bar_wrapper">
+                                <div class="progress_bar_knob"></div>
+                                <div class="progress_bar_holder">
+                                    <div class="bar">
+                                        <div class="buffer_bar"></div>
+                                        <div class="progress_bar"></div>
+                                    </div>
+                                </div>
+                                <div class="progress_bar_tooltip"></div>
+                            </div>
+
+                            <!-- Zeit -->
+                            <div class="player_time">
+                                <span class="player_time_current">00:00</span>
+                                <span class="player_separator">|</span>
+                                <span class="player_time_duration">00:00</span>
+                            </div>
+
+                        </div>
+                        <!-- ende elementare player controls -->
+
+                        <!-- start zusätzliche player controls -->
+                        <div class="player_controls_additional">
+
+                            <!-- Ton ein -->
+                            <button class="control_button volume mute" type="button" role="button">
+                                <span class="ico ico_bars" aria-hidden="true"></span>
+                                <div class="tooltip">Lautstärke anpassen</div>
+                            </button>
+                            <!-- Ton aus -->
+                            <button class="control_button volume unmute" type="button" role="button">
+                                <span class="ico ico_mute" aria-hidden="true"></span>
+                                <div class="tooltip">Lautstärke anpassen</div>
+                            </button>
+                            <div class="volume_bar_wrapper">
+                            
+                                <div class="volume_bar_knob"></div>
+                                <div class="volume_bar_holder">
+                                    <div class="volume_bar">
+                                        <div class="volume_progress_bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Untertitel ein - Untertitel aus -->
+                            <button class="control_button captions" type="button" role="button" aria-label="Untertitel ein" data-tooltip="Untertitel ein">
+                                <span class="ico ico_captions" aria-hidden="true"></span>
+                                <div class="tooltip">Untertitel</div>
+                            </button>
+                            <button class="control_button settings" type="button" role="button" aria-label="Qualität ändern" data-tooltip="Qualität ändern">
+                                <span class="ico ico_options" aria-hidden="true"></span>
+                                <div class="tooltip">Qualität ändern</div>
+                            </button>
+                            <!-- Vollbild - Vollbildmodus beenden -->
+                            <button class="control_button fullscreen" type="button" role="button" aria-label="Vollbild" data-tooltip="Vollbild">
+                                <span class="ico ico_fullscreen" aria-hidden="true"></span>
+                                <div class="tooltip">Vollbild</div>
+                            </button>
+                            <button class="control_button videoinfo" type="button" role="button" aria-label="Vollbild" data-tooltip="Info">
+                                <span class="ico ico_info" aria-hidden="true"></span>
+                                <div class="tooltip">Information</div>
+                            </button>
+                        </div>
+                        <!-- ende zusätzliche player controls -->
+                    </div>
+                    <div class="settings_overlay video_overlay">
+                        <h4>Qualität</h4>
+                        <ol>
+                        </ol>
+                    </div>
+                    <div class="info_overlay video_overlay">
+                        <p>© Landtag von Sachsen-Anhalt</p>
+                    </div>
+                </div>
+            </div>
+        <div class="jsb_ jsb_VideoOptions" data-jsb="{&quot;videoplayer_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;id&quot;:&quot;playlist_f8b1c880402d3f967ed663397e079f45&quot;}"></div>
+        <div class="jsb_ jsb_VideoPlaylist" data-jsb='{&quot;videoplayer_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;internal_id&quot;:&quot;player_f8b1c880402d3f967ed663397e079f45&quot;,&quot;id&quot;:&quot;playlist_f8b1c880402d3f967ed663397e079f45&quot;,&quot;autostart&quot;:false,&quot;selected_video&quot;:{&quot;id&quot;:59104,&quot;duration&quot;:127,&quot;preview_image_url&quot;:&quot;https:\/\/app.vms.landtag-lsa.de\/media\/default\/0005\/44\/thumb_443282_default_admin_hd.jpg&quot;,&quot;sources&quot;:[{&quot;quality&quot;:&quot;mp4_1080p&quot;,&quot;quality_string&quot;:&quot;MP4 1080p&quot;,&quot;src&quot;:&quot;https:\/\/app.vms.landtag-lsa.de\/media\/default\/0005\/44\/83ff9f2f4005c823c81b1ffd4afc94f727a5f914.mp4&quot;,&quot;type&quot;:&quot;video\/mp4&quot;,&quot;delivery&quot;:&quot;progressive&quot;,&quot;protocol&quot;:&quot;http&quot;},{&quot;quality&quot;:&quot;mp4_720p&quot;,&quot;quality_string&quot;:&quot;MP4 720p&quot;,&quot;src&quot;:&quot;https:\/\/app.vms.landtag-lsa.de\/media\/default\/0005\/44\/978bd65889e21ecc6a4a9b6e850e5b277547e380.mp4&quot;,&quot;type&quot;:&quot;video\/mp4&quot;,&quot;delivery&quot;:&quot;progressive&quot;,&quot;protocol&quot;:&quot;http&quot;},{&quot;quality&quot;:&quot;mp4_360p&quot;,&quot;quality_string&quot;:&quot;MP4 360p&quot;,&quot;src&quot;:&quot;https:\/\/app.vms.landtag-lsa.de\/media\/default\/0005\/44\/6a4c4bb0609b850f6c9e24fc6dc001e89e9cedcc.mp4&quot;,&quot;type&quot;:&quot;video\/mp4&quot;,&quot;delivery&quot;:&quot;progressive&quot;,&quot;protocol&quot;:&quot;http&quot;}]}}'></div>
+    </div>
+</div>
+<!-- Videoplayer End -->

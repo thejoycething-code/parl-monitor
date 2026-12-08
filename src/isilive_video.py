@@ -1,4 +1,5 @@
-"""New Brunswick's and Nunavut's sittings, for the clip lane: each Legislature's own video, heard on request.
+"""New Brunswick's, Nunavut's and Saskatchewan's sittings, for the clip lane: each Legislature's own video, heard on
+request.
 
 Chris, 6 December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut video host". Both Assemblies
 post each sitting day whole as an MP4 on video.isilive.ca, whose robots.txt disallows everything: read past it
@@ -24,7 +25,13 @@ NB_LIST = "https://www.legnb.ca/en/webcasts"
 NB_PAGE = "https://www.legnb.ca/en/webcasts/%s"
 NU_LIST = "https://www.assembly.nu.ca/webcasts"
 NB_DELAY = 10.0          # legnb.ca's robots.txt: Crawl-delay 10
-HOUSES = {"ca-nb": "the Legislative Assembly of New Brunswick", "ca-nu": "the Legislative Assembly of Nunavut"}
+HOUSES = {"ca-nb": "the Legislative Assembly of New Brunswick", "ca-nu": "the Legislative Assembly of Nunavut",
+          "ca-sk": "the Legislative Assembly of Saskatchewan"}
+# Saskatchewan (8 December 2026): legassembly.sk.ca's "Watch Legislative Proceedings" is Sliq Harmony site 00298 on
+# csg001; its keyless API names each day's chamber sitting ("20261202Debates", location "Chamber") and its HLS
+SK_HARMONY = "https://csg001-harmony.sliq.net/00298/Harmony/en/api"
+SK_DAY = SK_HARMONY + "/Data/GetContentEntityByYMD/%s/-1"
+SK_STREAM = SK_HARMONY + "/PowerBrowserData/GetStreamData?id=%d"
 _last = [0.0]
 
 
@@ -70,8 +77,29 @@ def nu_files(page):
     return out
 
 
+def _text(b):
+    return b.decode("utf-8", "replace") if isinstance(b, bytes) else b
+
+
+def sk_sitting(day, get):
+    """The HLS of Saskatchewan's chamber sitting on `day`, or None."""
+    import json
+    from src import us_floor_video as uv
+    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"])
+            for e in (json.loads(_text(get(SK_DAY % day.strftime("%Y%m%d")))) or {}).get("ContentEntityDatas") or []
+            if (e.get("Location") or "") == "Chamber" and re.match(r"^\d{8}Debates$", e.get("Title") or "")]
+    for _start, eid in sorted(rows):
+        got = uv.hls(json.loads(_text(get(SK_STREAM % eid))))
+        if got:
+            return got[0]
+    return None
+
+
 def sitting(cc, day, get=_get):
-    """The day's sitting MP4 on video.isilive.ca, or None when the House didn't sit (or hasn't posted it)."""
+    """The day's sitting MP4 on video.isilive.ca (Saskatchewan's HLS on Sliq), or None when the House didn't sit
+    (or hasn't posted it)."""
+    if cc == "ca-sk":
+        return sk_sitting(day, get)
     if cc == "ca-nu":
         return nu_files(get(NU_LIST).decode("utf-8", "replace")).get(day)
     for wid, d in nb_sittings(_polite(NB_LIST, get)):

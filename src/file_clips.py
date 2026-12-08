@@ -84,6 +84,8 @@ NAMED = [
     ("de-bb", r"\b(landtag brandenburg|brandenburg(er)? landtag|brandenburg state parliament)\b"),
     ("de-mv", r"\b(mecklenburg-vorpommern|landtag mv)\b"),
     ("de-rp", r"\b(rheinland-pfalz|rhineland-palatinate)\b"),
+    ("de-bw", r"\b(baden-w(ü|u|ue)rttemberg|landtag bw)\b"),
+    ("de-st", r"\b(sachsen-anhalt|saxony-anhalt)\b"),
     ("de-sl", r"\b(saarland|saarl[aä]ndische[rn]? landtag|landtag des saarlandes)\b"),
     ("de-th", r"\b(th[üu]ringer landtag|thuringia|th[üu]ringen)\b"),
     ("be-dg", r"\b(deutschsprachige[rn]? gemeinschaft|german-speaking community)\b"),
@@ -182,7 +184,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -1625,6 +1627,90 @@ def ut_floor(tag, conn, today=None, src=None, find=None, **_):
     return req
 
 
+
+def fl_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Florida House's or Senate's floor by name and day, found in The Florida Channel's own
+    captions of the session (src/fl_video.py) -> the request, or None when the message isn't about either house."""
+    from src import clip_describe as cd
+    from src import fl_video as fv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in fv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = fv.CHAMBERS[cc][1]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("florida", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Anna Eskamani in the Florida House on 12 March\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the Florida House on 12 March\")." % name)
+    try:
+        got = (find or fv.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Florida Channel didn't answer for the %s on %s (%s)."
+                         % (house, last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The Florida Channel has no %s floor session on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s on %s. Send the times instead (\"from 1:02:10 "
+                         "to 1:05:00\") or the video file." % (name, house, last.strftime("%-d %B")))
+    lo, hi, eid = max(got["turns"], key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    try:
+        party = _us_state_party(conn, cc, name) if conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "flchannel", "country": cc, "name": name, "member": member,
+           "source": {"entry": eid}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": fv.MANIFEST % eid, "date": last.isoformat()}
+    req["found"] = "%s in a floor session of the %s (The Florida Channel), %s, %s to %s into the recording%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+def mi_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Michigan Senate's floor by name and day, found in the captions of the Senate's own Castus
+    Cloud archive of the session (src/mi_video.py). The archive's video host refuses its recordings from here
+    (403, in a browser too, 8 December 2026) while its captions answer, so the answer is in words: the stretch
+    found, and the file asked for. None when the message isn't about the Senate."""
+    from src import clip_describe as cd
+    from src import mi_video as mv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in mv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = mv.CHAMBERS[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("michigan", "the"):
+        raise ValueError("Whose speech? Name the senator (\"clip Jim Runestad in the Michigan Senate on 25 June\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the session's date (\"clip %s in the Michigan Senate on 25 June\")." % name)
+    try:
+        got = (find or mv.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Michigan Senate's archive didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The Senate's archive has no %s floor session on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s on %s. Send the video file instead."
+                         % (name, house, last.strftime("%-d %B")))
+    lo, hi, vid = max(got["turns"], key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    raise ValueError(("%s has the floor in the %s's session on %s from %s to %s into the video%s (%s). Its video "
+                      "host won't serve the recording here, so I can't fetch it: download it from that page (or ask "
+                      "Senate TV for it) and send it to me with \"clip %s in the %s from %s to %s\".%s")
+                     % (name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (the longest of %d turns)" % len(got["turns"]) if len(got["turns"]) > 1 else "",
+                        mv.PAGE % vid, name, house, clock(lo), clock(hi), terms_warning(cfg)))
+
+
 def us_sc_floor(tag, conn, today=None, src=None, find=None):
     """A speech on the South Carolina Senate's or House's floor by name and day, found in the Legislative Services
     Agency's own transcript of the session (src/us_sc_video.py). Its video host puts a browser check in front of
@@ -2330,8 +2416,10 @@ def _probe_seconds(url):
 
 
 def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
-    """A speech by name and day from the Bundesrat's Mediathek, the Hamburgische Bürgerschaft's Mediathek or the
-    Assembleia Legislativa da Madeira (src/regional_video.py): the chamber's own index names and times it ->
+    """A speech by name and day from the Bundesrat's Mediathek, the Hamburgische Bürgerschaft's Mediathek, the
+    Assembleia Legislativa da Madeira, the Landtag von Baden-Württemberg's Mediathek or the Landtag von
+    Sachsen-Anhalt's video archive (src/regional_video.py):
+    the chamber's own index names and times it ->
     the request. None when the message is about none of them, or (the Bundesrat) the Mediathek has no such
     speech, which the YouTube route then tries."""
     from src import clip_describe as cd
@@ -2339,7 +2427,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
     from src import regional_video as rv
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in ("de-br", "de-hh", "pt-ma") or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+    if cc not in ("de-br", "de-hh", "pt-ma", "de-bw", "de-st") or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
         return None
     house = NAMES.get(cc, cc).replace("the ", "", 1)
     name = _asked_name(text)
@@ -2366,6 +2454,16 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
                 return None
             pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": seconds,
                     "count": len(got)}
+        elif cc == "de-st":
+            found = rv.st_find(name, last, get=fetch)
+            if found is None:
+                raise ValueError("The Landtag's video archive has no plenary sitting on %s." % last.strftime("%-d %B"))
+            got, link = found
+            if not got:
+                raise ValueError("%s has no speech in the Landtag's sitting of %s." % (name, last.strftime("%-d %B")))
+            s = max(got, key=lambda s: s["seconds"])
+            pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": s["seconds"],
+                    "count": len(got)}
         elif cc == "de-hh":
             found = rv.hh_find(name, last, get=fetch)
             if found is None:
@@ -2377,7 +2475,15 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
             pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": s["seconds"],
                     "count": len(got)}
         else:
-            got = rv.ma_find(name, last, get=fetch)
+            if cc == "de-bw":
+                found = rv.bw_find(name, last, get=fetch)
+                if found is None:
+                    raise ValueError("The Landtag's Mediathek has no plenary sitting on %s." % last.strftime("%-d %B"))
+                got, link = found
+                if not got:
+                    raise ValueError("%s has no speech in the Landtag's sitting of %s." % (name, last.strftime("%-d %B")))
+            else:
+                got = rv.ma_find(name, last, get=fetch)
             if not got:
                 raise ValueError("%s has no intervention in the Assembleia's sittings of %s." % (name, last.strftime("%-d %B")))
             for s in got:
@@ -2387,7 +2493,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
             s = max(got, key=lambda s: s["to_s"] - s["from_s"])
             pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": s["from_s"], "to_s": s["to_s"],
                     "count": len(got)}
-            link = s["url"]
+            link = link or s["url"]
     except OSError as e:
         if cc == "de-br":
             return None
@@ -2408,7 +2514,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
