@@ -844,3 +844,10 @@ floor sessions ("2026 Legislative Session - Day Thirty Seven", "House of Represe
 found by the chair's recognition, as Colorado's are (src/us_floor_video.py). A state's "House of
 Representatives" is no longer read as Canberra's unless the message says Australia. The New York Assembly's
 Granicus archive answers its listings but refuses the video itself (403), like the Texas House's.
+
+## Saskatchewan (8 December 2026)
+
+legassembly.sk.ca's "Watch Legislative Proceedings" is Sliq Harmony site 00298 (csg001-harmony.sliq.net). Its
+keyless API names each day's chamber sitting ("20261202Debates", location "Chamber") and its HLS. The sitting
+is heard on the Mini on request and read for the Speaker's call by riding, as New Brunswick's is
+(src/isilive_video.py). No reuse terms were found; the entry says so and asks that the Clerk be asked.

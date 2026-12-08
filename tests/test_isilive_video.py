@@ -96,6 +96,41 @@ class Request(unittest.TestCase):
         self.assertIsNone(fc.isilive_floor({"text": "clip Doug Ford in the Ontario Legislature on 4 December"}, None))
 
 
+SK_RIDINGS = [("Aleana Young", "Regina South Albert"), ("Alana Ross", "Prince Albert Northcote"),
+              ("Betty Nippi-Albright", "Saskatoon Centre")]
+
+
+def sk_get(url):
+    if url == iv.SK_DAY % "20261202":
+        return page("sk-20261202.json")
+    if url == iv.SK_STREAM % 19698:
+        return page("sk-stream-19698.json")
+    raise OSError("404 " + url)
+
+
+class Saskatchewan(unittest.TestCase):
+    """legassembly.sk.ca's Sliq Harmony site 00298, read 8 December 2026: the chamber's sitting only, not the
+    committee room's."""
+
+    def test_chamber_sitting(self):
+        hls = iv.sitting("ca-sk", datetime.date(2026, 12, 2), get=sk_get)
+        self.assertTrue(hls.startswith("https://csg002-harmony.sliq.net/00298-vod/") and "_19698_" in hls, hls)
+
+    def test_queued_by_riding(self):
+        from src import heard
+        asked = []
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.append(key)
+            raise heard.Queued("Queued: %s" % label)
+        self.assertEqual("ca-sk", fc.named_country("clip Aleana Young in the Saskatchewan Legislature on 2 December"))
+        with self.assertRaises(heard.Queued):
+            fc.isilive_floor({"text": "clip Aleana Young in the Saskatchewan Legislature on 2 December"}, None,
+                             today=datetime.date(2026, 12, 8), get=sk_get, heard_words=lambda k: None, ask=ask,
+                             ridings=SK_RIDINGS)
+        self.assertEqual(["ca-sk-2026-12-02"], asked)
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -417,11 +417,20 @@ ca-pe:
   terms_url: "https://www.assembly.pe.ca/node/3662"
 
 ca-sk:
-  status: not-built
-  source: "Legislative Assembly of Saskatchewan (Sliq Harmony)"
+  status: manual
+  source: "Legislative Assembly of Saskatchewan (legassembly.sk.ca, Sliq Harmony site 00298)"
   terms: >-
     No current reuse terms found on 3 December 2026 (a 1988 Archives
-    checklist barred election-time use). Ask the Clerk.
+    checklist barred election-time use). Ask the Clerk. Built 8 December 2026
+    on Chris's standing word to clip every legislature: Harmony's keyless API
+    names each day's chamber sitting and its HLS, heard on the Mini on request
+    and read for the Speaker's call by riding (src/isilive_video.py).
+  credit: "Video: Legislative Assembly of Saskatchewan"
+  basis: fair-dealing
+  fetch: isilive
+  logo: true
+  retention_days: 30
+  language: en
 
 ca-terr:
   status: not-built
