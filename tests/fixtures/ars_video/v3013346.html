@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script type="text/javascript" src="/themes/custom/immedia/jwplayer/jwplayer/swfobject.js"></script>
+
+    <script type="text/javascript">
+      var has_support = true;
+
+      jQuery(function(){
+          jQuery(".item_video").each(function( index ) {
+            var video_id = jQuery(this).attr('id');
+            var video = document.getElementById(video_id);
+            var src = jQuery("#"+video_id).children().attr('src');
+            if(Hls.isSupported()) {
+              var hls = new Hls();
+              hls.loadSource(src);
+              hls.attachMedia(video);
+              hls.on(Hls.Events.MANIFEST_PARSED,function() {
+                // Aggiunto Arturo ARS
+                // Carica la risoluzione più bassa per i gruppi parlamentari
+                if (jQuery("#isGroup").length) {
+                  const selectedQuality = 360;
+                  hls.levels.forEach((level, levelIndex) => {
+                    if (level.height === selectedQuality) {
+                      console.log("Found quality match with " + selectedQuality);
+                      hls.currentLevel = levelIndex;
+                    }
+                  });
+                  hls.startLoad();
+                }
+                //
+                //video.play();
+              });
+            }else{
+              // hls.js is not supported on platforms that do not have Media Source Extensions (MSE) enabled.
+              // When the browser has built-in HLS support (check using canPlayType), we can provide an HLS manifest (i.e. .m3u8 URL) directly to the video element throught the src property.
+              // This is using the built-in support of the plain video element, without using hls.js.
+              // Note: it would be more normal to wait on the 'canplay' event below however on Safari (where you are most likely to find built-in HLS support) the video.src URL must be on the user-driven
+              // white-list before a 'canplay' event will be emitted; the last video event that can be reliably listened-for when the URL is not on the white-list is 'loadedmetadata'.
+              if (video.canPlayType('application/vnd.apple.mpegurl')) {
+              }else {
+                has_support = false;
+              }
+            }
+          });
+      });
+
+
+    </script>
+
+    <script type="text/javascript">
+      jQuery(function(){
+        if(has_support ==  false){
+          $(".item_video").parent().hide();
+          $("#divid_1").show();
+        }
+      });
+    </script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        html {
+            height: 100%;
+        }
+
+        body {
+            width: 100%;
+            background: #f1eee8;
+            overflow: hidden;
+            position: relative;
+            height: 100vh;
+            display: block;
+            padding: 0;
+            font-weight: 400;
+            max-height: 100vh;
+            margin: 0;
+
+
+
+        }
+        body:before {
+            content: '';
+            position: fixed;
+            left: 10px;
+            top: 10px;
+            width: 297px;
+            height: 76px;
+            z-index: 100;
+            background: url(/themes/custom/immedia/logo.svg) no-repeat 0 0;
+            background-size: 297px 76px;
+            padding: 0;
+        }
+        div {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+        }
+        video  {
+            position: absolute;
+            width: 60% !important;
+            height: auto;
+            left: 50%;
+            top: 50%;
+            -ms-transform: translate(-50%, -50%);
+            -moz-transform: translate(-50%, -50%);
+            -webkit-transform: translate(-50%, -50%);
+            -op-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+
+        }
+        div.video_cleft  {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            -ms-transform: translate(-50%, -50%);
+            -moz-transform: translate(-50%, -50%);
+            -webkit-transform: translate(-50%, -50%);
+            -op-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+        }
+        @media screen and (max-width: 990px) {
+            body:before {
+                content: '';
+                position: fixed;
+                width: 207px;
+                background: url(/themes/custom/immedia/logo.svg) no-repeat 0 0;
+                background-size: 207px 76px;
+
+            }
+            video {
+                width: 90% !important;
+                height: auto;
+                top: 50%;
+                -ms-transform: translateY(-50%);
+                -moz-transform: translateY(-50%);
+                -webkit-transform: translateY(-50%);
+                -op-transform: translateY(-50%);
+                transform: translateY(-50%);
+                left: 5%;
+            }
+            div.video_cleft {
+                width: 90% !important;
+                height: auto;
+                top: 50%;
+                -ms-transform: translateY(-50%);
+                -moz-transform: translateY(-50%);
+                -webkit-transform: translateY(-50%);
+                -op-transform: translateY(-50%);
+                transform: translateY(-50%);
+                left: 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div >
+                                <video style="width: 100%" id="video1" class="item_video" controls>
+                                    <source src="https://www.ars.sicilia.it/stream/vodsed/__definst__/18/18.285.20261125.153911.mp4/playlist.m3u8" type="application/x-mpegURL">
+                                    Your browser does not support HTML5 video
+                                </video>
+
+                            </div> <div class="video_cleft" id="divid_1" style="width:600px;height:400px;display: none" >
+
+        <script type="text/javascript">
+      jQuery(function(){
+        if(has_support ==  false){
+          var so1350023 = new SWFObject("/themes/custom/immedia/jwplayer/jwplayer-5.10/player.swf","single","600","400","9");
+          so1350023.addParam("allowfullscreen","true");
+          so1350023.addParam("autoplay","true");
+          so1350023.addParam("allowscriptaccess","always");
+          so1350023.addParam("wmode","opaque");
+          so1350023.addVariable("volume","90");
+          so1350023.addVariable("file","mp4:/18/18.285.20261125.153911.mp4&streamer=rtmp://stream.ars.sicilia.it/vodsed/_definst_&provider=rtmp");
+
+          so1350023.write("divid_1");
+
+        }
+      });
+        </script>
+
+    </div>
+</body>
+</html>
+
+
+

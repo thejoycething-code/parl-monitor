@@ -186,3 +186,36 @@ class HeardOnRequest(unittest.TestCase):
                         list_fn=lambda ch: [("v", "SESIÓN ORDINARIA DEL PLENO. 01 DE DICIEMBRE 2026")],
                         captions_fn=lambda v, lang, folder: [], facts_fn=lambda v, lang=None: (None, None), hear=hear)
         self.assertEqual("mx-nle", fc.named_country("clip Ana López in the Nuevo León congress on 1 December"))
+
+    def test_hessen_queues_every_item_of_the_day(self):
+        """The Hessischer Landtag posts one uncaptioned video per agenda item: one request queues them all."""
+        from src import heard as hd
+        listed = [("a", "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"),
+                  ("b", "Lückenhafte Lebensmittelkontrollen in Hessen - 12.11.2026 - 81. Plenarsitzung"),
+                  ("c", "Haushaltsgesetz 2027 - EP 15 - 11.11.2026 - 80. Plenarsitzung")]
+        asked = []
+
+        def hear(video, title, seconds=None):
+            asked.append((video, seconds))
+            raise hd.Queued("Queued: %s" % video)
+        with self.assertRaises(hd.Queued):
+            yt.speeches("de-he", datetime.date(2026, 11, 12), "Anna Schmidt", list_fn=lambda ch: listed,
+                        captions_fn=lambda v, lang, folder: [], facts_fn=lambda v, lang=None: (None, 1800.0),
+                        hear=hear)
+        self.assertEqual([("a", 1800.0), ("b", 1800.0)], asked)
+
+    def test_hessen_heard_items_are_searched(self):
+        from src import heard as hd
+        listed = [("a", "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"),
+                  ("b", "Lückenhafte Lebensmittelkontrollen in Hessen - 12.11.2026 - 81. Plenarsitzung")]
+        words = {"b": heard("Vielen Dank. Das Wort hat Frau Abgeordnete Anna Schmidt. Herr Präsident, " +
+                            "spricht " * 40 + "Das Wort hat Herr Abgeordneter Max Weber.")}
+
+        def hear(video, title, seconds=None):
+            if video in words:
+                return words[video]
+            raise hd.Queued("Queued: %s" % video)
+        got = yt.speeches("de-he", datetime.date(2026, 11, 12), "Anna Schmidt", list_fn=lambda ch: listed,
+                          captions_fn=lambda v, lang, folder: [], facts_fn=lambda v, lang=None: (None, 1800.0),
+                          hear=hear)
+        self.assertEqual(["b"], [g["video"] for g in got])
