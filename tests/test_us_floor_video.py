@@ -120,6 +120,12 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual("us-de-sen", fc.named_country("clip Jo Smith in the Delaware Senate on 12 March"))
         self.assertIn("us-de-house", uv.HOUSES)
 
+    def test_west_virginia_senate(self):
+        wv = __import__("json").loads(read("wv-20260312.json"))
+        self.assertEqual([59033, 59035, 59036], [i for i, _t in uv.floor_events("us-wv-sen", wv)])
+        from src import file_clips as fc
+        self.assertEqual("us-wv-sen", fc.named_country("clip Jo Smith in the West Virginia Senate on 12 March"))
+
 
 if __name__ == "__main__":
     unittest.main()

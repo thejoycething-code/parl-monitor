@@ -3643,7 +3643,11 @@ us-wv-sen:
   name: West Virginia Senate
   status: manual
   route: attached-file
-  host: wvlegislature.gov Senate floor video (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: wvlegislature.gov's Senate video on Sliq Harmony (site 00289); Harmony's own keyless API names each day's
+    "Senate in Session" parts and their HLS (measured 8 December 2026); heard on the Mini on request and found by
+    the chair's recognition (src/us_floor_video.py)
   credit: 'Source: West Virginia Senate'
   post_credit: 'Video: West Virginia Senate'
   logo: true
