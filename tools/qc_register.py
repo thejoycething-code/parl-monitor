@@ -2,9 +2,12 @@
 
     python3 tools/qc_register.py --untrusted          # every positions_ok = 0 division from the 42nd on
     python3 tools/qc_register.py --division qc-42-1-2021-03-11-820
+    python3 tools/qc_register.py --apply              # the register's priority, again, over every stored check
 
 Stores the register's record beside the PV annex's (prov_register_votes, prov_register_checks) and prints each
-verdict; changes and deletes nothing read from the PV. Run on the Mini: jobs/prov-backfill.sh ONE_OFF=qc-register.
+verdict. The register outranks the annex (Chris, 8 December 2026): a complete register record makes the division
+trusted, and where the annex differs prov_votes takes the register's positions, the annex's kept in
+prov_annex_votes (src/ingest/qc_register.apply). Run on the Mini: jobs/prov-backfill.sh ONE_OFF=qc-register.
 """
 
 from __future__ import annotations
@@ -34,14 +37,32 @@ def untrusted(conn):
         "ORDER BY date, division_key", (qr.FIRST_LEGISLATURE,))]
 
 
+def apply_stored(conn):
+    """The register's priority over every stored check -> {outcome: count}."""
+    if not qr.has_checks(conn):
+        return {}
+    counts = {}
+    for (key,) in conn.execute("SELECT division_key FROM prov_register_checks ORDER BY division_key").fetchall():
+        got = qr.apply(conn, key)
+        if got:
+            counts[got] = counts.get(got, 0) + 1
+    conn.commit()
+    return counts
+
+
 def main(argv=None, get=_get, sleep=time.sleep):
     ap = argparse.ArgumentParser()
     ap.add_argument("--untrusted", action="store_true")
     ap.add_argument("--division", action="append", default=[])
+    ap.add_argument("--apply", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     a = ap.parse_args(argv)
     conn = sqlite3.connect(a.db)
+    if a.apply:
+        print("applied the register's priority: %s" % (apply_stored(conn) or "no stored checks"))
     keys = (untrusted(conn) if a.untrusted else []) + a.division
+    if not keys and a.apply:
+        return 0
     if not keys:
         print("nothing to check")
         return 0

@@ -70,8 +70,59 @@ class Checking(unittest.TestCase):
         self.assertEqual((1, 0, 1), verdict[:3])
         self.assertIn("the PV body's", verdict[3])
         self.assertEqual(119, conn.execute("SELECT count(*) FROM prov_register_votes").fetchone()[0])
-        # nothing read from the PV is changed or deleted
-        self.assertEqual(n, conn.execute("SELECT count(*) FROM prov_votes").fetchone()[0])
+        # the annex agrees with the register, so its positions stand and the division is trusted
+        self.assertEqual(n, conn.execute("SELECT count(*) FROM prov_votes WHERE how = 'surname'").fetchone()[0])
+        self.assertEqual(0, conn.execute("SELECT count(*) FROM prov_annex_votes").fetchone()[0])
+        ok, note = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions WHERE division_key = "
+                                "'qc-42-1-2021-03-11-820'").fetchone()
+        self.assertEqual(1, ok)
+        self.assertTrue(note.startswith("the Assembly's vote register agrees with the annex"))
+        self.assertIn("the PV read: annex says Nay - 73, body says 72", note)
+
+    def test_register_outranks_an_annex_that_differs(self):
+        conn, n = store()
+        # the annex put two Nay members on the Yea side (as votes 438 and 439 did)
+        moved = conn.execute("SELECT ordinal, member_key FROM prov_votes WHERE position = 'Nay' ORDER BY ordinal "
+                             "LIMIT 2").fetchall()
+        for k, (ordinal, _m) in enumerate(moved, 100):
+            conn.execute("UPDATE prov_votes SET position = 'Yea', ordinal = ? WHERE position = 'Nay' AND ordinal = ?",
+                         (k, ordinal))
+        (verdict, _url) = qr.check(conn, "qc-42-1-2021-03-11-820", get)
+        self.assertEqual(0, verdict[2])
+        sides = dict(conn.execute("SELECT member_key, position FROM prov_votes"))
+        self.assertEqual({"Nay"}, {sides[m] for _o, m in moved})
+        self.assertEqual({qr.REGISTER_HOW}, {h for (h,) in conn.execute("SELECT DISTINCT how FROM prov_votes")})
+        self.assertEqual(119, len(sides))
+        # the annex's own record is kept, nothing lost
+        kept = dict(conn.execute("SELECT member_key, position FROM prov_annex_votes"))
+        self.assertEqual(n, len(kept))
+        self.assertEqual({"Yea"}, {kept[m] for _o, m in moved})
+        ok, note = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions WHERE division_key = "
+                                "'qc-42-1-2021-03-11-820'").fetchone()
+        self.assertEqual(1, ok)
+        self.assertTrue(note.startswith("positions from the Assembly's vote register"))
+
+    def test_a_re_read_of_the_pv_cannot_put_the_annex_back(self):
+        conn, _n = store()
+        qr.check(conn, "qc-42-1-2021-03-11-820", get)
+        annex = [{"position": "Yea", "ordinal": 1, "raw_label": "Allaire (CAQ)", "member_key": "17941",
+                  "how": "surname"}]
+        prov_store.store_division(conn, {
+            "division_key": "qc-42-1-2021-03-11-820", "prov": "qc", "legislature": 42, "session": 1,
+            "date": "2021-03-11", "seq": "820", "kind": "recorded", "yeas": 46, "nays": 72, "abstentions": 0,
+            "positions_ok": 0, "tally_note": "annex says Nay - 73, body says 72", "votes": annex})
+        self.assertEqual(119, conn.execute("SELECT count(*) FROM prov_votes").fetchone()[0])
+        self.assertEqual("Nay", conn.execute("SELECT position FROM prov_votes WHERE member_key = '17941'"
+                                             ).fetchone()[0])
+        self.assertEqual(1, conn.execute("SELECT count(*) FROM prov_annex_votes").fetchone()[0])
+        ok, note = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions WHERE division_key = "
+                                "'qc-42-1-2021-03-11-820'").fetchone()
+        self.assertEqual(1, ok)
+        self.assertIn("the PV read: annex says Nay - 73", note)
+
+    def test_unchecked_divisions_are_untouched(self):
+        conn, _n = store()
+        self.assertIsNone(qr.apply(conn, "qc-42-1-2021-03-11-820"))
         self.assertEqual(0, conn.execute("SELECT positions_ok FROM prov_divisions WHERE division_key = "
                                          "'qc-42-1-2021-03-11-820'").fetchone()[0])
 
@@ -82,6 +133,16 @@ class Checking(unittest.TestCase):
     def test_tool_lists_the_untrusted_from_the_42nd(self):
         conn, _n = store()
         self.assertEqual(["qc-42-1-2021-03-11-820"], tool.untrusted(conn))
+        qr.check(conn, "qc-42-1-2021-03-11-820", get)
+        self.assertEqual([], tool.untrusted(conn))
+
+    def test_tool_applies_stored_checks(self):
+        conn, _n = store()
+        qr.check(conn, "qc-42-1-2021-03-11-820", get)
+        conn.execute("UPDATE prov_divisions SET positions_ok = 0")
+        self.assertEqual({"confirmed": 1}, tool.apply_stored(conn))
+        self.assertEqual(1, conn.execute("SELECT positions_ok FROM prov_divisions WHERE division_key = "
+                                         "'qc-42-1-2021-03-11-820'").fetchone()[0])
 
 
 if __name__ == "__main__":

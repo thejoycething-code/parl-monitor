@@ -11,7 +11,14 @@ vote answers 404).
 
 It CHECKS the divisions the procès-verbal's annex could not be trusted for (prov_divisions.positions_ok = 0,
 src/ingest/prov_qc.py): the register's record is stored beside the annex's (prov_register_votes, and a verdict
-in prov_register_checks), and nothing read from the PV is changed or deleted.
+in prov_register_checks), and nothing read from the PV is deleted.
+
+The register OUTRANKS the annex (Chris, 8 December 2026, "Use the register"): where the register names as many
+members as its own totals (listed_ok), the division is trusted (positions_ok = 1). Where the annex agrees with
+it member for member, the annex's positions stay; where it does not (votes 438 and 439 of 22 September 2020,
+1229 of 29 September 2021), prov_votes takes the register's positions and the annex's own record is kept in
+prov_annex_votes, so nothing is lost. apply() does it, after every check and after every re-read of the PV
+(src/prov_store.store_division), so a re-read cannot put the annex back on top.
 """
 
 from __future__ import annotations
@@ -94,7 +101,20 @@ SCHEMA = (
         note         TEXT,
         checked_at   TEXT
     )""",
+    # The PV annex's own positions for a division whose prov_votes the register replaced (apply()).
+    """CREATE TABLE IF NOT EXISTS prov_annex_votes (
+        division_key TEXT NOT NULL,
+        position     TEXT NOT NULL,
+        ordinal      INTEGER NOT NULL,
+        raw_label    TEXT NOT NULL,
+        member_key   TEXT,
+        how          TEXT,
+        party_at_vote TEXT,
+        PRIMARY KEY (division_key, position, ordinal)
+    ) WITHOUT ROWID""",
 )
+
+REGISTER_HOW = "register (the Assembly's vote register outranks the PV annex)"
 
 
 def ensure_schema(conn):
@@ -158,5 +178,52 @@ def check(conn, division_key, get, today=None):
                  "note = excluded.note, checked_at = excluded.checked_at",
                  (division_key, url, tot["Yea"], tot["Nay"], tot["Abstain"]) + verdict[:3] + (verdict[3],
                  (today or datetime.date.today()).isoformat()))
+    apply(conn, division_key)
     conn.commit()
     return verdict, url
+
+
+def has_checks(conn):
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'prov_register_checks'"
+                        ).fetchone() is not None
+
+
+def apply(conn, division_key):
+    """The register's priority over the annex for one checked division -> 'confirmed' (the annex agrees and
+    stands), 'replaced' (prov_votes now holds the register's positions, the annex's kept in prov_annex_votes),
+    or None (no check, or the register is not complete enough to outrank anything). Does not commit."""
+    if not has_checks(conn):
+        return None
+    ensure_schema(conn)
+    c = conn.execute("SELECT listed_ok, printed_ok, yeas, nays, abstentions FROM prov_register_checks "
+                     "WHERE division_key = ?", (division_key,)).fetchone()
+    d = conn.execute("SELECT kind, tally_note FROM prov_divisions WHERE division_key = ?", (division_key,)).fetchone()
+    if c is None or not c[0] or d is None or d[0] != "recorded":
+        return None
+    reg = conn.execute("SELECT position, ordinal, member_key, label, riding, party FROM prov_register_votes "
+                       "WHERE division_key = ? ORDER BY position, ordinal", (division_key,)).fetchall()
+    annex = conn.execute("SELECT position, ordinal, raw_label, member_key, how, party_at_vote FROM prov_votes "
+                         "WHERE division_key = ?", (division_key,)).fetchall()
+    if {(r[0], r[2]) for r in reg} == {(a[0], a[3]) for a in annex if a[3]}:
+        outcome, note = "confirmed", "the Assembly's vote register agrees with the annex member for member"
+    else:
+        outcome, note = "replaced", "positions from the Assembly's vote register, which outranks the annex"
+        conn.execute("DELETE FROM prov_annex_votes WHERE division_key = ?", (division_key,))
+        conn.executemany("INSERT INTO prov_annex_votes (division_key, position, ordinal, raw_label, member_key, how, "
+                         "party_at_vote) VALUES (?, ?, ?, ?, ?, ?, ?)", [(division_key,) + tuple(a) for a in annex])
+        conn.execute("DELETE FROM prov_votes WHERE division_key = ?", (division_key,))
+        conn.executemany("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key, how, "
+                         "party_at_vote) VALUES (?, ?, ?, ?, ?, ?, ?)",
+                         [(division_key, pos, n, "%s%s%s" % (label, " (%s)" % riding if riding else "",
+                           " (%s)" % party if party else ""), mid, REGISTER_HOW, party or None)
+                          for pos, n, mid, label, riding, party in reg])
+    if not c[1]:
+        note += " (its totals %s-%s-%s, not the PV body's printed ones)" % (c[2], c[3], c[4] or 0)
+    old = d[1] or ""
+    if old and not old.startswith("the Assembly's vote register") and not old.startswith("positions from"):
+        note += "; the PV read: " + old
+    elif old:
+        note += old[old.index("; the PV read: "):] if "; the PV read: " in old else ""
+    conn.execute("UPDATE prov_divisions SET positions_ok = 1, tally_note = ? WHERE division_key = ?",
+                 (note, division_key))
+    return outcome
