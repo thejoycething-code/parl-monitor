@@ -675,7 +675,8 @@ gets none) or no handover heard: Hessen (per-item clips without captions), the F
 Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
 Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
 the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
-Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg, Sachsen, Sachsen-Anhalt,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg (built 8 December 2026, below),
+Sachsen, Sachsen-Anhalt,
 Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
 
 ## California Senate and Assembly by name (6 December 2026)
@@ -885,3 +886,14 @@ stretch and the page, and the file is attached (file_clips.mi_floor). Tested liv
 34:20 to 38:23. Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
 laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
 video (403); South Dakota publishes floor audio only, and Alabama live streams only.
+
+## Baden-Württemberg from the Landtag's Mediathek (8 December 2026)
+
+The video list's own filter (www.landtag-bw.de/ajax/filterlist/..., startdate and enddate) gives a day's
+plenary sitting pages, one per part. Each page carries the part's MP4 (ltbw-stream.babiel.com, about 3 GB for
+three hours) and a chapter list naming every speaker with role, party and start; a speech ends where the next
+chapter starts (src/regional_video.py, file_clips.regional_floor, cut by the `isilive` MP4 cutter). The
+Nutzungsbedingungen allow political reporting, online included, with nothing beyond colour, excerpts and
+downsizing, credited "Landtag von Baden-Württemberg": played as broadcast. Tested live: Sandro Scheer, 5 November
+2026, 2:12 to 5:04, 1080p with sound.
+

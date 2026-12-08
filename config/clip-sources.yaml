@@ -694,6 +694,28 @@ de-hh:
     So played as broadcast: no captions, name plate or logo.
   terms_url: "https://mediathek.buergerschaft-hh.de/nutzungsbedingungen/"
 
+de-bw:
+  name: Landtag von Baden-Württemberg
+  # 8 December 2026: by name and day from the Landtag's own Mediathek (src/regional_video.py,
+  # src/file_clips.regional_floor). Each sitting page carries the part's MP4 and a chapter for every speaker.
+  status: manual
+  route: attached-file
+  basis: terms
+  edits: playback
+  logo: false
+  credit: "Landtag von Baden-Württemberg"
+  post_credit: "Video: Landtag von Baden-Württemberg"
+  retention_days: 30
+  language: de
+  source: "Mediathek des Landtags von Baden-Württemberg (www.landtag-bw.de/de/mediathek/videos)"
+  terms: >-
+    Nutzungsbedingungen für die Mediathek (read 8 December 2026): downloaded
+    videos may be used for political reporting, online included, and for
+    non-commercial political education; no advertising; nothing beyond colour,
+    excerpts and downsizing, and never out of context; credit "Landtag von
+    Baden-Württemberg". So played as broadcast: no captions, name plate or logo.
+  terms_url: "https://www.landtag-bw.de/de/mediathek/nutzungsbedingungen-fuer-die-mediathek"
+
 pt-ma:
   name: Assembleia Legislativa da Região Autónoma da Madeira
   # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all",

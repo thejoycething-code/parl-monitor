@@ -13,8 +13,13 @@ times its speeches itself, so a speech asked for by name and day is cut start to
   * the Assembleia Legislativa da Madeira (pt-ma): the meetings search the site's own page posts
     (op=1, d6=YYYYMMDD;YYYYMMDD) returns each sitting's interventions (speaker, party, the sitting's MP4 on
     media01.alram.pt, and the start); a speech ends where the next intervention in the same file starts.
+  * the Landtag von Baden-Württemberg's Mediathek (de-bw, 8 December 2026): the video list's own filter
+    (ajax/filterlist, startdate/enddate) gives the day's sitting pages, one per part; each page carries the
+    part's MP4 (ltbw-stream.babiel.com) and its chapter list, every speaker with role, party and start
+    (changeTimestamp(<s>)); a speech ends where the next chapter starts. Its terms allow excerpts for political
+    reporting, credited "Landtag von Baden-Württemberg", and no other edit.
 
-Measured 7 December 2026 (tests/fixtures/regional_video/).
+Measured 7 December 2026 (tests/fixtures/regional_video/); Baden-Württemberg 8 December 2026.
 """
 
 from __future__ import annotations
@@ -29,9 +34,12 @@ import urllib.parse
 BR_API = "https://media-library-production-ecdcakbreve6g5ca.z01.azurefd.net/jsonapi/node/plenary_meeting"
 HH_BASE = "https://mediathek.buergerschaft-hh.de"
 ALRAM_SEARCH = "https://www.alram.pt/pt/artigos/atividade-parlamentar/plenario/reunioes/?t=1"
+BW_BASE = "https://www.landtag-bw.de"
+BW_LIST = (BW_BASE + "/ajax/filterlist/de/mediathek/videos/videos-508226?noFilterSet=false&noStaticItems=false"
+           "&startdate={day}&startfield=dateOfIssue&enddate={day}&endfield=dateOfIssue")
 
 CREDITS = {"de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
-           "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira"}
+           "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg"}
 
 
 def _fetch(url, data=None, multipart=False):
@@ -211,3 +219,48 @@ def ma_find(asked, day, get=_fetch):
     if len(people) > 1:
         raise ValueError("%s fits %s. Which one? Give the full name." % (asked, " and ".join(people)))
     return got
+
+
+# -- Baden-Württemberg --------------------------------------------------------------------------------------
+
+def bw_pages(listing):
+    """The plenary sittings' pages in the filtered list, in order (committees and events left out)."""
+    out = []
+    for path in re.findall(r'href="((?:https://www\.landtag-bw\.de)?/de/mediathek/videos/\d+-sitzung-vom-[a-z0-9-]+-\d+)"',
+                           listing or ""):
+        url = path if path.startswith("http") else BW_BASE + path
+        if url not in out:
+            out.append(url)
+    return sorted(out, key=lambda u: int(u.rsplit("-", 1)[1]))
+
+
+def bw_speeches(page):
+    """[{name, party, role, url, from_s, to_s}] of one part's chapter list; each ends where the next starts (the
+    last at None: the part's end)."""
+    mp4 = re.search(r'https://ltbw-stream\.babiel\.com/[^"#\s]+\.mp4', page or "")
+    if not mp4:
+        return []
+    rows = []
+    for at, body in re.findall(r'changeTimestamp\((\d+)\)"[^>]*class="e-chapterList__timestampItem">(.*?)</a>',
+                               page, re.S):
+        texts = [html.unescape(t).strip() for t in re.findall(r'e-chapterList__timestampText[^"]*">([^<]*)<', body)]
+        if not texts or "," not in texts[0]:
+            continue
+        last, first = [x.strip() for x in texts[0].split(",", 1)]
+        bits = [b.strip() for b in (texts[1] if len(texts) > 2 else "").split("|") if b.strip()]
+        rows.append({"name": "%s %s" % (first, last), "party": bits[-1] if bits else "",
+                     "role": bits[0] if len(bits) > 1 else "", "url": mp4.group(0), "from_s": float(at)})
+    for n, r in enumerate(rows):
+        r["to_s"] = rows[n + 1]["from_s"] if n + 1 < len(rows) else None
+    return rows
+
+
+def bw_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day`, the first sitting page) or None when the Landtag sat on no such day."""
+    pages = bw_pages(get(BW_LIST.format(day=day.isoformat())))
+    if not pages:
+        return None
+    speeches = []
+    for url in pages:
+        speeches += bw_speeches(get(url))
+    return pick([s for s in speeches if s["to_s"] is None or s["to_s"] > s["from_s"]], asked), pages[0]

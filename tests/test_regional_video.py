@@ -1,5 +1,6 @@
-"""The Bundesrat, the Hamburgische Bürgerschaft and the Assembleia Legislativa da Madeira by name, from their own
-indexes (src/regional_video.py, src/file_clips.regional_floor), on pages read 7 December 2026."""
+"""The Bundesrat, the Hamburgische Bürgerschaft, the Assembleia Legislativa da Madeira and the Landtag von
+Baden-Württemberg by name, from their own indexes (src/regional_video.py, src/file_clips.regional_floor), on pages
+read 7 December 2026 (Baden-Württemberg's 8 December 2026, its sitting pages cut to the player and chapters)."""
 
 import datetime
 import os
@@ -27,6 +28,14 @@ def fake_get(url, data=None, multipart=False):
         return read("hh-sitzung-23-33.html")
     if url == rv.ALRAM_SEARCH and data and data.get("d6") == "20261203;20261203":
         return read("alram-2026-12-03.json")
+    if url == rv.BW_LIST.format(day="2026-11-05"):
+        return read("bw-list-2026-11-05.html")
+    if url.startswith(rv.BW_BASE + "/ajax/filterlist/"):
+        return "<div></div>"
+    if url == rv.BW_BASE + "/de/mediathek/videos/16-sitzung-vom-5-november-2026-663030":
+        return read("bw-663030.html")
+    if url == rv.BW_BASE + "/de/mediathek/videos/16-sitzung-vom-5-november-2026-663032":
+        return read("bw-663032.html")
     raise OSError("404 " + url)
 
 
@@ -57,6 +66,16 @@ class Parsing(unittest.TestCase):
         self.assertTrue(alves[0]["url"].endswith("VR2120261203.mp4"))
 
 
+    def test_baden_wuerttemberg_chapters_end_at_the_next(self):
+        sp = rv.bw_speeches(read("bw-663030.html"))
+        self.assertEqual(33, len(sp))
+        self.assertEqual(("Sandro Scheer", "AfD", 132.0, 304.0), (sp[1]["name"], sp[1]["party"], sp[1]["from_s"], sp[1]["to_s"]))
+        self.assertEqual(("Thomas Strobl", "Präsident"), (sp[0]["name"], sp[0]["role"]))
+        self.assertIsNone(sp[-1]["to_s"])                        # the part's end
+        self.assertTrue(sp[1]["url"].endswith("/sitzung016_20261105/Aufzeichnung_016_1.mp4"))
+        self.assertEqual(2, len(rv.bw_pages(read("bw-list-2026-11-05.html"))))
+
+
 class ByName(unittest.TestCase):
     def clip(self, text, **kw):
         return fc.regional_floor({"text": text}, None, today=TODAY, src={}, get=fake_get, probe=lambda u: 421.0, **kw)
@@ -80,6 +99,23 @@ class ByName(unittest.TestCase):
         self.assertEqual(req["country"], "pt-ma")
         self.assertEqual(req["member"]["party"], "JPP")
         self.assertGreater(req["to_s"], req["from_s"])
+
+    def test_baden_wuerttemberg(self):
+        req = self.clip("clip Sandro Scheer in the Landtag von Baden-Württemberg on 5 November 2026")
+        self.assertEqual(("de-bw", "isilive", "AfD"), (req["country"], req["kind"], req["member"]["party"]))
+        self.assertEqual((132.0, 304.0), (req["from_s"], req["to_s"]))
+        self.assertTrue(req["source"]["mp4"].endswith("Aufzeichnung_016_1.mp4"))
+        self.assertIn("663030", req["link"])
+
+    def test_baden_wuerttemberg_longest_of_several(self):
+        req = self.clip("clip Boris Weirauch in Baden-Württemberg on 5 November 2026")
+        self.assertIn("1:37:01 to 1:47:46 (5 speeches: the longest)", req["found"])    # over both parts
+        self.assertTrue(req["source"]["mp4"].endswith("Aufzeichnung_016_1.mp4"))
+
+    def test_baden_wuerttemberg_no_sitting(self):
+        with self.assertRaises(ValueError) as e:
+            self.clip("clip Sandro Scheer in Baden-Württemberg on 6 November 2026")
+        self.assertIn("no plenary sitting on 6 November", str(e.exception))
 
     def test_portugal_itself_is_not_madeira(self):
         self.assertIsNone(self.clip("clip André Ventura in Portugal on 25 November 2026"))

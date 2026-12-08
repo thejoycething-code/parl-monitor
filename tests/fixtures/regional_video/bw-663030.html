@@ -1,0 +1,995 @@
+<html><body>
+<a download="16. Sitzung vom 5. November 2026" href="https://ltbw-stream.babiel.com/wahlperiode18/2026/sitzung016_20261105/Aufzeichnung_016_1.mp4" aria-label="Video herunterladen" class="a-ctaButton -primary">
+<div class="e-chapterList" x-data="timestampLink()">
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">Beginn der Sitzung</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>Geschäftsordnungsantrag zu Wahlen</p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(1)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:00:01</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(132)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Scheer, Sandro</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:02:12</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(304)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Lede Abal, Daniel</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:05:04</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(357)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:05:57</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">TOP 1 Aktuelle Debatte</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>Eine Generation erhebt die Stimme – nehmen wir sie ernst!</p><p>Beantragt von der Fraktion der SPD</p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(471)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:07:51</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(515)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Binder, Sascha</span>
+<span
+class="e-chapterList__timestampText"> | SPD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:08:35</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(1025)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Gürbüz, Berat</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:17:05</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(1645)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Breitkreuz, Tim</span>
+<span
+class="e-chapterList__timestampText"> | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:27:25</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(2317)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Knorr, Emely</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:38:37</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(2668)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Hildenbrand, Oliver</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:44:28</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(3396)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Binder, Sascha</span>
+<span
+class="e-chapterList__timestampText"> | SPD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:56:36</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(3568)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Schäfer, Christian</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">00:59:28</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(3872)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Gürbüz, Berat</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:04:32</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(3942)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:05:42</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">TOP 2 Aktuelle Debatte</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>15 Jahre Enttarnung des „Nationalsozialistischen Untergrunds“ (NSU)<br/>Mahnung für ein entschlossenes Vorgehen gegen Rechtsterrorismus</p><p>Beantragt von der Fraktion GRÜNE</p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(3960)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:06:00</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(4005)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Lede Abal, Daniel</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:06:45</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(4462)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Gehring, Christian</span>
+<span
+class="e-chapterList__timestampText"> | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:14:22</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(5226)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Hegel, Chris</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:27:06</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(5821)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Weirauch, Boris</span>
+<span
+class="e-chapterList__timestampText"> | SPD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:37:01</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(6466)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Hagel, Manuel</span>
+<span
+class="e-chapterList__timestampText"> | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">01:47:46</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(7674)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Lede Abal, Daniel</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:07:54</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(7908)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:11:48</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">TOP 3 Wahl</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>von Mitgliedern und Ersatzmitgliedern der 18. Bundesversammlung</p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(7924)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:12:04</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(7986)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Klauß, Miguel</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:13:06</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(8067)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:14:27</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">TOP 4 Zweite Beratung</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>des Gesetzentwurfs der Landesregierung<br/>Gesetz zur Änderung des Agrarstrukturverbesserungsgesetzes<br/><a class="a-link -icon -downloadDocument" target="_blank" href="/resource/blob/661000/3064ad94e1e27ec76b2682af3576f55c/18_0741_D.pdf"><span class="a-link__icon" aria-hidden="true"></span>Drucksache 18/741<span class="a-link__helper">(Dokument)</span></a></p><p>Beschlussempfehlung und Bericht des Ausschusses für Ländlichen Raum, Landwirtschaft und Heimat<br/><a class="a-link -icon -downloadDocument" target="_blank" href="/resource/blob/663850/c1657daf902958926297f714f71dea37/18_0831.pdf"><span class="a-link__icon" aria-hidden="true"></span>Drucksache 18/831<span class="a-link__helper">(Dokument)</span></a></p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(9624)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:40:24</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(9677)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Braun, Martina</span>
+<span
+class="e-chapterList__timestampText"> | GRÜNE</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:41:17</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(9987)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Wernet, Stefanie</span>
+<span
+class="e-chapterList__timestampText"> | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:46:27</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(10126)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Eisenhut, Bernhard</span>
+<span
+class="e-chapterList__timestampText"> | AfD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:48:46</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(10434)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Sigg, Viviane</span>
+<span
+class="e-chapterList__timestampText"> | SPD</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:53:54</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(10506)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Gentges, Marion</span>
+<span
+class="e-chapterList__timestampText"> | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:55:06</span>
+</span>
+</a>
+</li>
+<li>
+<a href="#" @click.prevent="changeTimestamp(10703)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">02:58:23</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="e-accordion" x-data="accordion({})" :class="{ '-open': isOpen, '-inactive': inactive }"
+@change-active-accordion.window="onChangeActiveAccordion($event)"
+@transitionend.stop="putElementInViewport($event)" :id="id" @change="registerChildOnChange($event)">
+<button type="button" class="e-accordion__header" @click="toggleOpen" :aria-expanded="isOpen" x-ref="header">
+<h3 class="e-accordion__title">Fortsetzung TOP 3 Wahl</h3>
+<span aria-hidden="true" class="e-accordion__icon a-icon">
+
+</span>
+</button>
+<div class="e-accordion__body " x-cloak x-show="isOpen" x-collapse.duration.600ms>
+<div class="e-accordion__content" x-ref="content">
+<div class="e-chapterList__content">
+<div class="e-chapterList__description">
+<div class="e-accordion__rte rte">
+<p>von Mitgliedern und Ersatzmitgliedern der 18. Bundesversammlung</p></div> </div>
+<ul class="e-chapterList__timestampList">
+<li>
+<a href="#" @click.prevent="changeTimestamp(10883)" class="e-chapterList__timestampItem">
+<span aria-hidden="true" class="e-chapterList__icon a-icon">
+
+</span>
+<span class="e-chapterList__timestampContent">
+<span>
+<span class="e-chapterList__timestampText -strong">Strobl, Thomas</span>
+<span
+class="e-chapterList__timestampText">| Präsident | CDU</span>
+</span>
+<span class="e-chapterList__timestampText -strong -small">03:01:23</span>
+</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div> </div>
+</div>
+</div>
+</section></div> </main>
+<div class="m-container">
+<div class="m-container__inner">
+<footer class="l-footer" id="footer" aria-labelledby="footer-heading-226">
+<h2 class="l-footer__heading -visuallyHidden" id="footer-heading-226">Sie befinden sich hier: Fußzeile</h2>
+<section class="l-footer__section" aria-labelledby="footer-social-media-heading-226">
+<h3 class="l-footer__heading" id="footer-social-media-heading-226">Folgen Sie uns</h3>
+<hr class="l-footer__divider a-divider">
+<div class="l-page__socialMedia -centered">
+<div class="l-page__socialMediaItem">
+<a
+href="https://www.facebook.com/LandtagBW"
+target="_blank"
+rel="noopener noreferrer"
+class="l-page__socialMediaLink a-ctaButton -ghost"
+aria-label="Folgen Sie uns auf Facebook"
+>
+<span aria-hidden="true" class="l-page__socialMediaIcon a-icon">
+
+</span>
+</a>
+</div>
+<div class="l-page__socialMediaItem">
+<a
+href="https://www.x.com/landtag_Bw"
+target="_blank"
+rel="noopener noreferrer"
+class="l-page__socialMediaLink a-ctaButton -ghost"
+aria-label="Folgen Sie uns auf X"
+>
+<span aria-hidden="true" class="l-page__socialMediaIcon a-icon">
+
+</span>
+</a>
+</div>
+<div class="l-page__socialMediaItem">
+<a
+href="https://www.youtube.com/user/BWLandtag"
+target="_blank"
+rel="noopener noreferrer"
+class="l-page__socialMediaLink a-ctaButton -ghost"
+aria-label="Folgen Sie uns auf YouTube"
+>
+<span aria-hidden="true" class="l-page__socialMediaIcon a-icon">
+
+</span>
+</a>
+</div>
+<div class="l-page__socialMediaItem">
+<a
+href="https://www.instagram.com/landtag_bw"
+target="_blank"
+rel="noopener noreferrer"
+class="l-page__socialMediaLink a-ctaButton -ghost"
+aria-label="Folgen Sie uns auf Instagram"
+>
+<span aria-hidden="true" class="l-page__socialMediaIcon a-icon">
+
+</span>
+</a>
+</div>
+<div class="l-page__socialMediaItem">
+<a
+href="https://xn--baw-joa.social/@Landtag_BW"
+target="_blank"
+rel="noopener noreferrer"
+class="l-page__socialMediaLink a-ctaButton -ghost"
+aria-label="Folgen Sie uns auf Mastodon"
+>
+<span aria-hidden="true" class="l-page__socialMediaIcon a-icon">
+
+</span>
+</a>
+</div>
+</div></section><nav class="l-footer__section" aria-labelledby="footer-sitemap-heading-226">
+<h3 class="l-footer__heading -visuallyHidden" id="footer-sitemap-heading-226">Sitemap</h3>
+<ul class="l-footer__sitemap">
+<li class="l-footer__sitemapItem">
+<a href="/de/aktuelles" class="l-footer__sitemapLink">
+Aktuelles
+</a>
+<ul class="l-footer__sitemapSublist">
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/pressemitteilungen" class="l-footer__sitemapLink">
+Pressemitteilungen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/sitzungsplan" class="l-footer__sitemapLink">
+Sitzungsplan
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/tagesordnungen" class="l-footer__sitemapLink">
+Tagesordnungen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/begegnungen" class="l-footer__sitemapLink">
+Begegnungen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/beschluesse" class="l-footer__sitemapLink">
+Beschlüsse
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/namentliche-abstimmungen" class="l-footer__sitemapLink">
+Namentliche Abstimmungen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/dpa-nachrichten" class="l-footer__sitemapLink">
+dpa Nachrichten
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/aktuelles/presse" class="l-footer__sitemapLink">
+Presse
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/jobs" class="l-footer__sitemapLink">
+Stellenportal
+</a>
+</li>
+</ul>
+</li>
+<li class="l-footer__sitemapItem">
+<a href="/de/der-landtag" class="l-footer__sitemapLink">
+Der Landtag
+</a>
+<ul class="l-footer__sitemapSublist">
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/abgeordnete" class="l-footer__sitemapLink">
+Abgeordnete
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/parlament" class="l-footer__sitemapLink">
+Parlament
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/landtagspraesident" class="l-footer__sitemapLink">
+Landtagspräsident
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/fraktionen" class="l-footer__sitemapLink">
+Fraktionen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/gremien" class="l-footer__sitemapLink">
+Gremien
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/landtagsgebaeude" class="l-footer__sitemapLink">
+Landtagsgebäude
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/buergerbeauftragte" class="l-footer__sitemapLink">
+Bürgerbeauftragte
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/Petitionen" class="l-footer__sitemapLink">
+Petitionen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/transparenzregister" class="l-footer__sitemapLink">
+Transparenzregister
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/der-landtag/wahlkreiskarte" class="l-footer__sitemapLink">
+Wahlkreiskarte
+</a>
+</li>
+</ul>
+</li>
+<li class="l-footer__sitemapItem">
+<a href="/de/besucher" class="l-footer__sitemapLink">
+Besucher
+</a>
+<ul class="l-footer__sitemapSublist">
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/digitale-angebote" class="l-footer__sitemapLink">
+Digitale Angebote
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/besuchsangebote-im-landtag" class="l-footer__sitemapLink">
+Besuchsangebote im Landtag
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/schulbesuch-vom-landtag" class="l-footer__sitemapLink">
+Schulbesuch vom Landtag
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/architektur-und-kunstfuehrungen" class="l-footer__sitemapLink">
+Architektur- und Kunstführungen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/kinderferienprogramm" class="l-footer__sitemapLink">
+Kinderferienprogramm
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/gedenkbuch" class="l-footer__sitemapLink">
+Gedenkbuch
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/hausordnung" class="l-footer__sitemapLink">
+Hausordnung
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/lageplan" class="l-footer__sitemapLink">
+Lageplan
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/junger-landtag" class="l-footer__sitemapLink">
+Junger Landtag
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/besucher/die-landtagskrokodile" class="l-footer__sitemapLink">
+Die Landtagskrokodile
+</a>
+</li>
+</ul>
+</li>
+<li class="l-footer__sitemapItem">
+<a href="/de/Dokumente" class="l-footer__sitemapLink">
+Dokumente
+</a>
+<ul class="l-footer__sitemapSublist">
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/parlamentsdokumentation" class="l-footer__sitemapLink">
+Parlamentsdokumentation
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/drucksachen" class="l-footer__sitemapLink">
+Drucksachen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/Gesetzesbeschluesse.html" class="l-footer__sitemapLink">
+Gesetzesbeschluesse
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/plenarprotokolle" class="l-footer__sitemapLink">
+Plenarprotokolle
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/sach-und-sprechregister" class="l-footer__sitemapLink">
+Sach- und Sprechregister
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/dokumente-1952-1996" class="l-footer__sitemapLink">
+Dokumente 1952-1996
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/parlamentsbibliothek" class="l-footer__sitemapLink">
+Parlamentsbibliothek
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/archiv-des-landtags" class="l-footer__sitemapLink">
+Archiv des Landtags
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/rechtliche-grundlagen" class="l-footer__sitemapLink">
+Rechtliche Grundlagen
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/dokumente/informationsmaterial" class="l-footer__sitemapLink">
+Informationsmaterial
+</a>
+</li>
+</ul>
+</li>
+<li class="l-footer__sitemapItem">
+<a href="/de/mediathek" class="l-footer__sitemapLink">
+Mediathek
+</a>
+<ul class="l-footer__sitemapSublist">
+<li class="l-footer__sitemapSubitem">
+<a href="/de/mediathek/videos" class="l-footer__sitemapLink">
+Videos
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/mediathek/landtag-live" class="l-footer__sitemapLink">
+Landtag Live
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/mediathek/landtagsfilm" class="l-footer__sitemapLink">
+Landtagsfilm
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/mediathek/hoerbuch" class="l-footer__sitemapLink">
+Hörbuch
+</a>
+</li>
+<li class="l-footer__sitemapSubitem">
+<a href="/de/mediathek/nutzungsbedingungen-fuer-die-mediathek" class="l-footer__sitemapLink">
+Nutzungsbedingungen für die Mediathek
+</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><div class="l-footer__section">
+<a href="/de" class="l-footer__logoLink">
+<img
+src="/resource/crblob/11208/66348df0679564f9b5eb772a7c9ebcf8/logo-with-wordmark-svg-data.svg"
+alt="Zur Startseite - Logo des Landtags Baden-Württemberg"
+width="200"
+height="92"
+class="l-footer__logo"
+>
+</a>
+</div><section class="l-footer__section" aria-labelledby="footer-additional-links-heading-226">
+<h3 class="l-footer__heading -visuallyHidden" id="footer-additional-links-heading-226">Zusätzliche Links</h3>
+<ul class="l-footer__additionalLinks">
+<li class="l-footer__additionalLinksItem">
+<a href="/de/besucher/kontakt" class="l-footer__additionalLink">
+Kontakt
+</a>
+</li>
+<li class="l-footer__additionalLinksItem">
+<a href="/de/datenschutz.html" class="l-footer__additionalLink">
+Datenschutz
+</a>
+</li>
+<li class="l-footer__additionalLinksItem">
+<a href="/de/besucher/barrierefreiheit" class="l-footer__additionalLink">
+Barrierefreiheit
+</a>
+</li>
+<li class="l-footer__additionalLinksItem">
+<a href="/de/besucher/impressum" class="l-footer__additionalLink">
+Impressum
+</a>
+</li>
+</ul>
+</body></html>
