@@ -229,6 +229,9 @@ def _retry_after_seconds(headers):
     return max(0.0, min(value, RETRY_AFTER_CAP_S))
 
 
+_TEXTUAL = re.compile(r"text/|json|xml|html")
+
+
 def _maybe_gunzip(raw, headers):
     """Decompress a gzip-encoded reply (X14).
 
@@ -236,14 +239,20 @@ def _maybe_gunzip(raw, headers):
     urllib never decompresses for us. A body that claims gzip and is not is
     returned as received rather than lost.
     """
-    encoding = ""
+    encoding = ctype = ""
     if headers is not None:
         try:
             encoding = (headers.get("Content-Encoding") or "").lower()
+            ctype = (headers.get("Content-Type") or "").lower()
         except AttributeError:
-            encoding = ""
+            encoding = ctype = ""
     if "gzip" not in encoding:
-        return raw
+        # A text reply whose body is gzip with no Content-Encoding (8 December
+        # 2026: edoc.sabor.hr's IIS sends every transcript page so, unasked,
+        # labelled text/html): no HTML, JSON or XML starts with the gzip magic,
+        # so it is unpacked. A binary type (application/gzip) is left alone.
+        if not (raw[:2] == b"\x1f\x8b" and _TEXTUAL.search(ctype)):
+            return raw
     try:
         return gzip.decompress(raw)
     except (OSError, EOFError):

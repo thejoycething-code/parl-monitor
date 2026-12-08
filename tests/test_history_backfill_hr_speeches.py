@@ -40,5 +40,20 @@ class CroatiaSpeechesTests(unittest.TestCase):
         self.assertEqual(floor, start - 41)
 
 
+    def test_tenth_sabor_page_as_e_doc_sends_it_parses(self):
+        # 8 December 2026: e-Doc sends the page gzipped, unlabelled; once
+        # unpacked, the 10th Sabor's layout is the 11th's.
+        import gzip
+        from src import http
+        with open(os.path.join(ROOT, "tests", "fixtures", "hr",
+                               "fonogram-2016000-saziv-x.html.gz"), "rb") as fh:
+            sent = gzip.compress(gzip.decompress(fh.read()))
+        page = http._maybe_gunzip(sent, {"Content-Type": "text/html; charset=utf-8"})
+        got = hr_chamber.turns_of(page.decode("utf-8"))
+        self.assertEqual((got["saziv"], got["session_no"]), ("X", "13"))
+        self.assertGreater(len(got["turns"]), 50)
+        self.assertEqual(got["turns"][0]["date"], "2022-12-06")
+        self.assertEqual(got["turns"][0]["speaker"], "Glasovac, Sabina")
+
 if __name__ == "__main__":
     unittest.main()

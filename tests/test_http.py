@@ -391,6 +391,21 @@ class GzipOptInTests(unittest.TestCase):
         client.accept_gzip = True
         self.assertEqual(client.get_text("https://example.org/z", "f", "z"), "plain")
 
+    def test_unlabelled_gzip_text_reply_is_unpacked(self):
+        # edoc.sabor.hr (8 December 2026): gzip body, text/html, no Content-Encoding.
+        tmp = tempfile.mkdtemp()
+        resp = FakeResponse(gzip.compress("Saziv: X, sjednica: 13 \u010d".encode("utf-8")))
+        resp.headers = self._Headers({"Content-Type": "text/html; charset=utf-8"})
+        client, _ = make_client(tmp, ScriptedOpener([resp]))
+        self.assertEqual(client.get_text("https://edoc.sabor.hr/v", "f", "v"),
+                         "Saziv: X, sjednica: 13 \u010d")
+
+    def test_unlabelled_gzip_binary_reply_is_left_alone(self):
+        body = gzip.compress(b"data")
+        self.assertEqual(http._maybe_gunzip(body, self._Headers({"Content-Type": "application/gzip"})),
+                         body)
+        self.assertEqual(http._maybe_gunzip(body, None), body)
+
     def test_constructor_flag(self):
         self.assertTrue(http.HttpClient(raw_dir=tempfile.mkdtemp(), accept_gzip=True).accept_gzip)
         self.assertFalse(http.HttpClient(raw_dir=tempfile.mkdtemp()).accept_gzip)
