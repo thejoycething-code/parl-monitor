@@ -73,7 +73,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import be_regions_store as store  # noqa: E402
-from src import db, drain  # noqa: E402
+from src import db, drain, rotation  # noqa: E402
 from src import filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
@@ -853,12 +853,15 @@ def main(argv=None):
         return 0
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
+    if not args.parliament:
+        codes = rotation.order(conn, FEED, codes)       # fair turns (src/rotation.py)
     for code in codes:
         if budget.exhausted():
             print(budget.disclose("parliaments", codes.index(code)))
             _gap(conn, today, "{0}: time budget spent before it was read".format(store.HOUSE[code]))
             gaps += 1
             continue
+        rotation.tried(conn, FEED, code, today)
         gaps += run_parliament(conn, client, code, today, budget=budget)
     summary(conn)
     conn.close()
