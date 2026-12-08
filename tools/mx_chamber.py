@@ -82,6 +82,7 @@ import os
 import re
 import sys
 import urllib.parse
+import zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -719,13 +720,24 @@ def read_sitting(run, url, date, members, parties):
     return True
 
 
-def collect(run, state):
+def in_shard(url, shard):
+    """True when the sitting is this run's share: shard is (k, n), the
+    document id's CRC-32 mod n == k (7 December 2026: Chris, speeches backfill
+    "across four or so threads"); None reads all."""
+    if not shard:
+        return True
+    k, n = shard
+    return zlib.crc32(doc_id(url).encode("utf-8")) % n == k
+
+
+def collect(run, state, max_docs=None, shard=None):
     docs = find_documents(run, state)
     if docs:
         for u, d in lxiv_documents(run, state).items():
             docs.setdefault(u, d)
     unread = [(d, u) for u, d in docs.items()
-              if d >= LXIV_FROM and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
+              if d >= LXIV_FROM and in_shard(u, shard)
+              and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
     window = sorted((d, u) for d, u in unread if d >= run.since)
     backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)
     todo = window + backlog
@@ -735,7 +747,7 @@ def collect(run, state):
     mg = _mx_gaceta()
     by_leg = {}
     done = 0
-    for date, url in todo[:MAX_DOCS]:
+    for date, url in todo[:max_docs or MAX_DOCS]:
         if run.out_of_time("Crónica sittings", done):
             break
         leg = mg.mxa.leg_of(date)
@@ -905,9 +917,18 @@ def main(argv=None):
     ap.add_argument("--since", help="ISO date; default {0} days back".format(LOOKBACK_DAYS))
     ap.add_argument("--budget-seconds", type=float, default=300.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
+    ap.add_argument("--max-docs", type=int, help="sittings read a run (default {0}); the "
+                    "history backfill raises it".format(MAX_DOCS))
+    ap.add_argument("--shard", help="K/N: read only the sittings whose id's CRC-32 is K mod N")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
     ap.add_argument("--samples", metavar="DIR", help="the one-off sample fetch into DIR; no store")
     args = ap.parse_args(argv)
+    shard = None
+    if args.shard:
+        m = re.fullmatch(r"(\d+)/(\d+)", args.shard.strip())
+        if not m or not int(m.group(1)) < int(m.group(2)):
+            ap.error("--shard is K/N with K < N")
+        shard = (int(m.group(1)), int(m.group(2)))
     if args.samples:
         import tempfile
         client = make_client(tempfile.mkdtemp(prefix="mx-samples-raw-"))
@@ -931,7 +952,7 @@ def main(argv=None):
                  drain.Budget(args.budget_seconds), taxes, dry_run=args.dry_run)
     state = load_state(args.state)
     try:
-        collect(run, state)
+        collect(run, state, args.max_docs, shard)
     except Exception as exc:                        # noqa: BLE001
         run.gap("speeches failed: {0}: {1}".format(type(exc).__name__, str(exc)[:160]))
     if not args.dry_run:

@@ -106,6 +106,19 @@ class Fetch(unittest.TestCase):
         self.assertEqual(out["es:7"]["summary"]["text"], "kept")
         self.assertFalse([u for u in c.urls if "summary" in u])
 
+    def test_saved_after_each_country(self):
+        seen = []
+        cb.fetch(self.client(), None, ["es", "fr"], log=lambda *_: None,
+                 on_country=lambda part: seen.append(sorted(part)))
+        self.assertEqual(len(seen), 2)
+        self.assertEqual(seen[0], ["es:7", "es:8"])
+
+    def test_no_country_started_after_the_deadline(self):
+        logs = []
+        out = cb.fetch(self.client(), None, ["es"], log=logs.append, deadline=0)
+        self.assertEqual(out, {})
+        self.assertTrue(any("out of time" in line for line in logs))
+
     def test_save_and_load(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "b.json")

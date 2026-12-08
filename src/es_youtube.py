@@ -233,6 +233,15 @@ REGIONAL_CHANNELS = {
     "it-tc": ("UCnjSQbEDDhs0ThfO1bZJ78w", "Consiglio regionale della Toscana", "it"),       # e.g. "Seduta del Consiglio regionale della Toscana n.47"; long sittings uncaptioned, heard on request
     "br-to": ("UCazFH1qIylYxjBNQhXpPamg", "Assembleia Legislativa do Tocantins", "pt"),       # e.g. "291ª Sessão Ordinária da 10ª Legislatura - 02/12/2026"; no captions, heard on request
     "mx-nle": ("UCilaIVnQ5M_4xUISqG8WN9Q", "Congreso del Estado de Nuevo León", "es"),       # e.g. "SESIÓN ORDINARIA DEL PLENO. 01 DE DICIEMBRE 2026"; no captions, heard on request
+    "br-ba": ("UCSv_XzKsyDzIsOOHRpme_Ow", "Assembleia Legislativa da Bahia", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-rs": ("UC9G3uMUKV9iMveYzX2pce1w", "Assembleia Legislativa do Rio Grande do Sul", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-df": ("UCq1lyhE02Q9I0x8gBDM9lOQ", "Câmara Legislativa do Distrito Federal", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-pr": ("UCjUXQxdkK3l8UZdPykeLixA", "Assembleia Legislativa do Paraná", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-mg": ("UCLyH0n2yMR9mmkYvXkwJTTw", "Assembleia Legislativa de Minas Gerais", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-am": ("UCbFN-xDJJJzbBqDhAZDH6Yg", "Assembleia Legislativa do Amazonas", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-sp": ("UCYnRWbd-tDDYf9zgCUlwxFw", "Assembleia Legislativa do Estado de São Paulo", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "br-pi": ("UCcVeBJf9jm5xgZbs7rrLUPQ", "Assembleia Legislativa do Piauí", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
+    "be-bru": ("UCCTfsXVLt62S0pU9Lzrwc2A", "Parlement bruxellois", "fr"),       # e.g. "04/12/2026 - Séance plénière - Plenaire vergadering"; found 7 December 2026, heard on request
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -265,7 +274,7 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
-HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle"}
+HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru"}
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
@@ -321,6 +330,15 @@ SITTING.update({
     "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
     "it-tc": r"seduta del consiglio regionale della toscana n",
     "br-to": r"sess[aã]o ordin",
+    "br-ba": r"sess[aã]o ordin",
+    "br-rs": r"sess[aã]o plen[aá]ria",
+    "br-df": r"sess[aã]o ordin",
+    "br-pr": r"\| plen[aá]rio|sess[aã]o plen[aá]ria",
+    "br-mg": r"reuni[aã]o (ordin|extraordin|especial)",
+    "br-am": r"sess[aã]o ordin",
+    "br-sp": r"sess[aã]o (ordin|extraordin)",
+    "br-pi": r"sess[aã]o plen[aá]ria",
+    "be-bru": r"s[ée]ance pl[ée]ni[èe]re",
     "mx-nle": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "au-hor": r"^House of Representatives \|",
     "au-sen": r"^Senate \|",
@@ -404,6 +422,15 @@ REFUSED_WEB = r"This video is not available|page needs to be reloaded"
 
 
 def _run(args, timeout=300, lang=None):
+    got = _proc(args, timeout, lang)
+    if got.returncode != 0:
+        raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
+    return got.stdout
+
+
+def _proc(args, timeout=300, lang=None):
+    """yt-dlp's finished process (stdout, stderr, returncode), asked once more as the Android client when the
+    web client calls the video unavailable."""
     # the channel's own language for titles: without it YouTube may hand back machine-translated English ones
     # ("ORDINARY SESSION - NOVEMBER 25, 2026"), whose dates the title match cannot read
     extra = ["--extractor-args", "youtube:lang=%s" % lang] if lang else []
@@ -417,9 +444,7 @@ def _run(args, timeout=300, lang=None):
             android.append("--ignore-no-formats-error")
         got = subprocess.run(_base() + android + args, capture_output=True, text=True, timeout=timeout,
                              stdin=subprocess.DEVNULL)
-    if got.returncode != 0:
-        raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
-    return got.stdout
+    return got
 
 
 MONATE = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
@@ -735,6 +760,12 @@ def mark_woord(words, i):
     return (8, 0) if _w(words, i - 2) in ("heeft", "hebt") else (6, 8)
 
 
+def mark_parole_woord(words, i):
+    """The Brussels Parliament's chair, in French or Dutch: "La parole est à M. Dupont", "Het woord is aan de
+    heer Peeters"."""
+    return mark_parole(words, i) or mark_woord(words, i)
+
+
 def mark_voz(words, i):
     """A Mexican state congress's chair: "se concede el uso de la voz al diputado Carlos Ruiz", "Se concede la
     palabra a la diputada Cynthia Delgado", "tiene el uso de la palabra el diputado Roberto Medina", Tamaulipas's
@@ -769,7 +800,9 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
            "nl": mark_woord, "au-sen": mark_au_senator,
-           "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz}
+           "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
+           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra,
+           "be-bru": mark_parole_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
@@ -790,6 +823,10 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
     marks = sorted(looks)
     names = [w for w in ev.fold(name).replace("-", " ").split() if len(w) > 1]
     surname = set(names[-1:] or names)
+    # Latin American chairs give the floor by the member's whole parliamentary name ("Deputada Soraia Santos
+    # com a palavra"): there the first name must be heard too, since a common surname alone is anyone's
+    # (7 December 2026: "Santos" matched another deputy's handover, and the clip was the President's)
+    first = (set(names[:1]) if marker in FULL_NAME_MARKERS and len(names) > 1 else set())
     found = set()
     for n, i in enumerate(marks):
         b, a = looks[i]
@@ -798,7 +835,15 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         hits = [k for k in range(lo, hi) if surname & set(_w(words, k).replace("-", " ").split())]
         if not hits:
             continue
+        if first and not any(_near(f, _w(words, k)) for k in range(lo, hi) for f in first):
+            continue
         last = max(i, max(hits))
+        # the chair may give the floor twice ("concedo a palavra à deputada Soraia Santos. Antes da deputada
+        # Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra.", the Câmara, 3
+        # December 2026): a handover that follows and names them again, by either name, is where they start
+        while n + 1 < len(marks) and _names_again(words, marks[n + 1], looks[marks[n + 1]], names):
+            n += 1
+            last = marks[n]
         start = words[min(last + 1, len(words) - 1)][0] + 0.5
         end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
@@ -807,6 +852,21 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
+
+
+FULL_NAME_MARKERS = (mark_palavra, mark_voz)
+
+
+def _names_again(words, i, look, names):
+    """The handover at word i names the member again, by first or last name."""
+    b, a = look
+    near = [_w(words, k) for k in range(max(0, i - b), min(len(words), i + 1 + a))]
+    return any(_near(n, h) for n in {names[0], names[-1]} if len(n) > 2 for h in near)
+
+
+def _near(a, b):
+    """A first name as the captions spell it ("Isalc" for Izalci, "Soraya" for Soraia)."""
+    return a == b or (min(len(a), len(b)) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
 
 
 RIDING_SKIP = {"and", "the", "of", "st", "ste", "de", "la", "le", "du", "des"}
@@ -900,11 +960,22 @@ def closing(words, start, end):
     return end
 
 
-def captions(video, lang, folder):
-    _run(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang), "--sub-format", "json3",
-          "-o", os.path.join(folder, "%(id)s.%(ext)s"), "https://www.youtube.com/watch?v=%s" % video])
+class CaptionsRefused(OSError):
+    """YouTube answered the captions with 429 (too many requests): the sitting is heard on the Mini instead."""
+
+
+def captions(video, lang, folder, run=None):
+    """The video's automatic captions as [(seconds, word)], [] when it has none; raises CaptionsRefused when
+    YouTube refuses them (429), which yt-dlp reports only as a warning."""
+    got = (run or _proc)(["--skip-download", "--write-auto-subs", "--sub-langs", "%s-orig,%s" % (lang, lang),
+                          "--sub-format", "json3", "-o", os.path.join(folder, "%(id)s.%(ext)s"),
+                          "https://www.youtube.com/watch?v=%s" % video])
     files = sorted(glob.glob(os.path.join(folder, "%s.*.json3" % video)))
     if not files:
+        if re.search(r"\b429\b|Too Many Requests", got.stderr or ""):
+            raise CaptionsRefused("YouTube refused the captions (429)")
+        if got.returncode != 0:
+            raise OSError((got.stderr or "yt-dlp failed").strip().splitlines()[-1][:200])
         return []
     with open(files[0], encoding="utf-8") as fh:
         return words_of(json.load(fh))
@@ -939,13 +1010,31 @@ def _day_of(facts_fn, video, lang):
         return None
 
 
+OWN_INDEX = {"be-vl"}      # chambers whose own open data names each sitting's YouTube video
+
+
+def own_index(cc, day):
+    """[(video, title)] of the chamber's sittings from its own index, titled as its channel titles them."""
+    if cc == "be-vl":
+        from src import vl_video
+        return vl_video.listing(day)
+    return []
+
+
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None):
+             hear=None, own=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
     channel, _house, lang = CHANNELS[cc]
-    listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
+    listed = []
+    if own is not None or (cc in OWN_INDEX and list_fn is listing):
+        try:                     # the chamber's own index names the day's video: the channel isn't listed
+            listed = on_day((own or own_index)(cc, day), day, cc)
+        except (OSError, ValueError):
+            listed = []
+    if not listed:
+        listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
     if cc in SITTING:
         listed = [(i, t) for i, t in listed if re.search(SITTING[cc], t, re.I)]
     days = on_day(listed, day, cc)
@@ -967,8 +1056,16 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     unheard.append(title)
                     continue
             else:
-                heard = captions_fn(video, lang, folder)
-                if not heard and cc in HEAR_ON_REQUEST and hear is not None:
+                try:
+                    heard = captions_fn(video, lang, folder)
+                except CaptionsRefused:
+                    if hear is None:
+                        raise
+                    heard = None                     # 7 December 2026: refused for a day: heard instead
+                    refused = True
+                else:
+                    refused = False
+                if not heard and (cc in HEAR_ON_REQUEST or refused) and hear is not None:
                     heard = hear(video, title)       # the words heard on the Mini, or raises heard.Queued
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
                    if cc in RIDING_CHANNELS

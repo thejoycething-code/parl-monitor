@@ -18,7 +18,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - free speech and civil liberties (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; neutral (spoke, no stance)).
 - marriage and family (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-06; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 weeks ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
 - sex-based rights (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 6 rest on speech readings.
 

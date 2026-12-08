@@ -1,0 +1,494 @@
+<?xml version="1.0"?>
+<data id="6040743" interfaceid="6040748" interfaceuid="6040743_6b155f1119857" lang="" status="vod" mediatitle="S&#xE9;ance publique du 6 d&#xE9;cembre 2026 (apr&#xE8;s-midi)" context="H&#xE9;micycle">
+  <chapters>
+    <chapter id="6040757" label="Projet de loi de finances pour 2027&#10;- Mission &#xC9;cologie, d&#xE9;veloppement et mobilit&#xE9; durables&#10;- BA Contr&#xF4;le et exploitation a&#xE9;riens&#10;- CS Financement des aides aux collectivit&#xE9;s pour l'&#xE9;lectrification rurale&#10;(Discussion des articles)">
+      <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+      <metadata name="theme" value="10" label="Budget"/>
+      <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+      <metadata name="type" value="TI" label="Titre"/>
+      <metadata name="statut" value="1"/>
+      <metadata name="thumbnail" value="mediafiles://this/681.jpg"/>
+      <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+      <chapter id="6040760" label="Cr&#xE9;dits de la mission &#xE9;cologie, d&#xE9;veloppement et mobilit&#xE9; durables">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/740.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6040763" label="Article 58 (cr&#xE9;dits de la mission) - &#xC9;tat B">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/740.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040818" label="Vote sur les cr&#xE9;dits de la mission">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/6229.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040821" label="Article 61 - &#xC9;tat G">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/6253.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040824" label="Article 81">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/6353.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040827" label="Article 82">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/9722.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          <chapter id="6040852" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/8155.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+          <chapter id="6040858" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/8891.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+        </chapter>
+        <chapter id="6040882" label="Article additionnel apr&#xE8;s Article 82">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/9727.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+      </chapter>
+      <chapter id="6040898" label="Cr&#xE9;dits du du budget annexe contr&#xF4;le et exploitation a&#xE9;riens">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/10191.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6040901" label="Article 59 (cr&#xE9;dits du budget annexe) - &#xC9;tat C">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/10191.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040914" label="Vote sur les cr&#xE9;dits du budget annexe">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/10654.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040918" label="Article 61 - &#xC9;tat G">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/10658.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+      </chapter>
+      <chapter id="6040923" label="Cr&#xE9;dits du du compte sp&#xE9;cial financement des aides aux collectivit&#xE9;s pour l&#x2019;&#xE9;lectrification rurale">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/10687.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6040926" label="Article 60 (cr&#xE9;dits du compte sp&#xE9;cial) - &#xC9;tat D">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/10687.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040955" label="Vote sur les cr&#xE9;dits du compte sp&#xE9;cial">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/10985.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+      </chapter>
+    </chapter>
+    <chapter id="6040958" label="Projet de loi de finances pour 2027&#10;Mission Direction de l'action du Gouvernement&#10;Budget annexe - Publications officielles et information administrative&#10;(Examen des cr&#xE9;dits - suite)&#10;(Discussion des articles)">
+      <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+      <metadata name="theme" value="10" label="Budget"/>
+      <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+      <metadata name="type" value="TI" label="Titre"/>
+      <metadata name="statut" value="1"/>
+      <metadata name="thumbnail" value="mediafiles://this/11073.jpg"/>
+      <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+      <chapter id="6040961" label="Cr&#xE9;dits de la mission Direction de l&#x2019;action du Gouvernement &#x2013; Suite">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/11131.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6040964" label="Article 58 (cr&#xE9;dits de la mission) - &#xC9;tat B">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/11131.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          <chapter id="6040972" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/12302.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+        </chapter>
+        <chapter id="6040984" label="Vote sur les cr&#xE9;dits de la mission">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/13739.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6040989" label="Article additionnel apr&#xE8;s l'article 80">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/13763.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          <chapter id="6040992" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/14072.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+        </chapter>
+      </chapter>
+      <chapter id="6040995" label="Cr&#xE9;dits du budget annexe Publications officielles et information administrative">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/14148.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6040998" label="Vote sur les cr&#xE9;dits du budget annexe">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/14148.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+      </chapter>
+    </chapter>
+    <chapter id="6041001" label="Projet de loi de finances pour 2027 &#10;Mission Administration g&#xE9;n&#xE9;rale et territoriale de l'&#xC9;tat&#10;Examen des cr&#xE9;dits (suite)&#10;(Discussion des articles)">
+      <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+      <metadata name="theme" value="10" label="Budget"/>
+      <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+      <metadata name="type" value="TI" label="Titre"/>
+      <metadata name="statut" value="1"/>
+      <metadata name="thumbnail" value="mediafiles://this/14175.jpg"/>
+      <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+      <chapter id="6041004" label="Cr&#xE9;dits de la mission Administration g&#xE9;n&#xE9;rale et territoriale de l&#x2019;&#xC9;tat">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/14179.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6041007" label="Article 58 (cr&#xE9;dits de la mission) - &#xC9;tat B">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/14179.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6041025" label="Vote sur les cr&#xE9;dits de la mission">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/15363.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6041028" label="Article 76">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/15373.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6041034" label="Article additionnel apr&#xE8;s Article 76">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/15503.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+      </chapter>
+    </chapter>
+  </chapters>
+  <files>
+    <file id="6041059" title="archive" url="serverfiles://senat/2026/12/encoder1_20261206142426_2.mp4"/>
+    <file id="6041060" title="audio" url="serverfiles://senat/2026/12/encoder1_20261206142426.mp3"/>
+    <file id="6040749" title="live" url="https://livesenat.akamaized.net/hls/live/2036979/senat1/playlist-archive.m3u8?startTime=1796563467"/>
+    <file id="6041058" title="source" url="serverfiles://senat/2026/12/encoder1_20261206142426_1.mp4"/>
+    <file id="6041061" title="vod" url="rtmp://streaming.senat.com/video/senat/2026/12/encoder1_20261206142426_1.mp4"/>
+  </files>
+  <metadatas>
+    <metadata name="date" value="1796564100"/>
+    <metadata name="visibilite" value="2" label="Publi&#xE9;"/>
+    <metadata name="flux" value="encoder1" label="1"/>
+    <metadata name="categories" value="DG" label="S&#xE9;ance publique"/>
+    <metadata name="langue" value="FR" label="Fran&#xE7;ais"/>
+    <metadata name="Thumbnail" value="mediafiles://this/1175.jpg"/>
+    <metadata name="description" value="1. Projet de loi de finances pour 2027&#13;&#10;- Mission &#xC9;cologie, d&#xE9;veloppement et mobilit&#xE9; durables&#13;&#10;- BA Contr&#xF4;le et exploitation a&#xE9;riens&#13;&#10;- CS Financement des aides aux collectivit&#xE9;s pour l'&#xE9;lectrification rurale&#13;&#10;(Discussion des articles)&#13;&#10;2. Projet de loi de finances pour 2027&#13;&#10;Mission Direction de l'action du Gouvernement&#13;&#10;Budget annexe - Publications officielles et information administrative&#13;&#10;(Examen des cr&#xE9;dits - suite)&#13;&#10;(Discussion des articles)&#13;&#10;3. Projet de loi de finances pour 2027 &#13;&#10;Mission Administration g&#xE9;n&#xE9;rale et territoriale de l'&#xC9;tat&#13;&#10;Examen des cr&#xE9;dits (suite)&#13;&#10;(Discussion des articles)"/>
+    <metadata name="locuteurs" value="O"/>
+    <metadata name="transcription" value="O"/>
+  </metadatas>
+  <medias zone="1"/>
+  <medias zone="2"/>
+  <speakers/>
+  <thumbnails>
+    <thumbnail id="604074300000" url="./files/storyboard/0.jpg"/>
+    <thumbnail id="604074300090" url="./files/storyboard/90.jpg"/>
+    <thumbnail id="604074300180" url="./files/storyboard/180.jpg"/>
+    <thumbnail id="604074300270" url="./files/storyboard/270.jpg"/>
+    <thumbnail id="604074300360" url="./files/storyboard/360.jpg"/>
+    <thumbnail id="604074300450" url="./files/storyboard/450.jpg"/>
+    <thumbnail id="604074300540" url="./files/storyboard/540.jpg"/>
+    <thumbnail id="604074300630" url="./files/storyboard/630.jpg"/>
+    <thumbnail id="604074300720" url="./files/storyboard/720.jpg"/>
+    <thumbnail id="604074300810" url="./files/storyboard/810.jpg"/>
+    <thumbnail id="604074300900" url="./files/storyboard/900.jpg"/>
+    <thumbnail id="604074300990" url="./files/storyboard/990.jpg"/>
+    <thumbnail id="604074301080" url="./files/storyboard/1080.jpg"/>
+    <thumbnail id="604074301170" url="./files/storyboard/1170.jpg"/>
+    <thumbnail id="604074301260" url="./files/storyboard/1260.jpg"/>
+    <thumbnail id="604074301350" url="./files/storyboard/1350.jpg"/>
+    <thumbnail id="604074301440" url="./files/storyboard/1440.jpg"/>
+    <thumbnail id="604074301530" url="./files/storyboard/1530.jpg"/>
+    <thumbnail id="604074301620" url="./files/storyboard/1620.jpg"/>
+    <thumbnail id="604074301710" url="./files/storyboard/1710.jpg"/>
+    <thumbnail id="604074301800" url="./files/storyboard/1800.jpg"/>
+    <thumbnail id="604074301890" url="./files/storyboard/1890.jpg"/>
+    <thumbnail id="604074301980" url="./files/storyboard/1980.jpg"/>
+    <thumbnail id="604074302070" url="./files/storyboard/2070.jpg"/>
+    <thumbnail id="604074302160" url="./files/storyboard/2160.jpg"/>
+    <thumbnail id="604074302250" url="./files/storyboard/2250.jpg"/>
+    <thumbnail id="604074302340" url="./files/storyboard/2340.jpg"/>
+    <thumbnail id="604074302430" url="./files/storyboard/2430.jpg"/>
+    <thumbnail id="604074302520" url="./files/storyboard/2520.jpg"/>
+    <thumbnail id="604074302610" url="./files/storyboard/2610.jpg"/>
+    <thumbnail id="604074302700" url="./files/storyboard/2700.jpg"/>
+    <thumbnail id="604074302790" url="./files/storyboard/2790.jpg"/>
+    <thumbnail id="604074302880" url="./files/storyboard/2880.jpg"/>
+    <thumbnail id="604074302970" url="./files/storyboard/2970.jpg"/>
+    <thumbnail id="604074303060" url="./files/storyboard/3060.jpg"/>
+    <thumbnail id="604074303150" url="./files/storyboard/3150.jpg"/>
+    <thumbnail id="604074303240" url="./files/storyboard/3240.jpg"/>
+    <thumbnail id="604074303330" url="./files/storyboard/3330.jpg"/>
+    <thumbnail id="604074303420" url="./files/storyboard/3420.jpg"/>
+    <thumbnail id="604074303510" url="./files/storyboard/3510.jpg"/>
+    <thumbnail id="604074303600" url="./files/storyboard/3600.jpg"/>
+    <thumbnail id="604074303690" url="./files/storyboard/3690.jpg"/>
+    <thumbnail id="604074303780" url="./files/storyboard/3780.jpg"/>
+    <thumbnail id="604074303870" url="./files/storyboard/3870.jpg"/>
+    <thumbnail id="604074303960" url="./files/storyboard/3960.jpg"/>
+    <thumbnail id="604074304050" url="./files/storyboard/4050.jpg"/>
+    <thumbnail id="604074304140" url="./files/storyboard/4140.jpg"/>
+    <thumbnail id="604074304230" url="./files/storyboard/4230.jpg"/>
+    <thumbnail id="604074304320" url="./files/storyboard/4320.jpg"/>
+    <thumbnail id="604074304410" url="./files/storyboard/4410.jpg"/>
+    <thumbnail id="604074304500" url="./files/storyboard/4500.jpg"/>
+    <thumbnail id="604074304590" url="./files/storyboard/4590.jpg"/>
+    <thumbnail id="604074304680" url="./files/storyboard/4680.jpg"/>
+    <thumbnail id="604074304770" url="./files/storyboard/4770.jpg"/>
+    <thumbnail id="604074304860" url="./files/storyboard/4860.jpg"/>
+    <thumbnail id="604074304950" url="./files/storyboard/4950.jpg"/>
+    <thumbnail id="604074305040" url="./files/storyboard/5040.jpg"/>
+    <thumbnail id="604074305130" url="./files/storyboard/5130.jpg"/>
+    <thumbnail id="604074305220" url="./files/storyboard/5220.jpg"/>
+    <thumbnail id="604074305310" url="./files/storyboard/5310.jpg"/>
+    <thumbnail id="604074305400" url="./files/storyboard/5400.jpg"/>
+    <thumbnail id="604074305490" url="./files/storyboard/5490.jpg"/>
+    <thumbnail id="604074305580" url="./files/storyboard/5580.jpg"/>
+    <thumbnail id="604074305670" url="./files/storyboard/5670.jpg"/>
+    <thumbnail id="604074305760" url="./files/storyboard/5760.jpg"/>
+    <thumbnail id="604074305850" url="./files/storyboard/5850.jpg"/>
+    <thumbnail id="604074305940" url="./files/storyboard/5940.jpg"/>
+    <thumbnail id="604074306030" url="./files/storyboard/6030.jpg"/>
+    <thumbnail id="604074306120" url="./files/storyboard/6120.jpg"/>
+    <thumbnail id="604074306210" url="./files/storyboard/6210.jpg"/>
+    <thumbnail id="604074306300" url="./files/storyboard/6300.jpg"/>
+    <thumbnail id="604074306390" url="./files/storyboard/6390.jpg"/>
+    <thumbnail id="604074306480" url="./files/storyboard/6480.jpg"/>
+    <thumbnail id="604074306570" url="./files/storyboard/6570.jpg"/>
+    <thumbnail id="604074306660" url="./files/storyboard/6660.jpg"/>
+    <thumbnail id="604074306750" url="./files/storyboard/6750.jpg"/>
+    <thumbnail id="604074306840" url="./files/storyboard/6840.jpg"/>
+    <thumbnail id="604074306930" url="./files/storyboard/6930.jpg"/>
+    <thumbnail id="604074307020" url="./files/storyboard/7020.jpg"/>
+    <thumbnail id="604074307110" url="./files/storyboard/7110.jpg"/>
+    <thumbnail id="604074307200" url="./files/storyboard/7200.jpg"/>
+    <thumbnail id="604074307290" url="./files/storyboard/7290.jpg"/>
+    <thumbnail id="604074307380" url="./files/storyboard/7380.jpg"/>
+    <thumbnail id="604074307470" url="./files/storyboard/7470.jpg"/>
+    <thumbnail id="604074307560" url="./files/storyboard/7560.jpg"/>
+    <thumbnail id="604074307650" url="./files/storyboard/7650.jpg"/>
+    <thumbnail id="604074307740" url="./files/storyboard/7740.jpg"/>
+    <thumbnail id="604074307830" url="./files/storyboard/7830.jpg"/>
+    <thumbnail id="604074307920" url="./files/storyboard/7920.jpg"/>
+    <thumbnail id="604074308010" url="./files/storyboard/8010.jpg"/>
+    <thumbnail id="604074308100" url="./files/storyboard/8100.jpg"/>
+    <thumbnail id="604074308190" url="./files/storyboard/8190.jpg"/>
+    <thumbnail id="604074308280" url="./files/storyboard/8280.jpg"/>
+    <thumbnail id="604074308370" url="./files/storyboard/8370.jpg"/>
+    <thumbnail id="604074308460" url="./files/storyboard/8460.jpg"/>
+    <thumbnail id="604074308550" url="./files/storyboard/8550.jpg"/>
+    <thumbnail id="604074308640" url="./files/storyboard/8640.jpg"/>
+    <thumbnail id="604074308730" url="./files/storyboard/8730.jpg"/>
+    <thumbnail id="604074308820" url="./files/storyboard/8820.jpg"/>
+    <thumbnail id="604074308910" url="./files/storyboard/8910.jpg"/>
+    <thumbnail id="604074309000" url="./files/storyboard/9000.jpg"/>
+    <thumbnail id="604074309090" url="./files/storyboard/9090.jpg"/>
+    <thumbnail id="604074309180" url="./files/storyboard/9180.jpg"/>
+    <thumbnail id="604074309270" url="./files/storyboard/9270.jpg"/>
+    <thumbnail id="604074309360" url="./files/storyboard/9360.jpg"/>
+    <thumbnail id="604074309450" url="./files/storyboard/9450.jpg"/>
+    <thumbnail id="604074309540" url="./files/storyboard/9540.jpg"/>
+    <thumbnail id="604074309630" url="./files/storyboard/9630.jpg"/>
+    <thumbnail id="604074309720" url="./files/storyboard/9720.jpg"/>
+    <thumbnail id="604074309810" url="./files/storyboard/9810.jpg"/>
+    <thumbnail id="604074309900" url="./files/storyboard/9900.jpg"/>
+    <thumbnail id="604074309990" url="./files/storyboard/9990.jpg"/>
+    <thumbnail id="604074310080" url="./files/storyboard/10080.jpg"/>
+    <thumbnail id="604074310170" url="./files/storyboard/10170.jpg"/>
+    <thumbnail id="604074310260" url="./files/storyboard/10260.jpg"/>
+    <thumbnail id="604074310350" url="./files/storyboard/10350.jpg"/>
+    <thumbnail id="604074310440" url="./files/storyboard/10440.jpg"/>
+    <thumbnail id="604074310530" url="./files/storyboard/10530.jpg"/>
+    <thumbnail id="604074310620" url="./files/storyboard/10620.jpg"/>
+    <thumbnail id="604074310710" url="./files/storyboard/10710.jpg"/>
+    <thumbnail id="604074310800" url="./files/storyboard/10800.jpg"/>
+    <thumbnail id="604074310890" url="./files/storyboard/10890.jpg"/>
+    <thumbnail id="604074310980" url="./files/storyboard/10980.jpg"/>
+    <thumbnail id="604074311070" url="./files/storyboard/11070.jpg"/>
+    <thumbnail id="604074311160" url="./files/storyboard/11160.jpg"/>
+    <thumbnail id="604074311250" url="./files/storyboard/11250.jpg"/>
+    <thumbnail id="604074311340" url="./files/storyboard/11340.jpg"/>
+    <thumbnail id="604074311430" url="./files/storyboard/11430.jpg"/>
+    <thumbnail id="604074311520" url="./files/storyboard/11520.jpg"/>
+    <thumbnail id="604074311610" url="./files/storyboard/11610.jpg"/>
+    <thumbnail id="604074311700" url="./files/storyboard/11700.jpg"/>
+    <thumbnail id="604074311790" url="./files/storyboard/11790.jpg"/>
+    <thumbnail id="604074311880" url="./files/storyboard/11880.jpg"/>
+    <thumbnail id="604074311970" url="./files/storyboard/11970.jpg"/>
+    <thumbnail id="604074312060" url="./files/storyboard/12060.jpg"/>
+    <thumbnail id="604074312150" url="./files/storyboard/12150.jpg"/>
+    <thumbnail id="604074312240" url="./files/storyboard/12240.jpg"/>
+    <thumbnail id="604074312330" url="./files/storyboard/12330.jpg"/>
+    <thumbnail id="604074312420" url="./files/storyboard/12420.jpg"/>
+    <thumbnail id="604074312510" url="./files/storyboard/12510.jpg"/>
+    <thumbnail id="604074312600" url="./files/storyboard/12600.jpg"/>
+    <thumbnail id="604074312690" url="./files/storyboard/12690.jpg"/>
+    <thumbnail id="604074312780" url="./files/storyboard/12780.jpg"/>
+    <thumbnail id="604074312870" url="./files/storyboard/12870.jpg"/>
+    <thumbnail id="604074312960" url="./files/storyboard/12960.jpg"/>
+    <thumbnail id="604074313050" url="./files/storyboard/13050.jpg"/>
+    <thumbnail id="604074313140" url="./files/storyboard/13140.jpg"/>
+    <thumbnail id="604074313230" url="./files/storyboard/13230.jpg"/>
+    <thumbnail id="604074313320" url="./files/storyboard/13320.jpg"/>
+    <thumbnail id="604074313410" url="./files/storyboard/13410.jpg"/>
+    <thumbnail id="604074313500" url="./files/storyboard/13500.jpg"/>
+    <thumbnail id="604074313590" url="./files/storyboard/13590.jpg"/>
+    <thumbnail id="604074313680" url="./files/storyboard/13680.jpg"/>
+    <thumbnail id="604074313770" url="./files/storyboard/13770.jpg"/>
+    <thumbnail id="604074313860" url="./files/storyboard/13860.jpg"/>
+    <thumbnail id="604074313950" url="./files/storyboard/13950.jpg"/>
+    <thumbnail id="604074314040" url="./files/storyboard/14040.jpg"/>
+    <thumbnail id="604074314130" url="./files/storyboard/14130.jpg"/>
+    <thumbnail id="604074314220" url="./files/storyboard/14220.jpg"/>
+    <thumbnail id="604074314310" url="./files/storyboard/14310.jpg"/>
+    <thumbnail id="604074314400" url="./files/storyboard/14400.jpg"/>
+    <thumbnail id="604074314490" url="./files/storyboard/14490.jpg"/>
+    <thumbnail id="604074314580" url="./files/storyboard/14580.jpg"/>
+    <thumbnail id="604074314670" url="./files/storyboard/14670.jpg"/>
+    <thumbnail id="604074314760" url="./files/storyboard/14760.jpg"/>
+    <thumbnail id="604074314850" url="./files/storyboard/14850.jpg"/>
+    <thumbnail id="604074314940" url="./files/storyboard/14940.jpg"/>
+    <thumbnail id="604074315030" url="./files/storyboard/15030.jpg"/>
+    <thumbnail id="604074315120" url="./files/storyboard/15120.jpg"/>
+    <thumbnail id="604074315210" url="./files/storyboard/15210.jpg"/>
+    <thumbnail id="604074315300" url="./files/storyboard/15300.jpg"/>
+    <thumbnail id="604074315390" url="./files/storyboard/15390.jpg"/>
+    <thumbnail id="604074315480" url="./files/storyboard/15480.jpg"/>
+    <thumbnail id="604074315570" url="./files/storyboard/15570.jpg"/>
+    <thumbnail id="604074315660" url="./files/storyboard/15660.jpg"/>
+    <thumbnail id="604074315750" url="./files/storyboard/15750.jpg"/>
+    <thumbnail id="604074315840" url="./files/storyboard/15840.jpg"/>
+  </thumbnails>
+  <texts/>
+</data>

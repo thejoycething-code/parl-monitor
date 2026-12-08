@@ -14,8 +14,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (2 items)).
+- abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; consistent (2 items)).
 - gender medicine and children (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
 - marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).

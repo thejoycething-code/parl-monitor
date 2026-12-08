@@ -1,0 +1,775 @@
+<?xml version="1.0"?>
+<data id="6017316" interfaceid="6017321" interfaceuid="6017316_6b06e2dc9fb94" lang="" status="vod" mediatitle="S&#xE9;ance publique du 25 novembre 2026 (apr&#xE8;s-midi)" context="H&#xE9;micycle">
+  <chapters>
+    <chapter id="6017365" label="Questions d'actualit&#xE9; au Gouvernement">
+      <metadata name="type" value="QA" label="Questions au gouvernement"/>
+      <metadata name="statut" value="1"/>
+      <metadata name="thumbnail" value="mediafiles://this/922.jpg"/>
+      <metadata name="cr" value="https://www.senat.fr/seances/s202611/s20261125/s20261125012.html#par_1978"/>
+      <chapter id="6017368" label="Questions">
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/1023.jpg"/>
+        <chapter id="6017371" label="Communications diverses">
+          <metadata name="type" value="TI" label="Titre"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/1023.jpg"/>
+        </chapter>
+        <chapter id="6017374" label="Efforts demand&#xE9;s aux collectivit&#xE9;s territoriales dans le budget 2027">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/1041.jpg"/>
+          <speaker id="6017376"/>
+          <chapter id="6017378" label="M. S&#xE9;bastien LECORNU, Premier ministre">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/1165.jpg"/>
+            <speaker id="6017380"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017389" label="Inondations dans le Pas-de-Calais">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/1471.jpg"/>
+          <speaker id="6017391"/>
+          <chapter id="6017400" label="M. Mathieu LEF&#xC8;VRE, ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de la transition &#xE9;cologique">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/1611.jpg"/>
+            <speaker id="6017402"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017404" label="Situation de la d&#xE9;centralisation en France">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/1743.jpg"/>
+          <speaker id="6017406"/>
+          <chapter id="6017416" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/1870.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017425" label="M. Joshua HOCHART (UNT)">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/1979.jpg"/>
+            <speaker id="6017406"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017428" label="Situation financi&#xE8;re des collectivit&#xE9;s territoriales et de l'&#xC9;tat">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/1993.jpg"/>
+          <speaker id="6017430"/>
+          <chapter id="6017436" label="M. S&#xE9;bastien LECORNU, Premier ministre">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2125.jpg"/>
+            <speaker id="6017380"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017444" label="Inondations dans le Pas-de-Calais">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/2241.jpg"/>
+          <speaker id="6017446"/>
+          <chapter id="6017448" label="M. Mathieu LEF&#xC8;VRE, ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de la transition &#xE9;cologique">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2311.jpg"/>
+            <speaker id="6017402"/>
+          </chapter>
+          <chapter id="6017451" label="M. Jean-Fran&#xE7;ois RAPIN (Les&#xA0;R&#xE9;publicains)">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2439.jpg"/>
+            <speaker id="6017446"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017454" label="Fonds de compensation pour la taxe sur la valeur ajout&#xE9;e">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/2512.jpg"/>
+          <speaker id="6017456"/>
+          <chapter id="6017469" label="M. S&#xE9;bastien LECORNU, Premier ministre">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2639.jpg"/>
+            <speaker id="6017380"/>
+          </chapter>
+          <chapter id="6017475" label="Mme C&#xE9;cile CUKIERMAN (CRCE-K)">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2782.jpg"/>
+            <speaker id="6017456"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017481" label="Nouveau r&#xE9;gime du cumul emploi-retraite">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/2804.jpg"/>
+          <speaker id="6017483"/>
+          <chapter id="6017489" label="M. Jean-Pierre FARANDOU, ministre du travail et des solidarit&#xE9;s">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/2919.jpg"/>
+            <speaker id="6017491"/>
+          </chapter>
+          <chapter id="6017493" label="Mme Corinne BOURCIER (Les&#xA0;Ind&#xE9;pendants)">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3054.jpg"/>
+            <speaker id="6017483"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017496" label="R&#xE8;gle d'or budg&#xE9;taire">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/3075.jpg"/>
+          <speaker id="6017498"/>
+          <chapter id="6017503" label="M. S&#xE9;bastien LECORNU, Premier ministre">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3195.jpg"/>
+            <speaker id="6017380"/>
+          </chapter>
+          <chapter id="6017534" label="M. Patrick KANNER (SER)">
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3441.jpg"/>
+            <speaker id="6017498"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017537" label="R&#xE9;ponse de la France &#xE0; l&#x2019;&#xE9;chec de la COP31 et n&#xE9;cessaire renforcement des coop&#xE9;rations climatiques">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/3488.jpg"/>
+          <speaker id="6017539"/>
+          <chapter id="6017546" label="M. Mathieu LEF&#xC8;VRE, ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de la transition &#xE9;cologique">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="4" label="Affaires &#xE9;trang&#xE8;res et coop&#xE9;ration"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3603.jpg"/>
+            <speaker id="6017402"/>
+          </chapter>
+          <chapter id="6017556" label="M. Ronan DANTEC (GEST)">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="4" label="Affaires &#xE9;trang&#xE8;res et coop&#xE9;ration"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3734.jpg"/>
+            <speaker id="6017539"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017559" label="Agression du maire de Mirebeau et violences &#xE0; l'encontre des &#xE9;lus">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/3761.jpg"/>
+          <speaker id="6017561"/>
+          <chapter id="6017570" label="M. Laurent NUNEZ, ministre de l'int&#xE9;rieur">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/3908.jpg"/>
+            <speaker id="6017572"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017574" label="&#xC9;chec de la COP 31">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/4057.jpg"/>
+          <speaker id="6017576"/>
+          <chapter id="6017592" label="M. Mathieu LEF&#xC8;VRE, ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de la transition &#xE9;cologique">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="4" label="Affaires &#xE9;trang&#xE8;res et coop&#xE9;ration"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4168.jpg"/>
+            <speaker id="6017402"/>
+          </chapter>
+          <chapter id="6017597" label="M. Pascal MARTIN (UCI)">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="4" label="Affaires &#xE9;trang&#xE8;res et coop&#xE9;ration"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4298.jpg"/>
+            <speaker id="6017576"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017600" label="Efforts demand&#xE9;s aux collectivit&#xE9;s territoriales dans le budget 2027 ">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/4323.jpg"/>
+          <speaker id="6017602"/>
+          <chapter id="6017604" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4400.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017615" label="M. Jean-Fran&#xE7;ois HUSSON (Les&#xA0;R&#xE9;publicains)">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4549.jpg"/>
+            <speaker id="6017602"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017624" label="Efforts demand&#xE9;s aux collectivit&#xE9;s territoriales dans le budget 2027 ">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/4637.jpg"/>
+          <speaker id="6017626"/>
+          <chapter id="6017628" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4743.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017635" label="Mme Julie FR&#xCA;CHE (SER)">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4834.jpg"/>
+            <speaker id="6017626"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017638" label="Annulation du bouclier de s&#xE9;curit&#xE9; r&#xE9;gional par le tribunal administratif de Montreuil">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/4871.jpg"/>
+          <speaker id="6017640"/>
+          <chapter id="6017648" label="M. Laurent NUNEZ, ministre de l'int&#xE9;rieur">
+            <metadata name="theme" value="5" label="Police et s&#xE9;curit&#xE9;"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/4984.jpg"/>
+            <speaker id="6017572"/>
+          </chapter>
+          <chapter id="6017654" label="Mme Sophie PRIMAS (Les&#xA0;R&#xE9;publicains)">
+            <metadata name="theme" value="5" label="Police et s&#xE9;curit&#xE9;"/>
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5110.jpg"/>
+            <speaker id="6017640"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017657" label="Situation financi&#xE8;re des collectivit&#xE9;s locales">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/5136.jpg"/>
+          <speaker id="6017659"/>
+          <chapter id="6017672" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5264.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017675" label="M. Bernard PILLEFER (UCI)">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5383.jpg"/>
+            <speaker id="6017659"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017678" label="Z&#xE9;ro artificialisation nette">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/5395.jpg"/>
+          <speaker id="6017680"/>
+          <chapter id="6017692" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5499.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017701" label="M. Jean-Baptiste BLANC (Les&#xA0;R&#xE9;publicains)">
+            <metadata name="theme" value="7" label="Environnement"/>
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5640.jpg"/>
+            <speaker id="6017680"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017704" label="Recouvrement de la taxe d'am&#xE9;nagement">
+          <metadata name="type" value="QU" label="Question"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/5662.jpg"/>
+          <speaker id="6017706"/>
+          <chapter id="6017710" label="Mme Fran&#xE7;oise GATEL, ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation">
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5782.jpg"/>
+            <speaker id="6017418"/>
+          </chapter>
+          <chapter id="6017713" label="Mme Isabelle BRIQUET (SER)">
+            <metadata name="theme" value="1" label="Collectivit&#xE9;s territoriales"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="type" value="IN" label="Intervention"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/5937.jpg"/>
+            <speaker id="6017706"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017716" label="La s&#xE9;ance est suspendue">
+          <metadata name="type" value="TI" label="Titre"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/5970.jpg"/>
+        </chapter>
+      </chapter>
+    </chapter>
+    <chapter id="6017735" label="Projet de loi&#10;Projet de loi de finances pour 2027&#10;(Discussion des articles - suite)&#10;(Discussion des articles)">
+      <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+      <metadata name="theme" value="10" label="Budget"/>
+      <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+      <metadata name="type" value="TI" label="Titre"/>
+      <metadata name="statut" value="1"/>
+      <metadata name="thumbnail" value="mediafiles://this/6321.jpg"/>
+      <metadata name="cr" value="https://www.senat.fr/seances/s202611/s20261125/s20261125015.html#par_2409"/>
+      <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+      <chapter id="6017738" label="Discussion des articles (suite)">
+        <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+        <metadata name="theme" value="10" label="Budget"/>
+        <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+        <metadata name="type" value="TI" label="Titre"/>
+        <metadata name="statut" value="1"/>
+        <metadata name="thumbnail" value="mediafiles://this/6377.jpg"/>
+        <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        <chapter id="6017741" label="Article 6 (r&#xE9;serv&#xE9; jusqu'au mercredi 25 novembre &#xE0; 16 h 30)">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/6400.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6017752" label="Article additionnel apr&#xE8;s Article 6 (r&#xE9;serv&#xE9; jusqu'au mercredi 25 novembre &#xE0; 16 h 30)">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/6632.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          <chapter id="6017771" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/7825.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+        </chapter>
+        <chapter id="6017845" label="Article 9 (r&#xE9;serv&#xE9; jusqu'au mercredi 25 novembre &#xE0; 16 h 30)">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/8692.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+        </chapter>
+        <chapter id="6018157" label="Article additionnel apr&#xE8;s Article 9 (r&#xE9;serv&#xE9; jusqu'au mercredi 25 novembre &#xE0; 16 h 30)">
+          <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+          <metadata name="theme" value="10" label="Budget"/>
+          <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+          <metadata name="type" value="AR" label="Article"/>
+          <metadata name="statut" value="1"/>
+          <metadata name="thumbnail" value="mediafiles://this/13857.jpg"/>
+          <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          <chapter id="6018216" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/14993.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+          <chapter id="6018220" label="Scrutin public">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/15078.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+          <chapter id="6018286" label="La s&#xE9;ance est suspendue">
+            <metadata name="theme" value="9" label="Pouvoirs publics et Constitution"/>
+            <metadata name="theme" value="10" label="Budget"/>
+            <metadata name="theme" value="17" label="&#xC9;conomie et finances, fiscalit&#xE9;"/>
+            <metadata name="type" value="TI" label="Titre"/>
+            <metadata name="statut" value="1"/>
+            <metadata name="thumbnail" value="mediafiles://this/18822.jpg"/>
+            <metadata name="dosleg" value="https://www.senat.fr/dossierleg/pjlf2027.html"/>
+          </chapter>
+        </chapter>
+      </chapter>
+    </chapter>
+  </chapters>
+  <files>
+    <file id="6018299" title="archive" url="serverfiles://senat/2026/11/encoder1_20261125144518_2.mp4"/>
+    <file id="6018300" title="audio" url="serverfiles://senat/2026/11/encoder1_20261125144518.mp3"/>
+    <file id="6017322" title="live" url="https://livesenat.akamaized.net/hls/live/2036979/senat1/playlist-archive.m3u8?startTime=1795614319"/>
+    <file id="6018298" title="source" url="serverfiles://senat/2026/11/encoder1_20261125144518_1.mp4"/>
+    <file id="6018301" title="vod" url="rtmp://streaming.senat.com/video/senat/2026/11/encoder1_20261125144518_1.mp4"/>
+  </files>
+  <metadatas>
+    <metadata name="date" value="1795615200"/>
+    <metadata name="visibilite" value="2" label="Publi&#xE9;"/>
+    <metadata name="flux" value="encoder1" label="1"/>
+    <metadata name="categories" value="DG" label="S&#xE9;ance publique"/>
+    <metadata name="langue" value="FR" label="Fran&#xE7;ais"/>
+    <metadata name="Thumbnail" value="mediafiles://this/922.jpg"/>
+    <metadata name="description" value="1. Questions d'actualit&#xE9; au Gouvernement&#13;&#10;2. Projet de loi&#13;&#10;Projet de loi de finances pour 2027&#13;&#10;(Discussion des articles - suite)&#13;&#10;(Discussion des articles)"/>
+    <metadata name="locuteurs" value="O"/>
+    <metadata name="transcription" value="O"/>
+  </metadatas>
+  <medias zone="1"/>
+  <medias zone="2"/>
+  <speakers>
+    <speaker id="6017376">
+      <name>IACOVELLI Xavier</name>
+      <role>S&#xE9;nateur</role>
+      <url>19591F</url>
+    </speaker>
+    <speaker id="6017380">
+      <name>M. S&#xE9;bastien LECORNU</name>
+      <role>Premier ministre</role>
+    </speaker>
+    <speaker id="6017391">
+      <name>GACQUERRE Amel</name>
+      <role>S&#xE9;nateur</role>
+      <url>20286Q</url>
+    </speaker>
+    <speaker id="6017402">
+      <name>M. Mathieu LEF&#xC8;VRE</name>
+      <role>ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de la transition &#xE9;cologique</role>
+    </speaker>
+    <speaker id="6017406">
+      <name>HOCHART Joshua</name>
+      <role>S&#xE9;nateur</role>
+      <url>21085M</url>
+    </speaker>
+    <speaker id="6017418">
+      <name>Mme Fran&#xE7;oise GATEL</name>
+      <role>ministre de l'am&#xE9;nagement du territoire et de la d&#xE9;centralisation</role>
+    </speaker>
+    <speaker id="6017430">
+      <name>CARR&#xC8;RE Maryse</name>
+      <role>S&#xE9;nateur</role>
+      <url>19629C</url>
+    </speaker>
+    <speaker id="6017446">
+      <name>RAPIN Jean-Fran&#xE7;ois</name>
+      <role>S&#xE9;nateur</role>
+      <url>14331P</url>
+    </speaker>
+    <speaker id="6017456">
+      <name>CUKIERMAN C&#xE9;cile</name>
+      <role>S&#xE9;nateur</role>
+      <url>11056N</url>
+    </speaker>
+    <speaker id="6017483">
+      <name>BOURCIER Corinne</name>
+      <role>S&#xE9;nateur</role>
+      <url>21046E</url>
+    </speaker>
+    <speaker id="6017491">
+      <name>M. Jean-Pierre FARANDOU</name>
+      <role>ministre du travail et des solidarit&#xE9;s</role>
+    </speaker>
+    <speaker id="6017498">
+      <name>KANNER Patrick</name>
+      <role>S&#xE9;nateur</role>
+      <url>14021P</url>
+    </speaker>
+    <speaker id="6017539">
+      <name>DANTEC Ronan</name>
+      <role>S&#xE9;nateur</role>
+      <url>11065P</url>
+    </speaker>
+    <speaker id="6017561">
+      <name>BELIN Bruno</name>
+      <role>S&#xE9;nateur</role>
+      <url>20024T</url>
+    </speaker>
+    <speaker id="6017572">
+      <name>M. Laurent NUNEZ</name>
+      <role>ministre de l'int&#xE9;rieur</role>
+    </speaker>
+    <speaker id="6017576">
+      <name>MARTIN Pascal</name>
+      <role>S&#xE9;nateur</role>
+      <url>19826F</url>
+    </speaker>
+    <speaker id="6017602">
+      <name>HUSSON Jean-Fran&#xE7;ois</name>
+      <role>S&#xE9;nateur</role>
+      <url>11048N</url>
+    </speaker>
+    <speaker id="6017626">
+      <name>FR&#xCA;CHE Julie</name>
+      <role>S&#xE9;nateur</role>
+      <url>21706T</url>
+    </speaker>
+    <speaker id="6017640">
+      <name>PRIMAS Sophie</name>
+      <role>S&#xE9;nateur</role>
+      <url>11090Q</url>
+    </speaker>
+    <speaker id="6017659">
+      <name>PILLEFER Bernard</name>
+      <role>S&#xE9;nateur</role>
+      <url>21053D</url>
+    </speaker>
+    <speaker id="6017680">
+      <name>BLANC Jean-Baptiste</name>
+      <role>S&#xE9;nateur</role>
+      <url>20086J</url>
+    </speaker>
+    <speaker id="6017706">
+      <name>BRIQUET Isabelle</name>
+      <role>S&#xE9;nateur</role>
+      <url>20080C</url>
+    </speaker>
+  </speakers>
+  <thumbnails>
+    <thumbnail id="601731600000" url="./files/storyboard/0.jpg"/>
+    <thumbnail id="601731600090" url="./files/storyboard/90.jpg"/>
+    <thumbnail id="601731600180" url="./files/storyboard/180.jpg"/>
+    <thumbnail id="601731600270" url="./files/storyboard/270.jpg"/>
+    <thumbnail id="601731600360" url="./files/storyboard/360.jpg"/>
+    <thumbnail id="601731600450" url="./files/storyboard/450.jpg"/>
+    <thumbnail id="601731600540" url="./files/storyboard/540.jpg"/>
+    <thumbnail id="601731600630" url="./files/storyboard/630.jpg"/>
+    <thumbnail id="601731600720" url="./files/storyboard/720.jpg"/>
+    <thumbnail id="601731600810" url="./files/storyboard/810.jpg"/>
+    <thumbnail id="601731600900" url="./files/storyboard/900.jpg"/>
+    <thumbnail id="601731600990" url="./files/storyboard/990.jpg"/>
+    <thumbnail id="601731601080" url="./files/storyboard/1080.jpg"/>
+    <thumbnail id="601731601170" url="./files/storyboard/1170.jpg"/>
+    <thumbnail id="601731601260" url="./files/storyboard/1260.jpg"/>
+    <thumbnail id="601731601350" url="./files/storyboard/1350.jpg"/>
+    <thumbnail id="601731601440" url="./files/storyboard/1440.jpg"/>
+    <thumbnail id="601731601530" url="./files/storyboard/1530.jpg"/>
+    <thumbnail id="601731601620" url="./files/storyboard/1620.jpg"/>
+    <thumbnail id="601731601710" url="./files/storyboard/1710.jpg"/>
+    <thumbnail id="601731601800" url="./files/storyboard/1800.jpg"/>
+    <thumbnail id="601731601890" url="./files/storyboard/1890.jpg"/>
+    <thumbnail id="601731601980" url="./files/storyboard/1980.jpg"/>
+    <thumbnail id="601731602070" url="./files/storyboard/2070.jpg"/>
+    <thumbnail id="601731602160" url="./files/storyboard/2160.jpg"/>
+    <thumbnail id="601731602250" url="./files/storyboard/2250.jpg"/>
+    <thumbnail id="601731602340" url="./files/storyboard/2340.jpg"/>
+    <thumbnail id="601731602430" url="./files/storyboard/2430.jpg"/>
+    <thumbnail id="601731602520" url="./files/storyboard/2520.jpg"/>
+    <thumbnail id="601731602610" url="./files/storyboard/2610.jpg"/>
+    <thumbnail id="601731602700" url="./files/storyboard/2700.jpg"/>
+    <thumbnail id="601731602790" url="./files/storyboard/2790.jpg"/>
+    <thumbnail id="601731602880" url="./files/storyboard/2880.jpg"/>
+    <thumbnail id="601731602970" url="./files/storyboard/2970.jpg"/>
+    <thumbnail id="601731603060" url="./files/storyboard/3060.jpg"/>
+    <thumbnail id="601731603150" url="./files/storyboard/3150.jpg"/>
+    <thumbnail id="601731603240" url="./files/storyboard/3240.jpg"/>
+    <thumbnail id="601731603330" url="./files/storyboard/3330.jpg"/>
+    <thumbnail id="601731603420" url="./files/storyboard/3420.jpg"/>
+    <thumbnail id="601731603510" url="./files/storyboard/3510.jpg"/>
+    <thumbnail id="601731603600" url="./files/storyboard/3600.jpg"/>
+    <thumbnail id="601731603690" url="./files/storyboard/3690.jpg"/>
+    <thumbnail id="601731603780" url="./files/storyboard/3780.jpg"/>
+    <thumbnail id="601731603870" url="./files/storyboard/3870.jpg"/>
+    <thumbnail id="601731603960" url="./files/storyboard/3960.jpg"/>
+    <thumbnail id="601731604050" url="./files/storyboard/4050.jpg"/>
+    <thumbnail id="601731604140" url="./files/storyboard/4140.jpg"/>
+    <thumbnail id="601731604230" url="./files/storyboard/4230.jpg"/>
+    <thumbnail id="601731604320" url="./files/storyboard/4320.jpg"/>
+    <thumbnail id="601731604410" url="./files/storyboard/4410.jpg"/>
+    <thumbnail id="601731604500" url="./files/storyboard/4500.jpg"/>
+    <thumbnail id="601731604590" url="./files/storyboard/4590.jpg"/>
+    <thumbnail id="601731604680" url="./files/storyboard/4680.jpg"/>
+    <thumbnail id="601731604770" url="./files/storyboard/4770.jpg"/>
+    <thumbnail id="601731604860" url="./files/storyboard/4860.jpg"/>
+    <thumbnail id="601731604950" url="./files/storyboard/4950.jpg"/>
+    <thumbnail id="601731605040" url="./files/storyboard/5040.jpg"/>
+    <thumbnail id="601731605130" url="./files/storyboard/5130.jpg"/>
+    <thumbnail id="601731605220" url="./files/storyboard/5220.jpg"/>
+    <thumbnail id="601731605310" url="./files/storyboard/5310.jpg"/>
+    <thumbnail id="601731605400" url="./files/storyboard/5400.jpg"/>
+    <thumbnail id="601731605490" url="./files/storyboard/5490.jpg"/>
+    <thumbnail id="601731605580" url="./files/storyboard/5580.jpg"/>
+    <thumbnail id="601731605670" url="./files/storyboard/5670.jpg"/>
+    <thumbnail id="601731605760" url="./files/storyboard/5760.jpg"/>
+    <thumbnail id="601731605850" url="./files/storyboard/5850.jpg"/>
+    <thumbnail id="601731605940" url="./files/storyboard/5940.jpg"/>
+    <thumbnail id="601731606030" url="./files/storyboard/6030.jpg"/>
+    <thumbnail id="601731606120" url="./files/storyboard/6120.jpg"/>
+    <thumbnail id="601731606210" url="./files/storyboard/6210.jpg"/>
+    <thumbnail id="601731606300" url="./files/storyboard/6300.jpg"/>
+    <thumbnail id="601731606390" url="./files/storyboard/6390.jpg"/>
+    <thumbnail id="601731606480" url="./files/storyboard/6480.jpg"/>
+    <thumbnail id="601731606570" url="./files/storyboard/6570.jpg"/>
+    <thumbnail id="601731606660" url="./files/storyboard/6660.jpg"/>
+    <thumbnail id="601731606750" url="./files/storyboard/6750.jpg"/>
+    <thumbnail id="601731606840" url="./files/storyboard/6840.jpg"/>
+    <thumbnail id="601731606930" url="./files/storyboard/6930.jpg"/>
+    <thumbnail id="601731607020" url="./files/storyboard/7020.jpg"/>
+    <thumbnail id="601731607110" url="./files/storyboard/7110.jpg"/>
+    <thumbnail id="601731607200" url="./files/storyboard/7200.jpg"/>
+    <thumbnail id="601731607290" url="./files/storyboard/7290.jpg"/>
+    <thumbnail id="601731607380" url="./files/storyboard/7380.jpg"/>
+    <thumbnail id="601731607470" url="./files/storyboard/7470.jpg"/>
+    <thumbnail id="601731607560" url="./files/storyboard/7560.jpg"/>
+    <thumbnail id="601731607650" url="./files/storyboard/7650.jpg"/>
+    <thumbnail id="601731607740" url="./files/storyboard/7740.jpg"/>
+    <thumbnail id="601731607830" url="./files/storyboard/7830.jpg"/>
+    <thumbnail id="601731607920" url="./files/storyboard/7920.jpg"/>
+    <thumbnail id="601731608010" url="./files/storyboard/8010.jpg"/>
+    <thumbnail id="601731608100" url="./files/storyboard/8100.jpg"/>
+    <thumbnail id="601731608190" url="./files/storyboard/8190.jpg"/>
+    <thumbnail id="601731608280" url="./files/storyboard/8280.jpg"/>
+    <thumbnail id="601731608370" url="./files/storyboard/8370.jpg"/>
+    <thumbnail id="601731608460" url="./files/storyboard/8460.jpg"/>
+    <thumbnail id="601731608550" url="./files/storyboard/8550.jpg"/>
+    <thumbnail id="601731608640" url="./files/storyboard/8640.jpg"/>
+    <thumbnail id="601731608730" url="./files/storyboard/8730.jpg"/>
+    <thumbnail id="601731608820" url="./files/storyboard/8820.jpg"/>
+    <thumbnail id="601731608910" url="./files/storyboard/8910.jpg"/>
+    <thumbnail id="601731609000" url="./files/storyboard/9000.jpg"/>
+    <thumbnail id="601731609090" url="./files/storyboard/9090.jpg"/>
+    <thumbnail id="601731609180" url="./files/storyboard/9180.jpg"/>
+    <thumbnail id="601731609270" url="./files/storyboard/9270.jpg"/>
+    <thumbnail id="601731609360" url="./files/storyboard/9360.jpg"/>
+    <thumbnail id="601731609450" url="./files/storyboard/9450.jpg"/>
+    <thumbnail id="601731609540" url="./files/storyboard/9540.jpg"/>
+    <thumbnail id="601731609630" url="./files/storyboard/9630.jpg"/>
+    <thumbnail id="601731609720" url="./files/storyboard/9720.jpg"/>
+    <thumbnail id="601731609810" url="./files/storyboard/9810.jpg"/>
+    <thumbnail id="601731609900" url="./files/storyboard/9900.jpg"/>
+    <thumbnail id="601731609990" url="./files/storyboard/9990.jpg"/>
+    <thumbnail id="601731610080" url="./files/storyboard/10080.jpg"/>
+    <thumbnail id="601731610170" url="./files/storyboard/10170.jpg"/>
+    <thumbnail id="601731610260" url="./files/storyboard/10260.jpg"/>
+    <thumbnail id="601731610350" url="./files/storyboard/10350.jpg"/>
+    <thumbnail id="601731610440" url="./files/storyboard/10440.jpg"/>
+    <thumbnail id="601731610530" url="./files/storyboard/10530.jpg"/>
+    <thumbnail id="601731610620" url="./files/storyboard/10620.jpg"/>
+    <thumbnail id="601731610710" url="./files/storyboard/10710.jpg"/>
+    <thumbnail id="601731610800" url="./files/storyboard/10800.jpg"/>
+    <thumbnail id="601731610890" url="./files/storyboard/10890.jpg"/>
+    <thumbnail id="601731610980" url="./files/storyboard/10980.jpg"/>
+    <thumbnail id="601731611070" url="./files/storyboard/11070.jpg"/>
+    <thumbnail id="601731611160" url="./files/storyboard/11160.jpg"/>
+    <thumbnail id="601731611250" url="./files/storyboard/11250.jpg"/>
+    <thumbnail id="601731611340" url="./files/storyboard/11340.jpg"/>
+    <thumbnail id="601731611430" url="./files/storyboard/11430.jpg"/>
+    <thumbnail id="601731611520" url="./files/storyboard/11520.jpg"/>
+    <thumbnail id="601731611610" url="./files/storyboard/11610.jpg"/>
+    <thumbnail id="601731611700" url="./files/storyboard/11700.jpg"/>
+    <thumbnail id="601731611790" url="./files/storyboard/11790.jpg"/>
+    <thumbnail id="601731611880" url="./files/storyboard/11880.jpg"/>
+    <thumbnail id="601731611970" url="./files/storyboard/11970.jpg"/>
+    <thumbnail id="601731612060" url="./files/storyboard/12060.jpg"/>
+    <thumbnail id="601731612150" url="./files/storyboard/12150.jpg"/>
+    <thumbnail id="601731612240" url="./files/storyboard/12240.jpg"/>
+    <thumbnail id="601731612330" url="./files/storyboard/12330.jpg"/>
+    <thumbnail id="601731612420" url="./files/storyboard/12420.jpg"/>
+    <thumbnail id="601731612510" url="./files/storyboard/12510.jpg"/>
+    <thumbnail id="601731612600" url="./files/storyboard/12600.jpg"/>
+    <thumbnail id="601731612690" url="./files/storyboard/12690.jpg"/>
+    <thumbnail id="601731612780" url="./files/storyboard/12780.jpg"/>
+    <thumbnail id="601731612870" url="./files/storyboard/12870.jpg"/>
+    <thumbnail id="601731612960" url="./files/storyboard/12960.jpg"/>
+    <thumbnail id="601731613050" url="./files/storyboard/13050.jpg"/>
+    <thumbnail id="601731613140" url="./files/storyboard/13140.jpg"/>
+    <thumbnail id="601731613230" url="./files/storyboard/13230.jpg"/>
+    <thumbnail id="601731613320" url="./files/storyboard/13320.jpg"/>
+    <thumbnail id="601731613410" url="./files/storyboard/13410.jpg"/>
+    <thumbnail id="601731613500" url="./files/storyboard/13500.jpg"/>
+    <thumbnail id="601731613590" url="./files/storyboard/13590.jpg"/>
+    <thumbnail id="601731613680" url="./files/storyboard/13680.jpg"/>
+    <thumbnail id="601731613770" url="./files/storyboard/13770.jpg"/>
+    <thumbnail id="601731613860" url="./files/storyboard/13860.jpg"/>
+    <thumbnail id="601731613950" url="./files/storyboard/13950.jpg"/>
+    <thumbnail id="601731614040" url="./files/storyboard/14040.jpg"/>
+    <thumbnail id="601731614130" url="./files/storyboard/14130.jpg"/>
+    <thumbnail id="601731614220" url="./files/storyboard/14220.jpg"/>
+    <thumbnail id="601731614310" url="./files/storyboard/14310.jpg"/>
+    <thumbnail id="601731614400" url="./files/storyboard/14400.jpg"/>
+    <thumbnail id="601731614490" url="./files/storyboard/14490.jpg"/>
+    <thumbnail id="601731614580" url="./files/storyboard/14580.jpg"/>
+    <thumbnail id="601731614670" url="./files/storyboard/14670.jpg"/>
+    <thumbnail id="601731614760" url="./files/storyboard/14760.jpg"/>
+    <thumbnail id="601731614850" url="./files/storyboard/14850.jpg"/>
+    <thumbnail id="601731614940" url="./files/storyboard/14940.jpg"/>
+    <thumbnail id="601731615030" url="./files/storyboard/15030.jpg"/>
+    <thumbnail id="601731615120" url="./files/storyboard/15120.jpg"/>
+    <thumbnail id="601731615210" url="./files/storyboard/15210.jpg"/>
+    <thumbnail id="601731615300" url="./files/storyboard/15300.jpg"/>
+    <thumbnail id="601731615390" url="./files/storyboard/15390.jpg"/>
+    <thumbnail id="601731615480" url="./files/storyboard/15480.jpg"/>
+    <thumbnail id="601731615570" url="./files/storyboard/15570.jpg"/>
+    <thumbnail id="601731615660" url="./files/storyboard/15660.jpg"/>
+    <thumbnail id="601731615750" url="./files/storyboard/15750.jpg"/>
+    <thumbnail id="601731615840" url="./files/storyboard/15840.jpg"/>
+    <thumbnail id="601731615930" url="./files/storyboard/15930.jpg"/>
+    <thumbnail id="601731616020" url="./files/storyboard/16020.jpg"/>
+    <thumbnail id="601731616110" url="./files/storyboard/16110.jpg"/>
+    <thumbnail id="601731616200" url="./files/storyboard/16200.jpg"/>
+    <thumbnail id="601731616290" url="./files/storyboard/16290.jpg"/>
+    <thumbnail id="601731616380" url="./files/storyboard/16380.jpg"/>
+    <thumbnail id="601731616470" url="./files/storyboard/16470.jpg"/>
+    <thumbnail id="601731616560" url="./files/storyboard/16560.jpg"/>
+    <thumbnail id="601731616650" url="./files/storyboard/16650.jpg"/>
+    <thumbnail id="601731616740" url="./files/storyboard/16740.jpg"/>
+    <thumbnail id="601731616830" url="./files/storyboard/16830.jpg"/>
+    <thumbnail id="601731616920" url="./files/storyboard/16920.jpg"/>
+    <thumbnail id="601731617010" url="./files/storyboard/17010.jpg"/>
+    <thumbnail id="601731617100" url="./files/storyboard/17100.jpg"/>
+    <thumbnail id="601731617190" url="./files/storyboard/17190.jpg"/>
+    <thumbnail id="601731617280" url="./files/storyboard/17280.jpg"/>
+    <thumbnail id="601731617370" url="./files/storyboard/17370.jpg"/>
+    <thumbnail id="601731617460" url="./files/storyboard/17460.jpg"/>
+    <thumbnail id="601731617550" url="./files/storyboard/17550.jpg"/>
+    <thumbnail id="601731617640" url="./files/storyboard/17640.jpg"/>
+    <thumbnail id="601731617730" url="./files/storyboard/17730.jpg"/>
+    <thumbnail id="601731617820" url="./files/storyboard/17820.jpg"/>
+    <thumbnail id="601731617910" url="./files/storyboard/17910.jpg"/>
+    <thumbnail id="601731618000" url="./files/storyboard/18000.jpg"/>
+    <thumbnail id="601731618090" url="./files/storyboard/18090.jpg"/>
+    <thumbnail id="601731618180" url="./files/storyboard/18180.jpg"/>
+    <thumbnail id="601731618270" url="./files/storyboard/18270.jpg"/>
+    <thumbnail id="601731618360" url="./files/storyboard/18360.jpg"/>
+    <thumbnail id="601731618450" url="./files/storyboard/18450.jpg"/>
+    <thumbnail id="601731618540" url="./files/storyboard/18540.jpg"/>
+    <thumbnail id="601731618630" url="./files/storyboard/18630.jpg"/>
+    <thumbnail id="601731618720" url="./files/storyboard/18720.jpg"/>
+    <thumbnail id="601731618810" url="./files/storyboard/18810.jpg"/>
+  </thumbnails>
+  <texts/>
+</data>

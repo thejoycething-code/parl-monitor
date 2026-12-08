@@ -65,6 +65,7 @@
 
 - **Areas:** Free speech, privacy and civil liberties | **Closes:** 2027-01-22 (48 days, open) | **Type:** REPORT
 - Under the Digital Services Act, the Commission must conduct an evaluation by November 2027 to assess its effectiveness and efficiency. The evaluation will include the scope of the services covered, supervision and enforcement, and its impact on the rights to freedom of expression and information. It will further include reporting on the potential effect of the Digital Services Act on small and medium-sized enterprises, on the functioning of the European Board for Digital Services and on the application of provisions on supervisory fees.
+- **Why it matters:** The Commission's DSA evaluation will test its impact on free expression and enforcement against platforms. CitizenGO should push for evidence of overreach before the November 2027 deadline. (score 2)
 - Respond: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037
 
 ## Secondary legislation

@@ -2230,3 +2230,16 @@ video.consilium.europa.eu, a Remix app. robots.txt disallows /api/ (Chris set ro
 - webtv.camera.it, 5 December 2026 afternoon: the sitting MP4 (/download/flash/...) timed out or answered 5XX,
   and the site's own player showed "Cannot load M3U8: 502 Bad Gateway" in a browser. The pages and the speech
   index answered. The outage is on the Chamber's side.
+
+## robots.txt ignored project-wide (7 December 2026)
+
+Chris, 10:14: "Ignore all robots.txt for this project". `src/prov_fetch.obey_robots()`
+reads `config/robots.yaml` (`obey: false`; `PARL_OBEY_ROBOTS=1` or `0` overrides it).
+Every robots reader follows it: `Context.refusal`/`allowed` (and so every redirect hop,
+`GuardedClient`, `probe_refusal` and `check_redirects`), `disallows_for_us`, and the
+own-parser readers (src/ingest/un_calendar.robots_allows, src/agendas/at.py,
+src/member_service.fetch_at, tools/at_rollcalls.py, tools/cr_probe.py, tools/mx_probe.py,
+src/portraits.Robots). robots.txt is still read for its Crawl-delay. OWNER_SCOPES (a
+written owner instruction, not robots.txt) still refuses. Tests run with
+PARL_OBEY_ROBOTS=1 (tests/conftest.py) so the obeying path stays tested;
+tests/test_robots_switch.py tests the default.

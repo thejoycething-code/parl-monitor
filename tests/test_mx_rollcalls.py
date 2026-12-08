@@ -482,7 +482,7 @@ class Shards(unittest.TestCase):
         flow = read(".github", "workflows", "mx-history.yml")
         self.assertIn("MX_HISTORY_SHARD: ${{ inputs.shard }}", flow)
         # Only a stage_only run leaves the writers' group.
-        self.assertIn("inputs.stage_only == true && format('mx-history-stage-{0}', inputs.shard)"
+        self.assertIn("inputs.stage_only == true && format('mx-history-stage-{0}-{1}', inputs.what, inputs.shard)"
                       " || 'parl-monitor-state'", flow)
         self.assertIn('--shard "$MX_HISTORY_SHARD"', read("jobs", "mx-history-collect.sh"))
 

@@ -475,7 +475,11 @@ def store_page(conn, key, chamber, page, areas, today):
 
 def load_robots(client, log=print):
     """A RobotFileParser for the host, or None when robots.txt cannot be read
-    (then nothing is skipped, and the run says so)."""
+    (then nothing is skipped, and the run says so). None while the project
+    ignores robots.txt (src/prov_fetch.obey_robots)."""
+    from src.prov_fetch import obey_robots
+    if not obey_robots():
+        return None
     try:
         text = client.get_text(ROBOTS, FEED, "robots", archive=False)
     except FetchError as exc:

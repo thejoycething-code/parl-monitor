@@ -1,0 +1,22 @@
+[
+  {
+    "GlobalEssenceFormatId": 4,
+    "IsLive": false,
+    "Enabled": true,
+    "AudioOnly": false,
+    "VideoIndex": null,
+    "AudioIndex": null,
+    "StreamFormatId": 20,
+    "Url": "https://sg004-live.sliq.net/00327-vod/_definst_/2026/05/12/Colorado%20House%202026%20Legislative%20Day%20119_2026-05-12-09.11.28_34220_18877_20.mp4/playlist.m3u8",
+    "Lang": "",
+    "StreamAssemblerList": null,
+    "PreRoll": 0.0,
+    "Duration": 34220,
+    "Label": null,
+    "Description": null,
+    "IsHd": false,
+    "EnableCC": false,
+    "Id": 38648,
+    "Tag": "Video"
+  }
+]

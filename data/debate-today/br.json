@@ -1,39 +1,14 @@
 {
  "agenda": [],
  "cc": "br",
- "date": "2026-12-03",
- "debates": [
-  {
-   "agenda_point": false,
-   "areas": [],
-   "chamber": "Senado",
-   "debate_id": "sf-reuniao-15130",
-   "speakers": 2,
-   "speeches": 3,
-   "tier": 1,
-   "title": "CDH: 11º Evento Remota (2026-12-03)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/reuniao/15130"
-  },
-  {
-   "agenda_point": false,
-   "areas": [
-    10
-   ],
-   "chamber": "Senado",
-   "debate_id": "sf-598969",
-   "speakers": 2,
-   "speeches": 2,
-   "tier": 1,
-   "title": "Plenário do Senado, 163ª sessão especial (2026-12-03)",
-   "url": "https://legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/598969"
-  }
- ],
- "documents": 3,
+ "date": "2026-12-04",
+ "debates": [],
+ "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-04T16:56",
+ "read_at": "2026-12-07T16:57",
  "source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)"
 }

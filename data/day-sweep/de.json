@@ -1,12 +1,14 @@
 {
  "cc": "de",
- "read": "2026-12-05",
+ "read": "2026-12-07",
  "seeded": "2026-10-16",
  "sent": {
   "de|agenda|bildung, familie: 37. sitzung am montag, dem 7. dezember 2026, 15:00 bis 16:45 u|2026-12-07": "2026-11-28",
+  "de|agenda|geschaftsordnung: 10. sitzung am donnerstag, dem 10. dezember 2026, 16.00 uhr - |2026-12-10": "2026-12-07",
   "de|agenda|gesundheit: 1. erganzungsmitteilung zur 64. sitzung des ausschusses fur gesundhe|2026-11-11": "2026-11-11",
   "de|agenda|gesundheit: 63. sitzung des ausschusses fur gesundheit am mittwoch, dem 4. novem|2026-11-04": "2026-10-21",
   "de|agenda|gesundheit: 64. sitzung des ausschusses fur gesundheit am mittwoch, dem 11. nove|2026-11-11": "2026-11-06",
+  "de|agenda|kultur, medien: 2. erganzungsmitteilung zur 32. sitzung am mittwoch, dem 9. deze|2026-12-09": "2026-12-07",
   "de|agenda|recht, verbraucherschutz: tagesordnung der 58. sitzung - 4. november 2026, 9:00 |2026-10-29": "2026-10-29",
   "de|agenda|top 14: beratung der beschlussempfehlung und des berichts des ausschusses fur bi|2026-11-05": "2026-10-22",
   "de|agenda|top 3 a: - zweite und dritte beratung des von den abgeordneten sabine dittmar, g|2026-12-09": "2026-11-28",
@@ -25,6 +27,7 @@
   "de|question|340886": "2026-10-28",
   "de|question|341640": "2026-11-30",
   "de|question|342218": "2026-11-30",
-  "de|question|342248": "2026-11-30"
+  "de|question|342248": "2026-11-30",
+  "de|question|342438": "2026-12-07"
  }
 }

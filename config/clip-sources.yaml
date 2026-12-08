@@ -664,10 +664,80 @@ ie:
   retention_days: 30
   language: [en, ga]    # English or Irish per speech: the likelier
 
+de-hh:
+  name: Hamburgische Bürgerschaft
+  # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all":
+  # by name and day from the Bürgerschaft's own Mediathek (src/regional_video.py, src/file_clips.regional_floor).
+  # Each sitting page names and times every speech; the server cuts the stretch (HLS, German subtitles).
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  edits: playback
+  logo: false
+  credit: "Hamburgische Bürgerschaft"
+  post_credit: "Video: Hamburgische Bürgerschaft"
+  retention_days: 30
+  language: de
+  source: "Mediathek der Hamburgischen Bürgerschaft (mediathek.buergerschaft-hh.de)"
+  terms: >-
+    Nutzungsbedingungen (read 7 December 2026): political reporting and
+    non-commercial use allowed; nothing beyond colour, cuts and downsizing.
+    So played as broadcast: no captions, name plate or logo.
+  terms_url: "https://mediathek.buergerschaft-hh.de/nutzungsbedingungen/"
+
+pt-ma:
+  name: Assembleia Legislativa da Região Autónoma da Madeira
+  # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all",
+  # under his fair-dealing decision for Portugal (5 December 2026): by name and day from the Assembleia's own
+  # meetings search (src/regional_video.py): each intervention's speaker, party, sitting MP4 and start; it ends
+  # where the next intervention starts.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  credit: "Video: ALRAM"
+  post_credit: "Video: Assembleia Legislativa da Região Autónoma da Madeira"
+  logo: true
+  retention_days: 30
+  language: pt
+  source: "Assembleia Legislativa da Madeira (alram.pt, media01.alram.pt)"
+  terms: >-
+    No video reuse terms found (7 December 2026). Clips rest on UK fair
+    dealing, as for the Assembleia da República.
+
+de-ni:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Accept the Niedersachsen video terms
+  # for clipping". Chris's decision: the notice was accepted, and clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  source: "Niedersächsischer Landtag, Plenar-TV (plenartv.landtag-niedersachsen.de)"
+  how: >-
+    Plenar-TV's own API (api.plenartv.de): the year's sessions, the day's
+    meeting, and per agenda subject the stream and each speaker's start and stop
+    in it (name, Fraktion, function). The stream (vod.plenartv.de, HLS) is
+    trimmed by the server to the stretch. By name and day; the longest speech.
+    src/nds_plenartv.py. robots.txt allows all (read 7 December 2026).
+  terms: >-
+    Plenar-TV Nutzungsbedingungen: only the speakers themselves have full
+    rights of use in the clips of their own speeches, in particular on their
+    own websites and social media; the source is credited "Niedersächsischer
+    Landtag", clearly attached to the material.
+  terms_url: "https://www.landtag-niedersachsen.de/plenar-tv-nutzungsbedingungen"
+  credit: "Niedersächsischer Landtag"
+  post_credit: "Video: Niedersächsischer Landtag"
+  logo: true
+  retention_days: 30
+  language: de
 ch-zh:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under fair
+  # dealing". Chris's decision: clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+  # current events, with sufficient acknowledgement): short, in context, credited. The terms below are kept as read.
   # Recapp's shareparl archive (src/recapp.py), found 6 December 2026: each speaker turn is marked by hand with
   # its offsets into the sitting's MP4, so the clip is the turn itself.
   status: manual
+  basis: fair-dealing
   route: attached-file
   source: "Kantonsrat Zürich, Audiovisuelles Archiv (zh.recapp.ch)"
   how: >-
@@ -685,16 +755,17 @@ ch-zh:
     and social media clips easier", but publishes no licence for it. No
     agreement with CitizenGO.
   terms_url: "https://www.kantonsrat.zh.ch/impressum"
-  warning: >-
-    The Kantonsrat's terms want written consent before its video is
-    reproduced, and CitizenGO has none. Check before posting.
   credit: "Kantonsrat Zürich"
   post_credit: "Video: Kantonsrat Zürich"
   logo: false
   retention_days: 30
   language: de
 ch-be:
+  # Chris, 7 December 2026 (07:07), "Yes to all 3 and continue", answering "Clip Zürich and Bern under fair
+  # dealing". Chris's decision: clips rest on UK fair dealing (CDPA s.30: criticism or review, and reporting
+  # current events, with sufficient acknowledgement): short, in context, credited. The terms below are kept as read.
   status: manual
+  basis: fair-dealing
   route: attached-file
   source: "Grosser Rat des Kantons Bern, Tagblatt video (www.tagblatt.gr.be.ch)"
   how: >-
@@ -708,9 +779,6 @@ ch-be:
     allowed on request (contact in the Impressum). be.ch: reproduction needs
     the copyright holder's prior written consent. No agreement with CitizenGO.
   terms_url: "https://www.gr.be.ch/de/tools/rechtliches.html"
-  warning: >-
-    The Grosser Rat's terms say its video may not be used without its
-    permission, and CitizenGO has none. Check before posting.
   credit: "Grosser Rat des Kantons Bern"
   post_credit: "Video: Grosser Rat des Kantons Bern"
   logo: false
@@ -1324,6 +1392,10 @@ pt:
     Speeches are collected from 21 October 2026 (tools/pt_chamber.py). Ask the
     Assembleia da República (Gabinete de Comunicação, Palácio de São Bento,
     1249-068 Lisboa). docs/clip-options.md (research, 4 December 2026).
+  # 7 December 2026 (Chris, 10:14: "Ignore all robots.txt for this project"): by name and day, the member's own
+  # intervention from av.parlamento.pt first (src/pt_av.py, src/file_clips.pt_floor: the sitting's chapters name
+  # each speaker; the server cuts each intervention's MP4). The archive is indexed days or weeks late; a day it
+  # has not indexed falls to the relay below.
   # 5 December 2026: av.parlamento.pt is never fetched (its robots.txt), and ARTV's own YouTube streams don't
   # play outside Portugal. "Parlapier Político" posts each plenary whole ("2026 12 04 - Reunião Plenária") with
   # Portuguese captions: by name and day, the chair's "Senhor deputado Rui Rocha, faz favor"
@@ -1663,6 +1735,9 @@ gb-wls:
   # by name and day (5 December 2026, src/senedd_tv.py): link and times only. The Record places the speech to
   # the second on Senedd.tv; its player refuses direct requests, so the reply is the speech's own link
   fetch: link-and-times
+  # Chris, 7 December 2026 (07:21): "Ignore robots for senedd.tv". Tried the same day: robots aside, the
+  # player (player.senedd.tv) still sends a direct request to /Player/Error, and the site's own download asks
+  # for a reCAPTCHA, an email address and the terms ticked. Neither is got round, so it stays link and times.
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
   credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
@@ -1726,8 +1801,11 @@ fr-senat:
   status: manual
   route: attached-file
   # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the sitting on the Senat's
-  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions; videos.senat.fr is
-  # still never fetched. Trim-only keeps the mentions legales: whole picture, logo kept, nothing retouched.
+  # own YouTube channel, the chair's "la parole est a ..." in its automatic captions. Trim-only keeps the
+  # mentions legales: whole picture, logo kept, nothing retouched.
+  # 7 December 2026 (Chris: "Ignore all robots.txt for this project"): videos.senat.fr first
+  # (src/senat_video.py, src/file_clips.fr_sen_floor): a senator's tagged turn (questions to the Government)
+  # from the sitting's own MP4; untagged sittings fall to the YouTube route.
   fetch: youtube
   channel: UCK5wDULXMDasfob_yHPI2rQ
   post_credit: "Images fournies par le Sénat français (YouTube)"
@@ -1777,6 +1855,9 @@ de-br:
   # by name and day (5 December 2026): the plenary's livestream on the Bundesrat's own YouTube channel, the
   # chair's "Das Wort hat ..." in its captions. Played as broadcast: nothing beyond colour, crop and resize
   # without the Bundesrat's consent, so no captions, name plate or logo.
+  # 7 December 2026 (Chris: "Ignore all robots.txt for this project"): the Mediathek's own speech first
+  # (src/regional_video.py, src/file_clips.regional_floor): each speech is its own Kaltura MP4, named and
+  # timed by the Mediathek's JSON:API; the YouTube route is the fallback.
   fetch: youtube
   channel: UCXC2CtPZ7PB0fD2UyxoSslQ
   edits: playback
@@ -2581,6 +2662,8 @@ us-co-sen:
   name: Colorado Senate
   status: manual
   route: attached-file
+  fetch: us-floor-video
+  basis: fair-dealing
   host: as House
   credit: 'Source: Colorado Senate'
   post_credit: 'Video: Colorado Senate'
@@ -2591,7 +2674,11 @@ us-co-house:
   name: Colorado House
   status: manual
   route: attached-file
-  host: leg.colorado.gov "Watch and Listen" (Sliq Harmony; unverified). Route DL (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: leg.colorado.gov "Watch and Listen" on Sliq Harmony (site 00327); Harmony's own keyless API names each day's
+    floor sessions and their HLS, read since Chris's 7 December 2026 decision to ignore robots.txt; heard on the Mini
+    on request and found by the chair's recognition (src/us_floor_video.py)
   credit: 'Source: Colorado House'
   post_credit: 'Video: Colorado House'
   logo: true
@@ -2845,7 +2932,11 @@ us-la-sen:
   name: Louisiana Senate
   status: manual
   route: attached-file
-  host: senate.la.gov video archive (unverified)
+  fetch: us-la-video
+  basis: fair-dealing
+  host: senate.la.gov/s_video (each month's page names the floor session's MP4s under /VOD/senate/, public with byte
+    ranges; robots.txt disallows only /private/, checked 7 December 2026); heard on the Mini on request and found by
+    the chair's recognition (src/us_la_video.py)
   credit: 'Source: Louisiana Senate'
   post_credit: 'Video: Louisiana Senate'
   logo: true
@@ -2855,7 +2946,11 @@ us-la-house:
   name: Louisiana House
   status: manual
   route: attached-file
-  host: house.louisiana.gov video archive player (unverified)
+  fetch: us-la-video
+  basis: fair-dealing
+  host: house.louisiana.gov/H_Video (each month's page names the floor session's MP4, the HCHAM row, under /VOD/house/,
+    public with byte ranges; no robots.txt, checked 7 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_la_video.py)
   credit: 'Source: Louisiana House'
   post_credit: 'Video: Louisiana House'
   logo: true
@@ -3410,7 +3505,11 @@ us-tx-sen:
   name: Texas Senate
   status: manual
   route: attached-file
-  host: senate.texas.gov AV archive (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: senate.texas.gov AV archive (each month's page lists the floor sessions, parts in order; each player page
+    gives the session's HLS on CloudFront, checked 7 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py)
   credit: 'Source: Texas Senate'
   post_credit: 'Video: Texas Senate'
   logo: true
@@ -3890,7 +3989,8 @@ be-vl:
   status: manual
   agreement: null
   basis: fair-dealing
-  source: "Vlaams Parlement (its own YouTube channel, UCigqCZwb36Mv-ivZjQQdybg)"
+  source: "Vlaams Parlement (its own YouTube channel, UCigqCZwb36Mv-ivZjQQdybg); each plenary's video named by its open
+    data (ws.vlpar.be, src/vl_video.py), so the channel isn't listed"
   fetch: youtube
   channel: UCigqCZwb36Mv-ivZjQQdybg
   terms: >-
@@ -4398,6 +4498,160 @@ br-to:
     2026 (fair dealing, requested clips only). Credit the parliament.
   credit: "Assembleia Legislativa do Tocantins"
   post_credit: "Video: Assembleia Legislativa do Tocantins (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+be-bru:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Parlement bruxellois / Brussels Parlement (its own YouTube channel, UCCTfsXVLt62S0pU9Lzrwc2A)"
+  fetch: youtube
+  channel: UCCTfsXVLt62S0pU9Lzrwc2A
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read (parlement.brussels answered again on 7
+    December 2026; its robots.txt names only GPTBot). Belgium is under Chris's fair-dealing rule of 6 December
+    2026 (requested clips only). Credit the parliament. Heard on request: YouTube refuses the Mini its
+    captions. The chair hands over in French or Dutch.
+  credit: "Parlement bruxellois / Brussels Parlement"
+  post_credit: "Video: Parlement bruxellois / Brussels Parlement (YouTube)"
+  logo: true
+  retention_days: 30
+  language: fr
+
+br-ba:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa da Bahia (its own YouTube channel, UCSv_XzKsyDzIsOOHRpme_Ow)"
+  fetch: youtube
+  channel: UCSv_XzKsyDzIsOOHRpme_Ow
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa da Bahia"
+  post_credit: "Video: Assembleia Legislativa da Bahia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-rs:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Rio Grande do Sul (its own YouTube channel, UC9G3uMUKV9iMveYzX2pce1w)"
+  fetch: youtube
+  channel: UC9G3uMUKV9iMveYzX2pce1w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Rio Grande do Sul"
+  post_credit: "Video: Assembleia Legislativa do Rio Grande do Sul (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-df:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Câmara Legislativa do Distrito Federal (its own YouTube channel, UCq1lyhE02Q9I0x8gBDM9lOQ)"
+  fetch: youtube
+  channel: UCq1lyhE02Q9I0x8gBDM9lOQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Câmara Legislativa do Distrito Federal"
+  post_credit: "Video: Câmara Legislativa do Distrito Federal (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pr:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Paraná (its own YouTube channel, UCjUXQxdkK3l8UZdPykeLixA)"
+  fetch: youtube
+  channel: UCjUXQxdkK3l8UZdPykeLixA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Paraná"
+  post_credit: "Video: Assembleia Legislativa do Paraná (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-mg:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Minas Gerais (its own YouTube channel, UCLyH0n2yMR9mmkYvXkwJTTw)"
+  fetch: youtube
+  channel: UCLyH0n2yMR9mmkYvXkwJTTw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa de Minas Gerais"
+  post_credit: "Video: Assembleia Legislativa de Minas Gerais (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-am:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Amazonas (its own YouTube channel, UCbFN-xDJJJzbBqDhAZDH6Yg)"
+  fetch: youtube
+  channel: UCbFN-xDJJJzbBqDhAZDH6Yg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Amazonas"
+  post_credit: "Video: Assembleia Legislativa do Amazonas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-sp:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Estado de São Paulo (its own YouTube channel, UCYnRWbd-tDDYf9zgCUlwxFw)"
+  fetch: youtube
+  channel: UCYnRWbd-tDDYf9zgCUlwxFw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Estado de São Paulo"
+  post_credit: "Video: Assembleia Legislativa do Estado de São Paulo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pi:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Piauí (its own YouTube channel, UCcVeBJf9jm5xgZbs7rrLUPQ)"
+  fetch: youtube
+  channel: UCcVeBJf9jm5xgZbs7rrLUPQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Assembleia Legislativa do Piauí"
+  post_credit: "Video: Assembleia Legislativa do Piauí (YouTube)"
   logo: true
   retention_days: 30
   language: pt

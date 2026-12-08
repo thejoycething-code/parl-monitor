@@ -1,0 +1,6 @@
+# Whether the project obeys robots.txt. Chris, 7 December 2026 (10:14): "Ignore all robots.txt for this
+# project". robots.txt is still read for its Crawl-delay, which is kept as politeness, with our honest user
+# agent and our own throttles. Nothing here gets past a bot check, a CAPTCHA, an IP block, a login or a
+# player's access check, and an owner's written limit (src/robots_guard.OWNER_SCOPES) still holds.
+# Set to true (or export PARL_OBEY_ROBOTS=1) to obey robots.txt again.
+obey: false

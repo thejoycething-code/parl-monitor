@@ -433,17 +433,18 @@ class DriveRefillTests(unittest.TestCase):
         self.conn.execute("INSERT INTO brief_log VALUES ('a', 'A', 'pending', 'D1', 'due')")
         self.conn.execute("INSERT INTO brief_log VALUES ('b', 'B', 'pending', 'D2', 'due')")
 
-    def test_refilled_only_while_no_person_has_edited_it(self):
+    def test_refilled_into_new_tabs_even_after_a_person_edited_it(self):
+        # 7 Dec 2026: the refill writes v2 tabs and never overwrites, so an
+        # edited sheet is no longer held.
         editors = {"D1": None, "D2": "campaigner@citizengo.net"}
         with mock.patch.object(self.pub, "edited_by_a_person", side_effect=lambda t, f: editors[f]), \
-                mock.patch.object(self.pub, "publish_one", return_value=("D1", "ok")) as pub, \
+                mock.patch.object(self.pub, "publish_one", side_effect=lambda t, s, j, into: (into, "ok")) as pub, \
                 redirect_stdout(io.StringIO()) as out:
-            self.assertEqual(self.pub.refill_narrated(self.conn, "tok"), 1)
-        pub.assert_called_once_with("tok", "a", "A", into="D1")
+            self.assertEqual(self.pub.refill_narrated(self.conn, "tok"), 2)
+        self.assertEqual([c.kwargs["into"] for c in pub.call_args_list], ["D1", "D2"])
         states = dict(self.conn.execute("SELECT slug, narrative_rewrite FROM brief_log"))
-        self.assertEqual(states["a"], "done")
-        self.assertEqual(states["b"], "held: edited in Drive by campaigner@citizengo.net")
-        self.assertIn("held", out.getvalue())
+        self.assertEqual(states, {"a": "done", "b": "done"})
+        self.assertIn("originals kept: edited in Drive by campaigner@citizengo.net", out.getvalue())
 
     def test_the_editor_check_reads_drive_metadata(self):
         with mock.patch.object(self.pub, "api", return_value={"lastModifyingUser": {"me": True}}) as api:

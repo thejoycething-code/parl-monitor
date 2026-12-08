@@ -185,7 +185,9 @@ def parse_asuntos(page):
         um = re.search(r"&Uacute;ltimo Tr&aacute;mite:<br></font>\s*<font[^>]*>(.*?)(?:<BR>|</font>)",
                        block, re.S | re.I)
         tramite = clean(um.group(1)).rstrip(":").strip() if um else ""
-        out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite})
+        iv = re.search(r"Intervenciones:&nbsp;</font>\s*<font[^>]*>\s*(\d+)", block)
+        out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite,
+                    "intervenciones": int(iv.group(1)) if iv else None})
     return out
 
 
@@ -196,6 +198,26 @@ def may_have_roll_call(item):
         return False
     last = fold(item["tramite"]).lower()
     return not last.startswith("no se abord") and not last.startswith("se turno")
+
+
+# FEWER REQUESTS PER ROLL CALL (6 December 2026: Chris, "Do 1, 2 and 4"). SIL
+# refuses a run after about a hundred pages, and 268 of the 485 dictámenes
+# asked by then had no roll call: their DetalleVotacion page was a request
+# spent on nothing. Over those 485 (LXV and LXVI), a dictamen nobody spoke to
+# (no "Intervenciones" count on the session page) whose last trámite is
+# "Comuníquese" or "Archívese" never had one: 194 such, 0 roll calls. Those
+# are not asked. The rule is held to the legislatures it was measured on;
+# older ones are asked in full until their own pages show the same.
+SKIP_TESTED_LEGISLATURES = (65, 66)
+SKIP_LAST_TRAMITES = ("comuniq", "archiv")
+
+
+def settled_without_roll_call(leg, item):
+    """True for a dictamen the session page already shows was settled without a
+    roll call (the measured rule above), so its vote page is not asked."""
+    if leg not in SKIP_TESTED_LEGISLATURES or item.get("intervenciones") is not None:
+        return False
+    return fold(item["tramite"]).lower().startswith(SKIP_LAST_TRAMITES)
 
 
 def _ints(cells):
@@ -367,7 +389,7 @@ class Run:
     def __init__(self, conn, client, today, budget, dry_run=False, log=print):
         self.conn, self.client, self.today, self.budget = conn, client, today, budget
         self.dry_run, self.log = dry_run, log
-        self.gaps = self.votes = self.sessions = self.asked = 0
+        self.gaps = self.votes = self.sessions = self.asked = self.skipped = 0
         self.stopped = self.refused = False
 
     def gap(self, detail):
@@ -451,6 +473,9 @@ def read_session(run, leg, session, date):
     asked = stored = held = 0
     for item in items:
         if not may_have_roll_call(item):
+            continue
+        if settled_without_roll_call(leg, item):
+            run.skipped += 1
             continue
         if run.budget.exhausted():
             run.stopped = True
@@ -598,10 +623,11 @@ def main(argv=None):
         run.gap("Senate: SIL refused the reader (its 'page can't be displayed' page) at {0}; "
                 "stopped, the rest stays owed".format(str(exc)[-90:]))
     conn.commit()
-    print("mx-senate: {0} session(s) read, {1} dictamen(es) asked, {2} roll call(s) stored, "
+    print("mx-senate: {0} session(s) read, {1} dictamen(es) asked ({5} settled without a roll "
+          "call, not asked), {2} roll call(s) stored, "
           "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
                                  "; " + run.budget.disclose("sessions", run.sessions)
-                                 if run.stopped and not run.refused else ""))
+                                 if run.stopped and not run.refused else "", run.skipped))
     return 3 if run.gaps else 0
 
 

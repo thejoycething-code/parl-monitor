@@ -42,6 +42,7 @@ yet) is dropped; such a row is reclassified when it is read again.
 
 from __future__ import annotations
 
+import datetime
 import re
 
 from src import courts
@@ -55,6 +56,13 @@ API = ("https://data.bka.gv.at/ris/api/v2.6/Judikatur?Applikation=Vfgh"
        "&Seitennummer={2}")
 WEB = "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vfgh&Dokumentnummer={0}"
 MAX_PAGES = 10
+# The Court's headnotes reach RIS weeks after the decision (the 29 September
+# 2026 decisions were first seen on 24 October), and RIS can only be asked by
+# decision date. A four-week window therefore missed every headnote written
+# late and read nothing at all between sessions (0 read from 31 October to
+# 5 December 2026), so the weekly read reaches back LATE_DAYS (120 days):
+# one page of about 100 Rechtssätze, re-reading what is kept.
+LOOKBACK_DAYS = courts.LATE_DAYS
 PLACEHOLDER = ("auswertung in arbeit",)
 
 
@@ -167,6 +175,8 @@ def read(client, since, today, log=print, out_of_time=lambda: False):
         more, more_gaps = read_press(plain, since, today)
         return more, ["RIS OGD (Vfgh) not asked: " + closed] + more_gaps
     client = ris
+    since = min(since, (datetime.date.fromisoformat(today)
+                        - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat())
     for page in range(1, MAX_PAGES + 1):
         if out_of_time():
             gaps.append("budget spent at page {0}; the next run reads the rest".format(page))

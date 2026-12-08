@@ -1,0 +1,108 @@
+"""Colorado's House and Senate (Sliq Harmony) and the Texas Senate (its own archive) by name and day
+(src/us_floor_video.py, src/file_clips.us_heard_floor), on replies read 7 December 2026."""
+
+import datetime
+import os
+import unittest
+
+from src import file_clips as fc
+from src import heard
+from src import us_floor_video as uv
+
+FX = os.path.join(os.path.dirname(__file__), "fixtures", "us_floor_video")
+TODAY = datetime.date(2026, 12, 7)
+
+
+def read(name):
+    with open(os.path.join(FX, name), encoding="utf-8") as fh:
+        return fh.read()
+
+
+def get(url):
+    if url == uv.day_url("us-co-house", datetime.date(2026, 5, 12)):
+        return read("co-20260512.json")
+    if url.endswith("GetStreamData?id=18877"):
+        return read("co-stream-18877.json")
+    if url.endswith("GetStreamData?id=18876") or url.endswith("GetStreamData?id=18878"):
+        return read("co-stream-18877.json").replace("18877", url[-5:])
+    if url == uv.tx_month_url(datetime.date(2025, 8, 27)):
+        return read("tx-arch-2025-08.html")
+    if url.startswith(uv.TX_SEN + "videoplayer.php?vid="):
+        vid = url.split("vid=")[1].split("&")[0]
+        return read("tx-player-22548.html").replace("22548", vid)
+    raise OSError("404 " + url)
+
+
+def said(text, at=0.0, step=0.5):
+    return [(at + n * step, w) for n, w in enumerate(text.split())]
+
+
+FLOOR = said("the house will come to order the chair recognizes representative smith thank you madam speaker "
+             + "this bill protects families " * 30 + "the chair recognizes representative jones")
+
+
+class Colorado(unittest.TestCase):
+    def test_floor_sessions_only(self):
+        doc = __import__("json").loads(read("co-20260512.json"))
+        self.assertEqual([(18877, "Colorado House 2026 Legislative Day 119")], uv.floor_events("us-co-house", doc))
+        self.assertEqual([18876, 18878], [i for i, _t in uv.floor_events("us-co-sen", doc)])
+
+    def test_sitting(self):
+        got = uv.sitting("us-co-house", datetime.date(2026, 5, 12), get=get)
+        self.assertEqual(1, len(got))
+        self.assertTrue(got[0][0].endswith("_18877_20.mp4/playlist.m3u8"))
+        self.assertEqual(34220.0, got[0][1])
+
+    def test_queued_then_found(self):
+        asked = []
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.append((key, source["url"], seconds))
+            raise heard.Queued("Queued: %s" % label)
+        text = "clip Jane Smith in the Colorado House on 12 May"
+        with self.assertRaises(heard.Queued):
+            fc.us_heard_floor({"text": text}, None, today=TODAY, get=get, heard_words=lambda k: None, ask=ask)
+        self.assertEqual([("us-co-house-2026-05-12-0", 34220.0)], [(k, s) for k, _u, s in asked])
+        req = fc.us_heard_floor({"text": text}, None, today=TODAY, get=get, src={},
+                                heard_words={"us-co-house-2026-05-12-0": FLOOR}.get)
+        self.assertEqual(("isilive", "us-co-house"), (req["kind"], req["country"]))
+        self.assertTrue(req["source"]["mp4"].endswith("playlist.m3u8"))
+        self.assertTrue(req["to_s"] > req["from_s"] + 30)
+        self.assertIn("Colorado House of Representatives, 12 May 2026", req["found"])
+
+    def test_not_heard_by_name(self):
+        with self.assertRaises(ValueError) as e:
+            fc.us_heard_floor({"text": "clip Ann Brown in the Colorado House on 12 May"}, None, today=TODAY,
+                              get=get, src={}, heard_words={"us-co-house-2026-05-12-0": FLOOR}.get)
+        self.assertIn("couldn't hear Ann Brown", str(e.exception))
+
+
+class TexasSenate(unittest.TestCase):
+    def test_legislature(self):
+        self.assertEqual(89, uv.tx_legislature(datetime.date(2025, 8, 27)))
+        self.assertEqual(89, uv.tx_legislature(datetime.date(2026, 3, 1)))
+        self.assertEqual(90, uv.tx_legislature(datetime.date(2027, 1, 12)))
+
+    def test_parts_in_order_hearings_left_out(self):
+        got = uv.tx_sessions(read("tx-arch-2025-08.html"), datetime.date(2025, 8, 27))
+        self.assertEqual(["Senate Session (Part I)", "Senate Session (Part II)", "Senate Session (Part III)"],
+                         [p for _v, p in got])
+
+    def test_sitting(self):
+        got = uv.sitting("us-tx-sen", datetime.date(2025, 8, 27), get=get)
+        self.assertEqual(["https://dattbya41tgue.cloudfront.net/%s/index.m3u8" % v for v in (22538, 22542, 22543)],
+                         [u for u, _s, _t in got])
+
+    def test_no_session_that_day(self):
+        with self.assertRaises(ValueError) as e:
+            fc.us_heard_floor({"text": "clip Joan Huffman in the Texas Senate on 2 August 2025"}, None,
+                              today=TODAY, get=get, src={}, heard_words=lambda k: None)
+        self.assertIn("no floor session on 2 August", str(e.exception))
+
+    def test_other_chambers_left_alone(self):
+        self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Texas House on 27 August"}, None))
+        self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Louisiana Senate on 28 May"}, None))
+
+
+if __name__ == "__main__":
+    unittest.main()

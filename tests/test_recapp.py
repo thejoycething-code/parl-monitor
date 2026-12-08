@@ -97,7 +97,7 @@ class Request(Base):
         self.assertAlmostEqual(req["from_s"], 4009.0, delta=1)
         self.assertAlmostEqual(req["to_s"], 4522.5, delta=1)
         self.assertIn("2 turns: the longest", req["found"])
-        self.assertIn("Warning:", req["found"])          # Zürich's terms want written consent
+        self.assertNotIn("Warning", req["found"])        # fair dealing, Chris 7 December 2026
         self.assertEqual(req["settings"]["credit"], "Kantonsrat Zürich")
         self.assertFalse(req["settings"]["logo"])
 

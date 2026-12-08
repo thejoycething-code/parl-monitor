@@ -413,7 +413,8 @@ def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x,
         dur = it["duration"]
         a, b = off + 0.1, off + min(dur, PLATE_SECONDS)
         w = max(int(len(it["name"]) * 31 + 90), int(len(it.get("party", "")) * 21 + 90))
-        if plate:                                           # else the broadcaster's own strap names them
+        if plate and (it.get("name") or "").strip():       # else the broadcaster's own strap names them, or
+            # no one is named: a clip whose speaker couldn't be made sure of (tools/live_clip.py) has no plate
             ev.append("Dialogue: 0,%s,%s,Shape,,0,0,0,,{\\an7\\pos(%d,%d)\\1c%s\\bord0\\shad0\\fad(120,120)\\p1}m 0 0 l %d 0 l %d 78 l 0 78{\\p0}"
                       % (_ts(a), _ts(b), plate_x, plate_y, override_colour(top), w, w))
             if it.get("party"):                         # no party known (a YouTube sitting): no empty bar

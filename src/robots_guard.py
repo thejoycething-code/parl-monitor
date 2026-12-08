@@ -78,7 +78,7 @@ import urllib.request
 from urllib.parse import urlsplit
 
 from src.http import FetchError, RobotsRefused  # noqa: F401 (re-exported)
-from src.prov_fetch import Context
+from src.prov_fetch import Context, obey_robots
 
 
 # URL prefixes of documented machine APIs and open-data endpoints, exempt
@@ -529,8 +529,11 @@ class RobotsGuard(Context):
         For hosts whose robots.txt singles out other agents (13 October
         2026: Santa Fe's SIEL names AI crawlers, ClaudeBot among them, and
         has no '*' group): a collector can stop the moment any rule covers
-        us, not only when the URL it asks for is disallowed."""
+        us, not only when the URL it asks for is disallowed.
+        [] while the project ignores robots.txt (src/prov_fetch.obey_robots)."""
         rp = self._parser(url)
+        if not obey_robots():
+            return []
         ua = self.client.user_agent
         found = [p for allow, p in getattr(rp, "star_rules", []) if not allow and p]
         for _agents, rules, _delay in rp._groups_for(ua):
@@ -611,6 +614,8 @@ class GuardedClient:
     def disallows_for_us(self, url):
         """RobotsGuard.disallows_for_us, or ['unreachable: <reason>'] when
         robots.txt could not be read (read as Disallow: / for the host)."""
+        if not obey_robots():
+            return []
         refused = self.robots.refusal(url)
         if refused and refused[1]:
             return ["unreachable: " + refused[0]]

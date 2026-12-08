@@ -52,10 +52,22 @@ NAMED = [
     ("gb-nir", r"\b(northern ireland assembly|ni assembly|stormont|mlas?|niassembly\.tv)\b"),
     ("gb-lon", r"\b(london assembly|mayor'?s question time|city hall|assembly member)\b"),
     # the regional parliaments by name (6 December 2026), ahead of their countries'
+    ("de-hh", r"\b(hamburgische[nr]? b[üu]rgerschaft|b[üu]rgerschaft (in |von )?hamburg|hamburg(er)? (state )?parliament)\b"),
+    ("pt-ma", r"\b(madeira|alram|assembleia legislativa da (regi[ãa]o aut[óo]noma da )?madeira)\b"),
     ("be-fwb", r"\b(f[ée]d[ée]ration wallonie-bruxelles|fwb|french community parliament)\b"),
     ("it-tc", r"\b(toscana|tuscany)\b"),
     ("br-to", r"\b(tocantins)\b"),
+    ("br-ba", r"\b(bahia|alba)\b"),
+    ("br-rs", r"\b(rio grande do sul|alrs)\b"),
+    ("br-df", r"\b(c[aâ]mara legislativa do distrito federal|cldf)\b"),
+    ("br-pr", r"\b(paran[aá]|alep)\b"),
+    ("br-mg", r"\b(minas gerais|almg)\b"),
+    ("br-am", r"\b(assembleia legislativa do amazonas|aleam)\b"),
+    ("br-sp", r"\b(alesp|assembleia legislativa (do estado )?de s[aã]o paulo)\b"),
+    ("br-pi", r"\b(piau[ií]|alepi)\b"),
+    ("be-bru", r"\b(parlement bruxellois|parlement (de la r[ée]gion )?de bruxelles(-capitale)?|brussels(-capital)? (regional )?parliament|brussels hoofdstedelijk parlement|brussels parlement)\b"),
     ("mx-nle", r"\b(nuevo le[oó]n)\b"),
+    ("de-ni", r"\b(nieders[äa]chsische[rn]? landtag|landtag (von |in )?niedersachsen|niedersachsen|lower saxony)\b"),
     # the Swiss cantons on Recapp's archive (src/recapp.py), by name
     ("ch-zh", r"\b(kantonsrat (des kantons )?z(ü|u|ue)rich|z(ü|u|ue)rich(er)? (kantonsrat|cantonal (parliament|council))|cantonal (parliament|council) of z(ü|u|ue)rich)\b"),
     ("ch-be", r"\b(gro(ss|ß)e[rn]? rat(es)? (des kantons )?bern|grand conseil (bernois|du canton de berne)|bern(ese)? (grosser rat|cantonal (parliament|council))|cantonal (parliament|council) of berne?)\b"),
@@ -170,7 +182,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -592,6 +604,58 @@ def _speaker_people(conn, table, days=120):
     rows = conn.execute("SELECT speaker, max(party) FROM %s WHERE role = 'member' AND date >= date('now', ?) "
                         "GROUP BY speaker" % table, ("-%d days" % days,)).fetchall()
     return [{"id": r[0], "name": r[0], "party": r[1] or "", "seat": "", "house": "", "x": ""} for r in rows if r[0]]
+
+
+def mx_sen_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None):
+    """A senator's speech in Mexico's Senado by name and day: the session's video on the Canal del Congreso
+    (src/mx_canal.py), heard on the Mini on first request (src/heard.py) and read for the chair's "tiene el uso
+    de la palabra la senadora ..." -> the request, or raises heard.Queued while the session is being heard;
+    None when the message is not about the Senado."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import mx_canal as mxc
+    text = tag.get("text") or ""
+    if named_country(text) != "mx" or not re.search(r"\b(senad[oa]s?|senate|senators?)\b", text, re.I) \
+            or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the senator (\"clip Lilly Téllez in the Mexican Senate on 2 December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the session's date (\"clip %s in the Mexican Senate on 2 December\")." % name)
+    try:
+        ses = mxc.session(last, get or mxc._get, chamber="Senado")
+    except (OSError, ValueError) as e:
+        raise ValueError("The Canal del Congreso didn't answer (%s)." % e)
+    if not ses:
+        raise ValueError("The Canal del Congreso has no video of the Senado's session of %s."
+                         % last.strftime("%-d %B"))
+    mp4 = mxc.stream(ses["id"])
+    k = "mx-sen-%s" % last.isoformat()
+    words = (heard_words or heard.words)(k)
+    if words is None:
+        (ask or heard.ask)(k, {"url": mp4, "lang": "es"}, "the Senado's session of %s" % last.strftime("%-d %B"),
+                           tag=tag, seconds=ses["duration"] or None)
+    got = sorted(set(yt.turns(words, name, after=True)) | set(yt.turns(words, name)))
+    if not got:
+        raise ValueError("I couldn't hear %s given the floor in the Senado's session of %s. Send the times instead "
+                         "(\"from 1:02:10 to 1:05:00\")." % (name, last.strftime("%-d %B")))
+    lo, hi = max(got, key=lambda t: t[1] - t[0])
+    hi = min(hi, lo + mxc.CAP)
+    cfg = (src if src is not None else sources()).get("mx") or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": "Senado de la República", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "mx", "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("mx", cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the Senado de la República, %s (Canal del Congreso), %s to %s into the session%s" % (
+        name, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "")
+    return req
 
 
 def mx_floor(tag, conn, today=None, find_member=None, src=None, get=None, place=None):
@@ -1129,7 +1193,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
-        if cc in yt.HEAR_ON_REQUEST and speeches is None:      # no captions: heard on the Mini on request
+        if speeches is None:      # no captions (HEAR_ON_REQUEST), or YouTube refusing them: heard on the Mini
             from src import heard as hd
             extra["hear"] = lambda video, title: hd.words("yt-" + video) or hd.ask(
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
@@ -1289,6 +1353,7 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
     the sitting and placed by its open data's speech lengths (src/hu_video.py; fair dealing, Chris 5 December
     2026) -> the request, or None when the message isn't about the Assembly."""
     from src import clip_describe as cd
+    from src import heard
     from src import hu_video as hv
     text = tag.get("text") or ""
     if named_country(text) != "hu" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
@@ -1303,7 +1368,9 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
         raise ValueError("Which day? Give the sitting's date (\"clip %s in the Hungarian Parliament on 2 December\")."
                          % name)
     try:
-        got = (find or hv.find)(last, name)
+        got = find(last, name) if find else hv.find(last, name, captions_fn=lambda v: hv.captions(v, tag=tag))
+    except heard.Queued:
+        raise                   # YouTube refusing the captions: the sitting is being heard on the Mini
     except (OSError, ValueError) as e:
         raise ValueError("The Assembly's open data or its YouTube channel didn't answer for %s (%s)."
                          % (last.strftime("%-d %B"), e))
@@ -1503,6 +1570,49 @@ def us_sc_floor(tag, conn, today=None, src=None, find=None):
                         name, house, clock(lo), clock(hi), terms_warning(cfg)))
 
 
+def nds_floor(tag, conn, today=None, src=None, find=None):
+    """A speech in Niedersachsen's Landtag by name and day: Plenar-TV's own speaker timings, cut from its own
+    stream (src/nds_plenartv.py; fair dealing, Chris 7 December 2026) -> the request, or None when the message
+    isn't about the Landtag."""
+    from src import clip_describe as cd
+    from src import nds_plenartv as nv
+    text = tag.get("text") or ""
+    if named_country(text) != "de-ni" or not re.search(r"\bclip\b", text, re.I):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("the", "niedersachsen", "lower"):
+        raise ValueError("Whose speech? Name the member (\"clip Julia Retzlaff in the Landtag Niedersachsen on 17 "
+                         "November\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Landtag Niedersachsen on 17 "
+                         "November\")." % name)
+    try:
+        got = (find or nv.find)(last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("Plenar-TV didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The Landtag Niedersachsen didn't sit on %s." % last.strftime("%-d %B"))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s speaking in the Landtag Niedersachsen on %s. Send the video file "
+                         "instead." % (name, last.strftime("%-d %B")))
+    t = max(got["turns"], key=lambda t: t["end"] - t["start"])
+    url, a, b = nv.window(t)
+    cfg = (src if src is not None else sources()).get("de-ni") or {}
+    member = {"id": "", "name": t["who"], "party": t["party"], "seat": "", "house": NAMES["de-ni"], "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    n = len(got["turns"])
+    req = {"kind": "nds-plenartv", "country": "de-ni", "name": t["who"], "member": member,
+           "source": {"hls": url, "start": a, "end": b}, "from_s": a, "to_s": b, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("de-ni", cfg), "link": nv.PAGE, "date": last.isoformat()}
+    req["found"] = "%s%s in the Landtag Niedersachsen, %s (%s), %s to %s into the stream%s" % (
+        t["who"], " (%s)" % t["party"] if t["party"] else "", last.strftime("%-d %B %Y"), t["item"] or "plenary",
+        clock(a), clock(b), " (%d speeches: the longest)" % n if n > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 def recapp_floor(tag, conn, today=None, src=None, find=None):
     """A speech in Zürich's Kantonsrat or Bern's or Basel-Stadt's Grosser Rat by name and day: the archive's own
     hand-marked speaker turn, cut from the sitting's MP4 (src/recapp.py) -> the request, or None when the message
@@ -1609,6 +1719,133 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
            "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
     req["found"] = "%s (the member for %s) in %s, %s, %s to %s into the sitting%s" % (
         name, riding, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+def us_la_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None):
+    """A member's speech in Louisiana's House or Senate by name and day: the floor session's own MP4s
+    (src/us_la_video.py), heard on the Mini on first request (src/heard.py) and read for the chair's
+    recognition by name -> the request, or raises heard.Queued while the session is being heard; None when
+    the message is about neither chamber."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import us_la_video as la
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in la.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = la.HOUSES[cc][0]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the member (\"clip <name> in the %s on 5 May\")." % house)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    try:
+        parts = la.sitting(cc, last, get=get or la._get)
+    except OSError as e:
+        raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    if not parts:
+        raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
+    label = "the %s's floor session of %s" % (house, last.strftime("%-d %B"))
+    heard_all, queued = [], None
+    for n, mp4 in enumerate(parts):
+        k = la.key(cc, last, n)
+        words = (heard_words or heard.words)(k)
+        if words is None:
+            try:
+                (ask or heard.ask)(k, {"url": mp4, "lang": "en"},
+                                   label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=None)
+            except heard.Queued as e:       # every unheard part queued at once; the first message answers
+                queued = queued or e
+            continue
+        heard_all.append((mp4, words))
+    if queued:
+        raise queued
+    got = [(t[1] - t[0], t, mp4) for mp4, words in heard_all for t in yt.turns_en(words, name)]
+    if not got:
+        raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
+                         "1:05:00\")." % (name, label))
+    _n, (lo, hi), mp4 = max(got, key=lambda g: g[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    part = parts.index(mp4)
+    req = {"kind": "isilive", "country": cc, "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        "session" if len(parts) == 1 else "session's part %d" % (part + 1),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, **_):
+    """A member's speech on a US state chamber's floor from its own video archive (src/us_floor_video.py:
+    Colorado's House and Senate on Sliq, the Texas Senate's archive) by name and day: the session's HLS, heard on
+    the Mini on first request (src/heard.py) and read for the chair's recognition by name -> the request, or
+    raises heard.Queued while it is heard; None for other chambers."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import us_floor_video as uv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in uv.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = uv.HOUSES[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the member (\"clip <name> in the %s on 5 May\")." % house)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    try:
+        parts = uv.sitting(cc, last, get=get or uv._get)
+    except (OSError, ValueError) as e:
+        raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    if not parts:
+        raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
+    label = "the %s's floor session of %s" % (house, last.strftime("%-d %B"))
+    heard_all, queued = [], None
+    for n, (url, secs, _title) in enumerate(parts):
+        k = uv.key(cc, last, n)
+        words = (heard_words or heard.words)(k)
+        if words is None:
+            try:
+                (ask or heard.ask)(k, {"url": url, "lang": "en"},
+                                   label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
+            except heard.Queued as e:       # every unheard part queued at once; the first message answers
+                queued = queued or e
+            continue
+        heard_all.append((n, url, words))
+    if queued:
+        raise queued
+    got = [(t[1] - t[0], t, n, url) for n, url, words in heard_all for t in yt.turns_en(words, name)]
+    if not got:
+        raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
+                         "1:05:00\")." % (name, label))
+    _len, (lo, hi), part, url = max(got, key=lambda g: g[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    try:
+        party = _us_state_party(conn, cc, name) if conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": cc, "name": name, "member": member,
+           "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": url, "date": last.isoformat()}
+    req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        "session" if len(parts) == 1 else "session's part %d" % (part + 1),
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
     return req
 
@@ -1885,8 +2122,198 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
 
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.
-FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "isilive_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+
+def pt_floor(tag, conn, today=None, src=None, get=None, **_):
+    """A member's speech in the Assembleia da República by name and day: the member's own intervention from
+    the Assembleia's archive (src/pt_av.py), cut start to end by its server -> the request. None when the
+    message is not about Portugal, or the archive has not indexed that day yet (the YouTube relay takes it)."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import pt_av
+    text = tag.get("text") or ""
+    if named_country(text) != "pt" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    name = _asked_name(text)
+    if not name:
+        return None
+    today = today or datetime.date.today()
+    first, last = cd.when(text, today)
+    if first != last:
+        return None
+    fetch = get or pt_av._get
+    try:
+        found = pt_av.sitting(last, get=fetch)
+    except (OSError, ValueError):
+        return None                          # the archive didn't answer: the relay is tried
+    if not found:
+        return None
+    leg, sl, n, chaps = found
+    mine = pt_av.pick(chaps, name)
+    if not mine:
+        raise ValueError("%s has no intervention in the Assembleia's archive of the sitting of %s (Reunião N.º %d)."
+                         % (name, last.strftime("%-d %B"), n))
+    num, lo, hi, speaker, party = max(mine, key=lambda c: c[2] - c[1])
+    page = pt_av.intervention_page(leg, sl, n, num)
+    try:
+        mp4 = pt_av.clip_url(fetch(page))
+    except OSError as e:
+        raise ValueError("The Assembleia's video archive didn't answer (%s)." % e)
+    if not mp4:
+        return None
+    cfg = (src if src is not None else sources()).get("pt") or {}
+    who = speaker.title() if speaker.isupper() else speaker
+    member = {"id": "", "name": who, "party": party, "seat": "", "house": "Assembleia da República", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "pt", "name": who, "member": member,
+           "source": {"mp4": pt_av.sitting_mp4(mp4)}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("pt", cfg), "link": page, "date": last.isoformat()}
+    # the archive's own video, not the relay's: credited to ARTV with a link to the intervention
+    req["settings"]["credit"] = pt_av.CREDIT
+    req["settings"]["post_credit"] = "%s (%s), used for reporting and comment." % (pt_av.CREDIT, page)
+    req["found"] = "%s (%s) in the Assembleia da República, %s, intervention %d of the sitting (Reunião N.º %d), %s to %s%s" % (
+        who, party, last.strftime("%-d %B %Y"), num, n, clock(lo), clock(hi),
+        " (%d interventions: the longest)" % len(mine) if len(mine) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+
+def fr_sen_floor(tag, conn, today=None, src=None, get=None, **_):
+    """A senator's turn in the Sénat by name and day from the Sénat's own video site (src/senat_video.py): a
+    tagged chapter (questions to the Government), start to end, from the sitting's MP4 -> the request. None
+    when the message is not about the Sénat or no tagged turn is found (the YouTube route hears the chair)."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import senat_video as sv
+    text = tag.get("text") or ""
+    if named_country(text) != "fr-senat" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    name = _asked_name(text)
+    if not name:
+        return None
+    today = today or datetime.date.today()
+    first, last = cd.when(text, today)
+    if first != last:
+        return None
+    try:
+        got = sv.find(name, last, get=get or sv._fetch)
+    except OSError:
+        return None                          # the site didn't answer: the YouTube route is tried
+    if not got:
+        return None
+    mp4, lo, hi, site_name, label, page = got
+    who = sv.name_of(site_name)
+    cfg = (src if src is not None else sources()).get("fr-senat") or {}
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "Sénat", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "fr-senat", "name": who, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("fr-senat", cfg), "link": "%s?timecode=%d" % (page, int(lo * 1000)),
+           "date": last.isoformat()}
+    req["settings"]["credit"] = sv.CREDIT
+    req["settings"]["post_credit"] = "%s (videos.senat.fr)" % sv.CREDIT
+    req["found"] = "%s in the Sénat, %s, %s to %s (%s)" % (
+        who, last.strftime("%-d %B %Y"), clock(lo), clock(hi), label[:120]) + warned(terms_warning(cfg))
+    return req
+
+
+
+def _probe_seconds(url):
+    """The length of a remote video by ffprobe, or None."""
+    import shutil
+    import subprocess
+    from src.es_video import user_agent
+    ff = shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe"
+    try:
+        got = subprocess.run([ff, "-v", "error", "-user_agent", user_agent(), "-show_entries", "format=duration",
+                              "-of", "csv=p=0", url], stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                             timeout=120)
+        return float(got.stdout.strip())
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+
+
+def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
+    """A speech by name and day from the Bundesrat's Mediathek, the Hamburgische Bürgerschaft's Mediathek or the
+    Assembleia Legislativa da Madeira (src/regional_video.py): the chamber's own index names and times it ->
+    the request. None when the message is about none of them, or (the Bundesrat) the Mediathek has no such
+    speech, which the YouTube route then tries."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import regional_video as rv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in ("de-br", "de-hh", "pt-ma") or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = NAMES.get(cc, cc).replace("the ", "", 1)
+    name = _asked_name(text)
+    if not name:
+        if cc == "de-br":
+            return None
+        raise ValueError("Whose speech? Name the member (\"clip <name> in the %s on 5 May\")." % house)
+    today = today or datetime.date.today()
+    first, last = cd.when(text, today)
+    if first != last:
+        if cc == "de-br":
+            return None
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    fetch = get or rv._fetch
+    link = ""
+    try:
+        if cc == "de-br":
+            got = rv.br_find(name, last, get=fetch)
+            if not got:
+                return None
+            s = got[0]
+            seconds = (probe or _probe_seconds)(s["url"])
+            if not seconds:
+                return None
+            pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": seconds,
+                    "count": len(got)}
+        elif cc == "de-hh":
+            found = rv.hh_find(name, last, get=fetch)
+            if found is None:
+                raise ValueError("The Bürgerschaft's Mediathek has no sitting on %s." % last.strftime("%-d %B"))
+            got, link = found
+            if not got:
+                raise ValueError("%s has no speech in the Bürgerschaft's sitting of %s." % (name, last.strftime("%-d %B")))
+            s = max(got, key=lambda s: s["seconds"])
+            pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": s["seconds"],
+                    "count": len(got)}
+        else:
+            got = rv.ma_find(name, last, get=fetch)
+            if not got:
+                raise ValueError("%s has no intervention in the Assembleia's sittings of %s." % (name, last.strftime("%-d %B")))
+            for s in got:
+                if s["to_s"] is None:
+                    end = (probe or _probe_seconds)(s["url"])
+                    s["to_s"] = end if end and end > s["from_s"] else s["from_s"] + 300.0
+            s = max(got, key=lambda s: s["to_s"] - s["from_s"])
+            pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": s["from_s"], "to_s": s["to_s"],
+                    "count": len(got)}
+            link = s["url"]
+    except OSError as e:
+        if cc == "de-br":
+            return None
+        raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    member = {"id": "", "name": pick["name"], "party": pick["party"], "seat": "", "house": house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": cc, "name": pick["name"], "member": member,
+           "source": {"mp4": pick["url"]}, "from_s": pick["from_s"], "to_s": pick["to_s"], "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": link or pick["url"], "date": last.isoformat()}
+    req["settings"]["credit"] = cfg.get("credit") or rv.CREDITS[cc]
+    req["settings"]["post_credit"] = "Video: %s, used for reporting and comment." % rv.CREDITS[cc]
+    req["found"] = "%s (%s) in the %s, %s, %s to %s%s" % (
+        pick["name"], pick["party"] or "-", house, last.strftime("%-d %B %Y"), clock(pick["from_s"]), clock(pick["to_s"]),
+        " (%d speeches: the longest)" % pick["count"] if pick["count"] > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

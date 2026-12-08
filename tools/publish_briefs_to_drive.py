@@ -140,6 +140,46 @@ def load_credentials():
         return None, "could not authenticate: {0}".format(exc)
 
 
+# A re-render never overwrites a published sheet (Christopher, 7 December
+# 2026: "never overwrite cells in an existing sheet"). It duplicates each tab
+# it would fill as "v2 <tab> (<D Mon>)" -- v3 when a v2 exists, and so on --
+# and writes only there, so whatever a person typed into the original stays
+# and they compare and merge. Tabs already named v2, v3... are never matched,
+# filled or deleted.
+VERSIONED_TAB = re.compile(r"^v\d+ ", re.I)
+
+
+def is_versioned(tab_title):
+    return bool(VERSIONED_TAB.match(tab_title or ""))
+
+
+def version_tab_title(tab_title, existing, today=None):
+    """The next "v<n> <tab> (<D Mon>)" title for `tab_title`, n >= 2.
+
+    The base is cut to 70 characters so the title stays inside Sheets' tab
+    name limit (100); the version counts every earlier copy of the same base,
+    whatever its date, so a second re-render the same day is v3, not a clash.
+    """
+    import datetime
+    day = today or datetime.date.today()
+    base = tab_title[:70]
+    pattern = re.compile(r"^v(\d+) " + re.escape(base) + r" \(", re.I)
+    taken = [int(m.group(1)) for m in (pattern.match(t) for t in existing) if m]
+    n = max(taken + [1]) + 1
+    return "v{0} {1} ({2} {3})".format(n, base, day.day, day.strftime("%b"))
+
+
+def duplicate_tab(token, file_id, tab_title, sheet_id, existing):
+    """Copy one tab under its next version title. Returns (title, sheetId)."""
+    new_title = version_tab_title(tab_title, existing)
+    reply = api(token, "https://sheets.googleapis.com/v4/spreadsheets/{0}"
+                       ":batchUpdate".format(file_id),
+                {"requests": [{"duplicateSheet": {
+                    "sourceSheetId": sheet_id, "newSheetName": new_title}}]})
+    props = reply["replies"][0]["duplicateSheet"]["properties"]
+    return props["title"], props["sheetId"]
+
+
 def api(token, url, payload=None, method=None):
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     request = urllib.request.Request(
@@ -350,13 +390,15 @@ def rf4_overflow_request(sheet_id, header_row, last_row):
 def publish_one(token, slug, subject, dry_run=False, into=None, parent=None, title=None):
     """Copy the template, fill its tabs, share it back. Returns (id, detail).
 
-    `into` rewrites an EXISTING sheet from the local files instead of copying
+    `into` re-renders an EXISTING sheet from the local files instead of copying
     the template: the one-brief-ever rule makes regeneration rare, but when a
     brief IS regenerated (21 September 2026: the Good Relations narrative had
     failed to draft and every prose field was a placeholder) the team is
     already looking at a published sheet and an Asana task that points to it.
     A second sheet with the same name would be worse than a stale one. The
-    tabs are the template's, so only the fill is repeated.
+    tabs are the template's, so only the fill is repeated -- and since
+    7 December 2026 it goes into new "v2 <tab> (<D Mon>)" copies of the tabs,
+    never over the originals (see VERSIONED_TAB).
 
     `parent` and `title` (11 October 2026, tools/country_drive.py): the new
     countries' briefs go to a folder of their own country inside the same
@@ -373,7 +415,7 @@ def publish_one(token, slug, subject, dry_run=False, into=None, parent=None, tit
         return None, "no generated files for {0}".format(slug)
     if dry_run:
         if into:
-            return None, "would rewrite {0} tab(s) in {1}".format(len(sources), into)
+            return None, "would write {0} new v2 tab(s) in {1}".format(len(sources), into)
         return None, "would create '{0}' with {1} tab(s) filled".format(
             title, len(sources))
 
@@ -394,7 +436,8 @@ def publish_one(token, slug, subject, dry_run=False, into=None, parent=None, tit
     props = {s["properties"]["title"]: s["properties"]["sheetId"]
              for s in meta.get("sheets", [])}
     doomed = [] if into else [sid for title, sid in props.items()
-                              if not any(h in title.lower() for h in KEEP_TAB_HINTS)]
+                              if not is_versioned(title)
+                              and not any(h in title.lower() for h in KEEP_TAB_HINTS)]
     if doomed:
         api(token, "https://sheets.googleapis.com/v4/spreadsheets/{0}"
                    ":batchUpdate".format(file_id),
@@ -402,14 +445,22 @@ def publish_one(token, slug, subject, dry_run=False, into=None, parent=None, tit
         tabs = [t for t in tabs if props[t] not in doomed]
 
     updates, filled, unmatched, format_requests = [], [], [], []
+    originals = [t for t in tabs if not is_versioned(t)]
+    written = {}  # source keys -> the tab actually written
     for keys, rows in sources.items():
-        match = next((t for t in tabs
+        match = next((t for t in originals
                       if any(k in t.lower() for k in keys)), None)
-        if not match and keys[0] == "aa classical series" and tabs:
-            match = tabs[0]  # the brief tab, whatever it has been renamed to
+        if not match and keys[0] == "aa classical series" and originals:
+            match = originals[0]  # the brief tab, whatever it has been renamed to
         if not match:
             unmatched.append(keys[0])
             continue
+        if into:
+            # Never over the published tab: write a fresh versioned copy.
+            match, new_id = duplicate_tab(token, file_id, match, props[match], tabs)
+            props[match] = new_id
+            tabs.append(match)
+        written[keys] = match
 
         if keys[0] == "aa classical series":
             # Label-driven: read the template's own rows and write each value
@@ -476,7 +527,9 @@ def publish_one(token, slug, subject, dry_run=False, into=None, parent=None, tit
         api(token, "https://sheets.googleapis.com/v4/spreadsheets/{0}"
                    ":batchUpdate".format(file_id), {"requests": format_requests})
 
-    fca_tab = next((t for t in tabs if "five column" in t.lower()), None)
+    fca_tab = written.get(("five column", "5ca", "column analysis"))
+    if not fca_tab and not into:
+        fca_tab = next((t for t in tabs if "five column" in t.lower()), None)
     if fca_tab:
         rows_written = len(sources.get(("five column", "5ca", "column analysis"), []))
         polish_5ca(token, file_id, fca_tab, props[fca_tab],
@@ -551,9 +604,11 @@ def refill_narrated(conn, token, dry_run=False):
 
     tools/brief_narratives.py --queue-in re-renders a live brief that shipped
     with placeholders (paid AI off, 16 October 2026) and marks its row
-    narrative_rewrite = 'due'. The sheet is refilled from the new files only
-    while no person has edited it; otherwise it is held, and the narrative
-    waits in briefs/<slug>.md for the campaigner to copy what they want."""
+    narrative_rewrite = 'due'. Since 7 December 2026 the refill writes new
+    "v2 <tab> (<D Mon>)" tabs and never touches the originals, so it goes
+    ahead even when a person has edited the sheet: their edits stay, and they
+    compare the tabs and merge. (Before, an edited sheet was held and the
+    narrative waited in briefs/<slug>.md.)"""
     cols = [c[1] for c in conn.execute("PRAGMA table_info(brief_log)")]
     if "narrative_rewrite" not in cols:
         return 0
@@ -567,18 +622,16 @@ def refill_narrated(conn, token, dry_run=False):
             continue
         try:
             person = edited_by_a_person(token, r["drive_file_id"])
-            if person:
-                state = "held: edited in Drive by {0}".format(person)
-                print("  {0}: narrative drafted but the sheet was edited by {1}; held, "
-                      "the narrative is in briefs/{2}.md".format(r["slug"][:46], person, r["slug"]))
-            else:
-                file_id, detail = publish_one(token, r["slug"], r["subject"], into=r["drive_file_id"])
-                if not file_id:
-                    print("  {0}: narrative refill skipped ({1})".format(r["slug"][:46], detail))
-                    continue
-                state = "done"
-                done += 1
-                print("  {0}: sheet refilled with the session judge's narrative".format(r["slug"][:46]))
+            file_id, detail = publish_one(token, r["slug"], r["subject"], into=r["drive_file_id"])
+            if not file_id:
+                print("  {0}: narrative refill skipped ({1})".format(r["slug"][:46], detail))
+                continue
+            state = "done"
+            done += 1
+            print("  {0}: session judge's narrative written to new v2 tab(s){1}: {2}".format(
+                r["slug"][:46],
+                " (originals kept: edited in Drive by {0})".format(person) if person else "",
+                detail))
         except Exception as exc:                            # noqa: BLE001
             print("  {0}: narrative refill FAILED {1}".format(r["slug"][:46], exc))
             continue
