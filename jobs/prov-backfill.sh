@@ -146,9 +146,10 @@ elif [ "${ONE_OFF:-}" = "nb-library" ]; then
   set -- nb
 elif [ "${ONE_OFF:-}" = "qc-register" ]; then
   # Quebec's untrusted divisions checked against the Assembly's own vote register (8 December 2026,
-  # tools/qc_register.py): its record stored beside the PV annex's, nothing read from the PV changed.
+  # tools/qc_register.py): its record stored beside the PV annex's. The register outranks the annex
+  # (Chris, 8 December 2026, "Use the register"): --apply gives every stored check its priority.
   echo "one-off qc-register: Quebec's untrusted divisions against the vote register"
-  step python3 tools/qc_register.py --untrusted
+  step python3 tools/qc_register.py --apply --untrusted
   set -- qc
 elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by

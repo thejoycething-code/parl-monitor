@@ -631,6 +631,11 @@ def store_division(conn, d, when=None):
             "member_key, how, party_at_vote) VALUES (?,?,?,?,?,?,?)",
             (d["division_key"], v["position"], v["ordinal"], v["raw_label"],
              v.get("member_key"), v.get("how"), v.get("party_at_vote")))
+    if d["prov"] == "qc":
+        # Quebec's vote register outranks the PV annex (Chris, 8 December 2026):
+        # a re-read must not put the annex back on top of a checked division.
+        from src.ingest import qc_register
+        qc_register.apply(conn, d["division_key"])
 
 
 def by_exclusion(votes):
