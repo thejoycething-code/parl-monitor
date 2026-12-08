@@ -2308,3 +2308,17 @@ every speech, with `debateSection eId` equal to the API's
 the API's memberCode. The 2010 history run read 15,000 such records as
 empty. tools/ie_debates.py now fills them from the XML (one fetch, about
 200 KB, per record) and treats weeks read empty before 8 December as due.
+
+## EP open data: no roll calls in vote-results before 2024 (8 December 2026)
+
+The EU votes history (eu_rollcalls --year 2019 to 2023) settled done with no
+division before 2024. Asked again on 8 December: `/meetings?year=2022` lists
+58 sittings and `/meetings/MTG-PL-2022-07-05/vote-results` answers 15 items,
+but an item of that era carries its label in French only, no `consists_of`
+(only `inverse_consists_of`, the whole sitting's decision list), and its
+decision event (`/events/MTG-PL-2022-07-05-VOT-ITM-937851`) has no
+`number_of_votes_*` and no `had_voter_*` lists. So the API holds no tallies
+and no per-MEP positions for those years, and nothing a reader of it can fix.
+The 9th term's roll calls (2019 to mid-2024) are only in the plenary minutes'
+roll-call annexes (PV-9-<date>-RCV, XML and PDF on europarl.europa.eu): a
+separate reader, not built (docs/phase-2-notes.md).
