@@ -2254,3 +2254,19 @@ search wants Accept: application/json and X-Requested-With, but the vote pages n
 divisions it sided with the PV annex against the PV body where they disagreed (vote 820 of 11 March 2021: 73
 against, as the annex says; the body printed 72) and with the body where the annex was misread (vote 438 of
 22 September 2020: 46 for, 73 against). tools/qc_register.py stores its record beside the annex's.
+
+## Croatia's e-Doc sends gzip unlabelled; Portugal's Diário full text is behind a browser check (8 December 2026)
+
+edoc.sabor.hr (IIS 8.5) answers FonogramView.aspx and Fonogrami.aspx with a gzip body labelled
+`text/html; charset=utf-8` and no Content-Encoding, though the client never asks for gzip. The 2010 speeches
+walk therefore parsed nothing from 2016675 down to 1998676. src/http.py now unpacks a textual reply that starts
+with the gzip magic. Once unpacked, a 10th Sabor transcript (tdrid 2016000, 6 December 2022) has the 11th's
+layout ("Saziv: X, sjednica: 13"), so turns_of reads it unchanged.
+
+debates.parlamento.pt still serves the catalogue (/catalogo/r3/dar/01/13/01) and the issue page without text,
+but every full-text page (?sft=true) answers HTTP 200 with "Verificação do navegador" (about 8 KB, runs
+/errors/js-check.js, asks for JavaScript and cookies). That is a bot check, and the project does not pass
+those: src/http.py counts it as a refusal (BROWSER_CHECK_PAGE) and pt_chamber's speeches step stops when the
+host closes. Leg XIII's 400 "documents with 0 segments" were 400 of these pages. A possible route is the
+Assembleia's open-data Intervencoes dataset for the earlier legislatures (empty only for the XVII), which needs
+its own reader.

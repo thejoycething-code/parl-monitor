@@ -307,6 +307,11 @@ def speeches(run):
                 run.gap("Diário {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
                 if not run.dry_run:
                     run.conn.commit()
+            if getattr(exc, "host_skipped", False):
+                # 8 December 2026: the full text answers a browser check
+                # (src/http.py BROWSER_CHECK_PAGE); the host is closed for
+                # the run, and the rest waits for the next.
+                return
             continue
         fetched += 1
         dar_issue(run, doc_id, date, DAR + path, dar_text(page))

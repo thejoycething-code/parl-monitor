@@ -502,9 +502,23 @@ REJECTION_PAGE = re.compile(
 REJECTION_PAGE_MAX_BYTES = 4096
 
 
+# A browser check sent as a 200 (8 December 2026: debates.parlamento.pt
+# answers every Diário full-text page, ?sft=true, with "Verificação do
+# navegador", a page of about 8 KB that runs /errors/js-check.js and asks for
+# JavaScript and cookies). The project never passes such a check: it is a
+# refusal, counted and never parsed as the page asked for.
+BROWSER_CHECK_PAGE = re.compile(rb'<script[^>]+src="/errors/js-check\.js"', re.I)
+BROWSER_CHECK_MAX_BYTES = 32768
+
+
 def rejection_page(body):
-    """True when `body` is a firewall's 'Request Rejected' page."""
-    if not isinstance(body, (bytes, bytearray)) or len(body) > REJECTION_PAGE_MAX_BYTES:
+    """True when `body` is a firewall's 'Request Rejected' page or a
+    browser check (BROWSER_CHECK_PAGE)."""
+    if not isinstance(body, (bytes, bytearray)):
+        return False
+    if len(body) <= BROWSER_CHECK_MAX_BYTES and BROWSER_CHECK_PAGE.search(body):
+        return True
+    if len(body) > REJECTION_PAGE_MAX_BYTES:
         return False
     return bool(REJECTION_PAGE.search(body))
 
@@ -1334,7 +1348,9 @@ class HttpClient:
             # A firewall's refusal sent as a 200 (module docstring, 3 Nov):
             # counted as a 403 and never archived as the page asked for.
             exc = FetchError(url, feed, slug, 1, "HTTP 403: the host's firewall answered "
-                             "its 'Request Rejected' page")
+                             "its 'Request Rejected' page" if not BROWSER_CHECK_PAGE.search(out)
+                             else "HTTP 403: the host answered a browser check (JavaScript "
+                             "and cookies), which this project never passes")
             self._breaker_count(url, exc)
             raise exc
         self._breaker_count(url, None)
