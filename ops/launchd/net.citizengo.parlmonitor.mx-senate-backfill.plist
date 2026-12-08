@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Mexico's Senate roll calls from Gobernación's SIL on the Mac Mini
-     (jobs/mx-senate-backfill.sh): four times a day, 05:30, 11:30, 17:30 and 23:30 London
-     (nightly from 5 December 2026; four slots from 6 December, Chris: "Do 1, 2 and 4").
+     (jobs/mx-senate-backfill.sh): every two hours at half past the odd hour, London
+     (nightly from 5 December 2026; four slots from 6 December, Chris: "Do 1, 2 and 4";
+     every two hours from 8 December: the block page of 05:43 had cleared by 07:31).
      SIL serves its block page after about 100 requests a run, even at one request every
      five seconds, and the block had cleared by the next run; so each run reads what it can
-     (three hours at most), stops at the first block page, and publishes; the rest stays
+     (90 minutes at most), stops at the first block page, and publishes; the rest stays
      owed (mx_sen_reads) for the next run. Unread history goes first; the last three weeks
      are re-checked after it (first on Sundays, once a day). Like every *-backfill it yields the lock to any scheduled job waiting
      (src/drain.py). Mac Mini only: no GitHub workflow, no mini-check gate.
@@ -24,15 +25,23 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>MX_SENATE_SECONDS</key>
-    <string>10800</string>
+    <string>5400</string>
     <key>JOB_TIMEOUT</key>
-    <string>14400</string>
+    <string>6600</string>
   </dict>
   <key>StartCalendarInterval</key>
   <array>
+    <dict><key>Hour</key><integer>1</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>30</integer></dict>
     <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>30</integer></dict>
     <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>30</integer></dict>
     <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>30</integer></dict>
     <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>30</integer></dict>
   </array>
   <key>StandardOutPath</key>

@@ -1523,7 +1523,7 @@ ON_DEMAND = {
                       "reads a refused or failed morning run left empty; a week "
                       "the morning run was not refused publishes nothing, so no "
                       "cadence is expected; mini_run.sh DMs its failures.",
-    "Mexico Senate backfill": "Mac Mini only (jobs/mx-senate-backfill.sh, 05:30, 11:30, 17:30 and 23:30 "
+    "Mexico Senate backfill": "Mac Mini only (jobs/mx-senate-backfill.sh, every two hours "
                               "since 5 December 2026): the Senate's roll calls from "
                               "Gobernación's SIL, 2009 onwards; SIL's block page ends a run "
                               "early and the rest stays owed, so no cadence is expected.",
