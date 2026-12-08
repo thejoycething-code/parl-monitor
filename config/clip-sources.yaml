@@ -3403,7 +3403,11 @@ us-pa-sen:
   name: Pennsylvania Senate
   status: manual
   route: attached-file
-  host: pasen.gov session video (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Pennsylvania General Assembly's Sliq Harmony archive (site 00328, "Pennsylvania - Recordings"), whose
+    keyless API names each day's "Senate Session" and its HLS (measured 8 December 2026); heard on the Mini on
+    request and found by the chair's recognition (src/us_floor_video.py)
   credit: 'Source: Pennsylvania Senate'
   post_credit: 'Video: Pennsylvania Senate'
   logo: true
@@ -3413,7 +3417,11 @@ us-pa-house:
   name: Pennsylvania House
   status: manual
   route: attached-file
-  host: pahouse.com session video (unverified); PCN is a TV network
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Pennsylvania General Assembly's Sliq Harmony archive (site 00328, "Pennsylvania - Recordings"), whose
+    keyless API names each day's "House Session" and its HLS (measured 8 December 2026); heard on the Mini on
+    request and found by the chair's recognition (src/us_floor_video.py)
   credit: 'Source: Pennsylvania House'
   post_credit: 'Video: Pennsylvania House'
   logo: true
