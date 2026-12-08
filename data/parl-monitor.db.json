@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 6875500544,
+  "bytes": 6875557888,
   "form": "shards",
   "gz_bytes": 161489384,
-  "gz_total_bytes": 1378267755,
-  "manifest_sha256": "72c6b6ac6e7bc1b7be7045412fc455cd48531febb0eaaa1757329e5e6f486b83",
+  "gz_total_bytes": 1378277707,
+  "manifest_sha256": "34b594135b61723e6ce7302cd058c66e87097a9bfe94d31045982a3b019344b2",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-08T08:07:53Z",
-  "sha256": "3b31b4f86155b3c3913550dc66d2797130253bb3dce99cf8f97f373798932a88",
+  "published_utc": "2026-12-08T09:07:31Z",
+  "sha256": "a0bf42f89270e11286d7cbdfa4720d29d101ba6ca0d5684f72bd5cecd9c97a12",
   "shards": {
     "ar": {
       "asset": "store-ar-7d75bc7bef916dbf.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "b649a63d5bff97baf191bdd6518bac85d7fc53c0243431becf6f3539c8eac9cb"
     },
     "runs": {
-      "asset": "store-runs-18703afcc656a4f7.db.gz",
+      "asset": "store-runs-0e8601523c13b37a.db.gz",
       "bytes": 122880,
-      "gz_bytes": 36891,
-      "gz_sha256": "18703afcc656a4f73608a6e7784b36a3d64d980883046457a85d330d001bc4c8",
-      "sha256": "682d6ef59b028f102f9f7a460e55072ec777d335bae9b0031bef95f9c50940ea"
+      "gz_bytes": 36894,
+      "gz_sha256": "0e8601523c13b37aa7a2d538b9c9db9074a6295426950608108951119d4cb653",
+      "sha256": "404d8c7387ce83f875aa716c97c20e810e1760c6e66a57ac1d5e7210beaa7ba5"
     },
     "sk": {
       "asset": "store-sk-df978c239cac64d7.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "31c0b717a51778f219a413918da3fb4f233219f38ddd626a2efc645e450b996d"
     },
     "un": {
-      "asset": "store-un-84223c3fb1ffa691.db.gz",
-      "bytes": 2879488,
-      "gz_bytes": 661132,
-      "gz_sha256": "84223c3fb1ffa691e9ed4c1942e187234d4a4dba3bd1ce7b01a59cf4c1ee3710",
-      "sha256": "afbd8c1e4b8ef7347183c371dce745cee05e166b1d7877b2fb1d1d276c8bad53"
+      "asset": "store-un-55da31a80226d6c6.db.gz",
+      "bytes": 2932736,
+      "gz_bytes": 671081,
+      "gz_sha256": "55da31a80226d6c642077fdb628c02fb2fcde6e300e6cb69b60e636f94cd5c51",
+      "sha256": "563222e0d217ed0786a1bbfd3b47c2542a6093a4cb2b3aad3ea4bf1d8b3a7671"
     },
     "us": {
       "asset": "store-us-1970bce66f1ad02e.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "cbdc5682e8d4b381cb7306b6f282fb2156ca9656e6fe51380acbfc43d5195bb4",
+  "store_sha": "53afda8db289683ed6cd5937d66155099868cf580c83d2a9fdd85b03bba7680f",
   "tables": {
     "_delta_applied": 776,
     "ad_spend": 1360,
@@ -968,8 +968,8 @@
     "uk_petitions": 197,
     "uk_sis": 79,
     "uksc_cases": 328,
-    "un_calendar": 157,
-    "un_documents": 112,
+    "un_calendar": 161,
+    "un_documents": 214,
     "un_votes": 747,
     "upcoming_elections": 34,
     "upr_recommendations": 4804,
