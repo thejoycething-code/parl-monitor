@@ -674,10 +674,10 @@ Found on their own channels but not built, because the sitting checked carried n
 gets none) or no handover heard: Hessen (per-item clips without captions), the Fédération Wallonie-Bruxelles,
 Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
 Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
-the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
+the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores (built 8 December 2026, below), Madeira, NRW (built 8 December 2026, below),
 Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg and Sachsen-Anhalt (both built 8
 December 2026, below), Sachsen,
-Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
+Lombardy, Sicily (a third party only), the Brussels Parliament.
 
 ## California Senate and Assembly by name (6 December 2026)
 
@@ -906,3 +906,32 @@ it, every speech as its own video, labelled with the speaker and party; the play
 (src/regional_video.py, file_clips.regional_floor). Its terms allow playback only, so the speech is clipped
 whole, as broadcast. Tested live: Gordon Köhler, 18 November 2026, 2 min 7 s at 1080p with sound.
 
+
+## Emilia-Romagna from the Assemblea's own archive (8 December 2026)
+
+The Assemblea legislativa's "Attività dall'Aula" page (www.assemblea.emr.it) links its video archive,
+assemblea-emr.concilium.tv. Its API (ctv-api.concilium.tv/v1/index?tenant=assemblea-emr) lists every plenary
+sitting since July 2024, morning and afternoon apart, with the HLS stream and a transcription in which every turn
+names its speaker with its start and stop (src/regional_video.py er_find, file_clips.regional_floor). A speaker's
+consecutive turns are one speech; the longest of the day is clipped, starting at the chair's call. No reuse terms
+of the Assemblea's own found, so fair dealing under Chris's rule of 6 December 2026, credited to the Assemblea.
+
+## Nordrhein-Westfalen from the Landtag's Mediathek (8 December 2026)
+
+The Landtag's Mediathek now answers our fetch (it refused it when first looked at). Its video archive lists every
+recording newest first; a plenary sitting's page has the day's HLS and every speaker with a link of their own,
+whose page starts and ends the player on that speech (src/regional_video.py nw_find,
+file_clips.regional_floor). Asked by name and day, the longest speech is clipped. The Impressum asks consent
+before video is reused in other publications, so this is built under Chris's rule of 5 December 2026 for the
+chambers that want written permission: fair dealing, requested clips only, credited to the Landtag.
+
+## The Azores from the Assembleia's Parlamento online (8 December 2026)
+
+video.alra.pt holds every intervention as a video of its own, searchable by date, each naming its speaker and,
+in its title, the party; the MP4 sits at a fixed address by the asset's id (src/regional_video.py az_find,
+file_clips.regional_floor). Asked by name and day, the longest is clipped whole. "Direitos reservados", no reuse
+terms: fair dealing under Chris's decision for Portugal of 5 December 2026, credited to the Assembleia. Tested
+live: Berto Messias (PS), 25 November 2026, 20 min 43 s.
+
+Not built on 8 December 2026: Schleswig-Holstein (ParlaTV is a live stream only, no archive), Bremen (Vimeo only),
+Sachsen (its robots.txt kept, Chris's exception), Lombardy and Sicily.
