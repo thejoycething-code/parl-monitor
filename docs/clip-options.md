@@ -999,3 +999,28 @@ The Australian states, looked at again the same day for any official route that 
   Irekia link route (a person sends the link).
 - The San Luis Senate's channel (Prensa Senado San Luis) stopped in August 2023, so only older sittings could
   be found there; not wired.
+
+### The remaining US chambers (8 December 2026)
+
+Probed with our user agent from the laptop and the Mini (both reach the internet from the UK):
+
+- **Wired:** Connecticut's House and Senate from CT-N's player pages (ctnplayer.asp?odID=<n>; the date listings
+  answer an empty body, so a day is found by stepping through the ids, about eight a day). Rhode Island's
+  House and Senate from Capitol TV on Cablecast (the home page's embedded show list). The Arkansas House on Sliq
+  (site 00284, "House Meeting"). All are heard on the Mini on request and found by the chair's recognition.
+  CT-N and the Arkansas House ban political advertising use: the clip carries the warning.
+- **Capitol TV's HLS** is byte ranges of one fragmented MP4 per rendition; ffmpeg reading it from the start stops
+  after five seconds, so the Mini hears the audio rendition's own file (1080p_audio.mp4). A cut seeks, and reads
+  the HLS whole.
+- **These refuse connections from our network:** Idaho (lso.legislature.idaho.gov), Illinois (ilga.gov),
+  Massachusetts (malegislature.gov), New Jersey (njleg), Ohio (Ohio Channel, ohiohouse.gov, ohiosenate.gov),
+  Nebraska (nebraskalegislature.gov), Oregon (OLIS), Tennessee (wapp.capitol.tn.gov). DNS resolves; TCP times
+  out. They look US-only. Reaching them from GitHub's US runners would be getting round a network block, so it
+  is not done without Chris's say.
+- **Blocked by a bot check, WAF, key or login (left alone):** Alaska (Gavel Alaska at KTOO: Cloudflare
+  challenge; akleg.gov has no archive video), Texas House (house.texas.gov: Cloudflare block), Indiana
+  (api.iga.in.gov wants a registered key), Montana (Nomad Media API: 401, guest registration), the New York
+  Assembly (Granicus lists every session with a transcript PDF, but its media answers CloudFront 403).
+- **No archive:** Illinois keeps floor video on DVD with the House Clerk (Capitol Fax, 6 January 2026), the
+  American Samoa House has none online (the Fono's channel carries the Senate), and the Tennessee Senate's
+  Digital Tennessee collection is empty.

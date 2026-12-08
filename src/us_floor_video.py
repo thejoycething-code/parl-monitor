@@ -319,6 +319,13 @@ def ri_shows(page, cc, day):
     return sorted(out, key=lambda r: int(r[0]))
 
 
+def marker(cc):
+    """The chair's handover to look for in a heard session: Connecticut's bare "Senator Cohen." and Rhode
+    Island's "Representative Knight, please." as well."""
+    from src import es_youtube as yt
+    return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
+
+
 def hear_url(url):
     """The address the Mini hears a session from. Capitol TV's HLS is byte ranges of one fragmented MP4 per
     rendition, and ffmpeg reading it from the start stops after the first five seconds (8 December 2026; a cut,

@@ -671,6 +671,26 @@ def mark_recognised(words, i):
     return (8, 10) if RECOGNISED.match(_w(words, i)) else None
 
 
+def mark_bare_title(words, i):
+    """Connecticut's chair calls a member by title and surname alone, and the member thanks the chair: "Thank you,
+    Senator Wong. Senator Cohen. Thank you, Madam President" (8 December 2026). The title opens its own sentence
+    and the surname closes it; the member thanked before it is never the one called. Rhode Island's Speaker adds
+    "please" ("Representative Knight, please. Thank you, Mr. Speaker"), and "please vote" is no handover."""
+    raw = lambda k: words[k][1] if 0 <= k < len(words) else ""
+    if _w(words, i) not in ("senator", "representative", "rep") or not (i == 0 or raw(i - 1)[-1:] in ".?!"):
+        return None
+    for n in (1, 2):                    # "Senator Cohen." or "Senator Maher Cohen."
+        if raw(i + n)[-1:] in ".?!":
+            return (0, n) if _w(words, i + n + 1) == "thank" else None
+        if raw(i + n)[-1:] == "," and raw(i + n + 1).lower() == "please.":   # Rhode Island's "Representative
+            return (0, n) if _w(words, i + n + 2) == "thank" else None      # Knight, please. Thank you, Mr. Speaker"
+    return None
+
+
+def mark_recognised_or_bare(words, i):
+    return mark_bare_title(words, i) or mark_recognised(words, i)
+
+
 def mark_called(words, i):
     """The Northern Ireland Speaker: "I call Cara Hunter" (the name after the call, never the member thanked
     before it: "Thank you, Deborah. I call Connie Egan")."""

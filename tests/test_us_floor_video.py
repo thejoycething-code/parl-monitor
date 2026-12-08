@@ -234,6 +234,27 @@ class ConnecticutRhodeIslandArkansasHouse(unittest.TestCase):
                          uv.hear_url("https://capitoltvri.cablecast.tv/vod/12317-v2/vod.m3u8"))
         self.assertEqual("https://x.sliq.net/a/playlist.m3u8", uv.hear_url("https://x.sliq.net/a/playlist.m3u8"))
 
+    def test_connecticut_chair_calls_by_title_alone(self):   # CT-N, Senate, 29 April 2026
+        from src import es_youtube as yt
+        ws = said("Through you Madam President. Thank you, Senator Wong. Senator Cohen. Thank you, Madam President. "
+                  + "Sections 1 and 2 deal with accessible parking placards. " * 20
+                  + "Thank you, Senator Cohen. Senator Hwang. Thank you, Madam President.")
+        got = yt.turns_en(ws, "Christine Cohen", marker=uv.marker("us-ct-sen"))
+        self.assertEqual(1, len(got))
+        self.assertEqual([], yt.turns_en(ws, "Tony Wong", marker=uv.marker("us-ct-sen")))   # thanked, not called
+        self.assertEqual(1, len(yt.turns_en(ws, "Tony Hwang", marker=uv.marker("us-ct-sen"))))
+        self.assertIsNone(uv.marker("us-ar-house"))
+
+    def test_rhode_island_speaker_says_please(self):           # Capitol TV, House, 9 June 2026
+        from src import es_youtube as yt
+        ws = said("Thank you, Chair McIntyre. Representative Knight, please. Thank you, Mr. Speaker. I rise in strong "
+                  + "opposition to this amendment. " * 20 + "Any opposed, please vote red. Representative Sanchez, "
+                  + "please vote. Thank you, Representative Knight. Representative Dawson, please. Thank you, Mr. Speaker.")
+        mark = uv.marker("us-ri-house")
+        self.assertEqual(1, len(yt.turns_en(ws, "Brian Knight", marker=mark)))
+        self.assertEqual([], yt.turns_en(ws, "Anthony Sanchez", marker=mark))
+        self.assertEqual(1, len(yt.turns_en(ws, "Brian Dawson", marker=mark)))
+
     def test_arkansas_house_meeting(self):
         ar = __import__("json").loads(read("ar-20260415.json"))
         self.assertEqual(["House Meeting"], [t for _i, t in uv.floor_events("us-ar-house", ar)])
