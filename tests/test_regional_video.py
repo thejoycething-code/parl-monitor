@@ -1,5 +1,5 @@
-"""The Bundesrat, the Hamburgische Bürgerschaft, the Assembleia Legislativa da Madeira and the Landtage of
-Baden-Württemberg and Sachsen-Anhalt by name, from their own indexes (src/regional_video.py, src/file_clips.regional_floor), on pages
+"""The Bundesrat, the Hamburgische Bürgerschaft, the Assembleias of Madeira and the Azores, the Landtage of
+Baden-Württemberg, Sachsen-Anhalt and Nordrhein-Westfalen and the Assemblea of Emilia-Romagna by name, from their own indexes (src/regional_video.py, src/file_clips.regional_floor), on pages
 read 7 December 2026 (Baden-Württemberg's and Sachsen-Anhalt's 8 December 2026, cut to the parts used)."""
 
 import datetime
@@ -28,6 +28,26 @@ def fake_get(url, data=None, multipart=False):
         return read("hh-sitzung-23-33.html")
     if url == rv.ALRAM_SEARCH and data and data.get("d6") == "20261203;20261203":
         return read("alram-2026-12-03.json")
+    if url == rv.AZ_SEARCH.format(page=1, day="2026-11-25"):
+        return read("az-2026-11-25-1.html")
+    if url == rv.AZ_SEARCH.format(page=2, day="2026-11-25"):
+        return read("az-2026-11-25-2.html")
+    if url.startswith(rv.AZ_BASE + "/Search"):
+        return "<html></html>"
+    if url == rv.NW_LIST.format(page=1):
+        return read("nw-list-1.html")
+    if url.startswith(rv.NW_BASE + "/home/mediathek/archivierte-aufzeichnungen.html"):
+        return ""
+    if url == rv.NW_VIDEO.format(kid="8f9d671d-243d-42cd-a7d4-8a5399a19535"):
+        return read("nw-136.html")
+    if url.startswith(rv.NW_VIDEO.format(kid="8f9d671d-243d-42cd-a7d4-8a5399a19535") + "&top-redner-id="):
+        return read("nw-136-%s.html" % url.rsplit("=", 1)[1])
+    if url == rv.ER_INDEX:
+        return read("er-index.json")
+    if url.startswith("https://media.concilium.tv/assemblea-emr/245_"):
+        return read("er-245-transcription.json")
+    if url.startswith("https://media.concilium.tv/assemblea-emr/"):
+        return "[]"
     if url == rv.ST_BASE + "/archiv":
         return read("st-archiv.html")
     if url == rv.ST_BASE + "/3-sitzungsperide":
@@ -133,6 +153,58 @@ class ByName(unittest.TestCase):
         req = self.clip("clip Boris Weirauch in Baden-Württemberg on 5 November 2026")
         self.assertIn("1:37:01 to 1:47:46 (5 speeches: the longest)", req["found"])    # over both parts
         self.assertTrue(req["source"]["mp4"].endswith("Aufzeichnung_016_1.mp4"))
+
+    def test_emilia_romagna(self):
+        req = self.clip("clip Simona Larghetti in the Emilia-Romagna assembly on 2 December 2026")
+        self.assertEqual(("it-er", "isilive"), (req["country"], req["kind"]))
+        self.assertEqual((816, 1151), (int(req["from_s"]), int(req["to_s"])))
+        self.assertTrue(req["source"]["mp4"].endswith("/hls/index.m3u8"))
+        self.assertEqual("https://assemblea-emr.concilium.tv/video/player/245/20261202171349", req["link"])
+        self.assertIn("Emilia-Romagna", req["settings"]["post_credit"])
+
+    def test_azores(self):
+        req = self.clip("clip Berto Messias in the Azores on 25 November 2026")
+        self.assertEqual(("pt-az", "isilive", "PS"), (req["country"], req["kind"], req["member"]["party"]))
+        self.assertEqual((0.0, 421.0), (req["from_s"], req["to_s"]))
+        self.assertTrue(req["source"]["mp4"].endswith("/video.mp4"))
+        self.assertIn("video.alra.pt/Asset/Details/", req["link"])
+
+    def test_azores_reads_every_page(self):
+        names = [i["name"] for n in (1, 2) for i in rv.az_items(read("az-2026-11-25-%d.html" % n))]
+        self.assertEqual(11, len(names))
+
+    def test_azores_nothing_that_day(self):
+        with self.assertRaises(ValueError) as e:
+            self.clip("clip Berto Messias in the Azores on 26 November 2026")
+        self.assertIn("nothing dated 26 November", str(e.exception))
+
+    def test_nordrhein_westfalen(self):
+        req = self.clip("clip Markus Wagner in the Landtag NRW on 26 November 2026")
+        self.assertEqual(("de-nw", "isilive", "AfD"), (req["country"], req["kind"], req["member"]["party"]))
+        self.assertEqual((300.0, 683.0), (req["from_s"], req["to_s"]))
+        self.assertIn("(2 speeches: the longest)", req["found"])
+        self.assertTrue(req["source"]["mp4"].endswith("/videos/8f9d671d-243d-42cd-a7d4-8a5399a19535/playlist.m3u8"))
+        self.assertTrue(req["link"].endswith("&top-redner-id=22624"))
+
+    def test_nordrhein_westfalen_no_sitting(self):
+        with self.assertRaises(ValueError) as e:
+            self.clip("clip Markus Wagner in Nordrhein-Westfalen on 29 November 2026")
+        self.assertIn("no plenary sitting on 29 November", str(e.exception))
+
+    def test_nordrhein_westfalen_speakers(self):
+        sp = rv.nw_speakers(read("nw-136.html"))
+        self.assertEqual(("André Kuper", "Präsident"), (sp[0]["name"], sp[0]["role"]))
+        self.assertGreater(len(sp), 100)
+
+    def test_emilia_romagna_turns_run_together(self):
+        sp = [s for s in rv.er_speeches(read("er-245-transcription.json"), {"hls": "h", "link": "l"})
+              if s["name"] == "Giancarlo Tagliaferri"]
+        self.assertGreater(sp[0]["to_s"] - sp[0]["from_s"], 700)
+
+    def test_emilia_romagna_no_sitting(self):
+        with self.assertRaises(ValueError) as e:
+            self.clip("clip Simona Larghetti in Emilia-Romagna on 3 December 2026")
+        self.assertIn("no plenary sitting on 3 December", str(e.exception))
 
     def test_baden_wuerttemberg_no_sitting(self):
         with self.assertRaises(ValueError) as e:

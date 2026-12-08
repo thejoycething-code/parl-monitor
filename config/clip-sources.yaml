@@ -716,6 +716,44 @@ de-bw:
     Baden-Württemberg". So played as broadcast: no captions, name plate or logo.
   terms_url: "https://www.landtag-bw.de/de/mediathek/nutzungsbedingungen-fuer-die-mediathek"
 
+de-nw:
+  name: Landtag Nordrhein-Westfalen
+  # 8 December 2026: by name and day from the Landtag's own Mediathek (src/regional_video.py nw_find,
+  # src/file_clips.regional_floor): each speaker's link starts and ends the sitting's HLS on the speech.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Landtag Nordrhein-Westfalen"
+  post_credit: "Video: Landtag Nordrhein-Westfalen"
+  retention_days: 30
+  language: de
+  source: "Mediathek des Landtags Nordrhein-Westfalen (www.landtag.nrw.de/home/mediathek/archivierte-aufzeichnungen.html)"
+  terms: >-
+    The Impressum (read 8 December 2026) asks consent before its video
+    sequences are used in other publications. Built under Chris's rule of
+    5 December 2026 for the chambers that want written permission (fair
+    dealing, requested clips only). Credit the Landtag.
+  terms_url: "https://www.landtag.nrw.de/home/footer/impressum.html"
+
+it-er:
+  name: Assemblea legislativa dell'Emilia-Romagna
+  # 8 December 2026: by name and day from the Assemblea's own video archive (assemblea-emr.concilium.tv,
+  # src/regional_video.py er_find, src/file_clips.regional_floor): each sitting's transcription names every turn.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Assemblea legislativa dell'Emilia-Romagna"
+  post_credit: "Video: Assemblea legislativa dell'Emilia-Romagna"
+  retention_days: 30
+  language: it
+  source: "Assemblea legislativa dell'Emilia-Romagna, its video archive (assemblea-emr.concilium.tv)"
+  terms: >-
+    No reuse terms of the Assemblea's own found (read 8 December 2026). Built
+    under Chris's rule of 6 December 2026 (fair dealing, requested clips only).
+    Credit the Assemblea.
+
 de-st:
   name: Landtag von Sachsen-Anhalt
   # 8 December 2026: by name and day from the Landtag's own video archive (src/regional_video.py,
@@ -734,6 +772,25 @@ de-st:
     Read in the 2026 survey (docs/clip-options.md): playback only. So the
     speech whole, as broadcast: no captions, name plate or logo. Older video
     (to June 2026) is on request from the Landtagsarchiv.
+
+pt-az:
+  name: Assembleia Legislativa da Região Autónoma dos Açores
+  # 8 December 2026, under Chris's fair-dealing decision for Portugal (5 December 2026): by name and day from the
+  # Assembleia's "Parlamento online" (video.alra.pt, src/regional_video.py az_find): every intervention is a
+  # video of its own, so the longest of the day is clipped whole.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  credit: "Video: ALRAA"
+  post_credit: "Video: Assembleia Legislativa da Região Autónoma dos Açores"
+  logo: true
+  retention_days: 30
+  language: pt
+  source: "Assembleia Legislativa dos Açores, Parlamento online (video.alra.pt)"
+  terms: >-
+    "Direitos reservados" on every page; no reuse terms (read 8 December 2026).
+    Clips rest on UK fair dealing (Chris, 5 December 2026, Portugal): short,
+    in context, credited, for reporting and comment.
 
 pt-ma:
   name: Assembleia Legislativa da Região Autónoma da Madeira

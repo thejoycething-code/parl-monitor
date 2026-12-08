@@ -44,7 +44,18 @@ BW_BASE = "https://www.landtag-bw.de"
 BW_LIST = (BW_BASE + "/ajax/filterlist/de/mediathek/videos/videos-508226?noFilterSet=false&noStaticItems=false"
            "&startdate={day}&startfield=dateOfIssue&enddate={day}&endfield=dateOfIssue")
 
-CREDITS = {"de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+ER_INDEX = "https://ctv-api.concilium.tv/v1/index?tenant=assemblea-emr"
+ER_PLAYER = "https://assemblea-emr.concilium.tv/video/player/{cid}/{session}"
+
+NW_BASE = "https://www.landtag.nrw.de"
+NW_LIST = NW_BASE + "/home/mediathek/archivierte-aufzeichnungen.html?page={page}"
+NW_VIDEO = NW_BASE + "/home/mediathek/video.html?kid={kid}"
+
+AZ_BASE = "https://video.alra.pt"
+AZ_SEARCH = AZ_BASE + "/Search?Pag={page}&SrcDateMin={day}&SrcDateMax={day}"
+AZ_MP4 = "https://videoalra.blob.core.windows.net/alraa-assets/{id}/video.mp4"
+
+CREDITS = {"pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -329,3 +340,150 @@ def st_find(asked, day, get=_fetch):
             s["url"], s["seconds"] = st_media(get("%s?videoSessions=videoAjax&videoId=%s" % (url, s["id"])))
         return [s for s in got if s["url"] and s["seconds"]], url
     return None
+
+
+# -- Emilia-Romagna -----------------------------------------------------------------------------------------
+# The Assemblea legislativa's own video archive (assemblea-emr.concilium.tv, linked from www.assemblea.emr.it
+# "Attività dall'Aula"; 8 December 2026): ctv-api's index lists every plenary sitting (morning and afternoon
+# apart) with its HLS and its transcription, each turn named for its speaker with its start and stop in ms.
+
+def er_sittings(index, day):
+    """The index's sittings on `day` -> [{cid, session, hls, transcription, link}], in order."""
+    out = []
+    for x in json.loads(index or "[]"):
+        m, media = x.get("meeting") or {}, x.get("media") or {}
+        if str(m.get("start") or media.get("start") or "")[:10] != day.isoformat() or x.get("status") != "ok":
+            continue
+        if not media.get("hls") or not x.get("transcription") or x.get("emptytranscription"):
+            continue
+        out.append({"cid": str(m.get("id")), "session": str(media.get("session")), "hls": media["hls"],
+                    "transcription": x["transcription"], "start": m.get("start") or media.get("start"),
+                    "link": ER_PLAYER.format(cid=m.get("id"), session=media.get("session"))})
+    return sorted(out, key=lambda s: s["start"])
+
+
+def er_speeches(transcription, sitting):
+    """[{name, party, url, from_s, to_s, link}]: the transcription's turns, a speaker's consecutive turns as one."""
+    rows = []
+    for t in json.loads(transcription or "[]"):
+        name = " ".join(str(t.get("name") or "").split())
+        if not name or t.get("start") is None or t.get("stop") is None:
+            continue
+        lo, hi = t["start"] / 1000.0, t["stop"] / 1000.0
+        if rows and rows[-1]["name"] == name and lo - rows[-1]["to_s"] < 10.0:
+            rows[-1]["to_s"] = max(rows[-1]["to_s"], hi)
+            continue
+        rows.append({"name": name, "party": "", "url": sitting["hls"], "from_s": lo, "to_s": hi,
+                     "link": sitting["link"]})
+    return [r for r in rows if r["to_s"] > r["from_s"]]
+
+
+def er_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day`, the first sitting's player page) or None when the Assemblea sat on
+    no such day."""
+    sittings = er_sittings(get(ER_INDEX), day)
+    if not sittings:
+        return None
+    speeches = []
+    for s in sittings:
+        speeches += er_speeches(get(s["transcription"]), s)
+    return pick(speeches, asked), sittings[0]["link"]
+
+
+# -- Nordrhein-Westfalen ------------------------------------------------------------------------------------
+# The Landtag's Mediathek (www.landtag.nrw.de/home/mediathek/archivierte-aufzeichnungen.html; 8 December 2026):
+# a list of recordings, newest first, each "DD.MM.YYYY -HH:MM <n>. Plenarsitzung - Plenum"; a sitting's page
+# (video.html?kid=<kid>) has the whole day's HLS and every speaker (name, Fraktion) with a link of their own
+# (&top-redner-id=<n>), whose page starts and ends the player on the speech (player.offset({start, end})).
+
+def nw_entries(listing):
+    """[(date, title, kid)] of one list page, in its order."""
+    out = []
+    for art in re.findall(r'<article class="e-multiple-teaser">(.*?)</article>', listing or "", re.S):
+        kid = re.search(r"video\.html\?kid=([0-9a-f-]+)", art)
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", art)).split())
+        when = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", text)
+        if kid and when:
+            out.append((datetime.date(int(when.group(3)), int(when.group(2)), int(when.group(1))), text, kid.group(1)))
+    return out
+
+
+def nw_speakers(page):
+    """[{name, party, role, rid}] of a sitting's page, in order (the chair's turns included)."""
+    rows = []
+    for body, rid in re.findall(r"TEST-REDNER: Redner\{([^}]*)\}\s*-->\s*<a href=\"\?kid=[0-9a-f-]+&(?:amp;)?top-redner-id=(\d+)\"",
+                                page or ""):
+        f = dict(re.findall(r"(\w+)='([^']*)'", body))
+        role = (f.get("funktion") or "").strip()
+        party = (f.get("fraktion") or "").strip()
+        rows.append({"name": " ".join(f.get("name", "").split()), "party": "" if party == "null" else party,
+                     "role": "" if role == "null" else role, "rid": rid})
+    return rows
+
+
+def nw_offset(page):
+    """(start, end) seconds of a speech's page, or None."""
+    m = re.search(r"player\.offset\(\{\s*start:\s*([\d.]+),\s*end:\s*([\d.]+)", page or "")
+    return (float(m.group(1)), float(m.group(2))) if m else None
+
+
+def nw_find(asked, day, get=_fetch, pages=40):
+    """(the asked member's speeches on `day`, the sitting's page) or None when the Mediathek has no plenary
+    sitting that day. The list is read newest first until it passes the day."""
+    kids = []
+    for n in range(1, pages + 1):
+        entries = nw_entries(get(NW_LIST.format(page=n)))
+        if not entries:
+            break
+        kids += [kid for d, title, kid in entries if d == day and "Plenarsitzung" in title]
+        if min(d for d, _t, _k in entries) < day:
+            break
+    if not kids:
+        return None
+    speeches = []
+    for kid in kids:
+        url = NW_VIDEO.format(kid=kid)
+        hls = NW_BASE + "/videos/%s/playlist.m3u8" % kid
+        for s in pick(nw_speakers(get(url)), asked):
+            at = nw_offset(get(url + "&top-redner-id=" + s["rid"]))
+            if at and at[1] > at[0]:
+                speeches.append(dict(s, url=hls, from_s=at[0], to_s=at[1], link=url + "&top-redner-id=" + s["rid"]))
+    return speeches, NW_VIDEO.format(kid=kids[0])
+
+
+# -- the Azores ---------------------------------------------------------------------------------------------
+# The Assembleia Legislativa's "Parlamento online" (video.alra.pt; 8 December 2026): every intervention is a video
+# of its own, searchable by date (SrcDateMin/SrcDateMax, ISO), ten a page, each with its speaker ("Orador:") and
+# a title naming the party ("... do Deputado X do PSD - ..."); the MP4 sits at a fixed address by the asset's id.
+
+def az_items(page):
+    """[{id, name, party, title}] of one search page."""
+    out = []
+    for item in re.findall(r'<div class="videosListContentItem">(.*?)</p>', page or "", re.S):
+        aid = re.search(r"/Asset/Details/([0-9a-f-]{36})", item)
+        who = re.search(r"Orador:</span>(.*?)</span>", item, re.S)
+        title = re.search(r'<h4[^>]*><a [^>]*>(.*?)</a>', item, re.S)
+        if not aid or not who:
+            continue
+        name = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", who.group(1))).replace("\xa0", " ").split())
+        text = " ".join(html.unescape(title.group(1) if title else "").replace("\xa0", " ").split())
+        party = re.search(r"\bd[oa] (CDS-PP|PSD|PCP|PPM|PAN|JPP|CDS|PS|CH|IL|BE)(?![\w-])", text)
+        out.append({"id": aid.group(1), "name": name, "party": party.group(1) if party else "", "title": text})
+    return out
+
+
+def az_find(asked, day, get=_fetch, pages=10):
+    """(the asked member's interventions on `day`, the first one's page) or None when no video is dated that day.
+    Each intervention is clipped whole, so its url is the MP4 and its to_s is left to the probe."""
+    items, seen = [], set()
+    for n in range(1, pages + 1):
+        got = [i for i in az_items(get(AZ_SEARCH.format(page=n, day=day.isoformat()))) if i["id"] not in seen]
+        if not got:
+            break
+        seen.update(i["id"] for i in got)
+        items += got
+    if not items:
+        return None
+    mine = pick(items, asked)
+    return ([dict(i, url=AZ_MP4.format(id=i["id"]), link=AZ_BASE + "/Asset/Details/" + i["id"]) for i in mine],
+            AZ_BASE + "/Asset/Details/" + (mine[0]["id"] if mine else items[0]["id"]))
