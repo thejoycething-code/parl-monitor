@@ -2016,7 +2016,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
-                (ask or heard.ask)(k, {"url": url, "lang": lang},
+                (ask or heard.ask)(k, {"url": getattr(mod, "hear_url", str)(url), "lang": lang},
                                    label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
             except heard.Queued as e:       # every unheard part queued at once; the first message answers
                 queued = queued or e

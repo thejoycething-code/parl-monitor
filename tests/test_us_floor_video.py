@@ -184,5 +184,67 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual("au", fc.named_country("clip Jo Smith in the Australian House of Representatives"))
 
 
+class ConnecticutRhodeIslandArkansasHouse(unittest.TestCase):
+    """CT-N's player pages, Capitol TV's show list and the Arkansas House on Sliq (8 December 2026)."""
+
+    def test_ct_page(self):
+        got = uv.ct_page(read("ct-player-26421.html"))
+        self.assertEqual((datetime.date(2026, 4, 29), "Connecticut House of Representatives April 29th Session"), got[:2])
+        self.assertTrue(got[2].startswith("https://video.ct-n.com/vod/_definst_/OD2026APR27/mp4:HOUSE"))
+        self.assertIsNone(uv.ct_page("<title>CT-N Video Player: </title>"))
+
+    def test_ct_steps_to_the_day_and_reads_around_it(self):
+        pages = {n: read("ct-player-%d.html" % n) for n in (26421, 26422, 26423)}
+        other = read("ct-player-26423.html")      # a committee page: its date moved by the id
+
+        def page(n):
+            if n in pages:
+                return pages[n]
+            day = datetime.date(2026, 4, 29) + datetime.timedelta(days=(n - 26421) // 8)
+            return other.replace("4/30/2026", "%d/%d/%d" % (day.month, day.day, day.year))
+        asked = []
+
+        def get(url):
+            n = int(url.rsplit("=", 1)[1])
+            asked.append(n)
+            return page(n)
+        self.assertEqual(26421, uv.ct_guess(datetime.date(2026, 4, 29)))
+        got = uv.sitting("us-ct-sen", datetime.date(2026, 4, 29), get=get)
+        self.assertEqual(["Connecticut State Senate April 29th Session"], [t for _u, _s, t in got])
+        self.assertIn("SENATE", got[0][0])
+        self.assertEqual(["Connecticut House of Representatives April 29th Session"],
+                         [t for _u, _s, t in uv.sitting("us-ct-house", datetime.date(2026, 4, 29), get=get)])
+        self.assertLess(len(set(asked)), 40)
+
+    def test_ct_guess_beyond_the_anchors(self):
+        self.assertEqual(26500 + 80, uv.ct_guess(datetime.date(2026, 5, 25)))
+        self.assertEqual(25900 - 80, uv.ct_guess(datetime.date(2026, 1, 31)))
+
+    def test_rhode_island_show_list(self):
+        page = read("ri-home-excerpt.html")
+        self.assertEqual([("12318", "Rhode Island Senate: 6-9-2026")], uv.ri_shows(page, "us-ri-sen", datetime.date(2026, 6, 9)))
+        self.assertEqual([("12465", "House of Representatives: 12-1-2026")],
+                         uv.ri_shows(page, "us-ri-house", datetime.date(2026, 12, 1)))
+        self.assertEqual([], uv.ri_shows(page, "us-ri-house", datetime.date(2026, 6, 10)))   # Finance only
+        self.assertEqual("https://capitoltvri.cablecast.tv/vod/12317-v2/vod.m3u8",
+                         uv.sitting("us-ri-house", datetime.date(2026, 6, 9), get=lambda u: page)[0][0])
+
+    def test_rhode_island_heard_from_its_audio_file(self):
+        self.assertEqual("https://capitoltvri.cablecast.tv/vod/12317-v2/1080p_audio.mp4",
+                         uv.hear_url("https://capitoltvri.cablecast.tv/vod/12317-v2/vod.m3u8"))
+        self.assertEqual("https://x.sliq.net/a/playlist.m3u8", uv.hear_url("https://x.sliq.net/a/playlist.m3u8"))
+
+    def test_arkansas_house_meeting(self):
+        ar = __import__("json").loads(read("ar-20260415.json"))
+        self.assertEqual(["House Meeting"], [t for _i, t in uv.floor_events("us-ar-house", ar)])
+
+    def test_named(self):
+        self.assertEqual("us-ct-sen", fc.named_country("clip Martin Looney in the Connecticut Senate on 29 April"))
+        self.assertEqual("us-ri-house", fc.named_country("clip Joe Shekarchi in the Rhode Island House on 9 June"))
+        self.assertEqual("us-ar-house", fc.named_country("clip Jo Smith in the Arkansas House on 14 April"))
+        for cc in ("us-ct-sen", "us-ct-house", "us-ri-sen", "us-ri-house", "us-ar-house"):
+            self.assertIn(cc, uv.HOUSES)
+
+
 if __name__ == "__main__":
     unittest.main()

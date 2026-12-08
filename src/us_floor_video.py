@@ -21,6 +21,16 @@ chair's recognition by name, as Louisiana's is (src/us_la_video.py).
     Floor Session" / "Wisconsin State Assembly Floor Session" post and its Invintus event (acf.event_id); the
     Invintus event API, read with the key the Invintus player carries (src/tvw_video.headers, as for TVW),
     gives the session's MP4. WisconsinEye forbids political use: the clip carries that warning.
+  * Connecticut from CT-N (8 December 2026): ct-n.com's date listings answer an empty body, but each player page
+    (ctnplayer.asp?odID=<n>) names its programme ("Connecticut House of Representatives April 29th Session",
+    "Connecticut State Senate April 29th Session"), "Recorded On: 4/29/2026" and the HLS (video.ct-n.com, Wowza).
+    The ids rise with the date (about eight a day), so a day is found by stepping from an estimate and reading
+    the pages around it. CT-N forbids use in political advertising or communication: the clip carries that
+    warning.
+  * Rhode Island from Capitol TV on Cablecast (8 December 2026): capitoltvri.cablecast.tv's home page lists every
+    show in an embedded list ({"showId": "12318", "title": "Rhode Island Senate: 6-9-2026", ...}; the House's
+    are "House of Representatives: 12-1-2026"); a show's HLS is /vod/<id>-v2/vod.m3u8. The show pages sit behind
+    AWS WAF's challenge and are not read.
 
 Measured 7 December 2026 (tests/fixtures/us_floor_video/).
 """
@@ -31,6 +41,7 @@ import datetime
 import html
 import json
 import re
+import time
 
 SLIQ = {
     "us-co-house": ("https://sg001-harmony.sliq.net", "00327", r"^Colorado House \d{4} Legislative Day"),
@@ -47,6 +58,7 @@ SLIQ = {
     "us-ia-house": ("https://sg001-harmony.sliq.net", "00285", r"^House in Session$"),
     "us-ia-sen": ("https://sg001-harmony.sliq.net", "00285", r"^Senate in Session$"),
     "us-ar-sen": ("https://sg001-harmony.sliq.net", "00284", r"^Senate Floor Session$"),
+    "us-ar-house": ("https://sg001-harmony.sliq.net", "00284", r"^House Meeting$"),     # 8 December 2026
     "us-nm-house": ("https://sg001-harmony.sliq.net", "00293", r"^House - Chamber Meeting\b"),
     "us-nm-sen": ("https://sg001-harmony.sliq.net", "00293", r"^Senate Chamber$"),
     "us-nd-house": ("https://video.ndlegis.gov", "", r"^House Floor Session$"),
@@ -59,7 +71,18 @@ WI_CLIENT = "2789595964"
 WI_FLOOR = {"us-wi-sen": "Wisconsin State Senate Floor Session", "us-wi-asm": "Wisconsin State Assembly Floor Session",
             "us-wi-house": "Wisconsin State Assembly Floor Session"}
 AZ_FLOOR = {"us-az-house": ("House", ("6656", "5575")), "us-az-sen": ("Senate", ("5587",))}
-HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
+CTN = "https://ct-n.com/ctnplayer.asp?odID=%d"
+CT_FLOOR = {"us-ct-house": r"^Connecticut House of Representatives .*\bSession\b",
+            "us-ct-sen": r"^Connecticut State Senate .*\bSession\b"}
+CT_ANCHORS = ((25900, datetime.date(2026, 2, 10)), (26200, datetime.date(2026, 3, 19)),
+              (26421, datetime.date(2026, 4, 29)), (26500, datetime.date(2026, 5, 15)))
+CT_PER_DAY = 8.0
+RI_HOME = "https://capitoltvri.cablecast.tv/"
+RI_FLOOR = {"us-ri-house": "House of Representatives", "us-ri-sen": "Rhode Island Senate"}
+HOUSES = {"us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
+          "us-ar-house": "Arkansas House of Representatives",
+          "us-ct-house": "Connecticut House of Representatives", "us-ct-sen": "Connecticut State Senate",
+          "us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
           "us-tx-sen": "Texas Senate", "us-az-house": "Arizona House of Representatives",
           "us-az-sen": "Arizona Senate", "us-wi-sen": "Wisconsin Senate", "us-wi-asm": "Wisconsin State Assembly",
           "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
@@ -220,6 +243,94 @@ def wi_sitting(cc, day, get, event=_wi_event):
     return out
 
 
+# --- Connecticut (CT-N) ----------------------------------------------------------------------------------------
+
+def ct_guess(day):
+    """An odID near the day: between the measured anchors, or on from the nearest at about eight a day."""
+    a = CT_ANCHORS
+    for (i0, d0), (i1, d1) in zip(a, a[1:]):
+        if d0 <= day <= d1:
+            return int(i0 + (i1 - i0) * (day - d0).days / max(1, (d1 - d0).days))
+    i, d = a[0] if day < a[0][1] else a[-1]
+    return int(i + (day - d).days * CT_PER_DAY)
+
+
+def ct_page(page):
+    """(recorded date, title, hls) of a CT-N player page, or None when it has no programme."""
+    t = re.search(r"<title>CT-N Video Player:\s*(.*?)</title>", page, re.S)
+    r = re.search(r"Recorded On:(?:&nbsp;|\s)*(\d{1,2})/(\d{1,2})/(\d{4})", page)
+    h = re.search(r"file:\s*'(https://video\.ct-n\.com/[^']+?\.m3u8)'", page)
+    if not (t and r):
+        return None
+    return (datetime.date(int(r.group(3)), int(r.group(1)), int(r.group(2))),
+            html.unescape(t.group(1)).strip(), h.group(1) if h else None)
+
+
+def ct_sitting(cc, day, get, hops=8, around=14):
+    """The chamber's floor sessions on the day: step from the estimate by the dates the pages give, then read
+    the pages around the first one on the day."""
+    seen = {}
+
+    def read(n):
+        if n not in seen:
+            if get is _get:
+                time.sleep(1)        # one page a second: CT-N is a small public-affairs site
+            try:
+                seen[n] = ct_page(get(CTN % n))
+            except OSError:
+                seen[n] = None
+        return seen[n]
+
+    n = ct_guess(day)
+    for _ in range(hops):
+        got = read(n) or read(n + 1)
+        if not got:
+            n += 2
+            continue
+        off = (day - got[0]).days
+        if off == 0:
+            break
+        n += int(off * CT_PER_DAY) or (1 if off > 0 else -1)
+    else:
+        if not any(v and v[0] == day for v in seen.values()):
+            return []
+    hits = [k for k, v in seen.items() if v and v[0] == day] or [n]
+    lo, hi = min(hits) - around, max(hits) + around
+    pat = re.compile(CT_FLOOR[cc], re.I)
+    out = []
+    for k in range(lo, hi + 1):
+        v = read(k)
+        if v and v[0] == day and v[2] and pat.search(v[1]):
+            out.append((v[2], None, v[1]))
+    return out
+
+
+# --- Rhode Island (Capitol TV) ---------------------------------------------------------------------------------
+
+def ri_shows(page, cc, day):
+    """[(show id, title)] of the chamber's floor sessions on the day in the show list Capitol TV's home page
+    carries ({"showId": "12318", "title": "Rhode Island Senate: 6-9-2026", ...}; its tiles show only some)."""
+    want = "%s: %d-%d-%d" % (RI_FLOOR[cc], day.month, day.day, day.year)
+    out = []
+    for sid, title in re.findall(r'"showId":"(\d+)","title":"((?:[^"\\]|\\.)*)"', page):
+        title = html.unescape(title).strip()
+        if re.match(re.escape(want) + r"(?:\b|$)", title) and (sid, title) not in out:
+            out.append((sid, title))
+    return sorted(out, key=lambda r: int(r[0]))
+
+
+def hear_url(url):
+    """The address the Mini hears a session from. Capitol TV's HLS is byte ranges of one fragmented MP4 per
+    rendition, and ffmpeg reading it from the start stops after the first five seconds (8 December 2026; a cut,
+    which seeks, reads it whole): its sound is heard from the audio rendition's own file instead."""
+    m = re.match(r"(%svod/\d+-v2/)vod\.m3u8$" % re.escape(RI_HOME), url)
+    return m.group(1) + "1080p_audio.mp4" if m else url
+
+
+def ri_sitting(cc, day, get):
+    return [("%svod/%s-v2/vod.m3u8" % (RI_HOME, sid), None, title) for sid, title in ri_shows(get(RI_HOME), cc, day)]
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -232,6 +343,10 @@ def sitting(cc, day, get=_get):
         return az_sitting(cc, day, get)
     if cc in WI_FLOOR:
         return wi_sitting(cc, day, get)
+    if cc in CT_FLOOR:
+        return ct_sitting(cc, day, get)
+    if cc in RI_FLOOR:
+        return ri_sitting(cc, day, get)
     raise KeyError(cc)
 
 
