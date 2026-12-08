@@ -28,6 +28,14 @@ def fake_get(url, data=None, multipart=False):
         return read("hh-sitzung-23-33.html")
     if url == rv.ALRAM_SEARCH and data and data.get("d6") == "20261203;20261203":
         return read("alram-2026-12-03.json")
+    if url == rv.SN_OVERVIEW.format(page=1):
+        return read("sn-overview-1.html")
+    if url == rv.SN_SITTING.format(sid="2551"):
+        return read("sn-2551.html")
+    if url == rv.SN_SPEECH.format(vid="202611053017"):
+        return read("sn-speech-202611053017.html")
+    if url.startswith(rv.SN_BASE):
+        return ""
     if url == rv.AZ_SEARCH.format(page=1, day="2026-11-25"):
         return read("az-2026-11-25-1.html")
     if url == rv.AZ_SEARCH.format(page=2, day="2026-11-25"):
@@ -161,6 +169,21 @@ class ByName(unittest.TestCase):
         self.assertTrue(req["source"]["mp4"].endswith("/hls/index.m3u8"))
         self.assertEqual("https://assemblea-emr.concilium.tv/video/player/245/20261202171349", req["link"])
         self.assertIn("Emilia-Romagna", req["settings"]["post_credit"])
+
+    def test_sachsen(self):
+        req = self.clip("clip Thomas Löser in the Sächsischer Landtag on 5 November 2026")
+        self.assertEqual(("de-sn", "isilive", "BÜNDNISGRÜNE"), (req["country"], req["kind"], req["member"]["party"]))
+        self.assertEqual((3027.0, 3134.0), (req["from_s"], req["to_s"]))
+        self.assertTrue(req["source"]["mp4"].endswith("smil:20261105.smil/playlist.m3u8"))
+        self.assertTrue(req["link"].endswith("videoeinzelbeitrag/202611053017"))
+
+    def test_sachsen_sittings_by_date(self):
+        rows = rv.sn_sittings(read("sn-overview-1.html"))
+        self.assertEqual((datetime.date(2026, 11, 4), "2552"), rows[1])
+
+    def test_sachsen_is_not_sachsen_anhalt(self):
+        self.assertEqual("de-st", fc.named_country("clip X in Sachsen-Anhalt"))
+        self.assertEqual("de-sn", fc.named_country("clip X in Sachsen"))
 
     def test_azores(self):
         req = self.clip("clip Berto Messias in the Azores on 25 November 2026")

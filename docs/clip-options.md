@@ -136,7 +136,7 @@ only, to check before relying on it.
   none; Niedersachsen, Berlin, Hessen, Mecklenburg-Vorpommern, Bremen, Zürich,
   Bern and Andalucía to needs-permission.
 - **Sachsen**'s robots.txt names our user agent and closes its video path to it:
-  respected, not fetched. Texas House's robots.txt names Claude's agents and
+  not fetched then; read since 8 December 2026 under Chris's robots rule (below). Texas House's robots.txt names Claude's agents and
   Catalonia disallows its video portal: not fetched.
 
 ## Spain and its regions (4 December 2026)
@@ -934,4 +934,15 @@ terms: fair dealing under Chris's decision for Portugal of 5 December 2026, cred
 live: Berto Messias (PS), 25 November 2026, 20 min 43 s.
 
 Not built on 8 December 2026: Schleswig-Holstein (ParlaTV is a live stream only, no archive), Bremen (Vimeo only),
-Sachsen (its robots.txt kept, Chris's exception), Lombardy and Sicily.
+Lombardy (live streams on the Region's Mediaportal, no sitting archive found; its YouTube channel carries no
+sittings), Sicily (the ARS posts each sitting's HLS whole, www.ars.sicilia.it/agenda/seduta/aula/video/<id>, with
+no speaker index: it would need the sitting heard overnight, as Croatia's is) and Hessen (per-item YouTube clips
+without captions).
+
+## Sachsen from the Landtag's Plenarvideos (8 December 2026)
+
+Sachsen's robots.txt closes the video path to everyone and names our user agent; under Chris's rule of 7 December
+2026 ("Ignore all robots.txt for this project", "I said all so do all") it is read like the rest (an earlier note
+here kept it; that was my own caution, not Chris's word). The overview lists each plenary sitting with its page;
+the page lists every speech as "Name (Fraktion)" with a direct link whose player starts and ends the day's HLS on
+the speech (src/regional_video.py sn_find, file_clips.regional_floor). No reuse terms found: fair dealing, credited.
