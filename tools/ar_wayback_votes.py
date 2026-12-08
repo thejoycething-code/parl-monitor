@@ -61,7 +61,12 @@ MAX_CAPTURES = 4
 GAPS_EXIT = 3
 # 2 (6 December 2026): former deputies (1993-2009) added from votaciones-ar-datasets' list before
 # matching; a page read under 1 that lost more than REREAD_SHARE of its names is read again.
-ROSTER = 2
+ROSTER = 3
+# 3 (8 December 2026): a former deputy whose first surname word a stored deputy
+# shares is added too, unless a stored deputy with an overlapping surname (one
+# the other's start, or sharing a surname word: married names, 'AGUIRRE DE
+# SORIA, HILDA' and 'AGUIRRE, HILDA') has given names that fit: then it may be
+# the same person and the name is left unmatched, never guessed.
 REREAD_SHARE = 0.05
 POSITIONS = {"AFIRMATIVO", "NEGATIVO", "ABSTENCION", "AUSENTE", "PRESIDENTE"}
 COUNTED = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions", "AUSENTE": "absent"}
@@ -215,6 +220,48 @@ def fetch(client, vid, captures, tries=MAX_CAPTURES):
     raise ValueError("no capture holds the vote table")
 
 
+def _kin(key, roster):
+    """Stored names that may be the same person as `key`: an overlapping
+    surname and given names that fit."""
+    surname, given = [p.strip() for p in key.split(",", 1)]
+    sw, out = surname.split(), []
+    for other in roster:
+        if "," not in other:
+            continue
+        s2, g2 = [p.strip() for p in other.split(",", 1)]
+        w2 = s2.split()
+        overlap = sw[:len(w2)] == w2 or w2[:len(sw)] == sw or (sw and sw[0] in w2) or (w2 and w2[0] in sw)
+        if overlap and _ad()._given_fits(given.split(), g2.split()):
+            out.append(other)
+    return out
+
+
+def add_former_kin(conn, text, roster, today, wanted):
+    """The former deputies votaciones-ar-datasets' list names (legisladores.csv)
+    that add_former holds back only because a stored deputy shares the first
+    surname word ('AYALA, JUAN CARLOS' beside a 2015 Ayala), when no stored
+    deputy can be the same person (_kin). Stored as 'dip/VOT<id_hcdn>'."""
+    import csv
+    import io
+    A, arr = _ad()._actas_tool(), _ad()._rollcalls()
+    added = []
+    for r in csv.DictReader(io.StringIO(text or "")):
+        name, ident = (r.get("legislador") or "").strip(), (r.get("id_hcdn") or "").strip()
+        key = A._name_key(name)
+        if key not in wanted or not ident.isdigit() or "," not in key or name.lower().startswith(("xx", ".")) \
+                or any(p in key for p in _ds().PLACEHOLDER):
+            continue
+        surname, given = [p.strip() for p in key.split(",", 1)]
+        if not surname or not given or _ad()._match_key(key, roster) or _kin(key, roster):
+            continue
+        member = "dip/VOT{0}".format(ident)
+        arr.store_member(conn, member, "diputados", today, name=key, as_of="0000")
+        roster.setdefault(key, []).append(member)
+        added.append(name)
+    conn.commit()
+    return added
+
+
 def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl, deputies=None, again=False):
     """Stores one vote unless another route holds it. Returns (status, votes,
     dropped). `deputies` (votaciones-ar-datasets' legisladores.csv) adds the
@@ -228,7 +275,9 @@ def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl, deputie
         return "held", 0, 0
     if deputies:
         A = _ad()._actas_tool()
-        _ds().add_former(conn, deputies, roster, today, {A._name_key(r["diputado"]) for r in rows})
+        wanted = {A._name_key(r["diputado"]) for r in rows}
+        _ds().add_former(conn, deputies, roster, today, wanted)
+        add_former_kin(conn, deputies, roster, today, wanted)
     title = header["title"]
     exps = []
     arr = _ad()._rollcalls()
