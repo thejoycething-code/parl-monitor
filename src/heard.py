@@ -130,8 +130,17 @@ def _audio(source, wav, ffmpeg):
     """The sitting's sound as 16 kHz mono WAV."""
     url = source.get("url")
     if source.get("youtube"):
+        # 8 December 2026: the stream's own address (-g) answers ffmpeg 403 (it is bound to yt-dlp's session),
+        # so yt-dlp fetches the sound itself and ffmpeg reads the file
+        import glob
         from src import es_youtube as yt
-        url = yt._run(["-g", "-f", "ba/b", "https://www.youtube.com/watch?v=%s" % source["youtube"]]).split()[0]
+        folder = os.path.dirname(wav)
+        yt._run(["-f", "ba/b", "-o", os.path.join(folder, "source.%(ext)s"),
+                 "https://www.youtube.com/watch?v=%s" % source["youtube"]], timeout=4 * 3600)
+        got = sorted(glob.glob(os.path.join(folder, "source.*")))
+        if not got:
+            raise OSError("yt-dlp fetched no sound for %s" % source["youtube"])
+        url = got[0]
     subprocess.run([ffmpeg, "-v", "error", "-y", "-user_agent", _ua(), "-i", url, "-vn", "-ac", "1", "-ar", "16000",
                     wav], check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL)
 

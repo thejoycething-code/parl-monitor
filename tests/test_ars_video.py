@@ -86,6 +86,26 @@ class Chair(unittest.TestCase):
         self.assertGreater(got[0][1] - got[0][0], 40)
 
 
+class HeardTwentyFifthNovember(unittest.TestCase):
+    """The chair's calls as heard on 25 November 2026."""
+
+    def test_calls_and_thanks(self):
+        ws = words("Chiesto di intervenire l 'onorevole Venezia. Prego. Grazie Presidente " + "parla " * 60 +
+                   "Grazie, onorevole Venezia. Prego, onorevole Giambona. Grazie " + "parla " * 30)
+        got = yt.turns_en(ws, "Sebastiano Venezia", marker=yt.mark_facolta)
+        self.assertEqual(1, len(got))
+        lo, hi = got[0]
+        end = av.thanked(ws, "Sebastiano Venezia", lo, hi)
+        self.assertLess(end, hi)
+        self.assertEqual("Grazie,", ws[int(end) - 1][1])
+        self.assertEqual(1, len(yt.turns_en(ws, "Mario Giambona", marker=yt.mark_facolta)))
+
+    def test_thanks_is_no_call(self):
+        ws = words("Grazie, onorevole Campo. Grazie Assessore. Onorevole Catanzaro. Grazie Presidente")
+        self.assertIsNone(yt.mark_facolta(ws, 1))
+        self.assertIsNotNone(yt.mark_facolta(ws, 5))
+
+
 class Floor(unittest.TestCase):
     TEXT = "clip Roberta Schillaci in the Sicilian Assembly on 25 November"
 

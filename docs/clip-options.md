@@ -959,3 +959,31 @@ Mini when first asked for (src/heard.py), and the speaker found by the chair's h
 - Hessen: the Landtag's own channel posts each agenda item as a video of its own ("Änderung der Hessischen
   Bauordnung - 12.11.2026 - 81. Plenarsitzung"), uncaptioned. A request queues every item of the day at once
   (es_youtube.HEAR_ALL), so one wait hears the sitting; the German chair's "Das Wort hat ..." marks the turn.
+
+Found on the first live run (8 December 2026): every sitting asked for from YouTube had failed to be heard,
+because ffmpeg was handed the stream address from yt-dlp's `-g`, and YouTube answered 403 to it (the address is
+tied to yt-dlp's own session). yt-dlp now downloads the sound itself and ffmpeg reads the file. Sicily's
+question-time chair seldom says "Ne ha facoltà". The calls actually heard were "Prego, onorevole Lavardera",
+"Chiesto di intervenire l'onorevole Venezia" and "Grazie Assessore. Onorevole Catanzaro.". A turn now ends at
+the chair's "Grazie, onorevole Venezia", so the Assessore's answer that follows is not included.
+
+## More regions and the territories (8 December 2026)
+
+Built from each chamber's own YouTube channel (PR #982): Extremadura ("Tiene usted la palabra"), Calabria and
+Veneto (captioned, "la parola"), Lazio and Molise (uncaptioned: heard on request), Yukon and the Northwest
+Territories (captioned; the Speaker's "Member for Riverdale South" matched to the territorial roster). Tested
+live: Linda Moen in the Yukon Legislative Assembly, 25 November 2026.
+
+The Australian states, looked at again the same day for any official route that does not refuse us:
+
+- Western Australia, the ACT and the Northern Territory put their sites behind a firewall that refuses our
+  fetch (Azure WAF, 403) from the laptop and the Mini alike, and Tasmania's chamber pages sit behind
+  Cloudflare's browser check. None of them is worked around. media.parliament.tas.gov.au itself answers, but
+  only links to those pages.
+- South Australia's video on demand is for registered users (its terms, Media-VOD-Users-TCs-30-Jan-2024), and
+  its YouTube channel carries only first speeches. No account is made.
+- NSW points to its YouTube channel, which holds committee hearings and occasional sittings, not each day's.
+- Victoria's own channel posts every Question Time of both Houses whole (e.g. "Question Time: Legislative
+  Assembly - 24 September 2026"), uncaptioned. This is the next one to build: heard on request, with the
+  Speaker's call by electorate matched to a Wikipedia roster as Queensland's is. It waits for the new
+  Parliament elected on 28 November 2026, because the archive's members are the old Assembly's.
