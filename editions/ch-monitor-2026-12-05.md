@@ -18,10 +18,10 @@ _Nationalrat and Ständerat. Edition 11, covering 29 November 2026 to 5 December
 | When | Where | What | Issue |
 |---|---|---|---|
 | Wed 16 Dec | CANTON SZ | [Petition Ursula Marty e.a.: Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der e-ID](https://www.sz.ch/behoerden/kantonsrat/kantonsratssitzungen/sitzung.html/8756-8758-8799-9204-9206/sitzung_guid/ec12608c263f47558daae60512ecf373), petition, Kantonsrat | free speech and civil liberties |
-| Wed 16 Dec | CANTON BL | [Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des Dolmetschereinsatzes an Baselbieter Schulen](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=fa985d05faab4538aa596087d462d2df), chamber business, Landrat | parental rights and education |
+| Wed 16 Dec | CANTON BL | [Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des Dolmetschereinsatzes an Baselbieter Schulen](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=fa985d05faab4538aa596087d462d2df), chamber business, Landrat. *The Basel-Landschaft cantonal parliament considers making German acquisition binding for parents of school-age children and restricting interpreter use at local schools, relevant to parental rights and education.* | parental rights and education |
 | Wed 16 Dec | CANTON GL | [Änderung des Einführungsgesetzes zum Bundesgesetz über Familienzulagen](https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238), bill stage, Landrat | marriage and family |
-| Thu 17 Dec | CANTON GE | [Projet de loi du Conseil d'Etat modifiant la loi sur les allocations familiales (LAF) (J 5 10)](https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152), bill stage, Grand Conseil | marriage and family |
-| Thu 17 Dec | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152), motion, Grand Conseil | surrogacy and embryology |
+| Thu 17 Dec | CANTON GE | [Projet de loi du Conseil d'Etat modifiant la loi sur les allocations familiales (LAF) (J 5 10)](https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152), bill stage, Grand Conseil. *Geneva Grand Council takes up on 17 December a Council of State bill amending the Family Allowances Act (LAF), bearing on family policy.* | marriage and family |
+| Thu 17 Dec | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152), motion, Grand Conseil. *Geneva Grand Council is due to debate on 17 December the health committee's report on a resolution asking the Federal Assembly to allow medically assisted reproduction for single women, relevant to embryology policy.* | surrogacy and embryology |
 
 ## Petitions
 
@@ -38,7 +38,7 @@ _Nationalrat and Ständerat. Edition 11, covering 29 November 2026 to 5 December
 
 *15 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/ch/bills.html).*
 
-> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 7 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -79,23 +79,26 @@ Leading:
 
 ### Questions
 
-- **Question** · 26.8188 · 3 Dec · parental rights and education · tier 1
-  *Fehlendes Instrument für die Umsetzung der Tabakprodukteverodnung bei Schweizer Medien*
-  Question for the Fragestunde 26.8188, submitted by Rechsteiner Thomas in the Nationalrat. Status: “Eingereicht”.
-  No answer yet.
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188)
 - **Question** · 26.8166 · 2 Dec · marriage and family · tier 1
   *Umsetzung Individualbesteuerung*
   Question for the Fragestunde 26.8166, submitted by Hug Roman in the Nationalrat. Status: “Eingereicht”.
+  _Judge 2/3: Fragestunde question on implementing individual taxation, which bears on how married couples are taxed; the Federal Council's answer will show timelines and any commitments._
   French title: *Mise en œuvre de l’imposition individuelle*
   No answer yet.
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268166)
 - **Question** · 26.8068 · 30 Nov · religious freedom · tier 1
   *Katar: Wahrung der Menschenrechte, insbesondere im Fall der Bahá’í. Wie steht es um die Religionsfreiheit dieser Gemeinschaft?*
   Question for the Fragestunde 26.8068, submitted by Fehlmann Rielle Laurence in the Nationalrat. Status: “Eingereicht”.
+  _Judge 2/3: Fragestunde question on Bahá'í religious freedom in Qatar; the Federal Council's answer will show whether Switzerland raises the case with Doha._
   French title: *Qatar : respect des droits de l’homme, notamment concernant les Baha’is. Quelle liberté de religion pour cette communauté ?*
   No answer yet.
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068)
+- **Question** · 26.8188 · 3 Dec · parental rights and education · tier 1
+  *Fehlendes Instrument für die Umsetzung der Tabakprodukteverodnung bei Schweizer Medien*
+  Question for the Fragestunde 26.8188, submitted by Rechsteiner Thomas in the Nationalrat. Status: “Eingereicht”.
+  _Judge 1/3: Asks how Swiss media tobacco advertising rules will be enforced without an instrument. Background only; watch whether the answer proposes online age verification._
+  No answer yet.
+  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268188)
 - **Question** · 26.8108 · 2 Dec · free speech and civil liberties · tier 2
   *KI-Konvention und besserer Schutz des geistigen Eigentums?*
   Question for the Fragestunde 26.8108, submitted by Müller-Altermatt Stefan in the Nationalrat. Status: “Eingereicht”.
@@ -129,32 +132,35 @@ Leading:
 
 ### Said in the chamber
 
+- **Debate** · debate-e9294e8ad0ce · 3 Dec · parental rights and education, marriage and family, surrogacy and embryology · tier 1
+  *24.419: Kinder unverheirateter Eltern. Für eine gemeinsame elterliche Sorge ab der Geburt*
+  6 speeches on our ground (Ständerat), each matched in its own words: Gapany Johanna, Chassot Isabelle, Fässler Daniel, Jositsch Daniel, Sommaruga Carlo, Caroni Andrea.
+  _Judge 2/3: Second-chamber debate on automatic joint parental authority for unmarried parents, with six speeches on filiation; the Ständerat vote will set the family-law terms._
+  Gapany Johanna (RL/FR): Johanna Gapany argued that children of unmarried parents should receive joint parental authority automatically from birth, as married parents do, without waiting for a wider reform (“...c'est l'intérêt de l'enfant. La question est donc simple : une fois le lien de filiation juridiquement établi, exist…”)
+  Chassot Isabelle (M-E/FR): Isabelle Chassot argued that automatic joint parental authority should be examined within the wider revision of filiation law, because it affects other sensitive questions (“Avec l'attribution automatique de l'autorité parentale conjointe, si l'on n'arrivait pas à examiner aussi toutes les au…”)
+  Fässler Daniel (M-E/AI): Daniel Fässler reported the committee's decision not to proceed with the Nantermod parliamentary initiative and urged a critical look at what it actually requires (“...Frau verheiratet und wurde das Kind nach den Bestimmungen des schweizerischen Fortpflanzungsmedizingesetzes durch ei…”)
+  Jositsch Daniel (FRAKTIONSLOS/ZH): Daniel Jositsch argued that the mother should hold parental authority first in a dispute, as maternity is certain, with the child's welfare as the guide (“Ich bitte Sie zunächst zu bedenken, welchen Zweck das Familienrecht, das Abstammungsrecht im konkreten Fall hat. Es kom…”)
+  Sommaruga Carlo (S/GE): Argues that unmarried parents are treated differently although around 30 per cent of children are now born outside marriage, and joint parental authority should not need bureaucratic steps (“...juste vous rappeler, comme cela a été dit en commission, que la question de l'autorité parentale hors mariage ne fai…”)
+  Caroni Andrea (RL/AR): Argues that unmarried parents should share joint custody by default, as a mother's refusal to sign a declaration leaves sole custody until the child and adult protection authority rules (“...Bundesrat ist: Es ist die Erarbeitung der rechtlichen Grundlagen für ein modernes Abstammungsrecht. Mit der Motion h…”)
+  [Source](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83344)
 - **Debate** · debate-120d73c0850f · 3 Dec · sex-based rights, prostitution and trafficking · tier 1
   *26.041: Voranschlag 2027 mit integriertem Aufgaben- und Finanzplan 2028-2030*
   9 speeches on our ground (Nationalrat) on 1 Dec, 2 Dec, 3 Dec, each matched in its own words: Funiciello Tamara, Bürgin Yvonne, Andrey Gerhard, Stettler Thomas.
-  Funiciello Tamara (S/BE) (1 Dec): “...Kürzungen im EDI rückgängig zu machen und ganze 360 000 für die Koordination der Istanbul-Konvention gegen Gewalt an Frauen. 100 Millionen Franken also für Gleichstellung, Kaufkraft und Klima, die alle im errechneten Überschuss Platz haben.”
-  Funiciello Tamara (S/BE) (2 Dec): “...Millionen zur Verfügung stehen, während um die Mittel für die Umsetzung der Istanbul-Konvention, die Mittel für den Schutz der vulnerabelsten Personen oder auch zur Bekämpfung von Krankheiten bei Menschen hart gekämpft werden muss und diese je...”
-  Bürgin Yvonne (M-E/ZH) (3 Dec): “...geht. Deshalb unterstützen wir, dass die zusätzlichen Ressourcen auch in den Finanzplanjahren 2028-2030 wieder aufgenommen werden. Auch bei der Bekämpfung von Menschenhandel und Extremismus braucht es Kontinuität statt einer Stop-and-go-Politik.”
-  Funiciello Tamara (S/BE) (3 Dec): “Nun noch zu meinem Einzelantrag: Die Schweiz hat die Istanbul-Konvention ratifiziert. Damals hat sie sich verpflichtet, eine Stelle zu bezeichnen, die den Kampf gegen Gewalt an Frauen zwischen Bund, Kantonen, Gemeinden und Fachstellen koordiniert....”
-  Funiciello Tamara (S/BE) (3 Dec): “Herr Hess, wir haben im Jahr 2017 die Istanbul-Konvention ratifiziert, die Konvention gegen geschlechterbezogene sexualisierte und häusliche Gewalt. Die Umsetzung der Istanbul-Konvention wird von einer Delegation des Europarates kontrolliert. Dieses...”
-  Funiciello Tamara (S/BE) (3 Dec): “...25. November erschien. In diesem sagt Grevio, das Aufsichtsorgan der Umsetzung der Istanbul-Konvention, dass es uns in dieser Koordinationsstelle an Ressourcen fehlt. Wir brauchen diese Ressourcen, um Bund, Kantone, Gemeinden und eben auch NGO...”
+  _Judge 1/3: Budget debate speeches call for restoring CHF 360,000 for Istanbul Convention coordination. A funding fight, not a legislative change; background for our Swiss gender-policy monitoring._
+  Funiciello Tamara (S/BE) (1 Dec): The member argued that the centre-right majority is cutting personnel, education, international cooperation and climate spending while increasing army funding despite budget surpluses (“...Kürzungen im EDI rückgängig zu machen und ganze 360 000 für die Koordination der Istanbul-Konvention gegen Gewalt an…”)
+  Funiciello Tamara (S/BE) (2 Dec): Argues that funds for bluetongue disease are readily available while funding for the Istanbul Convention on violence against women and for vulnerable people is contested and sometimes rejected (“...Millionen zur Verfügung stehen, während um die Mittel für die Umsetzung der Istanbul-Konvention, die Mittel für den…”)
+  Bürgin Yvonne (M-E/ZH) (3 Dec): Yvonne Bürgin argued that additional resources should stay in the 2028 to 2030 financial plan, and that fighting trafficking and extremism needs continuity, not stop-and-go policy (“...geht. Deshalb unterstützen wir, dass die zusätzlichen Ressourcen auch in den Finanzplanjahren 2028-2030 wieder aufge…”)
+  Funiciello Tamara (S/BE) (3 Dec): Tamara Funiciello argued that budget cuts in areas without lobbies, such as disease surveillance, should be reversed, and raised an individual motion on the federal equality office (“Nun noch zu meinem Einzelantrag: Die Schweiz hat die Istanbul-Konvention ratifiziert. Damals hat sie sich verpflichtet,…”)
+  Funiciello Tamara (S/BE) (3 Dec): Tamara Funiciello argued that Switzerland's implementation of the Istanbul Convention is inadequate for lack of resources, citing GREVIO monitoring (“Herr Hess, wir haben im Jahr 2017 die Istanbul-Konvention ratifiziert, die Konvention gegen geschlechterbezogene sexual…”)
+  Funiciello Tamara (S/BE) (3 Dec): Tamara Funiciello argued that Switzerland has too little prevention, counselling and shelter places for women facing violence, and that protection depends on the canton they live in (“...25. November erschien. In diesem sagt Grevio, das Aufsichtsorgan der Umsetzung der Istanbul-Konvention, dass es uns…”)
   And 3 more speech(es) on our ground in this debate, in the store.
   [Source](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83355)
 - **Debate** · debate-758562607fd9 · 3 Dec · sex-based rights · tier 1
   *26.047: Übereinkommen der Internationalen Arbeitsorganisation Nr. 190 und Nr. 191. Genehmigung*
   1 speech on our ground (Ständerat), each matched in its own words: Rieder Beat.
-  Rieder Beat (M-E/VS): “Bei einem weiteren Fall der Istanbul-Konvention war es ähnlich. 2017 hiess es in diesem Saal - ich war auch dabei -, für die Ratifikation brauche es keine Gesetzesrevision, weil sie bereits in allen Punkten durch die Schweiz erfüllt sei. Drei Jahre...”
+  _Judge 1/3: Approval of ILO conventions 190 and 191; the Istanbul Convention remark recalls a past debate, not a live proposal. Background only._
+  Rieder Beat (M-E/VS): Beat Rieder argued that the debate is about whether the Federal Supreme Court or a UN committee has the last word on labour law, and opposed approving the ILO conventions (“Bei einem weiteren Fall der Istanbul-Konvention war es ähnlich. 2017 hiess es in diesem Saal - ich war auch dabei -, fü…”)
   [Source](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83334)
-- **Debate** · debate-e9294e8ad0ce · 3 Dec · parental rights and education, marriage and family, surrogacy and embryology · tier 1
-  *24.419: Kinder unverheirateter Eltern. Für eine gemeinsame elterliche Sorge ab der Geburt*
-  6 speeches on our ground (Ständerat), each matched in its own words: Gapany Johanna, Chassot Isabelle, Fässler Daniel, Jositsch Daniel, Sommaruga Carlo, Caroni Andrea.
-  Gapany Johanna (RL/FR): “...c'est l'intérêt de l'enfant. La question est donc simple : une fois le lien de filiation juridiquement établi, existe-t-il encore une raison de distinguer les parents mariés des parents non mariés ? La question peut être posée autrement : est-on...”
-  Chassot Isabelle (M-E/FR): “Avec l'attribution automatique de l'autorité parentale conjointe, si l'on n'arrivait pas à examiner aussi toutes les autres questions dans le cadre de la révision du droit de la filiation, il appartiendrait à la maman d'agir devant l'autorité...”
-  Fässler Daniel (M-E/AI): “...Frau verheiratet und wurde das Kind nach den Bestimmungen des schweizerischen Fortpflanzungsmedizingesetzes durch eine Samenspende gezeugt, so gilt die Ehefrau der Mutter als der andere Elternteil. Besteht das Kindesverhältnis von Gesetzes wegen...”
-  Jositsch Daniel (FRAKTIONSLOS/ZH): “Ich bitte Sie zunächst zu bedenken, welchen Zweck das Familienrecht, das Abstammungsrecht im konkreten Fall hat. Es kommt nur im Konfliktfall zum Einsatz. Wenn die Eltern einverstanden sind, können sie irgendeine Lösung wählen: gemeinsame elterliche...”
-  Sommaruga Carlo (S/GE): “...juste vous rappeler, comme cela a été dit en commission, que la question de l'autorité parentale hors mariage ne faisait pas partie du programme de la révision globale du droit de la filiation. Cela n'a pas été prévu. Aujourd'hui, avec le vote...”
-  Caroni Andrea (RL/AR): “...Bundesrat ist: Es ist die Erarbeitung der rechtlichen Grundlagen für ein modernes Abstammungsrecht. Mit der Motion haben wir drei spezifische Punkte mit in Auftrag gegeben; das Anliegen der parlamentarischen Initiative ist dort nicht speziell...”
-  [Source](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83344)
 
 ### Watchlist
 
@@ -248,7 +254,7 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Cantonal agendas marked bl, gl, so, sz: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-12-05, 0 in the window, 0 on our ground (gov docs last read 2026-12-05: as 184 listed, 1 on our ground; nsb 499 listed, 1 on our ground; vl 48 listed, 0 on our ground).
-- Big dates are rows the free session judge scored 3 (3 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (5 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 5 December 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc mx --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/mx_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 5 procedural (evidence only), 16 need reading, 0 confirmed (0 automatically). 47 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 5 procedural (evidence only), 18 need reading, 0 confirmed (0 automatically). 51 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -55,6 +55,8 @@ Counts: 1 proposed, 5 procedural (evidence only), 16 need reading, 0 confirmed (
 
 - `sen-66-5036730-5037499` 2026-03-11 Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley G [other]: The kind of vote could not be read from its wording ('Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General par'): read the question put, then write yea/nay.
 - `sen-65-4752143-4752491` 2024-04-25 Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancion [other]: The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para Prevenir, Sancionar y Errad'): read the question put, then write yea/nay.
+- `sen-65-4515597-4516238` 2023-03-15 Con proyecto de decreto que reforma el artículo 205-Bis y se adiciona un Capítulo IX al Título Octavo del Códi [other]: The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el artículo 205-Bis y se adiciona un Capítulo IX al Título Octavo del Código Penal F'): read the question put, then write yea/nay.
+- `sen-65-4495375-4497360` 2023-02-21 Con proyecto de decreto que adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sanci [other]: The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sancionar y Err'): read the question put, then write yea/nay.
 - `dip-64-158` 2019-04-30 DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA DE PROHIB [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/1090: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA D
   - Meaning: **A favor** = yes approved the decree banning child marriage by reforming and repealing parts of the Federal Civil Code, both in general and in its articles; **En contra** = no opposed the decree banning child marriage by reforming and repealing parts of the Federal Civil Code, both in general and in its articles. _(read by the free session judge)_
 - `dip-64-23` 2018-11-28 DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 64/373: CitizenGO's position on 'DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA 
@@ -91,6 +93,10 @@ Counts: 1 proposed, 5 procedural (evidence only), 16 need reading, 0 confirmed (
 - `dip-66-298` 2026-09-22 DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS
 - `dip-66-281` 2026-04-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO
 - `sen-65-4747012-4748987` 2024-04-23 Con proyecto de decreto que adiciona un tercer párrafo al artículo 314 y un tercer párrafo al artículo 1144 de
+- `sen-65-4659050-4661551` 2023-11-22 Con proyecto de decreto que reforma y adiciona disposiciones de la Ley General de Cultura y Derechos Culturale
+- `sen-65-4614309-4616752` 2023-10-03 Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y proced
+- `sen-65-4492760-4493358` 2023-02-15 Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración.
+- `sen-65-4490717-4491674` 2023-02-14 Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración.
 - `dip-64-734` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
 - `dip-64-733` 2021-04-13 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE DO
 - `dip-64-709` 2021-03-25 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 2 Y 28 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO 

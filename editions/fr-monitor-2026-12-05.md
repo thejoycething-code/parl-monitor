@@ -16,8 +16,8 @@ _Assemblée nationale and Sénat. Edition 12, covering 29 November 2026 to 5 Dec
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 16 Dec | ASSEMBLÉE NATIONALE | [audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917), Commission des affaires culturelles et de l'éducation | free speech and civil liberties |
-| Wed 6 Jan | ASSEMBLÉE NATIONALE | [Débat sur la liberté d’expression, le pluralisme et la régulation des médias](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145), Séance publique | free speech and civil liberties |
+| Wed 16 Dec | ASSEMBLÉE NATIONALE | [audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917), Commission des affaires culturelles et de l'éducation. *The Culture and Education Committee of the National Assembly hears Martin Ajdari, president of the audiovisual and digital communication regulator Arcom, on its 2025 activity report and current topics, relevant to free speech.* | free speech and civil liberties |
+| Wed 6 Jan | ASSEMBLÉE NATIONALE | [Débat sur la liberté d’expression, le pluralisme et la régulation des médias](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145), Séance publique. *National Assembly public sitting on 6 January 2027 holds a debate on freedom of expression, media pluralism and media regulation, relevant to free speech and civil liberties.* | free speech and civil liberties |
 
 ## Key questions
 
@@ -25,12 +25,12 @@ _Assemblée nationale and Sénat. Edition 12, covering 29 November 2026 to 5 Dec
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 1 Dec | ASSEMBLÉE NATIONALE | [QE 20044](https://questions.assemblee-nationale.fr/q17/17-20044QE.htm), M. Thibault Bazin (DR): *Recommandations de bonne pratique relatives à l'aide à mourir* | to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées |
-| Tue 1 Dec | ASSEMBLÉE NATIONALE | [QE 20114](https://questions.assemblee-nationale.fr/q17/17-20114QE.htm), M. Gabriel Tomatis (RN): *Abandon et profanation des cimetières français en Algérie* | to Ministère de l’Europe et des affaires étrangères |
+| Tue 1 Dec | ASSEMBLÉE NATIONALE | [QE 20044](https://questions.assemblee-nationale.fr/q17/17-20044QE.htm), M. Thibault Bazin (DR): *Recommandations de bonne pratique relatives à l'aide à mourir* | On 1 December Thibault Bazin (DR) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about recommendations of good practice relating to assisted dying (aide à mourir); no answer is recorded. The question bears on the guidance that governs assisted dying in France. |
 | Thu 26 Nov | ASSEMBLÉE NATIONALE | [SEQ26111392S](https://www.senat.fr/questions/base/2026/qSEQ26111392S.html), M. Alexis Robin (Les Républicains): *Recrudescence des actes antichrétiens et protection des lieux de culte* | Alexis Robin (Les Républicains) asked the Interior Ministry about the rise in anti-Christian acts and the protection of places of worship. No answer is recorded yet; the question bears on religious freedom, as it concerns the safety of places of worship. |
 | Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19856](https://questions.assemblee-nationale.fr/q17/17-19856QE.htm), Mme Virginie Duby-Muller (DR): *Évolution du régime juridique de l'instruction en famille* | Virginie Duby-Muller (DR) asked the Education Ministry about the evolution of the legal framework for home education. No answer is recorded yet; the question bears on parental rights and education, and on religious freedom. |
 | Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19938](https://questions.assemblee-nationale.fr/q17/17-19938QE.htm), M. Jean-Louis Thiériot (DR): *Progression des actes antichrétiens en France en 2025* | Jean-Louis Thiériot (DR) asked the Interior Ministry about the increase in anti-Christian acts in France in 2025. No answer is recorded yet; the question bears on religious freedom, as it concerns these acts. |
-| Thu 19 Nov | ASSEMBLÉE NATIONALE | [SEQ26111058G](https://www.senat.fr/questions/base/2026/qSEQ26111058G.html), M. Michel Laugier (UCI): *Liberté de la presse* | to Culture; answered 19 Nov by Ministère de la culture: “Nous ne l'accepterons jamais, parce que c'est de la liberté de la presse qu'il s'agit et parce que celle-ci est l'une des conditions de notre démocratie.” |
+| Thu 19 Nov | ASSEMBLÉE NATIONALE | [SEQ26111058G](https://www.senat.fr/questions/base/2026/qSEQ26111058G.html), M. Michel Laugier (UCI): *Liberté de la presse* | On 19 November Michel Laugier (UCI) put a question to the government, addressed to Culture, on press freedom (Liberté de la presse), which the record shows as answered the same day, without giving the content of the answer. The question bears on free speech and civil liberties. |
+| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19685](https://questions.assemblee-nationale.fr/q17/17-19685QE.htm), Mme Gabrielle Cathala (LFI-NFP): *Perspectives d'évolution du cadre légal du DPI-A* | Gabrielle Cathala (LFI-NFP) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about prospects for changing the legal framework for preimplantation genetic diagnosis for aneuploidies (DPI-A); no answer is recorded yet. It concerns possible changes to the rules on testing embryos before implantation, which bears on embryology. |
 
 ## Petitions
 
@@ -74,16 +74,16 @@ _Assemblée nationale and Sénat. Edition 12, covering 29 November 2026 to 5 Dec
 
 *6 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/fr/bills.html).*
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 29 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**34 item(s) on our ground**: 14 recorded votes, 1 new item, 7 petitions and consultations, 4 questions, 8 debates; none watched.
+**32 item(s) on our ground**: 14 recorded votes, 1 new item, 7 petitions and consultations, 4 questions, 6 debates; none watched.
 
 Leading:
 - Recorded vote: *Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma…* (surrogacy and embryology)
+- Debate: *Autorisation du diagnostic préimplantatoire des aneuploïdies dans le cadre d’une assistance médicale à la procréation* (abortion, assisted dying, religious freedom, marriage and family, surrogacy and embryology)
 - Petition or consultation: *Pour une République protectrice, une laïcité réaffirmée et une France respectueuse de la dignité humaine* (free speech and civil liberties, religious freedom)
-- Petition or consultation: *Créer une carte d'identité Multi usages Biométrique en France* (free speech and civil liberties)
 - Petition or consultation: *Pour une révision de la loi de 1905 : la laïcité face aux évolutions religieuses et aux exigences de la République* (free speech and civil liberties, religious freedom)
 - Petition or consultation: *Pour une GPA encadrée en France : couples d'hommes, hommes seuls, femmes qui ne peuvent pas porter un enfant* (marriage and family, surrogacy and embryology)
 
@@ -91,6 +91,7 @@ Leading:
 
 - **14 recorded votes on one item** · 2 Dec to 2 Dec · surrogacy and embryology
   *Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation*
+  _Judge 3/3: Recorded vote to delete Article 1 failed 24 to 110, so the bill extending embryo screening to single women and unmarried couples advances. Work the RN split, 17 to 12._
   - **Decisive vote** (2 Dec): *l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).*
     Assemblée nationale, scrutin 10285, on dossier DLR5L17N55079
     Meaning: **Pour** = to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
@@ -131,20 +132,15 @@ Leading:
 - **Petition or consultation** · an:i-7851 · 5 Dec · free speech and civil liberties, religious freedom · tier 1
   *Pour une République protectrice, une laïcité réaffirmée et une France respectueuse de la dignité humaine*
   Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: New French petition on secularism, dignity and speech on hate content has no signatures yet; 100,000 are needed for a debate. Watch for any call to restrict religious expression._
   Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 7 November 2026, closes 19 June 2029.
   In its own words: “L'objectif serait de défendre un principe fondamental : la liberté de chacun s'arrête là où commence”
   [Source](https://petitions.assemblee-nationale.fr/initiatives/i-7851)
-- **Petition or consultation** · an:i-8228 · 5 Dec · free speech and civil liberties · tier 1
-  *Créer une carte d'identité Multi usages Biométrique en France*
-  Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
-  Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
-  Dates: opened 19 November 2026, closes 19 June 2029.
-  In its own words: “Cette carte fusionne plusieurs documents administratifs. Elle regroupe, outre l'identité, le numéro”
-  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8228)
 - **Petition or consultation** · an:i-8249 · 5 Dec · free speech and civil liberties, religious freedom · tier 1
   *Pour une révision de la loi de 1905 : la laïcité face aux évolutions religieuses et aux exigences de la République*
   Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: Petition to revise the 1905 separation law around laïcité and religious change; no signatures yet, but 100,000 would put freedom of conscience before the Conférence des présidents._
   Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 21 November 2026, closes 19 June 2029.
   In its own words: “Liberté de conscience : liberté de TOUTES les consciences ? La loi du 9 décembre 1905 relative à”
@@ -152,6 +148,7 @@ Leading:
 - **Petition or consultation** · an:i-8343 · 5 Dec · marriage and family, surrogacy and embryology · tier 1
   *Pour une GPA encadrée en France : couples d'hommes, hommes seuls, femmes qui ne peuvent pas porter un enfant*
   Petition (Commission des affaires sociales): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: Petition for regulated surrogacy covering male couples and single men, with one signature so far; no debate yet, but it signals pressure to legalise surrogacy in France._
   Signatures: 1; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 28 November 2026, closes 19 June 2029.
   In its own words: “Depuis le 16 novembre 2026, l'Assurance maladie écrit à tous les Français de 29 ans pour leur parler”
@@ -159,6 +156,7 @@ Leading:
 - **Petition or consultation** · an:i-8377 · 1 Dec · free speech and civil liberties · tier 1
   *Pour la suppression de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom) et le transfert de ses missions techniques.*
   Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: A petition to abolish Arcom, the audiovisual and digital regulator, has zero signatures and needs 100,000 online to force a debate. Watch it against online-safety rules._
   Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 1 December 2026, closes 19 June 2029.
   In its own words: “Mesdames, Messieurs les Députés, ​Créée le 1er janvier 2022 par la fusion du Conseil supérieur de l”
@@ -166,10 +164,19 @@ Leading:
 - **Petition or consultation** · an:i-8207 · 5 Dec · marriage and family · tier 2
   *PROPOSITION DE REFORME POUR RENFORCER LE FINANCEMENT DES RETRAITES*
   Petition (Commission des affaires sociales): new in this edition. Status: “Enregistrée”.
+  _Judge 1/3: Pension-funding petition with zero of 100,000 signatures; its divorce asset-sharing text is marginal to marriage policy, so background until it gains traction._
   Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 18 November 2026, closes 19 June 2029.
   In its own words: “Dès lors qu'un divorce a été prononcé, mettant fin à toute communauté de vie et entraînant le partag”
   [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8207)
+- **Petition or consultation** · an:i-8228 · 5 Dec · free speech and civil liberties · tier 1
+  *Créer une carte d'identité Multi usages Biométrique en France*
+  Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
+  _Judge 1/3: Petition for a merged biometric identity card with two signatures and no debate in sight; background on state data collection, not yet a campaign trigger._
+  Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
+  Dates: opened 19 November 2026, closes 19 June 2029.
+  In its own words: “Cette carte fusionne plusieurs documents administratifs. Elle regroupe, outre l'identité, le numéro”
+  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-8228)
 - **Petition or consultation** · an:i-8381 · 1 Dec · marriage and family · tier 2
   *Pour la loi contre le mariage de OQTF*
   Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
@@ -183,13 +190,9 @@ Leading:
 - **Question** · QE 20044 · 1 Dec · assisted dying · tier 1
   *Recommandations de bonne pratique relatives à l'aide à mourir*
   Written question from M. Thibault Bazin (DR) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
+  _Judge 2/3: A written question asks the health ministry about good-practice guidance for assisted dying. No reply yet; any published guidance will shape implementation, so track the answer._
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-20044QE.htm)
-- **Question** · QE 20114 · 1 Dec · religious freedom · tier 1
-  *Abandon et profanation des cimetières français en Algérie*
-  Written question from M. Gabriel Tomatis (RN) to Ministère de l’Europe et des affaires étrangères; no answer recorded yet.
-  No answer yet.
-  [Source](https://questions.assemblee-nationale.fr/q17/17-20114QE.htm)
 - **Question** · SEQ261210997 · 3 Dec · sex-based rights · tier 2
   *Accès à l'aide universelle d'urgence pour les victimes de violences conjugales commises à l'étranger*
   Written question (Sénat) from Mme Sophie Briante Guillemont (RDSE) to Travail et solidarités; no answer recorded yet.
@@ -200,61 +203,63 @@ Leading:
   Written question from M. Thibault Bazin (DR) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-20043QE.htm)
+- **Question** · QE 20114 · 1 Dec · religious freedom · tier 1
+  *Abandon et profanation des cimetières français en Algérie*
+  Written question from M. Gabriel Tomatis (RN) to Ministère de l’Europe et des affaires étrangères; no answer recorded yet.
+  _Judge 1/3: The question concerns neglected French graves in Algeria, a heritage and diplomacy matter. The religious freedom link is indirect; background only._
+  No answer yet.
+  [Source](https://questions.assemblee-nationale.fr/q17/17-20114QE.htm)
 
 ### Said in the chamber
 
-- **Debate** · debate-84808d17f2c5 · 3 Dec · abortion, parental rights and education · tier 1
-  *Reconnaissance de l’origine professionnelle du cancer du sein*
-  1 speech on our ground, each matched in its own words: Mme Mathilde Panot.
-  Mme Mathilde Panot (LFI-NFP): “...années. Elles n’avaient ni le droit d’ouvrir un compte bancaire, ni accès à la contraception, ni autorité parentale conjointe, ni égalité salariale, ni droit à l’avortement, ni souveraineté sur leur corps. Le viol conjugal n’a été reconnu comme...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N086.xml)
-- **Debate** · debate-b0fe84e27be4 · 3 Dec · gender medicine and children · tier 1
-  *Faire contribuer davantage les héritiers les plus fortunés*
-  1 speech on our ground, each matched in its own words: M. Tristan Lahais.
-  M. Tristan Lahais (ECOS), rapporteur: “...actions qui nous permettront de relever les grands défis qui nous attendent - la transition écologique, le vieillissement, l’intelligence artificielle. (Applaudissements sur quelques bancs du groupe EcoS.) Sans fiscalité sur l’héritage, c’est une...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N087.xml)
 - **Debate** · debate-f758b2093105 · 2 Dec · abortion, assisted dying, religious freedom, marriage and family, surrogacy and embryology · tier 1
   *Autorisation du diagnostic préimplantatoire des aneuploïdies dans le cadre d’une assistance médicale à la procréation*
   99 speeches on our ground, each matched in its own words: Mme Constance de Pélichy, Mme Stéphanie Rist, M. Frédéric Valletoux, Mme Nicole Dubré-Chirat, Mme Sarah Legrain, M. Romain Eskenazi, M. Patrick Hetzel, Mme Léa Balage El Mariky and others.
-  Mme Constance de Pélichy (LIOT), rapporteure de la commission des affaires sociales: “...préimplantatoire des aneuploïdies consiste à prélever quelques cellules d’un embryon conçu in vitro pour en analyser les chromosomes et prioriser le transfert des embryons ne présentant pas ces anomalies.Ce diagnostic ne garantit ni une...”
-  Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: “...il n’y aurait pas matière à débattre, mais, dans la mesure où il concerne l’embryon, son analyse génétique et les critères susceptibles de déterminer son transfert, il touche au cœur même des enjeux de bioéthique.Le DPI-A soulève d’abord des...”
-  M. Frédéric Valletoux (HOR), président de la commission des affaires sociales: “...montré que le recours au DPI-A faisait passer le taux de fausses couches après une fécondation in vitro de 39 % à moins de 3 %.Un autre aspect de l’opposition au DPI-A consiste dans la crainte d’une fuite en avant, d’une tendance vers l’eugénisme....”
-  Mme Nicole Dubré-Chirat (EPR): “...éthiques.La proposition de loi s’appuie d’ailleurs sur les états généraux de la bioéthique de 2026, qui indiquent que la technique du DPI-A ne peut être envisagée que dans des situations cliniques précises.Il est de notre responsabilité...”
-  Mme Sarah Legrain (LFI-NFP): “...diagnostic.D’autres veulent que nous abordions ce débat dans la prochaine loi de bioéthique. La belle affaire ! Il faudrait donc attendre 2030, et un texte comprenant des dizaines d’articles portant par exemple sur la gestation pour autrui (GPA)....”
-  M. Romain Eskenazi (SOC): “...de faire une interruption médicale de grossesse parce qu’on lui a implanté un embryon porteur d’une trisomie 21. Elle a eu le droit, jusqu’à trois mois, de faire des tests pour vérifier si son fœtus, donc son enfant, qui grandit dans son ventre,...”
+  _Judge 3/3: Embryo selection for aneuploidy is being debated as a bill extending IVF access. This goes to the core of embryo protection; mobilise supporters before the text moves._
+  Mme Constance de Pélichy (LIOT), rapporteure de la commission des affaires sociales: Argues that the bill, which would authorise preimplantation diagnosis for aneuploidies, aims to recognise the suffering of women who have had repeated pregnancy losses (“...préimplantatoire des aneuploïdies consiste à prélever quelques cellules d’un embryon conçu in vitro pour en analyser…”)
+  Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: The minister argued that the suffering of couples after repeated failed assisted reproduction treatment must be heard, and that the hope behind the bill is legitimate (“...il n’y aurait pas matière à débattre, mais, dans la mesure où il concerne l’embryon, son analyse génétique et les cr…”)
+  M. Frédéric Valletoux (HOR), président de la commission des affaires sociales: The committee chair argued that the bill answers the pain of women facing repeated failures in assisted reproduction, where most embryo transfers do not result in birth (“...montré que le recours au DPI-A faisait passer le taux de fausses couches après une fécondation in vitro de 39 % à mo…”)
+  Mme Nicole Dubré-Chirat (EPR): The member argued that the bill meets a legitimate expectation by letting people in assisted reproduction benefit from advances in medicine and genetics where these improve their care (“...éthiques.La proposition de loi s’appuie d’ailleurs sur les états généraux de la bioéthique de 2026, qui indiquent qu…”)
+  Mme Sarah Legrain (LFI-NFP): The member argued against waiting for the next bioethics law, noting that half of failures are caused by chromosomal anomalies that France's only authorised assessment cannot detect (“...diagnostic.D’autres veulent que nous abordions ce débat dans la prochaine loi de bioéthique. La belle affaire ! Il f…”)
+  M. Romain Eskenazi (SOC): The member argued that the bill would reduce miscarriages, which cause lasting psychological suffering, and described the situation as institutional suffering (“...de faire une interruption médicale de grossesse parce qu’on lui a implanté un embryon porteur d’une trisomie 21. Ell…”)
   And 93 more speech(es) on our ground in this debate, in the store.
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N085.xml)
-- **Debate** · debate-68b7e99316d1 · 1 Dec · assisted dying, free speech and civil liberties, religious freedom, surrogacy and embryology · tier 1
-  *Interdiction de la cession d’animaux de compagnie dans les foires, salons et autres manifestations*
-  5 speeches on our ground, each matched in its own words: Mme Elsa Faucillon, Mme Gabrielle Cathala, Mme Anne-Laure Blin, M. Ian Boucard, M. Arnaud Saint-Martin.
-  Mme Elsa Faucillon (GDR): “...dans son droit dès 1850. À ces chiffres s’ajoute la réalité des fourrières, où l’euthanasie demeure trop souvent le seul horizon de l’animal, faute qu’il ait été réclamé par son propriétaire.Nous saluons donc la visée originelle du texte, ainsi que...”
-  Mme Gabrielle Cathala (LFI-NFP): “...Mme Le Pen en présence d’animaux. La seule chose que vous avez à dire concerne l’abattage rituel, sur lequel vous vous arrêtez par islamophobie. Vous ne proposez strictement rien concernant la maltraitance animale ! (Applaudissements sur les bancs...”
-  Mme Anne-Laure Blin (DR): “...les humains.En 2021, un texte sur les rapports avec les animaux et un autre sur la bioéthique avaient été examinés la même semaine. De la même manière, nous examinons cette semaine ce grand texte de défense des animaux, sur lequel nous avons passé...”
-  M. Ian Boucard (DR), rapporteur: “...pas toujours raison. Ce n’est pas parce que vous êtes opposée au texte sur la bioéthique, que nous examinerons vraisemblablement demain, qu’on ne peut pas défendre les chiens, les chats et les autres animaux de compagnie. Vous avez rappelé à...”
-  M. Arnaud Saint-Martin (LFI-NFP): “...ses arrière-pensées racistes, notamment antisémite et islamophobe, s’agissant de l’abattage rituel. (Applaudissements sur les bancs du groupe LFI-NFP. - Exclamations sur les bancs du groupe RN.) La pseudo-défense des animaux par le RN trie entre les...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N083.xml)
-- **Debate** · debate-b76a3d807a97 · 1 Dec · religious freedom · tier 1
-  *Questions au gouvernement: Attentats de Trappes et de La Verrière*
-  1 speech on our ground, each matched in its own words: Mme Laurence Gardet.
-  Mme Laurence Gardet (RN): “Vous oubliez les actes antichrétiens !”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml)
 - **Debate** · debate-ce3971359d4a · 1 Dec · abortion, sex-based rights, parental rights and education · tier 1
   *Questions au gouvernement: Journée mondiale de lutte contre le VIH/sida*
   2 speeches on our ground, each matched in its own words: M. Andy Kerbrat, Mme Aurore Bergé.
-  M. Andy Kerbrat (LFI-NFP): “...reste inégalement accessible, l’injection préventive n’est pas généralisée, la contraception et l’éducation sexuelle sont attaquées, et les associations, héritières de quarante-cinq ans de luttes féministes et LGBTQI, sont asphyxiées par...”
-  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: “...combattre. Cela passe par l’éducation et l’information, notamment par les cours d’éducation à la vie affective et relationnelle et à la sexualité (Evars). Il faut aussi la combattre en favorisant l’accès aux soins : nous sommes trop souvent alertés...”
+  _Judge 2/3: The minister defends sex and relationship education (Evars) as the answer to HIV, while the left attacks contraception and sex education. Parental rights in schools are contested; track the Evars rollout._
+  M. Andy Kerbrat (LFI-NFP): Andy Kerbrat argues that HIV prevention is collapsing, with PrEP unevenly available, contraception and sex education under attack and associations choked by austerity (“...reste inégalement accessible, l’injection préventive n’est pas généralisée, la contraception et l’éducation sexuelle…”)
+  Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: The minister argued that prejudice and discrimination against people living with HIV persist despite medical progress, and that education and access to care must tackle serophobia (“...combattre. Cela passe par l’éducation et l’information, notamment par les cours d’éducation à la vie affective et re…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml)
 - **Debate** · debate-90fc97aeaade · 30 Nov · marriage and family · tier 1
   *Assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement*
   3 speeches on our ground, each matched in its own words: Mme Caroline Yadan, Mme Colette Capdevielle.
-  Mme Caroline Yadan (EPR), rapporteure de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République: “...à la lumière de ces échanges que nous avons élaboré, avec plusieurs praticiens du droit de la famille, un amendement de réécriture globale qui a été adopté à une très large majorité par la commission des lois. Je remercie tout particulièrement les...”
-  Mme Colette Capdevielle (SOC): “...des enfants. Nous rappelons tous les jours qu’il faut faire perdurer la coparentalité et que l’intérêt supérieur de l’enfant commande qu’il conserve des liens avec ses deux parents, lesquels doivent aussi, en fonction de leurs possibilités...”
-  Mme Caroline Yadan (EPR), rapporteure: “...(Unaf), à l’Association française des familles monoparentales, à l’Institut du droit de la famille et du patrimoine - je remercie ses membres présents dans les tribunes du public -, au Conseil national des barreaux, aux magistrats et aux Avocats...”
+  _Judge 2/3: A cross-party rewrite of child maintenance for single parents stresses joint parenting and the child's ties to both parents. Family-law text to track as it moves to the Senate._
+  Mme Caroline Yadan (EPR), rapporteure de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République: The member argued that the law penalises unpaid maintenance but not a parent who voluntarily gives up contact, and proposed correcting this by taking contact time into account (“...à la lumière de ces échanges que nous avons élaboré, avec plusieurs praticiens du droit de la famille, un amendement…”)
+  Mme Colette Capdevielle (SOC): Colette Capdevielle argues that single mothers face systemic precarity, including unemployment at double the rate of mothers in couples, poverty, housing discrimination and exhaustion (“...des enfants. Nous rappelons tous les jours qu’il faut faire perdurer la coparentalité et que l’intérêt supérieur de…”)
+  Mme Caroline Yadan (EPR), rapporteure: Caroline Yadan argues that the bill corrects an injustice by attaching a financial consequence to unexercised visiting rights, without obliging anyone to use them (“...(Unaf), à l’Association française des familles monoparentales, à l’Institut du droit de la famille et du patrimoine…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N080.xml)
+- **Debate** · debate-68b7e99316d1 · 1 Dec · assisted dying, free speech and civil liberties, religious freedom, surrogacy and embryology · tier 1
+  *Interdiction de la cession d’animaux de compagnie dans les foires, salons et autres manifestations*
+  5 speeches on our ground, each matched in its own words: Mme Elsa Faucillon, Mme Gabrielle Cathala, Mme Anne-Laure Blin, M. Ian Boucard, M. Arnaud Saint-Martin.
+  _Judge 1/3: A pet-sales ban debate in which ritual slaughter surfaced as a side argument. Animal welfare is outside our areas; religious slaughter could resurface, so background only._
+  Mme Elsa Faucillon (GDR): The member argued that puppy and kitten fairs involve illegal practices and abandonment, and supported the bill's aim, given overcrowded shelters (“...dans son droit dès 1850. À ces chiffres s’ajoute la réalité des fourrières, où l’euthanasie demeure trop souvent le…”)
+  Mme Gabrielle Cathala (LFI-NFP): The member argued that the RN's animal welfare booklet is empty, focusing only on ritual slaughter, which the member called islamophobic, and offers nothing on cruelty (“...Mme Le Pen en présence d’animaux. La seule chose que vous avez à dire concerne l’abattage rituel, sur lequel vous vo…”)
+  Mme Anne-Laure Blin (DR): The member argued that the title has no normative force, that caring for animals should go with caring deeply for humans, and opposed a bioethics text on embryo selection (“...les humains.En 2021, un texte sur les rapports avec les animaux et un autre sur la bioéthique avaient été examinés l…”)
+  M. Ian Boucard (DR), rapporteur: The member argued that all groups had voted the week's agenda, and that opposing a bioethics text does not prevent defending companion animals (“...pas toujours raison. Ce n’est pas parce que vous êtes opposée au texte sur la bioéthique, que nous examinerons vrais…”)
+  M. Arnaud Saint-Martin (LFI-NFP): The member argued that banning pet sales at fairs is a modest first step, that more is needed against commodification, and that illegal imports and online sales continue (“...ses arrière-pensées racistes, notamment antisémite et islamophobe, s’agissant de l’abattage rituel. (Applaudissement…”)
+  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N083.xml)
+- **Debate** · debate-b76a3d807a97 · 1 Dec · religious freedom · tier 1
+  *Questions au gouvernement: Attentats de Trappes et de La Verrière*
+  1 speech on our ground, each matched in its own words: Mme Laurence Gardet.
+  _Judge 1/3: An RN deputy raised anti-Christian acts during questions on the Trappes and La Verrière attacks. A single remark; background only, unless follow-up appears._
+  Mme Laurence Gardet (RN): The member told the government it had forgotten anti-Christian acts, during questions on the Trappes and La Verrière attacks (“Vous oubliez les actes antichrétiens !”)
+  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml)
 - **Debate** · debate-d75fa85b2701 · 30 Nov · religious freedom · tier 1
   *Renforcer les interdictions de détenir un animal et garantir leur contrôle*
   1 speech on our ground, each matched in its own words: M. Aurélien Taché.
-  M. Aurélien Taché (LFI-NFP): “...À qui demanderions-nous d’abandonner ses traditions et ses pratiques ? L’abattage rituel est-il interdit dans ce pays ? Je ne le crois pas.Je laisse donc les écologistes et La France insoumise à leurs obsessions. Monsieur Caron, vous avez...”
+  _Judge 1/3: An animal-ownership bill where one speaker raised ritual slaughter and traditions. Animal welfare sits outside our areas; background only unless religious practice enters the text._
+  M. Aurélien Taché (LFI-NFP): Aurélien Taché defends bullfighting, protected by article 521-1 of the penal code, as a craft, a livelihood and a regional tradition, and dismisses ecologists and La France insoumise (“...À qui demanderions-nous d’abandonner ses traditions et ses pratiques ? L’abattage rituel est-il interdit dans ce pay…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N080.xml)
 
 ### Watchlist
@@ -266,8 +271,8 @@ None of the 7 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-12-05, 2 in the window, 2 on our ground.
 - Left out of the tables: 2 items the judge scored 0.
-- Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 5 December 2026.
+- Big dates are rows the free session judge scored 3 (3 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 6 December 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.
 - The store keeps a dossier's latest act only: an act in the week that a later scheduled act has overtaken shows under the week ahead instead.
@@ -276,6 +281,6 @@ None of the 7 watched item(s) moved in this edition's period.
 - Questions: 8 batch(es) read in the window, 102961 questions in them, 1684 on our ground.
 - Petitions and consultations: Assemblée nationale e-petitions: read 5 December 2026, 2684 listed, 139 on our ground (27 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 5 December 2026, 124 listed, 2 on our ground (2 listing page(s), open petitions).
 - Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 5 December 2026, 259 point(s), 6 on our ground or watched; the agenda reaches 2 February 2027; next sitting 7 December 2026.
-- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 2 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

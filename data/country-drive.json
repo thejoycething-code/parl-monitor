@@ -20,6 +20,13 @@
    "sha": "414ab36a92f70350",
    "title": "2026-11 EU Brief DRAFT: Digital Services Act - Advertising Repository Guidelines"
   },
+  "eu-evaluation-of-the-digital-services-act": {
+   "cc": "eu",
+   "id": "1eXMM_OjLU92Ce55YgoN_MoHgxH_IZ-HRnfcVmLRyei4",
+   "month": "2026-12",
+   "sha": "5ca7133e5e3860ce",
+   "title": "2026-12 EU Brief DRAFT: Evaluation of the Digital Services Act"
+  },
   "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254": {
    "cc": "sk",
    "id": "1FKYGGfL2a7G-ypOTEpSJHoWmSnH8fXe8DYPDTWTIK8A",
@@ -308,11 +315,11 @@
   "de-2026-12-09-top-3-a-zweite-und-dritte-beratung-des-von-d": {
    "cc": "de",
    "files": {
-    "README.md": "fe10f3d7f1152269d010e6d6517411e8",
+    "README.md": "5a908c28332b700cb0b45a387ac4a3a7",
     "checklist.md": "a50b385db63c3771eb8534e54bb0f2e1",
     "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
-    "pack.md": "7622f0023a0c2a9fa8c0c8c0e1715e0b",
-    "summary.md": "649f08e95368349d37426cf9a87d6276"
+    "pack.md": "c5dc320b5c57b4f3853866a65fed1bca",
+    "summary.md": "fa877799de22b9bdaed3e9822270e148"
    },
    "folder_id": "1Mw9Be24qrjrVfD413yiqvCC7on6yh7RT",
    "url": "https://drive.google.com/drive/folders/1Mw9Be24qrjrVfD413yiqvCC7on6yh7RT"

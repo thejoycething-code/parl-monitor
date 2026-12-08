@@ -4,9 +4,9 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 
 > **How to read this edition.** Each country's items come from its own store, classified by the shared Spanish taxonomy (taxonomy-es v0.6, country-tagged terms, approved without a native read, X4) and the country's watchlist. The AI judge is off (X16), so nothing has been read for relevance by a model: items are ordered by tier (watched and tier 1 first) and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Migration is matched and stored but not shown. Procedural votes, the patterns in config/latam-noise.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 >
-> **The session judge.** 128 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
+> **The session judge.** 130 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
 
-*Sitting this week:* Colombia, Cámara: no plenary on the published agenda this week (committees meeting Thu 3 Dec) (published to Thu 3 Dec) · Chile, Cámara: no plenary on the published agenda this week, next plenary Mon 14 Dec · Peru, Cámara sitting (plenary Tue 1 and Thu 3 Dec) · Peru, Senado sitting (plenary Wed 2 Dec) · Dominican Republic, Cámara: no plenary on the published agenda this week · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 29 Nov)
+*Sitting this week:* Colombia, Cámara: no plenary on the published agenda this week (committees meeting Thu 3 Dec) (published to Thu 3 Dec) · Chile, Cámara: no plenary on the published agenda this week, next plenary Mon 14 Dec · Peru, Cámara sitting (plenary Tue 1 and Thu 3 Dec) · Peru, Senado sitting (plenary Wed 2 Dec) · Dominican Republic, Cámara: no plenary on the published agenda this week · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 6 Dec)
 
 ## This week · Tue 1 to Sun 13 December
 
@@ -39,7 +39,7 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 
 ### This month
 
-**111 item(s) on our ground in 8 countries**, 9 of them watched.
+**114 item(s) on our ground in 9 countries**, 9 of them watched.
 
 | Country | On our ground | Watched |
 |---|---|---|
@@ -47,17 +47,18 @@ _Edition 3, covering 2 November 2026 to 1 December 2026. Monthly, to Chris by DM
 | [Chile](#chile) | 10 new bills, 18 recorded votes | - |
 | [Peru](#peru) | 19 new bills, 2 written questions | - |
 | [Dominican Republic](#dominican-republic) | 4 stage moves, 9 recorded votes | - |
+| [Honduras](#honduras) | 7 press items | - |
 | [Colombia](#colombia) | 4 stage moves, 2 petitions and consultations | 4 |
-| [Honduras](#honduras) | 6 press items | - |
 | [Uruguay](#uruguay) | 1 recorded vote, 2 pedidos, 1 law | - |
+| [El Salvador](#el-salvador) | 2 recorded votes | - |
 | [Ecuador](#ecuador) | 1 court ruling | - |
 
-**Nothing new on our ground:** El Salvador, Guatemala, Panama.
+**Nothing new on our ground:** Guatemala, Panama.
 **Access pending:** Costa Rica (waiting on the Asamblea Legislativa to clear access, CR1); Paraguay (waiting on the Senate's IT office to clear access, PY1).
 
 ### Bolivia
 
-_Asamblea Legislativa Plurinacional. 32 register updates. Store last read 29 November 2026._
+_Asamblea Legislativa Plurinacional. 32 register updates. Store last read 6 December 2026._
 
 - **Updated on the register** · PL 691/2025-2026 CD · 17 Nov · assisted dying · tier 1 · **watched**
   *PROYECTO DE "LEY DE CUIDADOS PALIATIVOS, MUERTE DIGNA Y EUTANASIA"*
@@ -209,6 +210,10 @@ _Congreso Nacional. 10 new bills, 18 recorded votes. Store last read 3 December 
 
 _Congreso de la República. 19 new bills, 2 written questions. Store last read 5 December 2026._
 
+- **New bill** · 00991-2026-2031-CD · 30 Nov · abortion · tier 2
+  *PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA LICENCIA POR DUELO ANTE LA MUERTE FETAL O NEONATAL A FAVOR DE LA MADRE Y DEL PADRE TRABAJADORES*
+  Status: “EN COMISIÓN”.
+  _Judge 2/3: Bereavement leave for parents after stillbirth or neonatal death, now in committee: supportive of grieving families, but check the text for any abortion-related provisions._
 - **New bill** · 00923-2026-2031-CD · 23 Nov · marriage and family · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL A FIN DE PROTEGER LOS DERECHOS PATRIMONIALES DERIVADOS DE LA UNIÓN DE HECHO EN LOS ACTOS A TÍTULO GRATUITO*
   Status: “EN COMISIÓN”.
@@ -233,9 +238,6 @@ _Congreso de la República. 19 new bills, 2 written questions. Store last read 5
   *PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 326 DEL CÓDIGO CIVIL, INCORPORA LOS ARTÍCULOS 326-A, 326-B, 326-C, 326-D, 326-E, 326-F, 326-G Y 326-H EN EL CÓDIGO CIVIL, Y EL ARTÍCULO 52-A EN LA LEY 26662, LEY DE COMPETENCIA NOTARIAL EN ASUNTOS NO CONTENCIOSOS, PARA RECONOCER EXPRESAMENTE LA FACULTAD DE LOS INTEGRANTES DE UNA UNIÓN DE HECHO DE ELEGIR Y SUSTITUIR SU RÉGIMEN PATRIMONIAL, CON GARAN…*
   Status: “EN COMISIÓN”.
   _Judge 2/3: Bill would let cohabiting couples choose and change their property regime before a notary, reshaping marriage and family law. Committee stage is the point to press for amendments._
-- **New bill** · 00991-2026-2031-CD · 30 Nov · abortion · tier 2
-  *PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA LICENCIA POR DUELO ANTE LA MUERTE FETAL O NEONATAL A FAVOR DE LA MADRE Y DEL PADRE TRABAJADORES*
-  Status: “EN COMISIÓN”.
 - **New bill** · 01000-2026-2031-CD · 30 Nov · marriage and family · tier 2
   *PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LAS ADOPCIONES ESPECIALES, FORTALECE EL DERECHO A VIVIR EN FAMILIA Y ESTABLECE MEDIDAS INTEGRALES DE PROTECCIÓN, ACOMPAÑAMIENTO Y BIENESTAR.*
   Status: “EN COMISIÓN”.
@@ -259,7 +261,7 @@ _Congreso de la República. 19 new bills, 2 written questions. Store last read 5
 
 ### Dominican Republic
 
-_Congreso Nacional. 4 stage moves, 9 recorded votes. Store last read 29 November 2026._
+_Congreso Nacional. 4 stage moves, 9 recorded votes. Store last read 6 December 2026._
 
 - **Recorded vote** · cd/22925 · 3 Nov · abortion
   *Sometido a votación el proyecto de ley, en primera discusión.*
@@ -330,7 +332,7 @@ _Congreso Nacional. 4 stage moves, 9 recorded votes. Store last read 29 November
 
 ### Colombia
 
-_Congreso de la República. 4 stage moves, 2 petitions and consultations. Store last read 4 December 2026._
+_Congreso de la República. 4 stage moves, 2 petitions and consultations. Store last read 7 December 2026._
 
 - **Stage move** · camara/2026/367 · 26 Nov · sex-based rights, parental rights and education · tier 1 · **watched**
   *LEY ÉL ES ÉL Y ELLA ES ELLA*
@@ -365,7 +367,7 @@ _Congreso de la República. 4 stage moves, 2 petitions and consultations. Store 
 
 ### Uruguay
 
-_Asamblea General. 1 recorded vote, 2 pedidos, 1 law. Store last read 29 November 2026._
+_Asamblea General. 1 recorded vote, 2 pedidos, 1 law. Store last read 6 December 2026._
 
 - **Pedido de informes** · L50/08615 · 23 Nov · parental rights and education · tier 1
   *ASUNTOS VINCULADOS AL DOCUMENTO OFICIAL DE ANEP "ORIENTACIONES PARA EL ABORDAJE. EDUCACIÓN EN SEXUALIDAD" (VERSIÓN 2024)*
@@ -389,10 +391,30 @@ _Asamblea General. 1 recorded vote, 2 pedidos, 1 law. Store last read 29 Novembe
   Asked of Ministerio Del Interior by Diego Echeverría Casanova.
   [Source](https://documentos.diputados.gub.uy/docs/L50/Oficio/08673.pdf)
 
+### El Salvador
+
+_Asamblea Legislativa. 2 recorded votes. Store last read 6 December 2026._
+
+- **Recorded vote** · sv-7F024434-6751-4E33-9DDA-042C967ACD11 · 24 Nov · free speech and civil liberties · tier 2
+  *PIEZA 1 A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término de 30 días, el Régimen de Excepción establecido mediante Decreto Legislativo N°333, de fecha 27 de marzo de 2022, a efecto de mantener suspendidas las garantías constitucionales establecidas en los Arts. 12, inciso 2º, 13, inciso 2º…*
+  _Judge 2/3: Recorded 57-1 vote extending a 30-day state of exception that suspends constitutional guarantees: a civil liberties signal, routine in form but not in effect._
+  Tally: 57 for, 1 against
+  By party (for-against): NUEVAS IDEAS 54-0, PCN 2-0, PDC 1-0, VAMOS 0-1
+  62 member positions stored.
+  [Source](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7F024434-6751-4E33-9DDA-042C967ACD11.pdf)
+- **Recorded vote** · sv-F6935B4E-C313-495E-9681-923272B304A0 · 24 Nov · free speech and civil liberties · tier 2
+  *PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término de 30 días, el Régimen de Excepción establecido mediante Decreto Legislativo N°333, de fecha 27 de marzo de 2022, a efecto de mantener suspendidas las garantías constitucionales establecidas en los Arts. 12, inciso 2º, 13, inciso 2º y…*
+  Tally: 57 for, 1 against
+  By party (for-against): NUEVAS IDEAS 54-0, PCN 2-0, PDC 1-0, VAMOS 0-1
+  58 member positions stored.
+  [Source](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F6935B4E-C313-495E-9681-923272B304A0.pdf)
+
 ### Honduras
 
-_Congreso Nacional. 6 press items. Store last read 29 November 2026._
+_Congreso Nacional. 7 press items. Store last read 6 December 2026._
 
+- **Congress press item** · press-6b0f56808b8277bce1cc779d · 1 Dec · religious freedom · tier 2
+  *CN aprueba terrenos para vivienda social y fondos para mejorar centros educativos en San Lorenzo*
 - **Congress press item** · press-6b07951723e815b86fb76832 · 26 Nov · sex-based rights · tier 2
   *Ley contra violencia política hacia mujeres avanza a segundo debate en el CN*
   _Judge 1/3: Honduran bill against political violence towards women reaches second debate, and as a protective rather than definitional measure it is background only._
@@ -521,22 +543,22 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 - Chambers' forward agendas are collected for Honduras (sessions), Colombia, Peru and the Dominican Republic (orders of the day) and Chile (the Cámara's sittings, no business); a country with nothing dated ahead has no rows; no date is inferred.
 - Left out of the tables: 2 items the judge scored 0.
 - Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Colombia:** store last read 4 December 2026.
+- **Colombia:** store last read 7 December 2026.
 - **Chile:** store last read 3 December 2026.
 - **Peru:** store last read 5 December 2026.
 - **Ecuador:** store last read 5 December 2026.
-- **Bolivia:** store last read 29 November 2026.
-- **Uruguay:** store last read 29 November 2026.
+- **Bolivia:** store last read 6 December 2026.
+- **Uruguay:** store last read 6 December 2026.
 - **Guatemala:** store last read 3 December 2026.
 - **Panama:** store last read 5 December 2026.
-- **Honduras:** store last read 29 November 2026.
-- **El Salvador:** store last read 29 November 2026.
-- **Dominican Republic:** store last read 29 November 2026.
+- **Honduras:** store last read 6 December 2026.
+- **El Salvador:** store last read 6 December 2026.
+- **Dominican Republic:** store last read 6 December 2026.
 - **Costa Rica, Paraguay:** no collector (CR1, PY1).
 - **Venezuela:** the Legislativa news feed, monthly; votes, bills and agendas are not published in a readable form (docs/venezuela-scope.md).
 - **Nicaragua:** La Gaceta only, monthly; the Assembly's votes are not followed (NI1).
 - **Guatemala** is collected fortnightly on GitHub (X9), so a month holds two pulls.
 - **Peru's regions** (PE4): the 25 regional governments' and Lima Metropolitana's ordenanzas, acuerdos and decretos, from El Peruano's Normas Legales and gob.pe, read weekly with the Peru collector; last read 5 December 2026, 1716 norm(s) held.
 - Stage moves for Colombia, Chile, Peru, Ecuador, Guatemala, Uruguay and El Salvador come from the alert pass, which sees a watched bill's status change between collections; their stores keep no change dates.
-- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Ecuador 1 (1 item the judge scored 0); Bolivia 4 (4 items the judge scored 0); Honduras 6 (6 items the judge scored 0); Dominican Republic 3 (2 items the judge scored 0, 1 procedural vote); Venezuela 1 (1 item the judge scored 0); Nicaragua 35 (35 items without the required context).
+- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Ecuador 1 (1 item the judge scored 0); Bolivia 4 (4 items the judge scored 0); Honduras 9 (9 items the judge scored 0); Dominican Republic 3 (2 items the judge scored 0, 1 procedural vote); Venezuela 1 (1 item the judge scored 0); Nicaragua 35 (35 items without the required context).
 - Specification and decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).

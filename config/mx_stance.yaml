@@ -1107,3 +1107,88 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que reforma y adiciona los artículos 82, 116 y 122 de la Constitución Política de los Est'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  # --- drafted 2026-12-08 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sen-65-4490717-4491674"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración."
+    dated: "2023-02-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 101, En contra 0"
+    lobbies: "A favor: Morena 48, PAN 16, MC 11, PRI 9, PVEM 5, PES 4, PT 3, Sin Partido 3, PRD 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el artículo 87 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "sen-65-4492760-4493358"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración."
+    dated: "2023-02-15"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 91, En contra 0"
+    lobbies: "A favor: Morena 41, PAN 18, PRI 8, MC 7, PVEM 6, PES 4, PT 3, Sin Partido 2, PRD 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el párrafo primero del artículo 25 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "sen-65-4495375-4497360"
+    status: needs_reading
+    title: "Con proyecto de decreto que adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sancionar y Erradicar los delitos en materia de trata de personas y para la Protección y Asistencia a las víctimas de estos delitos (en"
+    dated: "2023-02-21"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 103, En contra 0"
+    lobbies: "A favor: Morena 47, PAN 20, MC 11, PRI 8, PES 4, PVEM 4, PT 3, PRD 3, Sin Partido 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona un párrafo segundo al artículo 105 de la Ley General para Prevenir, Sancionar y Err'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "sen-65-4515597-4516238"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma el artículo 205-Bis y se adiciona un Capítulo IX al Título Octavo del Código Penal Federal, en materia de matrimonio forzado de personas menores de edad."
+    dated: "2023-03-15"
+    chamber: "senado"
+    areas: [9, 12]
+    tier: 1
+    result: "A favor 95, En contra 0"
+    lobbies: "A favor: Morena 47, PAN 14, PRI 9, MC 7, PVEM 6, PT 3, PRD 3, PES 3, Sin Partido 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el artículo 205-Bis y se adiciona un Capítulo IX al Título Octavo del Código Penal F'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "sen-65-4614309-4616752"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y procedimientos migratorios para personas visitantes extranjeras."
+    dated: "2023-10-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 48, En contra 10, Abstain 15"
+    lobbies: "A favor: Morena 36, PVEM 4, PES 3, PT 2, PRI 1, MC 1, PAN 1. En contra: PAN 6, Sin Partido 2, MC 1, PRI 1. Abstain: MC 5, PAN 5, PRI 2, PRD 2, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona el artículo 52 de la Ley de Migración, sobre estancias y procedimientos m'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "sen-65-4659050-4661551"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona disposiciones de la Ley General de Cultura y Derechos Culturales (para el reconocimiento de los derechos culturales de las personas de origen o nacionalidad mexicana que habitan en territorio e"
+    dated: "2023-11-22"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 77, En contra 0"
+    lobbies: "A favor: Morena 35, PAN 13, MC 9, PRI 7, PT 4, PES 3, PVEM 3, Sin Partido 2, PRD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona disposiciones de la Ley General de Cultura y Derechos Culturales (para el'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"

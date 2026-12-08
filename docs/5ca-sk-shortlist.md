@@ -1,6 +1,6 @@
 # Slovakia 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-06, by rules, no AI call. **This list confirms nothing.** It ranks the 130 readings waiting in `config/sk_stance.yaml` (0 proposed, 15 procedural, 115 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-08, by rules, no AI call. **This list confirms nothing.** It ranks the 142 readings waiting in `config/sk_stance.yaml` (0 proposed, 16 procedural, 126 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -66,16 +66,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/144: CitizenGO's position on 'Návrh poslancov Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `44187` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 44187 --by 'Christopher Joyce'`
 
-### 6. `58530` Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň
+### 6. `58641` Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň
 
-- **Why first (75 points):** a vote on the whole text; the last such vote on its bill; watched bill 9/1439; near-unanimous (90-0, lower); meaning line ready; feeds brief sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439 (NOT READY until signed); recent.
-- **When / result:** 2026-11-11; Národná rada; Návrh prešiel; Za 90, Proti 0, Abstain 60
+- **Why first (75 points):** a vote on the whole text; the last such vote on its bill; watched bill 9/1439; near-unanimous (76-0, lower); meaning line ready; feeds brief sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439 (NOT READY until signed); recent.
+- **When / result:** 2026-12-02; Národná rada; Návrh prešiel; Za 76, Proti 0
 - **On:** Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony
 - **Area:** parental rights and education, marriage and family, surrogacy and embryology, migration, prostitution and trafficking
 - Meaning: **Za** = to pass 9/1439 (Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August…) as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' n
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, kt))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `58530` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 58530 --by 'Christopher Joyce'`
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `58641` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 58641 --by 'Christopher Joyce'`
 
 ### 7. `41735` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
 
@@ -173,7 +173,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1652: CitizenGO's position on 'Návrh skupiny poslancov))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42998` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42998 --by 'Christopher Joyce'`
 
-### 15. `32792` Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro
+### 15. `58530` Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň
+
+- **Why first (65 points):** a vote on the whole text; watched bill 9/1439; near-unanimous (90-0, lower); meaning line ready; feeds brief sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439 (NOT READY until signed); recent.
+- **When / result:** 2026-11-11; Národná rada; Návrh prešiel; Za 90, Proti 0, Abstain 60
+- **On:** Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony
+- **Area:** parental rights and education, marriage and family, surrogacy and embryology, migration, prostitution and trafficking
+- Meaning: **Za** = to pass 9/1439 (Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August…) as a whole; **Proti** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' n
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, kt))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `58530` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 58530 --by 'Christopher Joyce'`
+
+### 16. `32792` Návrh poslanca Národnej rady Slovenskej republiky Branislava ŠKRIPEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o ro
 
 - **Why first (65 points):** a vote on the whole text; the last such vote on its bill; tier 1; split KDH, MOST-HÍD, SMER – SD (3 against their group); meaning line ready.
 - **When / result:** 2013-09-24; Národná rada; Návrh neprešiel; Za 17, Proti 68, Abstain 52
@@ -185,7 +196,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/632: CitizenGO's position on 'Návrh poslanca Národnej ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `32792` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 32792 --by 'Christopher Joyce'`
 
-### 16. `42995` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
+### 17. `42995` Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady
 
 - **Why first (64 points):** a vote on the whole text; the last such vote on its bill; tier 1; split SME RODINA, SMER - SD (6 against their group); meaning line ready.
 - **When / result:** 2019-09-25; Národná rada; Návrh neprešiel; Za 45, Proti 29, Abstain 54
@@ -197,7 +208,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 7/1580: CitizenGO's position on 'Návrh poslanca Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `42995` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 42995 --by 'Christopher Joyce'`
 
-### 17. `31058` Návrh poslancov Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ, Juraja DROBU a Martina POLIAČIKA na vydanie zákona o registrovanom p
+### 18. `31058` Návrh poslancov Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ, Juraja DROBU a Martina POLIAČIKA na vydanie zákona o registrovanom p
 
 - **Why first (64 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽaNO, SDKÚ – DS (6 against their group); meaning line ready.
 - **When / result:** 2012-11-06; Národná rada; Návrh neprešiel; Za 14, Proti 94, Abstain 20
@@ -209,7 +220,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 6/208: CitizenGO's position on 'Návrh poslancov Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `31058` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 31058 --by 'Christopher Joyce'`
 
-### 18. `49573` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
+### 19. `49573` Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady 
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
 - **When / result:** 2023-02-14; Národná rada; Návrh neprešiel; Za 24, Proti 42, Abstain 46
@@ -221,7 +232,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1369: CitizenGO's position on 'Návrh poslanca Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `49573` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 49573 --by 'Christopher Joyce'`
 
-### 19. `48542` Návrh poslanca Národnej rady Slovenskej republiky Tomáša VALÁŠKA na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zá
+### 20. `48542` Návrh poslanca Národnej rady Slovenskej republiky Tomáša VALÁŠKA na vydanie zákona o životnom partnerstve a o zmene a doplnení niektorých zá
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
 - **When / result:** 2022-10-04; Národná rada; Návrh neprešiel; Za 31, Proti 53, Abstain 56
@@ -233,28 +244,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/1124: CitizenGO's position on 'Návrh poslanca Národnej))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `48542` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 48542 --by 'Christopher Joyce'`
 
-### 20. `47928` Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA a Magdalény SULANOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zák
-
-- **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; split OĽANO, SME RODINA (5 against their group); meaning line ready.
-- **When / result:** 2022-05-06; Národná rada; Návrh neprešiel; Za 24, Proti 39, Abstain 38
-- **On:** Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA a Magdalény SULANOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon Slovenskej národnej rady č. 73/1986 Zb. o umelom prerušen
-- **Area:** abortion
-- **Lobbies:** Za: ? 13, SME RODINA 6, OĽANO 3, SMER - SD 2. Proti: SaS 17, OĽANO 16, ? 4, SME RODINA 2. Abstain: SMER - SD 14, OĽANO 13, SME RODINA 8, ? 3
-- Meaning: **Za** = voting yes meant agreeing that the MPs' bill amending the abortion act should go on to second reading; **Proti** = voting no meant refusing to send the MPs' bill amending the abortion act on to second reading. _(read by the free session judge)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 8/982: CitizenGO's position on 'Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA a Magdalény SULANOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zák' ne
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 8/982: CitizenGO's position on 'Návrh poslancov Národnej))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `47928` in config/sk_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc sk --confirm 47928 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
 - **abortion** (20 waiting): #1 `42996` 2019-09-25, 86 pts; #2 `50540` 2023-06-15, 83 pts; #3 `46134` 2021-06-29, 78 pts
-- **sex-based rights** (7 waiting): #29 `43453` 2019-11-28, 58 pts; #35 `48666` 2022-10-18, 55 pts; #67 `48664` 2022-10-18, 24 pts
-- **parental rights and education** (2 waiting): #6 `58530` 2026-11-11, 75 pts; #54 `36390` 2015-09-29, 40 pts
-- **religious freedom** (26 waiting): #8 `49722` 2023-03-17, 69 pts; #24 `38194` 2017-01-31, 62 pts; #32 `38074` 2016-11-30, 58 pts
-- **marriage and family** (78 waiting): #6 `58530` 2026-11-11, 75 pts; #12 `30255` 2012-06-28, 67 pts; #13 `50560` 2023-06-15, 66 pts
-- **surrogacy and embryology** (1 waiting): #6 `58530` 2026-11-11, 75 pts
-- **migration** (1 waiting): #6 `58530` 2026-11-11, 75 pts
-- **prostitution and trafficking** (2 waiting): #6 `58530` 2026-11-11, 75 pts; #54 `36390` 2015-09-29, 40 pts
+- **sex-based rights** (7 waiting): #30 `43453` 2019-11-28, 58 pts; #36 `48666` 2022-10-18, 55 pts; #71 `48664` 2022-10-18, 24 pts
+- **parental rights and education** (14 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #55 `36390` 2015-09-29, 40 pts
+- **religious freedom** (26 waiting): #8 `49722` 2023-03-17, 69 pts; #25 `38194` 2017-01-31, 62 pts; #33 `38074` 2016-11-30, 58 pts
+- **marriage and family** (90 waiting): #6 `58641` 2026-12-02, 75 pts; #12 `30255` 2012-06-28, 67 pts; #13 `50560` 2023-06-15, 66 pts
+- **surrogacy and embryology** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58630` 2026-12-02, 25 pts
+- **migration** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58630` 2026-12-02, 25 pts
+- **prostitution and trafficking** (14 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #55 `36390` 2015-09-29, 40 pts
 
 ## How the points work
 

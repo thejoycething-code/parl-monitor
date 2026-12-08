@@ -24,7 +24,7 @@ _Senado and Cámara de Diputados de la Nación. Edition 12, covering 29 November
 **A quiet week.** Nothing on our ground in the Senado and Cámara de Diputados de la Nación between 29 November 2026 and 5 December 2026.
 
 - Watchlist: 19 item(s), none moved.
-- Store last read 5 December 2026.
+- Store last read 7 December 2026.
 - Left out by the noise filters: nothing.
 - Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 5 December 2026, 1 point(s), 0 on our ground or watched; the agenda reaches 18 December 2026.
 

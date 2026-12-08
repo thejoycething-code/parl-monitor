@@ -3138,3 +3138,173 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-08 by tools/country_5ca.py (rules, no AI) ---
+  - key: "58630"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich návrhoch zo spoločnej sp"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 75, Proti 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58631"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich návrhoch zo spoločnej sp"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 1, Proti 39, Abstain 35"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58632"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 74, Proti 0"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58633"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 0, Proti 75, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58634"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 0, Proti 75, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58635"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 0, Proti 2, Abstain 74"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58636"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 0, Proti 1, Abstain 75"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58637"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 75, Proti 0, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58638"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh neprešiel; Za 0, Proti 75, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58639"
+    status: draft
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - druhé čítanie. Hlasovanie o pristúpení k tretiemu čítaniu ihneď."
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 76, Proti 0"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kto): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58640"
+    status: needs_reading
+    title: "Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho."
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 75, Proti 0, Abstain 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho.'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  - key: "58641"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1439) - tretie čítanie. Hlasovanie o návrhu zákona ako o celku."
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2026-12-02"
+    chamber: "nrsr"
+    areas: [6, 9, 10, 11, 12]
+    watched: "9/1439"
+    result: "Návrh prešiel; Za 76, Proti 0"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
