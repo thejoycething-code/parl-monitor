@@ -623,7 +623,11 @@ def pull_vote_list(conn, client, today, legislature=None, log=print, full=False)
             store_division(conn, v, today)
             stored += 1
         conn.commit()
-        past = any(v["legislature"] != legislature for v in rows)
+        # Past the legislature asked for: a row of an OLDER one (the list is
+        # newest first). Not "any other": an older legislature's history run
+        # (--legislature 2021-2024) opens on a page of the current one, and
+        # stopped there with nothing stored (8 December 2026).
+        past = any((v["legislature"] or "") < legislature for v in rows)
         start += length
         if past or (seen_old and not full) or len(rows) < length or (total and start >= total):
             break
