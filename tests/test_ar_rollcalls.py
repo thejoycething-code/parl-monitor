@@ -749,15 +749,34 @@ class OrdenAndBackfillTests(unittest.TestCase):
                                            "AND orders != '[]'").fetchone()[0], 0)
 
     def test_the_backfill_walks_back_and_stops_at_a_finished_year(self):
-        self.assertEqual(arr.senate_years(self.conn, "2026-10-21"), [2026, 2025, 2024, 2023])
-        self.assertEqual(arr.senate_years(self.conn, "2027-01-15"), [2027, 2026, 2025, 2024, 2023])
+        self.assertEqual(arr.senate_years(self.conn, "2026-10-21", first=2023),
+                         [2026, 2025, 2024, 2023])
+        self.assertEqual(arr.senate_years(self.conn, "2027-01-15", first=2023),
+                         [2027, 2026, 2025, 2024, 2023])
         arr.pull_senate(self.conn, FakeClient(senate_pages()), "2026-10-21", [2025], self.tax,
                         self.wl, log=self.log.append)
-        self.assertEqual(arr.senate_years(self.conn, "2026-10-21"), [2026, 2024, 2023])
+        self.assertEqual(arr.senate_years(self.conn, "2026-10-21", first=2023), [2026, 2024, 2023])
         # The current year is never marked finished.
         arr.pull_senate(self.conn, FakeClient(senate_pages()), "2026-10-21", [2026], self.tax,
                         self.wl, log=self.log.append)
         self.assertIn(2026, arr.senate_years(self.conn, "2026-10-21"))
+
+    def test_the_backfill_reaches_back_to_2010(self):
+        """8 December 2026: 2010-22 had never been asked for."""
+        years = arr.senate_years(self.conn, "2026-12-08")
+        self.assertEqual(years[-1], 2010)
+        self.assertEqual(len(years), 17)
+
+    def test_a_real_listing_with_no_acta_is_marked_and_not_asked_again(self):
+        empty = '<form name="busqueda_actas"><select name="busqueda_actas[anio]"></select></form>'
+        arr.pull_senate(self.conn, FakeClient(senate_pages(**{"actas?anio=2011": empty})),
+                        "2026-12-08", [2011], self.tax, self.wl, log=self.log.append)
+        self.assertNotIn(2011, arr.senate_years(self.conn, "2026-12-08"))
+
+    def test_an_error_page_with_no_form_is_not_marked(self):
+        arr.pull_senate(self.conn, FakeClient(senate_pages(**{"actas?anio=2011": "<p>Error</p>"})),
+                        "2026-12-08", [2011], self.tax, self.wl, log=self.log.append)
+        self.assertIn(2011, arr.senate_years(self.conn, "2026-12-08"))
 
     def test_the_foreign_ministry_is_not_worship(self):
         with tempfile.TemporaryDirectory() as tmp:

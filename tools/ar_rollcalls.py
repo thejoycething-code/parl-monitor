@@ -57,7 +57,8 @@ If it ever answers, the log says so loudly.
 
 SENATE BACKFILL AND BILL LINKAGE (21 October 2026). The weekly reads the
 current year's listing, and then each earlier year back to
-SENATE_FIRST_YEAR (2023: the period that began on 10 December 2023) until
+SENATE_FIRST_YEAR (2010, the monitor's history start; 2023 until 8 December
+2026, when the gaps audit found 2010-22 unread though the form reaches it) until
 every acta on that year's listing is stored (ar_reads 'senate-year/<y>'),
 newest first, within the run's budget. An acta that names no expediente but
 an Orden del Día (54 of the 139 stored 2026 actas did: the Banco Central
@@ -225,7 +226,7 @@ GAPS_EXIT = 3          # stored what it could, recorded gaps: jobs/ar-weekly.sh 
 EXP_REPAIR_LIMIT = 25  # Senate expediente pages re-asked per run after a refusal
 ORDEN_DIA = SENADO + "/parlamentario/parlamentaria/ordenDelDiaResultadoLink/{0}/{1}"
 OD_REPAIR_LIMIT = 40   # Ordenes del Día read per run for actas stored before the link
-SENATE_FIRST_YEAR = 2023   # the backfill floor: the period that began 10 December 2023
+SENATE_FIRST_YEAR = 2010   # the backfill floor: the monitor's history start (was 2023 to 8 Dec 2026)
 # Phrases removed from the folded text before matching (see the docstring):
 # the foreign ministry's name carries "Culto", which is not worship (now
 # "... Comercio Internacional y Culto", until 2023 "Relaciones Exteriores y
@@ -669,11 +670,21 @@ def senate_years(conn, today, first=SENATE_FIRST_YEAR):
     return sorted(current, reverse=True) + back
 
 
-def _mark_year(conn, today, year, actas):
+def _mark_year(conn, today, year, actas, page=None):
     """Record a past year whose every listed acta is stored: the backfill then
     stops asking for its listing. The current year is never marked."""
-    if year >= int(today[:4]) or not actas:
+    if year >= int(today[:4]):
         return False
+    if not actas:
+        if not (page and "busqueda_actas" in page and "detalleActa" not in page):
+            return False
+        # The real listing, with its search form, and no acta at all: a year
+        # before the Senate's online record. Recorded so it is not asked again.
+        conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                     "VALUES (?,?,?,?)", ("senate-year/{0}".format(year), "senate-year",
+                                          json.dumps({"listed": 0, "stored": 0}), today))
+        conn.commit()
+        return True
     stored = {k for (k,) in conn.execute("SELECT division_key FROM ar_divisions")}
     have = sum(1 for a in actas if a["key"] in stored)
     if have < len(actas):
@@ -796,7 +807,7 @@ def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_
             stats["votes"] += len((detail or {}).get("votes") or []) - len(dropped)
             done += 1
             conn.commit()
-        if _mark_year(conn, today, year, actas):
+        if _mark_year(conn, today, year, actas, page):
             log("ar-rollcalls: Senate {0}: every listed acta stored; the backfill will not ask "
                 "for that year again".format(year))
     if resolve.failed:
