@@ -2,17 +2,77 @@
  "agenda": [
   {
    "areas": [
-    9
+    10
    ],
-   "body": "Plenary",
-   "time": "14:15",
-   "title": "Wetsvoorstel (Nahima Lanjri) tot wijziging van de wet op de arbeidsovereenkomsten wat betreft het recht op geboorteverlof in geval van de geboorte van een meerling, nr. 1749/1.",
-   "url": "https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-12-03",
+   "body": "Commissie voor Gezondheid en Gelijke Kansen (wijziging 3, 2026-12-04)",
+   "time": "10:15",
+   "title": "Vraag van Katleen Bury (VB) over \"De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen\" (56021144C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    2
+   ],
+   "body": "Commissie voor Gezondheid en Gelijke Kansen (wijziging 3, 2026-12-04)",
+   "time": "14:00",
+   "title": "Voorstel van resolutie (Jan Bertels, Axel Weydts) wat betreft palliatieve sedatie en in het bijzonder continue diepe sedatie, nr. 1887/1.",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    5
+   ],
+   "body": "Commissie voor Sociale Zaken, Werk en Pensioenen",
+   "time": "14:00",
+   "title": "Vraag van Sarah Schlitz (Ecolo-Groen) over \"Het Interfederaal LGBTQI+-Actieplan en de studie over het welzijn op het werk van lgbtqi+'en\" (56020183C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=2&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    5
+   ],
+   "body": "Commissie voor Sociale Zaken, Werk en Pensioenen",
+   "time": "14:00",
+   "title": "Vraag van Sophie Thémont (PS) over \"Werkgelegenheidssteun voor vrouwen die het slachtoffer zijn van partnergeweld\" (56020350C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=2&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    5
+   ],
+   "body": "Commissie voor Economie, Consumentenbescherming en Digitalisering",
+   "time": "15:00",
+   "title": "Vraag van Sarah Schlitz (Ecolo-Groen) over \"Het Interfederaal LGBTQI+-Actieplan en de strijd tegen cyberpesten\" (56020197C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    5
+   ],
+   "body": "Commissie voor Economie, Consumentenbescherming en Digitalisering",
+   "time": "15:00",
+   "title": "Vraag van Sarah Schlitz (Ecolo-Groen) over \"Het LGBTQI+-plan en het voorkomen van homofobe hinderlagen op digitale platforms\" (56020204C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-12-08",
+   "watched": false
+  },
+  {
+   "areas": [
+    7
+   ],
+   "body": "Commissie voor Economie, Consumentenbescherming en Digitalisering",
+   "time": "15:00",
+   "title": "Vraag van Dieter Keuten (VB) over \"De digitale identiteit \" (56019883C)",
+   "url": "https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-12-08",
    "watched": false
   }
  ],
  "cc": "be",
- "date": "2026-12-03",
+ "date": "2026-12-08",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -20,6 +80,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-12-03T16:55",
+ "read_at": "2026-12-08T16:56",
  "source": "Integraal Verslag / Compte rendu intégral (lachambre.be)"
 }

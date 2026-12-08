@@ -2,24 +2,24 @@
  "agenda": [
   {
    "areas": [
-    5
+    7
    ],
-   "body": "Plenary",
-   "time": null,
-   "title": "Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn (EU) 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van mannen en vrouwen voor gelijke of gelijkwaardige arbeid door middel van beloningstransparantie en handhavingsmechanismen (Wet implementatie Richtlijn loontransparantie mannen en vrouwen) (36949)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=191480ec-f235-4721-94a2-724374fc5d32",
+   "body": "vaste commissie voor Financiën",
+   "time": "17:00",
+   "title": "Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=c112058f-31cd-4c95-b157-11d87d7625d6",
    "watched": false
   }
  ],
  "cc": "nl",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "debates": [],
- "documents": 0,
+ "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
- "published": false,
- "read_at": "2026-12-07T16:48",
+ "published": true,
+ "read_at": "2026-12-08T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }
