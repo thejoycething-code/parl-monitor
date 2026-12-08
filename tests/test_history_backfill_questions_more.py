@@ -25,6 +25,29 @@ class ItalyTests(unittest.TestCase):
         self.assertNotIn("?date <=", it_chamber.q_questions("2026-01-01"))
 
 
+    def test_months_cover_the_period(self):
+        self.assertEqual(it_chamber.month_windows("2022-01-01", "2022-03-10"),
+                         [("2022-01-01", "2022-01-31"), ("2022-02-01", "2022-02-28"),
+                          ("2022-03-01", "2022-03-10")])
+
+    def test_a_failed_month_is_a_gap_and_the_others_are_kept(self):
+        # 8 December 2026: one failed query for 2022 lost the whole year.
+        from src.http import FetchError
+        asked = []
+
+        def sparql(run, query, slug):
+            asked.append(slug)
+            if slug.endswith("2022-02-28"):
+                raise FetchError("u", "it-chamber", slug, 4, "HTTP Error 503")
+            return []
+        run = mock.Mock(term="18", since="2022-01-01", until="2022-03-31")
+        with mock.patch.object(it_chamber, "sparql", side_effect=sparql):
+            it_chamber.questions(run)
+        self.assertEqual(len(asked), 3)
+        self.assertEqual(run.gap.call_count, 1)
+        self.assertIn("2022-02-01", run.gap.call_args[0][0])
+        run.read.assert_called_once()
+
 class SlovakiaTests(unittest.TestCase):
     def test_records_are_read_for_the_rows_own_term(self):
         client = mock.Mock()
