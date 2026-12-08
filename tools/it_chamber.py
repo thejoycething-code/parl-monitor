@@ -556,15 +556,39 @@ def cs_clip(text, n):
     return text if len(text) <= n else text[:n - 3].rsplit(" ", 1)[0].rstrip(",;:") + "..."
 
 
+def month_windows(since, until):
+    """[(first, last)] calendar months covering since..until (ISO dates)."""
+    import datetime
+    a = datetime.date.fromisoformat(since[:10])
+    b = datetime.date.fromisoformat(until[:10])
+    out = []
+    while a <= b:
+        nxt = (a.replace(day=1) + datetime.timedelta(days=32)).replace(day=1)
+        out.append((a.isoformat(), min(b, nxt - datetime.timedelta(days=1)).isoformat()))
+        a = nxt
+    return out
+
+
 def questions(run):
     leg = int(getattr(run, "term", None) or LEG)
     until = getattr(run, "until", None)
-    try:
-        rows = sparql(run, q_questions(run.since, leg, until), "aic-{0}{1}".format(
-            "" if leg == LEG else "{0}-".format(leg), run.since))
-    except (FetchError, ValueError) as exc:
-        run.gap("dati.camera.it questions since {0} unreadable: {1}".format(run.since,
-                                                                            str(exc)[:100]))
+    # A history period (--until) is asked a month at a time (8 December 2026):
+    # a year's query for 2022 failed four times running, and one failure lost
+    # the whole year. A month that fails is a gap of its own; the rest is kept.
+    windows = month_windows(run.since, until) if until and until[:4] != "9999" else [(run.since, until)]
+    rows, failed = [], 0
+    for first, last in windows:
+        try:
+            rows += sparql(run, q_questions(first, leg, last), "aic-{0}{1}{2}".format(
+                "" if leg == LEG else "{0}-".format(leg), first,
+                "" if len(windows) == 1 else "-" + last))
+        except (FetchError, ValueError) as exc:
+            failed += 1
+            run.gap("dati.camera.it questions since {0} unreadable: {1}".format(
+                first, _cause(exc)[:100]))
+            if getattr(exc, "host_skipped", False):
+                break
+    if failed == len(windows):
         return
     listed = matched = 0
     for a in group_rows(rows):

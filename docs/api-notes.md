@@ -2270,3 +2270,11 @@ those: src/http.py counts it as a refusal (BROWSER_CHECK_PAGE) and pt_chamber's 
 host closes. Leg XIII's 400 "documents with 0 segments" were 400 of these pages. A possible route is the
 Assembleia's open-data Intervencoes dataset for the earlier legislatures (empty only for the XVII), which needs
 its own reader.
+
+## dati.camera.it SPARQL answers 503 to everything (8 December 2026)
+
+Probed from the Air at about 20:10 UTC: the endpoint answered HTTP 503 after retries to the history query for
+2022, to a single month of it, to 2021, to the current legislature's November questions and to a bare
+`SELECT ?a WHERE { ?a a ocd:aic } LIMIT 3`. So the 2022 failure is an outage, not a query too big; the weekly's
+newest Italian question is of 5 November. tools/it_chamber.py now asks a history period a month at a time, so
+when the endpoint is back one bad month no longer loses the year.
