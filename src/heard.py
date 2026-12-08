@@ -141,8 +141,9 @@ def _audio(source, wav, ffmpeg):
         if not got:
             raise OSError("yt-dlp fetched no sound for %s" % source["youtube"])
         url = got[0]
-    subprocess.run([ffmpeg, "-v", "error", "-y", "-user_agent", _ua(), "-i", url, "-vn", "-ac", "1", "-ar", "16000",
-                    wav], check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL)
+    ua = ["-user_agent", _ua()] if re.match(r"https?://", url) else []   # a local file takes no user agent
+    subprocess.run([ffmpeg, "-v", "error", "-y"] + ua + ["-i", url, "-vn", "-ac", "1", "-ar", "16000", wav],
+                   check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL)
 
 
 def _ua():

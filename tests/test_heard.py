@@ -91,4 +91,5 @@ class YouTubeSound(unittest.TestCase):
                 mock.patch("subprocess.run") as sp:
             heard._audio({"youtube": "abcdefghijk"}, os.path.join(d, "sitting.wav"), "ffmpeg")
             self.assertNotIn("-g", calls[0])
+            self.assertNotIn("-user_agent", sp.call_args[0][0])      # ffmpeg refuses it for a local file
             self.assertEqual(os.path.join(d, "source.webm"), sp.call_args[0][0][sp.call_args[0][0].index("-i") + 1])

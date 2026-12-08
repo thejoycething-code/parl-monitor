@@ -2729,8 +2729,9 @@ ar-m-dip:
 us-al-sen:
   name: Alabama Senate
   status: manual
-  route: attached-file
-  host: as House
+  fetch: youtube
+  channel: UC0VOE-rCgecWQbbn8xsMwQQ
+  source: Alabama Senate (the Alabama Channel, UC0VOE-rCgecWQbbn8xsMwQQ)
   credit: 'Source: Alabama Senate'
   post_credit: 'Video: Alabama Senate'
   logo: true
@@ -2739,8 +2740,9 @@ us-al-sen:
 us-al-house:
   name: Alabama House
   status: manual
-  route: attached-file
-  host: alison.legislature.state.al.us live stream only; the Legislature keeps no archive. Route ? (live only)
+  fetch: youtube
+  channel: UC0VOE-rCgecWQbbn8xsMwQQ
+  source: Alabama House (the Alabama Channel, UC0VOE-rCgecWQbbn8xsMwQQ)
   credit: 'Source: Alabama House'
   post_credit: 'Video: Alabama House'
   logo: true
@@ -3533,8 +3535,9 @@ us-ny-asm:
 us-nc-sen:
   name: North Carolina Senate
   status: manual
-  route: attached-file
-  host: ncleg.gov audio/video (unverified)
+  fetch: youtube
+  channel: UC-MHnEY6_Ha-PrivtOcofaw
+  source: North Carolina Senate (its own YouTube channel, UC-MHnEY6_Ha-PrivtOcofaw)
   credit: 'Source: North Carolina Senate'
   post_credit: 'Video: North Carolina Senate'
   logo: true
@@ -3732,8 +3735,9 @@ us-sc-house:
 us-sd-sen:
   name: South Dakota Senate
   status: manual
-  route: attached-file
-  host: as House
+  fetch: youtube
+  channel: UCUpJ4ls00kQY2vKx7PsCtdw
+  source: South Dakota Senate (SDPB, UCUpJ4ls00kQY2vKx7PsCtdw)
   credit: 'Source: South Dakota Senate'
   post_credit: 'Video: South Dakota Senate'
   logo: true
@@ -3742,8 +3746,9 @@ us-sd-sen:
 us-sd-house:
   name: South Dakota House
   status: manual
-  route: attached-file
-  host: sdlegislature.gov / SDPB live and archive (unverified)
+  fetch: youtube
+  channel: UCUpJ4ls00kQY2vKx7PsCtdw
+  source: South Dakota House (SDPB, UCUpJ4ls00kQY2vKx7PsCtdw)
   credit: 'Source: South Dakota House'
   post_credit: 'Video: South Dakota House'
   logo: true
@@ -3762,8 +3767,9 @@ us-tn-sen:
 us-tn-house:
   name: Tennessee House
   status: manual
-  route: attached-file
-  host: capitol.tn.gov / wapp.capitol.tn.gov video calendars with time-stamped bill clips
+  fetch: youtube
+  channel: UC2K2XG1Ebrh_9Yn0EGbgpxQ
+  source: Tennessee House (its own YouTube channel, UC2K2XG1Ebrh_9Yn0EGbgpxQ)
   credit: 'Source: Tennessee House'
   post_credit: 'Video: Tennessee House'
   logo: true
