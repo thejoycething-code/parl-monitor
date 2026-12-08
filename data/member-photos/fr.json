@@ -3504,6 +3504,22 @@
    "source_file": "10022026-P1350796 Lepvraud-Murielle-Wikipedia.jpg",
    "wikidata": "Q112641643"
   },
+  "PA793644": {
+   "name": "Laurent Leclercq",
+   "route": "assemblee-nationale-wikimedia-commons",
+   "file": "4fa07f751e458d3b.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Laurent_Leclercq_2026.jpg/250px-Laurent_Leclercq_2026.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Laurent_Leclercq_2026.jpg",
+   "fetched": "2026-12-08",
+   "bytes": 5168,
+   "sitting": true,
+   "credit": "Bloody-libu, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Bloody-libu",
+   "source_file": "Laurent Leclercq 2026.jpg",
+   "wikidata": "Q65589759"
+  },
   "PA795046": {
    "name": "Caroline Yadan",
    "route": "assemblee-nationale-wikimedia-commons",
@@ -4201,7 +4217,7 @@
   "11110B": {
    "why": "no freely licensed photo listed now",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-11-03"
+    "senat-wikimedia-commons": "2026-12-08"
    }
   },
   "11115U": {
@@ -4765,7 +4781,7 @@
   "21088Q": {
    "why": "no freely licensed photo listed now",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-11-03"
+    "senat-wikimedia-commons": "2026-12-08"
    }
   },
   "21089R": {
@@ -4807,7 +4823,7 @@
   "21421H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-11-08"
+    "senat-wikimedia-commons": "2026-12-08"
    }
   },
   "21436Q": {

@@ -2488,7 +2488,7 @@
    "page_url": "https://www.camara.leg.br/deputados/204558",
    "fetched": "2026-10-22",
    "bytes": 4395,
-   "sitting": false
+   "sitting": true
   },
   "camara-204559": {
    "name": "Zé Neto",
@@ -2558,7 +2558,7 @@
    "page_url": "https://www.camara.leg.br/deputados/204571",
    "fetched": "2026-11-24",
    "bytes": 4258,
-   "sitting": true
+   "sitting": false
   },
   "camara-204572": {
    "name": "Capitão Alberto Neto",
@@ -4450,6 +4450,16 @@
    "bytes": 4282,
    "sitting": true
   },
+  "camara-233218": {
+   "name": "Nelinho Freitas",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "d3ef913626dfa464.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/233218",
+   "fetched": "2026-12-08",
+   "bytes": 4799,
+   "sitting": true
+  },
   "camara-233592": {
    "name": "Paulo Lemos",
    "route": "camara-dos-deputados-and-senado-federal",
@@ -4938,7 +4948,7 @@
    "page_url": "https://www.camara.leg.br/deputados/74454",
    "fetched": "2026-10-22",
    "bytes": 5380,
-   "sitting": true
+   "sitting": false
   },
   "camara-74467": {
    "name": "Damião Feliciano",

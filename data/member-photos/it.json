@@ -8,7 +8,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309140",
    "fetched": "2026-10-22",
    "bytes": 3881,
-   "sitting": false
+   "sitting": true
   },
   "C:1610": {
    "name": "Patrizia Prestipino",
@@ -18,7 +18,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307430",
    "fetched": "2026-10-22",
    "bytes": 4541,
-   "sitting": false
+   "sitting": true
   },
   "C:1611": {
    "name": "Nadia Romeo",
@@ -28,7 +28,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309160",
    "fetched": "2026-10-22",
    "bytes": 3832,
-   "sitting": false
+   "sitting": true
   },
   "C:1612": {
    "name": "Maria Paola Boscaini",
@@ -38,7 +38,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309161",
    "fetched": "2026-10-22",
    "bytes": 3819,
-   "sitting": false
+   "sitting": true
   },
   "C:1613": {
    "name": "Antonio Maria Gabellone",
@@ -48,7 +48,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309200",
    "fetched": "2026-10-22",
    "bytes": 3831,
-   "sitting": false
+   "sitting": true
   },
   "C:1614": {
    "name": "Rosanna Filippin",
@@ -58,7 +58,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306395",
    "fetched": "2026-10-22",
    "bytes": 4584,
-   "sitting": false
+   "sitting": true
   },
   "C:1615": {
    "name": "Alberto Pandolfo",
@@ -68,7 +68,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309220",
    "fetched": "2026-10-22",
    "bytes": 4372,
-   "sitting": false
+   "sitting": true
   },
   "C:1617": {
    "name": "Andrea Gentile",
@@ -78,7 +78,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308620",
    "fetched": "2026-10-22",
    "bytes": 4117,
-   "sitting": false
+   "sitting": true
   },
   "C:1618": {
    "name": "Mario Perantoni",
@@ -88,7 +88,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307109",
    "fetched": "2026-10-22",
    "bytes": 7370,
-   "sitting": false
+   "sitting": true
   },
   "C:1619": {
    "name": "Irene Gori",
@@ -98,7 +98,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309260",
    "fetched": "2026-10-22",
    "bytes": 4965,
-   "sitting": false
+   "sitting": true
   },
   "C:1620": {
    "name": "Francesca Viggiano",
@@ -108,7 +108,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309280",
    "fetched": "2026-10-22",
    "bytes": 4459,
-   "sitting": false
+   "sitting": true
   },
   "C:1621": {
    "name": "Manuela Maffioli",
@@ -118,7 +118,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309300",
    "fetched": "2026-10-22",
    "bytes": 8398,
-   "sitting": false
+   "sitting": true
   },
   "C:1622": {
    "name": "Giulio Centenaro",
@@ -128,7 +128,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309321",
    "fetched": "2026-10-22",
    "bytes": 7239,
-   "sitting": false
+   "sitting": true
   },
   "C:1623": {
    "name": "Alberto Di Rubba",
@@ -138,7 +138,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309320",
    "fetched": "2026-10-22",
    "bytes": 7110,
-   "sitting": false
+   "sitting": true
   },
   "C:1624": {
    "name": "Fabio Roscioli",
@@ -148,7 +148,23 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309360",
    "fetched": "2026-10-22",
    "bytes": 5405,
-   "sitting": false
+   "sitting": true
+  },
+  "C:1625": {
+   "name": "Luciano D'Amico",
+   "route": "camera-dei-deputati-wikimedia-commons",
+   "file": "4811202e5122567a.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Luciano_DAmico_XIX.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Luciano_DAmico_XIX.jpg",
+   "fetched": "2026-12-08",
+   "bytes": 5170,
+   "sitting": true,
+   "credit": "Camera dei deputati, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Camera dei deputati",
+   "source_file": "Luciano DAmico XIX.jpg",
+   "wikidata": "Q112545596"
   },
   "C:207": {
    "name": "Davide Aiello",
@@ -158,7 +174,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307394",
    "fetched": "2026-10-22",
    "bytes": 5541,
-   "sitting": false
+   "sitting": true
   },
   "C:208": {
    "name": "Lucia Albano",
@@ -168,7 +184,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308421",
    "fetched": "2026-10-22",
    "bytes": 5141,
-   "sitting": false
+   "sitting": true
   },
   "C:209": {
    "name": "Enrica Alifano",
@@ -178,7 +194,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308872",
    "fetched": "2026-10-22",
    "bytes": 8404,
-   "sitting": false
+   "sitting": true
   },
   "C:210": {
    "name": "Cristina Almici",
@@ -188,7 +204,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308910",
    "fetched": "2026-10-22",
    "bytes": 5577,
-   "sitting": false
+   "sitting": true
   },
   "C:211": {
    "name": "Gaetano Amato",
@@ -198,7 +214,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308849",
    "fetched": "2026-10-22",
    "bytes": 4635,
-   "sitting": false
+   "sitting": true
   },
   "C:212": {
    "name": "Alessia Ambrosi",
@@ -208,7 +224,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308832",
    "fetched": "2026-10-22",
    "bytes": 5079,
-   "sitting": false
+   "sitting": true
   },
   "C:213": {
    "name": "Vincenzo Amendola",
@@ -218,7 +234,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305931",
    "fetched": "2026-10-22",
    "bytes": 7647,
-   "sitting": false
+   "sitting": true
   },
   "C:214": {
    "name": "Vincenzo Amich",
@@ -228,7 +244,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308825",
    "fetched": "2026-10-22",
    "bytes": 5111,
-   "sitting": false
+   "sitting": true
   },
   "C:215": {
    "name": "Alessandro Amorese",
@@ -238,7 +254,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308884",
    "fetched": "2026-10-22",
    "bytes": 4858,
-   "sitting": false
+   "sitting": true
   },
   "C:216": {
    "name": "Giorgia Andreuzza",
@@ -248,7 +264,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307686",
    "fetched": "2026-10-22",
    "bytes": 7967,
-   "sitting": false
+   "sitting": true
   },
   "C:217": {
    "name": "Antonio Angelucci",
@@ -258,7 +274,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302942",
    "fetched": "2026-10-22",
    "bytes": 5076,
-   "sitting": false
+   "sitting": true
   },
   "C:218": {
    "name": "Alfredo Antoniozzi",
@@ -268,7 +284,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308909",
    "fetched": "2026-10-22",
    "bytes": 5290,
-   "sitting": false
+   "sitting": true
   },
   "C:219": {
    "name": "Chiara Appendino",
@@ -278,7 +294,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308824",
    "fetched": "2026-10-22",
    "bytes": 5521,
-   "sitting": false
+   "sitting": true
   },
   "C:220": {
    "name": "Giovanni Arruzzolo",
@@ -288,7 +304,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308906",
    "fetched": "2026-10-22",
    "bytes": 5247,
-   "sitting": false
+   "sitting": true
   },
   "C:221": {
    "name": "Anna Ascani",
@@ -298,7 +314,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305704",
    "fetched": "2026-10-22",
    "bytes": 4884,
-   "sitting": false
+   "sitting": true
   },
   "C:222": {
    "name": "Stefania Ascari",
@@ -308,7 +324,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307302",
    "fetched": "2026-10-22",
    "bytes": 5423,
-   "sitting": false
+   "sitting": true
   },
   "C:223": {
    "name": "Carmela Auriemma",
@@ -318,7 +334,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308846",
    "fetched": "2026-10-22",
    "bytes": 5204,
-   "sitting": false
+   "sitting": true
   },
   "C:224": {
    "name": "Alberto Bagnai",
@@ -338,7 +354,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307134",
    "fetched": "2026-10-22",
    "bytes": 5283,
-   "sitting": false
+   "sitting": true
   },
   "C:226": {
    "name": "Ouidad Bakkali",
@@ -348,7 +364,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308931",
    "fetched": "2026-10-22",
    "bytes": 5291,
-   "sitting": false
+   "sitting": true
   },
   "C:227": {
    "name": "Antonio Baldelli",
@@ -358,7 +374,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308805",
    "fetched": "2026-10-22",
    "bytes": 4984,
-   "sitting": false
+   "sitting": true
   },
   "C:228": {
    "name": "Vittoria Baldino",
@@ -368,7 +384,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307435",
    "fetched": "2026-10-22",
    "bytes": 5553,
-   "sitting": false
+   "sitting": true
   },
   "C:229": {
    "name": "Andrea Barabotti",
@@ -378,7 +394,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308890",
    "fetched": "2026-10-22",
    "bytes": 5107,
-   "sitting": false
+   "sitting": true
   },
   "C:230": {
    "name": "Anthony Emanuele Barbagallo",
@@ -388,7 +404,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308902",
    "fetched": "2026-10-22",
    "bytes": 5084,
-   "sitting": false
+   "sitting": true
   },
   "C:231": {
    "name": "Paolo Barelli",
@@ -398,7 +414,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300497",
    "fetched": "2026-10-22",
    "bytes": 4865,
-   "sitting": false
+   "sitting": true
   },
   "C:232": {
    "name": "Valentina Barzotti",
@@ -408,7 +424,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308001",
    "fetched": "2026-10-22",
    "bytes": 5073,
-   "sitting": false
+   "sitting": true
   },
   "C:233": {
    "name": "Alessandro Battilocchio",
@@ -418,7 +434,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307456",
    "fetched": "2026-10-22",
    "bytes": 7872,
-   "sitting": false
+   "sitting": true
   },
   "C:234": {
    "name": "Francesco Battistoni",
@@ -428,7 +444,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307752",
    "fetched": "2026-10-22",
    "bytes": 5118,
-   "sitting": false
+   "sitting": true
   },
   "C:235": {
    "name": "Davide Bellomo",
@@ -438,7 +454,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308830",
    "fetched": "2026-10-22",
    "bytes": 4735,
-   "sitting": false
+   "sitting": true
   },
   "C:236": {
    "name": "Maria Teresa Bellucci",
@@ -448,7 +464,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307426",
    "fetched": "2026-10-22",
    "bytes": 5448,
-   "sitting": false
+   "sitting": true
   },
   "C:237": {
    "name": "Stefano Benigni",
@@ -458,7 +474,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307604",
    "fetched": "2026-10-22",
    "bytes": 5252,
-   "sitting": false
+   "sitting": true
   },
   "C:238": {
    "name": "Stefano Maria Benvenuti Gostoli",
@@ -468,7 +484,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308762",
    "fetched": "2026-10-22",
    "bytes": 5222,
-   "sitting": false
+   "sitting": true
   },
   "C:239": {
    "name": "Alessandro Benvenuto",
@@ -478,7 +494,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307471",
    "fetched": "2026-10-22",
    "bytes": 4930,
-   "sitting": false
+   "sitting": true
   },
   "C:240": {
    "name": "Fabrizio Benzoni",
@@ -488,7 +504,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308913",
    "fetched": "2026-10-22",
    "bytes": 5300,
-   "sitting": false
+   "sitting": true
   },
   "C:241": {
    "name": "Davide Bergamini",
@@ -498,7 +514,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308928",
    "fetched": "2026-10-22",
    "bytes": 4981,
-   "sitting": false
+   "sitting": true
   },
   "C:242": {
    "name": "Deborah Bergamini",
@@ -508,7 +524,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302867",
    "fetched": "2026-10-22",
    "bytes": 4901,
-   "sitting": false
+   "sitting": true
   },
   "C:243": {
    "name": "Mauro Berruto",
@@ -518,7 +534,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308815",
    "fetched": "2026-10-22",
    "bytes": 4777,
-   "sitting": false
+   "sitting": true
   },
   "C:244": {
    "name": "Giuseppe Bicchielli",
@@ -528,7 +544,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308790",
    "fetched": "2026-10-22",
    "bytes": 4918,
-   "sitting": false
+   "sitting": true
   },
   "C:245": {
    "name": "Galeazzo Bignami",
@@ -538,7 +554,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307298",
    "fetched": "2026-10-22",
    "bytes": 5301,
-   "sitting": false
+   "sitting": true
   },
   "C:246": {
    "name": "Simone Billi",
@@ -548,7 +564,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307151",
    "fetched": "2026-10-22",
    "bytes": 4914,
-   "sitting": false
+   "sitting": true
   },
   "C:247": {
    "name": "Ingrid Bisa",
@@ -558,7 +574,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307689",
    "fetched": "2026-10-22",
    "bytes": 5751,
-   "sitting": false
+   "sitting": true
   },
   "C:248": {
    "name": "Massimo Bitonci",
@@ -578,7 +594,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308801",
    "fetched": "2026-10-22",
    "bytes": 5290,
-   "sitting": false
+   "sitting": true
   },
   "C:250": {
    "name": "Laura Boldrini",
@@ -588,7 +604,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305757",
    "fetched": "2026-10-22",
    "bytes": 5244,
-   "sitting": false
+   "sitting": true
   },
   "C:251": {
    "name": "Simona Bonafè",
@@ -598,7 +614,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305549",
    "fetched": "2026-10-22",
    "bytes": 5454,
-   "sitting": false
+   "sitting": true
   },
   "C:252": {
    "name": "Angelo Bonelli",
@@ -608,7 +624,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302080",
    "fetched": "2026-10-22",
    "bytes": 7667,
-   "sitting": false
+   "sitting": true
   },
   "C:253": {
    "name": "Elena Bonetti",
@@ -618,7 +634,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308244",
    "fetched": "2026-10-22",
    "bytes": 5660,
-   "sitting": false
+   "sitting": true
   },
   "C:254": {
    "name": "Francesco Bonifazi",
@@ -628,7 +644,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306003",
    "fetched": "2026-10-22",
    "bytes": 5520,
-   "sitting": false
+   "sitting": true
   },
   "C:255": {
    "name": "Simona Bordonali",
@@ -638,7 +654,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307601",
    "fetched": "2026-10-22",
    "bytes": 5472,
-   "sitting": false
+   "sitting": true
   },
   "C:256": {
    "name": "Francesco Emilio Borrelli",
@@ -648,7 +664,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308857",
    "fetched": "2026-10-22",
    "bytes": 5025,
-   "sitting": false
+   "sitting": true
   },
   "C:257": {
    "name": "Maria Elena Boschi",
@@ -658,7 +674,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306160",
    "fetched": "2026-10-22",
    "bytes": 5271,
-   "sitting": false
+   "sitting": true
   },
   "C:258": {
    "name": "Umberto Bossi",
@@ -678,7 +694,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302754",
    "fetched": "2026-10-22",
    "bytes": 7517,
-   "sitting": false
+   "sitting": true
   },
   "C:260": {
    "name": "Michela Vittoria Brambilla",
@@ -688,7 +704,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302838",
    "fetched": "2026-10-22",
    "bytes": 4772,
-   "sitting": false
+   "sitting": true
   },
   "C:261": {
    "name": "Raffaele Bruno",
@@ -698,7 +714,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307193",
    "fetched": "2026-10-22",
    "bytes": 5285,
-   "sitting": false
+   "sitting": true
   },
   "C:262": {
    "name": "Francesco Bruzzone",
@@ -708,7 +724,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307762",
    "fetched": "2026-10-22",
    "bytes": 7491,
-   "sitting": false
+   "sitting": true
   },
   "C:263": {
    "name": "Alice Buonguerrieri",
@@ -718,7 +734,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308937",
    "fetched": "2026-10-22",
    "bytes": 7799,
-   "sitting": false
+   "sitting": true
   },
   "C:264": {
    "name": "Federico Cafiero de Raho",
@@ -728,7 +744,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308933",
    "fetched": "2026-10-22",
    "bytes": 4892,
-   "sitting": false
+   "sitting": true
   },
   "C:265": {
    "name": "Salvatore Caiata",
@@ -738,7 +754,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307162",
    "fetched": "2026-10-22",
    "bytes": 5058,
-   "sitting": false
+   "sitting": true
   },
   "C:266": {
    "name": "Tommaso Antonino Calderone",
@@ -748,7 +764,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308766",
    "fetched": "2026-10-22",
    "bytes": 7592,
-   "sitting": false
+   "sitting": true
   },
   "C:267": {
    "name": "Giangiacomo Calovini",
@@ -758,7 +774,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308794",
    "fetched": "2026-10-22",
    "bytes": 7725,
-   "sitting": false
+   "sitting": true
   },
   "C:268": {
    "name": "Stefano Candiani",
@@ -768,7 +784,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306349",
    "fetched": "2026-10-22",
    "bytes": 7738,
-   "sitting": false
+   "sitting": true
   },
   "C:269": {
    "name": "Gerolamo Cangiano",
@@ -778,7 +794,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308786",
    "fetched": "2026-10-22",
    "bytes": 5149,
-   "sitting": false
+   "sitting": true
   },
   "C:270": {
    "name": "Giovanni Luca Cannata",
@@ -788,7 +804,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308765",
    "fetched": "2026-10-22",
    "bytes": 5033,
-   "sitting": false
+   "sitting": true
   },
   "C:271": {
    "name": "Luciano Cantone",
@@ -798,7 +814,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307416",
    "fetched": "2026-10-22",
    "bytes": 4932,
-   "sitting": false
+   "sitting": true
   },
   "C:272": {
    "name": "Virginio Caparvi",
@@ -808,7 +824,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307420",
    "fetched": "2026-10-22",
    "bytes": 5076,
-   "sitting": false
+   "sitting": true
   },
   "C:273": {
    "name": "Ugo Cappellacci",
@@ -818,7 +834,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307215",
    "fetched": "2026-10-22",
    "bytes": 7337,
-   "sitting": false
+   "sitting": true
   },
   "C:274": {
    "name": "Enrico Cappelletti",
@@ -828,7 +844,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306352",
    "fetched": "2026-10-22",
    "bytes": 4996,
-   "sitting": false
+   "sitting": true
   },
   "C:275": {
    "name": "Gianluca Caramanna",
@@ -838,7 +854,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308819",
    "fetched": "2026-10-22",
    "bytes": 4782,
-   "sitting": false
+   "sitting": true
   },
   "C:276": {
    "name": "Alessandro Caramiello",
@@ -848,7 +864,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308854",
    "fetched": "2026-10-22",
    "bytes": 7827,
-   "sitting": false
+   "sitting": true
   },
   "C:277": {
    "name": "Nicola Carè",
@@ -858,7 +874,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307161",
    "fetched": "2026-10-22",
    "bytes": 5085,
-   "sitting": false
+   "sitting": true
   },
   "C:278": {
    "name": "Maria Cristina Caretta",
@@ -868,7 +884,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307573",
    "fetched": "2026-10-22",
    "bytes": 4932,
-   "sitting": false
+   "sitting": true
   },
   "C:279": {
    "name": "Maria Rosaria Carfagna",
@@ -878,7 +894,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301531",
    "fetched": "2026-10-22",
    "bytes": 5181,
-   "sitting": false
+   "sitting": true
   },
   "C:280": {
    "name": "Mirco Carloni",
@@ -898,7 +914,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308820",
    "fetched": "2026-10-22",
    "bytes": 7783,
-   "sitting": false
+   "sitting": true
   },
   "C:282": {
    "name": "Andrea Caroppo",
@@ -908,7 +924,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308807",
    "fetched": "2026-10-22",
    "bytes": 4841,
-   "sitting": false
+   "sitting": true
   },
   "C:283": {
    "name": "Dario Carotenuto",
@@ -918,7 +934,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308844",
    "fetched": "2026-10-22",
    "bytes": 8227,
-   "sitting": false
+   "sitting": true
   },
   "C:284": {
    "name": "Anastasio Carrà",
@@ -928,7 +944,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308900",
    "fetched": "2026-10-22",
    "bytes": 5300,
-   "sitting": false
+   "sitting": true
   },
   "C:285": {
    "name": "Maurizio Casasco",
@@ -938,7 +954,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308793",
    "fetched": "2026-10-22",
    "bytes": 7672,
-   "sitting": false
+   "sitting": true
   },
   "C:286": {
    "name": "Antonio Caso",
@@ -948,7 +964,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308840",
    "fetched": "2026-10-22",
    "bytes": 4855,
-   "sitting": false
+   "sitting": true
   },
   "C:287": {
    "name": "Giuseppe Castiglione",
@@ -958,7 +974,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306158",
    "fetched": "2026-10-22",
    "bytes": 4781,
-   "sitting": false
+   "sitting": true
   },
   "C:288": {
    "name": "Andrea Casu",
@@ -968,7 +984,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308600",
    "fetched": "2026-10-22",
    "bytes": 5158,
-   "sitting": false
+   "sitting": true
   },
   "C:289": {
    "name": "Alessandro Cattaneo",
@@ -978,7 +994,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307657",
    "fetched": "2026-10-22",
    "bytes": 7900,
-   "sitting": false
+   "sitting": true
   },
   "C:290": {
    "name": "Vanessa Cattoi",
@@ -988,7 +1004,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307716",
    "fetched": "2026-10-22",
    "bytes": 5271,
-   "sitting": false
+   "sitting": true
   },
   "C:291": {
    "name": "Laura Cavandoli",
@@ -998,7 +1014,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307285",
    "fetched": "2026-10-22",
    "bytes": 5328,
-   "sitting": false
+   "sitting": true
   },
   "C:292": {
    "name": "Ilaria Cavo",
@@ -1008,7 +1024,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308785",
    "fetched": "2026-10-22",
    "bytes": 5463,
-   "sitting": false
+   "sitting": true
   },
   "C:293": {
    "name": "Fabrizio Cecchetti",
@@ -1018,7 +1034,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307680",
    "fetched": "2026-10-22",
    "bytes": 5002,
-   "sitting": false
+   "sitting": true
   },
   "C:294": {
    "name": "Giulio Centemero",
@@ -1038,7 +1054,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308874",
    "fetched": "2026-10-22",
    "bytes": 4923,
-   "sitting": false
+   "sitting": true
   },
   "C:296": {
    "name": "Lorenzo Cesa",
@@ -1048,7 +1064,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301439",
    "fetched": "2026-10-22",
    "bytes": 7961,
-   "sitting": false
+   "sitting": true
   },
   "C:297": {
    "name": "Susanna Cherchi",
@@ -1058,7 +1074,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308858",
    "fetched": "2026-10-22",
    "bytes": 6115,
-   "sitting": false
+   "sitting": true
   },
   "C:298": {
    "name": "Paola Maria Chiesa",
@@ -1068,7 +1084,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308915",
    "fetched": "2026-10-22",
    "bytes": 5296,
-   "sitting": false
+   "sitting": true
   },
   "C:299": {
    "name": "Monica Ciaburro",
@@ -1078,7 +1094,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307511",
    "fetched": "2026-10-22",
    "bytes": 5623,
-   "sitting": false
+   "sitting": true
   },
   "C:300": {
    "name": "Paolo Ciani",
@@ -1088,7 +1104,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308835",
    "fetched": "2026-10-22",
    "bytes": 4984,
-   "sitting": false
+   "sitting": true
   },
   "C:301": {
    "name": "Luciano Ciocchetti",
@@ -1098,7 +1114,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=35980",
    "fetched": "2026-10-22",
    "bytes": 4692,
-   "sitting": false
+   "sitting": true
   },
   "C:302": {
    "name": "Edmondo Cirielli",
@@ -1108,7 +1124,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300319",
    "fetched": "2026-10-22",
    "bytes": 5252,
-   "sitting": false
+   "sitting": true
   },
   "C:303": {
    "name": "Dimitri Coin",
@@ -1118,7 +1134,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307688",
    "fetched": "2026-10-22",
    "bytes": 5187,
-   "sitting": false
+   "sitting": true
   },
   "C:304": {
    "name": "Beatriz Colombo",
@@ -1128,7 +1144,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308926",
    "fetched": "2026-10-22",
    "bytes": 5162,
-   "sitting": false
+   "sitting": true
   },
   "C:305": {
    "name": "Chiara Colosimo",
@@ -1138,7 +1154,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308917",
    "fetched": "2026-10-22",
    "bytes": 5443,
-   "sitting": false
+   "sitting": true
   },
   "C:306": {
    "name": "Alessandro Colucci",
@@ -1148,7 +1164,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307603",
    "fetched": "2026-10-22",
    "bytes": 5013,
-   "sitting": false
+   "sitting": true
   },
   "C:307": {
    "name": "Alfonso Colucci",
@@ -1158,7 +1174,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308841",
    "fetched": "2026-10-22",
    "bytes": 4816,
-   "sitting": false
+   "sitting": true
   },
   "C:308": {
    "name": "Silvana Comaroli",
@@ -1168,7 +1184,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302764",
    "fetched": "2026-10-22",
    "bytes": 5737,
-   "sitting": false
+   "sitting": true
   },
   "C:309": {
    "name": "Fabrizio Comba",
@@ -1178,7 +1194,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308826",
    "fetched": "2026-10-22",
    "bytes": 7517,
-   "sitting": false
+   "sitting": true
   },
   "C:310": {
    "name": "Saverio Congedo",
@@ -1188,7 +1204,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308833",
    "fetched": "2026-10-22",
    "bytes": 5146,
-   "sitting": false
+   "sitting": true
   },
   "C:311": {
    "name": "Giuseppe Conte",
@@ -1198,7 +1214,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307926",
    "fetched": "2026-10-22",
    "bytes": 5287,
-   "sitting": false
+   "sitting": true
   },
   "C:312": {
    "name": "Marcello Coppo",
@@ -1208,7 +1224,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308796",
    "fetched": "2026-10-22",
    "bytes": 5072,
-   "sitting": false
+   "sitting": true
   },
   "C:313": {
    "name": "Piergiorgio Cortelazzo",
@@ -1218,7 +1234,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307580",
    "fetched": "2026-10-22",
    "bytes": 5544,
-   "sitting": false
+   "sitting": true
   },
   "C:314": {
    "name": "Enrico Costa",
@@ -1228,7 +1244,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301541",
    "fetched": "2026-10-22",
    "bytes": 7656,
-   "sitting": false
+   "sitting": true
   },
   "C:315": {
    "name": "Sergio Costa",
@@ -1238,7 +1254,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307922",
    "fetched": "2026-10-22",
    "bytes": 4984,
-   "sitting": false
+   "sitting": true
   },
   "C:316": {
    "name": "Andrea Crippa",
@@ -1248,7 +1264,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307639",
    "fetched": "2026-10-22",
    "bytes": 5168,
-   "sitting": false
+   "sitting": true
   },
   "C:317": {
    "name": "Giovanni Cuperlo",
@@ -1258,7 +1274,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302422",
    "fetched": "2026-10-22",
    "bytes": 4778,
-   "sitting": false
+   "sitting": true
   },
   "C:318": {
    "name": "Augusto Curti",
@@ -1268,7 +1284,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308804",
    "fetched": "2026-10-22",
    "bytes": 7748,
-   "sitting": false
+   "sitting": true
   },
   "C:319": {
    "name": "Antonio D'Alessio",
@@ -1278,7 +1294,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308875",
    "fetched": "2026-10-22",
    "bytes": 7596,
-   "sitting": false
+   "sitting": true
   },
   "C:320": {
    "name": "Luciano D'Alfonso",
@@ -1288,7 +1304,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307782",
    "fetched": "2026-10-22",
    "bytes": 7769,
-   "sitting": false
+   "sitting": true
   },
   "C:321": {
    "name": "Rita Dalla Chiesa",
@@ -1298,7 +1314,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308829",
    "fetched": "2026-10-22",
    "bytes": 7734,
-   "sitting": false
+   "sitting": true
   },
   "C:322": {
    "name": "Andrea Dara",
@@ -1308,7 +1324,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307683",
    "fetched": "2026-10-22",
    "bytes": 7540,
-   "sitting": false
+   "sitting": true
   },
   "C:323": {
    "name": "Mauro D'Attis",
@@ -1318,7 +1334,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307312",
    "fetched": "2026-10-22",
    "bytes": 4795,
-   "sitting": false
+   "sitting": true
   },
   "C:324": {
    "name": "Andrea De Bertoldi",
@@ -1328,7 +1344,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307918",
    "fetched": "2026-10-22",
    "bytes": 5343,
-   "sitting": false
+   "sitting": true
   },
   "C:325": {
    "name": "Riccardo De Corato",
@@ -1338,7 +1354,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=200291",
    "fetched": "2026-10-22",
    "bytes": 7774,
-   "sitting": false
+   "sitting": true
   },
   "C:326": {
    "name": "Salvatore Deidda",
@@ -1348,7 +1364,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307219",
    "fetched": "2026-10-22",
    "bytes": 7519,
-   "sitting": false
+   "sitting": true
   },
   "C:327": {
    "name": "Mauro Del Barba",
@@ -1358,7 +1374,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306382",
    "fetched": "2026-10-22",
    "bytes": 5040,
-   "sitting": false
+   "sitting": true
   },
   "C:328": {
    "name": "Benedetto Della Vedova",
@@ -1368,7 +1384,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301577",
    "fetched": "2026-10-22",
    "bytes": 7502,
-   "sitting": false
+   "sitting": true
   },
   "C:329": {
    "name": "Gianmauro Dell'Olio",
@@ -1378,7 +1394,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307790",
    "fetched": "2026-10-22",
    "bytes": 4837,
-   "sitting": false
+   "sitting": true
   },
   "C:330": {
    "name": "Andrea Delmastro Delle Vedove",
@@ -1388,7 +1404,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307479",
    "fetched": "2026-10-22",
    "bytes": 5324,
-   "sitting": false
+   "sitting": true
   },
   "C:331": {
    "name": "Andrea De Maria",
@@ -1398,7 +1414,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305698",
    "fetched": "2026-10-22",
    "bytes": 7353,
-   "sitting": false
+   "sitting": true
   },
   "C:332": {
    "name": "Paola De Micheli",
@@ -1408,7 +1424,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302856",
    "fetched": "2026-10-22",
    "bytes": 5077,
-   "sitting": false
+   "sitting": true
   },
   "C:333": {
    "name": "Isabella De Monte",
@@ -1418,7 +1434,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306379",
    "fetched": "2026-10-22",
    "bytes": 4677,
-   "sitting": false
+   "sitting": true
   },
   "C:334": {
    "name": "Vito De Palma",
@@ -1428,7 +1444,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308806",
    "fetched": "2026-10-22",
    "bytes": 5365,
-   "sitting": false
+   "sitting": true
   },
   "C:335": {
    "name": "Michela Di Biase",
@@ -1438,7 +1454,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308843",
    "fetched": "2026-10-22",
    "bytes": 7690,
-   "sitting": false
+   "sitting": true
   },
   "C:336": {
    "name": "Andrea Di Giuseppe",
@@ -1448,7 +1464,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308784",
    "fetched": "2026-10-22",
    "bytes": 4826,
-   "sitting": false
+   "sitting": true
   },
   "C:337": {
    "name": "Grazia Di Maggio",
@@ -1458,7 +1474,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308888",
    "fetched": "2026-10-22",
    "bytes": 4850,
-   "sitting": false
+   "sitting": true
   },
   "C:338": {
    "name": "Salvatore Di Mattina",
@@ -1468,7 +1484,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308808",
    "fetched": "2026-10-22",
    "bytes": 4525,
-   "sitting": false
+   "sitting": true
   },
   "C:339": {
    "name": "Christian Diego Di Sanzo",
@@ -1478,7 +1494,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308783",
    "fetched": "2026-10-22",
    "bytes": 5013,
-   "sitting": false
+   "sitting": true
   },
   "C:340": {
    "name": "Daniela Dondi",
@@ -1488,7 +1504,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308935",
    "fetched": "2026-10-22",
    "bytes": 5408,
-   "sitting": false
+   "sitting": true
   },
   "C:341": {
    "name": "Leonardo Donno",
@@ -1498,7 +1514,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307348",
    "fetched": "2026-10-22",
    "bytes": 5232,
-   "sitting": false
+   "sitting": true
   },
   "C:342": {
    "name": "Giovanni Donzelli",
@@ -1508,7 +1524,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307246",
    "fetched": "2026-10-22",
    "bytes": 5037,
-   "sitting": false
+   "sitting": true
   },
   "C:343": {
    "name": "Devis Dori",
@@ -1518,7 +1534,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307634",
    "fetched": "2026-10-22",
    "bytes": 5390,
-   "sitting": false
+   "sitting": true
   },
   "C:344": {
    "name": "Valentina D'Orso",
@@ -1528,7 +1544,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307388",
    "fetched": "2026-10-22",
    "bytes": 7749,
-   "sitting": false
+   "sitting": true
   },
   "C:345": {
    "name": "Eleonora Evi",
@@ -1538,7 +1554,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308893",
    "fetched": "2026-10-22",
    "bytes": 4630,
-   "sitting": false
+   "sitting": true
   },
   "C:346": {
    "name": "Davide Faraone",
@@ -1548,7 +1564,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306005",
    "fetched": "2026-10-22",
    "bytes": 7752,
-   "sitting": false
+   "sitting": true
   },
   "C:347": {
    "name": "Marta Antonia Fascina",
@@ -1558,7 +1574,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307185",
    "fetched": "2026-10-22",
    "bytes": 7292,
-   "sitting": false
+   "sitting": true
   },
   "C:348": {
    "name": "Piero Fassino",
@@ -1568,7 +1584,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=36500",
    "fetched": "2026-10-22",
    "bytes": 5221,
-   "sitting": false
+   "sitting": true
   },
   "C:349": {
    "name": "Giorgio Fede",
@@ -1578,7 +1594,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307803",
    "fetched": "2026-10-22",
    "bytes": 4758,
-   "sitting": false
+   "sitting": true
   },
   "C:350": {
    "name": "Emiliano Fenu",
@@ -1598,7 +1614,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308876",
    "fetched": "2026-10-22",
    "bytes": 4965,
-   "sitting": false
+   "sitting": true
   },
   "C:352": {
    "name": "Sara Ferrari",
@@ -1608,7 +1624,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308834",
    "fetched": "2026-10-22",
    "bytes": 4579,
-   "sitting": false
+   "sitting": true
   },
   "C:353": {
    "name": "Wanda Ferro",
@@ -1618,7 +1634,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307567",
    "fetched": "2026-10-22",
    "bytes": 8146,
-   "sitting": false
+   "sitting": true
   },
   "C:354": {
    "name": "Francesco Filini",
@@ -1628,7 +1644,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308799",
    "fetched": "2026-10-22",
    "bytes": 5462,
-   "sitting": false
+   "sitting": true
   },
   "C:355": {
    "name": "Raffaele Fitto",
@@ -1654,7 +1670,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307459",
    "fetched": "2026-10-22",
    "bytes": 8363,
-   "sitting": false
+   "sitting": true
   },
   "C:357": {
    "name": "Lorenzo Fontana",
@@ -1664,7 +1680,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Lorenzo_Fontana_in_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5932,
-   "sitting": false,
+   "sitting": true,
    "credit": "Saeima, CC BY-SA 2.0, via Wikimedia Commons",
    "licence": "CC BY-SA 2.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
@@ -1680,7 +1696,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308916",
    "fetched": "2026-10-22",
    "bytes": 7817,
-   "sitting": false
+   "sitting": true
   },
   "C:359": {
    "name": "Paolo Formentini",
@@ -1690,7 +1706,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307602",
    "fetched": "2026-10-22",
    "bytes": 4973,
-   "sitting": false
+   "sitting": true
   },
   "C:360": {
    "name": "Federico Fornaro",
@@ -1700,7 +1716,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306398",
    "fetched": "2026-10-22",
    "bytes": 7524,
-   "sitting": false
+   "sitting": true
   },
   "C:361": {
    "name": "Emiliano Fossi",
@@ -1710,7 +1726,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308881",
    "fetched": "2026-10-22",
    "bytes": 5126,
-   "sitting": false
+   "sitting": true
   },
   "C:362": {
    "name": "Tommaso Foti",
@@ -1720,7 +1736,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=50204",
    "fetched": "2026-10-22",
    "bytes": 5051,
-   "sitting": false
+   "sitting": true
   },
   "C:363": {
    "name": "Paola Frassinetti",
@@ -1730,7 +1746,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301457",
    "fetched": "2026-10-22",
    "bytes": 5586,
-   "sitting": false
+   "sitting": true
   },
   "C:364": {
    "name": "Rebecca Frassini",
@@ -1740,7 +1756,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307630",
    "fetched": "2026-10-22",
    "bytes": 5761,
-   "sitting": false
+   "sitting": true
   },
   "C:365": {
    "name": "Nicola Fratoianni",
@@ -1750,7 +1766,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305880",
    "fetched": "2026-10-22",
    "bytes": 7296,
-   "sitting": false
+   "sitting": true
   },
   "C:366": {
    "name": "Federico Freni",
@@ -1760,7 +1776,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308837",
    "fetched": "2026-10-22",
    "bytes": 5420,
-   "sitting": false
+   "sitting": true
   },
   "C:367": {
    "name": "Maria Grazia Frijia",
@@ -1770,7 +1786,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308870",
    "fetched": "2026-10-22",
    "bytes": 5229,
-   "sitting": false
+   "sitting": true
   },
   "C:368": {
    "name": "Marco Furfaro",
@@ -1780,7 +1796,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308892",
    "fetched": "2026-10-22",
    "bytes": 4829,
-   "sitting": false
+   "sitting": true
   },
   "C:369": {
    "name": "Domenico Furgiuele",
@@ -1790,7 +1806,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307718",
    "fetched": "2026-10-22",
    "bytes": 5044,
-   "sitting": false
+   "sitting": true
   },
   "C:370": {
    "name": "Maria Chiara Gadda",
@@ -1800,7 +1816,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305553",
    "fetched": "2026-10-22",
    "bytes": 5668,
-   "sitting": false
+   "sitting": true
   },
   "C:371": {
    "name": "Francesco Gallo",
@@ -1810,7 +1826,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308767",
    "fetched": "2026-10-22",
    "bytes": 5209,
-   "sitting": false
+   "sitting": true
   },
   "C:372": {
    "name": "Elisabetta Gardini",
@@ -1820,7 +1836,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301558",
    "fetched": "2026-10-22",
    "bytes": 5697,
-   "sitting": false
+   "sitting": true
   },
   "C:373": {
    "name": "Giacomo Diego Gatta",
@@ -1830,7 +1846,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308827",
    "fetched": "2026-10-22",
    "bytes": 7653,
-   "sitting": false
+   "sitting": true
   },
   "C:374": {
    "name": "Vannia Gava",
@@ -1840,7 +1856,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307138",
    "fetched": "2026-10-22",
    "bytes": 7931,
-   "sitting": false
+   "sitting": true
   },
   "C:375": {
    "name": "Renate Gebhard",
@@ -1850,7 +1866,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305580",
    "fetched": "2026-10-22",
    "bytes": 5631,
-   "sitting": false
+   "sitting": true
   },
   "C:376": {
    "name": "Marcello Gemmato",
@@ -1860,7 +1876,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307332",
    "fetched": "2026-10-22",
    "bytes": 5181,
-   "sitting": false
+   "sitting": true
   },
   "C:377": {
    "name": "Valentina Ghio",
@@ -1870,7 +1886,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308871",
    "fetched": "2026-10-22",
    "bytes": 5952,
-   "sitting": false
+   "sitting": true
   },
   "C:378": {
    "name": "Francesca Ghirra",
@@ -1880,7 +1896,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308861",
    "fetched": "2026-10-22",
    "bytes": 5035,
-   "sitting": false
+   "sitting": true
   },
   "C:379": {
    "name": "Andrea Giaccone",
@@ -1890,7 +1906,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307508",
    "fetched": "2026-10-22",
    "bytes": 4860,
-   "sitting": false
+   "sitting": true
   },
   "C:380": {
    "name": "Roberto Giachetti",
@@ -1900,7 +1916,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300480",
    "fetched": "2026-10-22",
    "bytes": 5099,
-   "sitting": false
+   "sitting": true
   },
   "C:381": {
    "name": "Dario Giagoni",
@@ -1910,7 +1926,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308770",
    "fetched": "2026-10-22",
    "bytes": 5297,
-   "sitting": false
+   "sitting": true
   },
   "C:382": {
    "name": "Federico Gianassi",
@@ -1920,7 +1936,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308880",
    "fetched": "2026-10-22",
    "bytes": 5458,
-   "sitting": false
+   "sitting": true
   },
   "C:383": {
    "name": "Alessandro Giglio Vigna",
@@ -1930,7 +1946,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307502",
    "fetched": "2026-10-22",
    "bytes": 5057,
-   "sitting": false
+   "sitting": true
   },
   "C:384": {
    "name": "Antonio Giordano",
@@ -1940,7 +1956,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308823",
    "fetched": "2026-10-22",
    "bytes": 4850,
-   "sitting": false
+   "sitting": true
   },
   "C:385": {
    "name": "Giancarlo Giorgetti",
@@ -1950,7 +1966,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=50115",
    "fetched": "2026-10-22",
    "bytes": 5281,
-   "sitting": false
+   "sitting": true
   },
   "C:386": {
    "name": "Carmen Letizia Giorgianni",
@@ -1960,7 +1976,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308787",
    "fetched": "2026-10-22",
    "bytes": 6104,
-   "sitting": false
+   "sitting": true
   },
   "C:387": {
    "name": "Silvio Giovine",
@@ -1970,7 +1986,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308855",
    "fetched": "2026-10-22",
    "bytes": 5211,
-   "sitting": false
+   "sitting": true
   },
   "C:388": {
    "name": "Gian Antonio Girelli",
@@ -1980,7 +1996,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308912",
    "fetched": "2026-10-22",
    "bytes": 4847,
-   "sitting": false
+   "sitting": true
   },
   "C:389": {
    "name": "Carla Giuliano",
@@ -1990,7 +2006,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307370",
    "fetched": "2026-10-22",
    "bytes": 8133,
-   "sitting": false
+   "sitting": true
   },
   "C:390": {
    "name": "Andrea Gnassi",
@@ -2000,7 +2016,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308932",
    "fetched": "2026-10-22",
    "bytes": 5030,
-   "sitting": false
+   "sitting": true
   },
   "C:391": {
    "name": "Stefano Graziano",
@@ -2010,7 +2026,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302818",
    "fetched": "2026-10-22",
    "bytes": 7403,
-   "sitting": false
+   "sitting": true
   },
   "C:392": {
    "name": "Chiara Gribaudo",
@@ -2020,7 +2036,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306008",
    "fetched": "2026-10-22",
    "bytes": 7905,
-   "sitting": false
+   "sitting": true
   },
   "C:393": {
    "name": "Marco Grimaldi",
@@ -2030,7 +2046,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308810",
    "fetched": "2026-10-22",
    "bytes": 5058,
-   "sitting": false
+   "sitting": true
   },
   "C:394": {
    "name": "Valentina Grippo",
@@ -2040,7 +2056,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308802",
    "fetched": "2026-10-22",
    "bytes": 4387,
-   "sitting": false
+   "sitting": true
   },
   "C:395": {
    "name": "Naike Gruppioni",
@@ -2050,7 +2066,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308924",
    "fetched": "2026-10-22",
    "bytes": 5317,
-   "sitting": false
+   "sitting": true
   },
   "C:396": {
    "name": "Michele Gubitosa",
@@ -2060,7 +2076,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307531",
    "fetched": "2026-10-22",
    "bytes": 5070,
-   "sitting": false
+   "sitting": true
   },
   "C:397": {
    "name": "Lorenzo Guerini",
@@ -2070,7 +2086,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305624",
    "fetched": "2026-10-22",
    "bytes": 7399,
-   "sitting": false
+   "sitting": true
   },
   "C:398": {
    "name": "Maria Cecilia Guerra",
@@ -2080,7 +2096,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306412",
    "fetched": "2026-10-22",
    "bytes": 5242,
-   "sitting": false
+   "sitting": true
   },
   "C:399": {
    "name": "Alberto Luigi Gusmeroli",
@@ -2090,7 +2106,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307475",
    "fetched": "2026-10-22",
    "bytes": 5050,
-   "sitting": false
+   "sitting": true
   },
   "C:400": {
    "name": "Giovanna Iacono",
@@ -2100,7 +2116,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308821",
    "fetched": "2026-10-22",
    "bytes": 5282,
-   "sitting": false
+   "sitting": true
   },
   "C:401": {
    "name": "Dario Iaia",
@@ -2110,7 +2126,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308831",
    "fetched": "2026-10-22",
    "bytes": 7615,
-   "sitting": false
+   "sitting": true
   },
   "C:402": {
    "name": "Antonino Iaria",
@@ -2120,7 +2136,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308809",
    "fetched": "2026-10-22",
    "bytes": 4750,
-   "sitting": false
+   "sitting": true
   },
   "C:403": {
    "name": "Igor Giancarlo Iezzi",
@@ -2130,7 +2146,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307641",
    "fetched": "2026-10-22",
    "bytes": 5253,
-   "sitting": false
+   "sitting": true
   },
   "C:404": {
    "name": "Sara Kelany",
@@ -2140,7 +2156,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308904",
    "fetched": "2026-10-22",
    "bytes": 5140,
-   "sitting": false
+   "sitting": true
   },
   "C:405": {
    "name": "Patty L'Abbate",
@@ -2150,7 +2166,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307822",
    "fetched": "2026-10-22",
    "bytes": 5841,
-   "sitting": false
+   "sitting": true
   },
   "C:406": {
    "name": "Marco Lacarra",
@@ -2160,7 +2176,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307308",
    "fetched": "2026-10-22",
    "bytes": 7593,
-   "sitting": false
+   "sitting": true
   },
   "C:407": {
    "name": "Bachisio Silvio Lai",
@@ -2170,7 +2186,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306417",
    "fetched": "2026-10-22",
    "bytes": 7318,
-   "sitting": false
+   "sitting": true
   },
   "C:408": {
    "name": "Gianni Lampis",
@@ -2180,7 +2196,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308768",
    "fetched": "2026-10-22",
    "bytes": 7947,
-   "sitting": false
+   "sitting": true
   },
   "C:409": {
    "name": "Christiana Elisabetta Lancellotta",
@@ -2190,7 +2206,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308920",
    "fetched": "2026-10-22",
    "bytes": 5150,
-   "sitting": false
+   "sitting": true
   },
   "C:410": {
    "name": "Chiara La Porta",
@@ -2210,7 +2226,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308811",
    "fetched": "2026-10-22",
    "bytes": 5004,
-   "sitting": false
+   "sitting": true
   },
   "C:412": {
    "name": "Giorgia Latini",
@@ -2220,7 +2236,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307173",
    "fetched": "2026-10-22",
    "bytes": 7671,
-   "sitting": false
+   "sitting": true
   },
   "C:413": {
    "name": "Mauro Antonio Donato Laus",
@@ -2230,7 +2246,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307826",
    "fetched": "2026-10-22",
    "bytes": 4961,
-   "sitting": false
+   "sitting": true
   },
   "C:414": {
    "name": "Arianna Lazzarini",
@@ -2240,7 +2256,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307570",
    "fetched": "2026-10-22",
    "bytes": 4947,
-   "sitting": false
+   "sitting": true
   },
   "C:415": {
    "name": "Maurizio Leo",
@@ -2250,7 +2266,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300444",
    "fetched": "2026-10-22",
    "bytes": 5258,
-   "sitting": false
+   "sitting": true
   },
   "C:416": {
    "name": "Enrico Letta",
@@ -2276,7 +2292,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308911",
    "fetched": "2026-10-22",
    "bytes": 8620,
-   "sitting": false
+   "sitting": true
   },
   "C:418": {
    "name": "Francesco Lollobrigida",
@@ -2286,7 +2302,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307463",
    "fetched": "2026-10-22",
    "bytes": 4683,
-   "sitting": false
+   "sitting": true
   },
   "C:419": {
    "name": "Arnaldo Lomuti",
@@ -2296,7 +2312,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307829",
    "fetched": "2026-10-22",
    "bytes": 4719,
-   "sitting": false
+   "sitting": true
   },
   "C:420": {
    "name": "Eliana Longi",
@@ -2306,7 +2322,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308898",
    "fetched": "2026-10-22",
    "bytes": 5245,
-   "sitting": false
+   "sitting": true
   },
   "C:421": {
    "name": "Emanuele Loperfido",
@@ -2316,7 +2332,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308940",
    "fetched": "2026-10-22",
    "bytes": 5094,
-   "sitting": false
+   "sitting": true
   },
   "C:422": {
    "name": "Giorgio Lovecchio",
@@ -2326,7 +2342,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307356",
    "fetched": "2026-10-22",
    "bytes": 5398,
-   "sitting": false
+   "sitting": true
   },
   "C:423": {
    "name": "Ylenja Lucaselli",
@@ -2336,7 +2352,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307340",
    "fetched": "2026-10-22",
    "bytes": 4790,
-   "sitting": false
+   "sitting": true
   },
   "C:424": {
    "name": "Maurizio Enzo Lupi",
@@ -2346,7 +2362,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300447",
    "fetched": "2026-10-22",
    "bytes": 8103,
-   "sitting": false
+   "sitting": true
   },
   "C:425": {
    "name": "Elena Maccanti",
@@ -2356,7 +2372,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302980",
    "fetched": "2026-10-22",
    "bytes": 5826,
-   "sitting": false
+   "sitting": true
   },
   "C:426": {
    "name": "Carlo Maccari",
@@ -2366,7 +2382,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308914",
    "fetched": "2026-10-22",
    "bytes": 4872,
-   "sitting": false
+   "sitting": true
   },
   "C:427": {
    "name": "Maria Anna Madia",
@@ -2376,7 +2392,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302789",
    "fetched": "2026-10-22",
    "bytes": 5467,
-   "sitting": false
+   "sitting": true
   },
   "C:428": {
    "name": "Novo Umberto Maerna",
@@ -2386,7 +2402,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308905",
    "fetched": "2026-10-22",
    "bytes": 7395,
-   "sitting": false
+   "sitting": true
   },
   "C:429": {
    "name": "Riccardo Magi",
@@ -2396,7 +2412,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307436",
    "fetched": "2026-10-22",
    "bytes": 7834,
-   "sitting": false
+   "sitting": true
   },
   "C:430": {
    "name": "Luigi Giovanni Maiorano",
@@ -2406,7 +2422,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308814",
    "fetched": "2026-10-22",
    "bytes": 5362,
-   "sitting": false
+   "sitting": true
   },
   "C:431": {
    "name": "Lorenzo Malagola",
@@ -2416,7 +2432,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308886",
    "fetched": "2026-10-22",
    "bytes": 5052,
-   "sitting": false
+   "sitting": true
   },
   "C:432": {
    "name": "Mauro Malaguti",
@@ -2426,7 +2442,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308938",
    "fetched": "2026-10-22",
    "bytes": 4979,
-   "sitting": false
+   "sitting": true
   },
   "C:433": {
    "name": "Ilenia Malavasi",
@@ -2436,7 +2452,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308934",
    "fetched": "2026-10-22",
    "bytes": 5285,
-   "sitting": false
+   "sitting": true
   },
   "C:434": {
    "name": "Claudio Mancini",
@@ -2446,7 +2462,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307481",
    "fetched": "2026-10-22",
    "bytes": 5464,
-   "sitting": false
+   "sitting": true
   },
   "C:435": {
    "name": "Franco Manes",
@@ -2456,7 +2472,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308760",
    "fetched": "2026-10-22",
    "bytes": 7818,
-   "sitting": false
+   "sitting": true
   },
   "C:436": {
    "name": "Giuseppe Tommaso Vincenzo Mangialavori",
@@ -2466,7 +2482,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307837",
    "fetched": "2026-10-22",
    "bytes": 5416,
-   "sitting": false
+   "sitting": true
   },
   "C:437": {
    "name": "Lucrezia Maria Benedetta Mantovani",
@@ -2476,7 +2492,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308101",
    "fetched": "2026-10-22",
    "bytes": 4824,
-   "sitting": false
+   "sitting": true
   },
   "C:438": {
    "name": "Irene Manzi",
@@ -2486,7 +2502,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305771",
    "fetched": "2026-10-22",
    "bytes": 5640,
-   "sitting": false
+   "sitting": true
   },
   "C:439": {
    "name": "Luigi Marattin",
@@ -2496,7 +2512,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307328",
    "fetched": "2026-10-22",
    "bytes": 4946,
-   "sitting": false
+   "sitting": true
   },
   "C:440": {
    "name": "Riccardo Augusto Marchetti",
@@ -2506,7 +2522,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307453",
    "fetched": "2026-10-22",
    "bytes": 7872,
-   "sitting": false
+   "sitting": true
   },
   "C:441": {
    "name": "Marina Marchetto Aliprandi",
@@ -2516,7 +2532,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308800",
    "fetched": "2026-10-22",
    "bytes": 5199,
-   "sitting": false
+   "sitting": true
   },
   "C:442": {
    "name": "Francesco Mari",
@@ -2526,7 +2542,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308869",
    "fetched": "2026-10-22",
    "bytes": 4693,
-   "sitting": false
+   "sitting": true
   },
   "C:443": {
    "name": "Maria Stefania Marino",
@@ -2536,7 +2552,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308901",
    "fetched": "2026-10-22",
    "bytes": 5615,
-   "sitting": false
+   "sitting": true
   },
   "C:444": {
    "name": "Patrizia Marrocco",
@@ -2546,7 +2562,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307466",
    "fetched": "2026-10-22",
    "bytes": 5226,
-   "sitting": false
+   "sitting": true
   },
   "C:445": {
    "name": "Andrea Mascaretti",
@@ -2556,7 +2572,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308903",
    "fetched": "2026-10-22",
    "bytes": 4776,
-   "sitting": false
+   "sitting": true
   },
   "C:446": {
    "name": "Ciro Maschio",
@@ -2566,7 +2582,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307575",
    "fetched": "2026-10-22",
    "bytes": 7230,
-   "sitting": false
+   "sitting": true
   },
   "C:447": {
    "name": "Mariangela Matera",
@@ -2576,7 +2592,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308828",
    "fetched": "2026-10-22",
    "bytes": 7593,
-   "sitting": false
+   "sitting": true
   },
   "C:448": {
    "name": "Simonetta Matone",
@@ -2586,7 +2602,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308836",
    "fetched": "2026-10-22",
    "bytes": 5303,
-   "sitting": false
+   "sitting": true
   },
   "C:449": {
    "name": "Nicole Matteoni",
@@ -2596,7 +2612,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308941",
    "fetched": "2026-10-22",
    "bytes": 5249,
-   "sitting": false
+   "sitting": true
   },
   "C:450": {
    "name": "Aldo Mattia",
@@ -2606,7 +2622,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308939",
    "fetched": "2026-10-22",
    "bytes": 4884,
-   "sitting": false
+   "sitting": true
   },
   "C:451": {
    "name": "Stefano Giovanni Maullu",
@@ -2616,7 +2632,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308885",
    "fetched": "2026-10-22",
    "bytes": 5004,
-   "sitting": false
+   "sitting": true
   },
   "C:452": {
    "name": "Matteo Mauri",
@@ -2626,7 +2642,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306176",
    "fetched": "2026-10-22",
    "bytes": 4941,
-   "sitting": false
+   "sitting": true
   },
   "C:453": {
    "name": "Erica Mazzetti",
@@ -2636,7 +2652,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307248",
    "fetched": "2026-10-22",
    "bytes": 7994,
-   "sitting": false
+   "sitting": true
   },
   "C:454": {
    "name": "Gianmarco Mazzi",
@@ -2646,7 +2662,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308860",
    "fetched": "2026-10-22",
    "bytes": 5043,
-   "sitting": false
+   "sitting": true
   },
   "C:455": {
    "name": "Giorgia Meloni",
@@ -2656,7 +2672,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302103",
    "fetched": "2026-10-22",
    "bytes": 7316,
-   "sitting": false
+   "sitting": true
   },
   "C:456": {
    "name": "Virginio Merola",
@@ -2666,7 +2682,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308936",
    "fetched": "2026-10-22",
    "bytes": 5294,
-   "sitting": false
+   "sitting": true
   },
   "C:457": {
    "name": "Manlio Messina",
@@ -2676,7 +2692,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308897",
    "fetched": "2026-10-22",
    "bytes": 5281,
-   "sitting": false
+   "sitting": true
   },
   "C:458": {
    "name": "Francesco Michelotti",
@@ -2686,7 +2702,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308887",
    "fetched": "2026-10-22",
    "bytes": 5366,
-   "sitting": false
+   "sitting": true
   },
   "C:459": {
    "name": "Giovanna Miele",
@@ -2696,7 +2712,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308921",
    "fetched": "2026-10-22",
    "bytes": 5090,
-   "sitting": false
+   "sitting": true
   },
   "C:460": {
    "name": "Massimo Milani",
@@ -2706,7 +2722,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308922",
    "fetched": "2026-10-22",
    "bytes": 4651,
-   "sitting": false
+   "sitting": true
   },
   "C:461": {
    "name": "Antonino Minardo",
@@ -2716,7 +2732,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302913",
    "fetched": "2026-10-22",
    "bytes": 5021,
-   "sitting": false
+   "sitting": true
   },
   "C:462": {
    "name": "Riccardo Molinari",
@@ -2726,7 +2742,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307507",
    "fetched": "2026-10-22",
    "bytes": 4977,
-   "sitting": false
+   "sitting": true
   },
   "C:463": {
    "name": "Federico Mollicone",
@@ -2736,7 +2752,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307424",
    "fetched": "2026-10-22",
    "bytes": 4317,
-   "sitting": false
+   "sitting": true
   },
   "C:464": {
    "name": "Nicola Molteni",
@@ -2746,7 +2762,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302762",
    "fetched": "2026-10-22",
    "bytes": 5572,
-   "sitting": false
+   "sitting": true
   },
   "C:465": {
    "name": "Augusta Montaruli",
@@ -2756,7 +2772,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307464",
    "fetched": "2026-10-22",
    "bytes": 7592,
-   "sitting": false
+   "sitting": true
   },
   "C:466": {
    "name": "Elisa Montemagni",
@@ -2766,7 +2782,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308878",
    "fetched": "2026-10-22",
    "bytes": 7900,
-   "sitting": false
+   "sitting": true
   },
   "C:467": {
    "name": "Roberto Morassut",
@@ -2776,7 +2792,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302794",
    "fetched": "2026-10-22",
    "bytes": 5418,
-   "sitting": false
+   "sitting": true
   },
   "C:468": {
    "name": "Daniela Morfino",
@@ -2786,7 +2802,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308818",
    "fetched": "2026-10-22",
    "bytes": 5742,
-   "sitting": false
+   "sitting": true
   },
   "C:469": {
    "name": "Maddalena Morgante",
@@ -2796,7 +2812,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308863",
    "fetched": "2026-10-22",
    "bytes": 4294,
-   "sitting": false
+   "sitting": true
   },
   "C:470": {
    "name": "Jacopo Morrone",
@@ -2806,7 +2822,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307300",
    "fetched": "2026-10-22",
    "bytes": 5422,
-   "sitting": false
+   "sitting": true
   },
   "C:471": {
    "name": "Giorgio Mulè",
@@ -2816,7 +2832,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307130",
    "fetched": "2026-10-22",
    "bytes": 7746,
-   "sitting": false
+   "sitting": true
   },
   "C:472": {
    "name": "Francesco Mura",
@@ -2826,7 +2842,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308859",
    "fetched": "2026-10-22",
    "bytes": 4992,
-   "sitting": false
+   "sitting": true
   },
   "C:473": {
    "name": "Raffaele Nevi",
@@ -2836,7 +2852,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307454",
    "fetched": "2026-10-22",
    "bytes": 4892,
-   "sitting": false
+   "sitting": true
   },
   "C:474": {
    "name": "Tiziana Nisini",
@@ -2846,7 +2862,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307851",
    "fetched": "2026-10-22",
    "bytes": 5271,
-   "sitting": false
+   "sitting": true
   },
   "C:475": {
    "name": "Carlo Nordio",
@@ -2856,7 +2872,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308798",
    "fetched": "2026-10-22",
    "bytes": 7626,
-   "sitting": false
+   "sitting": true
   },
   "C:476": {
    "name": "Federica Onori",
@@ -2866,7 +2882,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308781",
    "fetched": "2026-10-22",
    "bytes": 8087,
-   "sitting": false
+   "sitting": true
   },
   "C:477": {
    "name": "Matteo Orfini",
@@ -2876,7 +2892,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305815",
    "fetched": "2026-10-22",
    "bytes": 7617,
-   "sitting": false
+   "sitting": true
   },
   "C:479": {
    "name": "Anna Laura Orrico",
@@ -2886,7 +2902,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307564",
    "fetched": "2026-10-22",
    "bytes": 5653,
-   "sitting": false
+   "sitting": true
   },
   "C:480": {
    "name": "Andrea Giorgio Felice Maria Orsini",
@@ -2896,7 +2912,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300299",
    "fetched": "2026-10-22",
    "bytes": 4729,
-   "sitting": false
+   "sitting": true
   },
   "C:481": {
    "name": "Marco Osnato",
@@ -2906,7 +2922,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307612",
    "fetched": "2026-10-22",
    "bytes": 8227,
-   "sitting": false
+   "sitting": true
   },
   "C:482": {
    "name": "Nicola Ottaviani",
@@ -2916,7 +2932,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308918",
    "fetched": "2026-10-22",
    "bytes": 7314,
-   "sitting": false
+   "sitting": true
   },
   "C:483": {
    "name": "Nazario Pagano",
@@ -2926,7 +2942,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307857",
    "fetched": "2026-10-22",
    "bytes": 4938,
-   "sitting": false
+   "sitting": true
   },
   "C:484": {
    "name": "Ubaldo Pagano",
@@ -2946,7 +2962,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308839",
    "fetched": "2026-10-22",
    "bytes": 5463,
-   "sitting": false
+   "sitting": true
   },
   "C:486": {
    "name": "Massimiliano Panizzut",
@@ -2956,7 +2972,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307376",
    "fetched": "2026-10-22",
    "bytes": 5221,
-   "sitting": false
+   "sitting": true
   },
   "C:487": {
    "name": "Giulia Pastorella",
@@ -2966,7 +2982,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308895",
    "fetched": "2026-10-22",
    "bytes": 5521,
-   "sitting": false
+   "sitting": true
   },
   "C:488": {
    "name": "Luca Pastorino",
@@ -2976,7 +2992,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305733",
    "fetched": "2026-10-22",
    "bytes": 5199,
-   "sitting": false
+   "sitting": true
   },
   "C:489": {
    "name": "Annarita Patriarca",
@@ -2986,7 +3002,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308852",
    "fetched": "2026-10-22",
    "bytes": 5333,
-   "sitting": false
+   "sitting": true
   },
   "C:490": {
    "name": "Emma Pavanelli",
@@ -2996,7 +3012,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308221",
    "fetched": "2026-10-22",
    "bytes": 7363,
-   "sitting": false
+   "sitting": true
   },
   "C:491": {
    "name": "Roberto Pella",
@@ -3006,7 +3022,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307496",
    "fetched": "2026-10-22",
    "bytes": 7734,
-   "sitting": false
+   "sitting": true
   },
   "C:492": {
    "name": "Marco Pellegrini",
@@ -3016,7 +3032,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307863",
    "fetched": "2026-10-22",
    "bytes": 7778,
-   "sitting": false
+   "sitting": true
   },
   "C:493": {
    "name": "Andrea Pellicini",
@@ -3026,7 +3042,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308792",
    "fetched": "2026-10-22",
    "bytes": 7659,
-   "sitting": false
+   "sitting": true
   },
   "C:494": {
    "name": "Vinicio Peluffo",
@@ -3036,7 +3052,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302746",
    "fetched": "2026-10-22",
    "bytes": 5162,
-   "sitting": false
+   "sitting": true
   },
   "C:495": {
    "name": "Pasqualino Penza",
@@ -3046,7 +3062,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308845",
    "fetched": "2026-10-22",
    "bytes": 4918,
-   "sitting": false
+   "sitting": true
   },
   "C:496": {
    "name": "Marco Perissa",
@@ -3056,7 +3072,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308812",
    "fetched": "2026-10-22",
    "bytes": 5201,
-   "sitting": false
+   "sitting": true
   },
   "C:497": {
    "name": "Elisabetta Piccolotti",
@@ -3066,7 +3082,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308816",
    "fetched": "2026-10-22",
    "bytes": 7775,
-   "sitting": false
+   "sitting": true
   },
   "C:498": {
    "name": "Gilberto Pichetto Fratin",
@@ -3076,7 +3092,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=303089",
    "fetched": "2026-10-22",
    "bytes": 4881,
-   "sitting": false
+   "sitting": true
   },
   "C:499": {
    "name": "Attilio Pierro",
@@ -3086,7 +3102,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308791",
    "fetched": "2026-10-22",
    "bytes": 7853,
-   "sitting": false
+   "sitting": true
   },
   "C:500": {
    "name": "Fabio Pietrella",
@@ -3096,7 +3112,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308889",
    "fetched": "2026-10-22",
    "bytes": 5265,
-   "sitting": false
+   "sitting": true
   },
   "C:501": {
    "name": "Calogero Pisano",
@@ -3106,7 +3122,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308761",
    "fetched": "2026-10-22",
    "bytes": 5348,
-   "sitting": false
+   "sitting": true
   },
   "C:502": {
    "name": "Pietro Pittalis",
@@ -3116,7 +3132,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307223",
    "fetched": "2026-10-22",
    "bytes": 4900,
-   "sitting": false
+   "sitting": true
   },
   "C:503": {
    "name": "Graziano Pizzimenti",
@@ -3126,7 +3142,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308942",
    "fetched": "2026-10-22",
    "bytes": 4994,
-   "sitting": false
+   "sitting": true
   },
   "C:504": {
    "name": "Catia Polidori",
@@ -3136,7 +3152,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302968",
    "fetched": "2026-10-22",
    "bytes": 8322,
-   "sitting": false
+   "sitting": true
   },
   "C:505": {
    "name": "Barbara Polo",
@@ -3146,7 +3162,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308769",
    "fetched": "2026-10-22",
    "bytes": 5112,
-   "sitting": false
+   "sitting": true
   },
   "C:506": {
    "name": "Fabio Porta",
@@ -3156,7 +3172,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302902",
    "fetched": "2026-10-22",
    "bytes": 7663,
-   "sitting": false
+   "sitting": true
   },
   "C:507": {
    "name": "Emanuele Pozzolo",
@@ -3166,7 +3182,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308822",
    "fetched": "2026-10-22",
    "bytes": 7608,
-   "sitting": false
+   "sitting": true
   },
   "C:508": {
    "name": "Erik Umberto Pretto",
@@ -3176,7 +3192,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307585",
    "fetched": "2026-10-22",
    "bytes": 7723,
-   "sitting": false
+   "sitting": true
   },
   "C:509": {
    "name": "Emanuele Prisco",
@@ -3186,7 +3202,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307452",
    "fetched": "2026-10-22",
    "bytes": 5301,
-   "sitting": false
+   "sitting": true
   },
   "C:510": {
    "name": "Giuseppe Provenzano",
@@ -3196,7 +3212,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308243",
    "fetched": "2026-10-22",
    "bytes": 5326,
-   "sitting": false
+   "sitting": true
   },
   "C:511": {
    "name": "Paolo Pulciani",
@@ -3206,7 +3222,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308923",
    "fetched": "2026-10-22",
    "bytes": 5109,
-   "sitting": false
+   "sitting": true
   },
   "C:512": {
    "name": "Lia Quartapelle Procopio",
@@ -3216,7 +3232,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306189",
    "fetched": "2026-10-22",
    "bytes": 8078,
-   "sitting": false
+   "sitting": true
   },
   "C:513": {
    "name": "Angela Raffa",
@@ -3226,7 +3242,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307406",
    "fetched": "2026-10-22",
    "bytes": 7914,
-   "sitting": false
+   "sitting": true
   },
   "C:514": {
    "name": "Carmine Fabio Raimondo",
@@ -3236,7 +3252,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308795",
    "fetched": "2026-10-22",
    "bytes": 5473,
-   "sitting": false
+   "sitting": true
   },
   "C:515": {
    "name": "Fabio Rampelli",
@@ -3246,7 +3262,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301436",
    "fetched": "2026-10-22",
    "bytes": 5477,
-   "sitting": false
+   "sitting": true
   },
   "C:516": {
    "name": "Laura Ravetto",
@@ -3256,7 +3272,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=301459",
    "fetched": "2026-10-22",
    "bytes": 5558,
-   "sitting": false
+   "sitting": true
   },
   "C:517": {
    "name": "Marianna Ricciardi",
@@ -3266,7 +3282,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308853",
    "fetched": "2026-10-22",
    "bytes": 5206,
-   "sitting": false
+   "sitting": true
   },
   "C:518": {
    "name": "Riccardo Ricciardi",
@@ -3276,7 +3292,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307250",
    "fetched": "2026-10-22",
    "bytes": 5511,
-   "sitting": false
+   "sitting": true
   },
   "C:519": {
    "name": "Toni Ricciardi",
@@ -3286,7 +3302,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308780",
    "fetched": "2026-10-22",
    "bytes": 4668,
-   "sitting": false
+   "sitting": true
   },
   "C:520": {
    "name": "Matteo Richetti",
@@ -3296,7 +3312,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305708",
    "fetched": "2026-10-22",
    "bytes": 5284,
-   "sitting": false
+   "sitting": true
   },
   "C:521": {
    "name": "Edoardo Rixi",
@@ -3306,7 +3322,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=304521",
    "fetched": "2026-10-22",
    "bytes": 5205,
-   "sitting": false
+   "sitting": true
   },
   "C:522": {
    "name": "Walter Rizzetto",
@@ -3316,7 +3332,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305688",
    "fetched": "2026-10-22",
    "bytes": 5419,
-   "sitting": false
+   "sitting": true
   },
   "C:523": {
    "name": "Eugenia Maria Roccella",
@@ -3326,7 +3342,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302748",
    "fetched": "2026-10-22",
    "bytes": 5669,
-   "sitting": false
+   "sitting": true
   },
   "C:524": {
    "name": "Silvia Roggiani",
@@ -3336,7 +3352,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308891",
    "fetched": "2026-10-22",
    "bytes": 5447,
-   "sitting": false
+   "sitting": true
   },
   "C:525": {
    "name": "Francesco Saverio Romano",
@@ -3346,7 +3362,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300369",
    "fetched": "2026-10-22",
    "bytes": 7798,
-   "sitting": false
+   "sitting": true
   },
   "C:526": {
    "name": "Ettore Rosato",
@@ -3356,7 +3372,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300674",
    "fetched": "2026-10-22",
    "bytes": 5332,
-   "sitting": false
+   "sitting": true
   },
   "C:527": {
    "name": "Fabio Roscani",
@@ -3366,7 +3382,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308867",
    "fetched": "2026-10-22",
    "bytes": 7865,
-   "sitting": false
+   "sitting": true
   },
   "C:528": {
    "name": "Cristina Rossello",
@@ -3376,7 +3392,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307678",
    "fetched": "2026-10-22",
    "bytes": 5420,
-   "sitting": false
+   "sitting": true
   },
   "C:529": {
    "name": "Andrea Rossi",
@@ -3386,7 +3402,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307306",
    "fetched": "2026-10-22",
    "bytes": 4612,
-   "sitting": false
+   "sitting": true
   },
   "C:530": {
    "name": "Angelo Rossi",
@@ -3396,7 +3412,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308848",
    "fetched": "2026-10-22",
    "bytes": 4945,
-   "sitting": false
+   "sitting": true
   },
   "C:531": {
    "name": "Fabrizio Rossi",
@@ -3406,7 +3422,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308877",
    "fetched": "2026-10-22",
    "bytes": 4724,
-   "sitting": false
+   "sitting": true
   },
   "C:532": {
    "name": "Matteo Rosso",
@@ -3416,7 +3432,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308868",
    "fetched": "2026-10-22",
    "bytes": 4992,
-   "sitting": false
+   "sitting": true
   },
   "C:533": {
    "name": "Mauro Rotelli",
@@ -3426,7 +3442,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307455",
    "fetched": "2026-10-22",
    "bytes": 4727,
-   "sitting": false
+   "sitting": true
   },
   "C:534": {
    "name": "Gianfranco Rotondi",
@@ -3436,7 +3452,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=38560",
    "fetched": "2026-10-22",
    "bytes": 4811,
-   "sitting": false
+   "sitting": true
   },
   "C:535": {
    "name": "Francesco Maria Rubano",
@@ -3446,7 +3462,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308788",
    "fetched": "2026-10-22",
    "bytes": 4834,
-   "sitting": false
+   "sitting": true
   },
   "C:536": {
    "name": "Daniela Ruffino",
@@ -3456,7 +3472,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307478",
    "fetched": "2026-10-22",
    "bytes": 5812,
-   "sitting": false
+   "sitting": true
   },
   "C:537": {
    "name": "Massimo Ruspandini",
@@ -3466,7 +3482,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307889",
    "fetched": "2026-10-22",
    "bytes": 5268,
-   "sitting": false
+   "sitting": true
   },
   "C:538": {
    "name": "Gaetana Russo",
@@ -3476,7 +3492,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308927",
    "fetched": "2026-10-22",
    "bytes": 5791,
-   "sitting": false
+   "sitting": true
   },
   "C:539": {
    "name": "Paolo Emilio Russo",
@@ -3486,7 +3502,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308899",
    "fetched": "2026-10-22",
    "bytes": 7750,
-   "sitting": false
+   "sitting": true
   },
   "C:540": {
    "name": "Gloria Saccani",
@@ -3496,7 +3512,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307659",
    "fetched": "2026-10-22",
    "bytes": 5167,
-   "sitting": false
+   "sitting": true
   },
   "C:541": {
    "name": "Fabrizio Sala",
@@ -3506,7 +3522,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308882",
    "fetched": "2026-10-22",
    "bytes": 4014,
-   "sitting": false
+   "sitting": true
   },
   "C:542": {
    "name": "Agostino Santillo",
@@ -3516,7 +3532,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307892",
    "fetched": "2026-10-22",
    "bytes": 4715,
-   "sitting": false
+   "sitting": true
   },
   "C:543": {
    "name": "Marco Sarracino",
@@ -3526,7 +3542,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308856",
    "fetched": "2026-10-22",
    "bytes": 7697,
-   "sitting": false
+   "sitting": true
   },
   "C:544": {
    "name": "Rossano Sasso",
@@ -3536,7 +3552,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307360",
    "fetched": "2026-10-22",
    "bytes": 7913,
-   "sitting": false
+   "sitting": true
   },
   "C:545": {
    "name": "Luca Sbardella",
@@ -3546,7 +3562,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308908",
    "fetched": "2026-10-22",
    "bytes": 5084,
-   "sitting": false
+   "sitting": true
   },
   "C:546": {
    "name": "Rachele Scarpa",
@@ -3556,7 +3572,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308803",
    "fetched": "2026-10-22",
    "bytes": 8229,
-   "sitting": false
+   "sitting": true
   },
   "C:547": {
    "name": "Filippo Scerra",
@@ -3566,7 +3582,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307418",
    "fetched": "2026-10-22",
    "bytes": 4957,
-   "sitting": false
+   "sitting": true
   },
   "C:548": {
    "name": "Michele Schiano Di Visconti",
@@ -3576,7 +3592,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308850",
    "fetched": "2026-10-22",
    "bytes": 7581,
-   "sitting": false
+   "sitting": true
   },
   "C:549": {
    "name": "Elly Schlein",
@@ -3586,7 +3602,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308930",
    "fetched": "2026-10-22",
    "bytes": 5048,
-   "sitting": false
+   "sitting": true
   },
   "C:550": {
    "name": "Manfred Schullian",
@@ -3596,7 +3612,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305586",
    "fetched": "2026-10-22",
    "bytes": 5044,
-   "sitting": false
+   "sitting": true
   },
   "C:551": {
    "name": "Arturo Scotto",
@@ -3606,7 +3622,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302069",
    "fetched": "2026-10-22",
    "bytes": 5042,
-   "sitting": false
+   "sitting": true
   },
   "C:552": {
    "name": "Elisa Scutellà",
@@ -3626,7 +3642,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308797",
    "fetched": "2026-10-22",
    "bytes": 4982,
-   "sitting": false
+   "sitting": true
   },
   "C:554": {
    "name": "Debora Serracchiani",
@@ -3636,7 +3652,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307374",
    "fetched": "2026-10-22",
    "bytes": 5167,
-   "sitting": false
+   "sitting": true
   },
   "C:555": {
    "name": "Francesco Silvestri",
@@ -3646,7 +3662,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307447",
    "fetched": "2026-10-22",
    "bytes": 5345,
-   "sitting": false
+   "sitting": true
   },
   "C:556": {
    "name": "Rachele Silvestri",
@@ -3656,7 +3672,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307175",
    "fetched": "2026-10-22",
    "bytes": 8331,
-   "sitting": false
+   "sitting": true
   },
   "C:557": {
    "name": "Marco Simiani",
@@ -3666,7 +3682,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308894",
    "fetched": "2026-10-22",
    "bytes": 5109,
-   "sitting": false
+   "sitting": true
   },
   "C:558": {
    "name": "Matilde Siracusano",
@@ -3676,7 +3692,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307402",
    "fetched": "2026-10-22",
    "bytes": 5405,
-   "sitting": false
+   "sitting": true
   },
   "C:559": {
    "name": "Alessandro Sorte",
@@ -3686,7 +3702,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307608",
    "fetched": "2026-10-22",
    "bytes": 7688,
-   "sitting": false
+   "sitting": true
   },
   "C:560": {
    "name": "Giulio Cesare Sottanelli",
@@ -3696,7 +3712,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306064",
    "fetched": "2026-10-22",
    "bytes": 5111,
-   "sitting": false
+   "sitting": true
   },
   "C:561": {
    "name": "Aboubakar Soumahoro",
@@ -3706,7 +3722,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308929",
    "fetched": "2026-10-22",
    "bytes": 5173,
-   "sitting": false
+   "sitting": true
   },
   "C:562": {
    "name": "Roberto Speranza",
@@ -3716,7 +3732,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=305974",
    "fetched": "2026-10-22",
    "bytes": 4987,
-   "sitting": false
+   "sitting": true
   },
   "C:563": {
    "name": "Gilda Sportiello",
@@ -3726,7 +3742,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307202",
    "fetched": "2026-10-22",
    "bytes": 5055,
-   "sitting": false
+   "sitting": true
   },
   "C:564": {
    "name": "Luca Squeri",
@@ -3736,7 +3752,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306214",
    "fetched": "2026-10-22",
    "bytes": 8005,
-   "sitting": false
+   "sitting": true
   },
   "C:565": {
    "name": "Claudio Michele Stefanazzi",
@@ -3746,7 +3762,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308817",
    "fetched": "2026-10-22",
    "bytes": 4984,
-   "sitting": false
+   "sitting": true
   },
   "C:566": {
    "name": "Alberto Stefani",
@@ -3766,7 +3782,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307902",
    "fetched": "2026-10-22",
    "bytes": 5023,
-   "sitting": false
+   "sitting": true
   },
   "C:568": {
    "name": "Nicola Stumpo",
@@ -3776,7 +3792,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306139",
    "fetched": "2026-10-22",
    "bytes": 4839,
-   "sitting": false
+   "sitting": true
   },
   "C:569": {
    "name": "Valeria Sudano",
@@ -3786,7 +3802,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307903",
    "fetched": "2026-10-22",
    "bytes": 7603,
-   "sitting": false
+   "sitting": true
   },
   "C:570": {
    "name": "Bruno Tabacci",
@@ -3796,7 +3812,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=34580",
    "fetched": "2026-10-22",
    "bytes": 4702,
-   "sitting": false
+   "sitting": true
   },
   "C:571": {
    "name": "Antonio Tajani",
@@ -3806,7 +3822,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308838",
    "fetched": "2026-10-22",
    "bytes": 4793,
-   "sitting": false
+   "sitting": true
   },
   "C:572": {
    "name": "Rosaria Tassinari",
@@ -3816,7 +3832,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308925",
    "fetched": "2026-10-22",
    "bytes": 5594,
-   "sitting": false
+   "sitting": true
   },
   "C:573": {
    "name": "Chiara Tenerini",
@@ -3826,7 +3842,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308879",
    "fetched": "2026-10-22",
    "bytes": 4586,
-   "sitting": false
+   "sitting": true
   },
   "C:574": {
    "name": "Guerino Testa",
@@ -3836,7 +3852,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308866",
    "fetched": "2026-10-22",
    "bytes": 7536,
-   "sitting": false
+   "sitting": true
   },
   "C:575": {
    "name": "Franco Tirelli",
@@ -3846,7 +3862,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308782",
    "fetched": "2026-10-22",
    "bytes": 4832,
-   "sitting": false
+   "sitting": true
   },
   "C:576": {
    "name": "Luca Toccalini",
@@ -3856,7 +3872,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307983",
    "fetched": "2026-10-22",
    "bytes": 7564,
-   "sitting": false
+   "sitting": true
   },
   "C:577": {
    "name": "Alessandra Todde",
@@ -3882,7 +3898,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307234",
    "fetched": "2026-10-22",
    "bytes": 5461,
-   "sitting": false
+   "sitting": true
   },
   "C:579": {
    "name": "Flavio Tosi",
@@ -3908,7 +3924,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307457",
    "fetched": "2026-10-22",
    "bytes": 5446,
-   "sitting": false
+   "sitting": true
   },
   "C:581": {
    "name": "Roberto Traversi",
@@ -3918,7 +3934,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307132",
    "fetched": "2026-10-22",
    "bytes": 7734,
-   "sitting": false
+   "sitting": true
   },
   "C:582": {
    "name": "Andrea Tremaglia",
@@ -3928,7 +3944,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308907",
    "fetched": "2026-10-22",
    "bytes": 5117,
-   "sitting": false
+   "sitting": true
   },
   "C:583": {
    "name": "Giulio Carlo Danilo Tremonti",
@@ -3938,7 +3954,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=39130",
    "fetched": "2026-10-22",
    "bytes": 4927,
-   "sitting": false
+   "sitting": true
   },
   "C:584": {
    "name": "Riccardo Tucci",
@@ -3948,7 +3964,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307726",
    "fetched": "2026-10-22",
    "bytes": 5297,
-   "sitting": false
+   "sitting": true
   },
   "C:585": {
    "name": "Alessandro Urzì",
@@ -3958,7 +3974,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308862",
    "fetched": "2026-10-22",
    "bytes": 5033,
-   "sitting": false
+   "sitting": true
   },
   "C:586": {
    "name": "Stefano Vaccari",
@@ -3968,7 +3984,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306497",
    "fetched": "2026-10-22",
    "bytes": 7816,
-   "sitting": false
+   "sitting": true
   },
   "C:587": {
    "name": "Maria Carolina Varchi",
@@ -3978,7 +3994,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307400",
    "fetched": "2026-10-22",
    "bytes": 7784,
-   "sitting": false
+   "sitting": true
   },
   "C:588": {
    "name": "Maria Immacolata Vietri",
@@ -3988,7 +4004,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308789",
    "fetched": "2026-10-22",
    "bytes": 4870,
-   "sitting": false
+   "sitting": true
   },
   "C:589": {
    "name": "Gianluca Vinci",
@@ -3998,7 +4014,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307334",
    "fetched": "2026-10-22",
    "bytes": 7575,
-   "sitting": false
+   "sitting": true
   },
   "C:590": {
    "name": "Andrea Volpi",
@@ -4008,7 +4024,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308847",
    "fetched": "2026-10-22",
    "bytes": 5025,
-   "sitting": false
+   "sitting": true
   },
   "C:591": {
    "name": "Alessandro Zan",
@@ -4034,7 +4050,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=300469",
    "fetched": "2026-10-22",
    "bytes": 5359,
-   "sitting": false
+   "sitting": true
   },
   "C:593": {
    "name": "Filiberto Zaratti",
@@ -4044,7 +4060,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306521",
    "fetched": "2026-10-22",
    "bytes": 4912,
-   "sitting": false
+   "sitting": true
   },
   "C:594": {
    "name": "Edoardo Ziello",
@@ -4054,7 +4070,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307143",
    "fetched": "2026-10-22",
    "bytes": 5252,
-   "sitting": false
+   "sitting": true
   },
   "C:595": {
    "name": "Nicola Zingaretti",
@@ -4080,7 +4096,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308873",
    "fetched": "2026-10-22",
    "bytes": 5217,
-   "sitting": false
+   "sitting": true
   },
   "C:597": {
    "name": "Eugenio Zoffili",
@@ -4090,7 +4106,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307616",
    "fetched": "2026-10-22",
    "bytes": 5155,
-   "sitting": false
+   "sitting": true
   },
   "C:598": {
    "name": "Riccardo Zucconi",
@@ -4100,7 +4116,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307142",
    "fetched": "2026-10-22",
    "bytes": 4906,
-   "sitting": false
+   "sitting": true
   },
   "C:599": {
    "name": "Immacolata Concetta Zurzolo",
@@ -4110,7 +4126,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308813",
    "fetched": "2026-10-22",
    "bytes": 5293,
-   "sitting": false
+   "sitting": true
   },
   "C:600": {
    "name": "Francesco Cannizzaro",
@@ -4130,7 +4146,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307561",
    "fetched": "2026-10-22",
    "bytes": 5049,
-   "sitting": false
+   "sitting": true
   },
   "C:602": {
    "name": "Marco Padovani",
@@ -4140,7 +4156,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308864",
    "fetched": "2026-10-22",
    "bytes": 5272,
-   "sitting": false
+   "sitting": true
   },
   "C:603": {
    "name": "Marta Schifone",
@@ -4150,7 +4166,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308851",
    "fetched": "2026-10-22",
    "bytes": 4946,
-   "sitting": false
+   "sitting": true
   },
   "C:604": {
    "name": "Carmela Di Lauro",
@@ -4160,7 +4176,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307210",
    "fetched": "2026-10-22",
    "bytes": 5561,
-   "sitting": false
+   "sitting": true
   },
   "C:605": {
    "name": "Andrea Quartini",
@@ -4170,7 +4186,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308896",
    "fetched": "2026-10-22",
    "bytes": 5175,
-   "sitting": false
+   "sitting": true
   },
   "C:606": {
    "name": "Francesco Ciancitto",
@@ -4180,7 +4196,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308764",
    "fetched": "2026-10-22",
    "bytes": 5141,
-   "sitting": false
+   "sitting": true
   },
   "CD:309380": {
    "name": "D'AMICO LUCIANO",
@@ -4960,6 +4976,16 @@
    "bytes": 8689,
    "sitting": true
   },
+  "S:30511": {
+   "name": "Elena Cattaneo",
+   "route": "senato-della-repubblica",
+   "file": "f448f7265326226f.jpg",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030511.jpg",
+   "page_url": "https://dati.senato.it/senatore/30511",
+   "fetched": "2026-12-08",
+   "bytes": 9354,
+   "sitting": true
+  },
   "S:30742": {
    "name": "Matteo Renzi",
    "route": "senato-della-repubblica",
@@ -5024,6 +5050,16 @@
    "page_url": "https://dati.senato.it/senatore/31875",
    "fetched": "2026-12-01",
    "bytes": 5182,
+   "sitting": true
+  },
+  "S:32": {
+   "name": "Maria Elisabetta Alberti Casellati",
+   "route": "senato-della-repubblica",
+   "file": "f6469604ded65c71.jpg",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00000032.jpg",
+   "page_url": "https://dati.senato.it/senatore/32",
+   "fetched": "2026-12-08",
+   "bytes": 7625,
    "sitting": true
   },
   "S:32578": {
@@ -6446,6 +6482,14 @@
   }
  },
  "missing": {
+  "C:1626": {
+   "checked": "2026-12-08",
+   "why": "no photo for this member",
+   "page_url": null,
+   "checked_by": {
+    "camera-dei-deputati-wikimedia-commons": "2026-12-08"
+   }
+  },
   "C:355": {
    "checked": "2026-11-24",
    "why": "no photo for this member",
@@ -9781,14 +9825,6 @@
     "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
-  "S:30511": {
-   "checked": "2026-11-08",
-   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030511.jpg",
-   "why": "not an image",
-   "checked_by": {
-    "senato-della-repubblica-wikimedia-commons": "2026-11-24"
-   }
-  },
   "S:30512": {
    "checked": "2026-11-15",
    "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030512.jpg",
@@ -9843,14 +9879,6 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-11-15"
-   }
-  },
-  "S:32": {
-   "checked": "2026-11-03",
-   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00000032.jpg",
-   "why": "not an image",
-   "checked_by": {
-    "senato-della-repubblica-wikimedia-commons": "2026-11-24"
    }
   },
   "S:321": {

@@ -296,7 +296,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Yana_Toom_at_the_Opinion_Festival_2022_in_Paide,_Estonia.jpg",
    "fetched": "2026-10-23",
    "bytes": 4903,
-   "sitting": true,
+   "sitting": false,
    "credit": "Sillerkiil, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1768,7 +1768,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Engin_Eroglu,_Landesvorsitzender_FREIE_W%C3%84HLER_Hessen.jpg",
    "fetched": "2026-10-23",
    "bytes": 5551,
-   "sitting": true,
+   "sitting": false,
    "credit": "Thorsten Strack, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1912,7 +1912,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:MoritzKoernerMEP.jpg",
    "fetched": "2026-10-27",
    "bytes": 5707,
-   "sitting": true,
+   "sitting": false,
    "credit": "s.h.schroeder, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -2600,7 +2600,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:2018-01-10_19-55-07_voeux-chr-grudler-belfort.jpg",
    "fetched": "2026-10-24",
    "bytes": 6278,
-   "sitting": true,
+   "sitting": false,
    "credit": "Thomas Bresson, CC BY 4.0, via Wikimedia Commons",
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
@@ -4312,7 +4312,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Emma_Wiesner,_2019.jpg",
    "fetched": "2026-10-27",
    "bytes": 5254,
-   "sitting": true,
+   "sitting": false,
    "credit": "Centerpartiet (official), CC BY 2.0, via Wikimedia Commons",
    "licence": "CC BY 2.0",
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
@@ -7731,17 +7731,17 @@
   "257039": {
    "name": "Elena NEVADO DEL CAMPO",
    "route": "european-parliament-wikimedia-commons",
-   "file": "ba3d021158743b05.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%28Elena_Nevado%29_Concentraci%C3%B3n_en_apoyo_de_un_tren_digo_para_Extremadura._%2844109437840%29_%28cropped%29.jpg/250px-%28Elena_Nevado%29_Concentraci%C3%B3n_en_apoyo_de_un_tren_digo_para_Extremadura._%2844109437840%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:(Elena_Nevado)_Concentraci%C3%B3n_en_apoyo_de_un_tren_digo_para_Extremadura._(44109437840)_(cropped).jpg",
-   "fetched": "2026-11-03",
-   "bytes": 5126,
+   "file": "2c59e1541bd3af5d.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/1718798417904_20240618_NEVADO_DEL_CAMPO_Elena_ES_005.jpg/250px-1718798417904_20240618_NEVADO_DEL_CAMPO_Elena_ES_005.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1718798417904_20240618_NEVADO_DEL_CAMPO_Elena_ES_005.jpg",
+   "fetched": "2026-12-08",
+   "bytes": 5171,
    "sitting": true,
-   "credit": "PP Comunidad de Madrid, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "PP Comunidad de Madrid",
-   "source_file": "(Elena Nevado) Concentración en apoyo de un tren digo para Extremadura. (44109437840) (cropped).jpg",
+   "credit": "European Union 2024 - Source : EP, European Parliament, via Wikimedia Commons",
+   "licence": "European Parliament",
+   "licence_url": "https://www.europarl.europa.eu/legal-notice/",
+   "author": "European Union 2024 - Source : EP",
+   "source_file": "1718798417904 20240618 NEVADO DEL CAMPO Elena ES 005.jpg",
    "wikidata": "Q5829222"
   },
   "257040": {
@@ -11628,6 +11628,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/197481.jpg"
   },
+  "197490": {
+   "checked": "2026-12-08",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197490.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-556324e591f4: https://www.europarl.europa.eu/mepphoto/197490.jpg (HTTP Error 403: Forbidden)"
+  },
   "197492": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -12115,6 +12120,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/236053.jpg"
   },
+  "23699": {
+   "checked": "2026-12-08",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/23699.jpg",
+   "why": "fetch failed: empt(s) for member-photos/eu-65cbabb540a2: https://www.europarl.europa.eu/mepphoto/23699.jpg (HTTP Error 403: Forbidden)"
+  },
   "237465": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -12476,6 +12486,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256921.jpg"
   },
+  "256924": {
+   "checked": "2026-12-08",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/256924.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
+  },
   "256925": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -12571,6 +12586,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256966.jpg"
+  },
+  "256968": {
+   "checked": "2026-12-08",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/256968.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
   },
   "256969": {
    "checked": "2026-11-24",
@@ -12712,7 +12732,7 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257034.jpg",
    "checked_by": {
-    "european-parliament-wikimedia-commons": "2026-11-08"
+    "european-parliament-wikimedia-commons": "2026-12-08"
    }
   },
   "257035": {
@@ -12729,6 +12749,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257038.jpg"
+  },
+  "257040": {
+   "checked": "2026-12-08",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/257040.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-8b026aab2dce: https://www.europarl.europa.eu/mepphoto/257040.jpg (HTTP Error 403: Forbidden)"
   },
   "257045": {
    "checked": "2026-11-24",

@@ -810,6 +810,16 @@
    "bytes": 5695,
    "sitting": true
   },
+  "18118": {
+   "name": "Christian Rathgeb",
+   "route": "bundesversammlung",
+   "file": "d6c4dcd6b365d720.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18118.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=18118",
+   "fetched": "2026-12-08",
+   "bytes": 4596,
+   "sitting": true
+  },
   "3828": {
    "name": "Ignazio Cassis",
    "route": "bundesversammlung",
@@ -2028,7 +2038,7 @@
    "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4265",
    "fetched": "2026-10-22",
    "bytes": 5909,
-   "sitting": true
+   "sitting": false
   },
   "4266": {
    "name": "Benjamin Giezendanner",
@@ -2338,7 +2348,7 @@
    "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4313",
    "fetched": "2026-10-22",
    "bytes": 10175,
-   "sitting": true
+   "sitting": false
   },
   "4314": {
    "name": "Stefanie Heimgartner",

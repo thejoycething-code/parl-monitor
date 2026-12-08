@@ -595,17 +595,17 @@
   "B001323": {
    "name": "Nicholas J. Begich III",
    "route": "congress-wikimedia-commons",
-   "file": "cb8aad7905fe46e9.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nick_Begich_III.jpg/250px-Nick_Begich_III.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Nick_Begich_III.jpg",
-   "fetched": "2026-10-23",
-   "bytes": 7160,
+   "file": "7737379c686690ef.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nick_Begich_III_119th_Congress.jpg/250px-Nick_Begich_III_119th_Congress.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Nick_Begich_III_119th_Congress.jpg",
+   "fetched": "2026-12-08",
+   "bytes": 5653,
    "sitting": true,
    "credit": "House Creative Services, Public domain, via Wikimedia Commons",
    "licence": "Public domain",
    "licence_url": null,
    "author": "House Creative Services",
-   "source_file": "Nick Begich III.jpg",
+   "source_file": "Nick Begich III 119th Congress.jpg",
    "wikidata": "Q113676482"
   },
   "B001324": {
@@ -4009,17 +4009,17 @@
   "M001246": {
    "name": "Analilia Mejia",
    "route": "congress-wikimedia-commons",
-   "file": "5d6346ec9b1337b8.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Analilia_Mejia%2C_official_portrait_%28119th_Congress%29.jpg/250px-Analilia_Mejia%2C_official_portrait_%28119th_Congress%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Analilia_Mejia,_official_portrait_(119th_Congress).jpg",
-   "fetched": "2026-10-23",
-   "bytes": 6288,
+   "file": "0c4b220c8dfc3f74.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Analilia_Mejia_2026_Official_Portrait.jpg/250px-Analilia_Mejia_2026_Official_Portrait.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Analilia_Mejia_2026_Official_Portrait.jpg",
+   "fetched": "2026-12-08",
+   "bytes": 6203,
    "sitting": true,
-   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "credit": "Nate Payne, Public domain, via Wikimedia Commons",
    "licence": "Public domain",
    "licence_url": null,
-   "author": "U.S. House of Representatives",
-   "source_file": "Analilia Mejia, official portrait (119th Congress).jpg",
+   "author": "Nate Payne",
+   "source_file": "Analilia Mejia 2026 Official Portrait.jpg",
    "wikidata": "Q138142530"
   },
   "N000002": {
@@ -5948,11 +5948,6 @@
    "image_url": "https://unitedstates.github.io/images/congress/225x275/B001321.jpg",
    "why": "fetch failed: r-photos/us-8d97cee40a88: https://unitedstates.github.io/images/congress/225x275/B001321.jpg (HTTP Error 404: Not Found)"
   },
-  "B001323": {
-   "checked": "2026-12-01",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001323.jpg",
-   "why": "fetch failed: r-photos/us-71edce07d9ad: https://unitedstates.github.io/images/congress/225x275/B001323.jpg (HTTP Error 404: Not Found)"
-  },
   "B001324": {
    "checked": "2026-12-01",
    "image_url": "https://unitedstates.github.io/images/congress/225x275/B001324.jpg",
@@ -5993,15 +5988,18 @@
    "image_url": "https://unitedstates.github.io/images/congress/225x275/M001245.jpg",
    "why": "fetch failed: r-photos/us-20a62f16d425: https://unitedstates.github.io/images/congress/225x275/M001245.jpg (HTTP Error 404: Not Found)"
   },
-  "M001246": {
-   "checked": "2026-12-01",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001246.jpg",
-   "why": "fetch failed: r-photos/us-d31abca79e96: https://unitedstates.github.io/images/congress/225x275/M001246.jpg (HTTP Error 404: Not Found)"
-  },
   "T000489": {
    "checked": "2026-12-01",
    "image_url": "https://unitedstates.github.io/images/congress/225x275/T000489.jpg",
    "why": "fetch failed: r-photos/us-f55538fe915e: https://unitedstates.github.io/images/congress/225x275/T000489.jpg (HTTP Error 404: Not Found)"
+  },
+  "T000493": {
+   "checked": "2026-12-08",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000493.jpg",
+   "why": "fetch failed: r-photos/us-5a34225081e7: https://unitedstates.github.io/images/congress/225x275/T000493.jpg (HTTP Error 404: Not Found)",
+   "checked_by": {
+    "congress-wikimedia-commons": "2026-12-08"
+   }
   },
   "V000139": {
    "checked": "2026-12-01",

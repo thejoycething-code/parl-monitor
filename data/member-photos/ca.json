@@ -62,19 +62,13 @@
   },
   "104669": {
    "name": "Yves-François Blanchet",
-   "route": "house-of-commons-wikimedia-commons",
-   "file": "6423d57554aea063.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png/250px-Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_(cropped).png",
-   "fetched": "2026-10-22",
-   "bytes": 4511,
-   "sitting": true,
-   "credit": "TVA Nouvelles, CC BY 3.0, via Wikimedia Commons",
-   "licence": "CC BY 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by/3.0",
-   "author": "TVA Nouvelles",
-   "source_file": "Yves-François Blanchet Entrevue no smile 2023 (cropped).png",
-   "wikidata": "Q3573412"
+   "route": "house-of-commons",
+   "file": "883b82c53407fe9a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BlanchetYves-Fran%C3%A7ois_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104669",
+   "fetched": "2026-12-08",
+   "bytes": 11261,
+   "sitting": true
   },
   "104705": {
    "name": "Maxime Blanchette-Joncas",
@@ -4718,15 +4712,9 @@
   }
  },
  "missing": {
-  "104669": {
-   "checked": "2026-11-08",
-   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BlanchetYves-François_BQ.jpg",
-   "why": "fetch failed: 'ascii' codec can't encode character '\\xe7' in position 74: ordinal not in range(128)"
-  },
   "senator-174": {
-   "checked": "2026-11-08",
-   "why": "no photo for this member",
-   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/174/",
+   "checked": "2026-12-08",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-ea66167e0704: https://sencanada.ca/en/in-the-chamber/votes/senato",
    "checked_by": {
     "house-of-commons-wikimedia-commons": "2026-10-22"
    }
