@@ -102,6 +102,17 @@ US_CHANNELS = {
     "us-nh-sen": ("UCjBZdtrjRnQdmg-2MPMiWrA", "New Hampshire Senate", "en"),
     "us-ny-sen": ("UCVJzgJ1u9YANbvHDHryZO2g", "New York State Senate", "en"),
     "us-nc-house": ("UC-MHnEY6_Ha-PrivtOcofaw", "North Carolina House of Representatives", "en"),
+    # 8 December 2026, the remaining state chambers: the North Carolina General Assembly's own channel
+    # ("Senate: Session", undated), the Tennessee House's ("House Floor Session- 54th Legislative Day- April 6,
+    # 2026"; 108 recognitions heard on 7 May), the Alabama Channel's Senate sessions ("Alabama Senate Special
+    # Session 2026", undated) and SDPB, South Dakota's public broadcaster of the Legislature ("SD House of
+    # Representatives | 2026-03-12")
+    "us-nc-sen": ("UC-MHnEY6_Ha-PrivtOcofaw", "North Carolina Senate", "en"),
+    "us-tn-house": ("UC2K2XG1Ebrh_9Yn0EGbgpxQ", "Tennessee House of Representatives", "en"),
+    "us-al-sen": ("UC0VOE-rCgecWQbbn8xsMwQQ", "Alabama Senate", "en"),
+    "us-al-house": ("UC0VOE-rCgecWQbbn8xsMwQQ", "Alabama House of Representatives", "en"),
+    "us-sd-house": ("UCUpJ4ls00kQY2vKx7PsCtdw", "South Dakota House of Representatives", "en"),
+    "us-sd-sen": ("UCUpJ4ls00kQY2vKx7PsCtdw", "South Dakota Senate", "en"),
     "us-ok-house": ("UCcCoB6IesaSZbFDKX4XBFaA", "Oklahoma House of Representatives", "en"),
     "us-ok-sen": ("UCKWsX-cI9McY45XmlXRChdg", "Oklahoma Senate", "en"),
     "us-vt-house": ("UCC1w34Iyg1vB_HT6dt_4eMA", "Vermont House of Representatives", "en"),
@@ -364,6 +375,13 @@ SITTING.update({
     "ca-nt": r"assembly, \d+\w* session, day \d+",
     "us-ky-house": r"House Legislative Session",
     "us-ky-sen": r"Senate Legislative Session",
+    "us-nc-house": r"^House: Session",
+    "us-nc-sen": r"^Senate: Session",
+    "us-tn-house": r"House Floor Session",
+    "us-al-sen": r"^Alabama Senate(?: (?:special|regular))? session",
+    "us-al-house": r"^Alabama House(?: of Representatives)?(?: (?:special|regular) session| part \d|$)",
+    "us-sd-house": r"^SD House of Representatives \|",
+    "us-sd-sen": r"^SD Senate \|",
     "nl": r"^\d{4}-\d\d-\d\d - (?!.*(procedurevergadering|mededelingen|opening|regeling van werkzaamheden|stemmingen))",
     "es-ga": r"pleno|parlamento de galicia",
     "es-senado": r"sesi[oó]n plenaria(?!.*sonido sala)",
@@ -414,7 +432,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
           "November", "December")
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
-UNDATED = {"ca-nt", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
+UNDATED = {"ca-nt", "us-nc-house", "us-nc-sen", "us-al-sen", "us-al-house", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
             "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for

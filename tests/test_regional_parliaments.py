@@ -159,5 +159,31 @@ class AddedEighthDecember(unittest.TestCase):
         self.assertEqual(1, len(got))
 
 
+
+class StateChambersEighthDecember(unittest.TestCase):
+    """The remaining US state chambers found on YouTube (8 December 2026)."""
+
+    def test_titles_and_sittings(self):
+        import re
+        for cc, title, day in (
+                ("us-tn-house", "House Floor Session- 3rd Legislative Day- 2nd Extraordinary Session- May 7, 2026",
+                 datetime.date(2026, 5, 7)),
+                ("us-sd-house", "SD House of Representatives | 2026-03-12", datetime.date(2026, 3, 12))):
+            self.assertTrue(yt.on_day([("a", title)], day, cc), cc)
+            self.assertTrue(re.search(yt.SITTING[cc], title, re.I), cc)
+        self.assertTrue(re.search(yt.SITTING["us-al-sen"], "Alabama Senate Special Session 2026", re.I))
+        self.assertFalse(re.search(yt.SITTING["us-al-sen"], "Alabama Senate County and Municipal Government Committee", re.I))
+        self.assertTrue(re.search(yt.SITTING["us-nc-sen"], "Senate: Session"))
+        self.assertFalse(re.search(yt.SITTING["us-nc-sen"], "Senate: Elections"))
+        self.assertTrue({"us-nc-house", "us-nc-sen", "us-al-sen"} <= yt.UNDATED)
+
+    def test_routed_to_the_channel(self):
+        src = fc.sources()
+        for cc in ("us-nc-sen", "us-tn-house", "us-al-sen", "us-al-house", "us-sd-house", "us-sd-sen"):
+            self.assertEqual(("youtube", yt.CHANNELS[cc][0]), (src[cc]["fetch"], src[cc]["channel"]), cc)
+            self.assertNotIn("route", src[cc])
+        self.assertEqual("us-tn-house", fc.named_country("clip Jo Doe in the Tennessee House on 7 May"))
+
+
 if __name__ == "__main__":
     unittest.main()
