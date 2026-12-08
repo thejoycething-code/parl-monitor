@@ -305,6 +305,26 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(stored, 9)
         self.assertEqual(gaps, 1)
 
+    def test_members_pages_out_of_order_are_read_again(self):
+        # 5 December 2026: 159 of 209, a page repeating rows of another.
+        def page(slugs, total=6):
+            trs = "".join('<tr><td><a href="/hr/zastupnici/{0}">{0}</a></td><td>P</td><td>I</td>'
+                          '<td>m</td></tr>'.format(x) for x in slugs)
+            return "<table>{0}</table>Ukupno rezultata: <strong>{1}</strong>".format(trs, total)
+        first = {0: page(["a", "b"]), 1: page(["a", "b"]), 2: page(["e", "f"]), 3: page([])}
+        second = {0: page(["a", "b"]), 1: page(["c", "d"]), 2: page(["e", "f"]), 3: page([])}
+
+        class Pages:
+            calls = []
+
+            def get_text(self, url, feed, slug, **kw):
+                self.calls.append(slug)
+                n = int(url.rsplit("page=", 1)[1])
+                return (second if slug.endswith("-b") else first)[n]
+        client = Pages()
+        stored, gaps = hrr.pull_members(self.conn, client, "2026-12-08", log=lambda *a: None)
+        self.assertEqual((stored, gaps), (6, 0))
+
     def test_reclassify_fills_items_and_divisions(self):
         client = FakeClient(self.pages)
         hrr.pull_agendas(self.conn, client, "2026-10-09", log=lambda *a: None)

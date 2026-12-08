@@ -267,24 +267,33 @@ def _gap(conn, today, detail):
 def pull_members(conn, client, today, saziv=CURRENT_SAZIV, log=print):
     """Every member record of the saziv. Returns (stored, gaps)."""
     node = SAZIV_NODE[saziv]
-    seen, gaps, page, total = {}, 0, 0, None
-    while page < 20:
-        try:
-            text = client.get_text(MEMBERS.format(node, page), FEED, "members-{0}-p{1}".format(saziv, page))
-        except FetchError as exc:
-            _gap(conn, today, "members page {0}: {1}".format(page, exc))
-            log("  [gap] members page {0}: {1}".format(page, str(exc)[:70]))
-            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
-            conn.commit()
-            return len(seen), gaps + 1
-        rows, declared = parse_members(text)
-        total = declared if declared is not None else total
-        fresh = [r for r in rows if r["slug"] not in seen]
-        for r in fresh:
-            seen[r["slug"]] = r
-        if not fresh or (total is not None and len(seen) >= total):
+    seen, gaps, total = {}, 0, None
+    # The list's pages are not in a stable order (5 December 2026: 159 of
+    # 209, where a page repeated rows of another and the walk stopped at the
+    # first page with nothing new). A pass reads to the first EMPTY page; a
+    # second pass runs only if the first fell short of the declared total.
+    for _pass in range(2):
+        page = 0
+        while page < 20:
+            try:
+                text = client.get_text(MEMBERS.format(node, page), FEED,
+                                       "members-{0}-p{1}{2}".format(saziv, page,
+                                                                    "-b" if _pass else ""))
+            except FetchError as exc:
+                _gap(conn, today, "members page {0}: {1}".format(page, exc))
+                log("  [gap] members page {0}: {1}".format(page, str(exc)[:70]))
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                conn.commit()
+                return len(seen), gaps + 1
+            rows, declared = parse_members(text)
+            total = declared if declared is not None else total
+            for r in rows:
+                seen.setdefault(r["slug"], r)
+            if not rows or (total is not None and len(seen) >= total):
+                break
+            page += 1
+        if total is None or len(seen) >= total:
             break
-        page += 1
     if total is not None and len(seen) != total:
         _gap(conn, today, "members: {0} read of {1} declared".format(len(seen), total))
         log("  [gap] members: {0} read of {1} declared".format(len(seen), total))
