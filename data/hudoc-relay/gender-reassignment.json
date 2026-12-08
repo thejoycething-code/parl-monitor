@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-07",
+ "fetched_on": "2026-12-08",
  "reply": {
   "message": null,
   "resultcount": 5,
@@ -12,7 +12,7 @@
      "doctype": "PR",
      "itemid": "003-8680204-12381813",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "17.282793",
+     "rank": "17.240856",
      "respondent": null
     }
    },
@@ -24,7 +24,7 @@
      "doctype": "HEJUD",
      "itemid": "001-253222",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "15.005131",
+     "rank": "14.945074",
      "respondent": "HUN"
     }
    },
@@ -36,20 +36,8 @@
      "doctype": "PR",
      "itemid": "003-8676117-12375063",
      "kpdate": "2026-10-28T00:00:00",
-     "rank": "16.244661",
+     "rank": "16.198969",
      "respondent": null
-    }
-   },
-   {
-    "columns": {
-     "appno": "40888/17;54006/20;12918/19",
-     "conclusion": "Respondent State urged to take individual measures",
-     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
-     "doctype": "HERES54",
-     "itemid": "001-252880",
-     "kpdate": "2026-09-16T00:00:00",
-     "rank": "19.15358",
-     "respondent": "HUN"
     }
    },
    {
@@ -60,12 +48,24 @@
      "doctype": "HERES54",
      "itemid": "001-252833",
      "kpdate": "2026-09-16T00:00:00",
-     "rank": "19.881855",
+     "rank": "19.853254",
      "respondent": "CZE"
+    }
+   },
+   {
+    "columns": {
+     "appno": "40888/17;54006/20;12918/19",
+     "conclusion": "Respondent State urged to take individual measures",
+     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
+     "doctype": "HERES54",
+     "itemid": "001-252880",
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.120674",
+     "respondent": "HUN"
     }
    }
   ]
  },
- "start": "2026-09-08",
+ "start": "2026-09-09",
  "term": "gender reassignment"
 }
