@@ -162,6 +162,21 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual("03/11/2026 - Senate Floor Session", uv.sitting("us-az-sen", day, get=get)[0][2])
         self.assertEqual([], uv.az_sessions(read("az-sen-20260311.html"), "us-az-sen", datetime.date(2026, 3, 10)))
 
+    def test_wisconsin_eye(self):
+        day = datetime.date(2026, 3, 17)
+        asked = []
+
+        def event(body):
+            asked.append(__import__("json").loads(body))
+            return __import__("json").dumps({"data": {"private": False, "title": "Wisconsin State Senate Floor Session",
+                                                      "downloadLinks": {"videoDownloadURI": "https://m-download.invintus"
+                                                                        ".com/2789595964/x.mp4"}}})
+        get = lambda url: read("wi-20260317.json")
+        self.assertEqual(["https://m-download.invintus.com/2789595964/x.mp4"],
+                         [u for u, _s, _t in uv.wi_sitting("us-wi-sen", day, get, event=event)])
+        self.assertEqual([{"clientID": "2789595964", "eventID": "2026031039", "showDownloadLinks": True}], asked)
+        self.assertEqual([], uv.wi_sitting("us-wi-asm", day, get, event=event))
+
     def test_a_states_house_of_representatives_is_not_canberras(self):
         from src import file_clips as fc
         self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))

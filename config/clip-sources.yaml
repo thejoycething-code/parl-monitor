@@ -3733,7 +3733,11 @@ us-wi-sen:
   name: Wisconsin Senate
   status: manual
   route: attached-file
-  host: WisconsinEye
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Senate Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/
@@ -3746,7 +3750,11 @@ us-wi-house:
   name: Wisconsin House
   status: manual
   route: attached-file
-  host: its own site
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Assembly Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/
@@ -3759,7 +3767,11 @@ us-wi-asm:
   name: Wisconsin Assembly
   status: manual
   route: attached-file
-  host: WisconsinEye (wiseye.org) archive
+  fetch: us-floor-video
+  host: WisconsinEye (wiseye.org), whose WordPress API names each day's "Wisconsin State Assembly Floor Session" and its Invintus
+    event; the Invintus event API, read with the key the Invintus player carries (as for TVW), gives the MP4
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'WisconsinEye: use "for political purposes is prohibited"'
   advocacy_source: https://wiseye.org/user-agreement/

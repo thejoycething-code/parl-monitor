@@ -858,6 +858,13 @@ azleg.gov/archivedmeetings/ lists every meeting with a direct Invintus MP4. Its 
 the "House Floor" or "Senate Floor" category and one day, gives that day's floor sessions; the session is heard
 on the Mini on request and read for the chair's recognition (src/us_floor_video.py).
 
+## Wisconsin from WisconsinEye (8 December 2026)
+
+WisconsinEye's WordPress API names each day's "Wisconsin State Senate Floor Session" and "Wisconsin State
+Assembly Floor Session" with its Invintus event (acf.event_id). The Invintus event API, read with the same key
+the Invintus player carries that TVW's clips use, gives the MP4 (client 2789595964; no captions), heard on the
+Mini on request (src/us_floor_video.py). WisconsinEye forbids political use, so every clip carries that warning.
+
 ## Florida from The Florida Channel (8 December 2026)
 
 Each day's House and Senate session has its own page (thefloridachannel.org/videos/3-12-26-house-session/),
