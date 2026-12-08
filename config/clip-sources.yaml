@@ -3071,6 +3071,13 @@ us-mi-sen:
   name: Michigan Senate
   status: manual
   route: attached-file
+  how: >-
+    By name and day (src/mi_video.py, 8 December 2026): the session's
+    recording in the Senate's own Castus Cloud archive (cloud.castus.tv/vod/misenate),
+    the senator's turn from its English captions, after the President gives
+    them the floor. The archive's video host refuses the recordings here (403,
+    in a browser too, 8 December 2026), so the lane names the stretch and the
+    file is attached.
   host: Senate TV, senate.michigan.gov (player; duplication request form)
   credit: 'Source: Michigan Senate'
   post_credit: 'Video: Michigan Senate'

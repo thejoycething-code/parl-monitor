@@ -873,3 +873,15 @@ broadcast's English captions, five-minute WebVTT segments on the session's clock
 ("Representative Eskamani, you are recognized") finds the speech (src/fl_video.py, kind flchannel). The Channel's
 terms forbid political, campaign or advocacy use and editing, so every clip carries that warning. Tested live:
 Anna Eskamani, House, 12 March 2026, cut at 720p with sound.
+
+## The Michigan Senate in words (8 December 2026)
+
+The Senate's own Castus Cloud archive (cloud.castus.tv/vod/misenate) names each sitting "Senate Session yy-mm-dd",
+found with the archive's own search, and the player's Download Captions call gives a signed link to its English
+captions: rolling three-line cues, unrolled to words, in which the President's recognition ("The president
+recognizes Senator Bellino") finds the speech (src/mi_video.py). The recordings themselves are refused here by the
+host's CloudFront (403 for the HLS and the MP4, in a browser too), so, as for South Carolina, the lane names the
+stretch and the page, and the file is attached (file_clips.mi_floor). Tested live: Dan Bellino, 25 June 2025,
+34:20 to 38:23. Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
+laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
+video (403); South Dakota publishes floor audio only, and Alabama live streams only.

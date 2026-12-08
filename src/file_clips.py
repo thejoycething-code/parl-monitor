@@ -1670,6 +1670,45 @@ def fl_floor(tag, conn, today=None, src=None, find=None, **_):
         " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
     return req
 
+def mi_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Michigan Senate's floor by name and day, found in the captions of the Senate's own Castus
+    Cloud archive of the session (src/mi_video.py). The archive's video host refuses its recordings from here
+    (403, in a browser too, 8 December 2026) while its captions answer, so the answer is in words: the stretch
+    found, and the file asked for. None when the message isn't about the Senate."""
+    from src import clip_describe as cd
+    from src import mi_video as mv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in mv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = mv.CHAMBERS[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("michigan", "the"):
+        raise ValueError("Whose speech? Name the senator (\"clip Jim Runestad in the Michigan Senate on 25 June\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the session's date (\"clip %s in the Michigan Senate on 25 June\")." % name)
+    try:
+        got = (find or mv.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Michigan Senate's archive didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The Senate's archive has no %s floor session on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s on %s. Send the video file instead."
+                         % (name, house, last.strftime("%-d %B")))
+    lo, hi, vid = max(got["turns"], key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    raise ValueError(("%s has the floor in the %s's session on %s from %s to %s into the video%s (%s). Its video "
+                      "host won't serve the recording here, so I can't fetch it: download it from that page (or ask "
+                      "Senate TV for it) and send it to me with \"clip %s in the %s from %s to %s\".%s")
+                     % (name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (the longest of %d turns)" % len(got["turns"]) if len(got["turns"]) > 1 else "",
+                        mv.PAGE % vid, name, house, clock(lo), clock(hi), terms_warning(cfg)))
+
+
 def us_sc_floor(tag, conn, today=None, src=None, find=None):
     """A speech on the South Carolina Senate's or House's floor by name and day, found in the Legislative Services
     Agency's own transcript of the session (src/us_sc_video.py). Its video host puts a browser check in front of
@@ -2453,7 +2492,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
