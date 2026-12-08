@@ -5917,6 +5917,18 @@
       "published_utc": "2026-12-07T23:44:26Z",
       "sha256": "50505295b71c3cd2564bf51514b610a8e3f49a6071c501b6bb9e5880f2dfdc09"
     },
+    "2026-12-08": {
+      "bytes": 307054,
+      "feeds": [
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
+      ],
+      "files": 17,
+      "published_by": "local",
+      "published_utc": "2026-12-08T01:38:53Z",
+      "sha256": "adc2a39d2b44583a646b5da5e483b970f73ad4de4468409b81cad2ede6307c55"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
