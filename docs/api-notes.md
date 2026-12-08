@@ -2278,3 +2278,12 @@ Probed from the Air at about 20:10 UTC: the endpoint answered HTTP 503 after ret
 `SELECT ?a WHERE { ?a a ocd:aic } LIMIT 3`. So the 2022 failure is an outage, not a query too big; the weekly's
 newest Italian question is of 5 November. tools/it_chamber.py now asks a history period a month at a time, so
 when the endpoint is back one bad month no longer loses the year.
+
+## EP open data committee-documents: no year filter, and an empty body past the end (8 December 2026)
+
+`/api/v2/committee-documents?year=Y` answers the same list whatever Y is (2013, 2016 and 2026 open with the
+same 1,000 documents): about 3,290 documents in all, nearly all from 2022 on, which the weekly already stores
+(eu_cmte_docs). Past the last page it answers 200 with an empty body, not an empty list. When the list's
+length was a multiple of 1,000 (as on 24 October 2026) the read of the page past the end failed and every
+history year logged "0 documents, 1 gap". tools/eu_committees.py now takes that as the end of the list. Older
+committee documents (2013-2021) are not in this API: the history can add little until another source is found.
