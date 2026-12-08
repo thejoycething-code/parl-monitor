@@ -212,7 +212,7 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     known = {r[0] for r in conn.execute("SELECT identifier FROM eu_cmte_docs")}
-    stubs, offset = [], 0
+    stubs, offset, list_gaps = [], 0, 0
     while True:
         try:
             reply = client.get_json(DOCS.format(year or today[:4], offset),
@@ -220,9 +220,19 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=
                                     "docs-{0}{1}".format("{0}-".format(year) if year else "", offset),
                                     archive=False)
         except (FetchError, ValueError) as exc:
+            if offset and isinstance(exc, ValueError):
+                # Past the last page the API answers 200 with an empty body,
+                # not an empty list (measured 8 December 2026: offset 4000 of
+                # a 3,290-document list). Reached only when the list's length
+                # is a multiple of 1000, it lost every history year of 24
+                # October 2026 ("0 documents, 1 gap"): the end, not a failure.
+                break
             log("  [gap] committee-documents: {0}".format(exc))
-            return 0, 0, 1
-        batch = reply.get("data") or []
+            if not stubs:
+                return 0, 0, 1
+            list_gaps = 1           # the pages read so far are still worked
+            break
+        batch = (reply or {}).get("data") or []
         stubs.extend(batch)
         if len(batch) < 1000:
             break
@@ -271,7 +281,7 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=
         # of them while other backfill plans waited (24 October 2026: Chris, 'fix the Ecuador lock issue now').
         conn.commit()
     conn.commit()
-    return new, ours, 0
+    return new, ours, list_gaps
 
 
 def main():

@@ -55,5 +55,23 @@ class CommitteesTests(unittest.TestCase):
         self.assertIn("year=2015", client.urls[0])
 
 
+    def test_eu_an_empty_body_past_the_last_page_ends_the_list(self):
+        # 8 December 2026: past its last page the API answers 200 with no
+        # body; a list of exactly 1,000 documents read as "0 documents, 1 gap".
+        conn = db.init_db(sqlite3.connect(":memory:"))
+
+        class EndClient(Client):
+            def get_json(self, url, feed, slug, archive=True, timeout=None):
+                self.urls.append(url)
+                if len(self.urls) > 1:
+                    raise ValueError("Expecting value: line 1 column 1 (char 0)")
+                return {"data": [{"identifier": "AFCO-AD-{0}".format(i)} for i in range(1000)]}
+        client = EndClient([])
+        with mock.patch.object(eu_committees.filt, "load_taxonomy"), \
+                mock.patch.object(eu_committees.filt, "load_watchlist"):
+            got = eu_committees.pull_docs(conn, client, "2026-10-23", year=2015, cap=3000)
+        self.assertEqual(got, (0, 0, 0))          # AFCO is not a watched committee
+        self.assertEqual(len(client.urls), 2)
+
 if __name__ == "__main__":
     unittest.main()
