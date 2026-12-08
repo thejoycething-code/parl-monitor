@@ -3356,7 +3356,11 @@ us-nd-sen:
   name: North Dakota Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Legislative Branch's own Harmony archive (video.ndlegis.gov), whose keyless API names each day's
+    "Senate Floor Session" and its HLS (measured 8 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py). The Assembly sits in odd years
   credit: 'Source: North Dakota Senate'
   post_credit: 'Video: North Dakota Senate'
   logo: true
@@ -3366,7 +3370,11 @@ us-nd-house:
   name: North Dakota House
   status: manual
   route: attached-file
-  host: ndlegis.gov video (Sliq; unverified). Route DL? (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Legislative Branch's own Harmony archive (video.ndlegis.gov), whose keyless API names each day's
+    "House Floor Session" and its HLS (measured 8 December 2026); heard on the Mini on request and found by the
+    chair's recognition (src/us_floor_video.py). The Assembly sits in odd years
   credit: 'Source: North Dakota House'
   post_credit: 'Video: North Dakota House'
   logo: true

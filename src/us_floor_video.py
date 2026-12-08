@@ -41,6 +41,8 @@ SLIQ = {
     "us-ar-sen": ("https://sg001-harmony.sliq.net", "00284", r"^Senate Floor Session$"),
     "us-nm-house": ("https://sg001-harmony.sliq.net", "00293", r"^House - Chamber Meeting\b"),
     "us-nm-sen": ("https://sg001-harmony.sliq.net", "00293", r"^Senate Chamber$"),
+    "us-nd-house": ("https://video.ndlegis.gov", "", r"^House Floor Session$"),
+    "us-nd-sen": ("https://video.ndlegis.gov", "", r"^Senate Floor Session$"),
 }
 TX_SEN = "https://senate.texas.gov/"
 HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
@@ -54,7 +56,8 @@ HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colo
           "us-ia-sen": "Iowa Senate",
           "us-ar-sen": "Arkansas Senate",
           "us-nm-house": "New Mexico House of Representatives",
-          "us-nm-sen": "New Mexico Senate"}
+          "us-nm-sen": "New Mexico Senate",
+          "us-nd-house": "North Dakota House of Representatives", "us-nd-sen": "North Dakota Senate"}
 
 
 def _get(url):
@@ -66,14 +69,19 @@ def _get(url):
 
 # --- Sliq Harmony (Colorado) ------------------------------------------------------------------------------------
 
-def day_url(cc, day):
+def _api(cc):
+    """A chamber's Harmony API: on Sliq's shared host by site number, or on the legislature's own domain (site
+    "": North Dakota's video.ndlegis.gov)."""
     host, site, _ = SLIQ[cc]
-    return "%s/%s/Harmony/en/api/Data/GetContentEntityByYMD/%s/-1" % (host, site, day.strftime("%Y%m%d"))
+    return "%s/%s/Harmony/en/api" % (host, site) if site else "%s/en/api" % host
+
+
+def day_url(cc, day):
+    return "%s/Data/GetContentEntityByYMD/%s/-1" % (_api(cc), day.strftime("%Y%m%d"))
 
 
 def stream_url(cc, event_id):
-    host, site, _ = SLIQ[cc]
-    return "%s/%s/Harmony/en/api/PowerBrowserData/GetStreamData?id=%d" % (host, site, event_id)
+    return "%s/PowerBrowserData/GetStreamData?id=%d" % (_api(cc), event_id)
 
 
 def floor_events(cc, doc):

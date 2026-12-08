@@ -141,6 +141,13 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual(3, len(uv.floor_events("us-nm-house", js("nm-20260212.json"))))
         self.assertEqual(2, len(uv.floor_events("us-nm-sen", js("nm-20260212.json"))))
 
+    def test_north_dakota_on_its_own_domain(self):
+        nd = __import__("json").loads(read("nd-20250415.json"))
+        self.assertEqual([34069], [i for i, _t in uv.floor_events("us-nd-house", nd)])
+        self.assertEqual([34077], [i for i, _t in uv.floor_events("us-nd-sen", nd)])
+        self.assertEqual("https://video.ndlegis.gov/en/api/PowerBrowserData/GetStreamData?id=34069",
+                         uv.stream_url("us-nd-house", 34069))
+
     def test_a_states_house_of_representatives_is_not_canberras(self):
         from src import file_clips as fc
         self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))

@@ -838,7 +838,7 @@ a 15-second stretch came back at 720p with sound. Days before 2025 are MP4 files
 
 ## Missouri House and Delaware on Sliq Harmony (8 December 2026)
 
-house.mo.gov (site 00325), legis.delaware.gov (site 00329) the West Virginia Senate (site 00289) Pennsylvania's House and Senate (site 00328), Maine (00281), Iowa (00285), the Arkansas Senate (00284) and New Mexico (00293) run the same Harmony archive as Colorado. Each day's
+house.mo.gov (site 00325), legis.delaware.gov (site 00329) the West Virginia Senate (site 00289) Pennsylvania's House and Senate (site 00328), Maine (00281), Iowa (00285), the Arkansas Senate (00284), New Mexico (00293) and North Dakota (on its own domain, video.ndlegis.gov) run the same Harmony archive as Colorado. Each day's
 floor sessions ("2026 Legislative Session - Day Thirty Seven", "House of Representatives Legislative Session",
 "Senate Legislative Session") and their HLS come from Harmony's keyless API, heard on the Mini on request and
 found by the chair's recognition, as Colorado's are (src/us_floor_video.py). A state's "House of
