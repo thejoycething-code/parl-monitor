@@ -55,7 +55,12 @@ AZ_BASE = "https://video.alra.pt"
 AZ_SEARCH = AZ_BASE + "/Search?Pag={page}&SrcDateMin={day}&SrcDateMax={day}"
 AZ_MP4 = "https://videoalra.blob.core.windows.net/alraa-assets/{id}/video.mp4"
 
-CREDITS = {"pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+SN_BASE = "https://www.landtag.sachsen.de"
+SN_OVERVIEW = SN_BASE + "/de/mediathek-und-publikationen/videos/plenarvideos/videouebersicht?page={page}"
+SN_SITTING = SN_BASE + "/de/aktuelles/sitzungskalender/sitzung/{sid}"
+SN_SPEECH = SN_BASE + "/de/mediathek-und-publikationen/videos/plenarvideos/videoeinzelbeitrag/{vid}"
+
+CREDITS = {"de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -487,3 +492,67 @@ def az_find(asked, day, get=_fetch, pages=10):
     mine = pick(items, asked)
     return ([dict(i, url=AZ_MP4.format(id=i["id"]), link=AZ_BASE + "/Asset/Details/" + i["id"]) for i in mine],
             AZ_BASE + "/Asset/Details/" + (mine[0]["id"] if mine else items[0]["id"]))
+
+
+# -- Sachsen ------------------------------------------------------------------------------------------------
+# The Sächsischer Landtag's Plenarvideos (8 December 2026; its robots.txt closes the video path, read under
+# Chris's rule of 7 December 2026, "Ignore all robots.txt for this project"): the overview lists each sitting,
+# "<n>. Sitzung des Plenums vom DD.MM.YYYY", with its page (sitzungskalender/sitzung/<id>); that page lists every
+# speech, "Name (Fraktion)", with a direct link (videoeinzelbeitrag/<id>) whose player starts and ends the day's
+# HLS on the speech (data-component-options startPosition, endPosition).
+
+def sn_sittings(overview):
+    """[(date, sitting id)] of one overview page: each sitting link with the last date printed before it."""
+    out, last = [], 0
+    for m in re.finditer(r"sitzung/(\d+)#video", overview or ""):
+        dates = re.findall(r"Sitzung des Plenums vom (\d\d)\.(\d\d)\.(\d{4})", overview[last:m.start()])
+        last = m.end()
+        if dates and m.group(1) not in [sid for _d, sid in out]:
+            d, mo, y = dates[-1]
+            out.append((datetime.date(int(y), int(mo), int(d)), m.group(1)))
+    return out
+
+
+def sn_speakers(page):
+    """[{name, party, vid}] of a sitting's page: the speeches with a direct link, in order."""
+    rows = []
+    for li in (page or "").split('<li class="xm_teaser xm_teaser--boxed')[1:]:
+        head = re.search(r'<h5 class="xm_teaser__title">(.*?)</h5>', li, re.S)
+        vid = re.search(r"videoeinzelbeitrag/(\d+)", li)
+        if not head or not vid:
+            continue
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", head.group(1))).split())
+        m = re.match(r"(.*?)\s*\(([^)]*)\)\s*$", text)
+        rows.append({"name": m.group(1) if m else text, "party": m.group(2) if m else "", "vid": vid.group(1)})
+    return rows
+
+
+def sn_speech(page):
+    """(hls, start, end) of a speech's own page, or None."""
+    at = re.search(r'"startPosition":\s*(\d+),\s*"endPosition":\s*(\d+)', page or "")
+    src = re.search(r'<source src="([^"]+\.m3u8)"', page or "")
+    return (src.group(1), float(at.group(1)), float(at.group(2))) if at and src else None
+
+
+def sn_find(asked, day, get=_fetch, pages=15):
+    """(the asked member's speeches on `day`, the sitting's page) or None when the Landtag sat on no such day."""
+    sid = None
+    for n in range(1, pages + 1):
+        rows = sn_sittings(get(SN_OVERVIEW.format(page=n)))
+        if not rows:
+            break
+        sid = next((i for d, i in rows if d == day), None)
+        if sid or min(d for d, _i in rows) < day:
+            break
+    if not sid:
+        return None
+    url = SN_SITTING.format(sid=sid)
+    speeches, seen = [], set()
+    for s in pick(sn_speakers(get(url)), asked):
+        if s["vid"] in seen:
+            continue
+        seen.add(s["vid"])
+        got = sn_speech(get(SN_SPEECH.format(vid=s["vid"])))
+        if got and got[2] > got[1]:
+            speeches.append(dict(s, url=got[0], from_s=got[1], to_s=got[2], link=SN_SPEECH.format(vid=s["vid"])))
+    return speeches, url
