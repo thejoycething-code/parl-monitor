@@ -4,7 +4,8 @@
 # Mini. sil.gobernacion.gob.mx answers UK addresses; the Senate's own site
 # refuses us everywhere. Nightly at 23:30 London since 5 December 2026, and
 # at 05:30, 11:30, 17:30 and 23:30 since 6 December (SIL stops a run after
-# about 100 requests; ops/launchd/net.citizengo.parlmonitor.mx-senate-backfill.plist;
+# about 100 requests), every two hours since 8 December (the block clears
+# within two hours; ops/launchd/net.citizengo.parlmonitor.mx-senate-backfill.plist;
 # Chris: "Do 1, 2 and 4"); still runnable by hand:
 #
 #   cd ~ && MX_SENATE_LEGS="66 65 64 63 62 61" JOB_TIMEOUT=14400 \
