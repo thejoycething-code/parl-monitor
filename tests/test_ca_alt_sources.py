@@ -120,6 +120,26 @@ class WikidataTests(Base):
         self.assertTrue(rg.is_documented_api(url))
 
 
+class ParlInfoNotYetTests(Base):
+    def test_a_404_is_a_profile_not_published_yet_not_a_failure(self):
+        # 8 December 2026: the newest ParlInfo ids answer 404 three in a row
+        # and stopped the run with a gap.
+        from src.http import FetchError
+        for pid, lop in (("101", 20400), ("102", 20401), ("103", 20403)):
+            self.conn.execute("INSERT INTO ca_parlinfo_ids (person_id, parlinfo_id) VALUES (?,?)",
+                              (pid, lop))
+
+        class NotYet:
+            def get_text(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        read, failed, stop = pi.read_profiles(self.conn, NotYet(), [("101", 20400), ("102", 20401),
+                                                                   ("103", 20403)], TODAY,
+                                              log=lambda *a: None)
+        self.assertEqual((read, failed, stop), (0, [], None))
+        self.assertEqual({r[0] for r in self.conn.execute("SELECT answer FROM ca_parlinfo_ids")},
+                         {"not published yet (404)"})
+
+
 class CommonsLicenceTests(unittest.TestCase):
     def meta(self, **kw):
         return {k: {"value": v} for k, v in kw.items()}

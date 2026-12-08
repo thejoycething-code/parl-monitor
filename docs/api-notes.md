@@ -2287,3 +2287,12 @@ same 1,000 documents): about 3,290 documents in all, nearly all from 2022 on, wh
 length was a multiple of 1,000 (as on 24 October 2026) the read of the page past the end failed and every
 history year logged "0 documents, 1 gap". tools/eu_committees.py now takes that as the end of the list. Older
 committee documents (2013-2021) are not in this API: the history can add little until another source is found.
+
+## Canada: the Commons roster XML reads again; ParlInfo's newest ids answer 404 (8 December 2026)
+
+/Members/en/search/xml?parliament=45 (and with no parliament) answered the XML from the Air on 8 December, so
+the 1 December redirect to /ErrorPage was passing. ParlInfo's web API answered 404 for ids 20398 to 20403, the
+newest, on 24 November and 1 December (from the Mini), while older ones read: new members' profiles not yet
+published. tools/ca_parlinfo.py now records those as "not published yet" and asks again when they are next due,
+instead of stopping the run. From the Air lop.parl.ca answers 403 to every profile (3917 too), so ParlInfo is
+read only from the Mini.

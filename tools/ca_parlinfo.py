@@ -235,6 +235,15 @@ def read_profiles(conn, client, todo, today, log=print, budget=BUDGET_S, cap=MAX
             if refusal_status(exc) in (403, 429) or isinstance(exc, robots_guard.RobotsRefused):
                 return read, failed, ("ParlInfo (lop.parl.ca) refused its web API ({0}): {1}; never "
                                       "worked around".format(api, str(exc)[:160]))
+            if "HTTP Error 404" in str(exc):
+                # A new member's profile not yet published (8 December 2026:
+                # ParlInfo ids 20398 to 20403, the newest, all 404 while older
+                # ones read): asked again when next due, no gap, never counted
+                # toward the three-in-a-row stop.
+                conn.execute("UPDATE ca_parlinfo_ids SET asked_at=?, answer=? WHERE person_id=?",
+                             (today, "not published yet (404)", pid))
+                conn.commit()
+                continue
             answer, problem = "error", str(exc)[:160]
         else:
             if is_challenge(body):
