@@ -72,7 +72,7 @@ from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, pdf_text, sessions_sorted, slug, year_span
 
 PROV = "mb"
-CURRENT_SESSION = "43-3"
+CURRENT_SESSION = "43-4"
 BASE = "https://www.gov.mb.ca/legislature/"
 VP_SESSIONS = BASE + "business/votes_proceedings.html"
 HANSARD_SESSIONS = BASE + "hansard/hansard_archive.html"
