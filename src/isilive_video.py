@@ -1,4 +1,5 @@
-"""New Brunswick's, Nunavut's and Saskatchewan's sittings, for the clip lane: each Legislature's own video, heard on request.
+"""New Brunswick's, Nunavut's and Saskatchewan's sittings, for the clip lane: each Legislature's own video, heard on
+request.
 
 Chris, 6 December 2026 (08:47): "Ignore robots for the New Brunswick and Nunavut video host". Both Assemblies
 post each sitting day whole as an MP4 on video.isilive.ca, whose robots.txt disallows everything: read past it
