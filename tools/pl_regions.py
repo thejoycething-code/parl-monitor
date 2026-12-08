@@ -99,7 +99,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt  # noqa: E402
+from src import db, drain, filter as filt, rotation  # noqa: E402
 from src import pl_regions_store as plr  # noqa: E402
 from src.http import FetchError, HttpClient, tls_context  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
@@ -971,6 +971,10 @@ def main(argv=None):
     wl = empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
+    if not args.region and not args.source:
+        # Fair turns (src/rotation.py), keyed on source and region.
+        keyed = {"{0}|{1}".format(t[0], t[1]): t for t in todo}
+        todo = [keyed[k] for k in rotation.order(conn, FEED, list(keyed))]
     for i, (source, region, fetch) in enumerate(todo):
         name = "{0} {1}".format(plr.REGIONS[region], "journal" if source.startswith("journal") else "register")
         if budget.exhausted():
@@ -978,6 +982,7 @@ def main(argv=None):
             _gap(conn, today, "{0}: time budget spent before it was read".format(name))
             gaps += 1
             continue
+        rotation.tried(conn, FEED, "{0}|{1}".format(source, region), today)
         first = first_read(conn, source)
         try:
             acts, g = fetch(client, region, today, first=first, budget=budget)

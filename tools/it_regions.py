@@ -85,7 +85,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, it_store  # noqa: E402
+from src import db, drain, filter as filt, it_store, rotation  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 
@@ -730,12 +730,15 @@ def main(argv=None):
     wl = empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
+    if not args.region:
+        regions = rotation.order(conn, FEED, regions)   # fair turns (src/rotation.py)
     for region in regions:
         if budget.exhausted():
             print(budget.disclose("councils", regions.index(region)))
             _gap(conn, today, "{0}: time budget spent before it was read".format(REGIONS[region]))
             gaps += 1
             continue
+        rotation.tried(conn, FEED, region, today)
         try:
             acts, g = FETCH[region](client, budget=budget)
         except (FetchError, ValueError, KeyError, TypeError, ET.ParseError) as e:
