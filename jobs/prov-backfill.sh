@@ -95,8 +95,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128 or qc-register, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -144,6 +144,12 @@ elif [ "${ONE_OFF:-}" = "nb-library" ]; then
   echo "one-off nb-library: $(ls "$NB_LIBRARY_DIR"/*.pdf 2>/dev/null | wc -l | tr -d ' ') PDF(s) in $NB_LIBRARY_DIR, ${MINUTES} minutes of clock"
   step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --budget-seconds $(( MINUTES * 60 - 600 ))
   set -- nb
+elif [ "${ONE_OFF:-}" = "qc-register" ]; then
+  # Quebec's untrusted divisions checked against the Assembly's own vote register (8 December 2026,
+  # tools/qc_register.py): its record stored beside the PV annex's, nothing read from the PV changed.
+  echo "one-off qc-register: Quebec's untrusted divisions against the vote register"
+  step python3 tools/qc_register.py --untrusted
+  set -- qc
 elif [ "${ONE_OFF:-}" = "on-v128" ]; then
   # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by
   # parking, so Catherine Fife's GO Transit speech of 9 March 2020 leaves
