@@ -228,7 +228,11 @@ def candidates(run, newest):
 # ends when TD_OLD_STREAK transcripts in a row predate --since.
 TD_MAX_BACKFILL = 1500
 TD_OLD_STREAK = 40
-TD_FLOOR_DOC = "fonogrami-floor"
+# "-v2" (8 December 2026): e-Doc had been sending every transcript gzipped
+# with no Content-Encoding, so the first walk (to id 1998676 by 8 December)
+# parsed nothing and stored nothing; src/http.py now unpacks such replies,
+# and the new name starts the walk again from the 11th Sabor's first id.
+TD_FLOOR_DOC = "fonogrami-floor-v2"
 
 
 def past_speeches(run):
