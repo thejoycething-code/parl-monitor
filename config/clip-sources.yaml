@@ -2755,7 +2755,8 @@ us-fl-sen:
   name: Florida Senate
   status: manual
   route: attached-file
-  host: Florida Channel; flsenate.gov media
+  fetch: flchannel
+  host: The Florida Channel (thefloridachannel.org), as the House (src/fl_video.py)
   advocacy: banned
   advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
   advocacy_source: https://thefloridachannel.org/termsofuse/
@@ -2768,7 +2769,10 @@ us-fl-house:
   name: Florida House
   status: manual
   route: attached-file
-  host: The Florida Channel (thefloridachannel.org); myfloridahouse.gov video. Route PO (editing/embedding prohibited)
+  fetch: flchannel
+  host: The Florida Channel (thefloridachannel.org), whose page for each day's session names its Kaltura
+    recording; Kaltura's public playManifest gives the HLS and the broadcast's captions; found by the chair's
+    recognition in the captions (src/fl_video.py). Editing and embedding are prohibited by its terms
   advocacy: banned
   advocacy_quote: 'The Florida Channel: "CANNOT be used for political, campaign, advocacy or commercial purposes"'
   advocacy_source: https://thefloridachannel.org/termsofuse/

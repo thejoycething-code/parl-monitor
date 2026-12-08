@@ -851,3 +851,12 @@ legassembly.sk.ca's "Watch Legislative Proceedings" is Sliq Harmony site 00298 (
 keyless API names each day's chamber sitting ("20261202Debates", location "Chamber") and its HLS. The sitting
 is heard on the Mini on request and read for the Speaker's call by riding, as New Brunswick's is
 (src/isilive_video.py). No reuse terms were found; the entry says so and asks that the Clerk be asked.
+
+## Florida from The Florida Channel (8 December 2026)
+
+Each day's House and Senate session has its own page (thefloridachannel.org/videos/3-12-26-house-session/),
+whose Kaltura player names the recording (partner 2593311). Kaltura's public playManifest gives the HLS and the
+broadcast's English captions, five-minute WebVTT segments on the session's clock, and the chair's recognition
+("Representative Eskamani, you are recognized") finds the speech (src/fl_video.py, kind flchannel). The Channel's
+terms forbid political, campaign or advocacy use and editing, so every clip carries that warning. Tested live:
+Anna Eskamani, House, 12 March 2026, cut at 720p with sound.
