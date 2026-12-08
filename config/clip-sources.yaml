@@ -2603,7 +2603,11 @@ us-ar-sen:
   name: Arkansas Senate
   status: manual
   route: attached-file
-  host: senate.arkansas.gov video archive (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Arkansas Legislature's own Sliq Harmony archive (site 00284), whose keyless API names each day's "Senate Floor Session" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Arkansas Senate'
   post_credit: 'Video: Arkansas Senate'
   logo: true
@@ -2872,7 +2876,11 @@ us-ia-sen:
   name: Iowa Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Iowa Legislature's own Sliq Harmony archive (site 00285), whose keyless API names each day's "Senate in Session" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Iowa Senate'
   post_credit: 'Video: Iowa Senate'
   logo: true
@@ -2882,7 +2890,11 @@ us-ia-house:
   name: Iowa House
   status: manual
   route: attached-file
-  host: legis.iowa.gov live and archive (Sliq; unverified). Route DL? (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Iowa Legislature's own Sliq Harmony archive (site 00285), whose keyless API names each day's "House in Session" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Iowa House'
   post_credit: 'Video: Iowa House'
   logo: true
@@ -2968,7 +2980,11 @@ us-me-sen:
   name: Maine Senate
   status: manual
   route: attached-file
-  host: legislature.maine.gov Senate floor video (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Maine Legislature's own Sliq Harmony archive (site 00281), whose keyless API names each day's "Senate in Session" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Maine Senate'
   post_credit: 'Video: Maine Senate'
   logo: true
@@ -2978,7 +2994,11 @@ us-me-house:
   name: Maine House
   status: manual
   route: attached-file
-  host: legislature.maine.gov House floor video (unverified). Route PO/YT partial
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the Maine Legislature's own Sliq Harmony archive (site 00281), whose keyless API names each day's "House in Session" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Maine House'
   post_credit: 'Video: Maine House'
   logo: true
@@ -3234,7 +3254,11 @@ us-nm-sen:
   name: New Mexico Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the New Mexico Legislature's own Sliq Harmony archive (site 00293), whose keyless API names each day's "Senate Chamber" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: New Mexico Senate'
   post_credit: 'Video: New Mexico Senate'
   logo: true
@@ -3244,7 +3268,11 @@ us-nm-house:
   name: New Mexico House
   status: manual
   route: attached-file
-  host: nmlegis.gov webcast (Sliq Harmony; unverified). Route DL? (HLS)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: the New Mexico Legislature's own Sliq Harmony archive (site 00293), whose keyless API names each day's "House - Chamber Meeting" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: New Mexico House'
   post_credit: 'Video: New Mexico House'
   logo: true

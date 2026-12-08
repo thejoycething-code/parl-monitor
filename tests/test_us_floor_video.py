@@ -131,6 +131,22 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual([1001], [i for i, _t in uv.floor_events("us-pa-house", pa)])
         self.assertEqual([1002], [i for i, _t in uv.floor_events("us-pa-sen", pa)])
 
+    def test_maine_iowa_arkansas_new_mexico(self):
+        js = lambda f: __import__("json").loads(read(f))
+        self.assertEqual([28239], [i for i, _t in uv.floor_events("us-me-house", js("me-20260310.json"))])
+        self.assertEqual([28238], [i for i, _t in uv.floor_events("us-me-sen", js("me-20260310.json"))])
+        self.assertEqual([37808, 37812], [i for i, _t in uv.floor_events("us-ia-house", js("ia-20260310.json"))])
+        self.assertEqual(5, len(uv.floor_events("us-ia-sen", js("ia-20260310.json"))))
+        self.assertEqual([31357], [i for i, _t in uv.floor_events("us-ar-sen", js("ar-20260415.json"))])
+        self.assertEqual(3, len(uv.floor_events("us-nm-house", js("nm-20260212.json"))))
+        self.assertEqual(2, len(uv.floor_events("us-nm-sen", js("nm-20260212.json"))))
+
+    def test_a_states_house_of_representatives_is_not_canberras(self):
+        from src import file_clips as fc
+        self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))
+        self.assertEqual("au", fc.named_country("clip Jo Smith in the House of Representatives on 12 March"))
+        self.assertEqual("au", fc.named_country("clip Jo Smith in the Australian House of Representatives"))
+
 
 if __name__ == "__main__":
     unittest.main()

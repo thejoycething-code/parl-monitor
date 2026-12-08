@@ -34,13 +34,27 @@ SLIQ = {
     "us-wv-sen": ("https://sg001-harmony.sliq.net", "00289", r"^Senate in Session$"),
     "us-pa-house": ("https://sg001-harmony.sliq.net", "00328", r"^House Session \("),
     "us-pa-sen": ("https://sg001-harmony.sliq.net", "00328", r"^Senate Session \("),
+    "us-me-house": ("https://sg001-harmony.sliq.net", "00281", r"^House in Session$"),
+    "us-me-sen": ("https://sg001-harmony.sliq.net", "00281", r"^Senate in Session$"),
+    "us-ia-house": ("https://sg001-harmony.sliq.net", "00285", r"^House in Session$"),
+    "us-ia-sen": ("https://sg001-harmony.sliq.net", "00285", r"^Senate in Session$"),
+    "us-ar-sen": ("https://sg001-harmony.sliq.net", "00284", r"^Senate Floor Session$"),
+    "us-nm-house": ("https://sg001-harmony.sliq.net", "00293", r"^House - Chamber Meeting\b"),
+    "us-nm-sen": ("https://sg001-harmony.sliq.net", "00293", r"^Senate Chamber$"),
 }
 TX_SEN = "https://senate.texas.gov/"
 HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
           "us-tx-sen": "Texas Senate", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
-          "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate"}
+          "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
+          "us-me-house": "Maine House of Representatives",
+          "us-me-sen": "Maine Senate",
+          "us-ia-house": "Iowa House of Representatives",
+          "us-ia-sen": "Iowa Senate",
+          "us-ar-sen": "Arkansas Senate",
+          "us-nm-house": "New Mexico House of Representatives",
+          "us-nm-sen": "New Mexico Senate"}
 
 
 def _get(url):

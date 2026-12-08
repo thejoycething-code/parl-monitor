@@ -295,8 +295,10 @@ def named_country(text):
     t = text or ""
     other = next((cc for cc, pattern in NAMED if re.search(pattern, t, re.I)), None)
     us = us_chamber(t)
-    if us and (other in (None, "us", "mx", "ca-bc", "es-vc") or re.search(r"\bstate (senate|house|legislature)\b",
-                                                                        t, re.I)):
+    # "the Maine House of Representatives" is a state's house, not Canberra's: "au" from those words alone yields
+    federal_au = other == "au" and re.search(r"\b(australia|australian|canberra|parlview|senate estimates)\b", t, re.I)
+    if us and (other in (None, "us", "mx", "ca-bc", "es-vc") or (other == "au" and not federal_au)
+               or re.search(r"\bstate (senate|house|legislature)\b", t, re.I)):
         return us
     ar = ar_chamber(t)
     # an Argentine province's name alone ("Córdoba", "La Rioja") yields to another parliament's name, unless
