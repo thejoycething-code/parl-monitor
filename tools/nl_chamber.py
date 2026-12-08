@@ -55,6 +55,7 @@ BASE = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
 QUESTION_SOORTEN = {"Schriftelijke vragen": "written", "Mondelinge vragen": "oral"}
 VERSION_RANK = {"Eindpublicatie": 2, "Tussenpublicatie": 1}
 MAX_PAGES = 40
+HISTORY_PAGES = 120       # 30,000 Verslagen: every plenary report since 2013
 # The speaker's label opening a turn, printed as its own alineaitem:
 # "De heer Flach (SGP):", "Minister Heerma:". Not the speech.
 LABEL = re.compile(r"^[^.!?]{1,120}:$")
@@ -65,10 +66,10 @@ def odata(path, **params):
     return BASE + path + ("?" + q if q else "")
 
 
-def pages(run, url, slug):
+def pages(run, url, slug, max_pages=MAX_PAGES):
     """Every record behind an OData query, following @odata.nextLink."""
     out, i = [], 0
-    while url and i < MAX_PAGES:
+    while url and i < max_pages:
         page = run.client.get_json(url, FEED, "{0}-p{1}".format(slug, i))
         out += page.get("value") or []
         url, i = page.get("@odata.nextLink"), i + 1
@@ -157,8 +158,14 @@ def speeches(run):
                    "Vergadering/Datum ge {0}T00:00:00Z".format(run.since),
         "$expand": "Vergadering($select=Id,Titel,Datum,VergaderingNummer)",
         "$select": "Id,Soort,Status,ContentLength,GewijzigdOp,Vergadering_Id",
-        "$orderby": "GewijzigdOp desc", "$top": 250})
-    best = best_versions(pages(run, url, "verslagen-" + run.since))
+        "$orderby": "GewijzigdOp desc"})
+    # No $top (8 December 2026), as the questions learned on 22 October: with
+    # "$top": 250 the portal sends 250 Verslagen and no nextLink, so the 2010
+    # history listed only the newest 250 (17 sittings not yet read) and was
+    # marked done with nothing before September 2026. 13,263 plenary
+    # Verslagen predate 2026 (asked 8 December): a history run pages them all.
+    best = best_versions(pages(run, url, "verslagen-" + run.since,
+                               max_pages=MAX_PAGES if run.since >= "2025" else HISTORY_PAGES))
     order = sorted(best.values(), key=lambda v: (v.get("Vergadering") or {}).get("Datum") or "",
                    reverse=True)
     for n, v in enumerate(order):

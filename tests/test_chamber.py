@@ -182,6 +182,34 @@ class NetherlandsTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT last_seen FROM nl_record_reads").fetchone()[0],
                          "2026-10-11")
 
+    def test_history_listing_pages_past_250_without_top(self):
+        # With "$top" the portal sends no nextLink: history saw only 250 Verslagen.
+        def verslag(n):
+            return {"Id": "v-%d" % n, "Soort": "Eindpublicatie", "Status": "Gecorrigeerd",
+                    "GewijzigdOp": "2015-01-01T00:00:00", "Vergadering_Id": "vg-%d" % n,
+                    "Vergadering": {"Id": "vg-%d" % n, "Titel": "x", "Datum":
+                                    "2015-01-%02dT00:00:00+01:00" % (n + 1)}}
+        nxt = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag?$skip=1"
+        urls = []
+
+        class Pager(FakeClient):
+            def get_json(self, url, feed, slug, **kw):
+                if "Verslag?" not in url:
+                    return FakeClient.get_json(self, url, feed, slug, **kw)
+                urls.append(url)
+                if "$skip=1" in url:
+                    return {"value": [verslag(1)]}
+                return {"value": [verslag(0)], "@odata.nextLink": nxt}
+
+        client = Pager({"/resource": self.xml})
+        conn = store()
+        run = cs.Run("nl", conn, client, TODAY, "2010-01-01", drain.Budget(600),
+                     cs.load_taxonomies("nl"), log=lambda *_: None)
+        self.nl.speeches(run)
+        self.assertEqual(len(urls), 2)
+        self.assertNotIn("top", urls[0])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM nl_record_reads").fetchone()[0], 2)
+
     def test_questions_parse_asker_party_and_minister(self):
         z = {"Nummer": "2026Z21771", "Soort": "Schriftelijke vragen",
              "Onderwerp": "Deepfake pornografie van vrouwelijke politici",
