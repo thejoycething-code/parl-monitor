@@ -1,0 +1,155 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt" class="bgImage">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Debates Parlamentares - Verificação do navegador</title>
+    <link rel="shortcut icon" href="/errors/favicon.ico" type="image/x-icon">
+    <script src="/errors/js-check.js"></script>
+    <style>
+        /* Shared layout of the nginx error pages (429.html, 503.html set error_title/error_text and include it
+           through SSI). Self-contained copy of the frontoffice error-page look (views/layouts/index/paginaNaoEncontrada.gsp,
+           assets/stylesheets/debates.scss, Foundation 5 defaults). No asset of the application is referenced:
+           everything comes from /errors/, which nginx serves without proxying or rate limiting. */
+        @font-face {
+            font-family: 'museo700';
+            src: url('/errors/Museo700-Regular-webfont.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        @font-face {
+            font-family: 'museo300';
+            src: url('/errors/Museo300-Regular-webfont.woff2') format('woff2');
+            font-weight: normal; font-style: normal; font-display: swap;
+        }
+        * { box-sizing: border-box; }
+        html { height: 100%; font-size: 100%; }
+        html.bgImage {
+            background: #333 url('/errors/background.jpg') no-repeat center fixed;
+            background-size: cover;
+        }
+        body {
+            margin: 0; padding: 0; min-height: 100%; background: transparent;
+            font-family: "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif; font-size: 1em; line-height: 1.5;
+            color: #222; -webkit-font-smoothing: antialiased; position: relative;
+        }
+        a { color: #DC292E; text-decoration: none; }
+        .row { width: 90%; max-width: 62.5rem; margin: 0 auto; }
+        .columns { padding: 0 0.9375rem; }
+        .text-center { text-align: center; }
+        /* flow-root keeps the title's top margin from collapsing through #wrap and body,
+           which otherwise pushes the page 1rem below the viewport and shows a scrollbar */
+        #wrap { position: relative; z-index: 1; display: flow-root; padding-bottom: 6rem; }
+        .headerText { color: white; font-family: 'museo300', Arial, sans-serif; font-size: 1.04rem; }
+        .mainHeader {
+            font-size: 3rem; font-family: 'museo700', Arial, sans-serif; text-transform: uppercase; color: white;
+            margin: 1rem 0 0.5rem; line-height: 2.5rem;
+        }
+        .headerSmallerText { display: inline-block; font-size: 0.8rem; line-height: 0.8rem; }
+        .headerBoldText { font-weight: bold; }
+        .dark-wrap { background-color: rgba(0, 0, 0, 0.5); width: 100%; position: fixed; bottom: 0; top: 157.4px; z-index: 0; }
+        /* Foundation positions .top-bar and .columns; without that the fixed .dark-wrap overlay
+           (z-index 0, earlier in the DOM) would paint above them and dim the bar and the panel */
+        .topBarContainer { background: #333333; position: relative; }
+        .top-bar { height: 2.8125rem; line-height: 2.8125rem; margin: 0; padding: 0 0.9375rem; overflow: hidden; }
+        .top-bar .name { float: left; font-size: 1.0625rem; }
+        .top-bar .name a { color: white; }
+        .top-bar .right { float: right; }
+        .top-bar .right a { color: white; font-size: 0.8125rem; padding: 0 0.9375rem; display: inline-block; }
+        .top-bar .right a:hover { background: #222222; }
+        .extra-top-margin { margin-top: 5rem; }
+        .panel-holder { width: 100%; position: relative; }
+        .blurred-panel {
+            margin: 0 auto 1.25rem; padding: 20px; background-color: rgba(125, 125, 125, 0.75);
+            border: 1px solid rgba(153, 153, 153, 0.75); border-radius: 3px; color: white;
+        }
+        .blurred-panel h1 { font-size: 1.375rem; margin: 0 0 0.5rem; font-weight: normal; line-height: 1.4; }
+        .blurred-panel p { margin: 0 0 1.25rem; font-size: 0.875rem; line-height: 1.6; }
+        .blurred-panel p:last-child { margin-bottom: 0; }
+        .button {
+            display: inline-block; margin: 0 0.25rem 0.75rem; padding: 0.625rem 1.25rem 0.6875rem; border: 1px solid #b7161a;
+            background-color: #DC292E; color: white; font-size: 0.6875rem; line-height: normal; text-align: center;
+            border-radius: 3px; cursor: pointer; transition: background-color 300ms ease-out;
+        }
+        .button:hover, .button:focus { background-color: #b7161a; color: white; }
+        footer .fundo {
+            position: fixed; bottom: 0; left: 0; width: 100%; min-height: 4.6875rem; z-index: 3; margin: 0; padding: 5px 0;
+            background: rgba(60, 60, 60, 0.9);
+        }
+        .logoFundo { margin-top: 0.5rem; height: 29px; }
+        .footNote { font-size: 0.55rem; color: white; margin: 0; line-height: 1.4; }
+        .footNote a { color: white; }
+        /* on phones each footer item is its own line; from tablet width up the site shows them on one line */
+        .largeForceBreak { display: inline; margin-left: 0.4rem; }
+        .mtkLink { line-height: 1.5rem; }
+        .mtkLink img { vertical-align: sub; }
+        @media only screen and (max-width: 40em) {
+            html.bgImage { background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/errors/background.jpg'); }
+            .hide-for-small-only { display: none; }
+            .largeForceBreak { display: block; margin-left: 0; }
+            .dark-wrap { top: 2.8125rem; }
+            .extra-top-margin { margin-top: 2rem; }
+        }
+        @media only screen and (min-width: 40.0625em) {
+            .top-bar .name { display: none; }
+            .panel-holder { width: 50%; }
+        }
+        @media only screen and (min-width: 64.0625em) {
+            .panel-holder { width: 33%; }
+        }
+    </style>
+</head>
+<body class="errorBody">
+    <div id="wrap">
+        <div class="hide-for-small-only row" role="banner">
+            <div class="text-center columns headerText">
+                <p class="mainHeader">Debates Parlamentares</p>
+                <span class="headerSmallerText">Assembleia da República</span><br/>
+                <span class="headerBoldText">Catálogos Gerais</span>
+            </div>
+        </div>
+        <div class="dark-wrap"></div>
+
+        <div class="topBarContainer">
+            <div class="row">
+                <nav class="top-bar" role="navigation">
+                    <div class="name"><a class="home" href="/">Debates Parlamentares</a></div>
+                    <div class="right"><a href="/contactos">Contactos</a></div>
+                </nav>
+            </div>
+        </div>
+
+        <div class="row extra-top-margin">
+            <div class="panel-holder" style="margin: 0 auto;">
+                <div class="blurred-panel text-center">
+                    <h1>Verificação do navegador</h1>
+                    <p>Esta página precisa de JavaScript e de cookies. Se não abrir dentro de instantes, ative-os no seu navegador e recarregue a página.</p>
+                    <a class="button" href="/">Voltar à Página Inicial</a>
+                    <a class="button" href="/contactos">Contactos Institucionais</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="fundo">
+            <div class="row">
+                <div class="columns text-center">
+                    <a href="http://www.parlamento.pt/"><img class="logoFundo" src="/errors/logo_AR_small_white_transparent.png" alt="Assembleia da República"/></a>
+                    <p class="footNote">
+                        <!-- year filled by nginx SSI (ssi on; in the 429 location) -->
+                        &copy; 2026 Assembleia da República. Direitos reservados.
+                        <span class="largeForceBreak footerLink"><a href="/contactos">Contactos Institucionais</a></span>
+                        <span class="largeForceBreak mtkLink"><a href="http://metatheke.com/">Design e desenvolvimento: <img src="/errors/logo_mtk.png" width="15" height="15" alt="Metatheke"/></a></span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

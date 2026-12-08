@@ -18,7 +18,8 @@ import urllib.error
 from contextlib import redirect_stdout
 from unittest import mock
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
 
 from src import http, prov_fetch  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
@@ -115,6 +116,21 @@ class BreakerTests(unittest.TestCase):
         self.assertIsInstance(cm.exception, http.HostClosed)
         self.assertEqual(len(opener.sent), 3)
         self.assertIn("refused 3 request(s) in a row (HTTP 403)", client.breaker_lines()[0])
+        self.assertEqual([f for _, _, fs in os.walk(self.tmp) for f in fs], [])
+
+    def test_a_browser_check_page_is_a_refusal(self):
+        # 8 December 2026: debates.parlamento.pt answers the Diario's full text
+        # (?sft=true) with a JavaScript-and-cookies check, HTTP 200.
+        with open(os.path.join(ROOT, "tests", "fixtures", "pt",
+                               "dar-13-01-003-browser-check.html"), "rb") as fh:
+            page = fh.read()
+        opener = HostOpener({"debates.parlamento.pt": [page]})
+        client = client_for(self.tmp, opener)
+        with redirect_stdout(io.StringIO()):
+            with self.assertRaises(http.FetchError) as cm:
+                client.get_text("https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/003/"
+                                "2015-11-09?sft=true", "pt-dar", "dar-13-01-003")
+        self.assertIn("browser check", str(cm.exception))
         self.assertEqual([f for _, _, fs in os.walk(self.tmp) for f in fs], [])
 
     def test_a_long_document_quoting_the_rejection_wording_is_an_answer(self):
