@@ -196,6 +196,25 @@ class VoteListFallbackTests(unittest.TestCase):
             self.assertEqual(caught.exception.refused, refused, answer)
             self.assertEqual(len(client.asked), 2, "500 rows, then 100, then no more")
 
+    def test_an_older_legislature_reads_past_the_current_ones_pages(self):
+        def page(leg, n, first):
+            return json.dumps({"recordsTotal": 1200, "data": [
+                {"documentofk": "%s-%d" % (leg, first + i), "fecha": "01/06/2022", "no_sesion": "1",
+                 "legislatura": leg, "leyenda": "<a href='/v/%d.pdf'>PIEZA 1</a>" % (first + i)}
+                for i in range(n)]})
+        older = json.loads(page("2021-2024", 300, 500))
+        older["data"] += json.loads(page("2018-2021", 200, 800))["data"]
+        client = FakeClient(gets={"start=0&length=500": page("2024-2027", 500, 0),
+                                  "start=500&length=500": json.dumps(older)})
+        conn = store()
+        leg = sv.pull_vote_list(conn, client, "2026-12-08", "2021-2024", log=lambda *a: None,
+                                full=True)
+        self.assertEqual(leg, "2021-2024")
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions WHERE legislature="
+                                      "'2021-2024'").fetchone()[0], 300)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 300)
+        self.assertEqual(len(client.asked), 2)
+
     def test_main_records_the_gap_and_stops_cleanly(self):
         import io
         import tempfile
