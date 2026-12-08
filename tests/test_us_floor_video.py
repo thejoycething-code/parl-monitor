@@ -148,6 +148,20 @@ class MissouriAndDelaware(unittest.TestCase):
         self.assertEqual("https://video.ndlegis.gov/en/api/PowerBrowserData/GetStreamData?id=34069",
                          uv.stream_url("us-nd-house", 34069))
 
+    def test_arizona_archive(self):
+        day = datetime.date(2026, 3, 11)
+        posted = []
+
+        def get(url, data=None):
+            posted.append((url, data))
+            return read("az-%s-20260311.html" % ("house" if b"6656" in data else "sen"))
+        got = uv.sitting("us-az-house", day, get=get)
+        self.assertEqual(1, len(got))
+        self.assertTrue(got[0][0].startswith("https://m-download.invintus.com/6361162879/"))
+        self.assertIn(b"trip-start=2026-03-11", posted[0][1])
+        self.assertEqual("03/11/2026 - Senate Floor Session", uv.sitting("us-az-sen", day, get=get)[0][2])
+        self.assertEqual([], uv.az_sessions(read("az-sen-20260311.html"), "us-az-sen", datetime.date(2026, 3, 10)))
+
     def test_a_states_house_of_representatives_is_not_canberras(self):
         from src import file_clips as fc
         self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))

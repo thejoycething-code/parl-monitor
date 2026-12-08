@@ -852,6 +852,12 @@ keyless API names each day's chamber sitting ("20261202Debates", location "Chamb
 is heard on the Mini on request and read for the Speaker's call by riding, as New Brunswick's is
 (src/isilive_video.py). No reuse terms were found; the entry says so and asks that the Clerk be asked.
 
+## Arizona from its own archive (8 December 2026)
+
+azleg.gov/archivedmeetings/ lists every meeting with a direct Invintus MP4. Its own filter form, posted with
+the "House Floor" or "Senate Floor" category and one day, gives that day's floor sessions; the session is heard
+on the Mini on request and read for the chair's recognition (src/us_floor_video.py).
+
 ## Florida from The Florida Channel (8 December 2026)
 
 Each day's House and Senate session has its own page (thefloridachannel.org/videos/3-12-26-house-session/),

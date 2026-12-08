@@ -9,10 +9,14 @@ chair's recognition by name, as Louisiana's is (src/us_la_video.py).
         [{Title "Colorado House 2026 Legislative Day 119", ActualStart, Id}];
       - an event's streams: /<site>/Harmony/en/api/PowerBrowserData/GetStreamData?id=<Id> -> [{Url (HLS),
         Duration}].
-    Only Colorado's site id (00327) is known: other Sliq legislatures' watch pages did not name theirs.
+    Colorado's site is 00327; others found 8 December 2026 are in SLIQ below (North Dakota runs Harmony on its
+    own domain).
   * The Texas Senate's own archive (senate.texas.gov/av-archive.php?sess=<legislature>&yr=&mo=): rows of date,
     programme ("Senate Session (Part II)") and player id; each player page gives the session's HLS on
     CloudFront (data-src). Committee hearings are left out.
+  * Arizona's own archive (azleg.gov/archivedmeetings/, 8 December 2026): its filter form, posted with the
+    "House Floor" or "Senate Floor" category and the day, lists each floor session with its Invintus MP4
+    (m-download.invintus.com/6361162879/...).
 
 Measured 7 December 2026 (tests/fixtures/us_floor_video/).
 """
@@ -45,8 +49,11 @@ SLIQ = {
     "us-nd-sen": ("https://video.ndlegis.gov", "", r"^Senate Floor Session$"),
 }
 TX_SEN = "https://senate.texas.gov/"
+AZ_ARCHIVE = "https://www.azleg.gov/archivedmeetings/"
+AZ_FLOOR = {"us-az-house": ("House", ("6656", "5575")), "us-az-sen": ("Senate", ("5587",))}
 HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
-          "us-tx-sen": "Texas Senate", "us-mo-house": "Missouri House of Representatives",
+          "us-tx-sen": "Texas Senate", "us-az-house": "Arizona House of Representatives",
+          "us-az-sen": "Arizona Senate", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
           "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
@@ -60,10 +67,11 @@ HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colo
           "us-nd-house": "North Dakota House of Representatives", "us-nd-sen": "North Dakota Senate"}
 
 
-def _get(url):
+def _get(url, data=None):
     import urllib.request
     from src.es_video import user_agent
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": user_agent()}), timeout=60) as r:
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": user_agent()})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8", "replace")
 
 
@@ -147,6 +155,29 @@ def tx_sitting(day, get):
     return out
 
 
+# --- Arizona ---------------------------------------------------------------------------------------------------
+
+def az_form(cc, day):
+    """The archive's filter, as its own form posts it: the chamber's floor categories and the one day."""
+    import urllib.parse
+    pairs = [("subject[]", c) for c in AZ_FLOOR[cc][1]]
+    pairs += [("trip-start", day.isoformat()), ("trip-end", day.isoformat()), ("startpage", "1"), ("submit", "Submit")]
+    return urllib.parse.urlencode(pairs).encode()
+
+
+def az_sessions(page, cc, day):
+    """[(mp4, title)] of the chamber's floor sessions on `day` in an archive page, in its order (newest first,
+    so reversed)."""
+    want = "%s - %s Floor Session" % (day.strftime("%m/%d/%Y"), AZ_FLOOR[cc][0])
+    rows = re.findall(r"<td>(\d\d/\d\d/\d{4} - [^<]*)</td>.*?href='(https://m-download\.invintus\.com/[^']+\.mp4)'",
+                      page or "", re.S)
+    return [(mp4, html.unescape(t)) for t, mp4 in reversed(rows) if html.unescape(t).strip().startswith(want)]
+
+
+def az_sitting(cc, day, get):
+    return [(mp4, None, title) for mp4, title in az_sessions(get(AZ_ARCHIVE, az_form(cc, day)), cc, day)]
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -155,6 +186,8 @@ def sitting(cc, day, get=_get):
         return sliq_sitting(cc, day, get)
     if cc == "us-tx-sen":
         return tx_sitting(day, get)
+    if cc in AZ_FLOOR:
+        return az_sitting(cc, day, get)
     raise KeyError(cc)
 
 

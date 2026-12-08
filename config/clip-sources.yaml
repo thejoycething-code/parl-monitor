@@ -2592,7 +2592,11 @@ us-az-sen:
   name: Arizona Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: azleg.gov's own archive (archivedmeetings), whose filter lists each day's "Senate Floor Session" with its
+    Invintus MP4 (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Arizona Senate'
   post_credit: 'Video: Arizona Senate'
   logo: true
@@ -2602,7 +2606,11 @@ us-az-house:
   name: Arizona House
   status: manual
   route: attached-file
-  host: azleg.gov via Granicus (azleg.granicus.com). Route DL (Granicus MP4, unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: azleg.gov's own archive (archivedmeetings), whose filter lists each day's "House Floor Session" with its
+    Invintus MP4 (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Arizona House'
   post_credit: 'Video: Arizona House'
   logo: true
