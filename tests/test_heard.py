@@ -71,3 +71,24 @@ class Queue(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YouTubeSound(unittest.TestCase):
+    def test_yt_dlp_fetches_the_sound_and_ffmpeg_reads_the_file(self):
+        """8 December 2026: the -g address answered ffmpeg 403, so yt-dlp downloads the sound itself."""
+        import tempfile
+        from unittest import mock
+        from src import es_youtube as yt
+        calls = []
+
+        def run(args, timeout=300, lang=None):
+            calls.append(args)
+            out = args[args.index("-o") + 1].replace("%(ext)s", "webm")
+            open(out, "w").close()
+            return ""
+
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(yt, "_run", run), \
+                mock.patch("subprocess.run") as sp:
+            heard._audio({"youtube": "abcdefghijk"}, os.path.join(d, "sitting.wav"), "ffmpeg")
+            self.assertNotIn("-g", calls[0])
+            self.assertEqual(os.path.join(d, "source.webm"), sp.call_args[0][0][sp.call_args[0][0].index("-i") + 1])

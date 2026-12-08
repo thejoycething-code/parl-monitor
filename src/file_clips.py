@@ -2024,7 +2024,10 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     if queued:
         raise queued
     marker = yt.mark_facolta if mod is av else None
-    got = [(t[1] - t[0], t, n, url) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
+    turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
+    if mod is av:      # ended at the chair's thanks, before the Assessore answers
+        turns = [(n, url, words, (lo_, av.thanked(words, name, lo_, hi_))) for n, url, words, (lo_, hi_) in turns]
+    got = [(t[1] - t[0], t, n, url) for n, url, _w, t in turns]
     if not got:
         raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
                          "1:05:00\")." % (name, label))

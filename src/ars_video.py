@@ -139,6 +139,21 @@ def speakers(page):
     return out
 
 
+def thanked(words, name, lo, hi):
+    """The turn's end at the chair's thanks to the member ("Grazie, onorevole Venezia."), when heard before
+    `hi`: the Assessore's answer that follows a question is not the member's."""
+    from src import es_video as ev
+    surname = ev.fold(name).split()[-1]
+    for k, (t, w) in enumerate(words):
+        if t <= lo + 20 or t >= hi:
+            continue
+        if (ev.fold(w).strip(".,;:!?'") == "onorevole" and k + 1 < len(words)
+                and ev.fold(words[k + 1][1]).strip(".,;:!?'") == surname
+                and any(ev.fold(words[j][1]).strip(".,;:!?'") == "grazie" for j in range(max(0, k - 3), k))):
+            return t
+    return hi
+
+
 def number_of(url):
     m = _SLUG.search(url or "")
     return int(m.group(1)) if m else None

@@ -747,6 +747,14 @@ def mark_facolta(words, i):
         return (8, 0)
     if w == "parlare" and _w(words, i - 1) == "a" and _w(words, i - 2) in ("iscritto", "iscritta", "iscritti"):
         return (0, 6)
+    if w == "onorevole":
+        # heard 25 November 2026: "Prego, onorevole Lavardera.", "Chiesto di intervenire l'onorevole Venezia.",
+        # "Grazie Assessore. Onorevole Catanzaro." (a call opening its sentence); not "Grazie, onorevole Campo."
+        before = _w(words, i - 1)
+        if before == "prego" or before in ("l", "l'") and _w(words, i - 2).startswith("interven"):
+            return (0, 3)
+        if i > 0 and words[i - 1][1].rstrip()[-1:] in ".?!" and before not in ("grazie",):
+            return (0, 3)
     return None
 
 
