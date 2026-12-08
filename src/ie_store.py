@@ -500,13 +500,17 @@ def monday(day):
     return d - datetime.timedelta(days=d.weekday())
 
 
-def due_weeks(conn, feed, start, today, reread_days):
-    """Mondays (ISO strings) to read, newest first."""
+def due_weeks(conn, feed, start, today, reread_days, empty_before=None):
+    """Mondays (ISO strings) to read, newest first. With empty_before, a week
+    read before that day that had records and no items is due again (a reader
+    that learned to read more: tools/ie_debates.py THE OLD RECORDS)."""
     import datetime
     first, last = monday(start), monday(today)
     fresh = datetime.date.fromisoformat(today) - datetime.timedelta(days=reread_days)
     done = {w for (w,) in conn.execute(
-        "SELECT week_of FROM ie_windows WHERE feed=? AND status='read'", (feed,))}
+        "SELECT week_of FROM ie_windows WHERE feed=? AND status='read' AND NOT "
+        "(? IS NOT NULL AND read_at < ? AND records > 0 AND items = 0)",
+        (feed, empty_before, empty_before))}
     out, week = [], last
     while week >= first:
         sunday = week + datetime.timedelta(days=6)
