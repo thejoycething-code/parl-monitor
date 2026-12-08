@@ -2296,3 +2296,15 @@ newest, on 24 November and 1 December (from the Mini), while older ones read: ne
 published. tools/ca_parlinfo.py now records those as "not published yet" and asks again when they are next due,
 instead of stopping the run. From the Air lop.parl.ca answers 403 to every profile (3917 too), so ParlInfo is
 read only from the Mini.
+
+## Oireachtas debates API: no utterances inline before 2021 (8 December 2026)
+
+`/v1/debates` records before 2021, and all of 2024, list each debate section
+with its `counts.speechCount` but carry no `text` array (and `formats.xml` of
+the section is null). The record's own `formats.xml.uri`
+(`.../debateRecord/<house>/<date>/debate/mul@/main.xml`, Akoma Ntoso) has
+every speech, with `debateSection eId` equal to the API's
+`debateSectionId` and `speech by=` pointing at a TLCPerson whose href ends in
+the API's memberCode. The 2010 history run read 15,000 such records as
+empty. tools/ie_debates.py now fills them from the XML (one fetch, about
+200 KB, per record) and treats weeks read empty before 8 December as due.

@@ -71,6 +71,15 @@ REREAD_DAYS (the record is revised from the draft for days after a
 sitting). Newest first, so a budget-capped backfill fills the weeks the
 edition needs before the old ones. A stopped week is read again whole.
 
+THE OLD RECORDS (8 December 2026). Before 2021 (and for all of 2024) the
+API's debate records list the sections and their speech counts but carry no
+utterances inline: 'text' is absent. The history run read every week from
+2010, found 0 speeches in 15,000 records, and marked them read. Such a
+record is now filled from its Akoma Ntoso XML (formats.xml.uri,
+'.../debate/mul@/main.xml'), parsed by src/ie_live.record_from_akn into the
+API's shape and matched section by section on debateSectionId. Weeks read
+before AKN_SINCE with records and no speeches are due once more.
+
 RAW ARCHIVE. Not archived: the backfill is about 600 MB of JSON, every
 byte of it re-fetchable from the same URL (as for tools/ie_questions.py).
 
@@ -88,6 +97,7 @@ import os
 import re
 import sys
 from urllib.parse import quote, urlencode
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -110,6 +120,7 @@ HIDDEN_AREAS = roll.HIDDEN_AREAS
 SKIP_TYPES = frozenset({"question"})   # oral PQ exchanges: tools/ie_questions.py
 KINDS = (("debates-house", "house"), ("debates-committee", "committee"))
 WITNESS_FEED = "testimony-committee"
+AKN_SINCE = "2026-12-08"   # weeks read before this with records and no speeches: due again
 WEB = "https://www.oireachtas.ie/en/debates/debate/{0}/{1}/{2}/"
 # The label before each utterance: an office with the member's name in
 # brackets, or 'Deputy X' / 'Senator X' (X being the speaker's showAs).
@@ -388,7 +399,8 @@ def store_testimony(conn, w, cls, today):
 def due_weeks(conn, feed, kind, since, today, testimony=True):
     """A kind's due weeks, newest first. A committee week is due for its
     members' speeches or for its witnesses: one read serves both."""
-    weeks = set(ie_store.due_weeks(conn, feed, since, today, REREAD_DAYS))
+    weeks = set(ie_store.due_weeks(conn, feed, since, today, REREAD_DAYS,
+                                   empty_before=AKN_SINCE))
     if kind == "committee" and testimony:
         weeks |= set(ie_store.due_weeks(conn, WITNESS_FEED, since, today, REREAD_DAYS))
     return sorted(weeks, reverse=True)
@@ -416,6 +428,38 @@ def fetch_week(client, kind, week_of, budget=None):
         skip += PAGE
 
 
+def akn_url(rec):
+    r = rec.get("debateRecord") or rec
+    url = ((r.get("formats") or {}).get("xml") or {}).get("uri")
+    return url or re.sub(r"/debate/main$", "/debate/mul@/main.xml", r.get("uri") or "")
+
+
+def fill_texts(client, rec):
+    """A record with speeches counted and none inline: its utterances from
+    the Akoma Ntoso XML, section by section (THE OLD RECORDS). True if it
+    fetched."""
+    from src import ie_live
+    r = rec.get("debateRecord") or rec
+    secs = [s.get("debateSection") or {} for s in r.get("debateSections") or []]
+    if any(ds.get("text") for ds in secs):
+        return False
+    if not any((ds.get("counts") or {}).get("speechCount") for ds in secs):
+        return False
+    url = akn_url(rec)
+    if not url:
+        return False
+    raw = client.get_bytes(url, FEED, "akn-" + record_path(r.get("uri") or url).replace("/", "-"),
+                           archive=False)
+    house = (r.get("house") or {}).get("houseCode") or "dail"
+    akn = ie_live.record_from_akn(raw, house, r.get("date"))
+    texts = {(s.get("debateSection") or {}).get("debateSectionId"):
+             (s.get("debateSection") or {}).get("text") or []
+             for s in akn["debateRecord"]["debateSections"]}
+    for ds in secs:
+        ds["text"] = texts.get(ds.get("debateSectionId")) or []
+    return True
+
+
 def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, wl=None,
          budget=None, log=print):
     """Returns (weeks read, speeches read, stored on our ground, gaps).
@@ -439,7 +483,12 @@ def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, 
                 break
             try:
                 recs, complete = fetch_week(client, kind, week, budget)
-            except (FetchError, ValueError) as exc:
+                for rec in recs if complete else ():
+                    if budget is not None and budget.exhausted():
+                        complete = False
+                        break
+                    fill_texts(client, rec)
+            except (FetchError, ValueError, ET.ParseError) as exc:
                 roll._gap(conn, today, "{0} week of {1}: {2}".format(feed, week, str(exc)[:200]))
                 for f in feeds:
                     ie_store.record_week(conn, f, week, "gap", 0, 0, 0, {}, today)

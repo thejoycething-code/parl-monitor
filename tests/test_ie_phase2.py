@@ -374,6 +374,62 @@ class WitnessTests(unittest.TestCase):
 
 # --- the week ahead -------------------------------------------------------------
 
+class OldRecordTests(unittest.TestCase):
+    """Before 2021 the API lists sections with no utterances inline: the AKN XML fills them."""
+
+    def setUp(self):
+        self.old = fixture("debates-2015-03-06-no-text.json.gz")
+        with gzip.open(os.path.join(FX, "akn-dail-2015-03-06.xml.gz"), "rb") as fh:
+            self.akn = fh.read()
+
+    def client(self):
+        akn, fake = self.akn, FakeClient(self.old)
+        fake.fetched = []
+
+        def get_bytes(url, feed, slug, archive=True, **kw):
+            fake.fetched.append(url)
+            assert url.endswith("/2015-03-06/debate/mul@/main.xml"), url
+            return akn
+        fake.get_bytes = get_bytes
+        return fake
+
+    def test_a_record_with_no_text_is_read_from_its_xml(self):
+        rec = json.loads(json.dumps(self.old["results"][0]))
+        self.assertEqual(list(ied.speeches_in(rec)), [])
+        self.assertTrue(ied.fill_texts(self.client(), rec))
+        sps = list(ied.speeches_in(rec))
+        self.assertEqual(len(sps), 23)
+        first = sps[0]
+        self.assertEqual((first["member_code"], first["section"], first["house_key"]),
+                         ("Seán-Crowe.D.2002-06-06", "dbsect_3", "dail/31"))
+        self.assertNotIn("Deputy Seán Crowe", first["text"][:40])
+        # A record that already carries its text is left alone.
+        self.assertFalse(ied.fill_texts(self.client(), DEBATES["results"][0]))
+
+    def test_weeks_read_empty_before_the_fix_are_due_once_more(self):
+        conn = store()
+        rs = ied.ie_store.record_week
+        rs(conn, "debates-house", "2015-03-02", "read", 7, 0, 0, {}, "2026-11-27")    # empty
+        rs(conn, "debates-house", "2015-03-09", "read", 0, 0, 0, {}, "2026-11-27")    # no sitting
+        rs(conn, "debates-house", "2015-03-16", "read", 6, 40, 1, {}, "2026-11-27")   # read fine
+        today = "2015-04-30"
+        due = ied.due_weeks(conn, "debates-house", "house", "2015-03-02", today)
+        self.assertIn("2015-03-02", due)
+        self.assertNotIn("2015-03-09", due)
+        self.assertNotIn("2015-03-16", due)
+        client = self.client()
+        weeks, total, ours, gaps = ied.pull(conn, client, today, since="2015-03-02",
+                                            committees=False, tax=TAX, log=lambda *a: None)
+        self.assertGreater(total, 0)
+        self.assertEqual(gaps, 0)
+        self.assertTrue(client.fetched)
+        row = conn.execute("SELECT items, read_at FROM ie_windows WHERE feed='debates-house' "
+                           "AND week_of='2015-03-02'").fetchone()
+        self.assertEqual(tuple(row), (23, today))
+        self.assertNotIn("2015-03-02", ied.due_weeks(conn, "debates-house", "house", "2015-03-02",
+                                                     today))
+
+
 class ScheduleTests(unittest.TestCase):
     def setUp(self):
         self.parsed = ies.parse_page(SCHEDULE)
