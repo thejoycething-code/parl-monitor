@@ -108,6 +108,17 @@ class StoreTests(unittest.TestCase):
         W.note(self.conn, "3906", "2026-12-06", {"status": "ok", "votes": 256, "dropped": 0, "roster": W.ROSTER})
         self.assertIn("3906", W.held_ids(self.conn))
 
+    def test_a_former_deputy_sharing_a_surname_is_added_unless_it_may_be_the_same_person(self):
+        self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES ('dip/X1', 'diputados', 'AYALA, SUSANA')")
+        self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES ('dip/X2', 'diputados', 'AGUIRRE, HILDA')")
+        roster = A.roster_index(self.conn)
+        text = (",legislador_id,id_hcdn,legislador\n0,1,7001,\"AYALA, Juan Carlos\"\n"
+                "1,2,7002,\"AGUIRRE DE SORIA, Hilda Clelia\"\n")
+        got = W.add_former_kin(self.conn, text, roster, "2026-12-08",
+                               {"AYALA, JUAN CARLOS", "AGUIRRE DE SORIA, HILDA CLELIA"})
+        self.assertEqual(got, ["AYALA, Juan Carlos"])
+        self.assertEqual(roster["AYALA, JUAN CARLOS"], ["dip/VOT7001"])
+
     def test_an_older_capture_serves_when_the_newest_is_missing(self):
         class Client:
             asked = []
