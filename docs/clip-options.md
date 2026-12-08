@@ -935,9 +935,7 @@ live: Berto Messias (PS), 25 November 2026, 20 min 43 s.
 
 Not built on 8 December 2026: Schleswig-Holstein (ParlaTV is a live stream only, no archive), Bremen (Vimeo only),
 Lombardy (live streams on the Region's Mediaportal, no sitting archive found; its YouTube channel carries no
-sittings), Sicily (the ARS posts each sitting's HLS whole, www.ars.sicilia.it/agenda/seduta/aula/video/<id>, with
-no speaker index: it would need the sitting heard overnight, as Croatia's is) and Hessen (per-item YouTube clips
-without captions).
+sittings). Sicily and Hessen were built later that day (below).
 
 ## Sachsen from the Landtag's Plenarvideos (8 December 2026)
 
@@ -946,3 +944,18 @@ Sachsen's robots.txt closes the video path to everyone and names our user agent;
 here kept it; that was my own caution, not Chris's word). The overview lists each plenary sitting with its page;
 the page lists every speech as "Name (Fraktion)" with a direct link whose player starts and ends the day's HLS on
 the speech (src/regional_video.py sn_find, file_clips.regional_floor). No reuse terms found: fair dealing, credited.
+
+## Sicily and Hessen, heard on request (8 December 2026)
+
+Neither captions its sittings, so both take Chris's standing rule of 6 December 2026: the sitting is heard on the
+Mini when first asked for (src/heard.py), and the speaker found by the chair's handover.
+
+- Sicily: the Assemblea Regionale Siciliana's own site gives each sitting a page
+  (/agenda/sedute-aula/seduta-numero-285-del-25112026) embedding one player a part, whose HLS is the part whole.
+  The day is found from the home page's latest sittings, walking back by each page's "previous" link
+  (src/ars_video.py). Every part is queued at once; the chair's "È iscritto a parlare l'onorevole X. Ne ha
+  facoltà." or "ha la parola" marks the turn (es_youtube.mark_facolta). The group comes from the banca dati's
+  list of the day's speakers (dati.ars.sicilia.it). Route: file_clips.us_heard_floor. Fair dealing, credited.
+- Hessen: the Landtag's own channel posts each agenda item as a video of its own ("Änderung der Hessischen
+  Bauordnung - 12.11.2026 - 81. Plenarsitzung"), uncaptioned. A request queues every item of the day at once
+  (es_youtube.HEAR_ALL), so one wait hears the sitting; the German chair's "Das Wort hat ..." marks the turn.

@@ -96,6 +96,7 @@ NAMED = [
     ("be-wal", r"\b(parlement de wallonie|walloon parliament|wallonia|wallonie)\b"),
     ("it-cm", r"\b(campania)\b"),
     ("it-er", r"\b(emilia[- ]romagna)\b"),
+    ("it-sic", r"\b(sicil(?:y|ia|ian)|assemblea regionale siciliana|sicilian (?:regional )?assembly)\b"),
     ("it-um", r"\b(umbria)\b"),
     ("it-bs", r"\b(basilicata)\b"),
     ("br-ms", r"\b(mato grosso do sul|alems)\b"),
@@ -188,7 +189,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "pt-az": "the Assembleia Legislativa dos Açores", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "de-nw": "the Landtag Nordrhein-Westfalen", "de-sn": "the Sächsischer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-er": "the Assemblea legislativa dell'Emilia-Romagna", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "pt-az": "the Assembleia Legislativa dos Açores", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "de-nw": "the Landtag Nordrhein-Westfalen", "de-sn": "the Sächsischer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-er": "the Assemblea legislativa dell'Emilia-Romagna", "it-sic": "the Assemblea Regionale Siciliana", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -1203,9 +1204,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
         if speeches is None:      # no captions (HEAR_ON_REQUEST), or YouTube refusing them: heard on the Mini
             from src import heard as hd
-            extra["hear"] = lambda video, title: hd.words("yt-" + video) or hd.ask(
+            extra["hear"] = lambda video, title, seconds=None: hd.words("yt-" + video) or hd.ask(
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
-                "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag)
+                "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds)
         try:
             got = (speeches or yt.speeches)(cc, last, name, **extra)
         except OSError as e:
@@ -1975,15 +1976,18 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     Colorado's House and Senate on Sliq, the Texas Senate's archive) by name and day: the session's HLS, heard on
     the Mini on first request (src/heard.py) and read for the chair's recognition by name -> the request, or
     raises heard.Queued while it is heard; None for other chambers."""
+    from src import ars_video as av
     from src import clip_describe as cd
     from src import es_youtube as yt
     from src import heard
     from src import us_floor_video as uv
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in uv.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+    if cc not in uv.HOUSES and cc not in av.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
         return None
-    house = uv.HOUSES[cc]
+    mod = av if cc in av.HOUSES else uv     # the Sicilian Assembly's own archive (src/ars_video.py), in Italian
+    lang = getattr(mod, "LANG", "en")
+    house = mod.HOUSES[cc]
     today = today or datetime.date.today()
     name = _asked_name(text)
     if not name:
@@ -1992,19 +1996,19 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     if first != last:
         raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
     try:
-        parts = uv.sitting(cc, last, get=get or uv._get)
+        parts = mod.sitting(cc, last, get=get or mod._get)
     except (OSError, ValueError) as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
     if not parts:
         raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
-    label = "the %s's floor session of %s" % (house, last.strftime("%-d %B"))
+    label = "the %s's %s of %s" % (house, "sitting" if mod is av else "floor session", last.strftime("%-d %B"))
     heard_all, queued = [], None
     for n, (url, secs, _title) in enumerate(parts):
-        k = uv.key(cc, last, n)
+        k = mod.key(cc, last, n)
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
-                (ask or heard.ask)(k, {"url": url, "lang": "en"},
+                (ask or heard.ask)(k, {"url": url, "lang": lang},
                                    label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
             except heard.Queued as e:       # every unheard part queued at once; the first message answers
                 queued = queued or e
@@ -2012,14 +2016,16 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         heard_all.append((n, url, words))
     if queued:
         raise queued
-    got = [(t[1] - t[0], t, n, url) for n, url, words in heard_all for t in yt.turns_en(words, name)]
+    marker = yt.mark_facolta if mod is av else None
+    got = [(t[1] - t[0], t, n, url) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
     if not got:
         raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
                          "1:05:00\")." % (name, label))
     _len, (lo, hi), part, url = max(got, key=lambda g: g[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
     try:
-        party = _us_state_party(conn, cc, name) if conn is not None else ""
+        party = (_ars_party(last, name, get or av._get) if mod is av
+                 else _us_state_party(conn, cc, name) if conn is not None else "")
     except Exception:                                       # noqa: BLE001 - a store without the roster
         party = ""
     member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
@@ -2030,9 +2036,25 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
            "settings": settings(cc, cfg), "link": url, "date": last.isoformat()}
     req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
         name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
-        "session" if len(parts) == 1 else "session's part %d" % (part + 1),
+        ("sitting" if mod is av else "session") if len(parts) == 1
+        else "%s's part %d" % ("sitting" if mod is av else "session", part + 1),
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
     return req
+
+
+def _ars_party(day, name, get):
+    """The member's group from the Sicilian Assembly's banca dati for the day's sitting (its speakers)."""
+    from src import ars_video as av
+    from src import es_video as ev
+    got = av.find(day, get)
+    if not got:
+        return ""
+    page = get(av.SCHEDA % (av.LEGISLATURE, got[0]))
+    want = set(ev.fold(name).split()) - {"di", "la", "lo", "de"}
+    for who, group in av.speakers(page):
+        if want & set(ev.fold(who).split()):
+            return group
+    return ""
 
 
 def council_floor(tag, conn, today=None, src=None, find=None, play=None, event=None):

@@ -773,6 +773,25 @@ it-er:
     under Chris's rule of 6 December 2026 (fair dealing, requested clips only).
     Credit the Assemblea.
 
+it-sic:
+  name: Assemblea Regionale Siciliana
+  # 8 December 2026: by name and day from the Assembly's own site (www.ars.sicilia.it, src/ars_video.py,
+  # src/file_clips.us_heard_floor): each sitting's HLS, uncaptioned, heard on the Mini on request and searched
+  # for the chair's handover ("Ne ha facoltà", "ha la parola").
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Assemblea Regionale Siciliana"
+  post_credit: "Video: Assemblea Regionale Siciliana"
+  retention_days: 30
+  language: it
+  source: "Assemblea Regionale Siciliana, its sittings' video (www.ars.sicilia.it)"
+  terms: >-
+    No reuse terms of the Assembly's own found (read 8 December 2026). Built
+    under Chris's rule of 6 December 2026 (fair dealing, requested clips only).
+    Credit the Assembly.
+
 de-st:
   name: Landtag von Sachsen-Anhalt
   # 8 December 2026: by name and day from the Landtag's own video archive (src/regional_video.py,

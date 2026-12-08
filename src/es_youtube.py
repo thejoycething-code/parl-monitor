@@ -274,7 +274,12 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
-HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru"}
+HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
+                   "de-he"}
+# channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
+# Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
+# of the day at once, so one wait hears the whole sitting
+HEAR_ALL = {"de-he"}
 PT_CHANNELS = {
     "pt": ("UCXJcA8ut8j4ynO2f5lDOFgQ", "Assembleia da República", "pt"),
 }
@@ -709,6 +714,20 @@ def mark_parola(words, i):
     return (8, 0) if _w(words, i - 2) in ("ha", "prego") else (6, 8)
 
 
+def mark_facolta(words, i):
+    """The Sicilian Assembly's chair (8 December 2026): "È iscritto a parlare l'onorevole Catanzaro. Ne ha
+    facoltà." (the name before "ne ha facoltà", after "iscritto a parlare"), or "ha la parola"."""
+    got = mark_parola(words, i)
+    if got:
+        return got
+    w = _w(words, i)
+    if w in ("facolta", "facoltà") and _w(words, i - 1) == "ha":
+        return (8, 0)
+    if w == "parlare" and _w(words, i - 1) == "a" and _w(words, i - 2) in ("iscritto", "iscritta", "iscritti"):
+        return (0, 6)
+    return None
+
+
 def mark_prego(words, i):
     """An Italian regional chair who hands over with "prego" (Abruzzo and the Marche, read 6 December 2026):
     "collega Paolucci, prego. >>", "prego, collega Taglieri. >>", "la parola al consigliere Nobili, prego. >>":
@@ -1048,6 +1067,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     out = []
     with tempfile.TemporaryDirectory() as folder:
         unheard = []
+        queued = None
         for video, title in days:
             if cc in HEARD_OVERNIGHT and captions_fn is captions:
                 from src import hr_sabor
@@ -1066,7 +1086,15 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 else:
                     refused = False
                 if not heard and (cc in HEAR_ON_REQUEST or refused) and hear is not None:
-                    heard = hear(video, title)       # the words heard on the Mini, or raises heard.Queued
+                    if cc in HEAR_ALL:
+                        from src import heard as hd
+                        try:
+                            heard = hear(video, title, seconds=facts_fn(video, lang)[1])
+                        except hd.Queued as e:
+                            queued = e               # the day's other items are queued too, then the reply
+                            continue
+                    else:
+                        heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
             got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
                    if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
@@ -1077,6 +1105,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
+    if not out and queued is not None:
+        raise queued
     if not out and cc in HEARD_OVERNIGHT and days and len(unheard) == len(days):
         raise ValueError("The %s's sitting of %s hasn't been heard yet: each sitting is transcribed overnight, "
                          "so ask again tomorrow, or send the video file." % (_house, day.strftime("%-d %B")))
