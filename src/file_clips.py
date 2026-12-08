@@ -160,6 +160,7 @@ NAMED = [
     ("es-ct", r"\b(catalunya|catalu[nñ]a|catalonia|catalan parliament)\b"),
     ("es-cm", r"\b(castilla[- ]la mancha|cortes de castilla-la mancha)\b"),
     ("es-ex", r"\b(extremadura|asamblea de extremadura)\b"),
+    ("es-md", r"\b(asamblea de madrid|madrid assembly|madrid regional assembly)\b"),
     ("es-vc", r"\b(corts valencianes|valencia|valencian|comunitat valenciana)\b"),
     ("do", r"\b(dominican republic|rep[uú]blica dominicana|dominicana|dominican)\b"),
     ("cl-sen", r"\b(senado de chile|chilean senate|senate of chile|tv ?senado chile)\b"),

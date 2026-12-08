@@ -987,3 +987,15 @@ The Australian states, looked at again the same day for any official route that 
   Assembly - 24 September 2026"), uncaptioned. This is the next one to build: heard on request, with the
   Speaker's call by electorate matched to a Wikipedia roster as Queensland's is. It waits for the new
   Parliament elected on 28 November 2026, because the archive's members are the old Assembly's.
+
+### Madrid by name; the Basque Parliament by link only (8 December 2026)
+
+- The Asamblea de Madrid streams each plenary on its own YouTube channel (UCqACQgeFG_-PmQCn3tdAFpg, "Sesión
+  Plenaria,  jueves 3 de diciembre de 2026"), captioned. Its chair names the member after the call ("Tiene la
+  palabra ahora el señor Fernández Lara en representación del Grupo ..."), as Galicia's does. Tested live:
+  Fernández Lara, 3 December 2026, 1:47:56 to 1:49:57. A Mediateca link still works as before.
+- The Parlamento Vasco: legebiltzarra.eus refuses connections from both the laptop and the Mini, it has no
+  YouTube channel of its own, and the Basque Government's Irekia channel streams no plenaries. It stays on the
+  Irekia link route (a person sends the link).
+- The San Luis Senate's channel (Prensa Senado San Luis) stopped in August 2023, so only older sittings could
+  be found there; not wired.
