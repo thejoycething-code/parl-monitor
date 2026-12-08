@@ -5918,8 +5918,9 @@
       "sha256": "50505295b71c3cd2564bf51514b610a8e3f49a6071c501b6bb9e5880f2dfdc09"
     },
     "2026-12-08": {
-      "bytes": 1999622,
+      "bytes": 2142745,
       "feeds": [
+        "ar-wayback-votes",
         "member-service",
         "sk-agenda",
         "sk-govdocs",
@@ -5932,11 +5933,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 218,
-      "parts": 2,
+      "files": 220,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-08T02:09:47Z",
-      "sha256": "a86f6c1a7d235927a34f771b5f2bfe388c3a5a3447c4ea9b739b8c9d0cc0ca95"
+      "published_utc": "2026-12-08T03:07:48Z",
+      "sha256": "b5a1befb9fcf595b36284b61d8565f3aac92c225a824d80f7a0b8609770f06b3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
