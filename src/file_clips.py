@@ -1276,8 +1276,12 @@ def un_floor(tag, conn, today=None, src=None, speeches=None, page=None, folder=N
         turn = got[0]
         entry, title, asset, lo, hi, sitting = turn["entry"], turn["title"], turn["asset"], turn["at"], turn["end"], last
         # a country asked for: the person who spoke for it, where it publishes its statements (the UK on GOV.UK)
-        person = (speaker or un.speaker_for)(name, body, last, title)
-        said = "%s (%s)" % (person["name"], re.sub(r"^the\s+", "", name, flags=re.I)) if person else name
+        if turn.get("country"):     # a person the chair called by country, found in the verbatim record
+            person = {"name": name, "title": "Representative, %s" % turn["country"], "link": asset}
+        else:
+            person = (speaker or un.speaker_for)(name, body, last, title)
+        said = ("%s (%s)" % (person["name"], turn["country"] if turn.get("country") else
+                             re.sub(r"^the\s+", "", name, flags=re.I)) if person else name)
         found = "%s at %s, %s (%s), %d:%02d to %d:%02d into the meeting%s" % (
             said, house, last.strftime("%-d %B %Y"), title, lo // 60, lo % 60, hi // 60, hi % 60,
             " (%d turns: the longest)" % len(got) if len(got) > 1 else "")

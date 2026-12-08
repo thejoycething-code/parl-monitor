@@ -814,3 +814,14 @@ speech is found at the chair's handover ("Further remarks, the good member from 
 Representative Orcutt", "Senator Hansen. Thank you, Mr. President"), roll calls left out, names matched as the
 captions spell them. TVW's terms still forbid campaign use, so every clip carries that warning. Tested live:
 Lauren Connors (House) and Steve Conway (Senate), 12 March 2026.
+
+## UN speakers from the verbatim records (8 December 2026)
+
+Chris, 8 December 2026: "Wire the UN". The chair gives the floor to "the representative of China", seldom by
+name, so a person asked for by name was rarely found. src/un_pv.py reads the meeting's verbatim record
+(S/PV.<n> for the Security Council, A/<session>/PV.<n> for General Assembly plenaries, from the meeting number
+in UN Web TV's title, through docs.un.org ?direct=true): each turn opens "Mr. Fu Cong (China) (spoke in
+Chinese):". A person asked for is listened for by the country the record says they spoke for, and the plate
+names both ("Fu Cong (China)"); a country asked for gets the name of whoever spoke for it (the UK's still from
+GOV.UK first, for the full name and post). The Human Rights Council keeps summary records only: left out. A
+Security Council record is out within about a week, a General Assembly one later; before that, as before.
