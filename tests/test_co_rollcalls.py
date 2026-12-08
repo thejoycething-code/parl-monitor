@@ -153,6 +153,7 @@ class KeyTests(unittest.TestCase):
         self.assertEqual(cor._date("2026/10/06"), "2026-10-06")
         self.assertEqual(cor._date("1/10/2026"), "2026-10-01")
         self.assertIsNone(cor._date("No Aplica"))
+        self.assertIsNone(cor._date("7025/06/16"))       # a typed year, 8 Dec 2026
 
     def test_member_keys_fold_accents_and_case(self):
         self.assertEqual(cor.name_key("senado", "Asthon Giraldo Álvaro Antonio"),

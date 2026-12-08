@@ -96,10 +96,31 @@ def qkey(chamber, kind, number, leg, fallback):
     return "{0}/{1} {2}/{3}".format(chamber, kind, number, leg)
 
 
-def iso(value):
+def iso(value, today=None):
+    """'2025-11-04' or '20251104' -> ISO; None for a year the record cannot
+    hold. The Senate and Diputados type these dates by hand: 8 December 2026
+    found 0202, 0203, 0204, 1900, 1910, 2105 and 5202 in the store."""
     s = str(value or "").strip()
     m = re.match(r"(\d{4})-?(\d{2})-?(\d{2})", s)
-    return "{0}-{1}-{2}".format(*m.groups()) if m else None
+    if not m:
+        return None
+    last = int((today or datetime.date.today().isoformat())[:4]) + 1
+    if not FIRST_YEAR <= int(m.group(1)) <= last:
+        return None
+    return "{0}-{1}-{2}".format(*m.groups())
+
+
+FIRST_YEAR = 2000   # no question in either chamber's list is older
+
+
+def clear_bad_dates(conn, today):
+    """Rows stored before iso() checked the year keep their typed date until
+    the page is re-read; clear them so no edition or profile shows year 5202."""
+    last = "{0}-12-31".format(int(today[:4]) + 1)
+    cur = conn.execute("UPDATE bo_questions SET date=NULL WHERE date < ? OR date > ?",
+                       ("{0}-01-01".format(FIRST_YEAR), last))
+    conn.commit()
+    return cur.rowcount
 
 
 def members(conn):
@@ -268,6 +289,9 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     tax = courts.load_taxonomy(CC)
     conn = db.init_db(db.connect(args.db))
+    fixed = clear_bad_dates(conn, today)
+    if fixed:
+        print("bo-questions: {0} impossible date(s) cleared".format(fixed))
     if args.reclassify:
         print("bo-questions: {0} question(s) reclassified".format(reclassify(conn, tax)))
         return 0
