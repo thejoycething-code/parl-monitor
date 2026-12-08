@@ -1238,6 +1238,13 @@ def _fetch_be(req, path, ff, log):
     be_video.fetch_stretch(req["source"]["mp4"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_ut(req, path, ff, log):
+    """Utah's House and Senate: the recording's HLS read afresh from its Vimeo player (the signed link lasts
+    hours), then only the stretch asked for (src/ut_video.py)."""
+    from src import ut_video
+    ut_video.fetch_stretch(req["source"]["vimeo"], req["from_s"], req["to_s"], path, ff)
+
+
 def _fetch_nds(req, path, ff, log):
     """Niedersachsen's Plenar-TV: the server's own trim of the stream, then only the speech (src/nds_plenartv.py)."""
     from src import nds_plenartv
@@ -1284,6 +1291,8 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
            "isilive": ("the Legislature's own webcast", _fetch_be),
            "recapp": ("the canton's Recapp video archive", _fetch_be),
+           "tvw": ("TVW's archive", _fetch_be),
+           "utleg": ("the Utah Legislature's streaming archive", _fetch_ut),
            "nds-plenartv": ("Plenar-TV", _fetch_nds)}
 
 

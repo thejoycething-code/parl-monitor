@@ -2243,3 +2243,14 @@ src/portraits.Robots). robots.txt is still read for its Crawl-delay. OWNER_SCOPE
 written owner instruction, not robots.txt) still refuses. Tests run with
 PARL_OBEY_ROBOTS=1 (tests/conftest.py) so the obeying path stays tested;
 tests/test_robots_switch.py tests the default.
+
+## Quebec's vote register (8 December 2026)
+
+/fr/travaux-parlementaires/registre-des-votes/<leg>-<sess>-<n>/index.html is a plain page per recorded vote from
+the 42nd legislature on (a 39th's answers 404): totals in hidden fields nbPour/nbContre/nbAbstentions, and every
+member in panels pnlPour/pnlContre/pnlAbstentions as <div id="<member id>" class="depute">, the Assembly's own
+member id. Read since robots.txt is ignored project-wide (Chris, 7 December 2026); the register list's JSON
+search wants Accept: application/json and X-Requested-With, but the vote pages need nothing. On the untrusted
+divisions it sided with the PV annex against the PV body where they disagreed (vote 820 of 11 March 2021: 73
+against, as the annex says; the body printed 72) and with the body where the annex was misread (vote 438 of
+22 September 2020: 46 for, 73 against). tools/qc_register.py stores its record beside the annex's.

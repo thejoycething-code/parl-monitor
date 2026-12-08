@@ -803,3 +803,44 @@ From the search for routes around the sites that still refuse us (no bot check p
   passed). The EP's open data times every plenary speech to the millisecond (data.europarl.europa.eu/api/v2/speeches,
   src/ep_speeches.py); those times now place an MEP's speech in the EbS item that broadcast it, so it is cut start
   to end before any transcript is searched. Tested: Fabienne Keller, 26 November 2026.
+
+## Washington (TVW) by name (8 December 2026)
+
+Chris, 8 December 2026: "Use the access key". TVW's player (player.invintus.com/app.js) carries an Invintus key
+for every visitor; src/tvw_video.py reads it from the player at run time (it is never stored in the repo) and
+sends it as the player does, with our own user agent and no borrowed Referer. TVW's WordPress API names each
+day's House and Senate floor sessions; Invintus's event API gives each session's MP4 and WebVTT captions; the
+speech is found at the chair's handover ("Further remarks, the good member from the 20th District,
+Representative Orcutt", "Senator Hansen. Thank you, Mr. President"), roll calls left out, names matched as the
+captions spell them. TVW's terms still forbid campaign use, so every clip carries that warning. Tested live:
+Lauren Connors (House) and Steve Conway (Senate), 12 March 2026.
+
+## UN speakers from the verbatim records (8 December 2026)
+
+Chris, 8 December 2026: "Wire the UN". The chair gives the floor to "the representative of China", seldom by
+name, so a person asked for by name was rarely found. src/un_pv.py reads the meeting's verbatim record
+(S/PV.<n> for the Security Council, A/<session>/PV.<n> for General Assembly plenaries, from the meeting number
+in UN Web TV's title, through docs.un.org ?direct=true): each turn opens "Mr. Fu Cong (China) (spoke in
+Chinese):". A person asked for is listened for by the country the record says they spoke for, and the plate
+names both ("Fu Cong (China)"); a country asked for gets the name of whoever spoke for it (the UK's still from
+GOV.UK first, for the full name and post). The Human Rights Council keeps summary records only: left out. A
+Security Council record is out within about a week, a General Assembly one later; before that, as before.
+
+## Utah by name (8 December 2026)
+
+The Legislature's floor audio index (le.utah.gov/asp/audio/index.asp) dates every session day; its streaming
+page for a day (www.utleg.gov/event-streaming/floor/<session>/<H|S>/<day>) names the day's recordings, each a
+Vimeo player with bill and "Personal Privilege" markers. Vimeo's player config gives the HLS (signed for about
+twelve hours, so the cutter reads it again) and English captions, and the chair's handover is the same as
+Washington's ("Representative Dunnigan. Thank you Mr. Speaker."). src/ut_video.py, kind utleg. Tested live:
+Rosalba Dunnigan (House, 6 March 2026, 43:54 into the first recording) and Daniel McCay (Senate, the same day);
+a 15-second stretch came back at 720p with sound. Days before 2025 are MP4 files on le.utah.gov, not wired.
+
+## Missouri House and Delaware on Sliq Harmony (8 December 2026)
+
+house.mo.gov (site 00325), legis.delaware.gov (site 00329) the West Virginia Senate (site 00289) Pennsylvania's House and Senate (site 00328), Maine (00281), Iowa (00285), the Arkansas Senate (00284) and New Mexico (00293) run the same Harmony archive as Colorado. Each day's
+floor sessions ("2026 Legislative Session - Day Thirty Seven", "House of Representatives Legislative Session",
+"Senate Legislative Session") and their HLS come from Harmony's keyless API, heard on the Mini on request and
+found by the chair's recognition, as Colorado's are (src/us_floor_video.py). A state's "House of
+Representatives" is no longer read as Canberra's unless the message says Australia. The New York Assembly's
+Granicus archive answers its listings but refuses the video itself (403), like the Texas House's.

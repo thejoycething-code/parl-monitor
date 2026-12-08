@@ -103,19 +103,32 @@ def _get(url):
     return ev._get(url).decode("utf-8", "replace")
 
 
-def speeches(body, day, name, folder, ffmpeg, get=_get, words_fn=None, log=print):
-    """The one asked for's turns in the body's meetings on `day` -> [{"asset", "entry", "title", "at", "end"}],
-    longest first; the first meeting that has them answers."""
+def speeches(body, day, name, folder, ffmpeg, get=_get, words_fn=None, log=print, record=None):
+    """The one asked for's turns in the body's meetings on `day` -> [{"asset", "entry", "title", "at", "end",
+    "country"}], longest first; the first meeting that has them answers. A person the chair gives the floor
+    to only as "the representative of China" is found through the meeting's verbatim record (src/un_pv.py):
+    "country" is then the country they spoke for, else None."""
+    from src import un_pv
+    if record is None and get is _get:
+        record = un_pv.text
     listed = meetings(schedule(get("%s/en/schedule/%s" % (SITE, day.isoformat()))), body)
     for asset, title in listed:
         facts = page_facts(get(asset))
         if not facts["entry"]:
             continue
         words = (words_fn or english_words)(facts["entry"], folder, ffmpeg, log=log)
-        got = turns(words, name)
+        got, country = turns(words, name), None
+        sym = un_pv.symbol(body, facts["title"] or title, day) if not got and record is not None else None
+        if sym:
+            try:
+                country = un_pv.country_of(record(sym), name)
+            except Exception as e:                              # noqa: BLE001 - the name alone, as before
+                log("  UN speaker: the verbatim record %s didn't answer (%s)" % (sym, e))
+            if country:
+                got = turns(words, country)
         if got:
-            return [{"asset": asset, "entry": facts["entry"], "title": facts["title"] or title, "at": a, "end": b}
-                    for a, b in got]
+            return [{"asset": asset, "entry": facts["entry"], "title": facts["title"] or title, "at": a, "end": b,
+                     "country": country} for a, b in got]
     return []
 
 
@@ -203,16 +216,33 @@ def uk_speaker(body, day, meeting_title="", get=None):
     return {"name": name, "title": title, "link": GOVUK + link}
 
 
-def speaker_for(country, body, day, meeting_title="", get=None, log=print):
-    """The person who spoke for `country` (as the request names it), where the country publishes its
-    statements; None otherwise, and the plate keeps the country."""
-    if not re.match(UK, (country or "").strip(), re.I):
+def speaker_for(country, body, day, meeting_title="", get=None, log=print, record=None):
+    """The person who spoke for `country` (as the request names it): the UK's from GOV.UK, which gives their
+    full name and post; any country's from the meeting's verbatim record (src/un_pv.py), by surname and
+    country; None otherwise, and the plate keeps the country."""
+    if re.match(UK, (country or "").strip(), re.I):
+        try:
+            got = uk_speaker(body, day, meeting_title, get=get)
+        except Exception as e:                                  # noqa: BLE001 - the country, not no clip
+            log("  UN speaker: GOV.UK didn't answer (%s); the plate keeps the country" % e)
+            got = None
+        if got:
+            return got
+    if record is None and get is not None:
+        return None                       # a test's GOV.UK only: the record is asked for live
+    from src import un_pv
+    sym = un_pv.symbol(body, meeting_title, day)
+    if not sym:
         return None
     try:
-        return uk_speaker(body, day, meeting_title, get=get)
+        rec = (record or un_pv.text)(sym)
     except Exception as e:                                      # noqa: BLE001 - the country, not no clip
-        log("  UN speaker: GOV.UK didn't answer (%s); the plate keeps the country" % e)
+        log("  UN speaker: the verbatim record %s didn't answer (%s); the plate keeps the country" % (sym, e))
         return None
+    got = un_pv.person_for(rec, country)
+    if got:
+        got["link"] = un_pv.DOC.format(sym)
+    return got
 
 
 def turns(words, name):

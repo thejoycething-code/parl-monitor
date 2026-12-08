@@ -104,5 +104,49 @@ class TexasSenate(unittest.TestCase):
         self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Louisiana Senate on 28 May"}, None))
 
 
+class MissouriAndDelaware(unittest.TestCase):
+    """house.mo.gov's and legis.delaware.gov's Harmony sites, measured 8 December 2026: floor sessions only."""
+
+    def test_floor_sessions_only(self):
+        mo = __import__("json").loads(read("mo-20260312.json"))
+        self.assertEqual([14592], [i for i, _t in uv.floor_events("us-mo-house", mo)])
+        de = __import__("json").loads(read("de-20260312.json"))
+        self.assertEqual([5952], [i for i, _t in uv.floor_events("us-de-house", de)])
+        self.assertEqual([5954], [i for i, _t in uv.floor_events("us-de-sen", de)])
+
+    def test_named(self):
+        from src import file_clips as fc
+        self.assertEqual("us-mo-house", fc.named_country("clip Jo Smith in the Missouri House on 12 March"))
+        self.assertEqual("us-de-sen", fc.named_country("clip Jo Smith in the Delaware Senate on 12 March"))
+        self.assertIn("us-de-house", uv.HOUSES)
+
+    def test_west_virginia_senate(self):
+        wv = __import__("json").loads(read("wv-20260312.json"))
+        self.assertEqual([59033, 59035, 59036], [i for i, _t in uv.floor_events("us-wv-sen", wv)])
+        from src import file_clips as fc
+        self.assertEqual("us-wv-sen", fc.named_country("clip Jo Smith in the West Virginia Senate on 12 March"))
+
+    def test_pennsylvania(self):
+        pa = __import__("json").loads(read("pa-20260505.json"))
+        self.assertEqual([1001], [i for i, _t in uv.floor_events("us-pa-house", pa)])
+        self.assertEqual([1002], [i for i, _t in uv.floor_events("us-pa-sen", pa)])
+
+    def test_maine_iowa_arkansas_new_mexico(self):
+        js = lambda f: __import__("json").loads(read(f))
+        self.assertEqual([28239], [i for i, _t in uv.floor_events("us-me-house", js("me-20260310.json"))])
+        self.assertEqual([28238], [i for i, _t in uv.floor_events("us-me-sen", js("me-20260310.json"))])
+        self.assertEqual([37808, 37812], [i for i, _t in uv.floor_events("us-ia-house", js("ia-20260310.json"))])
+        self.assertEqual(5, len(uv.floor_events("us-ia-sen", js("ia-20260310.json"))))
+        self.assertEqual([31357], [i for i, _t in uv.floor_events("us-ar-sen", js("ar-20260415.json"))])
+        self.assertEqual(3, len(uv.floor_events("us-nm-house", js("nm-20260212.json"))))
+        self.assertEqual(2, len(uv.floor_events("us-nm-sen", js("nm-20260212.json"))))
+
+    def test_a_states_house_of_representatives_is_not_canberras(self):
+        from src import file_clips as fc
+        self.assertEqual("us-me-house", fc.named_country("clip Jo Smith in the Maine House of Representatives on 12 March"))
+        self.assertEqual("au", fc.named_country("clip Jo Smith in the House of Representatives on 12 March"))
+        self.assertEqual("au", fc.named_country("clip Jo Smith in the Australian House of Representatives"))
+
+
 if __name__ == "__main__":
     unittest.main()

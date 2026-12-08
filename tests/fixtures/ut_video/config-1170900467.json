@@ -1,0 +1,38 @@
+{
+ "request": {
+  "files": {
+   "hls": {
+    "cdns": {
+     "akfire_interconnect_quic": {
+      "avc_url": "https://vod-adaptive-ak.vimeocdn.com/exp=1796742331~acl=%2F374630e2-85ab-4b35-8b84-7be87d457ed7%2Fpsid%3Dd047b3ec9b7573816c5c81689140669322a1833a1796698339%2F%2A~hmac=aeb014dd131263c82d55b39fe22fde064788dfa7663093e7a96cb4f77b237977/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=av1-hevc-opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4",
+      "captions": "https://vod-adaptive-ak.vimeocdn.com/exp=1796742331~acl=%2F374630e2-85ab-4b35-8b84-7be87d457ed7%2Fpsid%3Dd047b3ec9b7573816c5c81689140669322a1833a1796698339%2F%2A~hmac=aeb014dd131263c82d55b39fe22fde064788dfa7663093e7a96cb4f77b237977/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4",
+      "origin": "gcs",
+      "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1796742331~acl=%2F374630e2-85ab-4b35-8b84-7be87d457ed7%2Fpsid%3Dd047b3ec9b7573816c5c81689140669322a1833a1796698339%2F%2A~hmac=aeb014dd131263c82d55b39fe22fde064788dfa7663093e7a96cb4f77b237977/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4"
+     },
+     "fastly_skyfire": {
+      "avc_url": "https://skyfire.vimeocdn.com/1796742331-0x48aeeb8878416e1ce5633443c17421e34fd919df/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=av1-hevc-opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4",
+      "captions": "https://skyfire.vimeocdn.com/1796742331-0x48aeeb8878416e1ce5633443c17421e34fd919df/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4",
+      "origin": "gcs",
+      "url": "https://skyfire.vimeocdn.com/1796742331-0x48aeeb8878416e1ce5633443c17421e34fd919df/374630e2-85ab-4b35-8b84-7be87d457ed7/psid=d047b3ec9b7573816c5c81689140669322a1833a1796698339/v2/playlist/av/primary/sub/286566862-en-x-autogen/prot/cXNyPTE/playlist.m3u8?ext-subs=1&omit=opus&pathsig=8c953e4f~N-jiCTNYwp9RVJQ8NmqkeRPUtMMuVvnndt9QhzYiQcM&qsr=1&r=dXM%3D&rh=2Gtwwm&sf=fmp4"
+     }
+    },
+    "default_cdn": "akfire_interconnect_quic"
+   }
+  },
+  "text_tracks": [
+   {
+    "id": 286566862,
+    "lang": "en-x-autogen",
+    "url": "https://captions.vimeo.com/captions/286566862.vtt?expires=1796742331&sig=753fe7cc2fa9cb34fc311ffd269a75c4cfd938b2",
+    "kind": "subtitles",
+    "label": "English (auto-generated)",
+    "provenance": "ai_generated",
+    "default": true
+   }
+  ]
+ },
+ "video": {
+  "id": 1170900467,
+  "title": "2026GS House Floor Time"
+ }
+}

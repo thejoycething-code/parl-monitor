@@ -1,0 +1,53 @@
+{
+  "ContentEntityDatas": [
+    {
+      "Title": "Senate Session (May 5 2026)",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "Senate",
+      "Description": "Scheduler",
+      "ThumbnailUri": "/00328/Harmony/images/video_small.png",
+      "ScheduledStart": "2026-05-05T07:30:00",
+      "ScheduledEnd": "2026-05-05T21:30:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-05-05T08:34:35",
+      "ActualEnd": "2026-05-05T14:34:40",
+      "LastModifiedTime": "2026-05-07T14:20:21",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": "2026-05-05-Senate",
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 1002,
+      "Tag": null
+    },
+    {
+      "Title": "House Session (May 5 2026)",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "House",
+      "Description": "Scheduler",
+      "ThumbnailUri": "/00328/Harmony/images/video_small.png",
+      "ScheduledStart": "2026-05-05T10:00:00",
+      "ScheduledEnd": "2026-05-06T00:00:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-05-05T11:05:18",
+      "ActualEnd": "2026-05-05T15:08:45",
+      "LastModifiedTime": "2026-05-07T14:22:19",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": "2026-05-05-House",
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 1001,
+      "Tag": null
+    }
+  ],
+  "LastModifiedTime": "2026-12-07T09:11:26.167Z"
+}
