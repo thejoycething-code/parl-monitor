@@ -16,7 +16,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Abortion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-02-24; weak (automatic verdict, not signed off)).
-- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 15 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 years ago; consistent (2 items)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).

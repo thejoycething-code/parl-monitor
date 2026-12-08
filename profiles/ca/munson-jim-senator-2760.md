@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; conflicting (3 items point the other way)).
-- Sex based rights (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; consistent (3 items)).
+- Sex based rights (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 years ago; consistent (3 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history

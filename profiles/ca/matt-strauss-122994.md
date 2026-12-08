@@ -16,26 +16,27 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 24 September 2025, last 16 November 2026).
+- Recorded at votes in the store: Conservative (first 24 September 2025, last 2 December 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Nay” 10, “Yea” 5.
-By area (every vote): assisted dying: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Nay” 5, “Yea” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 15, against it 0.
+Recorded positions (16): “Nay” 10, “Yea” 6.
+By area (every vote): assisted dying: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Nay” 5, “Yea” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 16 vote(s): with their party's majority 16, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |

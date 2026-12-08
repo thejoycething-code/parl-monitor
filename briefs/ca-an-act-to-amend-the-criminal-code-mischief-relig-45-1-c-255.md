@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: An Act to amend the Criminal Code (mischief - religious property). Who: [CAMPAIGNER: who brought it]. The decision lies with the Parliament of Canada. Where it stands: At second reading in the House of Commons (last recorded event: 2025-11-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: An Act to amend the Criminal Code (mischief - religious property). Who: [CAMPAIGNER: who brought it]. The decision lies with the Parliament of Canada. Where it stands: Bill defeated (last recorded event: 2026-12-02). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: An Act to amend the Criminal Code (mischief - religious property) (45-1/C-255)
 - Who: [CAMPAIGNER: who brought it]; Parliament of Canada
-- Stage: At second reading in the House of Commons (2025-11-06)
+- Stage: Bill defeated (2026-12-02)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/ca-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Parliament of Canada (MPs and senators).
 
 ### 🔒 What is happening that we are responding to?
 
-2025-11-06: An Act to amend the Criminal Code (mischief - religious property), stage 'At second reading in the House of Commons'.
+2026-12-02: the Parliament of Canada voted on '2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property)' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -162,10 +162,12 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `45-1/C-255`, https://www.parl.ca/legisinfo/en/bill/45-1/c-255, areas 8 (religious freedom).
 - Watchlist note: Attacks on churches and other places of worship. Taxonomy MISSED it.
 - Store takeaway: Private Member’s Bill C-255; sponsor Kelly Block
-- Key dates: introduced 2025-11-06; last recorded event 2025-11-06; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2025-11-06; last recorded event 2026-12-02; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-27; delivery 2026-12-18 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `45-1/C-255`. Add a `bill_directions` line (direction with/against, why) to config/ca_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ca --confirm-direction 45-1/C-255 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/ca-5ca-*.csv, signed readings only); not copied into this brief.
+- Recorded votes on the bill (1), newest last:
+  - 2026-12-02  '2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious prop...'
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in English (Canadian spelling).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -174,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-24 tools/country_briefs.py drafted every cell
+- 2026-12-08 tools/country_briefs.py refreshed by the builder

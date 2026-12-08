@@ -26,19 +26,20 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 21 March 2016, last 17 November 2026).
+- Recorded at votes in the store: Conservative (first 21 March 2016, last 2 December 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (78)
 
-Recorded positions (77): “Yea” 42, “Nay” 31, “Paired” 4.
-By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Yea” 18, “Nay” 17, “Paired” 2; conversion practices: “Yea” 2; sex-based rights: “Nay” 4, “Yea” 2; parental rights and education: “Nay” 4, “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 9, “Paired” 2; religious freedom: “Yea” 7, “Nay” 4, “Paired” 2; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 73 vote(s): with their party's majority 65, against it 8.
+Recorded positions (78): “Yea” 43, “Nay” 31, “Paired” 4.
+By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Yea” 18, “Nay” 17, “Paired” 2; conversion practices: “Yea” 2; sex-based rights: “Nay” 4, “Yea” 2; parental rights and education: “Nay” 4, “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 9, “Paired” 2; religious freedom: “Yea” 8, “Nay” 4, “Paired” 2; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 74 vote(s): with their party's majority 66, against it 8.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 20, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Paired | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) | assisted dying, tier 1 |
 | 16 Nov 2026 | Paired | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -58,9 +59,8 @@ The latest 20:
 | 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/Members/en/votes/44/1/646) · **watched** · their vote meant: to pass Bill C-62 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/Members/en/votes/44/1/645) · **watched** · bill's areas · their vote meant: to put the question now on the third reading of Bill C-62 (medical assistance in dying) (the previous question), with no further amendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/Members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/Members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (5)
 

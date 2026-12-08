@@ -20,9 +20,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; consistent (2 items)).
 - Parental rights education (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; thin (only 1 evidence item on record)).
-- Sex based rights (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 months ago; consistent (2 items)).
+- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; consistent (3 items)).
 - Surrogacy embryology (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; consistent (2 items)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 7 of these 9 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 8 of these 10 rest on speech readings.
 
 ## Party history
 

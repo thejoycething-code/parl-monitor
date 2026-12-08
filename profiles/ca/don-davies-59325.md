@@ -27,19 +27,20 @@ Party spells, as the source dates them: NDP (14 October 2008 to now).
 
 ## Party history
 
-- Recorded at votes in the store: NDP (first 21 April 2010, last 7 October 2026).
+- Recorded at votes in the store: NDP (first 21 April 2010, last 2 December 2026).
 
-## Votes on our ground (87)
+## Votes on our ground (88)
 
-Recorded positions (87): “Yea” 47, “Nay” 40.
-By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 11, “Nay” 1; parental rights and education: “Yea” 7, “Nay” 1; free speech and civil liberties: “Nay” 12, “Yea” 7; religious freedom: “Nay” 7, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 87 vote(s): with their party's majority 86, against it 1.
+Recorded positions (88): “Yea” 47, “Nay” 41.
+By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 11, “Nay” 1; parental rights and education: “Yea” 7, “Nay” 1; free speech and civil liberties: “Nay” 12, “Yea” 7; religious freedom: “Nay” 8, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 88 vote(s): with their party's majority 87, against it 1.
 With us or against us, on the 42 recorded vote(s) with a verdict: with us 9, against us 33 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | Nay | NDP (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 7 Oct 2026 | Yea | NDP (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 15 Jun 2026 | Nay | NDP (at the vote) | [Time allocation for Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places); o…](https://www.ourcommons.ca/Members/en/votes/45/1/161) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 11 Jun 2026 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gen…](https://www.ourcommons.ca/Members/en/votes/45/1/153) | sex-based rights, parental rights and education, tier 2 |
@@ -59,9 +60,8 @@ The latest 20:
 | 18 Oct 2023 | Yea | NDP (at the vote) | [2nd reading of Bill C-314, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/44/1/423) · **with us** (confirmed reading) · their vote meant: to give Bill C-314 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Jun 2023 | Nay | NDP (at the vote) | [2nd reading of Bill C-311, An Act to amend the Criminal Code (violence against pregnant women); on: An Act to amend the Criminal Code (viol…](https://www.ourcommons.ca/Members/en/votes/44/1/377) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 30 Mar 2023 | Yea | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/Members/en/votes/44/1/292) · **watched** · bill's areas · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-11 (Online Streaming Act): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 30 Mar 2023 | Nay | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/Members/en/votes/44/1/291) · **watched** · bill's areas · their vote meant: against the reasoned amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (64)
 

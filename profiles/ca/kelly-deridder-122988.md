@@ -16,7 +16,7 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; thin (only 1 evidence item on record)).
@@ -24,19 +24,20 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 24 September 2025, last 17 November 2026).
+- Recorded at votes in the store: Conservative (first 24 September 2025, last 2 December 2026).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “Nay” 8, “Yea” 5, “Paired” 1.
-By area (every vote): assisted dying: “Yea” 2, “Nay” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 3, “Paired” 1, “Yea” 1; religious freedom: “Nay” 3, “Yea” 2, “Paired” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 13 vote(s): with their party's majority 12, against it 1.
+Recorded positions (15): “Nay” 8, “Yea” 6, “Paired” 1.
+By area (every vote): assisted dying: “Yea” 2, “Nay” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 3, “Paired” 1, “Yea” 1; religious freedom: “Nay” 3, “Yea” 3, “Paired” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 14 vote(s): with their party's majority 13, against it 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against their party's majority** (derived from the roll call) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
