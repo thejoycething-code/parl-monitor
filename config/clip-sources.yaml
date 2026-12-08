@@ -2714,7 +2714,11 @@ us-de-sen:
   name: Delaware Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: legis.delaware.gov on Sliq Harmony (site 00329); Harmony's own keyless API names each day's floor sessions and their HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Delaware Senate'
   post_credit: 'Video: Delaware Senate'
   logo: true
@@ -2724,7 +2728,11 @@ us-de-house:
   name: Delaware House
   status: manual
   route: attached-file
-  host: legis.delaware.gov live and archive (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: legis.delaware.gov on Sliq Harmony (site 00329); Harmony's own keyless API names each day's floor sessions and their HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Delaware House'
   post_credit: 'Video: Delaware House'
   logo: true
@@ -3098,7 +3106,11 @@ us-mo-house:
   name: Missouri House
   status: manual
   route: attached-file
-  host: house.mo.gov live and archive (unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: house.mo.gov on Sliq Harmony (site 00325); Harmony's own keyless API names each day's floor sessions and their HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Missouri House'
   post_credit: 'Video: Missouri House'
   logo: true

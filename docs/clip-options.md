@@ -835,3 +835,10 @@ twelve hours, so the cutter reads it again) and English captions, and the chair'
 Washington's ("Representative Dunnigan. Thank you Mr. Speaker."). src/ut_video.py, kind utleg. Tested live:
 Rosalba Dunnigan (House, 6 March 2026, 43:54 into the first recording) and Daniel McCay (Senate, the same day);
 a 15-second stretch came back at 720p with sound. Days before 2025 are MP4 files on le.utah.gov, not wired.
+
+## Missouri House and Delaware on Sliq Harmony (8 December 2026)
+
+house.mo.gov (site 00325) and legis.delaware.gov (site 00329) run the same Harmony archive as Colorado. Each day's
+floor sessions ("2026 Legislative Session - Day Thirty Seven", "House of Representatives Legislative Session",
+"Senate Legislative Session") and their HLS come from Harmony's keyless API, heard on the Mini on request and
+found by the chair's recognition, as Colorado's are (src/us_floor_video.py).

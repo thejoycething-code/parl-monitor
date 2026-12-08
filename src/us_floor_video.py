@@ -27,10 +27,15 @@ import re
 SLIQ = {
     "us-co-house": ("https://sg001-harmony.sliq.net", "00327", r"^Colorado House \d{4} Legislative Day"),
     "us-co-sen": ("https://sg001-harmony.sliq.net", "00327", r"^Colorado Senate \d{4} Legislative Day"),
+    # measured 8 December 2026: house.mo.gov's and legis.delaware.gov's own Harmony sites
+    "us-mo-house": ("https://sg001-harmony.sliq.net", "00325", r"^\d{4} Legislative Session - Day\b"),
+    "us-de-house": ("https://sg001-harmony.sliq.net", "00329", r"^House of Representatives Legislative Session\b"),
+    "us-de-sen": ("https://sg001-harmony.sliq.net", "00329", r"^Senate Legislative Session\b"),
 }
 TX_SEN = "https://senate.texas.gov/"
 HOUSES = {"us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
-          "us-tx-sen": "Texas Senate"}
+          "us-tx-sen": "Texas Senate", "us-mo-house": "Missouri House of Representatives",
+          "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate"}
 
 
 def _get(url):

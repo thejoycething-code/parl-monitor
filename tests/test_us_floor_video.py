@@ -104,5 +104,22 @@ class TexasSenate(unittest.TestCase):
         self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Louisiana Senate on 28 May"}, None))
 
 
+class MissouriAndDelaware(unittest.TestCase):
+    """house.mo.gov's and legis.delaware.gov's Harmony sites, measured 8 December 2026: floor sessions only."""
+
+    def test_floor_sessions_only(self):
+        mo = __import__("json").loads(read("mo-20260312.json"))
+        self.assertEqual([14592], [i for i, _t in uv.floor_events("us-mo-house", mo)])
+        de = __import__("json").loads(read("de-20260312.json"))
+        self.assertEqual([5952], [i for i, _t in uv.floor_events("us-de-house", de)])
+        self.assertEqual([5954], [i for i, _t in uv.floor_events("us-de-sen", de)])
+
+    def test_named(self):
+        from src import file_clips as fc
+        self.assertEqual("us-mo-house", fc.named_country("clip Jo Smith in the Missouri House on 12 March"))
+        self.assertEqual("us-de-sen", fc.named_country("clip Jo Smith in the Delaware Senate on 12 March"))
+        self.assertIn("us-de-house", uv.HOUSES)
+
+
 if __name__ == "__main__":
     unittest.main()
