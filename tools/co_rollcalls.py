@@ -223,7 +223,10 @@ def _date(raw):
     raw = (raw or "").strip()
     for fmt in ("%Y %b %d %I:%M:%S %p", "%Y/%m/%d", "%Y-%m-%d", "%d/%m/%Y", "%Y-%m-%dT%H:%M:%S.%f"):
         try:
-            return datetime.datetime.strptime(raw, fmt).date().isoformat()
+            day = datetime.datetime.strptime(raw, fmt).date()
+            # A typed year (one vote dated 7025-06-16 in the store, 8 Dec 2026)
+            # is no date: the caller treats it as unread.
+            return day.isoformat() if 1990 <= day.year <= datetime.date.today().year + 1 else None
         except ValueError:
             continue
     return None
