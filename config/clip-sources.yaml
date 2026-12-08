@@ -3593,7 +3593,10 @@ us-wa-sen:
   name: Washington Senate
   status: manual
   route: attached-file
-  host: TVW
+  fetch: tvw
+  host: TVW (tvw.org), whose WordPress API names each day's floor sessions; Invintus's event API, read with the
+    key TVW's own player carries (read from the player at run time, on Chris's word of 8 December 2026 to use
+    it), gives the MP4 and captions; found by the chair's handover in the captions (src/tvw_video.py)
   advocacy: banned
   advocacy_quote: TVW forbids campaign use; its signal is "subject to licensure"
   advocacy_source: https://tvw.org/terms-of-use
@@ -3606,7 +3609,10 @@ us-wa-house:
   name: Washington House
   status: manual
   route: attached-file
-  host: TVW (tvw.org) archive
+  fetch: tvw
+  host: TVW (tvw.org), whose WordPress API names each day's floor sessions; Invintus's event API, read with the
+    key TVW's own player carries (read from the player at run time, on Chris's word of 8 December 2026 to use
+    it), gives the MP4 and captions; found by the chair's handover in the captions (src/tvw_video.py)
   advocacy: banned
   advocacy_quote: TVW forbids campaign use; its signal is "subject to licensure"
   advocacy_source: https://tvw.org/terms-of-use

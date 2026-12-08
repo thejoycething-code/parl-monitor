@@ -803,3 +803,14 @@ From the search for routes around the sites that still refuse us (no bot check p
   passed). The EP's open data times every plenary speech to the millisecond (data.europarl.europa.eu/api/v2/speeches,
   src/ep_speeches.py); those times now place an MEP's speech in the EbS item that broadcast it, so it is cut start
   to end before any transcript is searched. Tested: Fabienne Keller, 26 November 2026.
+
+## Washington (TVW) by name (8 December 2026)
+
+Chris, 8 December 2026: "Use the access key". TVW's player (player.invintus.com/app.js) carries an Invintus key
+for every visitor; src/tvw_video.py reads it from the player at run time (it is never stored in the repo) and
+sends it as the player does, with our own user agent and no borrowed Referer. TVW's WordPress API names each
+day's House and Senate floor sessions; Invintus's event API gives each session's MP4 and WebVTT captions; the
+speech is found at the chair's handover ("Further remarks, the good member from the 20th District,
+Representative Orcutt", "Senator Hansen. Thank you, Mr. President"), roll calls left out, names matched as the
+captions spell them. TVW's terms still forbid campaign use, so every clip carries that warning. Tested live:
+Lauren Connors (House) and Steve Conway (Senate), 12 March 2026.

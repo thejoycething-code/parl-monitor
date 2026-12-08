@@ -1,0 +1,13 @@
+{
+ "data": {
+  "eventID": "2026031164",
+  "clientID": "9375922947",
+  "title": "House Floor Session ",
+  "startDateTime": "2026-03-12 17:30:00",
+  "captionPath": "https://m-download.invintus.com/9375922947/551d4a24f951b33b37ef37d20dcb5531ca995711.vtt",
+  "downloadLinks": {
+   "audioDownloadURI": "https://m-download.invintus.com/9375922947/7e9a444615deb58cd700cacea77b8d0d6d16e081_audio.mp3",
+   "videoDownloadURI": "https://m-download.invintus.com/9375922947/7e9a444615deb58cd700cacea77b8d0d6d16e081.mp4"
+  }
+ }
+}

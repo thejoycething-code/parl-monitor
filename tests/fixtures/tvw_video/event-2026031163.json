@@ -1,0 +1,13 @@
+{
+ "data": {
+  "eventID": "2026031163",
+  "clientID": "9375922947",
+  "title": "Senate Floor Session",
+  "startDateTime": "2026-03-12 19:00:00",
+  "captionPath": "https://m-download.invintus.com/9375922947/846c06678ee9f014709b413908526449fe2bcbd8.vtt",
+  "downloadLinks": {
+   "audioDownloadURI": "https://m-download.invintus.com/9375922947/b73ddd0b47dece7fea68d2bd073d8b91c757e63f_audio.mp3",
+   "videoDownloadURI": "https://m-download.invintus.com/9375922947/b73ddd0b47dece7fea68d2bd073d8b91c757e63f.mp4"
+  }
+ }
+}

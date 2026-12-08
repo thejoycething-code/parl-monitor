@@ -1284,6 +1284,7 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "us-ca-floor": ("the California Legislature's video archive", _fetch_be),
            "isilive": ("the Legislature's own webcast", _fetch_be),
            "recapp": ("the canton's Recapp video archive", _fetch_be),
+           "tvw": ("TVW's archive", _fetch_be),
            "nds-plenartv": ("Plenar-TV", _fetch_nds)}
 
 

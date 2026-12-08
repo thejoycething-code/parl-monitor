@@ -1530,6 +1530,51 @@ def us_ca_floor(tag, conn, today=None, src=None, find=None):
     return req
 
 
+def wa_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Washington House's or Senate's floor by name and day, found in TVW's own captions and cut
+    from its MP4 (src/tvw_video.py) -> the request, or None when the message isn't about either house."""
+    from src import clip_describe as cd
+    from src import tvw_video as tv
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in tv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = tv.CHAMBERS[cc][2]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("washington", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Drew Hansen in the %s on 12 March\")." % house)
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 12 March\")."
+                         % (name, house))
+    try:
+        got = (find or tv.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("TVW didn't answer for the %s on %s (%s)." % (house, last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("TVW has no %s floor session on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s's sessions on %s. Send the times instead "
+                         "(\"from 1:02:10 to 1:05:00\") or the video file." % (name, house, last.strftime("%-d %B")))
+    lo, hi, mp4 = max(got["turns"], key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    try:
+        party = _us_state_party(conn, cc, name) if conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "tvw", "country": cc, "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in a floor session of the %s (TVW), %s, %s to %s into the session%s" % (
+        name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 def us_sc_floor(tag, conn, today=None, src=None, find=None):
     """A speech on the South Carolina Senate's or House's floor by name and day, found in the Legislative Services
     Agency's own transcript of the session (src/us_sc_video.py). Its video host puts a browser check in front of
@@ -2313,7 +2358,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
