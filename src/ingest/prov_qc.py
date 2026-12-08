@@ -83,7 +83,7 @@ from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, sessions_sorted
 
 PROV = "qc"
-CURRENT_SESSION = "43-3"
+CURRENT_SESSION = "44-1"
 BASE = "https://www.assnat.qc.ca"
 SITTINGS = BASE + "/fr/travaux-parlementaires/assemblee-nationale/{0}-{1}/index.html"
 BILLS = BASE + "/fr/travaux-parlementaires/projets-loi/projets-loi-{0}-{1}.html"
