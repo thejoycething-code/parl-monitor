@@ -5918,7 +5918,7 @@
       "sha256": "50505295b71c3cd2564bf51514b610a8e3f49a6071c501b6bb9e5880f2dfdc09"
     },
     "2026-12-08": {
-      "bytes": 139862420,
+      "bytes": 141102186,
       "feeds": [
         "ar-agenda",
         "ar-wayback-votes",
@@ -5995,11 +5995,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 18743,
-      "parts": 21,
+      "files": 18811,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-08T22:16:56Z",
-      "sha256": "468a29a5f2f7ffae0647b56814392042cc23e817a06b7985296c53ba304521ab"
+      "published_utc": "2026-12-08T23:43:38Z",
+      "sha256": "3acd0135b43be2e3b763ae64315289cab1bcf5675b6f9d59e196bef62df9312e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
