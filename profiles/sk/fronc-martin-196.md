@@ -15,7 +15,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (2 items)).
-- marriage and family (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (5 items)).
+- marriage and family (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (5 items)).
 - religious freedom (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (4 items)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 3 rest on speech readings.
 
@@ -34,7 +34,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Dec 2015 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariá…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=37068) · their vote meant: to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariána KVASNIČKU a…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Dec 2015 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariá…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=37068) · their vote meant: voting yes would have sent the bill repealing the 1986 Slovak law on artificial termination of pregnancy on to a second reading (read by the free session judge) | abortion, tier 1 |
 | 6 Oct 2015 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina POLlAČIKA na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36507) | parental rights and education, tier 2 |
 | 2 Oct 2015 | 0 (neprítomný) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Daniela LIPŠICA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36494) | parental rights and education, tier 2 |
 | 2 Oct 2015 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Daniela LIPŠICA a Ev…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36492) | parental rights and education, tier 2 |

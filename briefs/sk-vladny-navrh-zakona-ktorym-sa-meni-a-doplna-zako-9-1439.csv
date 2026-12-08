@@ -35,10 +35,10 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 140; al
 What are we asking for in the petition?,"[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]"
 Why would they listen to us?,"[CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
 1. **Vote arithmetic:** 118 with us, 48 against, 28 undecided or with no record (Národná rada).
-2. **Earlier votes:** 2026-11-11 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 90, Proti 0, Abst. 60)
+2. **Earlier votes:** 2026-12-02 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 76, Proti 0); 2026-12-02 'Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho.' (Za 75, Proti 0, Abst. 1); 2026-12-02 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 76, Proti 0)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]"
-What is happening that we are responding to?,"2026-11-11: the Národná rada voted on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a...' (Za 90, Proti 0, Abst. 60).
+What is happening that we are responding to?,"2026-12-02: the Národná rada voted on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a...' (Za 76, Proti 0).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]"
 What is the key point of injustice that is at stake here?,"[CAMPAIGNER: 5 to 10 injustices, each sourced: who is harmed, who is doing it, what they lose]"
 PROMPTS FOR AI - PREPARE PHASE
@@ -107,13 +107,31 @@ BUILDER TAB
 Key dates: introduced 2026-08-27; last recorded event 2026-08-27; next none in the store (no Urgent proposed: news-only dates never trigger it).
 Launch window: earliest 2026-12-04; delivery 2026-12-25 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 "SIGN-OFF: no bill direction on file for `9/1439`. Add a `bill_directions` line (direction with/against, why) to config/sk_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc sk --confirm-direction 9/1439 --by NAME`."
-"Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting."
+"Readings of this bill's watched or tier-1 votes: 13 on file, 0 confirmed, 13 waiting."
 "- `58530` 2026-11-11 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: needs reading"
+"- `58630` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58631` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58632` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58633` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58634` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58635` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58636` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58637` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58638` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+"- `58639` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: no entry yet (drafted on Sunday's 5CA step)"
+- `58640` 2026-12-02 Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho.: no entry yet (drafted on Sunday's 5CA step)
+- and 1 more
 "Confirm in docs/5ca-sk-readings.md (tick, then `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME`)."
 "5CA: nrsr parental rights and education, from CONFIRMED readings only. Readings for area 6: 12 signed, 6 unsigned; 6 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only."
-"Recorded votes on the bill (1), newest last:"
-"- 2026-11-11 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 90, Proti 0, Abst. 60 Návrh prešiel"
+"Recorded votes on the bill (13), newest last:"
+"- 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 0, Proti 1, Abst. 75 Návrh neprešiel"
+"- 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 75, Proti 0, Abst. 1 Návrh prešiel"
+"- 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 0, Proti 75, Abst. 1 Návrh neprešiel"
+"- 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 76, Proti 0 Návrh prešiel"
+"- 2026-12-02 nrsr 'Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho.' Za 75, Proti 0, Abst. 1 Návrh prešiel"
+"- 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 76, Proti 0 Návrh prešiel"
 Language: campaigner text in English (rulebook rule 6); the petition itself is in Slovak.
 "Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list."
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-12-01 tools/country_briefs.py drafted every cell
+Changelog: 2026-12-08 tools/country_briefs.py refreshed by the builder

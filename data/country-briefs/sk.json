@@ -110,13 +110,14 @@
  },
  "sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439": {
   "changelog": [
-   "2026-12-01 tools/country_briefs.py drafted every cell"
+   "2026-12-01 tools/country_briefs.py drafted every cell",
+   "2026-12-08 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3b8a0c01f705b90dde2cbff310f76c2c0caad3e799d31c90a607883019fa9c65",
+  "content": "0e23fa3709240b824828e4b4b5bf2bf3114e97e09b2dd17b84bb759858db9c5f",
   "generated": "2026-12-01",
   "key": "9/1439",
   "ready": false,
-  "sha": "1efb751695e52f93cd7e5b30bdd86c4b97f358f19b89df4f654fbd534f56339c",
+  "sha": "5b4385092d6229d516230c3de6c99d543b1ed9a536678e56732d1ff7d6ee6696",
   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
  }
 }
