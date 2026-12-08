@@ -122,5 +122,42 @@ class Routing(unittest.TestCase):
         self.assertFalse(__import__("re").search(yt.SITTING["mx-cmx"], "Sesión Ordinaria de la Comisión de Salud", 2))
 
 
+class AddedEighthDecember(unittest.TestCase):
+    """Extremadura, Calabria, Veneto, Lazio and Molise on their own channels (8 December 2026)."""
+
+    def test_extremadura_tiene_usted_la_palabra(self):
+        ws = said("Señora Pérez, del grupo Unidas por Extremadura. Tiene usted la palabra. Muchísimas gracias "
+                  + "señor presidente " * 20 + "Señor García. Tiene usted la palabra. Gracias")
+        self.assertEqual(1, len(yt.turns(ws, "Ana Pérez")))
+
+    def test_titles_dated(self):
+        for cc, title, day in (("es-ex", "2026_12_03 Sesión Plenaria nº 22", datetime.date(2026, 12, 3)),
+                               ("it-cl", "Consiglio regionale del 30/11/2026", datetime.date(2026, 11, 30)),
+                               ("it-ve", "Consiglio Regionale 03/11/26", datetime.date(2026, 11, 3)),
+                               ("it-lz", "CONSIGLIO REGIONALE - SEDUTA DEL 24 NOVEMBRE 2026", datetime.date(2026, 11, 24)),
+                               ("it-ml", "SEDUTA  N° 27 DEL  30.11.2026 DEL CONSIGLIO REGIONALE", datetime.date(2026, 11, 30))):
+            self.assertTrue(yt.on_day([("a", title)], day, cc), cc)
+            self.assertTrue(__import__("re").search(yt.SITTING[cc], title, 2), cc)
+
+    def test_uncaptioned_ones_heard_on_request(self):
+        self.assertTrue({"it-lz", "it-ml"} <= yt.HEAR_ON_REQUEST)
+        self.assertEqual("es-ex", fc.named_country("clip Ana Pérez in the Asamblea de Extremadura on 3 December"))
+        self.assertEqual("it-ml", fc.named_country("clip Mario Rossi in the Molise regional council on 30 November"))
+
+    def test_territories_by_riding(self):   # Yukon, 25 November 2026: ">> Member for Riverdale South. >>"
+        self.assertEqual("ca-yt", fc.named_country("clip Linda Moen in the Yukon legislature on 25 November"))
+        self.assertEqual("ca-nt", fc.named_country("clip Kate Reid in the Northwest Territories assembly on 4 December"))
+        self.assertEqual("ca-nu", fc.named_country("clip Joe Bloggs in the Nunavut assembly on 5 November"))
+        self.assertTrue({"ca-yt", "ca-nt"} <= set(yt.RIDING_CHANNELS))
+        self.assertTrue(yt.on_day([("a", "Yukon Legislative Assembly Coverage of Proceedings - November 25, 2026")],
+                                  datetime.date(2026, 11, 25), "ca-yt"))
+        self.assertIn("ca-nt", yt.UNDATED)
+        self.assertTrue(__import__("re").search(yt.SITTING["ca-nt"], "20th Assembly, 1st Session, Day 109", 2))
+        ws = said(">> [applause] >> Member for Riverdale South. >> Thank you, Madam Speaker. "
+                  + "I rise today " * 20 + ">> Member for Kluane. >> Madam Speaker")
+        got = yt.turns_riding(ws, "Riverdale South", ["Riverdale South", "Kluane"])
+        self.assertEqual(1, len(got))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -38,6 +38,9 @@ CHANNELS = {
     "es-ib": ("UCpLm25L3R1VVOQDFiSCCmDA", "Parlament de les Illes Balears", "es"),
     "es-ct": ("UCeaOTM-Usz7hp4t43t6Kt2A", "Parlament de Catalunya", "ca"),
     "es-cm": ("UCnv_UB9qXkE8YWpDOp6_p2g", "Cortes de Castilla-La Mancha", "es"),
+    # 8 December 2026: "2026_12_03 Sesión Plenaria nº 22", captioned; "... del grupo Unidas por Extremadura.
+    # Tiene usted la palabra."
+    "es-ex": ("UCDRei0Imqv9iV8mHQdYwGdQ", "Asamblea de Extremadura", "es"),
     # Argentina, 5 December 2026 (Chris: "Can we add Argentina and its provinces too"): each chamber's own
     # channel, keyed ar-<ISO 3166-2:AR letter>[-dip|-sen]; the chair names the member after "tiene la palabra"
     "ar-dip": ("UC5KfW9_wv4tqbIPgY8tMG-w", "Cámara de Diputados de la Nación", "es"),
@@ -242,6 +245,10 @@ REGIONAL_CHANNELS = {
     "br-sp": ("UCYnRWbd-tDDYf9zgCUlwxFw", "Assembleia Legislativa do Estado de São Paulo", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
     "br-pi": ("UCcVeBJf9jm5xgZbs7rrLUPQ", "Assembleia Legislativa do Piauí", "pt"),       # found 6 December 2026; captions refused (429) to the Mini, heard on request
     "be-bru": ("UCCTfsXVLt62S0pU9Lzrwc2A", "Parlement bruxellois", "fr"),       # e.g. "04/12/2026 - Séance plénière - Plenaire vergadering"; found 7 December 2026, heard on request
+    "it-cl": ("UCl4y7kJwFf38PnlJG9nYMPA", "Consiglio regionale della Calabria", "it"),       # e.g. "Consiglio regionale del 30/11/2026"; 27 handovers heard (8 December 2026)
+    "it-ve": ("UCFHslvPxEQPsnBgbKvn4_kA", "Consiglio regionale del Veneto", "it"),       # e.g. "Consiglio Regionale 03/11/26"; captioned, "diamo la parola a Ceronico" (8 December 2026)
+    "it-lz": ("UC-QbSH0Jlh-M7BudHt9Q2nw", "Consiglio regionale del Lazio", "it"),       # e.g. "CONSIGLIO REGIONALE - SEDUTA DEL 24 NOVEMBRE 2026"; no captions, heard on request (8 December 2026)
+    "it-ml": ("UCb33n3wzcLMwihlXe0LugzQ", "Consiglio regionale del Molise", "it"),       # e.g. "SEDUTA N° 27 DEL 30.11.2026 DEL CONSIGLIO REGIONALE"; no captions, heard on request (8 December 2026)
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -275,7 +282,7 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
 HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
-                   "de-he"}
+                   "de-he", "it-lz", "it-ml"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
 # of the day at once, so one wait hears the whole sitting
@@ -296,6 +303,11 @@ RIDING_CHANNELS = {
     # Newfoundland and Labrador (6 December 2026): "NL HoA Live Stream - 11/17/2026" (and "-AM", "-PM"), served
     # to the Android client only; the Speaker: "The honourable member for Humber - Bay of Islands."
     "ca-nl": ("UCKy9boN7t3PTtWuZ7f5Uh1A", "House of Assembly of Newfoundland and Labrador", "en"),
+    # The territories (8 December 2026): Yukon's "Yukon Legislative Assembly Coverage of Proceedings - November
+    # 25, 2026" (">> Member for Riverdale South. >>") and the Northwest Territories' undated "20th Assembly, 1st
+    # Session, Day 109" (the stream's own date places it; "Member for Frame Lake."), both captioned
+    "ca-yt": ("UCkfXmEH90uJkCTGMa0wlK5A", "Yukon Legislative Assembly", "en"),
+    "ca-nt": ("UCIq8Byxm2nyaAjTZ_-8ovrA", "Legislative Assembly of the Northwest Territories", "en"),
     # "Queensland Parliament Live", the Parliament's own channel: each sitting whole, in parts ("Legislative
     # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
     # (src/au_qld.py)
@@ -348,6 +360,8 @@ SITTING.update({
     "au-hor": r"^House of Representatives \|",
     "au-sen": r"^Senate \|",
     "ca-nl": r"NL HoA Live Stream",
+    "ca-yt": r"coverage of proceedings",
+    "ca-nt": r"assembly, \d+\w* session, day \d+",
     "us-ky-house": r"House Legislative Session",
     "us-ky-sen": r"Senate Legislative Session",
     "nl": r"^\d{4}-\d\d-\d\d - (?!.*(procedurevergadering|mededelingen|opening|regeling van werkzaamheden|stemmingen))",
@@ -373,6 +387,11 @@ SITTING.update({
     "be-vl": r"vergadering$",
     "be-wal": r"s[ée]ance pl[ée]ni[èe]re",
     "it-cm": r"seduta consiliare",
+    "it-cl": r"^consiglio regionale del \d",
+    "it-ve": r"^consiglio regionale \d",
+    "it-lz": r"consiglio regionale - sedut",
+    "it-ml": r"seduta\s+n",
+    "es-ex": r"sesi[oó]n plenaria",
     "it-um": r"seduta dell'assemblea legislativa",
     "it-bs": r"seduta consiglio regionale",
     "br-ms": r"sess[aã]o plen[aá]ria",
@@ -395,7 +414,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
           "November", "December")
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
-UNDATED = {"ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
+UNDATED = {"ca-nt", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
             "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
@@ -496,6 +515,8 @@ def date_forms(day, cc=""):
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
         return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc == "es-ex":                # "2026_12_03 Sesión Plenaria nº 22"
+        return {day.strftime("%Y_%m_%d")}
     if cc == "nl":                   # Debat Indirect's "2026-11-24 - Begroting ..."
         return {day.isoformat()}
     if cc == "hr":                   # "4 12 2026 - 13. sjednica Hrvatskoga sabora, 11. saziv"
@@ -583,7 +604,8 @@ def turns(words, name, after=False, galician=False):
     one alone ("Gracias, señor Antelo"); the first surname alone only when neither is ever heard."""
     marks = [i for i in range(1, len(words) - 1)
              if (ev.fold(words[i][1]) == "la" and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
-                 and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens")))
+                 and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens")
+                      or ev.fold(words[i - 1][1]) == "usted" and ev.fold(words[i - 2][1]) == "tiene"))
              or (galician and ev.fold(words[i][1]) == "a" and ev.fold(words[i + 1][1]) == "palabra"
                  and ev.fold(words[i - 1][1]) in ("ten", "tes", "tenen"))]
     if after:     # "Tiene la palabra. La palabra, diputada Huanque": one handover, the later mark
@@ -815,7 +837,7 @@ def mark_change(words, i):
 
 MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_member, "gb-nir": mark_called, "de": mark_wort, "de-br": mark_wort, "pl-senat": mark_prosze,
            "br-senado": mark_palavra, "sk": mark_paci, "pt": mark_favor,
-           "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
+           "de-by": mark_wort, "de-be": mark_wort, "de-bb": mark_wort, "de-mv": mark_wort, "de-rp": mark_wort, "de-sl": mark_wort, "de-th": mark_wort, "be-dg": mark_wort, "be-vl": mark_woord, "be-wal": mark_parole, "it-cm": mark_parola, "it-cl": mark_parola, "it-ve": mark_parola, "it-lz": mark_parola, "it-ml": mark_parola, "it-um": mark_parola, "it-bs": mark_parola, "br-ms": mark_palavra, "br-es": mark_palavra, "br-mt": mark_palavra, "mx-hid": mark_voz, "mx-cmx": mark_voz, "mx-jal": mark_voz, "mx-que": mark_voz, "mx-oax": mark_voz, "mx-gua": mark_voz, "mx-mic": mark_voz, "mx-ver": mark_voz, "mx-chh": mark_voz,
            "it-ab": mark_prego, "it-mh": mark_prego, "br-ce": mark_tribuna, "br-pa": mark_tribuna,
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
            "nl": mark_woord, "au-sen": mark_au_senator,
