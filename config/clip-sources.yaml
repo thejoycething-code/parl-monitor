@@ -716,6 +716,25 @@ de-bw:
     Baden-Württemberg". So played as broadcast: no captions, name plate or logo.
   terms_url: "https://www.landtag-bw.de/de/mediathek/nutzungsbedingungen-fuer-die-mediathek"
 
+de-st:
+  name: Landtag von Sachsen-Anhalt
+  # 8 December 2026: by name and day from the Landtag's own video archive (src/regional_video.py,
+  # src/file_clips.regional_floor). Every speech is its own MP4; the archive holds sittings from October 2026.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  edits: playback
+  logo: false
+  credit: "Landtag von Sachsen-Anhalt"
+  post_credit: "Video: Landtag von Sachsen-Anhalt"
+  retention_days: 30
+  language: de
+  source: "Landtag von Sachsen-Anhalt, Archiv der Plenarsitzungen (www.landtag.sachsen-anhalt.de/archiv)"
+  terms: >-
+    Read in the 2026 survey (docs/clip-options.md): playback only. So the
+    speech whole, as broadcast: no captions, name plate or logo. Older video
+    (to June 2026) is on request from the Landtagsarchiv.
+
 pt-ma:
   name: Assembleia Legislativa da Região Autónoma da Madeira
   # 7 December 2026, built on Chris's "Ignore all robots.txt for this project" and "I said all so do all",

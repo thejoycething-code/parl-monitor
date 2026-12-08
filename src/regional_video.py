@@ -18,6 +18,11 @@ times its speeches itself, so a speech asked for by name and day is cut start to
     part's MP4 (ltbw-stream.babiel.com) and its chapter list, every speaker with role, party and start
     (changeTimestamp(<s>)); a speech ends where the next chapter starts. Its terms allow excerpts for political
     reporting, credited "Landtag von Baden-Württemberg", and no other edit.
+  * the Landtag von Sachsen-Anhalt (de-st, 8 December 2026): the archive page lists the current Wahlperiode's
+    sitting periods (from October 2026; older video is on request); each period page has a tab per day
+    ("Mittwoch, 2026-11-18") and, under it, every speech as its own video ("Gordon Köhler (AfD)",
+    data-player-id), whose player (?videoSessions=videoAjax&videoId=<id>) gives the speech's MP4 at 1080p and
+    its length. Its terms allow playback only: the speech whole, as broadcast.
 
 Measured 7 December 2026 (tests/fixtures/regional_video/); Baden-Württemberg 8 December 2026.
 """
@@ -34,12 +39,14 @@ import urllib.parse
 BR_API = "https://media-library-production-ecdcakbreve6g5ca.z01.azurefd.net/jsonapi/node/plenary_meeting"
 HH_BASE = "https://mediathek.buergerschaft-hh.de"
 ALRAM_SEARCH = "https://www.alram.pt/pt/artigos/atividade-parlamentar/plenario/reunioes/?t=1"
+ST_BASE = "https://www.landtag.sachsen-anhalt.de"
 BW_BASE = "https://www.landtag-bw.de"
 BW_LIST = (BW_BASE + "/ajax/filterlist/de/mediathek/videos/videos-508226?noFilterSet=false&noStaticItems=false"
            "&startdate={day}&startfield=dateOfIssue&enddate={day}&endfield=dateOfIssue")
 
 CREDITS = {"de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
-           "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg"}
+           "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
+           "de-st": "Landtag von Sachsen-Anhalt"}
 
 
 def _fetch(url, data=None, multipart=False):
@@ -264,3 +271,61 @@ def bw_find(asked, day, get=_fetch):
     for url in pages:
         speeches += bw_speeches(get(url))
     return pick([s for s in speeches if s["to_s"] is None or s["to_s"] > s["from_s"]], asked), pages[0]
+
+
+# -- Sachsen-Anhalt -----------------------------------------------------------------------------------------
+
+def st_periods(archive):
+    """The sitting periods' pages the archive lists, newest first."""
+    out = []
+    for path in re.findall(r'href="(/\d+-sitzungsperi[a-z0-9-]*)"', archive or ""):
+        if ST_BASE + path not in out:
+            out.append(ST_BASE + path)
+    return sorted(out, key=lambda u: -int(re.search(r"/(\d+)-", u).group(1)))
+
+
+def st_day(page, day):
+    """The part of a period page under `day`'s tab, or None when the period did not sit that day."""
+    m = re.search(r'aria-controls="(section-\d+)"[^>]*title="[^"]*, %s"' % day.isoformat(), page or "")
+    if not m:
+        return None
+    start = page.find('id="%s"' % m.group(1))
+    nxt = re.search(r'<section role="tabpanel" id="section-\d+"', page[start + 10:])
+    return page[start:start + 10 + nxt.start()] if nxt else page[start:]
+
+
+def st_speeches(section):
+    """[{name, party, id}] of the speeches under a day's tab (the opening and other items without a speaker's
+    party left out)."""
+    out = []
+    for label, vid in re.findall(r'<li class="video-list-item[^"]*"[^>]*>.*?<h3 class="no-style">\s*(.*?)\s*</h3>'
+                                 r'.*?data-js-id="video-std" data-player-id="(\d+)"', section or "", re.S):
+        m = re.match(r"(.+?)\s*\(([^)]+)\)$", re.sub(r"\s+", " ", html.unescape(label)).strip())
+        if m:
+            out.append({"name": m.group(1), "party": m.group(2), "id": vid})
+    return out
+
+
+def st_media(player):
+    """(the best MP4, seconds) of a speech's player, or (None, None)."""
+    t = html.unescape(player or "")
+    best, height = None, -1
+    for q, src in re.findall(r'"quality":"mp4_(\d+)p"[^}]*?"src":"([^"]+)"', t):
+        if int(q) > height:
+            best, height = src.replace("\\/", "/"), int(q)
+    d = re.search(r'"duration":(\d+(?:\.\d+)?)', t)
+    return best, (float(d.group(1)) if d else None)
+
+
+def st_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day` with their MP4 and length, the period page) or None when the
+    archive has no sitting that day."""
+    for url in st_periods(get(ST_BASE + "/archiv")):
+        section = st_day(get(url), day)
+        if section is None:
+            continue
+        got = pick(st_speeches(section), asked)
+        for s in got:
+            s["url"], s["seconds"] = st_media(get("%s?videoSessions=videoAjax&videoId=%s" % (url, s["id"])))
+        return [s for s in got if s["url"] and s["seconds"]], url
+    return None

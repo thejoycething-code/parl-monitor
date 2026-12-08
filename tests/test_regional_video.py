@@ -1,6 +1,6 @@
-"""The Bundesrat, the Hamburgische Bürgerschaft, the Assembleia Legislativa da Madeira and the Landtag von
-Baden-Württemberg by name, from their own indexes (src/regional_video.py, src/file_clips.regional_floor), on pages
-read 7 December 2026 (Baden-Württemberg's 8 December 2026, its sitting pages cut to the player and chapters)."""
+"""The Bundesrat, the Hamburgische Bürgerschaft, the Assembleia Legislativa da Madeira and the Landtage of
+Baden-Württemberg and Sachsen-Anhalt by name, from their own indexes (src/regional_video.py, src/file_clips.regional_floor), on pages
+read 7 December 2026 (Baden-Württemberg's and Sachsen-Anhalt's 8 December 2026, cut to the parts used)."""
 
 import datetime
 import os
@@ -28,6 +28,16 @@ def fake_get(url, data=None, multipart=False):
         return read("hh-sitzung-23-33.html")
     if url == rv.ALRAM_SEARCH and data and data.get("d6") == "20261203;20261203":
         return read("alram-2026-12-03.json")
+    if url == rv.ST_BASE + "/archiv":
+        return read("st-archiv.html")
+    if url == rv.ST_BASE + "/3-sitzungsperide":
+        return read("st-3-sitzungsperide.html")
+    if url == rv.ST_BASE + "/3-sitzungsperide?videoSessions=videoAjax&videoId=123988":
+        return read("st-video-123988.html")
+    if url.startswith(rv.ST_BASE + "/3-sitzungsperide?videoSessions="):
+        return ""                                   # the other players: no MP4 here, so left out
+    if url.startswith(rv.ST_BASE + "/"):
+        return "<html></html>"                      # the other periods: no tab for the day
     if url == rv.BW_LIST.format(day="2026-11-05"):
         return read("bw-list-2026-11-05.html")
     if url.startswith(rv.BW_BASE + "/ajax/filterlist/"):
@@ -76,6 +86,18 @@ class Parsing(unittest.TestCase):
         self.assertEqual(2, len(rv.bw_pages(read("bw-list-2026-11-05.html"))))
 
 
+    def test_sachsen_anhalt_speeches_under_the_days_tab(self):
+        page = read("st-3-sitzungsperide.html")
+        self.assertEqual(4, len(rv.st_periods(read("st-archiv.html"))))
+        self.assertIsNone(rv.st_day(page, datetime.date(2026, 11, 20)))
+        day = rv.st_speeches(rv.st_day(page, datetime.date(2026, 11, 19)))
+        self.assertEqual({"name": "Leonie Bronkalla", "party": "BÜNDNIS 90/DIE GRÜNEN", "id": "124025"}, day[0])
+        self.assertEqual(36, len(day))
+        url, secs = rv.st_media(read("st-video-123988.html"))
+        self.assertEqual(127.0, secs)
+        self.assertTrue(url.endswith("/0005/44/83ff9f2f4005c823c81b1ffd4afc94f727a5f914.mp4"))   # the 1080p
+
+
 class ByName(unittest.TestCase):
     def clip(self, text, **kw):
         return fc.regional_floor({"text": text}, None, today=TODAY, src={}, get=fake_get, probe=lambda u: 421.0, **kw)
@@ -116,6 +138,18 @@ class ByName(unittest.TestCase):
         with self.assertRaises(ValueError) as e:
             self.clip("clip Sandro Scheer in Baden-Württemberg on 6 November 2026")
         self.assertIn("no plenary sitting on 6 November", str(e.exception))
+
+    def test_sachsen_anhalt(self):
+        req = self.clip("clip Gordon Köhler in the Landtag von Sachsen-Anhalt on 18 November 2026")
+        self.assertEqual(("de-st", "isilive", "AfD"), (req["country"], req["kind"], req["member"]["party"]))
+        self.assertEqual((0.0, 127.0), (req["from_s"], req["to_s"]))           # the speech whole
+        self.assertTrue(req["source"]["mp4"].startswith("https://app.vms.landtag-lsa.de/media/"))
+        self.assertEqual(rv.ST_BASE + "/3-sitzungsperide", req["link"])
+
+    def test_sachsen_anhalt_no_sitting(self):
+        with self.assertRaises(ValueError) as e:
+            self.clip("clip Gordon Köhler in Sachsen-Anhalt on 20 November 2026")
+        self.assertIn("no plenary sitting on 20 November", str(e.exception))
 
     def test_portugal_itself_is_not_madeira(self):
         self.assertIsNone(self.clip("clip André Ventura in Portugal on 25 November 2026"))

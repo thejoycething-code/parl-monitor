@@ -85,6 +85,7 @@ NAMED = [
     ("de-mv", r"\b(mecklenburg-vorpommern|landtag mv)\b"),
     ("de-rp", r"\b(rheinland-pfalz|rhineland-palatinate)\b"),
     ("de-bw", r"\b(baden-w(ü|u|ue)rttemberg|landtag bw)\b"),
+    ("de-st", r"\b(sachsen-anhalt|saxony-anhalt)\b"),
     ("de-sl", r"\b(saarland|saarl[aä]ndische[rn]? landtag|landtag des saarlandes)\b"),
     ("de-th", r"\b(th[üu]ringer landtag|thuringia|th[üu]ringen)\b"),
     ("be-dg", r"\b(deutschsprachige[rn]? gemeinschaft|german-speaking community)\b"),
@@ -183,7 +184,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
+NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -2416,7 +2417,8 @@ def _probe_seconds(url):
 
 def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
     """A speech by name and day from the Bundesrat's Mediathek, the Hamburgische Bürgerschaft's Mediathek, the
-    Assembleia Legislativa da Madeira or the Landtag von Baden-Württemberg's Mediathek (src/regional_video.py):
+    Assembleia Legislativa da Madeira, the Landtag von Baden-Württemberg's Mediathek or the Landtag von
+    Sachsen-Anhalt's video archive (src/regional_video.py):
     the chamber's own index names and times it ->
     the request. None when the message is about none of them, or (the Bundesrat) the Mediathek has no such
     speech, which the YouTube route then tries."""
@@ -2425,7 +2427,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
     from src import regional_video as rv
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in ("de-br", "de-hh", "pt-ma", "de-bw") or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+    if cc not in ("de-br", "de-hh", "pt-ma", "de-bw", "de-st") or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
         return None
     house = NAMES.get(cc, cc).replace("the ", "", 1)
     name = _asked_name(text)
@@ -2451,6 +2453,16 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
             if not seconds:
                 return None
             pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": seconds,
+                    "count": len(got)}
+        elif cc == "de-st":
+            found = rv.st_find(name, last, get=fetch)
+            if found is None:
+                raise ValueError("The Landtag's video archive has no plenary sitting on %s." % last.strftime("%-d %B"))
+            got, link = found
+            if not got:
+                raise ValueError("%s has no speech in the Landtag's sitting of %s." % (name, last.strftime("%-d %B")))
+            s = max(got, key=lambda s: s["seconds"])
+            pick = {"name": s["name"], "party": s["party"], "url": s["url"], "from_s": 0.0, "to_s": s["seconds"],
                     "count": len(got)}
         elif cc == "de-hh":
             found = rv.hh_find(name, last, get=fetch)

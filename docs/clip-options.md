@@ -675,8 +675,8 @@ gets none) or no handover heard: Hessen (per-item clips without captions), the F
 Lazio, Abruzzo, Marche, Molise, Toscana, Tocantins, Amazonas, Bahia, Rio Grande do Sul, the Distrito Federal,
 Paraná, Piauí, São Paulo, Ceará, Pará, Minas Gerais, Sinaloa, Tamaulipas, Puebla, Nuevo León. They would need
 the sitting heard overnight, as Croatia's is (src/hr_sabor.py). Not found at all: the Azores, Madeira, NRW,
-Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg (built 8 December 2026, below),
-Sachsen, Sachsen-Anhalt,
+Schleswig-Holstein, Niedersachsen, Hamburg, Bremen (Vimeo only), Baden-Württemberg and Sachsen-Anhalt (both built 8
+December 2026, below), Sachsen,
 Lombardy, Emilia-Romagna, Sicily (a third party only), the Brussels Parliament.
 
 ## California Senate and Assembly by name (6 December 2026)
@@ -896,4 +896,13 @@ chapter starts (src/regional_video.py, file_clips.regional_floor, cut by the `is
 Nutzungsbedingungen allow political reporting, online included, with nothing beyond colour, excerpts and
 downsizing, credited "Landtag von Baden-Württemberg": played as broadcast. Tested live: Sandro Scheer, 5 November
 2026, 2:12 to 5:04, 1080p with sound.
+
+## Sachsen-Anhalt from the Landtag's video archive (8 December 2026)
+
+The archive page (www.landtag.sachsen-anhalt.de/archiv) lists the 9th Wahlperiode's sitting periods, from
+October 2026; older video is on request from the Landtagsarchiv. Each period page has a tab per day and, under
+it, every speech as its own video, labelled with the speaker and party; the player
+(?videoSessions=videoAjax&videoId=<id>) gives the speech's MP4 at 1080p (app.vms.landtag-lsa.de) and its length
+(src/regional_video.py, file_clips.regional_floor). Its terms allow playback only, so the speech is clipped
+whole, as broadcast. Tested live: Gordon Köhler, 18 November 2026, 2 min 7 s at 1080p with sound.
 
