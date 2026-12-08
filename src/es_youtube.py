@@ -41,6 +41,9 @@ CHANNELS = {
     # 8 December 2026: "2026_12_03 Sesión Plenaria nº 22", captioned; "... del grupo Unidas por Extremadura.
     # Tiene usted la palabra."
     "es-ex": ("UCDRei0Imqv9iV8mHQdYwGdQ", "Asamblea de Extremadura", "es"),
+    # 8 December 2026: "Sesión Plenaria,  jueves 10 de diciembre de 2026", captioned; the Mediateca link route
+    # (es_video.LINKED) still works for a sitting sent by link
+    "es-md": ("UCqACQgeFG_-PmQCn3tdAFpg", "Asamblea de Madrid", "es"),
     # Argentina, 5 December 2026 (Chris: "Can we add Argentina and its provinces too"): each chamber's own
     # channel, keyed ar-<ISO 3166-2:AR letter>[-dip|-sen]; the chair names the member after "tiene la palabra"
     "ar-dip": ("UC5KfW9_wv4tqbIPgY8tMG-w", "Cámara de Diputados de la Nación", "es"),
@@ -410,6 +413,7 @@ SITTING.update({
     "it-lz": r"consiglio regionale - sedut",
     "it-ml": r"seduta\s+n",
     "es-ex": r"sesi[oó]n plenaria",
+    "es-md": r"^sesi[oó]n plenaria",
     "it-um": r"seduta dell'assemblea legislativa",
     "it-bs": r"seduta consiglio regionale",
     "br-ms": r"sess[aã]o plen[aá]ria",
@@ -609,8 +613,9 @@ def words_of(json3):
 
 
 def name_after(cc):
-    """Argentina's chairs name the member after "tiene la palabra"; Spain's before it."""
-    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS or cc == "es-ga"
+    """Argentina's chairs name the member after "tiene la palabra"; Spain's before it, except Galicia's and
+    Madrid's ("Tiene la palabra ahora el señor Fernández Lara en representación del Grupo ...")."""
+    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS or cc in ("es-ga", "es-md")
 
 
 BOTH_WAYS = {"es-senado"}           # "tiene la palabra el senador García" and "senador Blanch. Tiene la palabra."

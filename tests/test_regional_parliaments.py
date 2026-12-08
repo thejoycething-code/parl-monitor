@@ -139,6 +139,17 @@ class AddedEighthDecember(unittest.TestCase):
             self.assertTrue(yt.on_day([("a", title)], day, cc), cc)
             self.assertTrue(__import__("re").search(yt.SITTING[cc], title, 2), cc)
 
+    def test_madrid_on_its_own_channel(self):   # 3 December 2026, captioned; the chair names the member after
+        self.assertEqual("es-md", fc.named_country("clip Fernández Lara in the Asamblea de Madrid on 3 December"))
+        title = "Sesión Plenaria,  jueves 3 de diciembre de 2026"
+        self.assertTrue(yt.on_day([("a", title)], datetime.date(2026, 12, 3), "es-md"))
+        self.assertTrue(__import__("re").search(yt.SITTING["es-md"], title, 2))
+        self.assertFalse(__import__("re").search(yt.SITTING["es-md"], "Press conference following the Board of Spokespersons", 2))
+        ws = said("Tiene la palabra ahora el señor Fernández Lara en representación del Grupo Parlamentario Popular. "
+                  + "Gracias señora presidenta " * 20 + "Tiene la palabra la señora Bergerot Uncal. Gracias")
+        self.assertTrue(yt.name_after("es-md"))
+        self.assertEqual(1, len(yt.turns(ws, "Fernández Lara", after=True)))
+
     def test_uncaptioned_ones_heard_on_request(self):
         self.assertTrue({"it-lz", "it-ml"} <= yt.HEAR_ON_REQUEST)
         self.assertEqual("es-ex", fc.named_country("clip Ana Pérez in the Asamblea de Extremadura on 3 December"))

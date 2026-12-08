@@ -1511,8 +1511,9 @@ es-vc:
 es-md:
   status: needs-agreement
   agreement: null
-  source: "Asamblea de Madrid (mediateca.asambleamadrid.es)"
-  fetch: link
+  source: "Asamblea de Madrid (its own YouTube channel, UCqACQgeFG_-PmQCn3tdAFpg; a Mediateca link still works)"
+  fetch: youtube
+  channel: UCqACQgeFG_-PmQCn3tdAFpg
   override: >-
     Chris, 4 December 2026: "Find alternatives for all the blocks".
     www.asambleamadrid.es is behind Sucuri; its Mediateca answers, but its
