@@ -12,15 +12,15 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 8 May 2018 (Országgyűlés; term 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 3 (term 41, 42, 43)
-- **Years of service:** 8.6 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 8.6 (the days of every mandate added up, to 9 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (8 May 2018 to now).
 
 ## 5CA placement
 
-- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-24; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
@@ -29,25 +29,28 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to now).
 
 ## Party history
 
-- Recorded at votes in the store: Fidesz (first 8 May 2018, last 1 December 2026).
+- Recorded at votes in the store: Fidesz (first 8 May 2018, last 7 December 2026).
 
-## Votes on our ground (416)
+## Votes on our ground (419)
 
-Recorded positions (416): “igen” 279, “nem” 101, “bejelentett\_hianyzo” 15, “nem\_szavazott” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 2.
-By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 10, “nem\_szavazott” 1; parental rights and education: “igen” 60, “nem” 20, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 69, “nem” 35, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 41, “nem” 6; marriage and family: “igen” 82, “nem” 29, “nem\_szavazott” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 13, “nem” 8, “bejelentett\_hianyzo” 5; watched only: “igen” 13, “nem” 7, “nem\_szavazott” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 380 vote(s): with their party's majority 380, against it 0.
+Recorded positions (419): “igen” 279, “nem” 104, “bejelentett\_hianyzo” 15, “nem\_szavazott” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 2.
+By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 10, “nem\_szavazott” 1; parental rights and education: “igen” 60, “nem” 20, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 69, “nem” 38, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 41, “nem” 6; marriage and family: “igen” 82, “nem” 29, “nem\_szavazott” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 13, “nem” 8, “bejelentett\_hianyzo” 5; watched only: “igen” 13, “nem” 7, “nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 383, against it 0.
 With us or against us, on the 33 recorded vote(s) with a verdict: with us 25, against us 8 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
+| 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXX…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
+| 7 Dec 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgá…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 24 Nov 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módos…](https://www.parlament.hu/irom43/00929/00929.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 24 Nov 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését ér…](https://www.parlament.hu/irom43/00929/00929.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 24 Nov 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetésé…](https://www.parlament.hu/irom43/00929/00929.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 24 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) | free speech and civil liberties, tier 2 |
 | 24 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) | free speech and civil liberties, tier 2 |
-| 23 Nov 2026 | nem | Fidesz (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígére…](https://www.parlament.hu/irom43/01039/01039.pdf) | marriage and family, tier 1 |
+| 23 Nov 2026 | nem | Fidesz (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígére…](https://www.parlament.hu/irom43/01039/01039.pdf) · their vote meant: voting No refused to accept the government's reply to that interpellation on doubling the GYES and GYET childcare allowances in 2027 (read by the free session judge) | marriage and family, tier 1 |
 | 3 Nov 2026 | tartozkodott | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez…](https://www.parlament.hu/irom43/00797/00797.pdf) | marriage and family, tier 1 |
 | 3 Nov 2026 | igen | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény és a civil…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 3 Nov 2026 | igen | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény é…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
@@ -59,11 +62,8 @@ The latest 20:
 | 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
 
-396 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 640 of 737 recorded vote(s) (12 absent, 78 excused or on leave, 7 present, not voting), 2025-12-08 to 2026-12-01.
+- **Plenary votes** (derived): cast a vote in 665 of 762 recorded vote(s) (12 absent, 78 excused or on leave, 7 present, not voting), 2025-12-08 to 2026-12-07.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

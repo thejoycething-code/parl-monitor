@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2025
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 3 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 3 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 2 May 2022 to 5 May 2025 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,11 +18,12 @@ Group spells, as the source dates them: Momentum (2 May 2022 to 5 May 2025).
 
 ## 5CA placement
 
-- marriage and family (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- marriage and family (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - sex-based rights (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 4 of these 4 rest on speech readings.
+- From the sheets (data/5ca/hu-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 

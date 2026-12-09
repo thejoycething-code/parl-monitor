@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 9 May 2026 (Országgyűlés; term 43; TISZA; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 9 May 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0.6 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 0.6 (the days of every mandate added up, to 9 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: TISZA (9 May 2026 to now).
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 - **Plenary votes** (derived): cast a vote in 460 of 463 recorded vote(s) (3 present, not voting), 2026-05-09 to 2026-11-16.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

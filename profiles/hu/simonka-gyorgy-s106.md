@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -21,6 +21,7 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 1 May 2022).
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-16; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -33,7 +34,7 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 1 May 2022).
 Recorded positions (1143): “igen” 519, “nem” 346, “nem\_szavazott” 199, “bejelentett\_hianyzo” 42, “jelen\_nem\_szavazott” 34, “tartozkodott” 3.
 By area (every vote): abortion: “igen” 1, “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 11, “nem” 6, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 155, “igen” 153, “nem” 136, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 8; free speech and civil liberties: “igen” 145, “nem” 86, “nem\_szavazott” 22, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 79, “nem” 41, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 110, “nem” 53, “bejelentett\_hianyzo” 19, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 11, “tartozkodott” 2; surrogacy and embryology: “igen” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 23, “nem” 10, “nem\_szavazott” 5; watched only: “nem” 35, “igen” 27, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 863 vote(s): with their party's majority 862, against it 1.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 25, against us 4 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

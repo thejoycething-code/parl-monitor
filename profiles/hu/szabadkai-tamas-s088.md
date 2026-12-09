@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2008 (the first mandate in the record, from 15 September 2008; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 1.7 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 1.7 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 15 September 2008 to 13 May 2010 (Országgyűlés; term 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,8 @@ Group spells, as the source dates them: MSZP (15 September 2008 to 13 May 2010).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,12 +30,13 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (68): “nem” 35, “igen” 33.
 By area (every vote): assisted dying: “igen” 1; parental rights and education: “nem” 18, “igen” 13; free speech and civil liberties: “igen” 1; religious freedom: “igen” 1; marriage and family: “nem” 17, “igen” 16; prostitution and trafficking: “igen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 68, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |

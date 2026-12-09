@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 September 2016
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 6.3 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 6.3 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 5 September 2016 (Országgyűlés; term 39, 40; LMP / független / LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,10 @@ Group spells, as the source dates them: LMP (14 May 2010 to 5 May 2014); függet
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-12-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (866): “igen” 373, “nem” 231, “jelen\_nem\_szavazott” 96, “tartozkodott” 76, “bejelentett\_hianyzo” 66, “nem\_szavazott” 24.
 By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “bejelentett\_hianyzo” 5, “igen” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 181, “nem” 102, “jelen\_nem\_szavazott” 60, “tartozkodott” 51, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 75, “nem” 63, “bejelentett\_hianyzo” 23, “tartozkodott” 9, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 4; religious freedom: “igen” 35, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5, “tartozkodott” 2; marriage and family: “igen” 72, “nem” 28, “jelen\_nem\_szavazott” 15, “tartozkodott” 13, “bejelentett\_hianyzo” 11, “nem\_szavazott” 3; prostitution and trafficking: “igen” 15, “nem” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; watched only: “nem” 22, “igen” 17, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 538 vote(s): with their party's majority 536, against it 2.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,14 +46,14 @@ The latest 20:
 | 6 Jun 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor kerül végre magyar zöldség és gyümölcs a magyar családok asztalára? | marriage and family, tier 2 |
 | 6 Jun 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tengerre magyar? Miért űzi el újabb és újabb sarcok bevezetésével a Kormány a Balaton… | marriage and family, tier 2 |
 | 6 Jun 2016 | nem | LMP (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2015. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 24 May 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** | watched |
-| 24 May 2016 | nem | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** | watched |
+| 24 May 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** · their vote meant: a Yes vote supported putting the sixth amendment to Hungary's Fundamental Law on the agenda, which the House rejected (read by the free session judge) | watched |
+| 24 May 2016 | nem | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosításáról · **watched** · their vote meant: a No vote opposed putting the sixth amendment to Hungary's Fundamental Law on the agenda (read by the free session judge) | watched |
 | 23 May 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor látja be a Kormány, hogy a demográfiai csökkenést meghaladó hallgatói létszámcs… | marriage and family, tier 2 |
 | 9 May 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Energiavámpírok kormányon: ki fog jól járni a 100 milliárdból a magyar családok helye… | marriage and family, tier 2 |
 | 9 May 2016 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor állítják vissza a szabad tankönyvválasztást? | parental rights and education, tier 2 |
 | 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hányasra értékeli a kormány családpolitikáját? A társadalom 71%-a szerint megbukott! | marriage and family, tier 1 |
 | 25 Apr 2016 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hogyan épül tovább a narancssárga pártállam?! Avagy miért van szükség újabb központos… | marriage and family, tier 2 |
-| 12 Apr 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szüks… · their vote meant: a Yes vote backed placing the bill amending several laws to secure freedom of expression on the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 12 Apr 2016 | igen | LMP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szüks… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote backed placing the bill amending several laws to secure freedom of expression on the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |

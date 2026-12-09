@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 39)
-- **Years of service:** 19.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 28 June 1994 to 5 May 2014 (Országgyűlés; term 35, 36, 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,7 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 5 May 2014).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,7 +32,7 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 5 May 2014).
 Recorded positions (916): “nem\_szavazott” 359, “nem” 312, “igen” 202, “jelen\_nem\_szavazott” 23, “tartozkodott” 20.
 By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 10, “igen” 5; parental rights and education: “nem\_szavazott” 192, “nem” 117, “igen” 70, “tartozkodott” 7, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “nem” 100, “nem\_szavazott” 59, “igen” 50, “jelen\_nem\_szavazott” 10, “tartozkodott” 9; religious freedom: “nem\_szavazott” 51, “nem” 19, “igen” 7, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; marriage and family: “igen” 73, “nem” 64, “nem\_szavazott” 35, “jelen\_nem\_szavazott” 3, “tartozkodott” 3; prostitution and trafficking: “nem\_szavazott” 14, “igen” 7, “nem” 1; watched only: “nem\_szavazott” 20, “nem” 16, “igen” 4, “jelen\_nem\_szavazott” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 513 vote(s): with their party's majority 506, against it 7.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

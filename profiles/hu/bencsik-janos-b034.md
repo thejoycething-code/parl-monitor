@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 16 May 2006 (Országgyűlés; term 38, 39, 40, 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 20.8 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 20.8 (the days of every mandate added up, to 9 December 2026)
 - **Earlier periods:** 18 June 1998 to 30 August 1998 (term 36; SZDSZ / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,7 +31,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (1554): “igen” 865, “nem” 605, “tartozkodott” 34, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 12.
 By area (every vote): abortion: “nem” 2, “igen” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 27, “nem” 9, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 292, “igen” 245, “tartozkodott” 17, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 239, “nem” 138, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 101, “nem” 46, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 213, “nem” 100, “tartozkodott” 7, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 4, “nem\_szavazott” 4; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 35, “nem” 17, “jelen\_nem\_szavazott” 1; watched only: “igen” 41, “nem” 30, “nem\_szavazott” 6, “tartozkodott” 6, “jelen\_nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1469 vote(s): with their party's majority 1456, against it 13.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 26, against us 6 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 43, against us 7 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Plenary votes** (derived): cast a vote in 671 of 697 recorded vote(s) (20 absent, 3 excused or on leave, 3 present, not voting), 2025-12-08 to 2026-11-16.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

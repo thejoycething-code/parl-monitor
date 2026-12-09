@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 4 (term 35, 36, 37, 38)
-- **Years of service:** 15.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 15.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 28 June 1994 to 13 May 2010 (Országgyűlés; term 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,7 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,13 +31,13 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010).
 Recorded positions (188): “nem” 79, “igen” 61, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 22.
 By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 5, “igen” 3, “nem\_szavazott” 2; parental rights and education: “nem” 18, “igen” 16, “jelen\_nem\_szavazott” 12; free speech and civil liberties: “nem” 42, “igen” 13, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 8; religious freedom: “igen” 1, “nem\_szavazott” 1; marriage and family: “igen” 30, “nem” 19, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 137, against it 3.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |

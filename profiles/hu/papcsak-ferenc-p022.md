@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 August 2015
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 39, 40)
-- **Years of service:** 9.2 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 9.2 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 5 August 2015 (Országgyűlés; term 39, 40; Fidesz); 15 May 2002 to 15 May 2006 (Országgyűlés; term 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,10 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 May 2006); Fid
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-09; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (811): “nem” 388, “igen” 382, “nem\_szavazott” 14, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 8.
 By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 5, “nem” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 232, “igen” 139, “bejelentett\_hianyzo” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 99, “nem” 71, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 50, “nem” 25, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 75, “nem” 40, “jelen\_nem\_szavazott” 4, “tartozkodott” 2, “nem\_szavazott” 1; prostitution and trafficking: “igen” 13, “nem” 8; watched only: “nem” 22, “igen” 21, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 759, against it 11.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +55,7 @@ The latest 20:
 | 30 Jun 2015 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egye… | marriage and family, tier 2 |
 | 30 Jun 2015 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes törvények mó… | marriage and family, tier 2 |
 | 30 Jun 2015 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes tö… | marriage and family, tier 2 |
-| 23 Jun 2015 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az Európa Tanácsnak a gyermekek szexuális kizsákmányolás és szexuális zaklatás elleni védelméről szóló Egye… · their vote meant: to pass the text “Az Európa Tanácsnak a gyermekek szexuális kizsákmányolás és szexuális zaklatás elleni…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 23 Jun 2015 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az Európa Tanácsnak a gyermekek szexuális kizsákmányolás és szexuális zaklatás elleni védelméről szóló Egye… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt the independent motion to promulgate the Council of Europe child protection convention and amend some laws (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tervezik-e áttekinteni és ésszerűen csökkenteni a túlterjeszkedő Nemzeti alaptanterv,… | parental rights and education, tier 2 |
 | 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2014. évi tevékenysé… | free speech and civil liberties, tier 2 |
 

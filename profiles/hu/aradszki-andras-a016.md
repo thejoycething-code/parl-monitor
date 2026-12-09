@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,11 +18,13 @@ Group spells, as the source dates them: KDNP (14 May 2010 to 8 May 2026).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- sex-based rights (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -33,7 +35,7 @@ Group spells, as the source dates them: KDNP (14 May 2010 to 8 May 2026).
 Recorded positions (1286): “igen” 697, “nem” 490, “bejelentett\_hianyzo” 79, “jelen\_nem\_szavazott” 12, “tartozkodott” 7, “nem\_szavazott” 1.
 By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1; sex-based rights: “igen” 20, “nem” 6, “bejelentett\_hianyzo” 2; parental rights and education: “nem” 263, “igen” 203, “bejelentett\_hianyzo” 36, “jelen\_nem\_szavazott” 4; free speech and civil liberties: “igen” 170, “nem” 99, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 103, “nem” 40, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; marriage and family: “igen” 168, “nem” 61, “bejelentett\_hianyzo” 23, “jelen\_nem\_szavazott” 3, “tartozkodott” 3, “nem\_szavazott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 27, “nem” 15, “bejelentett\_hianyzo” 4; watched only: “igen” 38, “nem” 32, “bejelentett\_hianyzo” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1187 vote(s): with their party's majority 1180, against it 7.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 19, against us 2 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 31, against us 4 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +68,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 232 of 234 recorded vote(s) (1 excused or on leave, 1 present, not voting), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 9 July 2024
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 14.2 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 14.2 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 9 July 2024 (Országgyűlés; term 39, 40, 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -21,8 +21,10 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 9 July 2024).
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-23; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -33,7 +35,7 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 9 July 2024).
 Recorded positions (1221): “igen” 647, “nem” 478, “nem\_szavazott” 45, “bejelentett\_hianyzo” 32, “jelen\_nem\_szavazott” 12, “tartozkodott” 7.
 By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “igen” 15, “bejelentett\_hianyzo” 4, “nem” 4; parental rights and education: “nem” 248, “igen” 191, “nem\_szavazott” 36, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 7; free speech and civil liberties: “igen” 165, “nem” 93, “bejelentett\_hianyzo” 13, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; religious freedom: “igen” 96, “nem” 41, “tartozkodott” 5, “bejelentett\_hianyzo” 1; marriage and family: “igen” 149, “nem” 66, “bejelentett\_hianyzo” 7, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 26, “nem” 15, “nem\_szavazott” 1; watched only: “nem” 37, “igen” 34, “nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1125 vote(s): with their party's majority 1120, against it 5.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 26, against us 4 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

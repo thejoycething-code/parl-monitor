@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2023 (the first mandate in the record, from 6 March 2023; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 3.2 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 3.2 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 6 March 2023 to 8 May 2026 (Országgyűlés; term 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,12 +18,12 @@ Group spells, as the source dates them: DK (6 March 2023 to 8 May 2026).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; consistent (3 items)).
-- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; conflicting (5 items point the other way)).
-- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; conflicting (2 items point the other way)).
+- free speech and civil liberties (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 21 months ago; consistent (3 items)).
+- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; conflicting (5 items point the other way)).
+- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; conflicting (2 items point the other way)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; consistent (2 items)).
 - religious freedom (Országgyűlés): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Országgyűlés): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; conflicting (3 items point the other way)).
+- surrogacy and embryology (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; conflicting (6 items point the other way)).
 - From the sheets (data/5ca/hu-5ca-*.csv): 6 of these 6 rest on speech readings.
 
 ## Party history
@@ -68,7 +68,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 219 of 234 recorded vote(s) (15 excused or on leave), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

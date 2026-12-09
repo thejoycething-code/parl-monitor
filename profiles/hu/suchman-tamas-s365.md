@@ -7,11 +7,19 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 13 May 2010
+- **First elected:** 1990 (the first mandate in the record, from 15 October 1990; term 34)
+- **Terms served:** 5 (term 34, 35, 36, 37, 38)
+- **Years of service:** 19.6 (the days of every mandate added up, to 9 December 2026)
+- **Periods:** 15 October 1990 to 13 May 2010 (Országgyűlés; term 34, 35, 36, 37, 38; MSZP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: MSZP (15 October 1990 to 13 May 2010).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-21; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -24,13 +32,13 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 Recorded positions (188): “nem” 72, “igen” 62, “jelen\_nem\_szavazott” 44, “nem\_szavazott” 10.
 By area (every vote): assisted dying: “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 5, “nem” 5; parental rights and education: “nem” 19, “igen” 16, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 1; free speech and civil liberties: “nem” 41, “igen” 15, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 5; religious freedom: “igen” 1, “nem\_szavazott” 1; marriage and family: “igen” 27, “jelen\_nem\_szavazott” 23, “nem” 12, “nem\_szavazott” 3; prostitution and trafficking: “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 129, against it 5.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | jelen\_nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |

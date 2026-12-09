@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 3 (term 36, 37, 38)
-- **Years of service:** 11.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 11.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 18 June 1998 to 13 May 2010 (Országgyűlés; term 36, 37, 38; SZDSZ)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,7 @@ Group spells, as the source dates them: SZDSZ (18 June 1998 to 13 May 2010).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,13 +31,13 @@ Group spells, as the source dates them: SZDSZ (18 June 1998 to 13 May 2010).
 Recorded positions (188): “nem” 97, “igen” 66, “jelen\_nem\_szavazott” 11, “nem\_szavazott” 5, “tartozkodott” 5, “bejelentett\_hianyzo” 4.
 By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 5, “igen” 3, “jelen\_nem\_szavazott” 2; parental rights and education: “nem” 23, “igen” 16, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; free speech and civil liberties: “nem” 50, “igen” 10, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 4, “bejelentett\_hianyzo” 1, “tartozkodott” 1; religious freedom: “igen” 1, “nem” 1; marriage and family: “igen” 34, “nem” 24, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1; prostitution and trafficking: “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 159, against it 4.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | SZDSZ (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | SZDSZ (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | igen | SZDSZ (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem | SZDSZ (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem | SZDSZ (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |

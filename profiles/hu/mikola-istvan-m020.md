@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 28 February 2011
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 4.8 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 4.8 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 16 May 2006 to 28 February 2011 (Országgyűlés; term 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,8 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 28 February 2011)
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-22; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 28 February 2011)
 Recorded positions (342): “igen” 201, “nem” 121, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 6, “tartozkodott” 2.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “igen” 9, “nem” 4, “nem\_szavazott” 1; parental rights and education: “igen” 60, “nem” 48, “nem\_szavazott” 1; free speech and civil liberties: “igen” 87, “nem” 34, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4; religious freedom: “nem” 2; marriage and family: “igen” 58, “nem” 39, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; prostitution and trafficking: “igen” 10, “nem” 8; watched only: “igen” 3, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 322 vote(s): with their party's majority 322, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,8 +47,8 @@ The latest 20:
 | 28 Feb 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 21 Feb 2011 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar államp… | marriage and family, tier 2 |
 | 23 Dec 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények módo… · their vote meant: voting to ask for urgent promulgation of the amendment to social, child protection, family support, disability and employment laws (read by the free session judge) | parental rights and education, marriage and family, tier 1 |
-| 23 Dec 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények mó… · their vote meant: to pass the text “Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
-| 23 Dec 2010 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 23 Dec 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények mó… · their vote meant: voting Yes passed an independent bill amending laws on social welfare, child protection, family support, disability and employment, approving it as a whole (read by the free session judge) | parental rights and education, marriage and family, tier 1 |
+| 23 Dec 2010 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Egyes szociális, gyermekvédelmi, családtámogatási, fogyatékosságügyi és foglalkoztatási tárgyú törvények… · their vote meant: yes meant adopting an amendment put to the vote to the bill amending several social welfare, child protection, family support, disability and employment laws (read by the free session judge) | parental rights and education, marriage and family, tier 1 |
 | 21 Dec 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |
 | 21 Dec 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |
 | 21 Dec 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról | free speech and civil liberties, tier 2 |

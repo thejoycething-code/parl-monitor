@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2012 (the first mandate in the record, from 13 February 2012; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 10.2 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 10.2 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 13 February 2012 to 1 May 2022 (Országgyűlés; term 39, 40, 41; LMP / független / LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,9 +18,11 @@ Group spells, as the source dates them: LMP (13 February 2012 to 5 May 2014); f�
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-05-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- sex-based rights (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: LMP (13 February 2012 to 5 May 2014); f�
 Recorded positions (755): “igen” 269, “nem” 197, “nem\_szavazott” 143, “tartozkodott” 59, “bejelentett\_hianyzo” 56, “jelen\_nem\_szavazott” 31.
 By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 8, “nem” 6, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 100, “nem” 81, “tartozkodott” 41, “nem\_szavazott” 25, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9; free speech and civil liberties: “igen” 72, “nem” 59, “nem\_szavazott” 25, “tartozkodott” 9, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 28, “igen” 24, “bejelentett\_hianyzo” 13, “nem” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 5; marriage and family: “nem\_szavazott” 52, “igen” 46, “nem” 13, “bejelentett\_hianyzo” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 5; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 11, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1, “nem” 1; watched only: “nem” 23, “igen” 15, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 8, “bejelentett\_hianyzo” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 369, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 June 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 9.1 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 25 June 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,9 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 25 June 2019).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-02-20; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -30,7 +33,7 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 25 June 2019).
 Recorded positions (1028): “igen” 471, “nem” 221, “tartozkodott” 131, “nem\_szavazott” 128, “jelen\_nem\_szavazott” 60, “bejelentett\_hianyzo” 17.
 By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 7, “nem” 4, “nem\_szavazott” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 204, “nem” 95, “tartozkodott” 74, “nem\_szavazott” 33, “jelen\_nem\_szavazott” 27, “bejelentett\_hianyzo” 1; free speech and civil liberties: “igen” 108, “nem” 59, “nem\_szavazott” 30, “tartozkodott” 21, “bejelentett\_hianyzo” 13, “jelen\_nem\_szavazott” 6; religious freedom: “igen” 41, “nem” 27, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 13, “tartozkodott” 13, “bejelentett\_hianyzo” 1; marriage and family: “igen” 88, “nem” 31, “nem\_szavazott” 30, “tartozkodott” 18, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 18, “tartozkodott” 3, “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “igen” 39, “nem” 10, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 691 vote(s): with their party's majority 691, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 17, against us 3 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,10 +53,10 @@ The latest 20:
 | 1 Apr 2019 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
 | 1 Apr 2019 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, v… | religious freedom, tier 1 |
 | 1 Apr 2019 | tartozkodott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
-| 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes passed the bill making the legislative changes needed for the family protection action plan, as a whole (read by the free session judge) | marriage and family, tier 1 |
+| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: voting yes supported adopting a minority amendment to the bill on the family protection action plan, which had been rejected in committee (read by the free session judge) | marriage and family, tier 1 |
+| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: voting yes supported adopting a minority amendment to the bill on the family protection action plan, which had been rejected in committee (read by the free session judge) | marriage and family, tier 1 |
+| 1 Apr 2019 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A családvédelmi akcióterv bevezetéséhez szükséges törvénymódosításokról · their vote meant: voting yes supported adopting a minority amendment to the bill on the family protection action plan, which had been rejected in committee (read by the free session judge) | marriage and family, tier 1 |
 | 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 

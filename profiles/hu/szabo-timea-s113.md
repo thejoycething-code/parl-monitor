@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; LMP / független / független / Párbeszéd)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,13 +18,17 @@ Group spells, as the source dates them: LMP (14 May 2010 to 11 February 2013); f
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (5 items)).
-- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; conflicting (1 item point the other way)).
-- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 months ago; neutral (spoke, no stance)).
+- abortion (Országgyűlés): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
+- free speech and civil liberties (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; conflicting (2 items point the other way)).
+- gender medicine and children (Országgyűlés): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
+- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; conflicting (4 items point the other way)).
+- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; conflicting (2 items point the other way)).
+- prostitution and trafficking (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - religious freedom (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (2 items)).
+- sex-based rights (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - surrogacy and embryology (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; consistent (2 items)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 6 of these 6 rest on speech readings.
+- From the sheets (data/5ca/hu-5ca-*.csv): 10 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +39,7 @@ Group spells, as the source dates them: LMP (14 May 2010 to 11 February 2013); f
 Recorded positions (1286): “bejelentett\_hianyzo” 574, “igen” 267, “nem” 210, “nem\_szavazott” 111, “tartozkodott” 88, “jelen\_nem\_szavazott” 36.
 By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “bejelentett\_hianyzo” 1; sex-based rights: “bejelentett\_hianyzo” 11, “igen” 7, “tartozkodott” 5, “nem” 2, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “bejelentett\_hianyzo” 287, “igen” 106, “nem” 53, “tartozkodott” 35, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 4; free speech and civil liberties: “bejelentett\_hianyzo” 100, “nem” 70, “igen” 63, “nem\_szavazott” 28, “tartozkodott” 14, “jelen\_nem\_szavazott” 3; religious freedom: “bejelentett\_hianyzo” 65, “nem” 33, “nem\_szavazott” 22, “igen” 15, “tartozkodott” 8, “jelen\_nem\_szavazott” 7; marriage and family: “bejelentett\_hianyzo” 82, “igen” 75, “nem” 38, “tartozkodott” 29, “nem\_szavazott” 22, “jelen\_nem\_szavazott” 13; surrogacy and embryology: “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 19, “bejelentett\_hianyzo” 15, “nem” 10, “nem\_szavazott” 1, “tartozkodott” 1; watched only: “bejelentett\_hianyzo” 25, “nem” 18, “nem\_szavazott” 13, “igen” 11, “jelen\_nem\_szavazott” 7, “tartozkodott” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 322 vote(s): with their party's majority 321, against it 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +72,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 54 of 234 recorded vote(s) (2 absent, 175 excused or on leave, 3 present, not voting), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

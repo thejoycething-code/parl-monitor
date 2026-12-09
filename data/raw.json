@@ -6002,16 +6002,21 @@
       "sha256": "3acd0135b43be2e3b763ae64315289cab1bcf5675b6f9d59e196bef62df9312e"
     },
     "2026-12-09": {
-      "bytes": 199653,
+      "bytes": 4909966,
       "feeds": [
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
+        "hu-wapi",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 17,
+      "files": 484,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-09T01:39:07Z",
-      "sha256": "76503c9e1b9addb950db25262b0a9df31fbf6379cbc95714c13355a9102421f8"
+      "published_utc": "2026-12-09T03:33:34Z",
+      "sha256": "99a2cec1b8d813baa0f3200d916e48f27d6920b7891345c7eb9ad10d0bcb16cf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 41)
-- **Years of service:** 19.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; DK); 28 June 1994 to 13 May 2010 (Országgyűlés; term 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,6 +20,7 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010); DK (
 
 - free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -33,7 +34,7 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010); DK (
 Recorded positions (375): “nem” 174, “igen” 124, “nem\_szavazott” 27, “tartozkodott” 24, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 4.
 By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 9, “igen” 5; parental rights and education: “nem” 40, “igen” 22, “bejelentett\_hianyzo” 8, “tartozkodott” 6, “nem\_szavazott” 3; free speech and civil liberties: “nem” 79, “igen” 29, “tartozkodott” 9, “bejelentett\_hianyzo” 5, “nem\_szavazott” 2; religious freedom: “nem” 14, “nem\_szavazott” 11, “bejelentett\_hianyzo” 6, “igen” 3; marriage and family: “igen” 62, “nem” 39, “tartozkodott” 8, “nem\_szavazott” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 8, “igen” 4, “jelen\_nem\_szavazott” 1, “nem” 1, “tartozkodott” 1; watched only: “nem\_szavazott” 4, “igen” 2, “jelen\_nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 295, against it 2.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 5, against us 9 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 8, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

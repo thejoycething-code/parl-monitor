@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 26 November 2009
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 7.5 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 7.5 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 15 May 2002 to 26 November 2009 (Országgyűlés; term 37, 38; Fidesz / Fidesz / független / MDF)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,7 +31,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 9 September 2007)
 Recorded positions (174): “igen” 63, “nem\_szavazott” 62, “nem” 33, “jelen\_nem\_szavazott” 8, “tartozkodott” 7, “bejelentett\_hianyzo” 1.
 By area (every vote): sex-based rights: “igen” 6, “nem” 4; parental rights and education: “igen” 19, “nem\_szavazott” 13, “nem” 7, “jelen\_nem\_szavazott” 5, “tartozkodott” 1; free speech and civil liberties: “nem\_szavazott” 35, “igen” 27, “nem” 9; religious freedom: “igen” 1, “nem” 1; marriage and family: “igen” 15, “nem” 15, “nem\_szavazott” 14, “tartozkodott” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 62, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

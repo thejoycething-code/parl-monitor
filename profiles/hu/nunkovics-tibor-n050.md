@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2019 (the first mandate in the record, from 8 July 2019; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 2.8 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 2.8 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 8 July 2019 to 1 May 2022 (Országgyűlés; term 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,8 +18,9 @@ Group spells, as the source dates them: Jobbik (8 July 2019 to 1 May 2022).
 
 ## 5CA placement
 
+- free speech and civil liberties (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 

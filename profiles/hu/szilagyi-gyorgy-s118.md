@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,9 +18,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 1 May 2022).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (3 items)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-02-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 1 May 2022).
 Recorded positions (1143): “igen” 571, “nem” 287, “tartozkodott” 155, “jelen\_nem\_szavazott” 64, “nem\_szavazott” 43, “bejelentett\_hianyzo” 23.
 By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “nem” 8, “igen” 7, “jelen\_nem\_szavazott” 3, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 246, “nem” 112, “tartozkodott” 79, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 8, “bejelentett\_hianyzo” 7; free speech and civil liberties: “igen” 125, “nem” 77, “tartozkodott” 32, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 9, “bejelentett\_hianyzo” 6; religious freedom: “igen” 46, “nem” 39, “nem\_szavazott” 17, “jelen\_nem\_szavazott” 15, “tartozkodott” 14, “bejelentett\_hianyzo” 5; marriage and family: “igen” 116, “nem” 40, “tartozkodott” 24, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 8, “nem\_szavazott” 4; surrogacy and embryology: “nem” 3, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 28, “nem” 5, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; watched only: “igen” 42, “nem” 12, “tartozkodott” 6, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 857 vote(s): with their party's majority 856, against it 1.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

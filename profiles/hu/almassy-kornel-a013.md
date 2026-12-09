@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 4 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; MDF / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,8 @@ Group spells, as the source dates them: MDF (16 May 2006 to 28 September 2008); 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (188): “igen” 70, “nem” 42, “bejelentett\_hianyzo” 36, “jelen\_nem\_szavazott” 21, “nem\_szavazott” 17, “tartozkodott” 2.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 7, “igen” 3; parental rights and education: “igen” 30, “nem” 13, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; free speech and civil liberties: “bejelentett\_hianyzo” 30, “jelen\_nem\_szavazott” 13, “igen” 10, “nem” 10, “nem\_szavazott” 8; religious freedom: “jelen\_nem\_szavazott” 1, “nem” 1; marriage and family: “igen” 29, “nem” 17, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 7, “bejelentett\_hianyzo” 3, “tartozkodott” 2; prostitution and trafficking: “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 47, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

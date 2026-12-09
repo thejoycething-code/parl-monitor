@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 4 (term 37, 38, 39, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Fidesz); 15 May 2002 to 5 May 2014 (Országgyűlés; term 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,6 +20,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014); Fide
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -32,7 +33,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014); Fide
 Recorded positions (1059): “igen” 590, “nem” 447, “nem\_szavazott” 10, “tartozkodott” 6, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 2.
 By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 18, “nem” 4; parental rights and education: “nem” 248, “igen” 183, “bejelentett\_hianyzo” 2; free speech and civil liberties: “igen” 157, “nem” 77, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 60, “nem” 30, “tartozkodott” 4, “nem\_szavazott” 2; marriage and family: “igen” 150, “nem” 73, “nem\_szavazott” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 1; prostitution and trafficking: “igen” 22, “nem” 8; watched only: “igen” 30, “nem” 23.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1037 vote(s): with their party's majority 1034, against it 3.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 19, against us 1 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +66,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 231 of 234 recorded vote(s) (3 excused or on leave), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

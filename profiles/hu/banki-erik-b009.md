@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 26 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 26 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 6 May 2014 to 8 May 2026 (Országgyűlés; term 40, 41, 42; Fidesz); 18 June 1998 to 10 June 2012 (Országgyűlés; term 36, 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,13 +19,13 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 10 June 2012); F
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; consistent (13 items)).
+- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; consistent (20 items)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 3 of these 7 rest on speech readings.
+- surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -36,7 +36,7 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 10 June 2012); F
 Recorded positions (1188): “igen” 606, “nem” 406, “nem\_szavazott” 79, “jelen\_nem\_szavazott” 65, “bejelentett\_hianyzo” 31, “tartozkodott” 1.
 By area (every vote): assisted dying: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 24, “nem” 10, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 192, “igen” 156, “jelen\_nem\_szavazott” 29, “nem\_szavazott” 11, “bejelentett\_hianyzo” 7; free speech and civil liberties: “igen” 160, “nem” 91, “nem\_szavazott” 44, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 4; religious freedom: “igen” 85, “nem” 33, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 167, “nem” 70, “jelen\_nem\_szavazott” 18, “bejelentett\_hianyzo” 16, “nem\_szavazott” 15, “tartozkodott” 1; surrogacy and embryology: “igen” 4, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 27, “nem” 15, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 1; watched only: “igen” 22, “nem” 18, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1012 vote(s): with their party's majority 1010, against it 2.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 21, against us 2 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 34, against us 3 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,7 +69,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 214 of 234 recorded vote(s) (3 excused or on leave, 17 present, not voting), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -7,13 +7,21 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 21 February 2025
+- **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
+- **Terms served:** 9 (term 34, 35, 36, 37, 38, 39, 40, 41, 42)
+- **Years of service:** 34.6 (the days of every mandate added up, to 9 December 2026)
+- **Periods:** 26 September 1994 to 21 February 2025 (Országgyűlés; term 35, 36, 37, 38, 39, 40, 41, 42; Fidesz); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (2 May 1990 to 27 June 1994); Fidesz (26 September 1994 to 21 February 2025).
 
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-16; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,7 +35,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 Recorded positions (1425): “igen” 588, “nem” 512, “bejelentett\_hianyzo” 165, “nem\_szavazott” 145, “jelen\_nem\_szavazott” 8, “tartozkodott” 7.
 By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 13, “nem” 10, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4; parental rights and education: “nem” 272, “igen” 178, “nem\_szavazott” 45, “bejelentett\_hianyzo” 39, “jelen\_nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “igen” 163, “nem” 95, “nem\_szavazott” 51, “bejelentett\_hianyzo” 34, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 79, “nem” 38, “bejelentett\_hianyzo” 20, “nem\_szavazott” 6, “tartozkodott” 4; marriage and family: “igen” 140, “nem” 82, “bejelentett\_hianyzo” 50, “nem\_szavazott” 28, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 4; prostitution and trafficking: “igen” 22, “nem” 15, “bejelentett\_hianyzo” 8, “nem\_szavazott” 3; watched only: “igen” 31, “nem” 28, “nem\_szavazott” 8, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1100 vote(s): with their party's majority 1073, against it 27.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 29, against us 3 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

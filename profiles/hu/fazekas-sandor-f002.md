@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 6 (term 36, 38, 39, 40, 41, 42)
-- **Years of service:** 23.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 23.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 16 May 2006 to 8 May 2026 (Országgyűlés; term 38, 39, 40, 41, 42; Fidesz); 18 June 1998 to 14 May 2002 (Országgyűlés; term 36; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,11 +20,13 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 14 May 2002); Fi
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - gender medicine and children (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
-- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
 - parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 3 of these 6 rest on speech readings.
+- surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +37,7 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 14 May 2002); Fi
 Recorded positions (1474): “igen” 622, “nem” 358, “nem\_szavazott” 262, “bejelentett\_hianyzo” 183, “jelen\_nem\_szavazott” 44, “tartozkodott” 5.
 By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 20, “nem” 10, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; parental rights and education: “igen” 175, “nem\_szavazott” 137, “nem” 134, “bejelentett\_hianyzo” 83, “jelen\_nem\_szavazott” 23; free speech and civil liberties: “igen” 157, “nem” 81, “nem\_szavazott” 64, “bejelentett\_hianyzo” 36, “jelen\_nem\_szavazott” 10, “tartozkodott” 1; religious freedom: “igen” 85, “nem” 28, “nem\_szavazott” 21, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 6, “tartozkodott” 3; marriage and family: “igen” 153, “nem” 83, “bejelentett\_hianyzo” 46, “nem\_szavazott” 33, “jelen\_nem\_szavazott” 8, “tartozkodott” 1; surrogacy and embryology: “igen” 4, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 25, “nem” 15, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; watched only: “igen” 34, “nem” 29, “bejelentett\_hianyzo” 9, “nem\_szavazott” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 980 vote(s): with their party's majority 963, against it 17.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 21, against us 2 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 36, against us 3 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +70,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 230 of 234 recorded vote(s) (3 excused or on leave, 1 present, not voting), 2025-12-08 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

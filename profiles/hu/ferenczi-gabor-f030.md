@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (728): “igen” 276, “nem” 169, “bejelentett\_hianyzo” 157, “tartozkodott” 80, “nem\_szavazott” 30, “jelen\_nem\_szavazott” 16.
 By area (every vote): abortion: “nem\_szavazott” 2; sex-based rights: “igen” 4, “tartozkodott” 1; parental rights and education: “igen” 119, “bejelentett\_hianyzo” 94, “nem” 76, “tartozkodott” 45, “nem\_szavazott” 9; free speech and civil liberties: “igen” 59, “nem” 36, “bejelentett\_hianyzo” 34, “tartozkodott” 17, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 30, “igen” 21, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 9, “nem\_szavazott” 6, “tartozkodott” 4; marriage and family: “igen” 58, “nem” 24, “bejelentett\_hianyzo” 13, “tartozkodott” 10, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; prostitution and trafficking: “igen” 15, “tartozkodott” 3, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 24, “bejelentett\_hianyzo” 7, “nem” 7, “tartozkodott” 5, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 445 vote(s): with their party's majority 443, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

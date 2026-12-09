@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 June 2013
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 15 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 15 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 18 June 1998 to 30 June 2013 (Országgyűlés; term 36, 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,9 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 30 June 2013).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-12-10; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,17 +34,17 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 30 June 2013).
 Recorded positions (821): “igen” 360, “nem” 294, “nem\_szavazott” 156, “tartozkodott” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2.
 By area (every vote): abortion: “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 9, “nem” 4, “nem\_szavazott” 1; parental rights and education: “nem” 128, “nem\_szavazott” 115, “igen” 105; free speech and civil liberties: “igen” 122, “nem” 66, “nem\_szavazott” 17, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 35, “nem” 29, “nem\_szavazott” 9, “tartozkodott” 4; marriage and family: “igen” 83, “nem” 60, “nem\_szavazott” 12, “tartozkodott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 13, “nem” 8, “nem\_szavazott” 1; watched only: “igen” 19, “nem” 15, “nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 654 vote(s): with their party's majority 653, against it 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Jun 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításá… · their vote meant: to pass the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 26 Jun 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításá… · their vote meant: to pass the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 26 Jun 2013 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 26 Jun 2013 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 26 Jun 2013 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 26 Jun 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításá… · their vote meant: a Yes vote passed the bill amending laws on religious communities' legal status and operation, linked to the Fundamental Law's fourth amendment, as a whole (read by the free session judge) | religious freedom, tier 1 |
+| 26 Jun 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításá… · their vote meant: a Yes vote passed the bill amending laws on religious communities' legal status and operation, linked to the Fundamental Law's fourth amendment, as a whole (read by the free session judge) | religious freedom, tier 1 |
+| 26 Jun 2013 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: a No vote opposed adopting that amendment to the bill concerning religious communities' legal status and operation (read by the free session judge) | religious freedom, tier 1 |
+| 26 Jun 2013 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: a Yes vote adopted the amendment put to the vote on the bill concerning religious communities' legal status and operation (read by the free session judge) | religious freedom, tier 1 |
+| 26 Jun 2013 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: a Yes vote adopted the amendment put to the vote on the bill concerning religious communities' legal status and operation (read by the free session judge) | religious freedom, tier 1 |
 | 11 Jun 2013 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvénynek az óvodák működőképességének megőrzése és a gyermek… | parental rights and education, tier 2 |
 | 10 Jun 2013 | nem\_szavazott | Fidesz (at the vote) | Az OGY nem veszi tárgysorozatba; on: A dohánykoncessziós pályázatok elbírálásával kapcsolatos visszaélések miatt hátrányba került családi v… | marriage and family, tier 2 |
 | 3 Jun 2013 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvénynek az óvodák működőképességének megőrzése és a gyer… | parental rights and education, tier 2 |

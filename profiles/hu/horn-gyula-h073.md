@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 35, 36, 37, 38)
-- **Years of service:** 20 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 20 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 2 May 1990 to 13 May 2010 (Országgyűlés; term 34, 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: MSZP (2 May 1990 to 13 May 2010).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,7 +30,7 @@ Group spells, as the source dates them: MSZP (2 May 1990 to 13 May 2010).
 Recorded positions (188): “nem\_szavazott” 120, “nem” 40, “igen” 26, “jelen\_nem\_szavazott” 2.
 By area (every vote): assisted dying: “nem\_szavazott” 1; sex-based rights: “igen” 5, “nem” 5; parental rights and education: “nem\_szavazott” 45, “igen” 1; free speech and civil liberties: “nem” 36, “nem\_szavazott” 24, “igen” 10, “jelen\_nem\_szavazott” 1; religious freedom: “nem\_szavazott” 2; marriage and family: “nem\_szavazott” 48, “igen” 12, “nem” 4, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

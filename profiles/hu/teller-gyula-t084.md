@@ -7,11 +7,19 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 13 May 2010
+- **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
+- **Terms served:** 2 (term 34, 38)
+- **Years of service:** 8.2 (the days of every mandate added up, to 9 December 2026)
+- **Periods:** 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; Fidesz); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; SZDSZ)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: SZDSZ (2 May 1990 to 27 June 1994); Fidesz (16 May 2006 to 13 May 2010).
 
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -24,13 +32,13 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 Recorded positions (188): “igen” 110, “nem” 64, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “igen” 4, “nem” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “igen” 27, “nem” 19; free speech and civil liberties: “igen” 47, “nem” 12, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 4; religious freedom: “nem” 2; marriage and family: “igen” 34, “nem” 29, “nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 174, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | nem | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |

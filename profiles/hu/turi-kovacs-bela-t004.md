@@ -7,13 +7,21 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 3 November 2023
+- **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
+- **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
+- **Years of service:** 25.4 (the days of every mandate added up, to 9 December 2026)
+- **Periods:** 18 June 1998 to 3 November 2023 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; FKGP / Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: FKGP (18 June 1998 to 14 May 2002); Fidesz (15 May 2002 to 3 November 2023).
 
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-23; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,7 +35,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 Recorded positions (1369): “igen” 753, “nem” 522, “nem\_szavazott” 72, “bejelentett\_hianyzo” 9, “tartozkodott” 8, “jelen\_nem\_szavazott” 5.
 By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 20, “nem” 10, “bejelentett\_hianyzo” 2; parental rights and education: “nem” 239, “igen” 218, “nem\_szavazott” 59, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 215, “nem” 115, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 95, “nem” 41, “tartozkodott” 6, “bejelentett\_hianyzo” 2; marriage and family: “igen” 182, “nem” 95, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 25, “nem” 15; watched only: “nem” 35, “igen” 32, “bejelentett\_hianyzo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1275 vote(s): with their party's majority 1271, against it 4.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 33, against us 4 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

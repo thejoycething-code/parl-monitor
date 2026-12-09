@@ -7,7 +7,14 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 2 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- **Last period ended:** 5 May 2014
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 1 (term 39)
+- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; KDNP)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: KDNP (14 May 2010 to 5 May 2014).
 
 ## 5CA placement
 
@@ -22,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (728): “nem” 353, “igen” 320, “bejelentett\_hianyzo” 22, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 11, “tartozkodott” 8.
 By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 5; parental rights and education: “nem” 215, “igen” 103, “bejelentett\_hianyzo” 12, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; free speech and civil liberties: “igen” 87, “nem” 60, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 47, “nem” 25, “tartozkodott” 4, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 66, “nem” 39, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 11, “nem” 8, “jelen\_nem\_szavazott” 1; watched only: “igen” 20, “nem” 20, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1, “tartozkodott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 672 vote(s): with their party's majority 667, against it 5.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +51,7 @@ The latest 20:
 | 9 Dec 2013 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
-| 9 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
+| 9 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 9 Dec 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 | 9 Dec 2013 | bejelentett\_hianyzo | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |

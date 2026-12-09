@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 20 August 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.3 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 24.3 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 15 May 2002 to 20 August 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,7 +19,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 20 August 2026).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
@@ -34,7 +34,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 20 August 2026).
 Recorded positions (1516): “igen” 508, “nem\_szavazott” 383, “nem” 270, “bejelentett\_hianyzo” 223, “jelen\_nem\_szavazott” 130, “tartozkodott” 2.
 By area (every vote): abortion: “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 15, “bejelentett\_hianyzo” 10, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 4, “nem” 3; parental rights and education: “nem\_szavazott” 235, “igen” 126, “bejelentett\_hianyzo” 79, “nem” 77, “jelen\_nem\_szavazott” 43; free speech and civil liberties: “igen” 130, “nem” 71, “jelen\_nem\_szavazott” 59, “nem\_szavazott” 59, “bejelentett\_hianyzo” 47, “tartozkodott” 1; religious freedom: “igen” 83, “nem” 35, “nem\_szavazott” 22, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 6; marriage and family: “igen” 134, “nem” 65, “bejelentett\_hianyzo” 64, “nem\_szavazott” 44, “jelen\_nem\_szavazott” 21, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 3, “igen” 2; prostitution and trafficking: “igen” 14, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 9, “nem” 7, “nem\_szavazott” 5; watched only: “igen” 30, “nem” 29, “nem\_szavazott” 15, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 778 vote(s): with their party's majority 770, against it 8.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 19, against us 2 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 29, against us 2 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 209 of 490 recorded vote(s) (128 absent, 128 excused or on leave, 25 present, not voting), 2025-12-08 to 2026-08-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-01. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

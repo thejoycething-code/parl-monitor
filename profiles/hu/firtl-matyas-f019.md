@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2005 (the first mandate in the record, from 23 May 2005; term 37)
 - **Terms served:** 4 (term 37, 38, 39, 40)
-- **Years of service:** 13 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 13 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 23 May 2005 to 7 May 2018 (Országgyűlés; term 37, 38, 39, 40; Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,10 @@ Group spells, as the source dates them: Fidesz (23 May 2005 to 15 May 2006); KDN
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-12-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,7 +34,7 @@ Group spells, as the source dates them: Fidesz (23 May 2005 to 15 May 2006); KDN
 Recorded positions (1144): “igen” 545, “nem” 538, “bejelentett\_hianyzo” 34, “nem\_szavazott” 19, “tartozkodott” 7, “jelen\_nem\_szavazott” 1.
 By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 15, “nem” 8, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; parental rights and education: “nem” 292, “igen” 178, “bejelentett\_hianyzo” 5; free speech and civil liberties: “igen” 166, “nem” 102, “bejelentett\_hianyzo” 10, “nem\_szavazott” 3; religious freedom: “igen” 51, “nem” 38, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4, “tartozkodott” 4; marriage and family: “igen” 121, “nem” 80, “nem\_szavazott” 11, “bejelentett\_hianyzo” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 19, “nem” 8; watched only: “nem” 33, “igen” 24, “bejelentett\_hianyzo” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1083 vote(s): with their party's majority 1079, against it 4.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 17, against us 2 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,15 +47,15 @@ The latest 20:
 | 12 Dec 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 11 Dec 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
 | 28 Nov 2017 | nem | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről · their vote meant: a No vote opposed putting onto the parliamentary agenda a proposal on the need to expand family benefits (read by the free session judge) | marriage and family, tier 1 |
-| 28 Nov 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 28 Nov 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 28 Nov 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to pass the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 28 Nov 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 28 Nov 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: yes voted to pass the bill amending family support and other laws as a whole (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: yes voted to adopt the Legislative Committee's consolidated amendments to the family support bill (read by the free session judge) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal szembeni foko… | prostitution and trafficking, tier 2 |
 | 28 Nov 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal sze… | prostitution and trafficking, tier 2 |
 | 14 Nov 2017 | nem | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszü… | free speech and civil liberties, tier 2 |
 | 30 Oct 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? · their vote meant: a Yes vote accepted the reply to an MP's question asking why the government wants to make private IVF clinics unworkable (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 17 Oct 2017 | nem | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
+| 17 Oct 2017 | nem | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** · their vote meant: a No vote opposed putting the seventh amendment to Hungary's Fundamental Law on the agenda (read by the free session judge) | watched |
 | 3 Oct 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Az egyrészről az Európai Unió és tagállamai, másrészről az Afganisztáni Iszlám Köztársaság közötti partners… | religious freedom, tier 2 |
 | 3 Oct 2017 | nem | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a No vote opposed putting a proposal to amend the 2010 press freedom law onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 18 Sep 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |

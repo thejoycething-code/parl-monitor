@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 4 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,7 @@ Group spells, as the source dates them: független (16 May 2006 to 13 May 2010).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -30,13 +31,13 @@ Group spells, as the source dates them: független (16 May 2006 to 13 May 2010).
 
 Recorded positions (188): “igen” 96, “tartozkodott” 32, “nem” 26, “jelen\_nem\_szavazott” 22, “bejelentett\_hianyzo” 7, “nem\_szavazott” 5.
 By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 4, “tartozkodott” 3, “bejelentett\_hianyzo” 2, “nem” 1; parental rights and education: “igen” 22, “nem” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 1; free speech and civil liberties: “igen” 40, “tartozkodott” 16, “jelen\_nem\_szavazott” 5, “nem” 4, “bejelentett\_hianyzo” 3, “nem\_szavazott” 3; religious freedom: “igen” 2; marriage and family: “igen” 29, “jelen\_nem\_szavazott” 12, “nem” 12, “tartozkodott” 7, “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; prostitution and trafficking: “igen” 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2009 | igen | független (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · their vote meant: to pass the text “A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | független (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant passing the text as a whole, ratifying and promulgating the UN child rights protocol on child sale, prostitution and pornography (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | igen | független (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | igen | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | igen | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |

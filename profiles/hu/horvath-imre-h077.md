@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 8 December 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 3.4 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 3.4 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 8 December 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,11 @@ Group spells, as the source dates them: MSZP (8 December 2014 to 7 May 2018).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-12-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +33,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (210): “igen” 77, “nem” 77, “jelen\_nem\_szavazott” 20, “nem\_szavazott” 19, “tartozkodott” 16, “bejelentett\_hianyzo” 1.
 By area (every vote): sex-based rights: “igen” 5, “nem\_szavazott” 3, “tartozkodott” 3, “nem” 1; parental rights and education: “igen” 43, “nem” 19, “tartozkodott” 7, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1; free speech and civil liberties: “nem” 27, “igen” 17, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; religious freedom: “nem” 15, “igen” 7, “nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem” 14, “igen” 10, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 5, “tartozkodott” 3, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 3, “igen” 1, “jelen\_nem\_szavazott” 1; watched only: “jelen\_nem\_szavazott” 10, “igen” 2, “nem\_szavazott” 2, “nem” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 154, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

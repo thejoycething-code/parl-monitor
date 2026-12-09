@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2011 (the first mandate in the record, from 6 June 2011; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.9 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 2.9 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 6 June 2011 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,10 @@ Group spells, as the source dates them: Jobbik (6 June 2011 to 5 May 2014).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-09; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (552): “igen” 260, “nem” 162, “tartozkodott” 82, “bejelentett\_hianyzo” 19, “jelen\_nem\_szavazott” 18, “nem\_szavazott” 11.
 By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “tartozkodott” 1; parental rights and education: “igen” 144, “nem” 81, “tartozkodott” 46, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2; free speech and civil liberties: “igen” 35, “nem” 19, “tartozkodott” 16, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 3; religious freedom: “nem” 35, “igen” 28, “jelen\_nem\_szavazott” 9, “tartozkodott” 4, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 26, “nem” 18, “tartozkodott” 8, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 3, “tartozkodott” 1; watched only: “igen” 23, “nem” 9, “tartozkodott” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 422 vote(s): with their party's majority 420, against it 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +54,7 @@ The latest 20:
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
-| 9 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
+| 9 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 9 Dec 2013 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 | 9 Dec 2013 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |

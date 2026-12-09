@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 4 July 2010
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 12 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 18 June 1998 to 4 July 2010 (Országgyűlés; term 36, 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,6 +19,7 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 4 July 2010).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -31,7 +32,7 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 4 July 2010).
 Recorded positions (228): “igen” 124, “nem” 70, “nem\_szavazott” 13, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 8, “tartozkodott” 1.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “igen” 37, “nem” 31, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 51, “nem” 12, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 4; religious freedom: “nem” 2; marriage and family: “igen” 31, “nem” 20, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 4, “tartozkodott” 1; prostitution and trafficking: “igen” 2; watched only: “igen” 3, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 194 vote(s): with their party's majority 193, against it 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

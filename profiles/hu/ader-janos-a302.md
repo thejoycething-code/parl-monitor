@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 July 2009
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 35, 36, 37, 38)
-- **Years of service:** 19.2 (the days of every mandate added up, to 2 December 2026)
+- **Years of service:** 19.2 (the days of every mandate added up, to 9 December 2026)
 - **Periods:** 2 May 1990 to 13 July 2009 (Országgyűlés; term 34, 35, 36, 37, 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,8 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 13 July 2009).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (171): “nem\_szavazott” 67, “jelen\_nem\_szavazott” 39, “igen” 29, “nem” 22, “bejelentett\_hianyzo” 14.
 By area (every vote): sex-based rights: “jelen\_nem\_szavazott” 4, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “igen” 1, “nem” 1; parental rights and education: “igen” 19, “nem\_szavazott” 12, “nem” 7, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem\_szavazott” 40, “jelen\_nem\_szavazott” 25, “igen” 2, “nem” 2, “bejelentett\_hianyzo” 1; religious freedom: “nem” 1; marriage and family: “nem\_szavazott” 15, “jelen\_nem\_szavazott” 12, “nem” 12, “bejelentett\_hianyzo” 7, “igen” 7; prostitution and trafficking: “igen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 49, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
