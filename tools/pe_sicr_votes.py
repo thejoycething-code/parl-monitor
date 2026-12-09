@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+"""Peru: the single-chamber Congress's plenary votes, 2006-2026, from the
+Relatoría's scanned 'Asistencias y votaciones' records on SICR, read with
+Tesseract on the Mac Mini (9 December 2026). A history backfill: run by
+jobs/pe-votes-backfill.sh through tools/mini_run.sh, never on a schedule.
+
+    python3 tools/pe_sicr_votes.py --period 2021           # the 2021-2026 Congress
+    python3 tools/pe_sicr_votes.py --period 2016 --workers 4 --budget-seconds 18000
+    python3 tools/pe_sicr_votes.py --list                  # count the files, read none
+
+THE SOURCE. One Lotus Notes view lists every session's record since 2006,
+by Congress (https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm2011
+2016.nsf/new_asistenciavotacion?OpenForm&ExpandView&Seq=1, 507 KB, asked
+live 9 December 2026: 341 files for 2021-2026, 23 July 2021 to 24 June 2026;
+296 for 2016-2021). Each file is a Lexmark scan, 3.7 to 20 MB, a page a
+record. Read once, NOT archived (the URL is the provenance; 5 to 8 GB in
+all); pe_vote_files remembers it.
+
+THE READING (src/pe_sicr.py): Tesseract's word boxes cut each line into its
+three cells. THE GUARD: a vote's positions are stored only when every cell
+was read and they add up to the printed totals; otherwise the record keeps
+its totals and subject with counts_match = 0 and no positions, and a gap
+says so. Attendance records are read for the guard's statistics only.
+
+KEYS: 'congreso/<record id>' as printed at the foot ('26133-38300-06664'),
+else 'congreso/sicr-<date>-<HHMM>-p<page>' when the id is not legible. The
+2026 chambers' votes (tools/pe_rollcalls.py) are 'senado/...' and
+'diputados/...'; nothing here touches them.
+
+MEMBERS: a name is linked only when it matches exactly one stored member
+(pe_members: the 2026 chambers, so re-elected congresistas link); every
+other name is stored as printed with no member_key, and listed once per run
+as a gap. Never guessed.
+
+Exit codes: 0 clean; 3 stored what it could and recorded gaps; else nothing
+worth publishing.
+"""
+
+from __future__ import annotations
+
+import argparse
+import concurrent.futures
+import datetime
+import html
+import os
+import re
+import sys
+import time
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, ocr, pe_sicr, pe_store  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+import pe_rollcalls as rc  # noqa: E402
+
+FEED = "pe-sicr-votes"
+CHAMBER = "congreso"
+LANG = "spa"
+MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
+BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
+LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
+PERIODS = (2021, 2016, 2011, 2006)
+THROTTLE_S = 2.0
+FILE_TIMEOUT_S = 300
+
+
+def list_files(page):
+    """[{period, date, title, url}] from the expanded view, in page order
+    (newest first within each Congress)."""
+    out, period = [], None
+    pos = 0
+    marks = [(m.start(), "p", m) for m in re.finditer(r"Periodo Parlamentario (\d{4}) - (\d{4})", page)]
+    marks += [(m.start(), "f", m) for m in re.finditer(
+        r">(\d{2})/(\d{2})/(\d{4})<.{0,400}?openWindow\('([^']+)'\)[^>]*>(?:<[^>]+>)*([^<]*)", page, re.S)]
+    for pos, kind, m in sorted(marks, key=lambda x: x[0]):
+        if kind == "p":
+            period = int(m.group(1))
+            continue
+        if period is None:
+            continue
+        mm, dd, yy, path, title = m.groups()
+        out.append({"period": period, "date": "{0}-{1}-{2}".format(yy, mm, dd),
+                    "title": html.unescape(title).strip(),
+                    # 'Asistencia_y_votación_sesión_24_6_2026.pdf': the path as UTF-8 %-escapes
+                    "url": BASE + urllib.parse.quote(html.unescape(path), safe="/$")})
+    return out
+
+
+def file_done(conn, url):
+    row = conn.execute("SELECT read_at FROM pe_vote_files WHERE url=?", (url,)).fetchone()
+    return bool(row and row[0])
+
+
+def read_pdf(raw, workers=4):
+    """[(page, record dict or None)] for one scan, pages OCR'd in parallel."""
+    pages = ocr.page_images(raw, max_pages=200)
+
+    def one(item):
+        n, imgs = item
+        if not imgs:
+            return n, None
+        name, data = max(imgs, key=lambda x: len(x[1]))
+        return n, pe_sicr.parse_page(ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or "")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        return sorted(pool.map(one, pages), key=lambda x: x[0])
+
+
+def member_index(conn):
+    """Every stored member, either chamber: [(key, surname, given, bancada)]."""
+    out = []
+    for key, name, bancada in conn.execute("SELECT member_key, name, bancada FROM pe_members"):
+        s, g = rc._surname_given(name or "")
+        out.append((key, s, g, bancada))
+    return out
+
+
+def division_key(rec, page):
+    if rec.get("record"):
+        return "{0}/{1}".format(CHAMBER, rec["record"])
+    return "{0}/sicr-{1}-{2}-p{3}".format(CHAMBER, rec.get("date") or "nodate",
+                                          (rec.get("time") or "0000").replace(":", ""), page)
+
+
+def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched):
+    """Store one vote record; (key, trusted)."""
+    key = division_key(rec, page)
+    t = rec["totals"]
+    trusted = pe_sicr.adds_up(rec)
+    refs = rc.resolve_bills(conn, CHAMBER, rec.get("subject"), period=period)
+    own, areas = rc.classify_division(tax, wl, rec, rc._bill_areas(conn, refs))
+    on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t else None
+    conn.execute(
+        "INSERT INTO pe_divisions (division_key, chamber, date, time, subject, bill_refs, "
+        "source_url, provisional, yes, no, abstain, no_answer, absent, on_leave, counts_match, "
+        "own_areas, areas, matched_terms, tier, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+        "ON CONFLICT(division_key) DO UPDATE SET subject=excluded.subject, "
+        "bill_refs=excluded.bill_refs, source_url=excluded.source_url, yes=excluded.yes, "
+        "no=excluded.no, abstain=excluded.abstain, no_answer=excluded.no_answer, "
+        "absent=excluded.absent, on_leave=excluded.on_leave, counts_match=excluded.counts_match, "
+        "own_areas=excluded.own_areas, areas=excluded.areas, matched_terms=excluded.matched_terms, "
+        "tier=excluded.tier, last_seen=excluded.last_seen",
+        (key, CHAMBER, rec.get("date"), rec.get("time"), rec.get("subject"), pe_store.dumps(refs),
+         url, 0, t.get("SI"), t.get("NO"), t.get("ABST"), t.get("SR"), t.get("AUS"), on_leave,
+         int(trusted), pe_store.dumps(own.issue_areas), pe_store.dumps(areas),
+         pe_store.dumps(own.matched_terms), own.tier, today, today))
+    if not trusted:
+        return key, False
+    for c in rec["cells"]:
+        mkey = rc.resolve_member(members, c["name_raw"])
+        if not mkey:
+            unmatched[c["name_raw"]] = unmatched.get(c["name_raw"], 0) + 1
+        conn.execute("INSERT OR REPLACE INTO pe_votes (division_key, name_raw, member_key, bancada, "
+                     "position) VALUES (?,?,?,?,?)",
+                     (key, c["name_raw"], mkey, c["bancada"], c["position"]))
+    return key, True
+
+
+def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print):
+    """{'files', 'votes', 'trusted', 'untrusted', 'attendance', 'attendance_ok'}, gaps, finished."""
+    t0 = time.monotonic()
+    page = client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120)
+    files = [f for f in list_files(page) if f["period"] == period]
+    if not files:
+        db.record_gap(conn, FEED, "SICR lists no record for the {0} Congress".format(period), today)
+        return {}, 1, True
+    tax, wl = rc.load_taxonomy(), rc.empty_watchlist()
+    members = member_index(conn)
+    stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
+    gaps, unmatched = 0, {}
+    todo = [f for f in files if not file_done(conn, f["url"])]
+    log("pe-sicr-votes {0}: {1} file(s) listed, {2} to read".format(period, len(files), len(todo)))
+    finished = True
+    for f in todo:
+        if max_files is not None and stats["files"] >= max_files:
+            finished = False
+            break
+        if budget_s and time.monotonic() - t0 > budget_s:
+            log("  time budget ({0:.0f} s) reached; the rest drains on later runs".format(budget_s))
+            finished = False
+            break
+        try:
+            raw = client.get_bytes(f["url"], FEED, "sicr-" + f["date"], archive=False,
+                                   timeout=FILE_TIMEOUT_S)
+        except FetchError as exc:
+            gaps += 1
+            db.record_gap(conn, FEED, "{0} record unreadable: {1} ({2})".format(
+                f["date"], f["url"], str(exc)[:80]), today)
+            continue
+        if not raw[:5].startswith(b"%PDF"):
+            gaps += 1
+            db.record_gap(conn, FEED, "{0}: not a PDF: {1}".format(f["date"], f["url"]), today)
+            continue
+        pages = read_pdf(raw, workers)
+        n_div = untrusted = 0
+        for n, rec in pages:
+            stats["pages"] += 1
+            if not rec:
+                continue
+            if rec["kind"] == "attendance":
+                stats["attendance"] += 1
+                stats["attendance_ok"] += int(pe_sicr.adds_up(rec))
+                continue
+            key, ok = store_vote(conn, rec, n, f["url"], period, tax, wl, members, today, unmatched)
+            n_div += 1
+            stats["votes"] += 1
+            stats["trusted" if ok else "untrusted"] += 1
+            if not ok:
+                untrusted += 1
+        if untrusted:
+            gaps += 1
+            db.record_gap(conn, FEED, "{0}: {1} of {2} vote record(s) do not add up when read; their "
+                          "totals are stored (counts_match 0), their positions are not ({3})".format(
+                              f["date"], untrusted, n_div, f["url"]), today)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
+                     "VALUES (?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET divisions=excluded.divisions, "
+                     "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, today))
+        conn.commit()
+        stats["files"] += 1
+        log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted".format(
+            f["date"], len(pages), n_div, n_div - untrusted))
+    if unmatched:
+        gaps += 1
+        names = sorted(unmatched, key=lambda k: -unmatched[k])
+        db.record_gap(conn, FEED, "{0} Congress: {1} printed name(s) match no stored member and are "
+                      "kept as printed with no member_key: {2}".format(
+                          period, len(names), "; ".join(names[:40]) + (" ..." if len(names) > 40 else "")),
+                      today)
+    conn.commit()
+    return stats, gaps, finished
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--period", type=int, choices=PERIODS, default=2021)
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--budget-seconds", type=float, default=None)
+    ap.add_argument("--max-files", type=int, default=None)
+    ap.add_argument("--list", action="store_true", help="count the listed files and stop")
+    args = ap.parse_args(argv)
+    client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
+    if args.list:
+        files = list_files(client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120))
+        for p in PERIODS:
+            got = [f for f in files if f["period"] == p]
+            print("{0}: {1} file(s){2}".format(p, len(got), ", {0} to {1}".format(
+                got[-1]["date"], got[0]["date"]) if got else ""))
+        return 0
+    if not ocr.available(LANG):
+        print("[skip] pe-sicr-votes: {0}".format(ocr.why_not(LANG)))
+        return 0
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    pe_store.ensure_schema(conn)
+    stats, gaps, finished = run(conn, client, args.period, today, args.workers,
+                                args.budget_seconds, args.max_files)
+    conn.close()
+    print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted, {5} "
+          "flagged (totals only); attendance {6}, {7} adding up{8}.".format(
+              args.period, stats.get("files", 0), stats.get("pages", 0), stats.get("votes", 0),
+              stats.get("trusted", 0), stats.get("untrusted", 0), stats.get("attendance", 0),
+              stats.get("attendance_ok", 0), "" if finished else "; the rest drains on later runs"))
+    return 3 if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

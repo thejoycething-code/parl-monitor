@@ -534,3 +534,34 @@ Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
 The Diario de los Debates sits on www2.congreso.gob.pe, whose robots.txt is `User-Agent: * / Disallow: /` (only Google is let in), and its view stops at the 2011-2016 period; the bicameral Congress's own transcripts were not found on www.congreso.gob.pe. A gap; a written request to diariodebates@congreso.gob.pe would be the route.
+
+## Plenary votes 2006-2026 from the SICR scans (9 December 2026, branch `pe-sicr-votes`)
+
+The Congress's SICR keeps every plenary vote and attendance record since 2006
+as a scanned PDF (Lotus Notes view `Apleno`, by period: 2021 has 341 files,
+2016 296, 2011 262, 2006 38). The scans carry no text layer, so
+`tools/pe_sicr_votes.py` reads them with Tesseract (`spa`, `--psm 6`, word
+boxes as TSV) on the Mac Mini only (`jobs/pe-votes-backfill.sh`, its own
+ON_DEMAND heartbeat "Peru SICR votes backfill"). Each PDF is read once and not
+archived; a file read is listed in `pe_vote_files` and skipped next time.
+
+- `src/pe_sicr.py` cuts each page into its three columns by the words'
+  positions: bancada, name, and the position zone 0.225 of the page width to
+  the bancada's right. 1653 px scans are upscaled to at least 3300 px with
+  `sips` first; 4960 px ones are read as they are.
+- The guard: a vote's positions are stored only when every category counts to
+  its printed total (one total that Tesseract misread or lost is checked
+  against the member count instead). A record that does not add up keeps its
+  totals in `pe_divisions` with `counts_match` 0, untrusted, as Quebec's and the
+  Dominican Republic's are; no positions are stored for it.
+- A name not matched to a member is a gap, never a guess; so is a cell read as
+  nothing.
+- Measured on two sessions before the run (2023 and 2019): 18 of 31 votes added
+  up and 21 of 24 attendance records. Attendance pages are read and counted
+  only; they are not stored (phase 2 if wanted).
+- Order: 2021-26 first, then 2016-21; 2006-16 only once those have gone cleanly.
+
+```
+cd ~ && PERIOD=2021 JOB_TIMEOUT=14400 nohup ~/runner/parl-monitor/tools/mini_run.sh \
+  pe-votes-backfill >> ~/runner/logs/pe-votes-backfill.log 2>&1 &
+```

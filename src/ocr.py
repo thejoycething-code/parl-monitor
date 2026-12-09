@@ -260,6 +260,56 @@ def image_text(data, name="page.png", lang="spa", psm=6, run=subprocess.run):
         os.unlink(path)
 
 
+def _upscaled(path, min_width, run=subprocess.run):
+    """A copy of the image at least min_width wide (macOS sips, no Pillow), or
+    None when it is wide enough already or sips is missing. Peru's 2021-2026
+    vote scans are 1653 px wide (200 dpi): at twice that Tesseract misreads 1
+    position in 130 instead of 5 (9 December 2026, the 19 October 2023 record)."""
+    sips = shutil.which("sips") or ("/usr/bin/sips" if os.path.exists("/usr/bin/sips") else None)
+    if not sips:
+        return None
+    try:
+        got = run([sips, "-g", "pixelWidth", path], capture_output=True, timeout=60)
+        m = re.search(rb"pixelWidth:\s*(\d+)", got.stdout or b"")
+        width = int(m.group(1)) if m else 0
+        if not width or width >= min_width:
+            return None
+        out = path + ".up.png"
+        scale = -(-min_width // width)          # a whole multiple keeps the strokes even
+        run([sips, "-s", "format", "png", "--resampleWidth", str(width * scale), path, "--out", out],
+            capture_output=True, timeout=120)
+        return out if os.path.exists(out) else None
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+
+
+def image_tsv(data, name="page.png", lang="spa", psm=6, run=subprocess.run, min_width=0):
+    """Tesseract's TSV (a row per word with its box and confidence) for one
+    image; '' when it reads nothing, None without Tesseract. Peru's SICR vote
+    scans are cut into cells by the words' positions (src/pe_sicr.py).
+    min_width: an image narrower than this is enlarged first (_upscaled)."""
+    cmd = command()
+    if not cmd:
+        return None
+    suffix = os.path.splitext(name or "")[1] or ".png"
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False,
+                                     dir=os.path.realpath(tempfile.gettempdir())) as fh:
+        fh.write(data)
+        path = fh.name
+    big = _upscaled(path, min_width, run) if min_width else None
+    try:
+        got = run([cmd, big or path, "stdout", "-l", lang, "--psm", str(psm), "tsv"],
+                  capture_output=True, timeout=PAGE_TIMEOUT_S)
+        out = got.stdout or b""
+        return out.decode("utf-8", "replace") if isinstance(out, bytes) else out
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return ""
+    finally:
+        os.unlink(path)
+        if big:
+            os.unlink(big)
+
+
 def render_command():
     """Poppler's pdftoppm, or None (12 November 2026: installed on the Mini by
     Homebrew for the NWT Votes and Proceedings)."""
