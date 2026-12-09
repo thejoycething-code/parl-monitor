@@ -137,5 +137,67 @@ class CollectTests(unittest.TestCase):
         self.assertIn("No answer yet", " ".join(items[0]["lines"]))
 
 
+class Congress2021Tests(unittest.TestCase):
+    """--period 2021: the single chamber's register (`/pedidos`), captured live
+    on 9 December 2026 (cut to three requests)."""
+
+    class Client:
+        def __init__(self):
+            self.asked, self.bodies = [], []
+
+        def post_json(self, url, body, feed, slug, **kw):
+            self.asked.append(url)
+            self.bodies.append(json.loads(body))
+            return fx("pedidos-2021-p0.json")
+
+        def get_json(self, url, feed, slug, **kw):
+            self.asked.append(url)
+            if url.endswith("/pedidos-web-detail/12896"):
+                return fx("detail-congreso-12896.json")
+            if url.endswith("/pedidos-web-documentos/12896"):
+                return fx("documentos-congreso-12896.json")
+            raise AssertionError(url)
+
+    def test_parse_list_keys_the_congress(self):
+        pages, rows = tool.parse_list(fx("pedidos-2021-p0.json"), "", "congreso")
+        self.assertEqual(pages, 1)
+        self.assertEqual(rows[0]["question_key"], "congreso/PI 02924/2025")
+        self.assertEqual((rows[0]["number"], rows[0]["year"], rows[0]["source_id"]), (2924, 2025, 12896))
+        self.assertEqual(rows[0]["askers"], ["Salhuana Cavides, Eduardo"])
+        self.assertTrue(rows[0]["url"].endswith("/publico/consulta/pedidos"))
+
+    def test_detail(self):
+        d = tool.parse_detail(fx("detail-congreso-12896.json"))
+        self.assertEqual((d["date"], d["due"], d["oficio"]), ("2025-03-11", "2025-04-01", "208-2024-2025-ESC/CR"))
+
+    def test_pull_reads_the_one_register_past_the_weekly_cap(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        from src import courts
+        c = self.Client()
+        got, gaps = tool.pull(conn, c, "2026-12-09", courts.load_taxonomy("pe"), log=lambda *a: None,
+                              period=2021, max_pages=10 ** 6)
+        self.assertEqual(list(got), ["congreso"])
+        self.assertEqual((got["congreso"][0], got["congreso"][1], gaps), (3, 3, 0))
+        self.assertTrue(c.asked[0].endswith("/reporte-web/pedidos"))
+        self.assertEqual(c.bodies[0]["periodoParlamentarioId"], 2021)
+        keys = [r[0] for r in conn.execute("SELECT question_key FROM pe_questions WHERE chamber='congreso' "
+                                           "ORDER BY 1")]
+        self.assertEqual(keys, ["congreso/PI 02922/2025", "congreso/PI 02923/2025", "congreso/PI 02924/2025"])
+
+    def test_answer_documents_of_the_congress(self):
+        c = self.Client()
+        c.get_bytes = lambda url, feed, slug, **kw: b"%PDF-1.7 " + url.encode()
+        self._pdf, pe.pdf_text = pe.pdf_text, lambda data: "Me dirijo a usted en atencion al pedido."
+        try:
+            a = pe.PeruReader(c).fetch({"key": "congreso/PI 02924/2025", "chamber": "congreso",
+                                        "source_id": 12896, "summary": "Solicita informacion",
+                                        "askers": '["Salhuana Cavides, Eduardo"]', "asker_keys": "[null]"})
+        finally:
+            pe.pdf_text = self._pdf
+        self.assertTrue(any(u.endswith("/pedidos-web-documentos/12896") for u in c.asked))
+        self.assertEqual(a.status, "answered")
+
+
 if __name__ == "__main__":
     unittest.main()
