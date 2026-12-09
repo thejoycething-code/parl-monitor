@@ -474,9 +474,13 @@ def past_questions(run, leg):
         if run.out_of_time("question dumps", run.questions):
             return
         try:
-            blob = run.client.get_bytes(ans.dump_url(leg, code), FEED,
-                                        "questions-{0}-{1}".format(kind, leg), archive=False,
-                                        timeout=600)
+            # In Range parts (9 December 2026): the host drops the connection
+            # 3 to 12 MB into the 14th's 134 MB QE dump on every whole GET,
+            # which failed the 2 and 3 December runs after 4 attempts.
+            url, slug = ans.dump_url(leg, code), "questions-{0}-{1}".format(kind, leg)
+            parts = getattr(run.client, "get_bytes_in_parts", None)
+            blob = (parts(url, FEED, slug, timeout=45) if callable(parts)
+                    else run.client.get_bytes(url, FEED, slug, archive=False, timeout=600))
             zf = zipfile.ZipFile(io.BytesIO(blob))
         except (FetchError, zipfile.BadZipFile) as exc:
             run.gap("{0} questions dump of the {1}th unreadable: {2}".format(kind, leg,

@@ -189,6 +189,9 @@ DEFAULT_BACKOFF = (2.0, 8.0, 20.0)
 DEFAULT_MAX_RETRIES = 3
 DEFAULT_THROTTLE = 0.2
 DEFAULT_HOST_CONCURRENCY = 4
+PART_BYTES = 2 * 1024 * 1024    # get_bytes_in_parts: under the 2.9 MB the shortest cut-off measured
+MAX_PARTS = 1000
+PART_TRIES = 6                  # rounds of the retry ladder per part (4 attempts each)
 # Never actually contended today: every sweep in run_weekly.py is a sequential
 # `for term in terms` loop and the phases run one after another, so the
 # semaphore below always has a free slot. Worth knowing before blaming it for
@@ -1057,18 +1060,70 @@ class HttpClient:
             return self._request_with_retries(
                 url, feed, slug, timeout or self.default_timeout, extra_headers=headers)
         if first_bytes or last_bytes:
-            # Throttled like every other request (13 October 2026, additive):
-            # a ranged check on legnb.ca must wait out its 10 s Crawl-delay too.
             spec = ("bytes=0-{0}".format(int(first_bytes) - 1) if first_bytes
                     else "bytes=-{0}".format(int(last_bytes)))
-            state = self._host_state(urlsplit(url).netloc)
-            with state.semaphore:
-                self._breaker_check(url, feed, slug)
-                self._throttle(state, urlsplit(url).netloc)
-                return self._request_with_retries(
-                    url, feed, slug, timeout or self.default_timeout,
-                    extra_headers={"Range": spec})
+            return self._ranged(url, feed, slug, spec, timeout)
         return self._fetch(url, feed, slug, timeout, archive=archive)
+
+    def _ranged(self, url, feed, slug, spec, timeout=None):
+        """One Range request, not archived. Throttled like every other request
+        (13 October 2026, additive): a ranged check on legnb.ca must wait out
+        its 10 s Crawl-delay too."""
+        state = self._host_state(urlsplit(url).netloc)
+        with state.semaphore:
+            self._breaker_check(url, feed, slug)
+            self._throttle(state, urlsplit(url).netloc)
+            return self._request_with_retries(
+                url, feed, slug, timeout or self.default_timeout,
+                extra_headers={"Range": spec})
+
+    def get_bytes_in_parts(self, url, feed, slug, part_bytes=PART_BYTES, timeout=None,
+                           max_parts=MAX_PARTS, part_tries=PART_TRIES):
+        """A large file read in Range parts, not archived (9 December 2026).
+        data.assemblee-nationale.fr drops the connection 3 to 12 MB into its
+        134 MB Questions_ecrites_XIV.json.zip (HTTP/2 PROTOCOL_ERROR, or a
+        partial body over HTTP/1.1) on every try, so one GET never completes
+        however long its timeout; it honours Range, but about half of all
+        ranged requests also fail (closed at once, or no byte for 30 s), at
+        any offset, and the same range then succeeds on another try. So each
+        part gets part_tries rounds of the client's own retry ladder; a part
+        cut short raises IncompleteRead and is retried whole. The ETag must not change between parts (a file
+        replaced mid-read is a FetchError, never a spliced body). A server
+        that ignores Range answers 200 with the whole file, returned as is."""
+        out = bytearray()
+        total = etag = None
+        for n in range(max_parts):
+            start = len(out)
+            spec = "bytes={0}-{1}".format(start, start + part_bytes - 1)
+            for tries in range(1, part_tries + 1):
+                try:
+                    body = self._ranged(url, feed, slug, spec, timeout)
+                    break
+                except FetchError:
+                    if tries == part_tries:
+                        raise
+                    self._sleep(self._backoff_delay(0))
+            heads = {k.lower(): v for k, v in (self.last_headers or {}).items()}
+            got = re.match(r"\s*bytes\s+(\d+)-(\d+)/(\d+|\*)", heads.get("content-range", ""))
+            if not got:
+                if n == 0:
+                    return bytes(body)          # Range ignored: the whole file
+                raise FetchError(url, feed, slug, 1, ValueError("part {0} came back without a "
+                                                                "Content-Range".format(n + 1)))
+            if int(got.group(1)) != start or len(body) != int(got.group(2)) - start + 1:
+                raise FetchError(url, feed, slug, 1, ValueError(
+                    "part {0}: asked from byte {1}, got {2}".format(n + 1, start, got.group(0).strip())))
+            tag = heads.get("etag")
+            if etag is not None and tag != etag:
+                raise FetchError(url, feed, slug, 1, ValueError("the file changed between parts"))
+            etag = tag
+            if got.group(3) != "*":
+                total = int(got.group(3))
+            out += body
+            if (total is not None and len(out) >= total) or not body:
+                return bytes(out)
+        raise FetchError(url, feed, slug, max_parts, ValueError(
+            "{0} parts read and the file is not finished".format(max_parts)))
 
     def post_json(self, url, body, feed, slug, headers=None, timeout=None, archive=True):
         """POST a JSON body and parse the JSON response, archiving the reply.

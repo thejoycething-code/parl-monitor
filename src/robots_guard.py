@@ -636,6 +636,10 @@ class GuardedClient:
         self.check(url, feed, slug)
         return self._client.get_json(url, feed, slug, *args, **kwargs)
 
+    def get_bytes_in_parts(self, url, feed, slug, *args, **kwargs):
+        self.check(url, feed, slug)
+        return self._client.get_bytes_in_parts(url, feed, slug, *args, **kwargs)
+
     def post_form(self, url, fields, feed, slug, *args, **kwargs):
         self.check(url, feed, slug)
         return self._client.post_form(url, fields, feed, slug, *args, **kwargs)
