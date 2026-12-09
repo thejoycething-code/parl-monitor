@@ -14,20 +14,6 @@
    "title": "Resolução da Assembleia da República n.º 290/2026: Recomenda ao Governo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2026/1386, relativo à análise dos investimentos estrangeiros na União Europeia.",
    "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/290-2026-1197651189"
   },
-  "dr1:resolucao-conselho-ministros/213-2026-1190370818": {
-   "body": "Presidência do Conselho de Ministros",
-   "closing_date": null,
-   "doc_id": "dr1:resolucao-conselho-ministros/213-2026-1190370818",
-   "doc_type": "regulation",
-   "published": "2026-11-03",
-   "refs": [],
-   "seen": "2026-11-03",
-   "source": "dr1",
-   "status": "Diário da República, Série I",
-   "summary": "Autoriza a Agência para a Integração, Migrações e Asilo, I. P., a realizar a despesa, a assumir os encargos plurianuais e a proceder à transição de saldos de encargos com a aquisição, à Imprensa Nacional-Casa da Moeda, S. A., dos serviços de produção, emissão, personalização, envelopagem e expedição de títulos de residência e demais documentos oficiais de segurança.",
-   "title": "Resolução do Conselho de Ministros n.º 213/2026: Autoriza a Agência para a Integração, Migrações e Asilo, I. P., a realizar a despesa, a assumir os encargos plurianuais e a proceder à transição de saldos de encargos com a aquisição, à Imprensa Nacional-Casa da Moeda, S. A., dos serviços de produção, emissão, personalização, envelopagem e expedição de títulos de residência e demais documentos oficiais de segurança.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/213-2026-1190370818"
-  },
   "dr1:resolucao-conselho-ministros/214-2026-1190825215": {
    "body": "Presidência do Conselho de Ministros",
    "closing_date": null,
@@ -251,20 +237,6 @@
    "summary": "Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
-  },
-  "dr2c:despacho/13427-2026-1190078299": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13427-2026-1190078299",
-   "doc_type": "regulation",
-   "published": "2026-11-03",
-   "refs": [],
-   "seen": "2026-11-03",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Opção pelo estatuto remuneratório de origem da ministra plenipotenciária de 2.ª classe Maria Manuel Morais e Silva.",
-   "title": "Despacho n.º 13427/2026: Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Opção pelo estatuto remuneratório de origem da ministra plenipotenciária de 2.ª classe Maria Manuel Morais e Silva.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13427-2026-1190078299"
   },
   "dr2c:despacho/13476-2026-1190568726": {
    "body": "Negócios Estrangeiros",
@@ -814,5 +786,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
