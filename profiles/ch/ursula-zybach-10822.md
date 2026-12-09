@@ -30,7 +30,7 @@ Party spells, as the source dates them: SP (4 December 2023 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 4 December 2023, last 3 December 2026).
+- Recorded at votes in the store: S (first 4 December 2023, last 8 December 2026).
 
 ## Votes on our ground (199)
 
@@ -66,10 +66,11 @@ The latest 20:
 
 179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 8 Dec 2026 | [Strafverfolgung bei Hinweisen aus Freier-Foren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20261068) | 26.1068 | submitted by | prostitution and trafficking |
 | 11 Mar 2025 | [Lohngleichheit - Einhalten des Gleichstellungsgesetzes](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20257265) | 25.7265 | submitted by | sex-based rights |
 | 18 Dec 2024 | [Strafbestimmung gegen Menschenhandel praxistauglicher definieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244433) | 24.4433 | submitted by | prostitution and trafficking |
 | 11 Sep 2024 | [Die PostAuto AG schliesst Bevökerungsgruppen aus](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20247573) | 24.7573 | submitted by | parental rights and education |
@@ -102,9 +103,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1554 of 1568 recorded vote(s) (14 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1529 of 1543 recorded vote(s) (14 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

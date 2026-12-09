@@ -29,7 +29,7 @@ Party spells, as the source dates them: SP (4 December 2023 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 4 December 2023, last 3 December 2026).
+- Recorded at votes in the store: S (first 4 December 2023, last 8 December 2026).
 
 ## Votes on our ground (199)
 
@@ -84,20 +84,21 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (2)
+## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Stiftung | Stiftung Rodania | Mitglied | bezahlt |  |
+| Verein | Physioswiss | Mitglied | bezahlt |  |
 | Verein | Vorstand Lungenliga Solothurn | Mitglied | bezahlt |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1542 of 1568 recorded vote(s) (26 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1513 of 1543 recorded vote(s) (26 absent, 4 excused or on leave), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

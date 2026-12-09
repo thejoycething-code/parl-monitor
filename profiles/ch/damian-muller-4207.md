@@ -38,7 +38,7 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to now).
 Recorded positions (198): “Ja” 127, “Nein” 58, “Nicht teilgenommen” 11, “Enthaltung” 2.
 By area (every vote): abortion: “Ja” 3, “Nicht teilgenommen” 3, “Nein” 2; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 2; sex-based rights: “Ja” 16, “Nein” 8, “Nicht teilgenommen” 2; parental rights and education: “Ja” 11, “Nicht teilgenommen” 3, “Nein” 2; free speech and civil liberties: “Ja” 13, “Nein” 3; religious freedom: “Ja” 5, “Nein” 3, “Enthaltung” 2, “Nicht teilgenommen” 2; marriage and family: “Ja” 79, “Nein” 40, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Nein” 4, “Ja” 3, “Nicht teilgenommen” 3; organ donation: “Ja” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 169, against it 10.
-With us or against us, on the 53 recorded vote(s) with a verdict: with us 15, against us 38 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 15, against us 37 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,12 +88,11 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (10)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Aktiengesellschaft | Liberty Vorsorge AG | Präsident(in) | bezahlt |  |
-| Einfache Gesellschaft | IG Biomedizinische Forschung und Innovation | Präsident(in) | bezahlt |  |
 | Genossenschaft | visavis Versicherung | Mitglied | bezahlt |  |
 | Keine Angaben | LUGA Luzern | Mitglied | ehrenamtlich |  |
 | Verein | Schweizer Fleisch-Fachverband | Präsident(in) | bezahlt |  |
@@ -107,9 +106,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 658 of 688 recorded vote(s) (30 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 627 of 654 recorded vote(s) (27 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

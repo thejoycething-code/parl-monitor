@@ -20,13 +20,13 @@ Party spells, as the source dates them: glp (1 June 2026 to now).
 ## 5CA placement
 
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: GL (first 1 June 2026, last 3 December 2026).
+- Recorded at votes in the store: GL (first 1 June 2026, last 8 December 2026).
 
 ## Votes on our ground (18)
 
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 754 of 780 recorded vote(s) (26 absent), 2026-06-01 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 759 of 785 recorded vote(s) (26 absent), 2026-06-01 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

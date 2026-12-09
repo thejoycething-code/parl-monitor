@@ -21,13 +21,15 @@ Party spells, as the source dates them: SP (5 December 2011 to 1 December 2019).
 ## 5CA placement
 
 - abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 7 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 9 rest on speech readings.
 
 ## Party history
 
@@ -38,7 +40,7 @@ Party spells, as the source dates them: SP (5 December 2011 to 1 December 2019).
 Recorded positions (323): “Ja” 191, “Nein” 109, “Nicht teilgenommen” 11, “Entschuldigt” 8, “Enthaltung” 4.
 By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 4; conversion practices: “Ja” 2; sex-based rights: “Ja” 35, “Nein” 9, “Entschuldigt” 3; parental rights and education: “Nein” 28, “Ja” 24, “Entschuldigt” 3, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Nein” 31, “Ja” 27, “Nicht teilgenommen” 2, “Entschuldigt” 1; religious freedom: “Nein” 11, “Ja” 9, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 86, “Nein” 23, “Nicht teilgenommen” 5, “Entschuldigt” 1; surrogacy and embryology: “Ja” 7, “Nein” 7, “Enthaltung” 1; prostitution and trafficking: “Ja” 16, “Nein” 4, “Nicht teilgenommen” 2; organ donation: “Ja” 5, “Nein” 2, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 298 vote(s): with their party's majority 297, against it 1.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 13, against us 19 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 25, against us 29 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

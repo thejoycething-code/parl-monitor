@@ -20,9 +20,13 @@ Party spells, as the source dates them: FDP (3 December 2007 to 4 December 2011)
 
 ## 5CA placement
 
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-11; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
@@ -37,7 +41,7 @@ Party spells, as the source dates them: FDP (3 December 2007 to 4 December 2011)
 Recorded positions (425): “Ja” 217, “Nein” 164, “Nicht teilgenommen” 38, “Enthaltung” 6.
 By area (every vote): abortion: “Ja” 3, “Nein” 2; assisted dying: “Nein” 3, “Ja” 2, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 1; conversion practices: “Ja” 1, “Nein” 1; sex-based rights: “Ja” 27, “Nein” 24, “Enthaltung” 2, “Nicht teilgenommen” 1; parental rights and education: “Ja” 41, “Nein” 22, “Nicht teilgenommen” 8, “Enthaltung” 1; free speech and civil liberties: “Ja” 49, “Nein” 18, “Nicht teilgenommen” 5; religious freedom: “Nein” 16, “Ja” 11, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Ja” 70, “Nein” 70, “Nicht teilgenommen” 20, “Enthaltung” 2; surrogacy and embryology: “Ja” 12, “Nein” 6; prostitution and trafficking: “Ja” 27, “Nein” 10, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 2, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 378 vote(s): with their party's majority 353, against it 25.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 8, against us 24 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 73 recorded vote(s) with a verdict: with us 22, against us 51 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

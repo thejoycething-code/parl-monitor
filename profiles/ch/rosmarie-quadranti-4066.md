@@ -20,15 +20,16 @@ Party spells, as the source dates them: BDP (5 December 2011 to 1 December 2019)
 
 ## 5CA placement
 
-- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (3 items)).
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (3 items)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (3 items)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 4 of these 8 rest on speech readings.
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (3 items)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 4 of these 9 rest on speech readings.
 
 ## Party history
 
@@ -39,7 +40,7 @@ Party spells, as the source dates them: BDP (5 December 2011 to 1 December 2019)
 Recorded positions (323): “Ja” 228, “Nein” 84, “Nicht teilgenommen” 7, “Enthaltung” 4.
 By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 3, “Nein” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 41, “Nein” 5, “Nicht teilgenommen” 1; parental rights and education: “Ja” 32, “Nein” 22, “Enthaltung” 2, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 42, “Nein” 16, “Nicht teilgenommen” 3; religious freedom: “Nein” 12, “Ja” 10, “Enthaltung” 1; marriage and family: “Ja” 88, “Nein” 25, “Enthaltung” 1, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 11, “Nein” 4; prostitution and trafficking: “Ja” 16, “Nein” 6; organ donation: “Ja” 5, “Nein” 2, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 307 vote(s): with their party's majority 281, against it 26.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 10, against us 22 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 25, against us 32 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

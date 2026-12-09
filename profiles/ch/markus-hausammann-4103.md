@@ -20,9 +20,10 @@ Party spells, as the source dates them: SVP (5 December 2011 to 1 December 2019)
 
 ## 5CA placement
 
-- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-06; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-11; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-17; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
@@ -37,7 +38,7 @@ Party spells, as the source dates them: SVP (5 December 2011 to 1 December 2019)
 Recorded positions (323): “Nein” 175, “Ja” 122, “Nicht teilgenommen” 17, “Enthaltung” 9.
 By area (every vote): abortion: “Enthaltung” 2, “Nein” 1; assisted dying: “Nein” 3, “Ja” 1; conversion practices: “Ja” 1, “Nein” 1; sex-based rights: “Nein” 28, “Ja” 12, “Nicht teilgenommen” 5, “Enthaltung” 2; parental rights and education: “Ja” 31, “Nein” 25, “Enthaltung” 1; free speech and civil liberties: “Ja” 33, “Nein” 19, “Nicht teilgenommen” 8, “Enthaltung” 1; religious freedom: “Ja” 12, “Nein” 10, “Nicht teilgenommen” 1; marriage and family: “Nein” 80, “Ja” 30, “Nicht teilgenommen” 5; surrogacy and embryology: “Nein” 12, “Ja” 2, “Enthaltung” 1; prostitution and trafficking: “Nein” 11, “Ja” 9, “Enthaltung” 2; organ donation: “Ja” 4, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 284, against it 12.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 16, against us 14 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 28, against us 25 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

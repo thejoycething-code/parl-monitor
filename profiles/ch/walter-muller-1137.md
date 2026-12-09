@@ -20,10 +20,13 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 
 ## 5CA placement
 
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-11; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
@@ -37,7 +40,7 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 Recorded positions (425): “Nein” 190, “Ja” 186, “Nicht teilgenommen” 27, “Enthaltung” 22.
 By area (every vote): abortion: “Ja” 3, “Nein” 2; assisted dying: “Ja” 4, “Nein” 2; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 32, “Ja” 20, “Nicht teilgenommen” 2; parental rights and education: “Ja” 34, “Nein” 29, “Nicht teilgenommen” 7, “Enthaltung” 2; free speech and civil liberties: “Ja” 41, “Nein” 21, “Nicht teilgenommen” 7, “Enthaltung” 3; religious freedom: “Nein” 18, “Ja” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 85, “Ja” 56, “Enthaltung” 14, “Nicht teilgenommen” 7; surrogacy and embryology: “Ja” 11, “Nein” 6, “Enthaltung” 1; prostitution and trafficking: “Ja” 24, “Nein” 10, “Enthaltung” 2, “Nicht teilgenommen” 2; organ donation: “Ja” 9, “Nein” 3, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 373 vote(s): with their party's majority 325, against it 48.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 10, against us 18 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 30, against us 38 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

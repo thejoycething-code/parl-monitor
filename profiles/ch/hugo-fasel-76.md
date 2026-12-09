@@ -20,7 +20,8 @@ Party spells, as the source dates them: CSP (25 November 1991 to 30 November 200
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2007-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (12): “Ja” 7, “Nicht teilgenommen” 3, “Nein” 2.
 By area (every vote): sex-based rights: “Nein” 1, “Nicht teilgenommen” 1; parental rights and education: “Ja” 5, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 4; marriage and family: “Ja” 1, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 1, “Nein” 1; prostitution and trafficking: “Ja” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -47,7 +49,7 @@ Every vote:
 | 6 Mar 2008 | Nicht teilgenommen | G (at the vote) | [test; on: Lohngleichheitsinspektorinnen und -inspektoren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060451) · bill's areas | sex-based rights |
 | 5 Mar 2008 | Nicht teilgenommen | G (at the vote) | [Art. 1a; on: Teilrevision des Betäubungsmittelgesetzes](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20050470) · bill's areas | parental rights and education |
 | 5 Mar 2008 | Nein | G (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Lohngleichheitsinspektorinnen und -inspektoren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060451) · bill's areas | sex-based rights |
-| 19 Dec 2007 | Ja | G (at the vote) | [Approuver le postulat; on: Krippen und Tagesschulen bezahlbar machen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073102) · bill's areas | marriage and family |
+| 19 Dec 2007 | Ja | G (at the vote) | [Approuver le postulat; on: Krippen und Tagesschulen bezahlbar machen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073102) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Bills and items on our ground they authored or introduced (1)
 

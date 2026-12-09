@@ -37,7 +37,7 @@ Party spells, as the source dates them: SVP (16 September 2002 to now).
 Recorded positions (214): “Nein” 100, “Ja” 81, “Entschuldigt” 13, “Enthaltung” 8, “Nicht teilgenommen” 6, “Präsident” 6.
 By area (every vote): abortion: “Nein” 6, “Ja” 2; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Nein” 2; conversion practices: “Nein” 2; sex-based rights: “Nein” 21, “Ja” 4, “Entschuldigt” 1; parental rights and education: “Ja” 7, “Nein” 7, “Enthaltung” 2; free speech and civil liberties: “Ja” 7, “Nein” 5, “Enthaltung” 2, “Entschuldigt” 2; religious freedom: “Nein” 7, “Ja” 4, “Nicht teilgenommen” 1; marriage and family: “Nein” 62, “Ja” 51, “Entschuldigt” 11, “Nicht teilgenommen” 4, “Präsident” 4, “Enthaltung” 2; surrogacy and embryology: “Enthaltung” 2, “Präsident” 2, “Ja” 1; prostitution and trafficking: “Nein” 8, “Ja” 2; organ donation: “Ja” 5, “Nein” 2, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 173, against it 6.
-With us or against us, on the 52 recorded vote(s) with a verdict: with us 29, against us 23 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 55 recorded vote(s) with a verdict: with us 29, against us 26 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 637 of 688 recorded vote(s) (51 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 604 of 654 recorded vote(s) (50 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

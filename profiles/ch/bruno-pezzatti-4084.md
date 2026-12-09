@@ -20,10 +20,11 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 1 Decem
 
 ## 5CA placement
 
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -36,7 +37,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 1 Decem
 Recorded positions (323): “Ja” 149, “Nein” 125, “Nicht teilgenommen” 32, “Enthaltung” 17.
 By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1, “Nicht teilgenommen” 1; conversion practices: “Ja” 1, “Nein” 1; sex-based rights: “Nein” 23, “Ja” 21, “Enthaltung” 3; parental rights and education: “Ja” 31, “Nein” 22, “Enthaltung” 2, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 41, “Nein” 16, “Nicht teilgenommen” 4; religious freedom: “Nein” 10, “Enthaltung” 7, “Ja” 3, “Nicht teilgenommen” 3; marriage and family: “Nein” 50, “Ja” 39, “Nicht teilgenommen” 21, “Enthaltung” 5; surrogacy and embryology: “Ja” 9, “Nein” 4, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 10, “Nicht teilgenommen” 9, “Nein” 3; organ donation: “Ja” 6, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 273 vote(s): with their party's majority 246, against it 27.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 6, against us 21 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 15, against us 32 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

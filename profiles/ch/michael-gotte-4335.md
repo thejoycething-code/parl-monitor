@@ -23,7 +23,6 @@ Party spells, as the source dates them: SVP (30 May 2023 to now).
 - conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-18; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
@@ -31,14 +30,14 @@ Party spells, as the source dates them: SVP (30 May 2023 to now).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 30 May 2023, last 3 December 2026).
+- Recorded at votes in the store: V (first 30 May 2023, last 8 December 2026).
 
 ## Votes on our ground (236)
 
 Recorded positions (236): “Nein” 131, “Ja” 94, “Nicht teilgenommen” 6, “Enthaltung” 5.
 By area (every vote): abortion: “Nein” 13, “Ja” 7, “Enthaltung” 1; assisted dying: “Nein” 4, “Ja” 3; conversion practices: “Nein” 1; sex-based rights: “Nein” 40, “Ja” 8; parental rights and education: “Nein” 14, “Ja” 4; free speech and civil liberties: “Nein” 11, “Ja” 9, “Enthaltung” 1; religious freedom: “Nein” 9, “Ja” 6, “Nicht teilgenommen” 6; marriage and family: “Nein” 62, “Ja” 52, “Enthaltung” 3; surrogacy and embryology: “Nein” 1; prostitution and trafficking: “Nein” 15, “Ja” 7; organ donation: “Ja” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 218, against it 7.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 31, against us 23 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 55 recorded vote(s) with a verdict: with us 32, against us 23 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -114,9 +113,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1558 of 1568 recorded vote(s) (10 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1533 of 1543 recorded vote(s) (10 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

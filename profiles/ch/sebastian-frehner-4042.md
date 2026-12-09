@@ -24,10 +24,11 @@ Party spells, as the source dates them: SVP (29 November 2010 to 1 December 2019
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 7 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -38,7 +39,7 @@ Party spells, as the source dates them: SVP (29 November 2010 to 1 December 2019
 Recorded positions (345): “Nein” 178, “Ja” 133, “Nicht teilgenommen” 24, “Entschuldigt” 9, “Enthaltung” 1.
 By area (every vote): abortion: “Nein” 3, “Nicht teilgenommen” 1; assisted dying: “Nein” 3, “Ja” 1; gender medicine and children: “Nicht teilgenommen” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 33, “Ja” 11, “Nicht teilgenommen” 4; parental rights and education: “Ja” 30, “Nein” 29, “Nicht teilgenommen” 4; free speech and civil liberties: “Ja” 34, “Nein” 23, “Nicht teilgenommen” 6, “Entschuldigt” 1; religious freedom: “Ja” 12, “Nein” 10, “Nicht teilgenommen” 3; marriage and family: “Nein” 79, “Ja” 27, “Entschuldigt” 8, “Nicht teilgenommen” 5, “Enthaltung” 1; surrogacy and embryology: “Ja” 12, “Nein” 3; prostitution and trafficking: “Nein” 9, “Entschuldigt” 8, “Ja” 6; organ donation: “Ja” 8, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 310 vote(s): with their party's majority 306, against it 4.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 19, against us 13 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 30, against us 32 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

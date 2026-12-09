@@ -26,7 +26,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
@@ -45,7 +45,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 Recorded positions (842): “Ja” 350, “Nein” 311, “Nicht teilgenommen” 162, “Enthaltung” 10, “Entschuldigt” 9.
 By area (every vote): abortion: “Nein” 12, “Ja” 10, “Nicht teilgenommen” 2, “Entschuldigt” 1; assisted dying: “Nein” 6, “Ja” 3, “Enthaltung” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 10, “Nein” 3; conversion practices: “Ja” 8, “Nein” 2; sex-based rights: “Ja” 62, “Nein” 51, “Nicht teilgenommen” 3, “Entschuldigt” 2, “Enthaltung” 1; parental rights and education: “Nein” 40, “Ja” 39, “Nicht teilgenommen” 5, “Enthaltung” 3, “Entschuldigt” 2; free speech and civil liberties: “Ja” 48, “Nein” 28, “Nicht teilgenommen” 15, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Nein” 24, “Ja” 19, “Nicht teilgenommen” 3, “Enthaltung” 1; marriage and family: “Nein” 143, “Ja” 141, “Nicht teilgenommen” 133, “Enthaltung” 4, “Entschuldigt” 4; surrogacy and embryology: “Ja” 11, “Nein” 9, “Entschuldigt” 1; prostitution and trafficking: “Ja” 32, “Nein” 23, “Entschuldigt” 2, “Enthaltung” 1; organ donation: “Ja” 22, “Nein” 6, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 654 vote(s): with their party's majority 631, against it 23.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 25, against us 78 (91 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 135 recorded vote(s) with a verdict: with us 37, against us 98 (123 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -114,9 +114,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 684 of 688 recorded vote(s) (4 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 650 of 654 recorded vote(s) (4 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

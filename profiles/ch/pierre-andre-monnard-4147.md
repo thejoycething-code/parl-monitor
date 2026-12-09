@@ -20,7 +20,10 @@ Party spells, as the source dates them: FDP-Liberale (8 December 2014 to 29 Nove
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-08; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-19; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-12-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,17 +34,18 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (30): “Ja” 15, “Entschuldigt” 10, “Nein” 5.
 By area (every vote): abortion: “Nein” 1; conversion practices: “Entschuldigt” 1; sex-based rights: “Entschuldigt” 3, “Ja” 1, “Nein” 1; parental rights and education: “Entschuldigt” 1; free speech and civil liberties: “Entschuldigt” 2, “Ja” 1; marriage and family: “Ja” 10, “Nein” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 2; prostitution and trafficking: “Nein” 1; organ donation: “Entschuldigt” 5, “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 7 Sep 2015 | Nein | RL (at the vote) | [Proposition de la majorité (donner suite); on: Der finanziellen Ausbeutung von Prostituierten ein Ende setzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130423) · bill's areas | prostitution and trafficking |
-| 19 Jun 2015 | Ja | RL (at the vote) | [Vote final; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · their vote meant: for adopting the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 19 Jun 2015 | Ja | RL (at the vote) | [Vote final; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt the federal decree recommending rejection of the "For marriage and family" popular initiative (read by the free session judge) | marriage and family, tier 1 |
 | 19 Jun 2015 | Ja | RL (at the vote) | [Vote final; on: ZGB. Vorsorgeausgleich bei Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130049) · bill's areas | marriage and family |
-| 19 Jun 2015 | Ja | RL (at the vote) | [Vote final; on: Transplantationsgesetz. Teilrevision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130029) · their vote meant: for adopting the text “Transplantationsgesetz. Teilrevision” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 11 Jun 2015 | Ja | RL (at the vote) | [Proposition de la Conférence de conciliation; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · their vote meant: for “Adopter la proposition de la Conférence de conciliation (recommandation de…” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 8 Jun 2015 | Ja | RL (at the vote) | [Proposition de la majorité (rejeter la motion); on: Politische Kundgebungen auf dem Bundesplatz während der Sessionen zulassen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333) · bill's areas | free speech and civil liberties |
+| 19 Jun 2015 | Ja | RL (at the vote) | [Vote final; on: Transplantationsgesetz. Teilrevision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130029) · their vote meant: a Yes voted to adopt the partial revision of the Transplantation Act as a whole (read by the free session judge) | organ donation, tier 1 |
+| 11 Jun 2015 | Ja | RL (at the vote) | [Proposition de la Conférence de conciliation; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · their vote meant: a Yes voted to adopt the conciliation conference's proposal, which recommends rejecting the "For marriage and family" initiative (read by the free session judge) | marriage and family, tier 1 |
+| 8 Jun 2015 | Ja | RL (at the vote) | [Proposition de la majorité (rejeter la motion); on: Politische Kundgebungen auf dem Bundesplatz während der Sessionen zulassen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 4 Jun 2015 | Nein | RL (at the vote) | [Adopter la motion; on: Kostenlose Verhütungsmittel für Frauen unter zwanzig Jahren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133494) · bill's areas | abortion |
 | 1 Jun 2015 | Ja | RL (at the vote) | [Vote sur l'ensemble; on: ZGB. Vorsorgeausgleich bei Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130049) · bill's areas | marriage and family |
 | 1 Jun 2015 | Ja | RL (at the vote) | [3. LDIP, Art. 63, al. 1bis, art. 64, al. 1bis et art. 65, al. 3 et 4; on: ZGB. Vorsorgeausgleich bei Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130049) · bill's areas | marriage and family |

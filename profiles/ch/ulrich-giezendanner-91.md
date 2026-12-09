@@ -20,8 +20,13 @@ Party spells, as the source dates them: SVP (1 December 2003 to 1 December 2019)
 
 ## 5CA placement
 
-- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-06; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-02; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-17; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
@@ -35,7 +40,7 @@ Party spells, as the source dates them: SVP (1 December 2003 to 1 December 2019)
 Recorded positions (425): “Nein” 181, “Ja” 150, “Nicht teilgenommen” 93, “Enthaltung” 1.
 By area (every vote): abortion: “Nein” 3, “Ja” 2; assisted dying: “Nein” 3, “Nicht teilgenommen” 2, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 29, “Ja” 14, “Nicht teilgenommen” 11; parental rights and education: “Ja” 32, “Nein” 24, “Nicht teilgenommen” 16; free speech and civil liberties: “Ja” 33, “Nicht teilgenommen” 20, “Nein” 18, “Enthaltung” 1; religious freedom: “Ja” 16, “Nein” 10, “Nicht teilgenommen” 4; marriage and family: “Nein” 88, “Nicht teilgenommen” 38, “Ja” 36; surrogacy and embryology: “Ja” 11, “Nein” 4, “Nicht teilgenommen” 3; prostitution and trafficking: “Nein” 18, “Ja” 13, “Nicht teilgenommen” 7; organ donation: “Ja” 9, “Nicht teilgenommen” 4, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 323, against it 7.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 14, against us 10 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 29, against us 30 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

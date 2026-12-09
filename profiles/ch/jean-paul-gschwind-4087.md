@@ -20,8 +20,9 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 
 ## 5CA placement
 
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-04; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
@@ -29,7 +30,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 9 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -40,7 +41,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 Recorded positions (740): “Ja” 478, “Nein” 223, “Enthaltung” 27, “Nicht teilgenommen” 12.
 By area (every vote): abortion: “Nein” 11, “Ja” 5, “Enthaltung” 2; assisted dying: “Nein” 4, “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 5, “Nein” 5, “Enthaltung” 3; conversion practices: “Nein” 8, “Ja” 2; sex-based rights: “Ja” 62, “Nein” 38, “Enthaltung” 5; parental rights and education: “Ja” 53, “Nein” 29, “Enthaltung” 5; free speech and civil liberties: “Ja” 47, “Nein” 27, “Enthaltung” 4, “Nicht teilgenommen” 3; religious freedom: “Ja” 30, “Nein” 15, “Nicht teilgenommen” 1; marriage and family: “Ja” 244, “Nein” 89, “Enthaltung” 8, “Nicht teilgenommen” 7; surrogacy and embryology: “Nein” 14, “Ja” 5, “Enthaltung” 2; prostitution and trafficking: “Ja” 27, “Nein” 19, “Nicht teilgenommen” 3, “Enthaltung” 1; organ donation: “Ja” 26, “Nein” 2, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 697 vote(s): with their party's majority 659, against it 38.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 49, against us 28 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 71, against us 38 (109 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 | 25 Sep 2023 | Ja | M-E (at the vote) | [Annahme der Motion; on: Chat-Kontrolle. Schutz vor anlassloser dauernder Massenüberwachung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224113) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 25 Sep 2023 | Ja | M-E (at the vote) | [Annahme der Motion; on: Grundsätzliches Recht der Kinder auf alternierende Obhut nach der Trennung oder Scheidung ihrer Eltern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224000) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, marriage and family |
 | 25 Sep 2023 | Ja | M-E (at the vote) | [Annahme der Motion; on: Wirksame Ausstiegsprogramme zur beruflichen und sozialen Neuorientierung für Menschen, die aus der Prostitution aus…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223980) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
-| 21 Sep 2023 | Nein | M-E (at the vote) | [Antrag der Mehrheit und des Bundesrates (Ablehnung der Motion); on: Unter-16-Jährige wirksam vor pornografischen Inhalten auf dem Internet…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203374) · bill's areas | free speech and civil liberties, prostitution and trafficking |
+| 21 Sep 2023 | Nein | M-E (at the vote) | [Antrag der Mehrheit und des Bundesrates (Ablehnung der Motion); on: Unter-16-Jährige wirksam vor pornografischen Inhalten auf dem Internet…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203374) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, prostitution and trafficking |
 | 20 Sep 2023 | Nein | M-E (at the vote) | [Annahme der Motion; on: Für eine Verstärkung der Massnahmen gegen sexuelle Belästigung am Arbeitsplatz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223564) · bill's areas | sex-based rights |
 | 20 Sep 2023 | Nein | M-E (at the vote) | [Annahme des Postulates; on: Stärkung der sozialen Kooperation Schweiz-EU. Rahmenbedingungen für den Beitritt zur Europäischen Arbeitsbehörd…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223523) · bill's areas | sex-based rights |
 | 20 Sep 2023 | Ja | M-E (at the vote) | [Gesamtabstimmung; on: Bundesgesetz über das Gesichtsverhüllungsverbot](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220065) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |

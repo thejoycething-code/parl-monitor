@@ -20,11 +20,10 @@ Party spells, as the source dates them: SP (4 March 2013 to now).
 ## 5CA placement
 
 - abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
@@ -33,14 +32,14 @@ Party spells, as the source dates them: SP (4 March 2013 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 4 March 2013, last 3 December 2026).
+- Recorded at votes in the store: S (first 4 March 2013, last 8 December 2026).
 
 ## Votes on our ground (867)
 
 Recorded positions (867): “Ja” 567, “Nein” 250, “Entschuldigt” 30, “Nicht teilgenommen” 14, “Enthaltung” 6.
 By area (every vote): abortion: “Ja” 28, “Nein” 8, “Entschuldigt” 1; assisted dying: “Ja” 10, “Nein” 3; gender medicine and children: “Ja” 7, “Entschuldigt” 4, “Nein” 2; conversion practices: “Ja” 7, “Entschuldigt” 3, “Nein” 1; sex-based rights: “Ja” 103, “Nein” 30, “Entschuldigt” 4; parental rights and education: “Ja” 49, “Nein” 13, “Nicht teilgenommen” 5, “Entschuldigt” 3; free speech and civil liberties: “Ja” 49, “Nein” 38, “Entschuldigt” 2, “Nicht teilgenommen” 2; religious freedom: “Ja” 27, “Nein” 23, “Entschuldigt” 4, “Nicht teilgenommen” 2; marriage and family: “Ja” 304, “Nein” 126, “Entschuldigt” 7, “Nicht teilgenommen” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 10, “Entschuldigt” 9, “Nein” 3; prostitution and trafficking: “Ja” 27, “Nein” 12, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; organ donation: “Ja” 23, “Nein” 4, “Enthaltung” 2, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 817 vote(s): with their party's majority 811, against it 6.
-With us or against us, on the 126 recorded vote(s) with a verdict: with us 56, against us 70 (117 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 146 recorded vote(s) with a verdict: with us 68, against us 78 (137 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -112,9 +111,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1556 of 1568 recorded vote(s) (12 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1533 of 1543 recorded vote(s) (10 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

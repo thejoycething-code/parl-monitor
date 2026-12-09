@@ -20,7 +20,10 @@ Party spells, as the source dates them: EVP (18 September 2000 to 12 September 2
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-03-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +34,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (77): “Ja” 43, “Nein” 21, “Nicht teilgenommen” 9, “Enthaltung” 4.
 By area (every vote): abortion: “Nein” 1; assisted dying: “Nein” 2; sex-based rights: “Nein” 3, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; parental rights and education: “Ja” 5, “Nein” 3, “Enthaltung” 1; free speech and civil liberties: “Ja” 7, “Nein” 1; religious freedom: “Nein” 3, “Ja” 1; marriage and family: “Ja” 23, “Nein” 10, “Nicht teilgenommen” 7, “Enthaltung” 1; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 11, “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 53, against it 9.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +53,7 @@ The latest 20:
 | 14 Jun 2010 | Ja | CEg (at the vote) | [Eintreten (gilt für Bundesbeschluss 1 und 2); on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) | marriage and family, tier 2 |
 | 14 Jun 2010 | Ja | CEg (at the vote) | [Art. 21d und Übergangsbestimmungen; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090068) | marriage and family, tier 2 |
 | 14 Jun 2010 | Ja | CEg (at the vote) | [Art. 21c, Bst. c; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090068) | marriage and family, tier 2 |
-| 10 Jun 2010 | Nein | CEg (at the vote) | [Annahme der Motion; on: Keine steuerliche Diskriminierung der familieninternen Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083890) · bill's areas | marriage and family |
+| 10 Jun 2010 | Nein | CEg (at the vote) | [Annahme der Motion; on: Keine steuerliche Diskriminierung der familieninternen Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083890) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 Jun 2010 | Nein | CEg (at the vote) | [3 EDI 318 BA für Sozialversicherungen A2310.0334 Familienergänzende Kinderbetreuung (gilt für V0034.01 A2310.0334); on: Voranschlag 2010. N…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100007) | marriage and family, tier 2 |
 | 1 Jun 2010 | Nein | CEg (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Einheitliches Kindergeld statt Subventionswirrwarr](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080504) · bill's areas | marriage and family |
 | 15 Mar 2010 | Ja | CEg (at the vote) | [Antrag der Mehrheit (Frist verlängern); on: Verfassungsbasis für eine umfassende Familienpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20070419) · bill's areas | marriage and family |

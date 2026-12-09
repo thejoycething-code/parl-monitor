@@ -20,9 +20,15 @@ Party spells, as the source dates them: SP (6 December 1999 to 29 November 2015)
 
 ## 5CA placement
 
-- marriage and family (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-09-10; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-28; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 2 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -33,6 +39,7 @@ Party spells, as the source dates them: SP (6 December 1999 to 29 November 2015)
 Recorded positions (261): “Ja” 146, “Nein” 62, “Präsident” 34, “Nicht teilgenommen” 17, “Enthaltung” 2.
 By area (every vote): abortion: “Ja” 2, “Nein” 1, “Nicht teilgenommen” 1, “Präsident” 1; assisted dying: “Ja” 4, “Enthaltung” 1, “Nein” 1; gender medicine and children: “Nein” 1; conversion practices: “Präsident” 1; sex-based rights: “Ja” 7, “Präsident” 5, “Nicht teilgenommen” 3, “Nein” 2; parental rights and education: “Nein” 25, “Ja” 23, “Nicht teilgenommen” 8, “Präsident” 1; free speech and civil liberties: “Ja” 18, “Präsident” 4, “Nein” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Nein” 6, “Ja” 5, “Nicht teilgenommen” 2, “Präsident” 1; marriage and family: “Ja” 67, “Nein” 21, “Präsident” 14, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 12, “Präsident” 2; prostitution and trafficking: “Ja” 23, “Nein” 6, “Nicht teilgenommen” 4, “Präsident” 2, “Enthaltung” 1; organ donation: “Präsident” 7, “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 207 vote(s): with their party's majority 200, against it 7.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 20, against us 15 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -20,11 +20,18 @@ Party spells, as the source dates them: SVP (4 December 1995 to 4 December 2011)
 
 ## 5CA placement
 
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-28; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-28; weak (automatic verdict, not signed off)).
 - religious freedom (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 11 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +42,7 @@ Party spells, as the source dates them: SVP (4 December 1995 to 4 December 2011)
 Recorded positions (143): “Nein” 77, “Ja” 49, “Nicht teilgenommen” 13, “Enthaltung” 4.
 By area (every vote): abortion: “Ja” 1, “Nein” 1; assisted dying: “Ja” 2; gender medicine and children: “Ja” 1; sex-based rights: “Nein” 9, “Ja” 2, “Nicht teilgenommen” 2; parental rights and education: “Nein” 9, “Ja” 5, “Nicht teilgenommen” 4, “Enthaltung” 1; free speech and civil liberties: “Ja” 6, “Nein” 6, “Nicht teilgenommen” 3; religious freedom: “Ja” 6, “Nein” 2; marriage and family: “Nein” 44, “Ja” 20, “Nicht teilgenommen” 4, “Enthaltung” 2; surrogacy and embryology: “Nein” 5, “Ja” 2; prostitution and trafficking: “Nein” 7, “Ja” 5, “Nicht teilgenommen” 4; organ donation: “Ja” 5, “Enthaltung” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 116, against it 10.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 13, against us 21 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +50,7 @@ The latest 20:
 |---|---|---|---|---|
 | 27 Sep 2019 | Ja | V (at the vote) | [Vote final; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 27 Sep 2019 | Ja | V (at the vote) | [Vote final; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 26 Sep 2019 | Nein | V (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for “Rejet” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 26 Sep 2019 | Nein | V (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Nein meant rejecting the federal decree on a ban on face coverings, with the popular initiative and its counter-proposal, as a whole (read by the free session judge) | religious freedom, tier 1 |
 | 19 Sep 2019 | Ja | V (at the vote) | [Vote sur l'ensemble; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 4 Jun 2019 | Ja | V (at the vote) | [Vote sur l'ensemble; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 14 Dec 2018 | Nein | V (at the vote) | [Vote final; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |

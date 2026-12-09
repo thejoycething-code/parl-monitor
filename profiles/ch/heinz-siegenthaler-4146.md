@@ -40,7 +40,7 @@ Party spells, as the source dates them: BDP (24 November 2014 to 29 November 201
 Recorded positions (538): “Ja” 330, “Nein” 142, “Nicht teilgenommen” 48, “Entschuldigt” 10, “Enthaltung” 8.
 By area (every vote): abortion: “Nein” 11, “Ja” 4, “Nicht teilgenommen” 1; assisted dying: “Ja” 2, “Nein” 2; gender medicine and children: “Ja” 10, “Nicht teilgenommen” 2, “Enthaltung” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 63, “Nein” 21, “Nicht teilgenommen” 7, “Entschuldigt” 1; parental rights and education: “Ja” 22, “Nein” 7, “Entschuldigt” 4, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 39, “Nein” 12, “Nicht teilgenommen” 5, “Entschuldigt” 3, “Enthaltung” 1; religious freedom: “Ja” 20, “Nein” 6, “Nicht teilgenommen” 2, “Entschuldigt” 1; marriage and family: “Ja” 161, “Nein” 79, “Nicht teilgenommen” 17, “Enthaltung” 6, “Entschuldigt” 1; surrogacy and embryology: “Ja” 6, “Nein” 4, “Entschuldigt” 1; prostitution and trafficking: “Ja” 14, “Nein” 8, “Entschuldigt” 5, “Nicht teilgenommen” 2; organ donation: “Nicht teilgenommen” 13, “Ja” 12, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 469 vote(s): with their party's majority 414, against it 55.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 23, against us 31 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 31, against us 34 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

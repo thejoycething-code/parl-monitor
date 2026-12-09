@@ -23,13 +23,13 @@ Party spells, as the source dates them: GRÜNE (27 April 2026 to now).
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
+- sex-based rights (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; neutral (spoke, no stance)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: G (first 27 April 2026, last 3 December 2026).
+- Recorded at votes in the store: G (first 27 April 2026, last 8 December 2026).
 
 ## Votes on our ground (26)
 
@@ -65,10 +65,11 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 7 Dec 2026 | [Digitale geschlechtsspezifische Gewalt verhindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268202) | 26.8202 | submitted by | sex-based rights |
 | 15 Sep 2026 | [Menschenrechte und LGBTIQ-Rechte in der Türkei](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267704) | 26.7704 | submitted by | sex-based rights |
 | 14 Sep 2026 | [Hitzeschutz muss auch vor Gewalt schützen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264078) | 26.4078 | submitted by | sex-based rights |
 | 14 Sep 2026 | [Beteiligung am Europol Projekt "MEDUSA" zur Bekämpfung sexualisierter Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264076) | 26.4076 | submitted by | prostitution and trafficking |
@@ -97,9 +98,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 923 of 924 recorded vote(s) (1 absent), 2026-04-27 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 928 of 929 recorded vote(s) (1 absent), 2026-04-27 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

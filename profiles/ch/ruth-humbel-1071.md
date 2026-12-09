@@ -42,7 +42,7 @@ Party spells, as the source dates them: CVP (15 September 2003 to 26 February 20
 Recorded positions (753): “Ja” 497, “Nein” 210, “Enthaltung” 28, “Nicht teilgenommen” 15, “Entschuldigt” 3.
 By area (every vote): abortion: “Nein” 11, “Ja” 4; assisted dying: “Nein” 4, “Ja” 3, “Enthaltung” 2; gender medicine and children: “Ja” 8, “Nein” 5, “Enthaltung” 1; conversion practices: “Ja” 6, “Nein” 3, “Enthaltung” 1; sex-based rights: “Ja” 63, “Nein” 22, “Enthaltung” 5, “Nicht teilgenommen” 2; parental rights and education: “Ja” 66, “Nein” 26, “Enthaltung” 6, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 57, “Nein” 22, “Nicht teilgenommen” 4, “Enthaltung” 3, “Entschuldigt” 1; religious freedom: “Ja” 27, “Nein” 16, “Enthaltung” 2, “Entschuldigt” 1; marriage and family: “Ja” 237, “Nein” 103, “Enthaltung” 10, “Nicht teilgenommen” 5, “Entschuldigt” 1; surrogacy and embryology: “Ja” 13, “Nein” 6, “Enthaltung” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 34, “Nein” 17, “Nicht teilgenommen” 4; organ donation: “Ja” 25, “Nein” 4, “Nicht teilgenommen” 2, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 700 vote(s): with their party's majority 650, against it 50.
-With us or against us, on the 68 recorded vote(s) with a verdict: with us 34, against us 34 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 115 recorded vote(s) with a verdict: with us 63, against us 52 (115 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

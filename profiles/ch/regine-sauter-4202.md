@@ -32,14 +32,14 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 30 November 2015, last 3 December 2026).
+- Recorded at votes in the store: RL (first 30 November 2015, last 8 December 2026).
 
 ## Votes on our ground (780)
 
 Recorded positions (780): “Ja” 377, “Nein” 337, “Nicht teilgenommen” 26, “Enthaltung” 23, “Entschuldigt” 17.
 By area (every vote): abortion: “Nein” 14, “Ja” 13, “Entschuldigt” 6, “Nicht teilgenommen” 1; assisted dying: “Nein” 7, “Ja” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 12, “Enthaltung” 1; conversion practices: “Ja” 8, “Enthaltung” 1, “Nein” 1; sex-based rights: “Ja” 66, “Nein” 48, “Entschuldigt” 6, “Enthaltung” 4, “Nicht teilgenommen” 4; parental rights and education: “Nein” 37, “Ja” 19, “Nicht teilgenommen” 3, “Enthaltung” 1, “Entschuldigt” 1; free speech and civil liberties: “Ja” 54, “Nein” 26, “Nicht teilgenommen” 3, “Entschuldigt” 1; religious freedom: “Nein” 25, “Ja” 19, “Entschuldigt” 7, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 197, “Nein” 176, “Enthaltung” 13, “Nicht teilgenommen” 13, “Entschuldigt” 8; surrogacy and embryology: “Nein” 6, “Enthaltung” 2, “Ja” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 20, “Ja” 15, “Entschuldigt” 7, “Enthaltung” 1; organ donation: “Ja” 16, “Nein” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 712 vote(s): with their party's majority 680, against it 32.
-With us or against us, on the 123 recorded vote(s) with a verdict: with us 30, against us 93 (114 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 128 recorded vote(s) with a verdict: with us 34, against us 94 (119 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,20 +88,20 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Aktiengesellschaft | Federas Beratung AG, Zürich | Mitglied | bezahlt |  |
 | Aktiengesellschaft | PwC Switzerland | Mitglied | bezahlt |  |
 | Keine Angaben | Seniorenuniversität Schaffhausen | Mitglied | ehrenamtlich |  |
+| Stiftung | Fondazione Garbald | Mitglied | bezahlt |  |
 | Stiftung | Schweizerischer Institut für Kunstwissenschaften (SIK-ISEA), Zürich | Mitglied | ehrenamtlich |  |
 | Verein | Aviationsuisse | Präsident(in) | ehrenamtlich |  |
 | Verein | compasso, Zürich | Mitglied | ehrenamtlich |  |
 | Verein | H+ Die Spitäler der Schweiz | Präsident(in) | bezahlt |  |
-| Verein | Schweizerischer Verein Balgrist, Zürich | Mitglied | ehrenamtlich |  |
 | Verein | Zürcher Handelskammer | Mitglied | ehrenamtlich |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1493 of 1568 recorded vote(s) (53 absent, 22 excused or on leave), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1470 of 1543 recorded vote(s) (51 absent, 22 excused or on leave), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

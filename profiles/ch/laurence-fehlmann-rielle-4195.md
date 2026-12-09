@@ -34,14 +34,14 @@ Party spells, as the source dates them: SP (30 November 2015 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 30 November 2015, last 3 December 2026).
+- Recorded at votes in the store: S (first 30 November 2015, last 8 December 2026).
 
 ## Votes on our ground (780)
 
 Recorded positions (780): “Ja” 519, “Nein” 248, “Nicht teilgenommen” 7, “Enthaltung” 5, “Entschuldigt” 1.
 By area (every vote): abortion: “Ja” 26, “Nein” 8; assisted dying: “Ja” 7, “Nein” 4; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 9, “Nein” 1; sex-based rights: “Ja” 97, “Nein” 30, “Nicht teilgenommen” 1; parental rights and education: “Ja” 52, “Nein” 8, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 44, “Nein” 39, “Nicht teilgenommen” 1; religious freedom: “Ja” 27, “Nein” 23, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Ja” 273, “Nein” 128, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 8, “Nein” 3; prostitution and trafficking: “Ja” 31, “Nein” 12; organ donation: “Ja” 17, “Nein” 4, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 767 vote(s): with their party's majority 757, against it 10.
-With us or against us, on the 132 recorded vote(s) with a verdict: with us 58, against us 74 (123 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 63, against us 75 (129 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,10 +70,11 @@ The latest 20:
 
 760 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (30)
+## Bills and items on our ground they authored or introduced (31)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 8 Dec 2026 | [Titel folgt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268232) | 26.8232 | submitted by | sex-based rights |
 | 30 Nov 2026 | [Katar: Wahrung der Menschenrechte, insbesondere im Fall der Bahá’í. Wie steht es um die Religionsfreiheit dieser Gemeinschaft?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068) | 26.8068 | submitted by | religious freedom |
 | 18 Jun 2026 | [Verfolgung der Bahai in mehreren Ländern. Wie kann die Schweiz diese Gemeinschaft unterstützen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263853) | 26.3853 | submitted by | religious freedom, marriage and family |
 | 20 Dec 2024 | [Bevor Adipositas zur Epidemie wird. Die Schweiz muss wirksamer handeln](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244604) | 24.4604 | submitted by | free speech and civil liberties |
@@ -93,9 +94,8 @@ The latest 20:
 | 3 Mar 2021 | [Frauen übernehmen den wesentlichen Teil der Care-Arbeit: Wie kann eine Gleichstellung der Geschlechter erreicht werden?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20217235) | 21.7235 | submitted by | marriage and family |
 | 18 Dec 2020 | [Die myanmarische Anführerin Aung San Suu Kyi verweigert die Freilassung politischer Gefangener](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204680) | 20.4680 | submitted by | free speech and civil liberties |
 | 2 Dec 2020 | [Sterilisation von Frauen mit einer geistigen Beeinträchtigung. Stand der Dinge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204386) | 20.4386 | submitted by | abortion, marriage and family |
-| 29 Oct 2020 | [Umsetzung des Geldspielgesetzes. Es braucht unbedingt Korrekturen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204273) | 20.4273 | submitted by | parental rights and education, free speech and civil liberties |
 
-10 earlier item(s) are in the store.
+11 earlier item(s) are in the store.
 
 ## Committees and groups (52)
 
@@ -123,9 +123,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1552 of 1568 recorded vote(s) (16 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1527 of 1543 recorded vote(s) (16 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

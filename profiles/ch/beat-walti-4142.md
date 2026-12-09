@@ -31,14 +31,14 @@ Party spells, as the source dates them: FDP-Liberale (2 June 2014 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 2 June 2014, last 3 December 2026).
+- Recorded at votes in the store: RL (first 2 June 2014, last 8 December 2026).
 
 ## Votes on our ground (841)
 
 Recorded positions (841): “Ja” 381, “Nein” 331, “Nicht teilgenommen” 81, “Enthaltung” 36, “Entschuldigt” 12.
 By area (every vote): abortion: “Nein” 15, “Ja” 14, “Nicht teilgenommen” 4, “Enthaltung” 1, “Entschuldigt” 1; assisted dying: “Nein” 7, “Ja” 4; gender medicine and children: “Ja” 9, “Nein” 3, “Enthaltung” 1; conversion practices: “Ja” 7, “Enthaltung” 2, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 59, “Nein” 48, “Nicht teilgenommen” 15, “Enthaltung” 9, “Entschuldigt” 3; parental rights and education: “Nein” 34, “Ja” 20, “Nicht teilgenommen” 6, “Enthaltung” 2; free speech and civil liberties: “Ja” 47, “Nein” 25, “Nicht teilgenommen” 9, “Enthaltung” 4, “Entschuldigt” 3; religious freedom: “Nein” 28, “Ja” 20, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; marriage and family: “Ja” 200, “Nein” 168, “Nicht teilgenommen” 47, “Enthaltung” 20, “Entschuldigt” 4; surrogacy and embryology: “Ja” 11, “Nein” 9, “Nicht teilgenommen” 2; prostitution and trafficking: “Nein” 19, “Ja” 17, “Nicht teilgenommen” 5, “Enthaltung” 3; organ donation: “Ja” 21, “Nein” 7, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 711 vote(s): with their party's majority 689, against it 22.
-With us or against us, on the 112 recorded vote(s) with a verdict: with us 34, against us 78 (103 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 38, against us 85 (114 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Aktiengesellschaft | DSV A/S, Hedehusene (Dänemark) | Mitglied | bezahlt |  |
 | Aktiengesellschaft | EGS Beteiligungen AG, Zürich | Mitglied | bezahlt |  |
 | Aktiengesellschaft | Rahn AG, Zürich | Präsident(in) | bezahlt |  |
-| Aktiengesellschaft | Siegfried Holding AG, Zofingen | Mitglied | bezahlt |  |
+| Aktiengesellschaft | Siegfried Holding AG | Präsident(in) | bezahlt |  |
 | Aktiengesellschaft | Wenger Vieli AG, Zürich | Mitglied | bezahlt |  |
 | Keine Angaben | Arbeitsgruppe - Ausschuss nukleare Entsorgung | Mitglied | ehrenamtlich |  |
 | Stiftung | Ernst Göhner Stiftung, Zug | Präsident(in) | bezahlt |  |
@@ -106,9 +106,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1124 of 1568 recorded vote(s) (93 absent, 351 excused or on leave), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1100 of 1543 recorded vote(s) (92 absent, 351 excused or on leave), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

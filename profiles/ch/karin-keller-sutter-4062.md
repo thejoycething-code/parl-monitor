@@ -20,6 +20,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 31 Dece
 ## 5CA placement
 
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-14; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-12-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
@@ -31,7 +32,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 31 Dece
 Recorded positions (36): “Ja” 19, “Nein” 6, “Enthaltung” 5, “Präsident” 4, “Entschuldigt” 2.
 By area (every vote): sex-based rights: “Ja” 3, “Entschuldigt” 2, “Präsident” 1; parental rights and education: “Ja” 4; free speech and civil liberties: “Entschuldigt” 1, “Ja” 1; marriage and family: “Ja” 7, “Nein” 6, “Enthaltung” 5, “Präsident” 3; surrogacy and embryology: “Ja” 4; organ donation: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 23, against it 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 4, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

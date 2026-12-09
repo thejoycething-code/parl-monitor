@@ -27,19 +27,19 @@ Party spells, as the source dates them: LDP (29 November 2021 to now).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-06; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 29 November 2021, last 3 December 2026).
+- Recorded at votes in the store: RL (first 29 November 2021, last 8 December 2026).
 
 ## Votes on our ground (359)
 
 Recorded positions (359): “Ja” 210, “Nein” 141, “Nicht teilgenommen” 5, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 20, “Nein” 11; assisted dying: “Nein” 6, “Ja” 3; gender medicine and children: “Ja” 1; conversion practices: “Ja” 1, “Nein” 1; sex-based rights: “Ja” 37, “Nein” 28, “Enthaltung” 3; parental rights and education: “Nein” 20, “Ja” 12; free speech and civil liberties: “Ja” 17, “Nein” 13, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Ja” 15, “Nein” 10, “Nicht teilgenommen” 1; marriage and family: “Ja” 118, “Nein” 55, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 4, “Nein” 2; prostitution and trafficking: “Ja” 20, “Nein” 13, “Enthaltung” 1; organ donation: “Ja” 3, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 351 vote(s): with their party's majority 326, against it 25.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 30, against us 42 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 73 recorded vote(s) with a verdict: with us 31, against us 42 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -114,9 +114,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1565 of 1568 recorded vote(s) (3 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1540 of 1543 recorded vote(s) (3 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

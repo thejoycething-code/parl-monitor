@@ -20,6 +20,7 @@ Party spells, as the source dates them: Lega (5 December 2011 to 1 December 2019
 
 ## 5CA placement
 
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
@@ -36,7 +37,7 @@ Party spells, as the source dates them: Lega (5 December 2011 to 1 December 2019
 Recorded positions (323): “Ja” 183, “Nein” 123, “Enthaltung” 11, “Nicht teilgenommen” 6.
 By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 2, “Nein” 2; conversion practices: “Ja” 2; sex-based rights: “Ja” 22, “Nein” 21, “Enthaltung” 4; parental rights and education: “Ja” 29, “Nein” 25, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 39, “Nein” 17, “Enthaltung” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 12, “Nein” 9, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 65, “Nein” 47, “Enthaltung” 2, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 12, “Nein” 2, “Enthaltung” 1; prostitution and trafficking: “Nein” 14, “Ja” 7, “Enthaltung” 1; organ donation: “Ja” 6, “Enthaltung” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 305 vote(s): with their party's majority 237, against it 68.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 20, against us 12 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 33, against us 23 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

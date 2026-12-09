@@ -28,19 +28,19 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: S (first 2 December 2019, last 3 December 2026).
+- Recorded at votes in the store: S (first 2 December 2019, last 8 December 2026).
 
 ## Votes on our ground (616)
 
 Recorded positions (616): “Ja” 423, “Nein” 170, “Entschuldigt” 8, “Nicht teilgenommen” 8, “Enthaltung” 7.
 By area (every vote): abortion: “Ja” 26, “Nein” 8; assisted dying: “Ja” 8, “Nein” 2, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 10, “Nein” 2, “Entschuldigt” 1; conversion practices: “Ja” 7, “Entschuldigt” 1, “Nein” 1; sex-based rights: “Ja” 69, “Nein” 19, “Entschuldigt” 3; parental rights and education: “Ja” 41, “Nein” 2, “Nicht teilgenommen” 2, “Entschuldigt” 1; free speech and civil liberties: “Ja” 30, “Nein” 8, “Entschuldigt” 1; religious freedom: “Ja” 20, “Nein” 13, “Enthaltung” 4; marriage and family: “Ja” 229, “Nein” 110, “Nicht teilgenommen” 6, “Entschuldigt” 4; surrogacy and embryology: “Ja” 3, “Enthaltung” 2, “Nein” 2; prostitution and trafficking: “Ja” 29, “Nein” 11, “Entschuldigt” 1; organ donation: “Ja” 18, “Nein” 3, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 593 vote(s): with their party's majority 586, against it 7.
-With us or against us, on the 94 recorded vote(s) with a verdict: with us 42, against us 52 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 46, against us 53 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -116,9 +116,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1332 of 1568 recorded vote(s) (46 absent, 190 excused or on leave), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1307 of 1543 recorded vote(s) (46 absent, 190 excused or on leave), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

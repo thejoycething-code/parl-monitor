@@ -41,7 +41,7 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to 9 June
 Recorded positions (460): “Ja” 242, “Nein” 148, “Entschuldigt” 31, “Nicht teilgenommen” 27, “Enthaltung” 12.
 By area (every vote): abortion: “Nein” 7; assisted dying: “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 8, “Nein” 3, “Enthaltung” 1; conversion practices: “Ja” 8; sex-based rights: “Ja” 26, “Entschuldigt” 23, “Nein” 13, “Nicht teilgenommen” 6, “Enthaltung” 1; parental rights and education: “Nein” 16, “Ja” 11, “Nicht teilgenommen” 4, “Enthaltung” 1, “Entschuldigt” 1; free speech and civil liberties: “Ja” 34, “Nein” 16, “Entschuldigt” 4, “Nicht teilgenommen” 4, “Enthaltung” 1; religious freedom: “Nein” 16, “Ja” 9, “Nicht teilgenommen” 4, “Entschuldigt” 1; marriage and family: “Ja” 149, “Nein” 78, “Nicht teilgenommen” 8, “Entschuldigt” 6, “Enthaltung” 4; surrogacy and embryology: “Nein” 4, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 10, “Ja” 2, “Nicht teilgenommen” 1; organ donation: “Ja” 14, “Enthaltung” 3, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 388 vote(s): with their party's majority 344, against it 44.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 13, against us 36 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 14, against us 40 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

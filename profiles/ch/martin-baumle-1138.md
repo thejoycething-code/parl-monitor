@@ -20,27 +20,25 @@ Party spells, as the source dates them: GPS (1 December 2003 to 2 December 2007)
 ## 5CA placement
 
 - abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
-- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 3 December 2007, last 30 September 2011); GL (first 5 December 2011, last 3 December 2026).
+- Recorded at votes in the store: M-E (first 3 December 2007, last 30 September 2011); GL (first 5 December 2011, last 8 December 2026).
 
 ## Votes on our ground (1041)
 
 Recorded positions (1041): “Ja” 592, “Nein” 221, “Nicht teilgenommen” 182, “Enthaltung” 46.
 By area (every vote): abortion: “Ja” 20, “Nein” 11, “Nicht teilgenommen” 5, “Enthaltung” 3; assisted dying: “Ja” 7, “Nein” 7, “Nicht teilgenommen” 3; gender medicine and children: “Ja” 9, “Nicht teilgenommen” 3, “Nein” 2; conversion practices: “Ja” 9, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 91, “Nein” 27, “Nicht teilgenommen” 19, “Enthaltung” 8; parental rights and education: “Ja” 70, “Nein” 21, “Nicht teilgenommen” 19, “Enthaltung” 8; free speech and civil liberties: “Ja” 65, “Nein” 26, “Nicht teilgenommen” 19, “Enthaltung” 1; religious freedom: “Ja” 28, “Nein” 21, “Nicht teilgenommen” 16, “Enthaltung” 2; marriage and family: “Ja” 299, “Nein” 99, “Nicht teilgenommen” 91, “Enthaltung” 22; surrogacy and embryology: “Ja” 15, “Nicht teilgenommen” 6, “Nein” 3, “Enthaltung” 1; prostitution and trafficking: “Ja” 40, “Nicht teilgenommen” 21, “Nein” 12, “Enthaltung” 6; organ donation: “Ja” 27, “Nein” 8, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 755 vote(s): with their party's majority 742, against it 13.
-With us or against us, on the 104 recorded vote(s) with a verdict: with us 38, against us 66 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 141 recorded vote(s) with a verdict: with us 63, against us 78 (132 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,19 +81,18 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (16)
+## Declared interests (15)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Aktiengesellschaft | Airbom Fuels Switzerland AG, Zürich | Präsident(in) | ehrenamtlich |  |
-| Aktiengesellschaft | AXPO | Mitglied | bezahlt |  |
+| Aktiengesellschaft | AXPO Holding AG, Baden | Mitglied | bezahlt |  |
 | Aktiengesellschaft | Bäumle Messungen und Beratungen, Dübendorf | Geschäftsführer(in) | bezahlt |  |
 | Aktiengesellschaft | Bäumle Messungen und Beratungen, Dübendorf | Präsident(in) | ehrenamtlich |  |
 | Aktiengesellschaft | Glattwerk AG | Präsident(in) | bezahlt |  |
 | Einfache Gesellschaft | IG Biomedizinische Forschung und Innovation | Mitglied | bezahlt |  |
 | Keine Angaben | Groupe Mutuel, Groupe de réflexion santé | Mitglied | bezahlt |  |
 | Stiftung | Green Cross Schweiz | Geschäftsführer(in) | bezahlt |  |
-| Stiftung | Innovationspark Zürich/Dübendorf | Mitglied | ehrenamtlich |  |
 | Stiftung | Pensionskasse der Stadt Dübendorf, Dübendorf | Präsident(in) | bezahlt |  |
 | Stiftung | Schweizerische Energiestiftung (SES), Zürich | Mitglied | ehrenamtlich |  |
 | Stiftung | Stiftung Wirtschaft und Ökologie, Schwerzenbach | Mitglied | ehrenamtlich |  |
@@ -108,9 +105,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1327 of 1568 recorded vote(s) (241 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1322 of 1543 recorded vote(s) (221 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

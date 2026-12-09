@@ -43,7 +43,7 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 Recorded positions (519): “Ja” 346, “Nein” 146, “Entschuldigt” 18, “Enthaltung” 7, “Nicht teilgenommen” 2.
 By area (every vote): abortion: “Ja” 17, “Nein” 4, “Entschuldigt” 1; assisted dying: “Ja” 4, “Nein” 2, “Entschuldigt” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 53, “Nein” 18, “Entschuldigt” 1; parental rights and education: “Ja” 20, “Entschuldigt” 10, “Enthaltung” 1, “Nein” 1; free speech and civil liberties: “Ja” 22, “Nein” 7, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 11, “Nein” 10, “Enthaltung” 3; marriage and family: “Ja” 205, “Nein” 97, “Entschuldigt” 4, “Enthaltung” 3, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 25, “Nein” 10, “Enthaltung” 1; organ donation: “Ja” 18, “Nein” 2, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 491 vote(s): with their party's majority 487, against it 4.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 31, against us 41 (60 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 36, against us 42 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,7 +95,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Stiftung | Fondation de la maison de l'absinthe | Präsident(in) | ehrenamtlich |  |
-| Stiftung | Fondation suisse pour paraplégiques | Mitglied | bezahlt |  |
+| Stiftung | Fondation suisse pour paraplégiques | Mitglied | ehrenamtlich |  |
 | Stiftung | Ombudsman de l'Assurance privée et de la SUVA | Mitglied | bezahlt |  |
 | Stiftung | Organisation suisse des patients | Vizepräsident(in) | ehrenamtlich |  |
 | Verein | Asloca neuchâteloise | Mitglied | ehrenamtlich |  |
@@ -107,9 +107,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 664 of 688 recorded vote(s) (24 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 630 of 654 recorded vote(s) (24 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

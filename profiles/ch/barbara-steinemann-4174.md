@@ -27,19 +27,19 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
-- sex-based rights (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- sex-based rights (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: V (first 30 November 2015, last 3 December 2026).
+- Recorded at votes in the store: V (first 30 November 2015, last 8 December 2026).
 
 ## Votes on our ground (780)
 
 Recorded positions (780): “Nein” 416, “Ja” 302, “Nicht teilgenommen” 58, “Enthaltung” 3, “Entschuldigt” 1.
 By area (every vote): abortion: “Nein” 24, “Ja” 8, “Nicht teilgenommen” 2; assisted dying: “Nein” 7, “Ja” 4; gender medicine and children: “Ja” 5, “Nein” 5, “Nicht teilgenommen” 2, “Entschuldigt” 1; conversion practices: “Ja” 5, “Nein” 4, “Entschuldigt” 1; sex-based rights: “Nein” 92, “Ja” 34, “Entschuldigt” 1, “Nicht teilgenommen” 1; parental rights and education: “Nein” 47, “Ja” 13, “Enthaltung” 1; free speech and civil liberties: “Ja” 47, “Nein” 34, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Ja” 27, “Nein” 23, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Nein” 202, “Ja” 157, “Nicht teilgenommen” 47, “Enthaltung” 1; surrogacy and embryology: “Ja” 4, “Nein” 4, “Nicht teilgenommen” 3; prostitution and trafficking: “Nein” 29, “Ja” 14; organ donation: “Ja” 11, “Nein” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 718 vote(s): with their party's majority 694, against it 24.
-With us or against us, on the 130 recorded vote(s) with a verdict: with us 71, against us 59 (121 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 136 recorded vote(s) with a verdict: with us 72, against us 64 (127 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -112,9 +112,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1538 of 1568 recorded vote(s) (30 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1513 of 1543 recorded vote(s) (30 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

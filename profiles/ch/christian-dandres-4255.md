@@ -34,14 +34,14 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 2 December 2019, last 3 December 2026).
+- Recorded at votes in the store: S (first 2 December 2019, last 8 December 2026).
 
 ## Votes on our ground (616)
 
 Recorded positions (616): “Ja” 426, “Nein” 177, “Enthaltung” 6, “Nicht teilgenommen” 6, “Entschuldigt” 1.
 By area (every vote): abortion: “Ja” 25, “Nein” 8, “Nicht teilgenommen” 1; assisted dying: “Ja” 8, “Nein” 3; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 72, “Nein” 19; parental rights and education: “Ja” 44, “Nein” 2; free speech and civil liberties: “Ja” 31, “Nein” 7, “Nicht teilgenommen” 1; religious freedom: “Ja” 21, “Nein” 15, “Enthaltung” 1; marriage and family: “Ja” 226, “Nein” 115, “Enthaltung” 4, “Nicht teilgenommen” 3, “Entschuldigt” 1; surrogacy and embryology: “Ja” 6, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 30, “Nein” 11; organ donation: “Ja” 17, “Nein” 4, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 603 vote(s): with their party's majority 596, against it 7.
-With us or against us, on the 99 recorded vote(s) with a verdict: with us 43, against us 56 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 48, against us 57 (96 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,12 +87,11 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (10)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Einfache Gesellschaft | Etude Zutter, Locciola, Buche & Associés | Gesellschafter(in) | bezahlt |  |
-| Öffentlich-rechtliche Stiftung | Fondation communale immobilière de Lancy (FCIL) | Mitglied | bezahlt |  |
 | Stiftung | Ferienwerk des VPOD | Präsident(in) | ehrenamtlich |  |
 | Stiftung | Sterbekasse des Schweizerischen Verbandes des Personals öffentlicher Dienste (V.P.O.D.) | Präsident(in) | ehrenamtlich |  |
 | Verein | ASLOCA Suisse | Mitglied | ehrenamtlich |  |
@@ -106,9 +105,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1566 of 1568 recorded vote(s) (2 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1541 of 1543 recorded vote(s) (2 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

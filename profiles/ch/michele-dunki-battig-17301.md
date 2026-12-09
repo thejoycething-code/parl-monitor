@@ -28,7 +28,7 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 27 April 2026, last 3 December 2026).
+- Recorded at votes in the store: S (first 27 April 2026, last 8 December 2026).
 
 ## Votes on our ground (26)
 
@@ -87,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Stiftung | Stiftung Frauenhaus Zürich (SFZ) | Präsident(in) | ehrenamtlich |  |
+| Stiftung | Stiftung Frauenhaus Zürich (SFZ) | Co-Präsident(in) | bezahlt |  |
 | Stiftung | Stiftung Gottfried-Keller-Zentrum | Vizepräsident(in) | ehrenamtlich |  |
 | Verein | SP Bezirk Bülach | Mitglied | ehrenamtlich |  |
 | Verein | SP Glattfelden | Mitglied | ehrenamtlich |  |
@@ -97,9 +97,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 901 of 924 recorded vote(s) (23 absent), 2026-04-27 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 906 of 929 recorded vote(s) (23 absent), 2026-04-27 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

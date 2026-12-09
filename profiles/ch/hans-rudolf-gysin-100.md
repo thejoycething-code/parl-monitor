@@ -20,7 +20,11 @@ Party spells, as the source dates them: FDP (30 November 1987 to 4 December 2011
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-18; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-05-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +35,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (102): “Nicht teilgenommen” 56, “Ja” 28, “Nein” 14, “Enthaltung” 2, “Entschuldigt” 2.
 By area (every vote): abortion: “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Enthaltung” 1; sex-based rights: “Nicht teilgenommen” 5, “Ja” 1, “Nein” 1; parental rights and education: “Nicht teilgenommen” 6, “Nein” 5, “Ja” 3, “Entschuldigt” 1; free speech and civil liberties: “Nicht teilgenommen” 7, “Ja” 3, “Entschuldigt” 1; religious freedom: “Ja” 3, “Nicht teilgenommen” 3, “Nein” 1; marriage and family: “Nicht teilgenommen” 27, “Ja” 15, “Nein” 5; surrogacy and embryology: “Ja” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Nicht teilgenommen” 11, “Ja” 3, “Nein” 2; organ donation: “Ja” 3, “Nicht teilgenommen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 39, against it 3.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 3, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,13 +49,13 @@ The latest 20:
 | 28 Sep 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Personenkontrolle. Effizienter Datenzugriff der Sozialversicherungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103206) · bill's areas | marriage and family |
 | 28 Sep 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas | religious freedom |
 | 28 Sep 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Verstärkung der Migrationsaussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103071) · bill's areas | prostitution and trafficking |
-| 17 Jun 2011 | Ja | RL (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
-| 17 Jun 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas | marriage and family |
+| 17 Jun 2011 | Ja | RL (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 17 Jun 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 8 Jun 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter le postulat; on: Überprüfung des Informationskonzepts für Katastrophenfälle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113322) · bill's areas | free speech and civil liberties |
 | 12 Apr 2011 | Enthaltung | RL (at the vote) | [Adopter la motion; on: Streichung des Schwangerschaftsabbruchs aus dem Leistungskatalog der obligatorischen Krankenpflegeversicherung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093525) · bill's areas | abortion |
 | 12 Apr 2011 | Enthaltung | RL (at the vote) | [Adopter la motion; on: Streichung von Geschlechtsumwandlungen aus dem Leistungskatalog](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093524) · bill's areas | gender medicine and children |
-| 18 Mar 2011 | Ja | RL (at the vote) | [Vote final; on: Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100065) · their vote meant: to pass the text “Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 18 Mar 2011 | Nein | RL (at the vote) | [Vote final; on: Ein Kind, eine Zulage](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060476) | marriage and family, tier 2 |
+| 18 Mar 2011 | Ja | RL (at the vote) | [Vote final; on: Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100065) · their vote meant: voting Yes approved the agreement with Liechtenstein on allocating transplant organs, passing it as a whole (read by the free session judge) | organ donation, tier 1 |
+| 18 Mar 2011 | Nein | RL (at the vote) | [Vote final; on: Ein Kind, eine Zulage](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060476) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 17 Mar 2011 | Entschuldigt | RL (at the vote) | [Vote sur l'ensemble; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID ohne Chip zu…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
 | 16 Mar 2011 | Entschuldigt | RL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Entkriminalisierung von Cannabis](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090488) · bill's areas | parental rights and education |
 | 15 Mar 2011 | Nicht teilgenommen | RL (at the vote) | [Proposition de la majorité (donner suite); on: Für einen Elternurlaub](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080330) · bill's areas | marriage and family |

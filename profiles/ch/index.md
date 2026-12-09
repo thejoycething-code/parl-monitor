@@ -1,70 +1,71 @@
 # Switzerland: member profiles
 
-Store read 5 December 2026. 604 member(s) listed (sitting, or with a record), 601 with a record on our ground (a profile each); 1255 vote(s) on our ground in the store.
+Store read 9 December 2026. 605 member(s) listed (sitting, or with a record), 601 with a record on our ground (a profile each); 1255 vote(s) on our ground in the store.
 186 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
 | [Ada Marra](ada-marra-3923.md) | SP | Nationalrat | Waadt | last period ended 3 December 2023 | 842 | 3 |  | 10 area(s) (1 speech, 9 auto) |
-| [Adèle Thorens Goumaz](adele-thorens-goumaz-3907.md) | GRÜNE | Ständerat | Waadt | last period ended 3 December 2023 | 496 | 4 |  | 12 area(s) (1 speech, 11 auto) |
-| [Adrian Amstutz](adrian-amstutz-1135.md) | SVP | Nationalrat | Bern | last period ended 1 December 2019 | 414 | 4 |  | 7 area(s) (1 speech, 6 auto) |
+| [Adèle Thorens Goumaz](adele-thorens-goumaz-3907.md) | GRÜNE | Ständerat | Waadt | last period ended 3 December 2023 | 496 | 4 |  | 16 area(s) (1 speech, 15 auto) |
+| [Adrian Amstutz](adrian-amstutz-1135.md) | SVP | Nationalrat | Bern | last period ended 1 December 2019 | 414 | 4 |  | 9 area(s) (9 auto) |
+| Adrian Schoop | FDP-Liberale | Nationalrat | Aargau |  |  |  |  |  |
 | [Adrian Wüthrich](adrian-wuthrich-4226.md) | SP | Nationalrat | Bern | last period ended 1 December 2019 | 78 | 3 |  | 3 area(s) (3 auto) |
-| [Alain Ribaux](alain-ribaux-4111.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 31 August 2013 | 84 |  |  |  |
+| [Alain Ribaux](alain-ribaux-4111.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 31 August 2013 | 84 |  |  | 4 area(s) (4 auto) |
 | [Albert Rösti](albert-rosti-4100.md) | SVP | Federal Council | Bern | last period ended 31 December 2022 | 651 |  |  | 10 area(s) (10 auto) |
-| [Albert Vitali](albert-vitali-4054.md) | FDP-Liberale | Nationalrat | Luzern | last period ended 12 June 2020 | 337 |  |  | 6 area(s) (6 auto) |
-| [Alec von Graffenried](alec-von-graffenried-3908.md) | GRÜNE | Nationalrat | Bern | last period ended 5 June 2015 | 255 | 4 |  | 2 area(s) (2 speech) |
+| [Albert Vitali](albert-vitali-4054.md) | FDP-Liberale | Nationalrat | Luzern | last period ended 12 June 2020 | 337 |  |  | 8 area(s) (8 auto) |
+| [Alec von Graffenried](alec-von-graffenried-3908.md) | GRÜNE | Nationalrat | Bern | last period ended 5 June 2015 | 255 | 4 |  | 8 area(s) (1 speech, 7 auto) |
 | [Alex Farinelli](alex-farinelli-4259.md) | FDP-Liberale | Nationalrat | Tessin | serving since 2 December 2019 | 616 | 2 |  | 9 area(s) (8 auto) |
 | [Alex Kuprecht](alex-kuprecht-1162.md) | SVP | Ständerat | Schwyz | last period ended 3 December 2023 | 112 |  |  | 6 area(s) (2 speech, 4 auto) |
-| [Alexander Tschäppät](alexander-tschappat-224.md) | SP | Nationalrat | Bern | last period ended 4 May 2018 | 245 |  |  | 4 area(s) (4 auto) |
-| [Alexandre Berthoud](alexandre-berthoud-4330.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 3 December 2023 | 121 |  |  | 9 area(s) (9 auto) |
+| [Alexander Tschäppät](alexander-tschappat-224.md) | SP | Nationalrat | Bern | last period ended 4 May 2018 | 245 |  |  | 7 area(s) (7 auto) |
+| [Alexandre Berthoud](alexandre-berthoud-4330.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 3 December 2023 | 121 |  |  | 8 area(s) (8 auto) |
 | [Alfred Heer](alfred-heer-3887.md) | SVP | Nationalrat | Zürich | last period ended 19 September 2025 | 991 | 6 |  | 10 area(s) (10 auto) |
-| [Alice Glauser-Zufferey](alice-glauser-zufferey-3883.md) | SVP | Nationalrat | Waadt | last period ended 1 December 2019 | 263 | 1 |  | 6 area(s) (6 auto) |
+| [Alice Glauser-Zufferey](alice-glauser-zufferey-3883.md) | SVP | Nationalrat | Waadt | last period ended 1 December 2019 | 263 | 1 |  | 9 area(s) (9 auto) |
 | [Aline Trede](aline-trede-4128.md) | GRÜNE | Nationalrat | Bern | last period ended 31 May 2026 | 763 | 20 |  | 10 area(s) (10 auto) |
 | [Alois Gmür](alois-gmur-4096.md) | M-E | Nationalrat | Schwyz | last period ended 3 December 2023 | 740 | 2 |  | 10 area(s) (2 speech, 8 auto) |
-| [Alois Huber](alois-huber-4317.md) | SVP | Nationalrat | Aargau | serving since 2 March 2020 | 609 |  |  | 11 area(s) (11 auto) |
-| [André Bugnon](andre-bugnon-453.md) | SVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  |  |
-| [André Daguet](andre-daguet-1152.md) | SP | Nationalrat | Bern | last period ended 29 May 2011 | 91 |  |  |  |
-| [André Reymond](andre-reymond-1115.md) | SVP | Nationalrat | Genf | last period ended 4 December 2011 | 102 | 2 |  |  |
-| [Andrea Caroni](andrea-caroni-4075.md) | FDP-Liberale | Ständerat | Appenzell A.-Rh. | serving since 30 November 2015; 1 earlier period(s) from 5 December 2011 | 357 | 10 |  | 9 area(s) (2 speech, 7 auto) |
+| [Alois Huber](alois-huber-4317.md) | SVP | Nationalrat | Aargau | serving since 2 March 2020 | 609 |  |  | 10 area(s) (10 auto) |
+| [André Bugnon](andre-bugnon-453.md) | SVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  | 6 area(s) (6 auto) |
+| [André Daguet](andre-daguet-1152.md) | SP | Nationalrat | Bern | last period ended 29 May 2011 | 91 |  |  | 5 area(s) (5 auto) |
+| [André Reymond](andre-reymond-1115.md) | SVP | Nationalrat | Genf | last period ended 4 December 2011 | 102 | 2 |  | 6 area(s) (6 auto) |
+| [Andrea Caroni](andrea-caroni-4075.md) | FDP-Liberale | Ständerat | Appenzell A.-Rh. | serving since 30 November 2015; 1 earlier period(s) from 5 December 2011 | 357 | 10 |  | 14 area(s) (2 speech, 12 auto) |
 | [Andrea de Meuron](andrea-de-meuron-17404.md) | GRÜNE | Nationalrat | Bern | serving since 1 June 2026 | 18 |  |  | 2 area(s) (2 auto) |
 | [Andrea Gmür-Schönenberger](andrea-gmur-schonenberger-4181.md) | M-E | Ständerat | Luzern | serving since 2 December 2019; 1 earlier period(s) from 30 November 2015 | 337 | 2 |  | 14 area(s) (13 auto) |
-| [Andrea Hämmerle](andrea-hammerle-105.md) | SP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  |  |
+| [Andrea Hämmerle](andrea-hammerle-105.md) | SP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Andrea Martina Geissbühler](andrea-martina-geissbuhler-3880.md) | SVP | Nationalrat | Bern | last period ended 3 December 2023 | 842 | 19 |  | 11 area(s) (5 speech, 6 auto) |
 | [Andrea Zryd](andrea-zryd-10851.md) | SP | Nationalrat | Bern | serving since 4 December 2023 | 199 | 1 |  | 7 area(s) (6 auto) |
 | [Andreas Aebi](andreas-aebi-3867.md) | SVP | Nationalrat | Bern | last period ended 3 December 2023 | 842 |  |  | 9 area(s) (9 auto) |
-| [Andreas Brönnimann](andreas-bronnimann-4014.md) | EDU | Nationalrat | Bern | last period ended 4 December 2011 | 61 | 6 |  |  |
+| [Andreas Brönnimann](andreas-bronnimann-4014.md) | EDU | Nationalrat | Bern | last period ended 4 December 2011 | 61 | 6 |  | 5 area(s) (5 auto) |
 | [Andreas Gafner](andreas-gafner-4263.md) | EDU | Nationalrat | Bern | serving since 2 December 2019 | 616 | 28 |  | 11 area(s) (11 auto) |
 | [Andreas Glarner](andreas-glarner-4161.md) | SVP | Nationalrat | Aargau | serving since 30 November 2015 | 780 | 3 |  | 11 area(s) (11 auto) |
-| [Andreas Gross](andreas-gross-97.md) | SP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 5 |  |  |
+| [Andreas Gross](andreas-gross-97.md) | SP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 5 |  | 5 area(s) (5 auto) |
 | [Andreas Meier](andreas-meier-4333.md) | M-E | Nationalrat | Aargau | serving since 27 February 2023 | 288 |  |  | 9 area(s) (8 auto) |
 | [Andri Silberschmidt](andri-silberschmidt-4290.md) | FDP-Liberale | Nationalrat | Zürich | serving since 2 December 2019 | 616 | 2 |  | 11 area(s) (10 auto) |
-| [Andy Tschümperlin](andy-tschumperlin-3829.md) | SP | Nationalrat | Schwyz | last period ended 29 November 2015 | 261 | 4 |  | 2 area(s) (2 speech) |
-| [Angelo Barrile](angelo-barrile-4203.md) | SP | Nationalrat | Zürich | last period ended 3 December 2023 | 581 | 8 |  | 10 area(s) (10 auto) |
+| [Andy Tschümperlin](andy-tschumperlin-3829.md) | SP | Nationalrat | Schwyz | last period ended 29 November 2015 | 261 | 4 |  | 6 area(s) (2 speech, 4 auto) |
+| [Angelo Barrile](angelo-barrile-4203.md) | SP | Nationalrat | Zürich | last period ended 3 December 2023 | 581 | 8 |  | 11 area(s) (11 auto) |
 | [Anita Fetz](anita-fetz-466.md) | SP | Ständerat | Basel-Stadt | last period ended 1 December 2019 | 41 | 2 |  | 4 area(s) (4 speech) |
-| [Anita Lachenmeier-Thüring](anita-lachenmeier-thuring-3893.md) | GRÜNE | Nationalrat | Basel-Stadt | last period ended 4 December 2011 | 102 |  |  |  |
-| [Anita Thanei](anita-thanei-360.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  |  |
+| [Anita Lachenmeier-Thüring](anita-lachenmeier-thuring-3893.md) | GRÜNE | Nationalrat | Basel-Stadt | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Anita Thanei](anita-thanei-360.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  | 5 area(s) (5 auto) |
 | [Anna Giacometti](anna-giacometti-4265.md) | FDP-Liberale | Nationalrat | Graubünden | last period ended 29 November 2026 | 616 | 3 |  | 10 area(s) (9 auto) |
 | [Anna Rosenwasser](anna-rosenwasser-10824.md) | SP | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 8 |  | 7 area(s) (6 auto) |
-| [Anna-Béatrice Schmaltz](anna-beatrice-schmaltz-17401.md) | GRÜNE | Nationalrat | Zürich | serving since 27 April 2026 | 26 | 3 |  | 6 area(s) (1 speech, 3 auto) |
-| [Anne Mahrer](anne-mahrer-4136.md) | GRÜNE | Nationalrat | Genf | last period ended 29 November 2015 | 66 |  |  | 2 area(s) (2 speech) |
+| [Anna-Béatrice Schmaltz](anna-beatrice-schmaltz-17401.md) | GRÜNE | Nationalrat | Zürich | serving since 27 April 2026 | 26 | 4 |  | 6 area(s) (1 speech, 3 auto) |
+| [Anne Mahrer](anne-mahrer-4136.md) | GRÜNE | Nationalrat | Genf | last period ended 29 November 2015 | 66 |  |  | 5 area(s) (2 speech, 3 auto) |
 | [Anne Seydoux-Christe](anne-seydoux-christe-3920.md) | CVP | Ständerat | Jura | last period ended 1 December 2019 | 41 | 7 |  | 4 area(s) (3 speech, 1 auto) |
-| [Antonio Hodgers](antonio-hodgers-3889.md) | GRÜNE | Nationalrat | Genf | last period ended 26 November 2013 | 195 | 6 |  |  |
+| [Antonio Hodgers](antonio-hodgers-3889.md) | GRÜNE | Nationalrat | Genf | last period ended 26 November 2013 | 195 | 6 |  | 6 area(s) (6 auto) |
 | [Arbër Bullakaj](arber-bullakaj-16902.md) | SP | Nationalrat | St. Gallen | serving since 27 April 2026 | 26 |  |  | 5 area(s) (3 auto) |
-| [Arthur Loepfe](arthur-loepfe-489.md) | CVP | Nationalrat | Appenzell I.-Rh. | last period ended 4 December 2011 | 102 |  |  |  |
-| [Attilio Bignasca](attilio-bignasca-1105.md) | Lega | Nationalrat | Tessin | last period ended 31 December 2009 | 49 |  |  |  |
-| [Balthasar Glättli](balthasar-glattli-4093.md) | GRÜNE | Nationalrat | Zürich | last period ended 26 April 2026 | 913 | 21 |  | 10 area(s) (9 auto) |
+| [Arthur Loepfe](arthur-loepfe-489.md) | CVP | Nationalrat | Appenzell I.-Rh. | last period ended 4 December 2011 | 102 |  |  | 7 area(s) (7 auto) |
+| [Attilio Bignasca](attilio-bignasca-1105.md) | Lega | Nationalrat | Tessin | last period ended 31 December 2009 | 49 |  |  | 2 area(s) (2 auto) |
+| [Balthasar Glättli](balthasar-glattli-4093.md) | GRÜNE | Nationalrat | Zürich | last period ended 26 April 2026 | 913 | 21 |  | 11 area(s) (11 auto) |
 | [Baptiste Hurni](baptiste-hurni-4270.md) | SP | Ständerat | Neuenburg | serving since 4 December 2023; 1 earlier period(s) from 2 December 2019 | 519 | 5 |  | 12 area(s) (12 auto) |
-| [Barbara Gysi](barbara-gysi-4121.md) | SP | Nationalrat | St. Gallen | serving since 12 December 2011 | 939 | 16 |  | 11 area(s) (1 speech, 10 auto) |
+| [Barbara Gysi](barbara-gysi-4121.md) | SP | Nationalrat | St. Gallen | serving since 12 December 2011 | 939 | 16 |  | 11 area(s) (1 speech, 9 auto) |
 | [Barbara Keller-Inhelder](barbara-keller-inhelder-4165.md) | SVP | Nationalrat | St. Gallen | last period ended 1 December 2019 | 164 | 2 |  | 6 area(s) (6 auto) |
 | [Barbara Portmann](barbara-portmann-17101.md) | glp | Nationalrat | Aargau | serving since 1 June 2026 | 18 | 1 |  | 3 area(s) (1 speech, 2 auto) |
 | [Barbara Schaffner](barbara-schaffner-4287.md) | glp | Nationalrat | Zürich | serving since 2 December 2019 | 616 | 2 |  | 10 area(s) (10 auto) |
-| [Barbara Schmid-Federer](barbara-schmid-federer-3904.md) | CVP | Nationalrat | Zürich | last period ended 7 June 2018 | 347 | 19 |  | 6 area(s) (3 speech, 3 auto) |
+| [Barbara Schmid-Federer](barbara-schmid-federer-3904.md) | CVP | Nationalrat | Zürich | last period ended 7 June 2018 | 347 | 19 |  | 8 area(s) (3 speech, 5 auto) |
 | [Barbara Steinemann](barbara-steinemann-4174.md) | SVP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 25 |  | 9 area(s) (1 speech, 8 auto) |
 | [Bastien Girod](bastien-girod-3882.md) | GRÜNE | Nationalrat | Zürich | last period ended 1 December 2024 | 929 | 1 |  | 11 area(s) (11 auto) |
-| [Bea Heim](bea-heim-1156.md) | SP | Nationalrat | Solothurn | last period ended 1 December 2019 | 425 | 23 |  | 8 area(s) (4 speech, 4 auto) |
+| [Bea Heim](bea-heim-1156.md) | SP | Nationalrat | Solothurn | last period ended 1 December 2019 | 425 | 23 |  | 10 area(s) (4 speech, 6 auto) |
 | [Beat Arnold](beat-arnold-4155.md) | SVP | Nationalrat | Uri | last period ended 1 December 2019 | 164 | 1 |  | 5 area(s) (5 auto) |
-| [Beat Flach](beat-flach-4059.md) | glp | Nationalrat | Aargau | last period ended 31 May 2026 | 921 | 11 |  | 11 area(s) (2 speech, 7 auto) |
-| [Beat Jans](beat-jans-4032.md) | SP | Federal Council | Basel-Stadt | last period ended 17 December 2020 | 413 | 1 |  | 7 area(s) (7 auto) |
+| [Beat Flach](beat-flach-4059.md) | glp | Nationalrat | Aargau | last period ended 31 May 2026 | 921 | 11 |  | 10 area(s) (2 speech, 8 auto) |
+| [Beat Jans](beat-jans-4032.md) | SP | Federal Council | Basel-Stadt | last period ended 17 December 2020 | 413 | 1 |  | 9 area(s) (9 auto) |
 | [Beat Rieder](beat-rieder-4204.md) | M-E | Ständerat | Wallis | serving since 30 November 2015 | 198 |  |  | 8 area(s) (7 auto) |
 | [Beat Vonlanthen](beat-vonlanthen-4205.md) | CVP | Ständerat | Freiburg | last period ended 1 December 2019 | 25 |  |  | 3 area(s) (3 auto) |
 | [Beat Walti](beat-walti-4142.md) | FDP-Liberale | Nationalrat | Zürich | serving since 2 June 2014 | 841 | 1 |  | 8 area(s) (7 auto) |
@@ -72,351 +73,351 @@ Store read 5 December 2026. 604 member(s) listed (sitting, or with a record), 60
 | [Benjamin Fischer](benjamin-fischer-4326.md) | SVP | Nationalrat | Zürich | serving since 28 February 2022 | 357 |  |  | 10 area(s) (10 auto) |
 | [Benjamin Giezendanner](benjamin-giezendanner-4266.md) | SVP | Nationalrat | Aargau | serving since 2 December 2019 | 616 |  |  | 10 area(s) (10 auto) |
 | [Benjamin Mühlemann](benjamin-muhlemann-10802.md) | FDP-Liberale | Ständerat | Glarus | serving since 4 December 2023 | 102 |  |  | 4 area(s) (3 auto) |
-| [Benjamin Roduit](benjamin-roduit-4220.md) | M-E | Nationalrat | Wallis | serving since 26 February 2018 | 699 | 19 |  | 11 area(s) (10 auto) |
+| [Benjamin Roduit](benjamin-roduit-4220.md) | M-E | Nationalrat | Wallis | serving since 26 February 2018 | 699 | 19 |  | 10 area(s) (9 auto) |
 | [Benoît Gaillard](benoit-gaillard-15004.md) | SP | Nationalrat | Waadt | serving since 5 May 2025 | 103 | 8 |  | 6 area(s) (5 auto) |
 | [Benoît Genecand](benoit-genecand-4191.md) | FDP-Liberale | Nationalrat | Genf | last period ended 1 December 2019 | 164 |  |  | 6 area(s) (6 auto) |
-| [Bernhard Guhl](bernhard-guhl-4082.md) | BDP | Nationalrat | Aargau | last period ended 1 December 2019 | 323 | 4 |  | 7 area(s) (3 speech, 4 auto) |
+| [Bernhard Guhl](bernhard-guhl-4082.md) | BDP | Nationalrat | Aargau | last period ended 1 December 2019 | 323 | 4 |  | 8 area(s) (3 speech, 5 auto) |
 | [Bettina Balmer](bettina-balmer-10804.md) | FDP-Liberale | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 1 |  | 7 area(s) (6 auto) |
 | [Brenda Tuosto](brenda-tuosto-10825.md) | SP | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 6 |  | 7 area(s) (7 auto) |
-| [Brigit Wyss](brigit-wyss-3913.md) | GRÜNE | Nationalrat | Solothurn | last period ended 4 December 2011 | 102 |  |  |  |
-| [Brigitta M. Gadient](brigitta-m-gadient-273.md) | BDP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  |  |
+| [Brigit Wyss](brigit-wyss-3913.md) | GRÜNE | Nationalrat | Solothurn | last period ended 4 December 2011 | 102 |  |  | 7 area(s) (7 auto) |
+| [Brigitta M. Gadient](brigitta-m-gadient-273.md) | BDP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Brigitte Crottaz](brigitte-crottaz-4219.md) | SP | Nationalrat | Waadt | serving since 26 February 2018 | 699 | 7 |  | 10 area(s) (9 auto) |
-| [Brigitte Häberli-Koller](brigitte-haberli-koller-1106.md) | M-E | Ständerat | Thurgau | serving since 5 December 2011; 1 earlier period(s) from 1 December 2003 | 316 |  |  | 8 area(s) (3 speech, 4 auto) |
-| [Bruno Pezzatti](bruno-pezzatti-4084.md) | FDP-Liberale | Nationalrat | Zug | last period ended 1 December 2019 | 323 | 2 |  | 5 area(s) (5 auto) |
+| [Brigitte Häberli-Koller](brigitte-haberli-koller-1106.md) | M-E | Ständerat | Thurgau | serving since 5 December 2011; 1 earlier period(s) from 1 December 2003 | 316 |  |  | 14 area(s) (3 speech, 10 auto) |
+| [Bruno Pezzatti](bruno-pezzatti-4084.md) | FDP-Liberale | Nationalrat | Zug | last period ended 1 December 2019 | 323 | 2 |  | 6 area(s) (6 auto) |
 | [Bruno Storni](bruno-storni-4312.md) | SP | Nationalrat | Tessin | serving since 2 December 2019 | 616 |  |  | 11 area(s) (10 auto) |
-| [Bruno Walliser](bruno-walliser-4177.md) | SVP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 1 |  | 10 area(s) (10 auto) |
-| [Bruno Zuppiger](bruno-zuppiger-526.md) | SVP | Nationalrat | Zürich | last period ended 10 September 2012 | 142 |  |  |  |
-| [Carlo Sommaruga](carlo-sommaruga-1120.md) | SP | Ständerat | Genf | serving since 2 December 2019; 1 earlier period(s) from 1 December 2003 | 598 | 25 |  | 12 area(s) (1 speech, 11 auto) |
-| [Caspar Baader](caspar-baader-404.md) | SVP | Nationalrat | Basel-Landschaft | last period ended 31 July 2014 | 214 |  |  | 1 area(s) (1 speech) |
-| [Cédric Wermuth](cedric-wermuth-4057.md) | SP | Nationalrat | Aargau | serving since 5 December 2011 | 939 | 19 |  | 9 area(s) (1 speech, 8 auto) |
+| [Bruno Walliser](bruno-walliser-4177.md) | SVP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 1 |  | 9 area(s) (9 auto) |
+| [Bruno Zuppiger](bruno-zuppiger-526.md) | SVP | Nationalrat | Zürich | last period ended 10 September 2012 | 142 |  |  | 6 area(s) (6 auto) |
+| [Carlo Sommaruga](carlo-sommaruga-1120.md) | SP | Ständerat | Genf | serving since 2 December 2019; 1 earlier period(s) from 1 December 2003 | 598 | 25 |  | 14 area(s) (1 speech, 13 auto) |
+| [Caspar Baader](caspar-baader-404.md) | SVP | Nationalrat | Basel-Landschaft | last period ended 31 July 2014 | 214 |  |  | 5 area(s) (1 speech, 4 auto) |
+| [Cédric Wermuth](cedric-wermuth-4057.md) | SP | Nationalrat | Aargau | serving since 5 December 2011 | 939 | 19 |  | 11 area(s) (1 speech, 9 auto) |
 | [Céline Amaudruz](celine-amaudruz-4090.md) | SVP | Nationalrat | Genf | serving since 5 December 2011 | 939 | 15 |  | 9 area(s) (1 speech, 8 auto) |
 | [Céline Vara](celine-vara-4242.md) | GRÜNE | Ständerat | Neuenburg | last period ended 1 June 2025 | 133 | 3 |  | 7 area(s) (7 auto) |
 | [Céline Weber](celine-weber-4323.md) | glp | Nationalrat | Waadt | serving since 29 November 2021 | 359 |  |  | 11 area(s) (9 auto) |
 | [Céline Widmer](celine-widmer-4300.md) | SP | Nationalrat | Zürich | last period ended 26 April 2026 | 590 | 7 |  | 10 area(s) (9 auto) |
-| [Cesla Amarelle](cesla-amarelle-4107.md) | SP | Nationalrat | Waadt | last period ended 14 June 2017 | 229 | 5 |  | 3 area(s) (2 speech, 1 auto) |
-| [Chantal Galladé](chantal-gallade-1125.md) | SP | Nationalrat | Zürich | last period ended 6 December 2018 | 380 | 3 |  | 6 area(s) (3 speech, 3 auto) |
-| [Charles Favre](charles-favre-463.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 4 December 2011 | 102 |  |  |  |
+| [Cesla Amarelle](cesla-amarelle-4107.md) | SP | Nationalrat | Waadt | last period ended 14 June 2017 | 229 | 5 |  | 6 area(s) (2 speech, 4 auto) |
+| [Chantal Galladé](chantal-gallade-1125.md) | SP | Nationalrat | Zürich | last period ended 6 December 2018 | 380 | 3 |  | 10 area(s) (3 speech, 7 auto) |
+| [Charles Favre](charles-favre-463.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Charles Juillard](charles-juillard-4240.md) | M-E | Ständerat | Jura | serving since 2 December 2019 | 173 | 4 |  | 6 area(s) (6 auto) |
-| [Chiara Simoneschi-Cortesi](chiara-simoneschi-cortesi-511.md) | CVP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 | 1 |  |  |
-| [Christa Markwalder](christa-markwalder-1139.md) | FDP-Liberale | Nationalrat | Bern | last period ended 3 December 2023 | 842 | 6 |  | 11 area(s) (11 auto) |
+| [Chiara Simoneschi-Cortesi](chiara-simoneschi-cortesi-511.md) | CVP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 | 1 |  | 3 area(s) (3 auto) |
+| [Christa Markwalder](christa-markwalder-1139.md) | FDP-Liberale | Nationalrat | Bern | last period ended 3 December 2023 | 842 | 6 |  | 10 area(s) (10 auto) |
 | [Christian Dandrès](christian-dandres-4255.md) | SP | Nationalrat | Genf | serving since 2 December 2019 | 616 | 5 |  | 11 area(s) (10 auto) |
 | [Christian Glur](christian-glur-14803.md) | SVP | Nationalrat | Aargau | serving since 16 December 2024 | 110 |  |  | 7 area(s) (6 auto) |
 | [Christian Imark](christian-imark-4164.md) | SVP | Nationalrat | Solothurn | serving since 30 November 2015 | 780 | 3 |  | 9 area(s) (9 auto) |
-| [Christian Levrat](christian-levrat-1150.md) | SP | Ständerat | Freiburg | last period ended 1 October 2021 | 212 |  |  | 5 area(s) (1 speech, 4 auto) |
-| [Christian Lohr](christian-lohr-4118.md) | M-E | Nationalrat | Thurgau | serving since 5 December 2011 | 939 | 4 |  | 9 area(s) (2 speech, 6 auto) |
-| [Christian Lüscher](christian-luscher-3895.md) | FDP-Liberale | Nationalrat | Genf | last period ended 3 December 2023 | 842 |  |  | 11 area(s) (11 auto) |
-| [Christian Miesch](christian-miesch-151.md) | SVP | Nationalrat | Basel-Landschaft | last period ended 29 November 2015 | 149 |  |  |  |
+| [Christian Levrat](christian-levrat-1150.md) | SP | Ständerat | Freiburg | last period ended 1 October 2021 | 212 |  |  | 10 area(s) (1 speech, 9 auto) |
+| [Christian Lohr](christian-lohr-4118.md) | M-E | Nationalrat | Thurgau | serving since 5 December 2011 | 939 | 4 |  | 10 area(s) (2 speech, 7 auto) |
+| [Christian Lüscher](christian-luscher-3895.md) | FDP-Liberale | Nationalrat | Genf | last period ended 3 December 2023 | 842 |  |  | 10 area(s) (10 auto) |
+| [Christian Miesch](christian-miesch-151.md) | SVP | Nationalrat | Basel-Landschaft | last period ended 29 November 2015 | 149 |  |  | 8 area(s) (1 speech, 7 auto) |
 | Christian Rathgeb | FDP-Liberale | Nationalrat | Graubünden | serving since 30 November 2026 |  |  |  |  |
-| [Christian van Singer](christian-van-singer-3924.md) | GRÜNE | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 5 |  | 1 area(s) (1 speech) |
-| [Christian Waber](christian-waber-396.md) | EDU | Nationalrat | Bern | last period ended 31 August 2009 | 41 | 3 |  |  |
+| [Christian van Singer](christian-van-singer-3924.md) | GRÜNE | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 5 |  | 8 area(s) (1 speech, 7 auto) |
+| [Christian Waber](christian-waber-396.md) | EDU | Nationalrat | Bern | last period ended 31 August 2009 | 41 | 3 |  | 1 area(s) (1 auto) |
 | [Christian Wasserfallen](christian-wasserfallen-3912.md) | FDP-Liberale | Nationalrat | Bern | serving since 3 December 2007 | 1041 | 2 |  | 11 area(s) (2 speech, 7 auto) |
 | [Christine Badertscher](christine-badertscher-4246.md) | GRÜNE | Nationalrat | Bern | serving since 2 December 2019 | 616 | 7 |  | 11 area(s) (10 auto) |
 | [Christine Bulliard-Marbach](christine-bulliard-marbach-4101.md) | M-E | Nationalrat | Freiburg | serving since 5 December 2011 | 939 | 17 |  | 10 area(s) (1 speech, 8 auto) |
-| [Christine Egerszegi-Obrist](christine-egerszegi-obrist-316.md) | FDP-Liberale | Ständerat | Aargau | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 speech) |
-| [Christine Goll](christine-goll-94.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Christine Häsler](christine-hasler-4149.md) | GRÜNE | Nationalrat | Bern | last period ended 28 May 2018 | 92 | 2 |  | 4 area(s) (4 auto) |
-| [Christoph Blocher](christoph-blocher-21.md) | SVP | Nationalrat | Zürich | last period ended 31 May 2014 | 98 |  |  |  |
+| [Christine Egerszegi-Obrist](christine-egerszegi-obrist-316.md) | FDP-Liberale | Ständerat | Aargau | last period ended 29 November 2015 | 16 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Christine Goll](christine-goll-94.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 4 |  | 6 area(s) (6 auto) |
+| [Christine Häsler](christine-hasler-4149.md) | GRÜNE | Nationalrat | Bern | last period ended 28 May 2018 | 92 | 2 |  | 3 area(s) (3 auto) |
+| [Christoph Blocher](christoph-blocher-21.md) | SVP | Nationalrat | Zürich | last period ended 31 May 2014 | 98 |  |  | 4 area(s) (4 auto) |
 | [Christoph Eymann](christoph-eymann-74.md) | LDP | Nationalrat | Basel-Stadt | last period ended 28 November 2021 | 421 | 1 |  | 8 area(s) (8 auto) |
-| [Christoph Mörgeli](christoph-morgeli-542.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 2 area(s) (2 speech) |
+| [Christoph Mörgeli](christoph-morgeli-542.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 8 area(s) (2 speech, 6 auto) |
 | [Christoph Riner](christoph-riner-10801.md) | SVP | Nationalrat | Aargau | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (7 auto) |
-| [Christoph von Rotz](christoph-von-rotz-3909.md) | SVP | Nationalrat | Obwalden | last period ended 4 December 2011 | 102 | 1 |  |  |
+| [Christoph von Rotz](christoph-von-rotz-3909.md) | SVP | Nationalrat | Obwalden | last period ended 4 December 2011 | 102 | 1 |  | 6 area(s) (6 auto) |
 | [Christophe Clivaz](christophe-clivaz-4253.md) | GRÜNE | Nationalrat | Wallis | serving since 2 December 2019 | 616 | 5 |  | 11 area(s) (10 auto) |
-| [Christophe Darbellay](christophe-darbellay-1133.md) | CVP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 1 |  | 2 area(s) (2 speech) |
+| [Christophe Darbellay](christophe-darbellay-1133.md) | CVP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 1 |  | 4 area(s) (1 speech, 3 auto) |
 | [Clarence Chollet](clarence-chollet-15304.md) | GRÜNE | Nationalrat | Neuenburg | serving since 2 June 2025 | 67 | 1 |  | 7 area(s) (5 auto) |
 | [Claude Béglé](claude-begle-4182.md) | CVP | Nationalrat | Waadt | last period ended 1 December 2019 | 164 | 8 |  | 4 area(s) (4 auto) |
 | [Claude Hêche](claude-heche-3916.md) | SP | Ständerat | Jura | last period ended 1 December 2019 | 41 |  |  | 3 area(s) (3 auto) |
-| [Claude Janiak](claude-janiak-477.md) | SP | Ständerat | Basel-Landschaft | last period ended 1 December 2019 | 41 | 2 |  | 3 area(s) (2 speech, 1 auto) |
-| [Claude Ruey](claude-ruey-505.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 4 December 2011 | 102 | 2 |  |  |
+| [Claude Janiak](claude-janiak-477.md) | SP | Ständerat | Basel-Landschaft | last period ended 1 December 2019 | 41 | 2 |  | 4 area(s) (2 speech, 2 auto) |
+| [Claude Ruey](claude-ruey-505.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 4 December 2011 | 102 | 2 |  | 2 area(s) (2 auto) |
 | [Claudia Friedl](claudia-friedl-4131.md) | SP | Nationalrat | St. Gallen | last period ended 26 April 2026 | 841 | 24 |  | 11 area(s) (10 auto) |
 | [Claudio Zanetti](claudio-zanetti-4178.md) | SVP | Nationalrat | Zürich | last period ended 1 December 2019 | 164 | 3 |  | 5 area(s) (5 auto) |
-| [Corina Eichenberger-Walther](corina-eichenberger-walther-3875.md) | FDP-Liberale | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 1 |  | 6 area(s) (6 auto) |
+| [Corina Eichenberger-Walther](corina-eichenberger-walther-3875.md) | FDP-Liberale | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 1 |  | 10 area(s) (10 auto) |
 | [Corina Gredig](corina-gredig-4267.md) | glp | Nationalrat | Zürich | serving since 2 December 2019 | 616 | 3 |  | 10 area(s) (10 auto) |
-| [Corrado Pardini](corrado-pardini-4045.md) | SP | Nationalrat | Bern | last period ended 1 December 2019 | 334 | 1 |  | 6 area(s) (6 auto) |
+| [Corrado Pardini](corrado-pardini-4045.md) | SP | Nationalrat | Bern | last period ended 1 December 2019 | 334 | 1 |  | 8 area(s) (8 auto) |
 | [Cyril Aellen](cyril-aellen-10803.md) | FDP-Liberale | Nationalrat | Genf | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
 | [Damian Müller](damian-muller-4207.md) | FDP-Liberale | Ständerat | Luzern | serving since 30 November 2015 | 198 | 8 |  | 8 area(s) (7 auto) |
 | [Damien Cottier](damien-cottier-4254.md) | FDP-Liberale | Nationalrat | Neuenburg | serving since 2 December 2019 | 616 | 4 |  | 9 area(s) (9 auto) |
-| [Daniel Brélaz](daniel-brelaz-724.md) | GRÜNE | Nationalrat | Waadt | last period ended 27 February 2022 | 525 | 2 |  | 8 area(s) (8 auto) |
-| [Daniel Fässler](daniel-fassler-4056.md) | M-E | Ständerat | Appenzell I.-Rh. | serving since 3 June 2019; 1 earlier period(s) from 5 December 2011 | 480 |  |  | 12 area(s) (11 auto) |
+| [Daniel Brélaz](daniel-brelaz-724.md) | GRÜNE | Nationalrat | Waadt | last period ended 27 February 2022 | 525 | 2 |  | 7 area(s) (7 auto) |
+| [Daniel Fässler](daniel-fassler-4056.md) | M-E | Ständerat | Appenzell I.-Rh. | serving since 3 June 2019; 1 earlier period(s) from 5 December 2011 | 480 |  |  | 13 area(s) (12 auto) |
 | [Daniel Frei](daniel-frei-4227.md) | glp | Nationalrat | Zürich | last period ended 1 December 2019 | 45 | 2 |  | 3 area(s) (3 auto) |
-| [Daniel Jositsch](daniel-jositsch-3891.md) | - | Ständerat | Zürich | serving since 8 December 2015; 1 earlier period(s) from 3 December 2007 | 458 | 2 |  | 6 area(s) (1 speech, 5 auto) |
-| [Daniel Ruch](daniel-ruch-4329.md) | FDP-Liberale | Nationalrat | Waadt | serving since 13 June 2022 | 320 |  |  | 10 area(s) (9 auto) |
+| [Daniel Jositsch](daniel-jositsch-3891.md) | - | Ständerat | Zürich | serving since 8 December 2015; 1 earlier period(s) from 3 December 2007 | 458 | 2 |  | 11 area(s) (1 speech, 10 auto) |
+| [Daniel Ruch](daniel-ruch-4329.md) | FDP-Liberale | Nationalrat | Waadt | serving since 13 June 2022 | 320 |  |  | 9 area(s) (8 auto) |
 | [Daniel Sormanni](daniel-sormanni-11404.md) | MCG | Nationalrat | Genf | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (7 auto) |
-| [Daniel Stolz](daniel-stolz-4126.md) | FDP-Liberale | Nationalrat | Basel-Stadt | last period ended 29 November 2015 | 92 |  |  | 1 area(s) (1 speech) |
-| [Daniel Vischer](daniel-vischer-1110.md) | GRÜNE | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 2 area(s) (2 speech) |
-| [Daniela Schneeberger](daniela-schneeberger-4060.md) | FDP-Liberale | Nationalrat | Basel-Landschaft | serving since 5 December 2011 | 939 | 4 |  | 11 area(s) (1 speech, 9 auto) |
+| [Daniel Stolz](daniel-stolz-4126.md) | FDP-Liberale | Nationalrat | Basel-Stadt | last period ended 29 November 2015 | 92 |  |  | 6 area(s) (1 speech, 5 auto) |
+| [Daniel Vischer](daniel-vischer-1110.md) | GRÜNE | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 7 area(s) (1 speech, 6 auto) |
+| [Daniela Schneeberger](daniela-schneeberger-4060.md) | FDP-Liberale | Nationalrat | Basel-Landschaft | serving since 5 December 2011 | 939 | 5 |  | 9 area(s) (1 speech, 7 auto) |
 | [David Roth](david-roth-10821.md) | SP | Nationalrat | Luzern | serving since 4 December 2023 | 199 | 1 |  | 6 area(s) (5 auto) |
 | [David Zuberbühler](david-zuberbuhler-4179.md) | SVP | Nationalrat | Appenzell A.-Rh. | last period ended 19 December 2025 | 743 | 11 |  | 11 area(s) (10 auto) |
 | [Delphine Klopfenstein Broggini](delphine-klopfenstein-broggini-4272.md) | GRÜNE | Nationalrat | Genf | serving since 2 December 2019 | 616 | 15 |  | 10 area(s) (9 auto) |
-| [Denis de la Reussille](denis-de-la-reussille-4201.md) | PdA | Nationalrat | Neuenburg | last period ended 3 December 2023 | 581 | 4 |  | 10 area(s) (10 auto) |
+| [Denis de la Reussille](denis-de-la-reussille-4201.md) | PdA | Nationalrat | Neuenburg | last period ended 3 December 2023 | 581 | 4 |  | 8 area(s) (8 auto) |
 | [Diana Gutjahr](diana-gutjahr-4216.md) | SVP | Nationalrat | Thurgau | serving since 27 November 2017 | 701 | 3 |  | 8 area(s) (8 auto) |
 | [Dick Marty](dick-marty-374.md) | FDP-Liberale | Ständerat | Tessin | last period ended 4 December 2011 |  | 1 |  |  |
-| [Didier Berberat](didier-berberat-305.md) | SP | Ständerat | Neuenburg | last period ended 1 December 2019 | 83 | 4 |  | 3 area(s) (3 auto) |
+| [Didier Berberat](didier-berberat-305.md) | SP | Ständerat | Neuenburg | last period ended 1 December 2019 | 83 | 4 |  | 6 area(s) (6 auto) |
 | [Didier Calame](didier-calame-10850.md) | SVP | Nationalrat | Neuenburg | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (7 auto) |
 | [Dominik Blunschy](dominik-blunschy-10816.md) | M-E | Nationalrat | Schwyz | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (6 auto) |
-| [Dominique Baettig](dominique-baettig-3870.md) | SVP | Nationalrat | Jura | last period ended 4 December 2011 | 102 | 8 |  |  |
-| [Dominique de Buman](dominique-de-buman-1124.md) | CVP | Nationalrat | Freiburg | last period ended 1 December 2019 | 425 |  |  | 5 area(s) (5 auto) |
+| [Dominique Baettig](dominique-baettig-3870.md) | SVP | Nationalrat | Jura | last period ended 4 December 2011 | 102 | 8 |  | 7 area(s) (1 speech, 6 auto) |
+| [Dominique de Buman](dominique-de-buman-1124.md) | CVP | Nationalrat | Freiburg | last period ended 1 December 2019 | 425 |  |  | 8 area(s) (8 auto) |
 | [Doris Fiala](doris-fiala-3877.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 3 December 2023 | 842 | 13 |  | 11 area(s) (3 speech, 8 auto) |
-| [Doris Stump](doris-stump-358.md) | SP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 | 6 |  |  |
+| [Doris Stump](doris-stump-358.md) | SP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 | 6 |  | 3 area(s) (3 auto) |
 | [Duri Campell](duri-campell-4200.md) | BDP | Nationalrat | Graubünden | last period ended 1 December 2019 | 164 | 1 |  | 6 area(s) (6 auto) |
 | [Edgar Bischof](edgar-bischof-16706.md) | SVP | Nationalrat | Appenzell A.-Rh. | serving since 20 March 2026 | 28 |  |  | 4 area(s) (2 auto) |
-| [Edi Engelberger](edi-engelberger-318.md) | FDP-Liberale | Nationalrat | Nidwalden | last period ended 4 December 2011 | 102 |  |  |  |
-| [Edith Graf-Litscher](edith-graf-litscher-1295.md) | SP | Nationalrat | Thurgau | last period ended 30 November 2023 | 842 | 8 |  | 10 area(s) (10 auto) |
+| [Edi Engelberger](edi-engelberger-318.md) | FDP-Liberale | Nationalrat | Nidwalden | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Edith Graf-Litscher](edith-graf-litscher-1295.md) | SP | Nationalrat | Thurgau | last period ended 30 November 2023 | 842 | 8 |  | 11 area(s) (11 auto) |
 | [Elisabeth Baume-Schneider](elisabeth-baume-schneider-4238.md) | SP | Federal Council | Jura | last period ended 9 December 2022 | 51 | 3 |  | 4 area(s) (4 auto) |
-| [Elisabeth Schneider-Schneiter](elisabeth-schneider-schneiter-4040.md) | M-E | Nationalrat | Basel-Landschaft | serving since 29 November 2010 | 961 | 6 |  | 10 area(s) (1 speech, 8 auto) |
-| [Elmar Bigger](elmar-bigger-452.md) | SVP | Nationalrat | St. Gallen | last period ended 4 December 2011 | 102 |  |  |  |
-| [Elvira Bader](elvira-bader-450.md) | CVP | Nationalrat | Solothurn | last period ended 4 December 2011 | 102 |  |  |  |
+| [Elisabeth Schneider-Schneiter](elisabeth-schneider-schneiter-4040.md) | M-E | Nationalrat | Basel-Landschaft | serving since 29 November 2010 | 961 | 6 |  | 11 area(s) (1 speech, 9 auto) |
+| [Elmar Bigger](elmar-bigger-452.md) | SVP | Nationalrat | St. Gallen | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Elvira Bader](elvira-bader-450.md) | CVP | Nationalrat | Solothurn | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Emmanuel Amoos](emmanuel-amoos-4320.md) | SP | Nationalrat | Wallis | serving since 1 June 2021 | 399 | 4 |  | 11 area(s) (10 auto) |
-| [Eric Nussbaumer](eric-nussbaumer-3899.md) | SP | Nationalrat | Basel-Landschaft | last period ended 26 April 2026 | 1015 | 3 |  | 10 area(s) (9 auto) |
-| [Eric Voruz](eric-voruz-3911.md) | SP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  |  |
+| [Eric Nussbaumer](eric-nussbaumer-3899.md) | SP | Nationalrat | Basel-Landschaft | last period ended 26 April 2026 | 1015 | 3 |  | 11 area(s) (10 auto) |
+| [Eric Voruz](eric-voruz-3911.md) | SP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  | 5 area(s) (5 auto) |
 | [Erich Ettlin](erich-ettlin-4206.md) | M-E | Ständerat | Obwalden | serving since 30 November 2015 | 198 | 1 |  | 7 area(s) (6 auto) |
 | [Erich Hess](erich-hess-4163.md) | SVP | Nationalrat | Bern | serving since 30 November 2015 | 780 | 1 |  | 10 area(s) (10 auto) |
-| [Erich von Siebenthal](erich-von-siebenthal-3910.md) | SVP | Nationalrat | Bern | last period ended 3 December 2023 | 842 | 21 |  | 10 area(s) (10 auto) |
+| [Erich von Siebenthal](erich-von-siebenthal-3910.md) | SVP | Nationalrat | Bern | last period ended 3 December 2023 | 842 | 21 |  | 11 area(s) (11 auto) |
 | [Erich Vontobel](erich-vontobel-10838.md) | EDU | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 11 |  | 6 area(s) (5 auto) |
-| [Ernst Schibli](ernst-schibli-820.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 163 |  |  |  |
+| [Ernst Schibli](ernst-schibli-820.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 163 |  |  | 8 area(s) (1 speech, 7 auto) |
 | [Ernst Wandfluh](ernst-wandfluh-10834.md) | SVP | Nationalrat | Bern | serving since 4 December 2023 | 199 |  |  | 8 area(s) (7 auto) |
 | [Estelle Revaz](estelle-revaz-10823.md) | SP | Nationalrat | Genf | serving since 4 December 2023 | 199 | 1 |  | 7 area(s) (6 auto) |
-| [Esther Egger-Wyss](esther-egger-wyss-3874.md) | CVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 | 1 |  |  |
+| [Esther Egger-Wyss](esther-egger-wyss-3874.md) | CVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 | 1 |  | 7 area(s) (1 speech, 6 auto) |
 | [Esther Friedli](esther-friedli-4261.md) | SVP | Ständerat | St. Gallen | serving since 30 May 2023; 1 earlier period(s) from 2 December 2019 | 499 | 4 |  | 13 area(s) (12 auto) |
 | [Eugen David](eugen-david-57.md) | CVP | Ständerat | St. Gallen | last period ended 4 December 2011 |  | 1 |  |  |
 | [Eva Herzog](eva-herzog-4239.md) | SP | Ständerat | Basel-Stadt | serving since 2 December 2019 | 173 | 4 |  | 7 area(s) (7 auto) |
-| [Evi Allemann](evi-allemann-1131.md) | SP | Nationalrat | Bern | last period ended 28 May 2018 | 347 | 2 |  | 4 area(s) (4 auto) |
+| [Evi Allemann](evi-allemann-1131.md) | SP | Nationalrat | Bern | last period ended 28 May 2018 | 347 | 2 |  | 6 area(s) (6 auto) |
 | [Fabian Molina](fabian-molina-4223.md) | SP | Nationalrat | Zürich | serving since 15 March 2018 | 696 | 27 |  | 9 area(s) (9 auto) |
 | [Fabien Fivaz](fabien-fivaz-4260.md) | GRÜNE | Ständerat | Neuenburg | serving since 2 June 2025; 1 earlier period(s) from 2 December 2019 | 589 | 2 |  | 10 area(s) (10 auto) |
 | [Fabienne Stämpfli](fabienne-stampfli-14810.md) | glp | Nationalrat | Bern | serving since 4 March 2025 | 107 | 1 |  | 6 area(s) (4 auto) |
-| [Fabio Abate](fabio-abate-801.md) | FDP-Liberale | Ständerat | Tessin | last period ended 1 December 2019 | 143 |  |  | 3 area(s) (1 speech, 2 auto) |
-| [Fabio Pedrina](fabio-pedrina-499.md) | SP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 |  |  |  |
+| [Fabio Abate](fabio-abate-801.md) | FDP-Liberale | Ständerat | Tessin | last period ended 1 December 2019 | 143 |  |  | 7 area(s) (1 speech, 6 auto) |
+| [Fabio Pedrina](fabio-pedrina-499.md) | SP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Fabio Regazzi](fabio-regazzi-4072.md) | M-E | Ständerat | Tessin | serving since 4 December 2023; 1 earlier period(s) from 5 December 2011 | 842 | 11 |  | 12 area(s) (12 auto) |
 | [Farah Rumy](farah-rumy-11506.md) | SP | Nationalrat | Solothurn | serving since 4 December 2023 | 199 | 6 |  | 6 area(s) (5 auto) |
-| [Fathi Derder](fathi-derder-4079.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 1 December 2019 | 323 | 3 |  | 7 area(s) (2 speech, 5 auto) |
+| [Fathi Derder](fathi-derder-4079.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 1 December 2019 | 323 | 3 |  | 9 area(s) (2 speech, 7 auto) |
 | [Felix Gutzwiller](felix-gutzwiller-471.md) | FDP-Liberale | Ständerat | Zürich | last period ended 7 December 2015 | 16 | 4 |  | 2 area(s) (2 speech) |
-| [Felix Müri](felix-muri-1111.md) | SVP | Nationalrat | Luzern | last period ended 1 December 2019 | 425 | 1 |  | 6 area(s) (1 speech, 5 auto) |
+| [Felix Müri](felix-muri-1111.md) | SVP | Nationalrat | Luzern | last period ended 1 December 2019 | 425 | 1 |  | 10 area(s) (1 speech, 9 auto) |
 | [Felix Wettstein](felix-wettstein-4299.md) | GRÜNE | Nationalrat | Solothurn | last period ended 25 April 2026 | 590 | 1 |  | 10 area(s) (9 auto) |
-| [Filippo Leutenegger](filippo-leutenegger-1113.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 6 May 2014 | 200 | 1 |  |  |
+| [Filippo Leutenegger](filippo-leutenegger-1113.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 6 May 2014 | 200 | 1 |  | 2 area(s) (2 auto) |
 | [Filippo Lombardi](filippo-lombardi-540.md) | CVP | Ständerat | Tessin | last period ended 1 December 2019 | 41 |  |  | 3 area(s) (3 auto) |
 | [Flavia Wasserfallen](flavia-wasserfallen-4224.md) | SP | Ständerat | Bern | serving since 4 December 2023; 1 earlier period(s) from 29 May 2018 | 597 | 9 |  | 14 area(s) (13 auto) |
 | [Florence Brenzikofer](florence-brenzikofer-4315.md) | GRÜNE | Nationalrat | Basel-Landschaft | serving since 9 December 2019 | 616 | 14 |  | 10 area(s) (10 auto) |
-| [Francine John-Calame](francine-john-calame-1293.md) | GRÜNE | Nationalrat | Neuenburg | last period ended 29 November 2015 | 261 | 12 |  |  |
-| [François Pointet](francois-pointet-4279.md) | glp | Nationalrat | Waadt | last period ended 3 December 2023 | 417 | 4 |  | 9 area(s) (9 auto) |
-| [Franz Grüter](franz-gruter-4162.md) | SVP | Nationalrat | Luzern | serving since 30 November 2015 | 780 | 9 |  | 11 area(s) (10 auto) |
+| [Francine John-Calame](francine-john-calame-1293.md) | GRÜNE | Nationalrat | Neuenburg | last period ended 29 November 2015 | 261 | 12 |  | 6 area(s) (1 speech, 5 auto) |
+| [François Pointet](francois-pointet-4279.md) | glp | Nationalrat | Waadt | last period ended 3 December 2023 | 417 | 4 |  | 10 area(s) (10 auto) |
+| [Franz Grüter](franz-gruter-4162.md) | SVP | Nationalrat | Luzern | serving since 30 November 2015 | 780 | 9 |  | 10 area(s) (9 auto) |
 | [Franz Ruppen](franz-ruppen-4170.md) | SVP | Nationalrat | Wallis | last period ended 30 April 2021 | 364 | 2 |  | 7 area(s) (7 auto) |
 | [Franziska Roth](franziska-roth-4283.md) | SP | Ständerat | Solothurn | serving since 4 December 2023; 1 earlier period(s) from 2 December 2019 | 519 | 14 |  | 14 area(s) (13 auto) |
 | [Franziska Ryser](franziska-ryser-4286.md) | GRÜNE | Nationalrat | St. Gallen | serving since 2 December 2019 | 616 | 5 |  | 10 area(s) (10 auto) |
-| [Franziska Teuscher](franziska-teuscher-359.md) | GRÜNE | Nationalrat | Bern | last period ended 3 March 2013 | 174 | 2 |  |  |
+| [Franziska Teuscher](franziska-teuscher-359.md) | GRÜNE | Nationalrat | Bern | last period ended 3 March 2013 | 174 | 2 |  | 7 area(s) (7 auto) |
 | [Frédéric Borloz](frederic-borloz-4188.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 9 June 2022 | 460 |  |  | 10 area(s) (10 auto) |
-| [Fulvio Pelli](fulvio-pelli-345.md) | FDP-Liberale | Nationalrat | Tessin | last period ended 6 March 2014 | 198 |  |  | 1 area(s) (1 speech) |
-| [Gabi Huber](gabi-huber-1103.md) | FDP-Liberale | Nationalrat | Uri | last period ended 29 November 2015 | 261 |  |  | 1 area(s) (1 speech) |
+| [Fulvio Pelli](fulvio-pelli-345.md) | FDP-Liberale | Nationalrat | Tessin | last period ended 6 March 2014 | 198 |  |  | 7 area(s) (1 speech, 6 auto) |
+| [Gabi Huber](gabi-huber-1103.md) | FDP-Liberale | Nationalrat | Uri | last period ended 29 November 2015 | 261 |  |  | 7 area(s) (1 speech, 6 auto) |
 | [Gabriela Suter](gabriela-suter-4295.md) | SP | Nationalrat | Aargau | serving since 2 December 2019 | 616 | 3 |  | 10 area(s) (10 auto) |
-| [Georges Theiler](georges-theiler-361.md) | FDP-Liberale | Ständerat | Luzern | last period ended 29 November 2015 | 118 |  |  |  |
+| [Georges Theiler](georges-theiler-361.md) | FDP-Liberale | Ständerat | Luzern | last period ended 29 November 2015 | 118 |  |  | 8 area(s) (8 auto) |
 | [Géraldine Marchand-Balet](geraldine-marchand-balet-4183.md) | CVP | Nationalrat | Wallis | last period ended 1 December 2019 | 164 | 4 |  | 6 area(s) (6 auto) |
 | [Géraldine Savary](geraldine-savary-1148.md) | SP | Ständerat | Waadt | last period ended 1 December 2019 | 41 | 6 |  | 3 area(s) (2 speech, 1 auto) |
 | [Gerhard Andrey](gerhard-andrey-4245.md) | GRÜNE | Nationalrat | Freiburg | serving since 2 December 2019 | 616 | 11 |  | 10 area(s) (9 auto) |
-| [Gerhard Pfister](gerhard-pfister-1109.md) | M-E | Nationalrat | Zug | serving since 1 December 2003 | 1041 | 5 |  | 9 area(s) (1 speech, 7 auto) |
-| [Geri Müller](geri-muller-1112.md) | GRÜNE | Nationalrat | Aargau | last period ended 29 November 2015 | 261 | 3 |  |  |
+| [Gerhard Pfister](gerhard-pfister-1109.md) | M-E | Nationalrat | Zug | serving since 1 December 2003 | 1041 | 5 |  | 11 area(s) (1 speech, 9 auto) |
+| [Geri Müller](geri-muller-1112.md) | GRÜNE | Nationalrat | Aargau | last period ended 29 November 2015 | 261 | 3 |  | 7 area(s) (7 auto) |
 | [Giorgio Fonio](giorgio-fonio-11505.md) | M-E | Nationalrat | Tessin | serving since 4 December 2023 | 199 | 4 |  | 6 area(s) (4 auto) |
-| [Giovanni Merlini](giovanni-merlini-4140.md) | FDP-Liberale | Nationalrat | Tessin | last period ended 1 December 2019 | 227 | 1 |  | 5 area(s) (5 auto) |
-| [Gregor Rutz](gregor-rutz-4125.md) | SVP | Nationalrat | Zürich | serving since 26 November 2012 | 872 | 7 |  | 10 area(s) (1 speech, 9 auto) |
+| [Giovanni Merlini](giovanni-merlini-4140.md) | FDP-Liberale | Nationalrat | Tessin | last period ended 1 December 2019 | 227 | 1 |  | 7 area(s) (7 auto) |
+| [Gregor Rutz](gregor-rutz-4125.md) | SVP | Nationalrat | Zürich | serving since 26 November 2012 | 872 | 7 |  | 11 area(s) (1 speech, 10 auto) |
 | [Greta Gysin](greta-gysin-4268.md) | GRÜNE | Nationalrat | Tessin | serving since 2 December 2019 | 616 | 27 |  | 10 area(s) (10 auto) |
-| [Guillaume Barazzone](guillaume-barazzone-4138.md) | CVP | Nationalrat | Genf | last period ended 1 December 2019 | 229 | 1 |  | 5 area(s) (5 auto) |
-| [Guy Parmelin](guy-parmelin-1108.md) | SVP | Federal Council | Waadt | last period ended 31 December 2015 | 264 |  |  |  |
+| [Guillaume Barazzone](guillaume-barazzone-4138.md) | CVP | Nationalrat | Genf | last period ended 1 December 2019 | 229 | 1 |  | 7 area(s) (7 auto) |
+| [Guy Parmelin](guy-parmelin-1108.md) | SVP | Federal Council | Waadt | last period ended 31 December 2015 | 264 |  |  | 6 area(s) (6 auto) |
 | [Hannes Germann](hannes-germann-825.md) | SVP | Ständerat | Schaffhausen | serving since 16 September 2002 | 214 | 2 |  | 7 area(s) (1 speech, 5 auto) |
-| [Hans Altherr](hans-altherr-1256.md) | FDP-Liberale | Ständerat | Appenzell A.-Rh. | last period ended 29 November 2015 | 16 | 2 |  | 1 area(s) (1 speech) |
-| [Hans Egloff](hans-egloff-4110.md) | SVP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 |  |  | 5 area(s) (5 auto) |
-| [Hans Fehr](hans-fehr-319.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 8 |  |  |
-| [Hans Grunder](hans-grunder-3886.md) | BDP | Nationalrat | Bern | last period ended 1 December 2019 | 425 |  |  | 5 area(s) (5 auto) |
-| [Hans Hess](hans-hess-409.md) | FDP-Liberale | Ständerat | Obwalden | last period ended 29 November 2015 | 16 |  |  |  |
+| [Hans Altherr](hans-altherr-1256.md) | FDP-Liberale | Ständerat | Appenzell A.-Rh. | last period ended 29 November 2015 | 16 | 2 |  | 2 area(s) (2 auto) |
+| [Hans Egloff](hans-egloff-4110.md) | SVP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 |  |  | 8 area(s) (8 auto) |
+| [Hans Fehr](hans-fehr-319.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 8 |  | 8 area(s) (8 auto) |
+| [Hans Grunder](hans-grunder-3886.md) | BDP | Nationalrat | Bern | last period ended 1 December 2019 | 425 |  |  | 7 area(s) (7 auto) |
+| [Hans Hess](hans-hess-409.md) | FDP-Liberale | Ständerat | Obwalden | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 auto) |
 | [Hans Jörg Rüegsegger](hans-jorg-ruegsegger-10852.md) | SVP | Nationalrat | Bern | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
-| [Hans Kaufmann](hans-kaufmann-479.md) | SVP | Nationalrat | Zürich | last period ended 4 May 2014 | 200 | 3 |  |  |
-| [Hans Killer](hans-killer-3892.md) | SVP | Nationalrat | Aargau | last period ended 29 November 2015 | 261 |  |  |  |
-| [Hans Rudolf Gysin](hans-rudolf-gysin-100.md) | FDP-Liberale | Nationalrat | Basel-Landschaft | last period ended 4 December 2011 | 102 |  |  |  |
-| [Hans Rutschmann](hans-rutschmann-1233.md) | SVP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 |  |  |  |
-| [Hans Stöckli](hans-stockli-1267.md) | SP | Ständerat | Bern | last period ended 3 December 2023 | 214 | 6 |  | 8 area(s) (1 speech, 7 auto) |
+| [Hans Kaufmann](hans-kaufmann-479.md) | SVP | Nationalrat | Zürich | last period ended 4 May 2014 | 200 | 3 |  | 4 area(s) (4 auto) |
+| [Hans Killer](hans-killer-3892.md) | SVP | Nationalrat | Aargau | last period ended 29 November 2015 | 261 |  |  | 8 area(s) (8 auto) |
+| [Hans Rudolf Gysin](hans-rudolf-gysin-100.md) | FDP-Liberale | Nationalrat | Basel-Landschaft | last period ended 4 December 2011 | 102 |  |  | 4 area(s) (4 auto) |
+| [Hans Rutschmann](hans-rutschmann-1233.md) | SVP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 |  |  | 7 area(s) (7 auto) |
+| [Hans Stöckli](hans-stockli-1267.md) | SP | Ständerat | Bern | last period ended 3 December 2023 | 214 | 6 |  | 14 area(s) (1 speech, 13 auto) |
 | [Hans Wicki](hans-wicki-4152.md) | FDP-Liberale | Ständerat | Nidwalden | serving since 30 November 2015 | 198 |  |  | 7 area(s) (6 auto) |
-| [Hans Widmer](hans-widmer-390.md) | SP | Nationalrat | Luzern | last period ended 30 May 2010 | 61 | 3 |  |  |
-| [Hans-Jürg Fehr](hans-jurg-fehr-464.md) | SP | Nationalrat | Schaffhausen | last period ended 8 September 2013 | 186 | 2 |  | 1 area(s) (1 speech) |
+| [Hans Widmer](hans-widmer-390.md) | SP | Nationalrat | Luzern | last period ended 30 May 2010 | 61 | 3 |  | 4 area(s) (4 auto) |
+| [Hans-Jürg Fehr](hans-jurg-fehr-464.md) | SP | Nationalrat | Schaffhausen | last period ended 8 September 2013 | 186 | 2 |  | 6 area(s) (1 speech, 5 auto) |
 | [Hans-Peter Portmann](hans-peter-portmann-4141.md) | FDP-Liberale | Nationalrat | Zürich | serving since 7 May 2014 | 841 | 4 |  | 9 area(s) (9 auto) |
 | [Hans-Ueli Vogt](hans-ueli-vogt-4176.md) | SVP | Nationalrat | Zürich | last period ended 31 December 2021 | 423 | 2 |  | 9 area(s) (9 auto) |
 | [Hans-Ulrich Bigler](hans-ulrich-bigler-4209.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 1 December 2019 | 164 | 1 |  | 6 area(s) (6 auto) |
 | [Hansjörg Brunner](hansjorg-brunner-4215.md) | FDP-Liberale | Nationalrat | Thurgau | last period ended 1 December 2019 | 85 |  |  | 4 area(s) (4 auto) |
-| [Hansjörg Hassler](hansjorg-hassler-473.md) | BDP | Nationalrat | Graubünden | last period ended 29 November 2015 | 261 |  |  | 1 area(s) (1 speech) |
-| [Hansjörg Knecht](hansjorg-knecht-4114.md) | SVP | Ständerat | Aargau | last period ended 3 December 2023 | 394 |  |  | 9 area(s) (1 speech, 8 auto) |
-| [Hansjörg Walter](hansjorg-walter-519.md) | SVP | Nationalrat | Thurgau | last period ended 26 November 2017 | 340 |  |  | 5 area(s) (5 auto) |
+| [Hansjörg Hassler](hansjorg-hassler-473.md) | BDP | Nationalrat | Graubünden | last period ended 29 November 2015 | 261 |  |  | 8 area(s) (1 speech, 7 auto) |
+| [Hansjörg Knecht](hansjorg-knecht-4114.md) | SVP | Ständerat | Aargau | last period ended 3 December 2023 | 394 |  |  | 10 area(s) (1 speech, 9 auto) |
+| [Hansjörg Walter](hansjorg-walter-519.md) | SVP | Nationalrat | Thurgau | last period ended 26 November 2017 | 340 |  |  | 6 area(s) (6 auto) |
 | [Hansruedi Stadler](hansruedi-stadler-531.md) | CVP | Ständerat | Uri | last period ended 31 May 2010 |  | 1 |  |  |
-| [Hansruedi Wandfluh](hansruedi-wandfluh-520.md) | SVP | Nationalrat | Bern | last period ended 31 December 2014 | 236 |  |  |  |
+| [Hansruedi Wandfluh](hansruedi-wandfluh-520.md) | SVP | Nationalrat | Bern | last period ended 31 December 2014 | 236 |  |  | 7 area(s) (7 auto) |
 | [Hasan Candan](hasan-candan-10828.md) | SP | Nationalrat | Luzern | serving since 4 December 2023 | 199 | 1 |  | 7 area(s) (6 auto) |
 | [Heidi Z'graggen](heidi-z-graggen-4243.md) | M-E | Ständerat | Uri | serving since 2 December 2019 | 173 | 1 |  | 7 area(s) (6 auto) |
-| [Heinz Brand](heinz-brand-4067.md) | SVP | Nationalrat | Graubünden | last period ended 1 December 2019 | 323 | 1 |  | 5 area(s) (5 auto) |
+| [Heinz Brand](heinz-brand-4067.md) | SVP | Nationalrat | Graubünden | last period ended 1 December 2019 | 323 | 1 |  | 6 area(s) (6 auto) |
 | [Heinz Siegenthaler](heinz-siegenthaler-4146.md) | M-E | Nationalrat | Bern | last period ended 3 December 2023 | 538 | 1 |  | 9 area(s) (9 auto) |
 | [Heinz Theiler](heinz-theiler-10808.md) | FDP-Liberale | Nationalrat | Schwyz | serving since 4 December 2023 | 199 | 5 |  | 6 area(s) (5 auto) |
 | [Hermann Hess](hermann-hess-4192.md) | FDP-Liberale | Nationalrat | Thurgau | last period ended 26 November 2017 | 79 |  |  | 4 area(s) (4 auto) |
-| [Hildegard Fässler-Osterwalder](hildegard-fassler-osterwalder-395.md) | SP | Nationalrat | St. Gallen | last period ended 3 March 2013 | 174 | 4 |  | 1 area(s) (1 speech) |
-| [Hugo Fasel](hugo-fasel-76.md) | CSP | Nationalrat | Freiburg | last period ended 30 November 2008 | 12 | 1 |  |  |
-| [Hugues Hiltpold](hugues-hiltpold-3888.md) | FDP-Liberale | Nationalrat | Genf | last period ended 1 December 2019 | 425 | 10 |  | 6 area(s) (1 speech, 5 auto) |
-| [Ida Glanzmann-Hunkeler](ida-glanzmann-hunkeler-1337.md) | M-E | Nationalrat | Luzern | last period ended 3 December 2023 | 842 | 7 |  | 9 area(s) (2 speech, 7 auto) |
-| [Ignazio Cassis](ignazio-cassis-3828.md) | FDP-Liberale | Federal Council | Tessin | last period ended 31 October 2017 | 340 | 2 |  | 4 area(s) (4 auto) |
+| [Hildegard Fässler-Osterwalder](hildegard-fassler-osterwalder-395.md) | SP | Nationalrat | St. Gallen | last period ended 3 March 2013 | 174 | 4 |  | 7 area(s) (7 auto) |
+| [Hugo Fasel](hugo-fasel-76.md) | CSP | Nationalrat | Freiburg | last period ended 30 November 2008 | 12 | 1 |  | 1 area(s) (1 auto) |
+| [Hugues Hiltpold](hugues-hiltpold-3888.md) | FDP-Liberale | Nationalrat | Genf | last period ended 1 December 2019 | 425 | 10 |  | 8 area(s) (1 speech, 7 auto) |
+| [Ida Glanzmann-Hunkeler](ida-glanzmann-hunkeler-1337.md) | M-E | Nationalrat | Luzern | last period ended 3 December 2023 | 842 | 7 |  | 11 area(s) (2 speech, 9 auto) |
+| [Ignazio Cassis](ignazio-cassis-3828.md) | FDP-Liberale | Federal Council | Tessin | last period ended 31 October 2017 | 340 | 2 |  | 7 area(s) (7 auto) |
 | [Irène Kälin](irene-kalin-4218.md) | GRÜNE | Nationalrat | Aargau | serving since 27 November 2017 | 701 | 3 |  | 11 area(s) (10 auto) |
 | [Isabelle Chappuis](isabelle-chappuis-10817.md) | M-E | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 6 |  | 7 area(s) (6 auto) |
 | [Isabelle Chassot](isabelle-chassot-4325.md) | M-E | Ständerat | Freiburg | serving since 29 November 2021 | 140 | 1 |  | 7 area(s) (6 auto) |
 | [Isabelle Chevalley](isabelle-chevalley-4108.md) | glp | Nationalrat | Waadt | last period ended 28 November 2021 | 580 | 5 |  | 10 area(s) (6 speech, 4 auto) |
-| [Isabelle Moret](isabelle-moret-1346.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 9 June 2022 | 721 | 8 |  | 10 area(s) (1 speech, 9 auto) |
+| [Isabelle Moret](isabelle-moret-1346.md) | FDP-Liberale | Nationalrat | Waadt | last period ended 9 June 2022 | 721 | 8 |  | 9 area(s) (1 speech, 8 auto) |
 | [Isabelle Pasquier-Eichenberger](isabelle-pasquier-eichenberger-4308.md) | GRÜNE | Nationalrat | Genf | last period ended 3 December 2023 | 417 | 4 |  | 10 area(s) (10 auto) |
-| [Isidor Baumann](isidor-baumann-4088.md) | CVP | Ständerat | Uri | last period ended 1 December 2019 | 41 | 1 |  | 3 area(s) (3 auto) |
+| [Isidor Baumann](isidor-baumann-4088.md) | CVP | Ständerat | Uri | last period ended 1 December 2019 | 41 | 1 |  | 4 area(s) (4 auto) |
 | [Islam Alijaj](islam-alijaj-10812.md) | SP | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (6 auto) |
 | [Ivo Bischofberger](ivo-bischofberger-3831.md) | CVP | Ständerat | Appenzell I.-Rh. | last period ended 2 June 2019 | 36 | 1 |  | 2 area(s) (1 speech, 1 auto) |
-| [J. Alexander Baumann](j-alexander-baumann-304.md) | SVP | Nationalrat | Thurgau | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Jacqueline Badran](jacqueline-badran-4058.md) | SP | Nationalrat | Zürich | serving since 5 December 2011 | 939 | 3 |  | 10 area(s) (10 auto) |
+| [J. Alexander Baumann](j-alexander-baumann-304.md) | SVP | Nationalrat | Thurgau | last period ended 4 December 2011 | 102 | 4 |  | 5 area(s) (5 auto) |
+| [Jacqueline Badran](jacqueline-badran-4058.md) | SP | Nationalrat | Zürich | serving since 5 December 2011 | 939 | 3 |  | 9 area(s) (9 auto) |
 | [Jacqueline de Quattro](jacqueline-de-quattro-4257.md) | FDP-Liberale | Nationalrat | Waadt | serving since 2 December 2019 | 616 | 20 |  | 10 area(s) (9 auto) |
-| [Jacqueline Fehr](jacqueline-fehr-405.md) | SP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 22 |  | 1 area(s) (1 speech) |
+| [Jacqueline Fehr](jacqueline-fehr-405.md) | SP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 22 |  | 7 area(s) (1 speech, 6 auto) |
 | [Jacques Bourgeois](jacques-bourgeois-3872.md) | FDP-Liberale | Nationalrat | Freiburg | last period ended 3 December 2023 | 842 | 1 |  | 10 area(s) (10 auto) |
-| [Jacques Neirynck](jacques-neirynck-498.md) | CVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  | 3 area(s) (3 speech) |
+| [Jacques Neirynck](jacques-neirynck-498.md) | CVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 | 1 |  | 8 area(s) (2 speech, 6 auto) |
 | [Jacques Nicolet](jacques-nicolet-4168.md) | SVP | Nationalrat | Waadt | serving since 30 November 2015 | 780 | 5 |  | 11 area(s) (11 auto) |
-| [Jacques-André Maire](jacques-andre-maire-4018.md) | SP | Nationalrat | Neuenburg | last period ended 1 December 2019 | 383 | 4 |  | 6 area(s) (1 speech, 5 auto) |
-| [Jakob Büchler](jakob-buchler-1104.md) | CVP | Nationalrat | St. Gallen | last period ended 8 March 2018 | 345 | 1 |  | 5 area(s) (5 auto) |
+| [Jacques-André Maire](jacques-andre-maire-4018.md) | SP | Nationalrat | Neuenburg | last period ended 1 December 2019 | 383 | 4 |  | 10 area(s) (1 speech, 9 auto) |
+| [Jakob Büchler](jakob-buchler-1104.md) | CVP | Nationalrat | St. Gallen | last period ended 8 March 2018 | 345 | 1 |  | 9 area(s) (9 auto) |
 | [Jakob Stark](jakob-stark-4241.md) | SVP | Ständerat | Thurgau | serving since 2 December 2019 | 173 | 2 |  | 8 area(s) (7 auto) |
-| [Jasmin Hutter-Hutter](jasmin-hutter-hutter-1121.md) | SVP | Nationalrat | St. Gallen | last period ended 31 December 2009 | 49 |  |  |  |
-| [Jean Christophe Schwaab](jean-christophe-schwaab-4115.md) | SP | Nationalrat | Waadt | last period ended 31 December 2017 | 240 | 2 |  | 5 area(s) (2 speech, 3 auto) |
-| [Jean Henri Dunant](jean-henri-dunant-460.md) | SVP | Nationalrat | Basel-Stadt | last period ended 6 November 2010 | 80 |  |  |  |
+| [Jasmin Hutter-Hutter](jasmin-hutter-hutter-1121.md) | SVP | Nationalrat | St. Gallen | last period ended 31 December 2009 | 49 |  |  | 3 area(s) (3 auto) |
+| [Jean Christophe Schwaab](jean-christophe-schwaab-4115.md) | SP | Nationalrat | Waadt | last period ended 31 December 2017 | 240 | 2 |  | 7 area(s) (2 speech, 5 auto) |
+| [Jean Henri Dunant](jean-henri-dunant-460.md) | SVP | Nationalrat | Basel-Stadt | last period ended 6 November 2010 | 80 |  |  | 2 area(s) (2 auto) |
 | [Jean Tschopp](jean-tschopp-10827.md) | SP | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 10 |  | 7 area(s) (6 auto) |
-| [Jean-Charles Rielle](jean-charles-rielle-3903.md) | SP | Nationalrat | Genf | last period ended 4 December 2011 | 102 |  |  |  |
-| [Jean-Claude Rennwald](jean-claude-rennwald-349.md) | SP | Nationalrat | Jura | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Jean-François Rime](jean-francois-rime-1119.md) | SVP | Nationalrat | Freiburg | last period ended 1 December 2019 | 425 |  |  | 4 area(s) (4 auto) |
-| [Jean-François Steiert](jean-francois-steiert-3865.md) | SP | Nationalrat | Freiburg | last period ended 26 February 2017 | 293 | 4 |  | 5 area(s) (2 speech, 3 auto) |
+| [Jean-Charles Rielle](jean-charles-rielle-3903.md) | SP | Nationalrat | Genf | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Jean-Claude Rennwald](jean-claude-rennwald-349.md) | SP | Nationalrat | Jura | last period ended 4 December 2011 | 102 | 4 |  | 4 area(s) (4 auto) |
+| [Jean-François Rime](jean-francois-rime-1119.md) | SVP | Nationalrat | Freiburg | last period ended 1 December 2019 | 425 |  |  | 9 area(s) (9 auto) |
+| [Jean-François Steiert](jean-francois-steiert-3865.md) | SP | Nationalrat | Freiburg | last period ended 26 February 2017 | 293 | 4 |  | 8 area(s) (2 speech, 6 auto) |
 | [Jean-Luc Addor](jean-luc-addor-4154.md) | SVP | Nationalrat | Wallis | serving since 30 November 2015 | 780 | 36 |  | 11 area(s) (11 auto) |
-| [Jean-Paul Gschwind](jean-paul-gschwind-4087.md) | M-E | Nationalrat | Jura | last period ended 3 December 2023 | 740 |  |  | 9 area(s) (1 speech, 8 auto) |
+| [Jean-Paul Gschwind](jean-paul-gschwind-4087.md) | M-E | Nationalrat | Jura | last period ended 3 December 2023 | 740 |  |  | 10 area(s) (1 speech, 9 auto) |
 | [Jean-Pierre Gallati](jean-pierre-gallati-4264.md) | SVP | Nationalrat | Aargau | last period ended 1 March 2020 | 7 |  |  | 1 area(s) (1 auto) |
-| [Jean-Pierre Graber](jean-pierre-graber-3884.md) | SVP | Nationalrat | Bern | last period ended 29 November 2015 | 127 | 8 |  |  |
-| [Jean-Pierre Grin](jean-pierre-grin-3885.md) | SVP | Nationalrat | Waadt | last period ended 3 December 2023 | 842 | 5 |  | 9 area(s) (2 speech, 7 auto) |
-| [Jean-René Fournier](jean-rene-fournier-3915.md) | CVP | Ständerat | Wallis | last period ended 1 December 2019 | 41 |  |  | 1 area(s) (1 speech) |
-| [Jean-René Germanier](jean-rene-germanier-1117.md) | FDP-Liberale | Nationalrat | Wallis | last period ended 29 November 2015 | 261 |  |  | 1 area(s) (1 speech) |
+| [Jean-Pierre Graber](jean-pierre-graber-3884.md) | SVP | Nationalrat | Bern | last period ended 29 November 2015 | 127 | 8 |  | 6 area(s) (1 speech, 5 auto) |
+| [Jean-Pierre Grin](jean-pierre-grin-3885.md) | SVP | Nationalrat | Waadt | last period ended 3 December 2023 | 842 | 5 |  | 8 area(s) (2 speech, 6 auto) |
+| [Jean-René Fournier](jean-rene-fournier-3915.md) | CVP | Ständerat | Wallis | last period ended 1 December 2019 | 41 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Jean-René Germanier](jean-rene-germanier-1117.md) | FDP-Liberale | Nationalrat | Wallis | last period ended 29 November 2015 | 261 |  |  | 6 area(s) (1 speech, 5 auto) |
 | [Jessica Jaccoud](jessica-jaccoud-10820.md) | SP | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 10 |  | 9 area(s) (2 speech, 6 auto) |
-| [Joachim Eder](joachim-eder-4064.md) | FDP-Liberale | Ständerat | Zug | last period ended 1 December 2019 | 41 | 2 |  | 4 area(s) (1 speech, 3 auto) |
-| [Johann N. Schneider-Ammann](johann-n-schneider-ammann-508.md) | FDP-Liberale | Federal Council | Bern | last period ended 31 October 2010 | 80 |  |  |  |
+| [Joachim Eder](joachim-eder-4064.md) | FDP-Liberale | Ständerat | Zug | last period ended 1 December 2019 | 41 | 2 |  | 4 area(s) (4 auto) |
+| [Johann N. Schneider-Ammann](johann-n-schneider-ammann-508.md) | FDP-Liberale | Federal Council | Bern | last period ended 31 October 2010 | 80 |  |  | 3 area(s) (3 auto) |
 | [Johanna Gapany](johanna-gapany-4306.md) | FDP-Liberale | Ständerat | Freiburg | serving since 2 December 2019 | 173 | 1 |  | 7 area(s) (6 auto) |
 | [Jon Pult](jon-pult-4281.md) | SP | Nationalrat | Graubünden | serving since 2 December 2019 | 616 | 4 |  | 10 area(s) (10 auto) |
 | [Jonas Fricker](jonas-fricker-4185.md) | GRÜNE | Nationalrat | Aargau | last period ended 26 November 2017 | 79 |  |  | 3 area(s) (3 auto) |
-| [Jörg Mäder](jorg-mader-4274.md) | glp | Nationalrat | Zürich | last period ended 3 December 2023 | 417 | 5 |  | 9 area(s) (9 auto) |
+| [Jörg Mäder](jorg-mader-4274.md) | glp | Nationalrat | Zürich | last period ended 3 December 2023 | 417 | 5 |  | 10 area(s) (10 auto) |
 | [Josef Dittli](josef-dittli-4151.md) | FDP-Liberale | Ständerat | Uri | serving since 30 November 2015 | 198 | 4 |  | 7 area(s) (6 auto) |
-| [Josef Kunz](josef-kunz-336.md) | SVP | Nationalrat | Luzern | last period ended 4 December 2011 | 102 |  |  |  |
-| [Josef Lang](josef-lang-1158.md) | Al | Nationalrat | Zug | last period ended 4 December 2011 | 102 |  |  |  |
-| [Josef Zisyadis](josef-zisyadis-241.md) | AL | Nationalrat | Waadt | last period ended 4 December 2011 | 102 | 2 |  |  |
-| [Josiane Aubert](josiane-aubert-3833.md) | SP | Nationalrat | Waadt | last period ended 1 June 2014 | 200 | 7 |  | 1 area(s) (1 speech) |
-| [Josias Florian Gasser](josias-florian-gasser-4104.md) | glp | Nationalrat | Graubünden | last period ended 29 November 2015 | 159 |  |  |  |
+| [Josef Kunz](josef-kunz-336.md) | SVP | Nationalrat | Luzern | last period ended 4 December 2011 | 102 |  |  | 5 area(s) (1 speech, 4 auto) |
+| [Josef Lang](josef-lang-1158.md) | Al | Nationalrat | Zug | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Josef Zisyadis](josef-zisyadis-241.md) | AL | Nationalrat | Waadt | last period ended 4 December 2011 | 102 | 2 |  | 6 area(s) (6 auto) |
+| [Josiane Aubert](josiane-aubert-3833.md) | SP | Nationalrat | Waadt | last period ended 1 June 2014 | 200 | 7 |  | 7 area(s) (1 speech, 6 auto) |
+| [Josias Florian Gasser](josias-florian-gasser-4104.md) | glp | Nationalrat | Graubünden | last period ended 29 November 2015 | 159 |  |  | 6 area(s) (6 auto) |
 | [Judith Bellaiche](judith-bellaiche-4248.md) | glp | Nationalrat | Zürich | last period ended 3 December 2023 | 417 | 5 |  | 9 area(s) (9 auto) |
-| [Jürg Grossen](jurg-grossen-4083.md) | glp | Nationalrat | Bern | serving since 5 December 2011 | 939 | 1 |  | 11 area(s) (11 auto) |
-| [Jürg Stahl](jurg-stahl-514.md) | SVP | Nationalrat | Zürich | last period ended 2 June 2019 | 404 | 4 |  | 5 area(s) (2 speech, 3 auto) |
-| [Karin Keller-Sutter](karin-keller-sutter-4062.md) | FDP-Liberale | Federal Council | St. Gallen | last period ended 31 December 2018 | 36 | 2 |  | 1 area(s) (1 auto) |
-| [Karl Vogler](karl-vogler-4085.md) | csp-ow | Nationalrat | Obwalden | last period ended 1 December 2019 | 323 | 5 |  | 6 area(s) (6 auto) |
+| [Jürg Grossen](jurg-grossen-4083.md) | glp | Nationalrat | Bern | serving since 5 December 2011 | 939 | 1 |  | 10 area(s) (10 auto) |
+| [Jürg Stahl](jurg-stahl-514.md) | SVP | Nationalrat | Zürich | last period ended 2 June 2019 | 404 | 4 |  | 8 area(s) (2 speech, 6 auto) |
+| [Karin Keller-Sutter](karin-keller-sutter-4062.md) | FDP-Liberale | Federal Council | St. Gallen | last period ended 31 December 2018 | 36 | 2 |  | 2 area(s) (2 auto) |
+| [Karl Vogler](karl-vogler-4085.md) | csp-ow | Nationalrat | Obwalden | last period ended 1 December 2019 | 323 | 5 |  | 8 area(s) (8 auto) |
 | [Katharina Prelicz-Huber](katharina-prelicz-huber-3999.md) | GRÜNE | Nationalrat | Zürich | serving since 2 December 2019; 1 earlier period(s) from 15 September 2008 | 707 | 20 |  | 11 area(s) (10 auto) |
-| [Kathrin Amacker-Amann](kathrin-amacker-amann-3868.md) | CVP | Nationalrat | Basel-Landschaft | last period ended 28 November 2010 | 80 | 2 |  |  |
-| [Kathrin Bertschy](kathrin-bertschy-4102.md) | glp | Nationalrat | Bern | serving since 5 December 2011 | 939 | 17 |  | 11 area(s) (10 auto) |
-| [Kathy Riklin](kathy-riklin-502.md) | CVP | Nationalrat | Zürich | last period ended 1 December 2019 | 425 | 4 |  | 8 area(s) (4 speech, 4 auto) |
+| [Kathrin Amacker-Amann](kathrin-amacker-amann-3868.md) | CVP | Nationalrat | Basel-Landschaft | last period ended 28 November 2010 | 80 | 2 |  | 3 area(s) (3 auto) |
+| [Kathrin Bertschy](kathrin-bertschy-4102.md) | glp | Nationalrat | Bern | serving since 5 December 2011 | 939 | 17 |  | 11 area(s) (11 auto) |
+| [Kathy Riklin](kathy-riklin-502.md) | CVP | Nationalrat | Zürich | last period ended 1 December 2019 | 425 | 4 |  | 10 area(s) (3 speech, 7 auto) |
 | [Katja Christ](katja-christ-4252.md) | glp | Nationalrat | Basel-Stadt | serving since 2 December 2019 | 616 | 6 |  | 10 area(s) (10 auto) |
 | [Katja Stettler-Riem](katja-stettler-riem-10830.md) | SVP | Nationalrat | Bern | serving since 4 December 2023 | 199 |  |  | 8 area(s) (7 auto) |
 | [Kilian Baumann](kilian-baumann-4247.md) | GRÜNE | Nationalrat | Bern | serving since 2 December 2019 | 616 | 2 |  | 11 area(s) (10 auto) |
-| [Konrad Graber](konrad-graber-3921.md) | CVP | Ständerat | Luzern | last period ended 1 December 2019 | 41 | 3 |  | 3 area(s) (1 speech, 2 auto) |
+| [Konrad Graber](konrad-graber-3921.md) | CVP | Ständerat | Luzern | last period ended 1 December 2019 | 41 | 3 |  | 4 area(s) (1 speech, 3 auto) |
 | [Kris Vietze](kris-vietze-10806.md) | FDP-Liberale | Nationalrat | Thurgau | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
 | [Kurt Egger](kurt-egger-4258.md) | GRÜNE | Nationalrat | Thurgau | last period ended 3 December 2023 | 417 |  |  | 9 area(s) (9 auto) |
-| [Kurt Fluri](kurt-fluri-1122.md) | FDP-Liberale | Nationalrat | Solothurn | last period ended 3 December 2023 | 842 | 4 |  | 8 area(s) (1 speech, 7 auto) |
+| [Kurt Fluri](kurt-fluri-1122.md) | FDP-Liberale | Nationalrat | Solothurn | last period ended 3 December 2023 | 842 | 4 |  | 9 area(s) (1 speech, 8 auto) |
 | [Lars Guggisberg](lars-guggisberg-4310.md) | SVP | Nationalrat | Bern | serving since 2 December 2019 | 616 | 6 |  | 9 area(s) (9 auto) |
-| [Laura Gantenbein](laura-gantenbein-16804.md) | GRÜNE | Nationalrat | Solothurn | serving since 27 April 2026 | 26 |  |  | 5 area(s) (3 auto) |
-| [Laurence Fehlmann Rielle](laurence-fehlmann-rielle-4195.md) | SP | Nationalrat | Genf | serving since 30 November 2015 | 780 | 30 |  | 11 area(s) (10 auto) |
-| [Laurent Favre](laurent-favre-3922.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 7 December 2014 | 231 | 4 |  |  |
+| [Laura Gantenbein](laura-gantenbein-16804.md) | GRÜNE | Nationalrat | Solothurn | serving since 27 April 2026 | 26 | 2 |  | 5 area(s) (3 auto) |
+| [Laurence Fehlmann Rielle](laurence-fehlmann-rielle-4195.md) | SP | Nationalrat | Genf | serving since 30 November 2015 | 780 | 31 |  | 11 area(s) (10 auto) |
+| [Laurent Favre](laurent-favre-3922.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 7 December 2014 | 231 | 4 |  | 7 area(s) (7 auto) |
 | [Laurent Wehrli](laurent-wehrli-4194.md) | FDP-Liberale | Nationalrat | Waadt | serving since 30 November 2015 | 780 | 4 |  | 8 area(s) (7 auto) |
-| [Leo Müller](leo-muller-4097.md) | M-E | Nationalrat | Luzern | serving since 5 December 2011 | 939 | 1 |  | 9 area(s) (8 auto) |
+| [Leo Müller](leo-muller-4097.md) | M-E | Nationalrat | Luzern | serving since 5 December 2011 | 939 | 1 |  | 10 area(s) (9 auto) |
 | [Léonore Porchet](leonore-porchet-4280.md) | GRÜNE | Nationalrat | Waadt | serving since 2 December 2019 | 616 | 39 |  | 11 area(s) (1 speech, 9 auto) |
-| [Lieni Füglistaller](lieni-fuglistaller-1294.md) | SVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  |  |
+| [Lieni Füglistaller](lieni-fuglistaller-1294.md) | SVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  | 7 area(s) (7 auto) |
 | [Lilian Studer](lilian-studer-4294.md) | EVP | Nationalrat | Aargau | last period ended 3 December 2023 | 417 | 7 |  | 10 area(s) (10 auto) |
 | [Liliane Maury Pasquier](liliane-maury-pasquier-341.md) | SP | Ständerat | Genf | last period ended 1 December 2019 | 41 | 23 |  | 3 area(s) (2 speech, 1 auto) |
 | [Linda De Ventura](linda-de-ventura-14105.md) | SP | Nationalrat | Schaffhausen | serving since 2 December 2024 | 112 | 4 |  | 7 area(s) (6 auto) |
 | [Lisa Mazzone](lisa-mazzone-4186.md) | GRÜNE | Ständerat | Genf | last period ended 3 December 2023 | 235 | 10 |  | 12 area(s) (12 auto) |
 | [Loïc Dobler](loic-dobler-16905.md) | SP | Nationalrat | Jura | serving since 27 April 2026 | 26 |  |  | 5 area(s) (3 auto) |
-| [Lorenz Hess](lorenz-hess-4094.md) | M-E | Nationalrat | Bern | serving since 5 December 2011 | 939 | 1 |  | 10 area(s) (1 speech, 8 auto) |
+| [Lorenz Hess](lorenz-hess-4094.md) | M-E | Nationalrat | Bern | serving since 5 December 2011 | 939 | 1 |  | 11 area(s) (1 speech, 9 auto) |
 | [Lorenzo Quadri](lorenzo-quadri-4046.md) | Lega | Nationalrat | Tessin | serving since 30 May 2011 | 950 | 44 |  | 11 area(s) (11 auto) |
-| [Lothar Ziörjen](lothar-ziorjen-4105.md) | BDP | Nationalrat | Zürich | last period ended 17 January 2015 | 134 |  |  |  |
-| [Louis Schelbert](louis-schelbert-1318.md) | GRÜNE | Nationalrat | Luzern | last period ended 10 March 2018 | 345 | 5 |  | 4 area(s) (2 speech, 2 auto) |
-| [Luc Barthassat](luc-barthassat-1289.md) | CVP | Nationalrat | Genf | last period ended 5 December 2013 | 196 | 6 |  |  |
-| [Luc Recordon](luc-recordon-1134.md) | GRÜNE | Ständerat | Waadt | last period ended 29 November 2015 | 16 | 4 |  | 1 area(s) (1 speech) |
-| [Lucrezia Meier-Schatz](lucrezia-meier-schatz-494.md) | CVP | Nationalrat | St. Gallen | last period ended 29 November 2015 | 261 | 2 |  | 2 area(s) (2 speech) |
+| [Lothar Ziörjen](lothar-ziorjen-4105.md) | BDP | Nationalrat | Zürich | last period ended 17 January 2015 | 134 |  |  | 4 area(s) (4 auto) |
+| [Louis Schelbert](louis-schelbert-1318.md) | GRÜNE | Nationalrat | Luzern | last period ended 10 March 2018 | 345 | 5 |  | 8 area(s) (2 speech, 6 auto) |
+| [Luc Barthassat](luc-barthassat-1289.md) | CVP | Nationalrat | Genf | last period ended 5 December 2013 | 196 | 6 |  | 5 area(s) (5 auto) |
+| [Luc Recordon](luc-recordon-1134.md) | GRÜNE | Ständerat | Waadt | last period ended 29 November 2015 | 16 | 4 |  | 2 area(s) (1 speech, 1 auto) |
+| [Lucrezia Meier-Schatz](lucrezia-meier-schatz-494.md) | CVP | Nationalrat | St. Gallen | last period ended 29 November 2015 | 261 | 2 |  | 8 area(s) (2 speech, 6 auto) |
 | [Lukas Reimann](lukas-reimann-3901.md) | SVP | Nationalrat | St. Gallen | serving since 3 December 2007 | 1041 | 24 |  | 10 area(s) (1 speech, 9 auto) |
-| [Luzi Stamm](luzi-stamm-214.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 4 |  | 7 area(s) (2 speech, 5 auto) |
+| [Luzi Stamm](luzi-stamm-214.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 4 |  | 9 area(s) (1 speech, 8 auto) |
 | [Magdalena Martullo-Blocher](magdalena-martullo-blocher-4167.md) | SVP | Nationalrat | Graubünden | serving since 30 November 2015 | 780 |  |  | 11 area(s) (11 auto) |
-| [Maja Ingold](maja-ingold-4031.md) | EVP | Nationalrat | Zürich | last period ended 26 November 2017 | 279 | 8 |  | 4 area(s) (2 speech, 2 auto) |
+| [Maja Ingold](maja-ingold-4031.md) | EVP | Nationalrat | Zürich | last period ended 26 November 2017 | 279 | 8 |  | 8 area(s) (2 speech, 6 auto) |
 | [Maja Riniker](maja-riniker-4313.md) | FDP-Liberale | Nationalrat | Aargau | last period ended 3 December 2026 | 616 | 3 |  | 10 area(s) (9 auto) |
-| [Manfred Bühler](manfred-buhler-4157.md) | SVP | Nationalrat | Bern | serving since 27 February 2023; 1 earlier period(s) from 30 November 2015 | 452 | 3 |  | 10 area(s) (1 speech, 9 auto) |
+| [Manfred Bühler](manfred-buhler-4157.md) | SVP | Nationalrat | Bern | serving since 27 February 2023; 1 earlier period(s) from 30 November 2015 | 452 | 3 |  | 9 area(s) (1 speech, 8 auto) |
 | [Manuel Strupler](manuel-strupler-4293.md) | SVP | Nationalrat | Thurgau | serving since 2 December 2019 | 616 | 1 |  | 9 area(s) (9 auto) |
-| [Manuel Tornare](manuel-tornare-4113.md) | SP | Nationalrat | Genf | last period ended 1 December 2019 | 323 | 11 |  | 7 area(s) (3 speech, 4 auto) |
+| [Manuel Tornare](manuel-tornare-4113.md) | SP | Nationalrat | Genf | last period ended 1 December 2019 | 323 | 11 |  | 9 area(s) (3 speech, 6 auto) |
 | [Manuela Weichelt](manuela-weichelt-4298.md) | Al | Nationalrat | Zug | serving since 2 December 2019 | 616 | 9 |  | 10 area(s) (10 auto) |
-| [Marc Jost](marc-jost-4331.md) | EVP | Nationalrat | Bern | serving since 28 November 2022 | 293 | 28 |  | 10 area(s) (10 auto) |
+| [Marc Jost](marc-jost-4331.md) | EVP | Nationalrat | Bern | serving since 28 November 2022 | 293 | 29 |  | 10 area(s) (10 auto) |
 | [Marcel Dettling](marcel-dettling-4160.md) | SVP | Nationalrat | Schwyz | serving since 30 November 2015 | 780 | 2 |  | 10 area(s) (10 auto) |
 | [Marcel Dobler](marcel-dobler-4190.md) | FDP-Liberale | Nationalrat | St. Gallen | serving since 30 November 2015 | 780 | 11 |  | 10 area(s) (9 auto) |
-| [Marcel Scherer](marcel-scherer-506.md) | SVP | Nationalrat | Zug | last period ended 4 December 2011 | 102 | 1 |  |  |
+| [Marcel Scherer](marcel-scherer-506.md) | SVP | Nationalrat | Zug | last period ended 4 December 2011 | 102 | 1 |  | 6 area(s) (6 auto) |
 | [Marco Chiesa](marco-chiesa-4159.md) | SVP | Ständerat | Tessin | serving since 2 December 2019; 1 earlier period(s) from 30 November 2015 | 337 | 4 |  | 13 area(s) (12 auto) |
-| [Marco Romano](marco-romano-4120.md) | M-E | Nationalrat | Tessin | last period ended 3 December 2023 | 740 | 20 |  | 10 area(s) (10 auto) |
-| [Margret Kiener Nellen](margret-kiener-nellen-1147.md) | SP | Nationalrat | Bern | last period ended 1 December 2019 | 425 | 9 |  | 7 area(s) (3 speech, 4 auto) |
-| [Margrit Kessler](margrit-kessler-4081.md) | glp | Nationalrat | St. Gallen | last period ended 29 November 2015 | 159 | 4 |  | 2 area(s) (2 speech) |
-| [Maria Bernasconi](maria-bernasconi-350.md) | SP | Nationalrat | Genf | last period ended 29 November 2015 | 261 | 16 |  | 2 area(s) (2 speech) |
+| [Marco Romano](marco-romano-4120.md) | M-E | Nationalrat | Tessin | last period ended 3 December 2023 | 740 | 20 |  | 11 area(s) (11 auto) |
+| [Margret Kiener Nellen](margret-kiener-nellen-1147.md) | SP | Nationalrat | Bern | last period ended 1 December 2019 | 425 | 9 |  | 10 area(s) (4 speech, 6 auto) |
+| [Margrit Kessler](margrit-kessler-4081.md) | glp | Nationalrat | St. Gallen | last period ended 29 November 2015 | 159 | 4 |  | 6 area(s) (6 auto) |
+| [Maria Bernasconi](maria-bernasconi-350.md) | SP | Nationalrat | Genf | last period ended 29 November 2015 | 261 | 16 |  | 7 area(s) (2 speech, 5 auto) |
 | [Marianne Binder-Keller](marianne-binder-keller-4249.md) | M-E | Ständerat | Aargau | serving since 4 December 2023; 1 earlier period(s) from 2 December 2019 | 519 | 30 |  | 13 area(s) (12 auto) |
-| [Marianne Kleiner](marianne-kleiner-1114.md) | FDP-Liberale | Nationalrat | Appenzell A.-Rh. | last period ended 4 December 2011 | 102 |  |  |  |
+| [Marianne Kleiner](marianne-kleiner-1114.md) | FDP-Liberale | Nationalrat | Appenzell A.-Rh. | last period ended 4 December 2011 | 102 |  |  | 5 area(s) (5 auto) |
 | [Marianne Maret](marianne-maret-4303.md) | M-E | Ständerat | Wallis | serving since 2 December 2019 | 173 | 2 |  | 8 area(s) (7 auto) |
-| [Marianne Streiff-Feller](marianne-streiff-feller-4036.md) | EVP | Nationalrat | Bern | last period ended 27 November 2022 | 671 | 23 |  | 9 area(s) (3 speech, 6 auto) |
+| [Marianne Streiff-Feller](marianne-streiff-feller-4036.md) | EVP | Nationalrat | Bern | last period ended 27 November 2022 | 671 | 23 |  | 10 area(s) (3 speech, 7 auto) |
 | [Marie-France Roth Pasquier](marie-france-roth-pasquier-4284.md) | M-E | Nationalrat | Freiburg | serving since 2 December 2019 | 616 | 2 |  | 11 area(s) (10 auto) |
-| [Marie-Thérèse Weber-Gobet](marie-therese-weber-gobet-4001.md) | CSP | Nationalrat | Freiburg | last period ended 4 December 2011 | 90 | 2 |  |  |
-| [Marina Carobbio Guscetti](marina-carobbio-guscetti-3830.md) | SP | Ständerat | Tessin | last period ended 6 April 2023 | 479 | 12 |  | 10 area(s) (1 speech, 9 auto) |
-| [Mario Fehr](mario-fehr-465.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 5 |  |  |
+| [Marie-Thérèse Weber-Gobet](marie-therese-weber-gobet-4001.md) | CSP | Nationalrat | Freiburg | last period ended 4 December 2011 | 90 | 2 |  | 7 area(s) (7 auto) |
+| [Marina Carobbio Guscetti](marina-carobbio-guscetti-3830.md) | SP | Ständerat | Tessin | last period ended 6 April 2023 | 479 | 12 |  | 15 area(s) (1 speech, 14 auto) |
+| [Mario Fehr](mario-fehr-465.md) | SP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 5 |  | 4 area(s) (4 auto) |
 | [Marionna Schlatter](marionna-schlatter-4288.md) | GRÜNE | Nationalrat | Zürich | serving since 2 December 2019 | 616 | 7 |  | 11 area(s) (10 auto) |
-| [Markus Hausammann](markus-hausammann-4103.md) | SVP | Nationalrat | Thurgau | last period ended 1 December 2019 | 323 |  |  | 6 area(s) (6 auto) |
-| [Markus Hutter](markus-hutter-1126.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 8 May 2014 | 200 | 1 |  |  |
-| [Markus Lehmann](markus-lehmann-4099.md) | CVP | Nationalrat | Basel-Stadt | last period ended 29 November 2015 | 159 | 1 |  |  |
+| [Markus Hausammann](markus-hausammann-4103.md) | SVP | Nationalrat | Thurgau | last period ended 1 December 2019 | 323 |  |  | 7 area(s) (7 auto) |
+| [Markus Hutter](markus-hutter-1126.md) | FDP-Liberale | Nationalrat | Zürich | last period ended 8 May 2014 | 200 | 1 |  | 3 area(s) (3 auto) |
+| [Markus Lehmann](markus-lehmann-4099.md) | CVP | Nationalrat | Basel-Stadt | last period ended 29 November 2015 | 159 | 1 |  | 4 area(s) (4 auto) |
 | [Markus Ritter](markus-ritter-4052.md) | M-E | Nationalrat | St. Gallen | serving since 5 December 2011 | 939 | 1 |  | 10 area(s) (9 auto) |
 | [Markus Schnyder](markus-schnyder-10841.md) | SVP | Nationalrat | Glarus | serving since 4 December 2023 | 199 |  |  | 9 area(s) (8 auto) |
 | [Markus Stadler](markus-stadler-4033.md) | glp | Ständerat | Uri | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 speech) |
-| [Markus Zemp](markus-zemp-1336.md) | CVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  |  |
-| [Marlies Bänziger](marlies-banziger-3869.md) | GRÜNE | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  |  |
-| [Martin Bäumle](martin-baumle-1138.md) | glp | Nationalrat | Zürich | serving since 1 December 2003 | 1041 | 2 |  | 10 area(s) (1 speech, 9 auto) |
-| [Martin Candinas](martin-candinas-4070.md) | M-E | Nationalrat | Graubünden | serving since 5 December 2011 | 939 | 3 |  | 9 area(s) (8 auto) |
+| [Markus Zemp](markus-zemp-1336.md) | CVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Marlies Bänziger](marlies-banziger-3869.md) | GRÜNE | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  | 7 area(s) (1 speech, 6 auto) |
+| [Martin Bäumle](martin-baumle-1138.md) | glp | Nationalrat | Zürich | serving since 1 December 2003 | 1041 | 2 |  | 8 area(s) (1 speech, 7 auto) |
+| [Martin Candinas](martin-candinas-4070.md) | M-E | Nationalrat | Graubünden | serving since 5 December 2011 | 939 | 3 |  | 10 area(s) (9 auto) |
 | [Martin Haab](martin-haab-4236.md) | SVP | Nationalrat | Zürich | serving since 3 June 2019 | 637 |  |  | 11 area(s) (11 auto) |
 | [Martin Hübscher](martin-hubscher-10831.md) | SVP | Nationalrat | Zürich | serving since 4 December 2023 | 199 |  |  | 8 area(s) (7 auto) |
-| [Martin Landolt](martin-landolt-4008.md) | M-E | Nationalrat | Glarus | last period ended 3 December 2023 | 829 | 1 |  | 11 area(s) (3 speech, 8 auto) |
-| [Martin Naef](martin-naef-4106.md) | SP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 | 5 |  | 4 area(s) (4 auto) |
+| [Martin Landolt](martin-landolt-4008.md) | M-E | Nationalrat | Glarus | last period ended 3 December 2023 | 829 | 1 |  | 10 area(s) (3 speech, 7 auto) |
+| [Martin Naef](martin-naef-4106.md) | SP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 | 5 |  | 6 area(s) (6 auto) |
 | Martin Pfister | M-E | Federal Council | Zug |  |  |  |  |  |
 | [Martin Schmid](martin-schmid-4078.md) | FDP-Liberale | Ständerat | Graubünden | serving since 5 December 2011 | 214 |  |  | 6 area(s) (1 speech, 5 auto) |
 | [Martina Bircher](martina-bircher-4250.md) | SVP | Nationalrat | Aargau | last period ended 15 December 2024 | 506 | 4 |  | 10 area(s) (10 auto) |
-| [Martina Munz](martina-munz-4134.md) | SP | Nationalrat | Schaffhausen | last period ended 1 December 2024 | 743 | 11 |  | 10 area(s) (2 speech, 7 auto) |
-| [Martine Brunschwig Graf](martine-brunschwig-graf-1144.md) | FDP-Liberale | Nationalrat | Genf | last period ended 4 December 2011 | 102 |  |  |  |
+| [Martina Munz](martina-munz-4134.md) | SP | Nationalrat | Schaffhausen | last period ended 1 December 2024 | 743 | 11 |  | 11 area(s) (2 speech, 9 auto) |
+| [Martine Brunschwig Graf](martine-brunschwig-graf-1144.md) | FDP-Liberale | Nationalrat | Genf | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
 | [Martine Docourt](martine-docourt-10829.md) | SP | Nationalrat | Neuenburg | serving since 4 December 2023 | 199 | 8 |  | 7 area(s) (6 auto) |
 | [Mathias Reynard](mathias-reynard-4091.md) | SP | Nationalrat | Wallis | last period ended 31 May 2021 | 540 | 29 |  | 9 area(s) (4 speech, 5 auto) |
 | [Mathias Zopfi](mathias-zopfi-4244.md) | GRÜNE | Ständerat | Glarus | serving since 2 December 2019 | 173 | 3 |  | 7 area(s) (7 auto) |
 | [Mathilde Crevoisier Crelier](mathilde-crevoisier-crelier-4332.md) | SP | Ständerat | Jura | serving since 15 December 2022 | 120 | 3 |  | 5 area(s) (4 auto) |
 | [Mattea Meyer](mattea-meyer-4198.md) | SP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 3 |  | 10 area(s) (10 auto) |
-| [Matthias Aebischer](matthias-aebischer-4049.md) | SP | Nationalrat | Bern | last period ended 3 March 2025 | 832 | 2 |  | 10 area(s) (2 speech, 8 auto) |
+| [Matthias Aebischer](matthias-aebischer-4049.md) | SP | Nationalrat | Bern | last period ended 3 March 2025 | 832 | 2 |  | 11 area(s) (2 speech, 9 auto) |
 | [Matthias Michel](matthias-michel-4309.md) | FDP-Liberale | Ständerat | Zug | serving since 3 December 2019 | 173 | 2 |  | 7 area(s) (6 auto) |
 | [Matthias Samuel Jauslin](matthias-samuel-jauslin-4208.md) | glp | Nationalrat | Aargau | serving since 30 November 2015 | 780 | 1 |  | 10 area(s) (9 auto) |
-| [Maurice Chevrier](maurice-chevrier-455.md) | CVP | Nationalrat | Wallis | last period ended 28 February 2010 | 49 |  |  |  |
-| [Mauro Poggia](mauro-poggia-10839.md) | MCG | Ständerat | Genf | serving since 4 December 2023; 1 earlier period(s) from 5 December 2011 | 195 | 2 |  | 5 area(s) (2 speech, 2 auto) |
+| [Maurice Chevrier](maurice-chevrier-455.md) | CVP | Nationalrat | Wallis | last period ended 28 February 2010 | 49 |  |  | 3 area(s) (3 auto) |
+| [Mauro Poggia](mauro-poggia-10839.md) | MCG | Ständerat | Genf | serving since 4 December 2023; 1 earlier period(s) from 5 December 2011 | 195 | 2 |  | 10 area(s) (2 speech, 7 auto) |
 | [Mauro Tuena](mauro-tuena-4175.md) | SVP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 2 |  | 11 area(s) (11 auto) |
-| [Max Binder](max-binder-15.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 1 |  |  |
-| [Max Chopard-Acklin](max-chopard-acklin-4007.md) | SP | Nationalrat | Aargau | last period ended 29 November 2015 | 248 |  |  |  |
-| [Maximilian Reimann](maximilian-reimann-173.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 323 | 4 |  | 7 area(s) (3 speech, 4 auto) |
-| [Maya Bally](maya-bally-11508.md) | M-E | Nationalrat | Aargau | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (6 auto) |
-| [Maya Graf](maya-graf-806.md) | GRÜNE | Ständerat | Basel-Landschaft | serving since 4 December 2019; 1 earlier period(s) from 5 June 2001 | 598 | 8 |  | 15 area(s) (4 speech, 11 auto) |
-| [Meinrado Robbiani](meinrado-robbiani-503.md) | CVP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Melanie Mettler](melanie-mettler-4277.md) | glp | Nationalrat | Bern | last period ended 3 March 2025 | 509 | 4 |  | 8 area(s) (7 auto) |
+| [Max Binder](max-binder-15.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 1 |  | 6 area(s) (6 auto) |
+| [Max Chopard-Acklin](max-chopard-acklin-4007.md) | SP | Nationalrat | Aargau | last period ended 29 November 2015 | 248 |  |  | 7 area(s) (7 auto) |
+| [Maximilian Reimann](maximilian-reimann-173.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 323 | 4 |  | 6 area(s) (2 speech, 4 auto) |
+| [Maya Bally](maya-bally-11508.md) | M-E | Nationalrat | Aargau | serving since 4 December 2023 | 199 | 5 |  | 7 area(s) (6 auto) |
+| [Maya Graf](maya-graf-806.md) | GRÜNE | Ständerat | Basel-Landschaft | serving since 4 December 2019; 1 earlier period(s) from 5 June 2001 | 598 | 8 |  | 19 area(s) (4 speech, 15 auto) |
+| [Meinrado Robbiani](meinrado-robbiani-503.md) | CVP | Nationalrat | Tessin | last period ended 4 December 2011 | 102 | 4 |  | 3 area(s) (3 auto) |
+| [Melanie Mettler](melanie-mettler-4277.md) | glp | Nationalrat | Bern | last period ended 3 March 2025 | 509 | 4 |  | 9 area(s) (8 auto) |
 | [Meret Schneider](meret-schneider-4289.md) | GRÜNE | Nationalrat | Zürich | serving since 2 December 2024; 1 earlier period(s) from 2 December 2019 | 529 | 2 |  | 10 area(s) (9 auto) |
 | [Michaël Buffat](michael-buffat-4156.md) | SVP | Nationalrat | Waadt | serving since 30 November 2015 | 780 | 3 |  | 10 area(s) (10 auto) |
-| [Michael Götte](michael-gotte-4335.md) | SVP | Nationalrat | St. Gallen | serving since 30 May 2023 | 236 | 1 |  | 8 area(s) (8 auto) |
+| [Michael Götte](michael-gotte-4335.md) | SVP | Nationalrat | St. Gallen | serving since 30 May 2023 | 236 | 1 |  | 7 area(s) (7 auto) |
 | [Michael Graber](michael-graber-4319.md) | SVP | Nationalrat | Wallis | serving since 4 May 2021 | 416 | 1 |  | 9 area(s) (9 auto) |
 | [Michael Töngi](michael-tongi-4221.md) | GRÜNE | Nationalrat | Luzern | serving since 12 March 2018 | 696 | 6 |  | 11 area(s) (10 auto) |
 | [Michel Matter](michel-matter-4276.md) | glp | Nationalrat | Genf | last period ended 3 December 2023 | 417 | 3 |  | 10 area(s) (10 auto) |
 | [Michèle Dünki-Bättig](michele-dunki-battig-17301.md) | SP | Nationalrat | Zürich | serving since 27 April 2026 | 26 | 6 |  | 5 area(s) (3 auto) |
-| [Mike Egger](mike-egger-4229.md) | SVP | Nationalrat | St. Gallen | serving since 4 March 2019 | 659 | 4 |  | 11 area(s) (11 auto) |
+| [Mike Egger](mike-egger-4229.md) | SVP | Nationalrat | St. Gallen | serving since 4 March 2019 | 659 | 4 |  | 10 area(s) (10 auto) |
 | [Min Li Marti](min-li-marti-4197.md) | SP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 21 |  | 10 area(s) (10 auto) |
 | [Miriam Locher](miriam-locher-17201.md) | SP | Nationalrat | Basel-Landschaft | serving since 27 April 2026 | 26 | 8 |  | 5 area(s) (3 auto) |
 | [Monika Rüegger](monika-ruegger-4285.md) | SVP | Nationalrat | Obwalden | serving since 2 December 2019 | 616 | 8 |  | 11 area(s) (11 auto) |
 | [Mustafa Atici](mustafa-atici-4304.md) | SP | Nationalrat | Basel-Stadt | last period ended 3 December 2023 | 417 | 3 |  | 11 area(s) (11 auto) |
 | [Nadine Gobet](nadine-gobet-10809.md) | FDP-Liberale | Nationalrat | Freiburg | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (7 auto) |
-| [Nadine Masshardt](nadine-masshardt-4130.md) | SP | Nationalrat | Bern | serving since 4 March 2013 | 867 | 13 |  | 10 area(s) (10 auto) |
-| [Nadja Umbricht Pieren](nadja-umbricht-pieren-4065.md) | SVP | Nationalrat | Bern | serving since 5 December 2011 | 939 | 3 |  | 11 area(s) (10 auto) |
+| [Nadine Masshardt](nadine-masshardt-4130.md) | SP | Nationalrat | Bern | serving since 4 March 2013 | 867 | 13 |  | 9 area(s) (9 auto) |
+| [Nadja Umbricht Pieren](nadja-umbricht-pieren-4065.md) | SVP | Nationalrat | Bern | serving since 5 December 2011 | 939 | 3 |  | 9 area(s) (9 auto) |
 | [Natalie Imboden](natalie-imboden-4328.md) | GRÜNE | Nationalrat | Bern | last period ended 3 December 2023 | 145 | 8 |  | 8 area(s) (8 auto) |
-| [Natalie Rickli](natalie-rickli-3902.md) | SVP | Nationalrat | Zürich | last period ended 2 June 2019 | 404 | 16 |  | 6 area(s) (1 speech, 5 auto) |
+| [Natalie Rickli](natalie-rickli-3902.md) | SVP | Nationalrat | Zürich | last period ended 2 June 2019 | 404 | 16 |  | 10 area(s) (1 speech, 9 auto) |
 | [Nicolas Kolly](nicolas-kolly-10836.md) | SVP | Nationalrat | Freiburg | serving since 4 December 2023 | 199 | 5 |  | 6 area(s) (6 auto) |
 | [Nicolas Rochat Fernandez](nicolas-rochat-fernandez-4232.md) | SP | Nationalrat | Waadt | last period ended 1 December 2019 | 23 |  |  | 2 area(s) (2 auto) |
 | [Nicolas Walder](nicolas-walder-4297.md) | GRÜNE | Nationalrat | Genf | last period ended 30 October 2025 | 569 | 12 |  | 9 area(s) (9 auto) |
@@ -425,190 +426,190 @@ Store read 5 December 2026. 604 member(s) listed (sitting, or with a record), 60
 | [Niklaus-Samuel Gugger](niklaus-samuel-gugger-4214.md) | EVP | Nationalrat | Zürich | serving since 27 November 2017 | 701 | 12 |  | 9 area(s) (7 auto) |
 | [Nina Fehr Düsel](nina-fehr-dusel-10833.md) | SVP | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 16 |  | 7 area(s) (7 auto) |
 | [Nina Schläfli](nina-schlafli-10826.md) | SP | Nationalrat | Thurgau | serving since 4 December 2023 | 199 | 5 |  | 7 area(s) (6 auto) |
-| [Norbert Hochreutener](norbert-hochreutener-330.md) | CVP | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Norman Gobbi](norman-gobbi-4024.md) | Lega | Nationalrat | Tessin | last period ended 14 April 2011 | 42 | 2 |  |  |
-| [Olivier Feller](olivier-feller-4077.md) | FDP-Liberale | Nationalrat | Waadt | serving since 5 December 2011 | 939 | 9 |  | 10 area(s) (9 auto) |
-| [Olivier Français](olivier-francais-3879.md) | FDP-Liberale | Ständerat | Waadt | last period ended 3 December 2023 | 357 |  |  | 7 area(s) (7 auto) |
-| [Oskar Freysinger](oskar-freysinger-1127.md) | SVP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 12 |  | 2 area(s) (2 speech) |
+| [Norbert Hochreutener](norbert-hochreutener-330.md) | CVP | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 4 |  | 6 area(s) (6 auto) |
+| [Norman Gobbi](norman-gobbi-4024.md) | Lega | Nationalrat | Tessin | last period ended 14 April 2011 | 42 | 2 |  | 2 area(s) (2 auto) |
+| [Olivier Feller](olivier-feller-4077.md) | FDP-Liberale | Nationalrat | Waadt | serving since 5 December 2011 | 939 | 9 |  | 9 area(s) (7 auto) |
+| [Olivier Français](olivier-francais-3879.md) | FDP-Liberale | Ständerat | Waadt | last period ended 3 December 2023 | 357 |  |  | 13 area(s) (13 auto) |
+| [Oskar Freysinger](oskar-freysinger-1127.md) | SVP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 12 |  | 7 area(s) (3 speech, 4 auto) |
 | [Othmar Reichmuth](othmar-reichmuth-4316.md) | M-E | Ständerat | Schwyz | last period ended 3 December 2023 | 71 |  |  | 6 area(s) (6 auto) |
-| [Otto Ineichen](otto-ineichen-1118.md) | FDP-Liberale | Nationalrat | Luzern | last period ended 6 June 2012 | 138 |  |  |  |
+| [Otto Ineichen](otto-ineichen-1118.md) | FDP-Liberale | Nationalrat | Luzern | last period ended 6 June 2012 | 138 |  |  | 3 area(s) (3 auto) |
 | [Paolo Pamini](paolo-pamini-10842.md) | SVP | Nationalrat | Tessin | serving since 4 December 2023 | 199 | 5 |  | 8 area(s) (7 auto) |
 | [Pascal Broulis](pascal-broulis-10805.md) | FDP-Liberale | Ständerat | Waadt | serving since 4 December 2023 | 102 |  |  | 4 area(s) (3 auto) |
 | [Pascal Schmid](pascal-schmid-10843.md) | SVP | Nationalrat | Thurgau | serving since 4 December 2023 | 199 | 5 |  | 8 area(s) (7 auto) |
-| [Pascale Bruderer Wyss](pascale-bruderer-wyss-823.md) | SP | Ständerat | Aargau | last period ended 1 December 2019 | 143 | 1 |  | 3 area(s) (1 speech, 2 auto) |
+| [Pascale Bruderer Wyss](pascale-bruderer-wyss-823.md) | SP | Ständerat | Aargau | last period ended 1 December 2019 | 143 | 1 |  | 8 area(s) (1 speech, 7 auto) |
 | [Patricia von Falkenstein](patricia-von-falkenstein-4324.md) | LDP | Nationalrat | Basel-Stadt | serving since 29 November 2021 | 359 | 9 |  | 9 area(s) (1 speech, 7 auto) |
 | [Patrick Hässig](patrick-hassig-11507.md) | glp | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 4 |  | 10 area(s) (1 speech, 7 auto) |
-| [Paul Niederberger](paul-niederberger-3919.md) | CVP | Ständerat | Nidwalden | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 speech) |
-| [Paul Rechsteiner](paul-rechsteiner-172.md) | SP | Ständerat | St. Gallen | last period ended 16 December 2022 | 196 | 6 |  | 7 area(s) (1 speech, 6 auto) |
-| [Paul-André Roux](paul-andre-roux-4027.md) | CVP | Nationalrat | Wallis | last period ended 4 December 2011 | 53 |  |  |  |
-| [Peter Bieri](peter-bieri-277.md) | CVP | Ständerat | Zug | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 speech) |
-| [Peter Flück](peter-fluck-4041.md) | FDP-Liberale | Nationalrat | Bern | last period ended 4 December 2011 | 22 |  |  |  |
-| [Peter Föhn](peter-fohn-321.md) | SVP | Ständerat | Schwyz | last period ended 1 December 2019 | 143 | 2 |  | 4 area(s) (1 speech, 3 auto) |
+| [Paul Niederberger](paul-niederberger-3919.md) | CVP | Ständerat | Nidwalden | last period ended 29 November 2015 | 16 |  |  | 2 area(s) (2 auto) |
+| [Paul Rechsteiner](paul-rechsteiner-172.md) | SP | Ständerat | St. Gallen | last period ended 16 December 2022 | 196 | 6 |  | 13 area(s) (1 speech, 12 auto) |
+| [Paul-André Roux](paul-andre-roux-4027.md) | CVP | Nationalrat | Wallis | last period ended 4 December 2011 | 53 |  |  | 5 area(s) (5 auto) |
+| [Peter Bieri](peter-bieri-277.md) | CVP | Ständerat | Zug | last period ended 29 November 2015 | 16 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Peter Flück](peter-fluck-4041.md) | FDP-Liberale | Nationalrat | Bern | last period ended 4 December 2011 | 22 |  |  | 4 area(s) (4 auto) |
+| [Peter Föhn](peter-fohn-321.md) | SVP | Ständerat | Schwyz | last period ended 1 December 2019 | 143 | 2 |  | 11 area(s) (1 speech, 10 auto) |
 | [Peter Hegglin](peter-hegglin-4153.md) | M-E | Ständerat | Zug | serving since 30 November 2015 | 198 |  |  | 7 area(s) (6 auto) |
-| [Peter Keller](peter-keller-4098.md) | SVP | Nationalrat | Nidwalden | last period ended 3 December 2023 | 740 | 8 |  | 11 area(s) (11 auto) |
-| [Peter Malama](peter-malama-3896.md) | FDP-Liberale | Nationalrat | Basel-Stadt | last period ended 22 September 2012 | 148 | 4 |  |  |
-| [Peter Schilliger](peter-schilliger-4124.md) | FDP-Liberale | Nationalrat | Luzern | serving since 7 September 2020; 1 earlier period(s) from 10 September 2012 | 876 | 2 |  | 10 area(s) (9 auto) |
-| [Peter Spuhler](peter-spuhler-513.md) | SVP | Nationalrat | Thurgau | last period ended 31 December 2012 | 174 |  |  |  |
+| [Peter Keller](peter-keller-4098.md) | SVP | Nationalrat | Nidwalden | last period ended 3 December 2023 | 740 | 8 |  | 10 area(s) (10 auto) |
+| [Peter Malama](peter-malama-3896.md) | FDP-Liberale | Nationalrat | Basel-Stadt | last period ended 22 September 2012 | 148 | 4 |  | 5 area(s) (5 auto) |
+| [Peter Schilliger](peter-schilliger-4124.md) | FDP-Liberale | Nationalrat | Luzern | serving since 7 September 2020; 1 earlier period(s) from 10 September 2012 | 876 | 2 |  | 10 area(s) (8 auto) |
+| [Peter Spuhler](peter-spuhler-513.md) | SVP | Nationalrat | Thurgau | last period ended 31 December 2012 | 174 |  |  | 4 area(s) (4 auto) |
 | [Petra Gössi](petra-gossi-4116.md) | FDP-Liberale | Ständerat | Schwyz | serving since 4 December 2023; 1 earlier period(s) from 5 December 2011 | 842 | 3 |  | 14 area(s) (1 speech, 12 auto) |
-| [Philipp Hadorn](philipp-hadorn-4076.md) | SP | Nationalrat | Solothurn | last period ended 1 December 2019 | 323 | 2 |  | 6 area(s) (2 speech, 4 auto) |
+| [Philipp Hadorn](philipp-hadorn-4076.md) | SP | Nationalrat | Solothurn | last period ended 1 December 2019 | 323 | 2 |  | 8 area(s) (2 speech, 6 auto) |
 | [Philipp Kutter](philipp-kutter-4225.md) | M-E | Nationalrat | Zürich | serving since 11 June 2018 | 694 | 3 |  | 7 area(s) (7 auto) |
-| [Philipp Matthias Bregy](philipp-matthias-bregy-4230.md) | M-E | Nationalrat | Wallis | serving since 4 March 2019 | 659 | 4 |  | 11 area(s) (10 auto) |
-| [Philipp Müller](philipp-muller-1141.md) | FDP-Liberale | Ständerat | Aargau | last period ended 1 December 2019 | 286 | 1 |  | 3 area(s) (1 speech, 2 auto) |
+| [Philipp Matthias Bregy](philipp-matthias-bregy-4230.md) | M-E | Nationalrat | Wallis | serving since 4 March 2019 | 659 | 4 |  | 10 area(s) (9 auto) |
+| [Philipp Müller](philipp-muller-1141.md) | FDP-Liberale | Ständerat | Aargau | last period ended 1 December 2019 | 286 | 1 |  | 8 area(s) (1 speech, 7 auto) |
 | [Philippe Bauer](philippe-bauer-4187.md) | FDP-Liberale | Ständerat | Neuenburg | last period ended 3 December 2023 | 235 |  |  | 11 area(s) (11 auto) |
 | [Philippe Nantermod](philippe-nantermod-4193.md) | FDP-Liberale | Nationalrat | Wallis | serving since 30 November 2015 | 780 | 18 |  | 7 area(s) (7 auto) |
 | [Piero Marchesi](piero-marchesi-4311.md) | SVP | Nationalrat | Tessin | last period ended 24 September 2026 | 614 | 7 |  | 10 area(s) (10 auto) |
-| [Pierre Rusconi](pierre-rusconi-4048.md) | SVP | Nationalrat | Tessin | last period ended 29 November 2015 | 159 | 1 |  |  |
-| [Pierre Triponez](pierre-triponez-516.md) | FDP-Liberale | Nationalrat | Bern | last period ended 4 December 2011 | 102 |  |  |  |
-| [Pierre-Alain Fridez](pierre-alain-fridez-4074.md) | SP | Nationalrat | Jura | last period ended 26 April 2026 | 913 | 5 |  | 11 area(s) (3 speech, 7 auto) |
-| [Pierre-André Monnard](pierre-andre-monnard-4147.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 29 November 2015 | 30 |  |  |  |
+| [Pierre Rusconi](pierre-rusconi-4048.md) | SVP | Nationalrat | Tessin | last period ended 29 November 2015 | 159 | 1 |  | 6 area(s) (6 auto) |
+| [Pierre Triponez](pierre-triponez-516.md) | FDP-Liberale | Nationalrat | Bern | last period ended 4 December 2011 | 102 |  |  | 4 area(s) (4 auto) |
+| [Pierre-Alain Fridez](pierre-alain-fridez-4074.md) | SP | Nationalrat | Jura | last period ended 26 April 2026 | 913 | 5 |  | 10 area(s) (3 speech, 6 auto) |
+| [Pierre-André Monnard](pierre-andre-monnard-4147.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 29 November 2015 | 30 |  |  | 3 area(s) (3 auto) |
 | [Pierre-André Page](pierre-andre-page-4169.md) | SVP | Nationalrat | Freiburg | serving since 30 November 2015 | 780 | 2 |  | 8 area(s) (8 auto) |
-| [Pierre-François Veillon](pierre-francois-veillon-1123.md) | SVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 |  |  |  |
+| [Pierre-François Veillon](pierre-francois-veillon-1123.md) | SVP | Nationalrat | Waadt | last period ended 29 November 2015 | 261 |  |  | 5 area(s) (5 auto) |
 | [Pierre-Yves Maillard](pierre-yves-maillard-491.md) | SP | Ständerat | Waadt | serving since 4 December 2023; 2 earlier period(s) from 6 December 1999 | 519 |  |  | 14 area(s) (13 auto) |
-| [Pirmin Bischof](pirmin-bischof-3871.md) | M-E | Ständerat | Solothurn | serving since 12 December 2011; 1 earlier period(s) from 3 December 2007 | 316 | 5 |  | 9 area(s) (2 speech, 6 auto) |
-| [Pirmin Schwander](pirmin-schwander-1159.md) | SVP | Ständerat | Schwyz | serving since 4 December 2023; 1 earlier period(s) from 1 December 2003 | 944 | 3 |  | 16 area(s) (2 speech, 13 auto) |
+| [Pirmin Bischof](pirmin-bischof-3871.md) | M-E | Ständerat | Solothurn | serving since 12 December 2011; 1 earlier period(s) from 3 December 2007 | 316 | 5 |  | 13 area(s) (2 speech, 10 auto) |
+| [Pirmin Schwander](pirmin-schwander-1159.md) | SVP | Ständerat | Schwyz | serving since 4 December 2023; 1 earlier period(s) from 1 December 2003 | 944 | 3 |  | 17 area(s) (2 speech, 14 auto) |
 | [Pius Kaufmann](pius-kaufmann-10814.md) | M-E | Nationalrat | Luzern | serving since 4 December 2023 | 199 |  |  | 8 area(s) (7 auto) |
-| [Pius Segmüller](pius-segmuller-3906.md) | CVP | Nationalrat | Luzern | last period ended 4 December 2011 | 102 | 3 |  |  |
+| [Pius Segmüller](pius-segmuller-3906.md) | CVP | Nationalrat | Luzern | last period ended 4 December 2011 | 102 | 3 |  | 7 area(s) (7 auto) |
 | [Prisca Birrer-Heimo](prisca-birrer-heimo-4030.md) | SP | Nationalrat | Luzern | last period ended 3 December 2023 | 781 | 4 |  | 10 area(s) (1 speech, 9 auto) |
 | [Priska Seiler Graf](priska-seiler-graf-4199.md) | SP | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 10 |  | 10 area(s) (10 auto) |
 | [Priska Wismer-Felder](priska-wismer-felder-4305.md) | M-E | Nationalrat | Luzern | serving since 2 December 2019 | 616 |  |  | 10 area(s) (9 auto) |
 | [Raphaël Comte](raphael-comte-4026.md) | FDP-Liberale | Ständerat | Neuenburg | last period ended 1 December 2019 | 41 | 2 |  | 4 area(s) (1 speech, 3 auto) |
 | [Raphaël Mahaim](raphael-mahaim-4327.md) | GRÜNE | Nationalrat | Waadt | serving since 28 February 2022 | 357 | 11 |  | 11 area(s) (9 auto) |
-| [Raymond Clottu](raymond-clottu-4135.md) | - | Nationalrat | Neuenburg | last period ended 1 December 2019 | 239 | 1 |  | 6 area(s) (6 auto) |
-| [Rebecca Ana Ruiz](rebecca-ana-ruiz-4143.md) | SP | Nationalrat | Waadt | last period ended 25 March 2019 | 202 | 13 |  | 4 area(s) (2 speech, 2 auto) |
+| [Raymond Clottu](raymond-clottu-4135.md) | - | Nationalrat | Neuenburg | last period ended 1 December 2019 | 239 | 1 |  | 7 area(s) (7 auto) |
+| [Rebecca Ana Ruiz](rebecca-ana-ruiz-4143.md) | SP | Nationalrat | Waadt | last period ended 25 March 2019 | 202 | 13 |  | 6 area(s) (2 speech, 4 auto) |
 | [Regina Durrer-Knobel](regina-durrer-knobel-10815.md) | M-E | Nationalrat | Nidwalden | serving since 4 December 2023 | 199 | 3 |  | 6 area(s) (5 auto) |
 | [Regine Sauter](regine-sauter-4202.md) | FDP-Liberale | Nationalrat | Zürich | serving since 30 November 2015 | 780 | 1 |  | 9 area(s) (8 auto) |
-| [Regula Rytz](regula-rytz-4095.md) | GRÜNE | Nationalrat | Bern | last period ended 9 May 2022 | 595 | 4 |  | 9 area(s) (2 speech, 7 auto) |
+| [Regula Rytz](regula-rytz-4095.md) | GRÜNE | Nationalrat | Bern | last period ended 9 May 2022 | 595 | 4 |  | 10 area(s) (2 speech, 8 auto) |
 | [Rémy Wyssmann](remy-wyssmann-10846.md) | SVP | Nationalrat | Solothurn | serving since 4 December 2023 | 199 | 11 |  | 8 area(s) (7 auto) |
-| [René Imoberdorf](rene-imoberdorf-3917.md) | CSPO | Ständerat | Wallis | last period ended 29 November 2015 | 16 |  |  | 1 area(s) (1 speech) |
+| [René Imoberdorf](rene-imoberdorf-3917.md) | CSPO | Ständerat | Wallis | last period ended 29 November 2015 | 16 |  |  | 2 area(s) (2 auto) |
 | [Reto Nause](reto-nause-10811.md) | M-E | Nationalrat | Bern | serving since 4 December 2023 | 199 | 1 |  | 7 area(s) (6 auto) |
-| [Reto Wehrli](reto-wehrli-1130.md) | CVP | Nationalrat | Schwyz | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Ricardo Lumengo](ricardo-lumengo-3894.md) | - | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 4 |  |  |
-| [Robert Cramer](robert-cramer-3914.md) | GRÜNE | Ständerat | Genf | last period ended 1 December 2019 | 41 |  |  | 3 area(s) (3 speech) |
-| [Roberta Pantani](roberta-pantani-4073.md) | Lega | Nationalrat | Tessin | last period ended 1 December 2019 | 323 | 1 |  | 5 area(s) (5 auto) |
+| [Reto Wehrli](reto-wehrli-1130.md) | CVP | Nationalrat | Schwyz | last period ended 4 December 2011 | 102 | 4 |  | 4 area(s) (1 speech, 3 auto) |
+| [Ricardo Lumengo](ricardo-lumengo-3894.md) | - | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 4 |  | 6 area(s) (6 auto) |
+| [Robert Cramer](robert-cramer-3914.md) | GRÜNE | Ständerat | Genf | last period ended 1 December 2019 | 41 |  |  | 4 area(s) (3 speech, 1 auto) |
+| [Roberta Pantani](roberta-pantani-4073.md) | Lega | Nationalrat | Tessin | last period ended 1 December 2019 | 323 | 1 |  | 6 area(s) (6 auto) |
 | [Roberta Soldati](roberta-soldati-18110.md) | SVP | Nationalrat | Tessin | serving since 28 September 2026 | 2 |  |  |  |
-| [Roberto Schmidt](roberto-schmidt-3905.md) | CVP | Nationalrat | Wallis | last period ended 14 June 2017 | 172 | 1 |  | 4 area(s) (4 auto) |
+| [Roberto Schmidt](roberto-schmidt-3905.md) | CVP | Nationalrat | Wallis | last period ended 14 June 2017 | 172 | 1 |  | 5 area(s) (5 auto) |
 | [Roberto Zanetti](roberto-zanetti-525.md) | SP | Ständerat | Solothurn | last period ended 3 December 2023 | 112 | 1 |  | 7 area(s) (1 speech, 6 auto) |
 | [Rocco Cattaneo](rocco-cattaneo-4217.md) | FDP-Liberale | Nationalrat | Tessin | last period ended 3 December 2023 | 502 |  |  | 10 area(s) (10 auto) |
-| [Roger Golay](roger-golay-4137.md) | MCG | Nationalrat | Genf | serving since 4 December 2023; 1 earlier period(s) from 2 December 2013 | 429 | 2 |  | 7 area(s) (1 speech, 6 auto) |
+| [Roger Golay](roger-golay-4137.md) | MCG | Nationalrat | Genf | serving since 4 December 2023; 1 earlier period(s) from 2 December 2013 | 429 | 2 |  | 9 area(s) (1 speech, 8 auto) |
 | [Roger Köppel](roger-koppel-4166.md) | SVP | Nationalrat | Zürich | last period ended 3 December 2023 | 581 | 1 |  | 10 area(s) (10 auto) |
-| [Roger Nordmann](roger-nordmann-1279.md) | SP | Nationalrat | Waadt | last period ended 20 March 2025 | 938 | 2 |  | 8 area(s) (8 auto) |
-| [Roland Eberle](roland-eberle-4068.md) | SVP | Ständerat | Thurgau | last period ended 1 December 2019 | 41 | 1 |  | 3 area(s) (3 auto) |
-| [Roland F. Borer](roland-f-borer-26.md) | SVP | Nationalrat | Solothurn | last period ended 29 November 2015 | 261 | 1 |  |  |
-| [Roland Fischer](roland-fischer-4089.md) | glp | Nationalrat | Luzern | last period ended 3 December 2023 | 576 | 1 |  | 10 area(s) (10 auto) |
-| [Roland Rino Büchel](roland-rino-buchel-4025.md) | SVP | Nationalrat | St. Gallen | serving since 1 March 2010 | 992 | 7 |  | 10 area(s) (10 auto) |
+| [Roger Nordmann](roger-nordmann-1279.md) | SP | Nationalrat | Waadt | last period ended 20 March 2025 | 938 | 2 |  | 9 area(s) (9 auto) |
+| [Roland Eberle](roland-eberle-4068.md) | SVP | Ständerat | Thurgau | last period ended 1 December 2019 | 41 | 1 |  | 4 area(s) (4 auto) |
+| [Roland F. Borer](roland-f-borer-26.md) | SVP | Nationalrat | Solothurn | last period ended 29 November 2015 | 261 | 1 |  | 7 area(s) (7 auto) |
+| [Roland Fischer](roland-fischer-4089.md) | glp | Nationalrat | Luzern | last period ended 3 December 2023 | 576 | 1 |  | 11 area(s) (11 auto) |
+| [Roland Rino Büchel](roland-rino-buchel-4025.md) | SVP | Nationalrat | St. Gallen | serving since 1 March 2010 | 992 | 7 |  | 9 area(s) (9 auto) |
 | [Roman Bürgi](roman-burgi-10845.md) | SVP | Nationalrat | Schwyz | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (6 auto) |
 | [Roman Hug](roman-hug-10844.md) | SVP | Nationalrat | Graubünden | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (7 auto) |
-| [Rosmarie Quadranti](rosmarie-quadranti-4066.md) | BDP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 | 25 |  | 8 area(s) (4 speech, 4 auto) |
+| [Rosmarie Quadranti](rosmarie-quadranti-4066.md) | BDP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 | 25 |  | 9 area(s) (4 speech, 5 auto) |
 | [Rudi Berli](rudi-berli-16109.md) | GRÜNE | Nationalrat | Genf | serving since 1 December 2025 | 47 | 2 |  | 4 area(s) (3 auto) |
-| [Rudolf Joder](rudolf-joder-478.md) | SVP | Nationalrat | Bern | last period ended 29 November 2015 | 261 | 3 |  | 2 area(s) (2 speech) |
-| [Rudolf Rechsteiner](rudolf-rechsteiner-348.md) | SP | Nationalrat | Basel-Stadt | last period ended 30 May 2010 | 61 |  |  |  |
-| [Rudolf Winkler](rudolf-winkler-4148.md) | BDP | Nationalrat | Zürich | last period ended 29 November 2015 | 25 |  |  |  |
-| [Ruedi Aeschbacher](ruedi-aeschbacher-449.md) | EVP | Nationalrat | Zürich | last period ended 30 May 2010 | 61 | 4 |  |  |
-| [Ruedi Lustenberger](ruedi-lustenberger-490.md) | CVP | Nationalrat | Luzern | last period ended 29 November 2015 | 261 | 1 |  | 1 area(s) (1 speech) |
-| [Ruedi Noser](ruedi-noser-1153.md) | FDP-Liberale | Ständerat | Zürich | last period ended 3 December 2023 | 357 | 3 |  | 5 area(s) (5 auto) |
-| [Ruth Genner](ruth-genner-407.md) | GRÜNE | Nationalrat | Zürich | last period ended 14 September 2008 | 11 |  |  |  |
+| [Rudolf Joder](rudolf-joder-478.md) | SVP | Nationalrat | Bern | last period ended 29 November 2015 | 261 | 3 |  | 8 area(s) (1 speech, 7 auto) |
+| [Rudolf Rechsteiner](rudolf-rechsteiner-348.md) | SP | Nationalrat | Basel-Stadt | last period ended 30 May 2010 | 61 |  |  | 2 area(s) (2 auto) |
+| [Rudolf Winkler](rudolf-winkler-4148.md) | BDP | Nationalrat | Zürich | last period ended 29 November 2015 | 25 |  |  | 1 area(s) (1 auto) |
+| [Ruedi Aeschbacher](ruedi-aeschbacher-449.md) | EVP | Nationalrat | Zürich | last period ended 30 May 2010 | 61 | 4 |  | 4 area(s) (1 speech, 3 auto) |
+| [Ruedi Lustenberger](ruedi-lustenberger-490.md) | CVP | Nationalrat | Luzern | last period ended 29 November 2015 | 261 | 1 |  | 6 area(s) (6 auto) |
+| [Ruedi Noser](ruedi-noser-1153.md) | FDP-Liberale | Ständerat | Zürich | last period ended 3 December 2023 | 357 | 3 |  | 11 area(s) (11 auto) |
+| [Ruth Genner](ruth-genner-407.md) | GRÜNE | Nationalrat | Zürich | last period ended 14 September 2008 | 11 |  |  | 1 area(s) (1 auto) |
 | [Ruth Humbel](ruth-humbel-1071.md) | M-E | Nationalrat | Aargau | last period ended 26 February 2023 | 753 | 3 |  | 11 area(s) (2 speech, 9 auto) |
 | [Samira Marti](samira-marti-4228.md) | SP | Nationalrat | Basel-Landschaft | serving since 10 December 2018 | 661 | 9 |  | 10 area(s) (10 auto) |
 | [Samuel Bendahan](samuel-bendahan-4213.md) | SP | Nationalrat | Waadt | serving since 15 June 2017 | 710 | 4 |  | 10 area(s) (10 auto) |
 | [Sandra Locher Benguerel](sandra-locher-benguerel-4273.md) | SP | Nationalrat | Graubünden | last period ended 3 December 2023 | 417 | 11 |  | 10 area(s) (10 auto) |
-| [Sandra Sollberger](sandra-sollberger-4173.md) | SVP | Nationalrat | Basel-Landschaft | serving since 30 November 2015 | 780 | 1 |  | 8 area(s) (8 auto) |
+| [Sandra Sollberger](sandra-sollberger-4173.md) | SVP | Nationalrat | Basel-Landschaft | serving since 30 November 2015 | 780 | 1 |  | 7 area(s) (7 auto) |
 | [Sarah Wyss](sarah-wyss-4318.md) | SP | Nationalrat | Basel-Stadt | serving since 18 December 2020 | 567 | 9 |  | 11 area(s) (10 auto) |
-| [Sebastian Frehner](sebastian-frehner-4042.md) | SVP | Nationalrat | Basel-Stadt | last period ended 1 December 2019 | 345 | 9 |  | 7 area(s) (2 speech, 5 auto) |
-| [Sep Cathomas](sep-cathomas-1143.md) | CVP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  |  |
+| [Sebastian Frehner](sebastian-frehner-4042.md) | SVP | Nationalrat | Basel-Stadt | last period ended 1 December 2019 | 345 | 9 |  | 8 area(s) (2 speech, 6 auto) |
+| [Sep Cathomas](sep-cathomas-1143.md) | CVP | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  | 7 area(s) (7 auto) |
 | [Severin Brüngger](severin-brungger-15601.md) | FDP-Liberale | Ständerat | Schaffhausen | serving since 8 September 2025 | 33 |  |  | 3 area(s) (2 auto) |
 | [Sibel Arslan](sibel-arslan-4184.md) | GRÜNE | Nationalrat | Basel-Stadt | serving since 30 November 2015 | 780 | 27 |  | 9 area(s) (1 speech, 8 auto) |
-| [Sidney Kamerzin](sidney-kamerzin-4271.md) | M-E | Nationalrat | Wallis | serving since 2 December 2019 | 616 | 4 |  | 10 area(s) (9 auto) |
-| [Silva Semadeni](silva-semadeni-354.md) | SP | Nationalrat | Graubünden | last period ended 1 December 2019 | 323 |  |  | 6 area(s) (6 auto) |
-| [Silvia Schenker](silvia-schenker-1129.md) | SP | Nationalrat | Basel-Stadt | last period ended 1 December 2019 | 425 | 9 |  | 8 area(s) (2 speech, 6 auto) |
+| [Sidney Kamerzin](sidney-kamerzin-4271.md) | M-E | Nationalrat | Wallis | serving since 2 December 2019 | 616 | 4 |  | 9 area(s) (8 auto) |
+| [Silva Semadeni](silva-semadeni-354.md) | SP | Nationalrat | Graubünden | last period ended 1 December 2019 | 323 |  |  | 8 area(s) (8 auto) |
+| [Silvia Schenker](silvia-schenker-1129.md) | SP | Nationalrat | Basel-Stadt | last period ended 1 December 2019 | 425 | 9 |  | 10 area(s) (2 speech, 8 auto) |
 | [Simon Michel](simon-michel-10810.md) | FDP-Liberale | Nationalrat | Solothurn | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
-| [Simon Schenk](simon-schenk-268.md) | SVP | Nationalrat | Bern | last period ended 4 December 2011 | 102 |  |  |  |
-| [Simon Stadler](simon-stadler-4292.md) | M-E | Nationalrat | Uri | serving since 2 December 2019 | 616 | 3 |  | 9 area(s) (8 auto) |
+| [Simon Schenk](simon-schenk-268.md) | SVP | Nationalrat | Bern | last period ended 4 December 2011 | 102 |  |  | 5 area(s) (5 auto) |
+| [Simon Stadler](simon-stadler-4292.md) | M-E | Nationalrat | Uri | serving since 2 December 2019 | 616 | 3 |  | 8 area(s) (7 auto) |
 | [Simon Stocker](simon-stocker-11504.md) | SP | Ständerat | Schaffhausen | last period ended 24 March 2025 | 62 |  |  | 2 area(s) (2 auto) |
 | [Simona Brizzi](simona-brizzi-10813.md) | SP | Nationalrat | Aargau | serving since 4 December 2023 | 199 | 2 |  | 7 area(s) (6 auto) |
 | [Simone de Montmollin](simone-de-montmollin-4256.md) | FDP-Liberale | Nationalrat | Genf | serving since 2 December 2019 | 616 | 3 |  | 11 area(s) (10 auto) |
 | [Simone Gianini](simone-gianini-10807.md) | FDP-Liberale | Nationalrat | Tessin | serving since 4 December 2023 | 199 | 3 |  | 7 area(s) (6 auto) |
 | [Sophie Michaud Gigon](sophie-michaud-gigon-4278.md) | GRÜNE | Nationalrat | Waadt | serving since 2 December 2019 | 616 | 6 |  | 11 area(s) (10 auto) |
 | [Stefan Engler](stefan-engler-4055.md) | M-E | Ständerat | Graubünden | serving since 5 December 2011 | 214 | 2 |  | 9 area(s) (3 speech, 5 auto) |
-| [Stefan Müller-Altermatt](stefan-muller-altermatt-4063.md) | M-E | Nationalrat | Solothurn | serving since 5 December 2011 | 939 | 14 |  | 10 area(s) (2 speech, 7 auto) |
+| [Stefan Müller-Altermatt](stefan-muller-altermatt-4063.md) | M-E | Nationalrat | Solothurn | serving since 5 December 2011 | 939 | 14 |  | 11 area(s) (2 speech, 8 auto) |
 | [Stefania Prezioso Batou](stefania-prezioso-batou-4301.md) | EàG | Nationalrat | Genf | last period ended 3 December 2023 | 417 | 15 |  | 9 area(s) (9 auto) |
 | [Stefanie Heimgartner](stefanie-heimgartner-4314.md) | SVP | Nationalrat | Aargau | serving since 2 December 2019 | 616 | 9 |  | 10 area(s) (10 auto) |
-| [Stéphane Rossini](stephane-rossini-504.md) | SP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 10 |  | 2 area(s) (2 speech) |
-| [Susanne Leutenegger Oberholzer](susanne-leutenegger-oberholzer-487.md) | SP | Nationalrat | Basel-Landschaft | last period ended 7 December 2018 | 380 | 10 |  | 5 area(s) (3 speech, 2 auto) |
+| [Stéphane Rossini](stephane-rossini-504.md) | SP | Nationalrat | Wallis | last period ended 29 November 2015 | 261 | 10 |  | 8 area(s) (1 speech, 7 auto) |
+| [Susanne Leutenegger Oberholzer](susanne-leutenegger-oberholzer-487.md) | SP | Nationalrat | Basel-Landschaft | last period ended 7 December 2018 | 380 | 10 |  | 10 area(s) (2 speech, 8 auto) |
 | [Susanne Vincenz-Stauffacher](susanne-vincenz-stauffacher-4296.md) | FDP-Liberale | Nationalrat | St. Gallen | serving since 2 December 2019 | 616 | 3 |  | 10 area(s) (9 auto) |
 | [Sylvain Freymond](sylvain-freymond-10835.md) | SVP | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 1 |  | 8 area(s) (6 auto) |
-| [Sylvia Flückiger-Bäni](sylvia-fluckiger-bani-3878.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 11 |  | 7 area(s) (3 speech, 4 auto) |
-| [Sylvie Perrinjaquet](sylvie-perrinjaquet-3900.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 29 November 2015 | 177 | 1 |  | 2 area(s) (2 speech) |
+| [Sylvia Flückiger-Bäni](sylvia-fluckiger-bani-3878.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 | 11 |  | 10 area(s) (4 speech, 6 auto) |
+| [Sylvie Perrinjaquet](sylvie-perrinjaquet-3900.md) | FDP-Liberale | Nationalrat | Neuenburg | last period ended 29 November 2015 | 177 | 1 |  | 7 area(s) (2 speech, 5 auto) |
 | [Tamara Funiciello](tamara-funiciello-4262.md) | SP | Nationalrat | Bern | serving since 2 December 2019 | 616 | 29 |  | 10 area(s) (2 speech, 7 auto) |
-| [Tarzisius Caviezel](tarzisius-caviezel-3873.md) | FDP-Liberale | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  |  |
-| [Theophil Pfister](theophil-pfister-500.md) | SVP | Nationalrat | St. Gallen | last period ended 4 December 2011 | 102 | 1 |  | 1 area(s) (1 speech) |
-| [Therese Frösch](therese-frosch-1155.md) | GB | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 2 |  |  |
-| [Thérèse Meyer-Kaelin](therese-meyer-kaelin-435.md) | CVP | Nationalrat | Freiburg | last period ended 4 December 2011 | 102 | 5 |  |  |
-| [Therese Schläpfer](therese-schlapfer-4234.md) | SVP | Nationalrat | Zürich | serving since 1 December 2025; 1 earlier period(s) from 3 June 2019 | 485 | 11 |  | 9 area(s) (9 auto) |
+| [Tarzisius Caviezel](tarzisius-caviezel-3873.md) | FDP-Liberale | Nationalrat | Graubünden | last period ended 4 December 2011 | 102 |  |  | 5 area(s) (5 auto) |
+| [Theophil Pfister](theophil-pfister-500.md) | SVP | Nationalrat | St. Gallen | last period ended 4 December 2011 | 102 | 1 |  | 6 area(s) (1 speech, 5 auto) |
+| [Therese Frösch](therese-frosch-1155.md) | GB | Nationalrat | Bern | last period ended 4 December 2011 | 102 | 2 |  | 6 area(s) (6 auto) |
+| [Thérèse Meyer-Kaelin](therese-meyer-kaelin-435.md) | CVP | Nationalrat | Freiburg | last period ended 4 December 2011 | 102 | 5 |  | 4 area(s) (4 auto) |
+| [Therese Schläpfer](therese-schlapfer-4234.md) | SVP | Nationalrat | Zürich | serving since 1 December 2025; 1 earlier period(s) from 3 June 2019 | 485 | 11 |  | 8 area(s) (8 auto) |
 | [Thierry Burkart](thierry-burkart-4189.md) | FDP-Liberale | Ständerat | Aargau | serving since 2 December 2019; 1 earlier period(s) from 30 November 2015 | 337 | 1 |  | 14 area(s) (13 auto) |
-| [Thomas Aeschi](thomas-aeschi-4053.md) | SVP | Nationalrat | Zug | serving since 5 December 2011 | 939 | 11 |  | 11 area(s) (11 auto) |
+| [Thomas Aeschi](thomas-aeschi-4053.md) | SVP | Nationalrat | Zug | serving since 5 December 2011 | 939 | 11 |  | 9 area(s) (9 auto) |
 | [Thomas Ammann](thomas-ammann-4180.md) | CVP | Nationalrat | St. Gallen | last period ended 1 December 2019 | 164 | 2 |  | 5 area(s) (5 auto) |
-| [Thomas Bläsi](thomas-blasi-4334.md) | SVP | Nationalrat | Genf | serving since 30 May 2023 | 236 | 3 |  | 10 area(s) (9 auto) |
-| [Thomas Böhni](thomas-bohni-4050.md) | glp | Nationalrat | Thurgau | last period ended 29 November 2015 | 159 |  |  | 1 area(s) (1 speech) |
+| [Thomas Bläsi](thomas-blasi-4334.md) | SVP | Nationalrat | Genf | serving since 30 May 2023 | 236 | 3 |  | 9 area(s) (8 auto) |
+| [Thomas Böhni](thomas-bohni-4050.md) | glp | Nationalrat | Thurgau | last period ended 29 November 2015 | 159 |  |  | 7 area(s) (1 speech, 6 auto) |
 | [Thomas Brunner](thomas-brunner-4251.md) | glp | Nationalrat | St. Gallen | last period ended 3 December 2023 | 417 |  |  | 10 area(s) (10 auto) |
 | [Thomas Burgherr](thomas-burgherr-4158.md) | SVP | Nationalrat | Aargau | serving since 30 November 2015 | 780 | 3 |  | 11 area(s) (11 auto) |
-| [Thomas de Courten](thomas-de-courten-4051.md) | SVP | Nationalrat | Basel-Landschaft | serving since 5 December 2011 | 939 |  |  | 10 area(s) (1 speech, 9 auto) |
+| [Thomas de Courten](thomas-de-courten-4051.md) | SVP | Nationalrat | Basel-Landschaft | serving since 5 December 2011 | 939 |  |  | 11 area(s) (1 speech, 10 auto) |
 | [Thomas Egger](thomas-egger-4212.md) | CSPO | Nationalrat | Wallis | last period ended 1 December 2019 | 94 |  |  | 5 area(s) (5 auto) |
-| [Thomas Fuchs](thomas-fuchs-4047.md) | SVP | Nationalrat | Bern | last period ended 4 December 2011 | 11 |  |  |  |
-| [Thomas Hardegger](thomas-hardegger-4061.md) | SP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 |  |  | 6 area(s) (6 auto) |
-| [Thomas Hefti](thomas-hefti-4139.md) | FDP-Liberale | Ständerat | Glarus | last period ended 3 December 2023 | 112 | 1 |  | 4 area(s) (1 speech, 3 auto) |
-| [Thomas Hurter](thomas-hurter-3890.md) | SVP | Nationalrat | Schaffhausen | serving since 3 December 2007 | 1041 | 1 |  | 10 area(s) (9 auto) |
+| [Thomas Fuchs](thomas-fuchs-4047.md) | SVP | Nationalrat | Bern | last period ended 4 December 2011 | 11 |  |  | 3 area(s) (3 auto) |
+| [Thomas Hardegger](thomas-hardegger-4061.md) | SP | Nationalrat | Zürich | last period ended 1 December 2019 | 323 |  |  | 8 area(s) (8 auto) |
+| [Thomas Hefti](thomas-hefti-4139.md) | FDP-Liberale | Ständerat | Glarus | last period ended 3 December 2023 | 112 | 1 |  | 5 area(s) (1 speech, 4 auto) |
+| [Thomas Hurter](thomas-hurter-3890.md) | SVP | Nationalrat | Schaffhausen | serving since 3 December 2007 | 1041 | 1 |  | 10 area(s) (10 auto) |
 | [Thomas Knutti](thomas-knutti-10832.md) | SVP | Nationalrat | Bern | serving since 4 December 2023 | 199 | 11 |  | 8 area(s) (7 auto) |
-| [Thomas Maier](thomas-maier-4117.md) | glp | Nationalrat | Zürich | last period ended 29 November 2015 | 159 |  |  | 1 area(s) (1 speech) |
+| [Thomas Maier](thomas-maier-4117.md) | glp | Nationalrat | Zürich | last period ended 29 November 2015 | 159 |  |  | 6 area(s) (1 speech, 5 auto) |
 | [Thomas Matter](thomas-matter-4144.md) | SVP | Nationalrat | Zürich | serving since 2 June 2014 | 841 |  |  | 10 area(s) (10 auto) |
 | [Thomas Minder](thomas-minder-4112.md) | - | Ständerat | Schaffhausen | last period ended 3 December 2023 | 112 | 1 |  | 6 area(s) (6 auto) |
-| [Thomas Müller](thomas-muller-1345.md) | SVP | Nationalrat | St. Gallen | last period ended 1 December 2019 | 425 | 1 |  | 6 area(s) (1 speech, 5 auto) |
+| [Thomas Müller](thomas-muller-1345.md) | SVP | Nationalrat | St. Gallen | last period ended 1 December 2019 | 425 | 1 |  | 10 area(s) (1 speech, 9 auto) |
 | [Thomas Rechsteiner](thomas-rechsteiner-4282.md) | M-E | Nationalrat | Appenzell I.-Rh. | serving since 2 December 2019 | 616 | 6 |  | 11 area(s) (10 auto) |
 | [Thomas Stettler](thomas-stettler-10847.md) | SVP | Nationalrat | Jura | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
-| [Thomas Weibel](thomas-weibel-3931.md) | glp | Nationalrat | Zürich | last period ended 1 December 2019 | 425 |  |  | 6 area(s) (3 speech, 3 auto) |
+| [Thomas Weibel](thomas-weibel-3931.md) | glp | Nationalrat | Zürich | last period ended 1 December 2019 | 425 |  |  | 9 area(s) (3 speech, 6 auto) |
 | [Tiana Angelina Moser](tiana-angelina-moser-3897.md) | glp | Ständerat | Zürich | serving since 4 December 2023; 1 earlier period(s) from 3 December 2007 | 944 | 1 |  | 14 area(s) (14 auto) |
 | [Tim Guldimann](tim-guldimann-4196.md) | SP | Nationalrat | Zürich | last period ended 14 March 2018 | 84 |  |  | 4 area(s) (4 auto) |
-| [Toni Bortoluzzi](toni-bortoluzzi-28.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 2 area(s) (2 speech) |
-| [Toni Brunner](toni-brunner-307.md) | SVP | Nationalrat | St. Gallen | last period ended 31 December 2018 | 382 | 3 |  | 6 area(s) (6 auto) |
-| [Ueli Leuenberger](ueli-leuenberger-1065.md) | GRÜNE | Nationalrat | Genf | last period ended 29 November 2015 | 261 | 2 |  | 1 area(s) (1 speech) |
-| [Ueli Maurer](ueli-maurer-146.md) | SVP | Federal Council | Zürich | last period ended 31 December 2008 | 13 |  |  |  |
+| [Toni Bortoluzzi](toni-bortoluzzi-28.md) | SVP | Nationalrat | Zürich | last period ended 29 November 2015 | 261 | 2 |  | 6 area(s) (2 speech, 4 auto) |
+| [Toni Brunner](toni-brunner-307.md) | SVP | Nationalrat | St. Gallen | last period ended 31 December 2018 | 382 | 3 |  | 8 area(s) (8 auto) |
+| [Ueli Leuenberger](ueli-leuenberger-1065.md) | GRÜNE | Nationalrat | Genf | last period ended 29 November 2015 | 261 | 2 |  | 8 area(s) (1 speech, 7 auto) |
+| [Ueli Maurer](ueli-maurer-146.md) | SVP | Federal Council | Zürich | last period ended 31 December 2008 | 13 |  |  | 1 area(s) (1 auto) |
 | [Ueli Schmezer](ueli-schmezer-14809.md) | SP | Nationalrat | Bern | serving since 4 March 2025 | 107 | 5 |  | 7 area(s) (6 auto) |
-| [Ulrich Giezendanner](ulrich-giezendanner-91.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 |  |  | 4 area(s) (4 auto) |
-| [Ulrich Schlüer](ulrich-schluer-352.md) | SVP | Nationalrat | Zürich | last period ended 4 December 2011 | 89 | 3 |  |  |
-| [Urs Gasche](urs-gasche-4071.md) | BDP | Nationalrat | Bern | last period ended 30 June 2017 | 232 |  |  | 6 area(s) (2 speech, 4 auto) |
-| [Urs Hany](urs-hany-1343.md) | CVP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  |  |
-| [Urs Hofmann](urs-hofmann-476.md) | SP | Nationalrat | Aargau | last period ended 28 February 2009 | 13 |  |  |  |
-| [Urs Schläfli](urs-schlafli-4122.md) | CVP | Nationalrat | Solothurn | last period ended 29 November 2015 | 159 |  |  | 1 area(s) (1 speech) |
-| [Urs Schwaller](urs-schwaller-1149.md) | CVP | Ständerat | Freiburg | last period ended 29 November 2015 | 16 | 1 |  | 1 area(s) (1 speech) |
-| [Ursula Haller Vannini](ursula-haller-vannini-472.md) | BDP | Nationalrat | Bern | last period ended 23 November 2014 | 231 | 3 |  | 1 area(s) (1 speech) |
-| [Ursula Schneider Schüttel](ursula-schneider-schuttel-4123.md) | SP | Nationalrat | Freiburg | last period ended 3 December 2023 | 672 | 12 |  | 9 area(s) (9 auto) |
-| [Ursula Wyss](ursula-wyss-522.md) | SP | Nationalrat | Bern | last period ended 3 March 2013 | 174 |  |  | 1 area(s) (1 speech) |
-| [Ursula Zybach](ursula-zybach-10822.md) | SP | Nationalrat | Bern | serving since 4 December 2023 | 199 | 3 |  | 7 area(s) (6 auto) |
+| [Ulrich Giezendanner](ulrich-giezendanner-91.md) | SVP | Nationalrat | Aargau | last period ended 1 December 2019 | 425 |  |  | 9 area(s) (9 auto) |
+| [Ulrich Schlüer](ulrich-schluer-352.md) | SVP | Nationalrat | Zürich | last period ended 4 December 2011 | 89 | 3 |  | 6 area(s) (6 auto) |
+| [Urs Gasche](urs-gasche-4071.md) | BDP | Nationalrat | Bern | last period ended 30 June 2017 | 232 |  |  | 8 area(s) (2 speech, 6 auto) |
+| [Urs Hany](urs-hany-1343.md) | CVP | Nationalrat | Zürich | last period ended 4 December 2011 | 102 | 1 |  | 6 area(s) (6 auto) |
+| [Urs Hofmann](urs-hofmann-476.md) | SP | Nationalrat | Aargau | last period ended 28 February 2009 | 13 |  |  | 1 area(s) (1 auto) |
+| [Urs Schläfli](urs-schlafli-4122.md) | CVP | Nationalrat | Solothurn | last period ended 29 November 2015 | 159 |  |  | 5 area(s) (1 speech, 4 auto) |
+| [Urs Schwaller](urs-schwaller-1149.md) | CVP | Ständerat | Freiburg | last period ended 29 November 2015 | 16 | 1 |  | 2 area(s) (1 speech, 1 auto) |
+| [Ursula Haller Vannini](ursula-haller-vannini-472.md) | BDP | Nationalrat | Bern | last period ended 23 November 2014 | 231 | 3 |  | 6 area(s) (1 speech, 5 auto) |
+| [Ursula Schneider Schüttel](ursula-schneider-schuttel-4123.md) | SP | Nationalrat | Freiburg | last period ended 3 December 2023 | 672 | 12 |  | 10 area(s) (10 auto) |
+| [Ursula Wyss](ursula-wyss-522.md) | SP | Nationalrat | Bern | last period ended 3 March 2013 | 174 |  |  | 4 area(s) (4 auto) |
+| [Ursula Zybach](ursula-zybach-10822.md) | SP | Nationalrat | Bern | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (6 auto) |
 | [Valentine Python](valentine-python-4307.md) | GRÜNE | Nationalrat | Waadt | last period ended 3 December 2023 | 417 | 6 |  | 9 area(s) (9 auto) |
-| [Valérie Piller Carrard](valerie-piller-carrard-4109.md) | SP | Nationalrat | Freiburg | serving since 5 December 2011 | 939 | 18 |  | 11 area(s) (1 speech, 9 auto) |
-| [Verena Diener Lenz](verena-diener-lenz-61.md) | glp | Ständerat | Zürich | last period ended 7 December 2015 | 16 |  |  | 1 area(s) (1 speech) |
+| [Valérie Piller Carrard](valerie-piller-carrard-4109.md) | SP | Nationalrat | Freiburg | serving since 5 December 2011 | 939 | 18 |  | 11 area(s) (1 speech, 8 auto) |
+| [Verena Diener Lenz](verena-diener-lenz-61.md) | glp | Ständerat | Zürich | last period ended 7 December 2015 | 16 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Verena Herzog](verena-herzog-4129.md) | SVP | Nationalrat | Thurgau | last period ended 3 December 2023 | 668 | 18 |  | 10 area(s) (3 speech, 7 auto) |
 | Viktor Rossi | glp |  | Bern |  |  |  |  |  |
-| [Vincent Maitre](vincent-maitre-4275.md) | M-E | Nationalrat | Genf | serving since 2 December 2019 | 616 | 2 |  | 11 area(s) (1 speech, 9 auto) |
-| [Viola Amherd](viola-amherd-1288.md) | M-E | Federal Council | Wallis | last period ended 31 December 2018 | 382 | 23 |  | 5 area(s) (5 auto) |
-| [Vroni Thalmann-Bieri](vroni-thalmann-bieri-10849.md) | SVP | Nationalrat | Luzern | serving since 4 December 2023 | 199 | 4 |  | 7 area(s) (6 auto) |
-| [Walter Donzé](walter-donze-797.md) | EVP | Nationalrat | Bern | last period ended 12 September 2010 | 77 | 8 |  |  |
+| [Vincent Maitre](vincent-maitre-4275.md) | M-E | Nationalrat | Genf | serving since 2 December 2019 | 616 | 2 |  | 10 area(s) (1 speech, 8 auto) |
+| [Viola Amherd](viola-amherd-1288.md) | M-E | Federal Council | Wallis | last period ended 31 December 2018 | 382 | 23 |  | 9 area(s) (9 auto) |
+| [Vroni Thalmann-Bieri](vroni-thalmann-bieri-10849.md) | SVP | Nationalrat | Luzern | serving since 4 December 2023 | 199 | 5 |  | 7 area(s) (6 auto) |
+| [Walter Donzé](walter-donze-797.md) | EVP | Nationalrat | Bern | last period ended 12 September 2010 | 77 | 8 |  | 3 area(s) (3 auto) |
 | [Walter Gartmann](walter-gartmann-10848.md) | SVP | Nationalrat | St. Gallen | serving since 4 December 2023 | 199 |  |  | 7 area(s) (6 auto) |
-| [Walter Glur](walter-glur-470.md) | SVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  |  |
-| [Walter Müller](walter-muller-1137.md) | FDP-Liberale | Nationalrat | St. Gallen | last period ended 1 December 2019 | 425 |  |  | 6 area(s) (6 auto) |
-| [Walter Wobmann](walter-wobmann-1142.md) | SVP | Nationalrat | Solothurn | last period ended 3 December 2023 | 842 | 11 |  | 9 area(s) (1 speech, 8 auto) |
-| [Werner Hösli](werner-hosli-4145.md) | SVP | Ständerat | Glarus | last period ended 1 December 2019 | 37 |  |  | 3 area(s) (3 auto) |
+| [Walter Glur](walter-glur-470.md) | SVP | Nationalrat | Aargau | last period ended 4 December 2011 | 102 |  |  | 6 area(s) (6 auto) |
+| [Walter Müller](walter-muller-1137.md) | FDP-Liberale | Nationalrat | St. Gallen | last period ended 1 December 2019 | 425 |  |  | 9 area(s) (9 auto) |
+| [Walter Wobmann](walter-wobmann-1142.md) | SVP | Nationalrat | Solothurn | last period ended 3 December 2023 | 842 | 11 |  | 10 area(s) (1 speech, 9 auto) |
+| [Werner Hösli](werner-hosli-4145.md) | SVP | Ständerat | Glarus | last period ended 1 December 2019 | 37 |  |  | 4 area(s) (4 auto) |
 | [Werner Luginbühl](werner-luginbuhl-3918.md) | BDP | Ständerat | Bern | last period ended 1 December 2019 | 41 | 1 |  | 4 area(s) (2 speech, 2 auto) |
-| [Werner Marti](werner-marti-140.md) | SP | Nationalrat | Glarus | last period ended 31 December 2008 | 13 |  |  |  |
-| [Werner Messmer](werner-messmer-496.md) | FDP-Liberale | Nationalrat | Thurgau | last period ended 4 December 2011 | 102 |  |  |  |
+| [Werner Marti](werner-marti-140.md) | SP | Nationalrat | Glarus | last period ended 31 December 2008 | 13 |  |  | 1 area(s) (1 auto) |
+| [Werner Messmer](werner-messmer-496.md) | FDP-Liberale | Nationalrat | Thurgau | last period ended 4 December 2011 | 102 |  |  | 3 area(s) (3 auto) |
 | [Werner Salzmann](werner-salzmann-4172.md) | SVP | Ständerat | Bern | serving since 2 December 2019; 1 earlier period(s) from 30 November 2015 | 337 |  |  | 13 area(s) (12 auto) |
-| [Yannick Buttet](yannick-buttet-4086.md) | CVP | Nationalrat | Wallis | last period ended 31 January 2018 | 240 | 1 |  | 5 area(s) (1 speech, 4 auto) |
+| [Yannick Buttet](yannick-buttet-4086.md) | CVP | Nationalrat | Wallis | last period ended 31 January 2018 | 240 | 1 |  | 6 area(s) (1 speech, 5 auto) |
 | [Yvan Pahud](yvan-pahud-10840.md) | SVP | Nationalrat | Waadt | serving since 4 December 2023 | 199 | 8 |  | 8 area(s) (7 auto) |
-| [Yvan Perrin](yvan-perrin-1145.md) | SVP | Nationalrat | Neuenburg | last period ended 31 August 2013 | 186 | 1 |  | 1 area(s) (1 speech) |
+| [Yvan Perrin](yvan-perrin-1145.md) | SVP | Nationalrat | Neuenburg | last period ended 31 August 2013 | 186 | 1 |  | 6 area(s) (1 speech, 5 auto) |
 | [Yves Nidegger](yves-nidegger-3898.md) | SVP | Nationalrat | Genf | last period ended 11 May 2023 | 805 | 4 |  | 11 area(s) (3 speech, 8 auto) |
-| [Yvette Estermann](yvette-estermann-3876.md) | SVP | Nationalrat | Luzern | last period ended 3 December 2023 | 842 | 8 |  | 10 area(s) (3 speech, 7 auto) |
+| [Yvette Estermann](yvette-estermann-3876.md) | SVP | Nationalrat | Luzern | last period ended 3 December 2023 | 842 | 8 |  | 11 area(s) (3 speech, 8 auto) |
 | [Yvonne Bürgin](yvonne-burgin-10819.md) | M-E | Nationalrat | Zürich | serving since 4 December 2023 | 199 | 4 |  | 8 area(s) (7 auto) |
-| [Yvonne Feri](yvonne-feri-4069.md) | SP | Nationalrat | Aargau | last period ended 3 December 2023 | 740 | 84 |  | 11 area(s) (4 speech, 7 auto) |
-| [Yvonne Gilli](yvonne-gilli-3881.md) | GRÜNE | Nationalrat | St. Gallen | last period ended 29 November 2015 | 261 | 13 |  | 3 area(s) (3 speech) |
+| [Yvonne Feri](yvonne-feri-4069.md) | SP | Nationalrat | Aargau | last period ended 3 December 2023 | 740 | 84 |  | 10 area(s) (4 speech, 6 auto) |
+| [Yvonne Gilli](yvonne-gilli-3881.md) | GRÜNE | Nationalrat | St. Gallen | last period ended 29 November 2015 | 261 | 13 |  | 6 area(s) (2 speech, 4 auto) |
 
 ## Votes against their party's majority on our ground
 
@@ -1164,6 +1165,6 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 5CA placement: the country's 5CA sheets (data/5ca/ch-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; ch-council-history read 5 December 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ch-committees read 2026-12-05 (930 row(s)); ch-freundschaftsgruppen read 2026-12-05 (708 row(s)); ch-gruppen read 2026-12-05 (3550 row(s)); ch-interests read 2026-12-05 (1982 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ch-committees read 2026-12-09 (930 row(s)); ch-freundschaftsgruppen read 2026-12-09 (708 row(s)); ch-gruppen read 2026-12-09 (3550 row(s)); ch-interests read 2026-12-09 (1985 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

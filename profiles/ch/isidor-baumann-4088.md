@@ -23,6 +23,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 1 December 2019)
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-28; weak (automatic verdict, not signed off)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-26; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-12-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
@@ -34,7 +35,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 1 December 2019)
 Recorded positions (41): “Ja” 19, “Nein” 10, “Enthaltung” 6, “Nicht teilgenommen” 6.
 By area (every vote): sex-based rights: “Ja” 3, “Nein” 3; parental rights and education: “Ja” 4; free speech and civil liberties: “Ja” 4; religious freedom: “Ja” 1; marriage and family: “Nein” 7, “Enthaltung” 6, “Ja” 5, “Nicht teilgenommen” 5; surrogacy and embryology: “Ja” 3, “Nicht teilgenommen” 1; organ donation: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 23, against it 6.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,7 +43,7 @@ The latest 20:
 |---|---|---|---|---|
 | 27 Sep 2019 | Ja | M-E (at the vote) | [Vote final; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 27 Sep 2019 | Ja | M-E (at the vote) | [Vote final; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 26 Sep 2019 | Ja | M-E (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for “Adopter l'arrêté fédérale” on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag” (the Council's own words) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 26 Sep 2019 | Ja | M-E (at the vote) | [Vote sur l'ensemble; on: Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190023) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Ja meant adopting the federal decree on a ban on face coverings, which covers the popular initiative and its indirect counter-proposal (read by the free session judge) | religious freedom, tier 1 |
 | 19 Sep 2019 | Ja | M-E (at the vote) | [Vote sur l'ensemble; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 4 Jun 2019 | Ja | M-E (at the vote) | [Vote sur l'ensemble; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 14 Dec 2018 | Nein | M-E (at the vote) | [Vote final; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |

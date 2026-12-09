@@ -20,12 +20,17 @@ Party spells, as the source dates them: POCH (1 December 1987 to 24 November 199
 
 ## 5CA placement
 
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (2 items)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-05-03; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-09-27; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 5 rest on speech readings.
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -36,7 +41,7 @@ Party spells, as the source dates them: POCH (1 December 1987 to 24 November 199
 Recorded positions (380): “Ja” 240, “Nein” 112, “Nicht teilgenommen” 23, “Enthaltung” 5.
 By area (every vote): abortion: “Ja” 4, “Nein” 1; assisted dying: “Ja” 5, “Nein” 1; gender medicine and children: “Nein” 1; conversion practices: “Ja” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 33, “Nein” 13, “Nicht teilgenommen” 4; parental rights and education: “Ja” 36, “Nein” 30, “Nicht teilgenommen” 4, “Enthaltung” 1; free speech and civil liberties: “Ja” 31, “Nein” 10, “Nicht teilgenommen” 1; religious freedom: “Nein” 15, “Ja” 8, “Nicht teilgenommen” 4; marriage and family: “Ja” 114, “Nein” 29, “Nicht teilgenommen” 9, “Enthaltung” 2; surrogacy and embryology: “Nein” 11, “Ja” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 29, “Nein” 7, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 8, “Nein” 4, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 351 vote(s): with their party's majority 338, against it 13.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 12, against us 16 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 71 recorded vote(s) with a verdict: with us 37, against us 34 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +51,7 @@ The latest 20:
 | 3 Dec 2018 | Nein | S (at the vote) | [Abstimmung; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties |
 | 28 Sep 2018 | Ja | S (at the vote) | [Vote final; on: Finanzhilfen für familienergänzende Kinderbetreuung. Verlängerung des Impulsprogramms des Bundes](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170497) | marriage and family, tier 2 |
 | 25 Sep 2018 | Ja | S (at the vote) | [Vote sur l'ensemble; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, free speech and civil liberties |
-| 25 Sep 2018 | Ja | S (at the vote) | [Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire); on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orie…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (selon projet de la commission) on the text “Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
+| 25 Sep 2018 | Ja | S (at the vote) | [Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire); on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orie…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes backed the committee majority's proposal for Article 261bis in the bill against discrimination on grounds of sexual orientation (read by the free session judge) | sex-based rights, free speech and civil liberties, tier 1 |
 | 25 Sep 2018 | Ja | S (at the vote) | [Entrer en matière; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties |
 | 25 Sep 2018 | Ja | S (at the vote) | [Vote sur l'ensemble; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
 | 25 Sep 2018 | Nein | S (at the vote) | [Chiffre romain II, al. 1bis; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |

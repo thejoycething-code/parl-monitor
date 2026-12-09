@@ -33,14 +33,14 @@ Party spells, as the source dates them: EVP (28 November 2022 to now).
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 28 November 2022, last 3 December 2026).
+- Recorded at votes in the store: M-E (first 28 November 2022, last 8 December 2026).
 
 ## Votes on our ground (293)
 
 Recorded positions (293): “Ja” 191, “Nein” 89, “Enthaltung” 9, “Nicht teilgenommen” 4.
 By area (every vote): abortion: “Ja” 19, “Nein” 5; assisted dying: “Nein” 5, “Ja” 3; gender medicine and children: “Nein” 1; conversion practices: “Nein” 2; sex-based rights: “Ja” 36, “Nein” 15, “Enthaltung” 2, “Nicht teilgenommen” 2; parental rights and education: “Ja” 14, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 17, “Nein” 7; religious freedom: “Ja” 14, “Nein” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 107, “Nein” 45, “Enthaltung” 4; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Ja” 18, “Nein” 7, “Nicht teilgenommen” 1; organ donation: “Ja” 3, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 280 vote(s): with their party's majority 226, against it 54.
-With us or against us, on the 61 recorded vote(s) with a verdict: with us 42, against us 19 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 42, against us 20 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,10 +69,11 @@ The latest 20:
 
 273 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (28)
+## Bills and items on our ground they authored or introduced (29)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 8 Dec 2026 | [Schweizer Engagement in Nigeria: Wie geht es mit IZA, Migrationspartnerschaft und dem Schutz religiöser Minderheiten weiter?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268234) | 26.8234 | submitted by | religious freedom |
 | 1 Oct 2026 | [Opferschutz ohne Kooperationszwang. Wie verhindern wir, dass Opfer von Menschenhandel schweigen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264495) | 26.4495 | submitted by | sex-based rights, prostitution and trafficking |
 | 21 Sep 2026 | [Gesetzesrevision zu Art. 182 StGB und Arbeitsausbeutung?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267886) | 26.7886 | submitted by | prostitution and trafficking |
 | 14 Sep 2026 | [Fehlende Ausgewogenheit der Ausstellung «Sexarbeit» im Schweizerischen Nationalmuseum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267663) | 26.7663 | submitted by | prostitution and trafficking |
@@ -92,9 +93,8 @@ The latest 20:
 | 14 Jun 2024 | [Abzugsfähigkeit von Spenden an Vereine mit gemischten Zwecken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243708) | 24.3708 | submitted by | religious freedom |
 | 27 May 2024 | [OSZE-Antisemitismuskonferenz: Staaten wollen interreligiösen Dialog fördern. Was tut die Schweiz?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20247262) | 24.7262 | submitted by | religious freedom |
 | 16 Apr 2024 | [WHO-Pandemievertrag und internationale Gesundheitsvorschriften. Empfehlung oder verbindlich?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243404) | 24.3404 | submitted by | free speech and civil liberties |
-| 28 Feb 2024 | [Palliative Care in der Langzeitpflege](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20247101) | 24.7101 | submitted by | assisted dying |
 
-8 earlier item(s) are in the store.
+9 earlier item(s) are in the store.
 
 ## Committees and groups (36)
 
@@ -124,9 +124,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1548 of 1568 recorded vote(s) (20 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1523 of 1543 recorded vote(s) (20 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -38,7 +38,7 @@ Party spells, as the source dates them: SP (6 December 1999 to 30 November 2003)
 Recorded positions (112): “Ja” 95, “Nein” 12, “Nicht teilgenommen” 3, “Enthaltung” 2.
 By area (every vote): abortion: “Nein” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 2; sex-based rights: “Ja” 11, “Nein” 1; parental rights and education: “Ja” 12, “Nein” 2; free speech and civil liberties: “Ja” 2, “Enthaltung” 1, “Nein” 1; religious freedom: “Ja” 6, “Nein” 3, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 52, “Nein” 3, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 5; prostitution and trafficking: “Ja” 1, “Nein” 1; organ donation: “Ja” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 106, against it 1.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 17, against us 7 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 21, against us 9 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 21 Sep 2023 | Nein | S (at the vote) | [Abstimmung über die pa. Iv.; on: Adoptionen und Herkunftssuche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220428) · bill's areas | marriage and family |
 | 21 Sep 2023 | Ja | S (at the vote) | [Gesamtabstimmung; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 21 Sep 2023 | Ja | S (at the vote) | [Art. 17 Abs. 2 Bst. k; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) | marriage and family, tier 2 |
-| 21 Sep 2023 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 21 Sep 2023 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) | marriage and family, tier 2 |
 | 15 Jun 2023 | Ja | S (at the vote) | [Abstimmung über das Postulat; on: Haben wir ein Problem mit Jugendkriminalität?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233205) · bill's areas | parental rights and education |
 | 15 Jun 2023 | Ja | S (at the vote) | [Abstimmung über die Pa. Iv.; on: Pädokriminalität im Internet endlich wirksam bekämpfen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190486) · bill's areas | prostitution and trafficking |
 | 14 Jun 2023 | Ja | S (at the vote) | [Abstimmung über die Motion; on: Nach dem Ja zur AHV 21 ist es an der Zeit, die Lohngleichheit umzusetzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233213) · bill's areas | sex-based rights |

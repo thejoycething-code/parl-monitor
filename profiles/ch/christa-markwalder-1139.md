@@ -20,12 +20,11 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 
 ## 5CA placement
 
-- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-07; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-30; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
@@ -42,7 +41,7 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 Recorded positions (842): “Ja” 446, “Nein” 257, “Entschuldigt” 45, “Nicht teilgenommen” 44, “Enthaltung” 30, “Präsident” 20.
 By area (every vote): abortion: “Nein” 10, “Ja” 7, “Entschuldigt” 3; assisted dying: “Nein” 5, “Ja” 4, “Entschuldigt” 1; gender medicine and children: “Ja” 12, “Enthaltung” 1, “Nein” 1; conversion practices: “Ja” 7, “Nein” 2, “Nicht teilgenommen” 1; sex-based rights: “Ja” 59, “Nein” 32, “Entschuldigt” 10, “Nicht teilgenommen” 6, “Enthaltung” 3, “Präsident” 2; parental rights and education: “Ja” 55, “Nein” 41, “Entschuldigt” 3, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 53, “Nein” 21, “Entschuldigt” 6, “Enthaltung” 4, “Nicht teilgenommen” 4, “Präsident” 4; religious freedom: “Nein” 16, “Ja” 14, “Entschuldigt” 9, “Nicht teilgenommen” 8, “Präsident” 5, “Enthaltung” 1; marriage and family: “Ja” 217, “Nein” 116, “Enthaltung” 20, “Nicht teilgenommen” 20, “Entschuldigt” 13, “Präsident” 9; surrogacy and embryology: “Ja” 14, “Nein” 8, “Entschuldigt” 1, “Präsident” 1; prostitution and trafficking: “Ja” 31, “Nein” 19, “Nicht teilgenommen” 7, “Entschuldigt” 6, “Enthaltung” 2, “Präsident” 1; organ donation: “Ja” 26, “Nein” 8, “Entschuldigt” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 699 vote(s): with their party's majority 633, against it 66.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 23, against us 36 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 98 recorded vote(s) with a verdict: with us 41, against us 57 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

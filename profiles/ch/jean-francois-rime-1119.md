@@ -20,8 +20,13 @@ Party spells, as the source dates them: SVP (1 December 2003 to 1 December 2019)
 
 ## 5CA placement
 
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-09-18; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-15; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-18; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-09-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
@@ -35,7 +40,7 @@ Party spells, as the source dates them: SVP (1 December 2003 to 1 December 2019)
 Recorded positions (425): “Nein” 202, “Ja” 168, “Nicht teilgenommen” 50, “Enthaltung” 5.
 By area (every vote): abortion: “Enthaltung” 2, “Ja” 2, “Nein” 1; assisted dying: “Ja” 3, “Nein” 3; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 35, “Ja” 13, “Nicht teilgenommen” 6; parental rights and education: “Ja” 30, “Nein” 30, “Nicht teilgenommen” 11, “Enthaltung” 1; free speech and civil liberties: “Ja” 41, “Nein” 22, “Nicht teilgenommen” 9; religious freedom: “Ja” 19, “Nein” 9, “Nicht teilgenommen” 2; marriage and family: “Nein” 104, “Ja” 40, “Nicht teilgenommen” 16, “Enthaltung” 2; surrogacy and embryology: “Ja” 12, “Nein” 3, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Nein” 18, “Ja” 13, “Nicht teilgenommen” 7; organ donation: “Ja” 10, “Nicht teilgenommen” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 364, against it 5.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 16, against us 14 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 69 recorded vote(s) with a verdict: with us 32, against us 37 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -23,7 +23,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-07; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-04; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
@@ -43,7 +43,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 Recorded positions (842): “Ja” 485, “Nein” 277, “Enthaltung” 67, “Nicht teilgenommen” 13.
 By area (every vote): abortion: “Nein” 11, “Ja” 8, “Enthaltung” 6; assisted dying: “Nein” 5, “Ja” 4, “Enthaltung” 2; gender medicine and children: “Nein” 7, “Enthaltung” 3, “Ja” 3; conversion practices: “Nein” 8, “Enthaltung” 1, “Ja” 1; sex-based rights: “Ja” 57, “Nein” 47, “Enthaltung” 15; parental rights and education: “Ja” 54, “Nein” 28, “Enthaltung” 5, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 55, “Nein” 30, “Enthaltung” 7, “Nicht teilgenommen” 1; religious freedom: “Ja” 29, “Nein” 14, “Enthaltung” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 251, “Nein” 135, “Enthaltung” 30, “Nicht teilgenommen” 9; surrogacy and embryology: “Nein” 13, “Enthaltung” 5, “Ja” 3; prostitution and trafficking: “Ja” 30, “Nein” 22, “Enthaltung” 4, “Nicht teilgenommen” 2; organ donation: “Ja” 27, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 757 vote(s): with their party's majority 668, against it 89.
-With us or against us, on the 98 recorded vote(s) with a verdict: with us 64, against us 34 (88 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 130 recorded vote(s) with a verdict: with us 84, against us 46 (120 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -134,9 +134,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 681 of 688 recorded vote(s) (7 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 647 of 654 recorded vote(s) (7 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

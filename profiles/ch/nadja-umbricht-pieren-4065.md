@@ -22,26 +22,24 @@ Party spells, as the source dates them: SVP (5 December 2011 to now).
 - abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Nationalrat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-18; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-05; weak (automatic verdict, not signed off)).
-- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 5 December 2011, last 3 December 2026).
+- Recorded at votes in the store: V (first 5 December 2011, last 8 December 2026).
 
 ## Votes on our ground (939)
 
 Recorded positions (939): “Nein” 513, “Ja” 364, “Entschuldigt” 47, “Enthaltung” 14, “Nicht teilgenommen” 1.
 By area (every vote): abortion: “Nein” 27, “Ja” 7, “Entschuldigt” 3; assisted dying: “Nein” 9, “Ja” 5, “Entschuldigt” 1; gender medicine and children: “Nein” 8, “Ja” 3, “Enthaltung” 2; conversion practices: “Ja” 6, “Nein” 5; sex-based rights: “Nein” 98, “Ja” 34, “Entschuldigt” 6; parental rights and education: “Nein” 59, “Ja” 38, “Entschuldigt” 5, “Enthaltung” 1; free speech and civil liberties: “Ja” 52, “Nein” 44, “Entschuldigt” 3, “Enthaltung” 1; religious freedom: “Nein” 28, “Ja” 27, “Entschuldigt” 5; marriage and family: “Nein” 253, “Ja” 178, “Entschuldigt” 25, “Enthaltung” 7, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 12, “Nein” 7, “Enthaltung” 2, “Entschuldigt” 1; prostitution and trafficking: “Nein” 38, “Ja” 22, “Entschuldigt” 3; organ donation: “Ja” 16, “Nein” 13, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 876 vote(s): with their party's majority 839, against it 37.
-With us or against us, on the 116 recorded vote(s) with a verdict: with us 61, against us 55 (110 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 148 recorded vote(s) with a verdict: with us 72, against us 76 (142 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,9 +97,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1564 of 1568 recorded vote(s) (4 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1539 of 1543 recorded vote(s) (4 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

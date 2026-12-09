@@ -35,7 +35,7 @@ Party spells, as the source dates them: SP (15 December 2022 to now).
 Recorded positions (120): “Ja” 79, “Nein” 34, “Enthaltung” 4, “Nicht teilgenommen” 3.
 By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 3; sex-based rights: “Ja” 12, “Nein” 3; parental rights and education: “Nein” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 8, “Nein” 4; religious freedom: “Ja” 4, “Nein” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Ja” 55, “Nein” 24, “Enthaltung” 2; prostitution and trafficking: “Ja” 7, “Nein” 2, “Nicht teilgenommen” 1; organ donation: “Ja” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 110, against it 2.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 11, against us 21 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 10, against us 21 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 675 of 688 recorded vote(s) (13 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 642 of 654 recorded vote(s) (12 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

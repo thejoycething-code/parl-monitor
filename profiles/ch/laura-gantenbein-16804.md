@@ -28,7 +28,7 @@ Party spells, as the source dates them: GRÜNE (27 April 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: G (first 27 April 2026, last 3 December 2026).
+- Recorded at votes in the store: G (first 27 April 2026, last 8 December 2026).
 
 ## Votes on our ground (26)
 
@@ -64,6 +64,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Dec 2026 | [GREVIO-Bericht, November 2026](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268258) | 26.8258 | submitted by | sex-based rights |
+| 8 Dec 2026 | [GREVIO-Bericht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268257) | 26.8257 | submitted by | sex-based rights |
+
 ## Committees and groups (6)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Nationalrat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der deutschen Sprache (Mitglied).
@@ -81,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 923 of 924 recorded vote(s) (1 absent), 2026-04-27 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 928 of 929 recorded vote(s) (1 absent), 2026-04-27 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

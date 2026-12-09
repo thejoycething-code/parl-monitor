@@ -20,6 +20,12 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 
 ## 5CA placement
 
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-08; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-11; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-28; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-12-12; weak (automatic verdict, not signed off)).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-01; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-27; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
@@ -36,7 +42,7 @@ Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011)
 Recorded positions (357): “Ja” 185, “Nicht teilgenommen” 89, “Nein” 76, “Enthaltung” 6, “Entschuldigt” 1.
 By area (every vote): abortion: “Ja” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; assisted dying: “Ja” 3, “Nein” 3; gender medicine and children: “Nicht teilgenommen” 2, “Ja” 1; conversion practices: “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Nein” 13, “Ja” 9, “Nicht teilgenommen” 7; parental rights and education: “Nicht teilgenommen” 30, “Ja” 28, “Nein” 13; free speech and civil liberties: “Ja” 15, “Nein” 8, “Nicht teilgenommen” 6, “Enthaltung” 2; religious freedom: “Ja” 15, “Nicht teilgenommen” 5, “Nein” 4, “Enthaltung” 1; marriage and family: “Ja” 86, “Nein” 33, “Nicht teilgenommen” 28, “Enthaltung” 3; surrogacy and embryology: “Ja” 12, “Nein” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 19, “Nicht teilgenommen” 14, “Nein” 4, “Enthaltung” 1; organ donation: “Ja” 14, “Nicht teilgenommen” 5, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 258 vote(s): with their party's majority 240, against it 18.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 11, against us 10 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 28, against us 28 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

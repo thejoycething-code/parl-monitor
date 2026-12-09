@@ -20,7 +20,10 @@ Party spells, as the source dates them: SVP (30 May 2011 to 4 December 2011).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +34,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (11): “Nein” 7, “Ja” 4.
 By area (every vote): sex-based rights: “Nein” 1; parental rights and education: “Nein” 4; free speech and civil liberties: “Ja” 1, “Nein” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 2; prostitution and trafficking: “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -42,10 +46,10 @@ Every vote:
 | 28 Sep 2011 | Nein | V (at the vote) | [Adopter la motion; on: Berücksichtigung des Kindeswohls bei der Beurteilung der Wegweisung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103321) · bill's areas | parental rights and education |
 | 28 Sep 2011 | Nein | V (at the vote) | [Adopter la motion; on: Wahrung der Kinderrechte bei der Unterbringung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103320) · bill's areas | parental rights and education |
 | 28 Sep 2011 | Ja | V (at the vote) | [Adopter la motion; on: Personenkontrolle. Effizienter Datenzugriff der Sozialversicherungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103206) · bill's areas | marriage and family |
-| 28 Sep 2011 | Ja | V (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas | religious freedom |
+| 28 Sep 2011 | Ja | V (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2011 | Nein | V (at the vote) | [Adopter la motion; on: Verstärkung der Migrationsaussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103071) · bill's areas | prostitution and trafficking |
-| 17 Jun 2011 | Ja | V (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
-| 17 Jun 2011 | Ja | V (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas | marriage and family |
+| 17 Jun 2011 | Ja | V (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 17 Jun 2011 | Ja | V (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 8 Jun 2011 | Nein | V (at the vote) | [Adopter le postulat; on: Überprüfung des Informationskonzepts für Katastrophenfälle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113322) · bill's areas | free speech and civil liberties |
 
 ## Notes

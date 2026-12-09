@@ -29,7 +29,7 @@ Party spells, as the source dates them: SP (5 May 2025 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 5 May 2025, last 3 December 2026).
+- Recorded at votes in the store: S (first 5 May 2025, last 8 December 2026).
 
 ## Votes on our ground (103)
 
@@ -85,21 +85,22 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (3)
+## Declared interests (4)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Aktiengesellschaft | Groupe CGN SA | Präsident(in) | bezahlt |  |
-| Verein | ASLOCA Régions | Mitglied | ehrenamtlich |  |
+| Stiftung | Fondation pour la promotion du goût | Mitglied | ehrenamtlich |  |
+| Verein | ASLOCA romande | Präsident(in) | ehrenamtlich |  |
 | Verein | Association de soutien au lait équitable (ASLE) | Präsident(in) | ehrenamtlich |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1514 of 1568 recorded vote(s) (54 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1489 of 1543 recorded vote(s) (54 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -38,7 +38,7 @@ Party spells, as the source dates them: SVP (30 November 2015 to 30 April 2021).
 Recorded positions (364): “Nein” 180, “Ja” 179, “Nicht teilgenommen” 4, “Enthaltung” 1.
 By area (every vote): abortion: “Nein” 2; assisted dying: “Nein” 1; gender medicine and children: “Nein” 9, “Ja” 2; conversion practices: “Nein” 7, “Ja” 1; sex-based rights: “Nein” 39, “Ja” 15; parental rights and education: “Nein” 11, “Ja” 7; free speech and civil liberties: “Ja” 30, “Nein” 14, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Nein” 14, “Ja” 12; marriage and family: “Ja” 113, “Nein” 102, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Nein” 2, “Ja” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 323, against it 36.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 27, against us 17 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 27, against us 22 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

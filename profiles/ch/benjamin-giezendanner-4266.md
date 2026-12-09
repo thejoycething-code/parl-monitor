@@ -33,14 +33,14 @@ Party spells, as the source dates them: SVP (2 December 2019 to now).
 
 ## Party history
 
-- Recorded at votes in the store: V (first 2 December 2019, last 3 December 2026).
+- Recorded at votes in the store: V (first 2 December 2019, last 8 December 2026).
 
 ## Votes on our ground (616)
 
 Recorded positions (616): “Nein” 361, “Ja” 216, “Nicht teilgenommen” 23, “Entschuldigt” 14, “Enthaltung” 2.
 By area (every vote): abortion: “Nein” 25, “Nicht teilgenommen” 4, “Ja” 3, “Entschuldigt” 2; assisted dying: “Nein” 7, “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 11, “Ja” 2; conversion practices: “Nein” 8, “Ja” 1; sex-based rights: “Nein” 68, “Ja” 15, “Nicht teilgenommen” 8; parental rights and education: “Nein” 36, “Ja” 6, “Entschuldigt” 2, “Nicht teilgenommen” 2; free speech and civil liberties: “Nein” 21, “Ja” 15, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 19, “Nein” 18; marriage and family: “Nein” 196, “Ja” 136, “Entschuldigt” 9, “Nicht teilgenommen” 7, “Enthaltung” 1; surrogacy and embryology: “Nein” 6, “Ja” 1; prostitution and trafficking: “Nein” 27, “Ja” 13, “Nicht teilgenommen” 1; organ donation: “Ja” 16, “Nein” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 577 vote(s): with their party's majority 562, against it 15.
-With us or against us, on the 92 recorded vote(s) with a verdict: with us 52, against us 40 (86 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 98 recorded vote(s) with a verdict: with us 53, against us 45 (92 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1510 of 1568 recorded vote(s) (58 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1485 of 1543 recorded vote(s) (58 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

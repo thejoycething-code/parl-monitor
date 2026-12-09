@@ -39,7 +39,7 @@ Party spells, as the source dates them: LPS (25 November 1991 to 16 September 20
 Recorded positions (421): “Ja” 259, “Nein” 153, “Nicht teilgenommen” 7, “Enthaltung” 2.
 By area (every vote): abortion: “Nein” 3; assisted dying: “Ja” 1, “Nein” 1; gender medicine and children: “Ja” 11, “Nein” 1; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 36, “Nein” 23, “Nicht teilgenommen” 1; parental rights and education: “Nein” 14, “Ja” 13, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 38, “Nein” 12, “Nicht teilgenommen” 1; religious freedom: “Nein” 17, “Ja” 10; marriage and family: “Ja” 149, “Nein” 78, “Nicht teilgenommen” 4, “Enthaltung” 1; surrogacy and embryology: “Nein” 5; prostitution and trafficking: “Nein” 7, “Ja” 2; organ donation: “Ja” 15, “Nein” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 410 vote(s): with their party's majority 371, against it 39.
-With us or against us, on the 56 recorded vote(s) with a verdict: with us 14, against us 42 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 15, against us 46 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

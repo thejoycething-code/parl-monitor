@@ -26,22 +26,21 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 11 rest on speech readings.
+- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 2 December 2019, last 3 December 2026).
+- Recorded at votes in the store: M-E (first 2 December 2019, last 8 December 2026).
 
 ## Votes on our ground (616)
 
 Recorded positions (616): “Ja” 418, “Nein” 168, “Nicht teilgenommen” 24, “Enthaltung” 6.
 By area (every vote): abortion: “Ja” 18, “Nein” 14, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 7, “Ja” 3, “Enthaltung” 1; gender medicine and children: “Ja” 9, “Nein” 4; conversion practices: “Ja” 7, “Nein” 2; sex-based rights: “Ja” 57, “Nein” 30, “Nicht teilgenommen” 4; parental rights and education: “Ja” 34, “Nein” 11, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 24, “Nein” 11, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 28, “Nein” 8, “Nicht teilgenommen” 1; marriage and family: “Ja” 260, “Nein” 80, “Nicht teilgenommen” 6, “Enthaltung” 3; surrogacy and embryology: “Ja” 3, “Nein” 3, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 25, “Nein” 11, “Nicht teilgenommen” 5; organ donation: “Ja” 13, “Nein” 5, “Nicht teilgenommen” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 585 vote(s): with their party's majority 553, against it 32.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 53, against us 44 (88 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 58, against us 45 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,9 +97,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1533 of 1568 recorded vote(s) (35 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1508 of 1543 recorded vote(s) (35 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

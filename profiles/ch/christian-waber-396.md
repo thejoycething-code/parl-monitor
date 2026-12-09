@@ -20,7 +20,8 @@ Party spells, as the source dates them: EDU (6 December 1999 to 31 August 2009).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-03-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,12 +32,13 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (41): “Nicht teilgenommen” 21, “Ja” 13, “Nein” 7.
 By area (every vote): assisted dying: “Nicht teilgenommen” 1; sex-based rights: “Nicht teilgenommen” 5; parental rights and education: “Ja” 3, “Nein” 3, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 3, “Nein” 2, “Nicht teilgenommen” 2; marriage and family: “Ja” 6, “Nicht teilgenommen” 6, “Nein” 1; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Nicht teilgenommen” 7, “Ja” 4, “Nein” 2; organ donation: “Nicht teilgenommen” 2, “Ja” 1, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 12 Jun 2009 | Ja | - (at the vote) | [Vote final; on: Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080064) · their vote meant: to pass the text “Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 12 Jun 2009 | Ja | - (at the vote) | [Vote final; on: Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080064) · their vote meant: a Yes vote approved the additional protocol to the Convention on Human Rights and Biomedicine as a whole, in the final vote (read by the free session judge) | organ donation, tier 1 |
 | 12 Jun 2009 | Ja | - (at the vote) | [Vote final; on: Scheinehen unterbinden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20050463) · bill's areas | marriage and family |
 | 11 Jun 2009 | Nicht teilgenommen | - (at the vote) | [Approuver la motion; on: Steuerabzug für die Kinderbetreuung durch Dritte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083166) · bill's areas | marriage and family |
 | 11 Jun 2009 | Nein | - (at the vote) | [Approuver la motion; on: Unabhängigkeit der Aufsicht in der Fortpflanzungsmedizin und der Statistik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083751) · bill's areas | surrogacy and embryology |

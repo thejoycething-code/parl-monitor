@@ -20,7 +20,9 @@ Party spells, as the source dates them: Lega (1 December 2003 to 31 December 200
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-03-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-05-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +33,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (49): “Nicht teilgenommen” 24, “Ja” 14, “Nein” 11.
 By area (every vote): abortion: “Nicht teilgenommen” 1; assisted dying: “Nicht teilgenommen” 1; sex-based rights: “Nicht teilgenommen” 5, “Ja” 1; parental rights and education: “Nicht teilgenommen” 4, “Ja” 2, “Nein” 2; free speech and civil liberties: “Nicht teilgenommen” 4, “Ja” 3, “Nein” 1; religious freedom: “Nicht teilgenommen” 1; marriage and family: “Nicht teilgenommen” 7, “Nein” 6, “Ja” 5; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Nicht teilgenommen” 10, “Ja” 2, “Nein” 1; organ donation: “Ja” 3, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +47,7 @@ The latest 20:
 | 21 Sep 2009 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Anonyme Geburt. Schutz des Lebens](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080454) · bill's areas | abortion, parental rights and education |
 | 21 Sep 2009 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Allgemeines Gleichbehandlungsgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20070422) · bill's areas | sex-based rights, religious freedom |
 | 10 Sep 2009 | Nicht teilgenommen | V (at the vote) | [Iv. ct. 06.302, 07.305 et 08.318; on: Übergang zur Individualbesteuerung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060302) · bill's areas | marriage and family |
-| 12 Jun 2009 | Ja | V (at the vote) | [Vote final; on: Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080064) · their vote meant: to pass the text “Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 12 Jun 2009 | Ja | V (at the vote) | [Vote final; on: Übereinkommen über Menschenrechte und Biomedizin. Zusatzprotokoll](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080064) · their vote meant: a Yes vote approved the additional protocol to the Convention on Human Rights and Biomedicine as a whole, in the final vote (read by the free session judge) | organ donation, tier 1 |
 | 12 Jun 2009 | Ja | V (at the vote) | [Vote final; on: Scheinehen unterbinden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20050463) · bill's areas | marriage and family |
 | 11 Jun 2009 | Nein | V (at the vote) | [Approuver la motion; on: Steuerabzug für die Kinderbetreuung durch Dritte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083166) · bill's areas | marriage and family |
 | 11 Jun 2009 | Nein | V (at the vote) | [Approuver la motion; on: Unabhängigkeit der Aufsicht in der Fortpflanzungsmedizin und der Statistik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083751) · bill's areas | surrogacy and embryology |

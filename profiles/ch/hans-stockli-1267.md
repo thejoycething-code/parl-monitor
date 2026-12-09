@@ -20,15 +20,21 @@ Party spells, as the source dates them: SP (20 September 2004 to 3 December 2023
 
 ## 5CA placement
 
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-03; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-28; weak (automatic verdict, not signed off)).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-04; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Ständerat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Ständerat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 8 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 14 rest on speech readings.
 
 ## Party history
 
@@ -39,7 +45,7 @@ Party spells, as the source dates them: SP (20 September 2004 to 3 December 2023
 Recorded positions (214): “Ja” 133, “Nicht teilgenommen” 42, “Nein” 33, “Enthaltung” 5, “Präsident” 1.
 By area (every vote): abortion: “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 14, “Nein” 3, “Nicht teilgenommen” 2; parental rights and education: “Ja” 21, “Nicht teilgenommen” 4, “Nein” 3, “Enthaltung” 1; free speech and civil liberties: “Ja” 9, “Nicht teilgenommen” 3, “Nein” 2, “Enthaltung” 1; religious freedom: “Nein” 8, “Ja” 6, “Nicht teilgenommen” 3, “Enthaltung” 1; marriage and family: “Ja” 67, “Nicht teilgenommen” 24, “Nein” 13; surrogacy and embryology: “Ja” 8; prostitution and trafficking: “Ja” 10, “Nein” 4, “Enthaltung” 2, “Nicht teilgenommen” 2; organ donation: “Ja” 8, “Nicht teilgenommen” 5, “Präsident” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 165 vote(s): with their party's majority 163, against it 2.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 15, against us 5 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 25, against us 16 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +57,7 @@ The latest 20:
 | 21 Sep 2023 | Nein | S (at the vote) | [Abstimmung über die pa. Iv.; on: Adoptionen und Herkunftssuche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220428) · bill's areas | marriage and family |
 | 21 Sep 2023 | Ja | S (at the vote) | [Gesamtabstimmung; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 21 Sep 2023 | Ja | S (at the vote) | [Art. 17 Abs. 2 Bst. k; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) | marriage and family, tier 2 |
-| 21 Sep 2023 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 21 Sep 2023 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Familienzulagengesetz. Änderung (Einführung eines vollen Lastenausgleichs)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230050) | marriage and family, tier 2 |
 | 15 Jun 2023 | Enthaltung | S (at the vote) | [Abstimmung über das Postulat; on: Haben wir ein Problem mit Jugendkriminalität?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233205) · bill's areas | parental rights and education |
 | 15 Jun 2023 | Ja | S (at the vote) | [Abstimmung über die Pa. Iv.; on: Pädokriminalität im Internet endlich wirksam bekämpfen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190486) · bill's areas | prostitution and trafficking |
 | 14 Jun 2023 | Ja | S (at the vote) | [Abstimmung über die Motion; on: Nach dem Ja zur AHV 21 ist es an der Zeit, die Lohngleichheit umzusetzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233213) · bill's areas | sex-based rights |

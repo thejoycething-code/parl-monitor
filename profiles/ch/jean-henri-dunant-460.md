@@ -20,7 +20,9 @@ Party spells, as the source dates them: SVP (6 December 1999 to 6 November 2010)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,12 +33,13 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (80): “Nein” 38, “Ja” 32, “Nicht teilgenommen” 7, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 1; assisted dying: “Enthaltung” 1, “Ja” 1; sex-based rights: “Ja” 3, “Nein” 2, “Nicht teilgenommen” 1; parental rights and education: “Nein” 5, “Ja” 4; free speech and civil liberties: “Ja” 4, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 4, “Nein” 1; marriage and family: “Nein” 25, “Ja” 12, “Nicht teilgenommen” 4, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Nein” 7, “Ja” 6, “Nicht teilgenommen” 2; organ donation: “Ja” 3, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 69, against it 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Oct 2010 | Nein | V (at the vote) | [Schlussabstimmung; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) | marriage and family, tier 2 |
+| 1 Oct 2010 | Nein | V (at the vote) | [Schlussabstimmung; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 30 Sep 2010 | Ja | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Eidgenössische Kommission für Religionsfragen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090513) · bill's areas | religious freedom |
 | 14 Sep 2010 | Nein | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Register für Pädophile, Sexual- und schwere Gewaltstraftäter](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090423) · bill's areas | prostitution and trafficking |
 | 18 Jun 2010 | Nein | V (at the vote) | [Schlussabstimmung; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090068) | marriage and family, tier 2 |

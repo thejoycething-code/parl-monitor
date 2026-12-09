@@ -20,7 +20,10 @@ Party spells, as the source dates them: FDP (6 December 1999 to 31 October 2010)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-03-03; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-09-10; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +34,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (80): “Nicht teilgenommen” 45, “Ja” 21, “Nein” 12, “Enthaltung” 2.
 By area (every vote): abortion: “Nicht teilgenommen” 1; assisted dying: “Nicht teilgenommen” 2; sex-based rights: “Nicht teilgenommen” 5, “Ja” 1; parental rights and education: “Nicht teilgenommen” 7, “Ja” 2; free speech and civil liberties: “Nicht teilgenommen” 5, “Ja” 2, “Nein” 1; religious freedom: “Nicht teilgenommen” 5; marriage and family: “Nicht teilgenommen” 19, “Ja” 12, “Nein” 9, “Enthaltung” 2; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Nicht teilgenommen” 12, “Ja” 2, “Nein” 1; organ donation: “Ja” 2, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

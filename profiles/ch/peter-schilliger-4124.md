@@ -20,7 +20,7 @@ Party spells, as the source dates them: FDP-Liberale (10 September 2012 to 1 Dec
 
 ## 5CA placement
 
-- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
@@ -34,14 +34,14 @@ Party spells, as the source dates them: FDP-Liberale (10 September 2012 to 1 Dec
 
 ## Party history
 
-- Recorded at votes in the store: RL (first 10 September 2012, last 3 December 2026).
+- Recorded at votes in the store: RL (first 10 September 2012, last 8 December 2026).
 
 ## Votes on our ground (876)
 
 Recorded positions (876): “Ja” 427, “Nein” 386, “Nicht teilgenommen” 60, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 16, “Nein” 15, “Nicht teilgenommen” 6; assisted dying: “Ja” 7, “Nein” 7; gender medicine and children: “Ja” 10, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 61, “Nein” 58, “Nicht teilgenommen” 11; parental rights and education: “Nein” 47, “Ja” 40, “Nicht teilgenommen” 6; free speech and civil liberties: “Ja” 39, “Nein” 31, “Nicht teilgenommen” 21; religious freedom: “Nein” 25, “Ja” 23, “Nicht teilgenommen” 2; marriage and family: “Ja” 220, “Nein” 199, “Nicht teilgenommen” 20, “Enthaltung” 3; surrogacy and embryology: “Ja” 13, “Nein” 8, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 21, “Ja” 18, “Nicht teilgenommen” 5; organ donation: “Ja” 22, “Nein” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 811 vote(s): with their party's majority 752, against it 59.
-With us or against us, on the 120 recorded vote(s) with a verdict: with us 34, against us 86 (111 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 39, against us 99 (129 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -77,9 +77,9 @@ The latest 20:
 | 21 Mar 2025 | [Schweizer Asylsystem modernisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253341) | 25.3341 | submitted by | religious freedom |
 | 14 Jun 2019 | [Verbreitung und Wirkung von Betreuungsgutscheinen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193625) | 19.3625 | submitted by | marriage and family |
 
-## Committees and groups (22)
+## Committees and groups (21)
 
-- **Committees:** Finanzkommission Nationalrat (Mitglied); Finanzkommission Nationalrat Subkommission 4 (EJPD/VBS) (Mitglied); Sicherheitspolitische Kommission Nationalrat (Mitglied); Staatspolitische Kommission Nationalrat (Mitglied).
+- **Committees:** Finanzkommission Nationalrat (Mitglied); Finanzkommission Nationalrat Subkommission 4 (EJPD/VBS) (Mitglied); Sicherheitspolitische Kommission Nationalrat (Mitglied).
 - **Cross-party groups:** Arbeit (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Energieversorgungssicherheit (Mitglied); Fair ist anders (Präsident/in); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Markt und Werbung (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Norwegen (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Russland (Mitglied); Schweiz - Slowenien (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); TC Bundeshaus (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Deutschen Bundestag (Mitglied).
 
@@ -119,9 +119,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1508 of 1568 recorded vote(s) (60 absent), 2025-12-03 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1483 of 1543 recorded vote(s) (60 absent), 2025-12-08 to 2026-12-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -20,7 +20,10 @@ Party spells, as the source dates them: CVP (6 December 1999 to 4 December 2011)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +34,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (102): “Ja” 43, “Präsident” 29, “Nein” 12, “Entschuldigt” 9, “Nicht teilgenommen” 5, “Enthaltung” 4.
 By area (every vote): abortion: “Nicht teilgenommen” 2; assisted dying: “Enthaltung” 1, “Präsident” 1; gender medicine and children: “Nicht teilgenommen” 1; sex-based rights: “Präsident” 3, “Nicht teilgenommen” 2, “Ja” 1, “Nein” 1; parental rights and education: “Ja” 8, “Entschuldigt” 2, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1, “Präsident” 1; free speech and civil liberties: “Ja” 4, “Präsident” 3, “Nein” 2, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Nein” 3, “Ja” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 26, “Präsident” 12, “Nein” 4, “Entschuldigt” 3, “Enthaltung” 2; surrogacy and embryology: “Ja” 2, “Präsident” 1; prostitution and trafficking: “Präsident” 8, “Ja” 4, “Nein” 2, “Enthaltung” 1, “Entschuldigt” 1; organ donation: “Präsident” 4, “Entschuldigt” 1, “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 46, against it 7.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,10 +46,10 @@ The latest 20:
 | 28 Sep 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Berücksichtigung des Kindeswohls bei der Beurteilung der Wegweisung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103321) · bill's areas | parental rights and education |
 | 28 Sep 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Wahrung der Kinderrechte bei der Unterbringung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103320) · bill's areas | parental rights and education |
 | 28 Sep 2011 | Enthaltung | CEg (at the vote) | [Adopter la motion; on: Personenkontrolle. Effizienter Datenzugriff der Sozialversicherungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103206) · bill's areas | marriage and family |
-| 28 Sep 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas | religious freedom |
+| 28 Sep 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Verstärkung der Migrationsaussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103071) · bill's areas | prostitution and trafficking |
-| 17 Jun 2011 | Ja | CEg (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
-| 17 Jun 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas | marriage and family |
+| 17 Jun 2011 | Ja | CEg (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 17 Jun 2011 | Ja | CEg (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 8 Jun 2011 | Nein | CEg (at the vote) | [Adopter le postulat; on: Überprüfung des Informationskonzepts für Katastrophenfälle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113322) · bill's areas | free speech and civil liberties |
 | 12 Apr 2011 | Nicht teilgenommen | CEg (at the vote) | [Adopter la motion; on: Streichung des Schwangerschaftsabbruchs aus dem Leistungskatalog der obligatorischen Krankenpflegeversicherung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093525) · bill's areas | abortion |
 | 12 Apr 2011 | Nicht teilgenommen | CEg (at the vote) | [Adopter la motion; on: Streichung von Geschlechtsumwandlungen aus dem Leistungskatalog](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093524) · bill's areas | gender medicine and children |

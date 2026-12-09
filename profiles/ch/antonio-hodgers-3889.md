@@ -20,7 +20,13 @@ Party spells, as the source dates them: GPS (3 December 2007 to 26 November 2013
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-26; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-12-13; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -31,6 +37,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (195): “Ja” 120, “Nein” 55, “Nicht teilgenommen” 18, “Enthaltung” 2.
 By area (every vote): abortion: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 5, “Nein” 3, “Nicht teilgenommen” 2, “Enthaltung” 1; parental rights and education: “Ja” 36, “Nein” 16, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 14, “Nicht teilgenommen” 6, “Nein” 2; religious freedom: “Nein” 8, “Ja” 5; marriage and family: “Ja” 46, “Nein” 20, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Ja” 24, “Nein” 7, “Nicht teilgenommen” 3; organ donation: “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 174, against it 1.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 15, against us 13 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +62,7 @@ The latest 20:
 | 3 Jun 2013 | Ja | G (at the vote) | [Art. 133 Abs. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 17 Apr 2013 | Ja | G (at the vote) | [Annahme der Motion; on: Indirekte Diskriminierung angehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113516) · bill's areas | sex-based rights |
 | 17 Apr 2013 | Ja | G (at the vote) | [Annahme der Motion; on: Gleichstellungsgesetz. Umfassende Informationskampagne](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113514) · bill's areas | sex-based rights |
-| 17 Apr 2013 | Ja | G (at the vote) | [Art. 2; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsab…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · their vote meant: for the committee majority's proposal (to reject) on the text “Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 17 Apr 2013 | Ja | G (at the vote) | [Art. 2; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsab…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · their vote meant: a Yes vote backed the committee majority, recommending rejection of the popular initiative to remove abortion costs from compulsory basic health insurance (read by the free session judge) | abortion, tier 1 |
 
 175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

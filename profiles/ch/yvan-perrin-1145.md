@@ -20,8 +20,13 @@ Party spells, as the source dates them: SVP (1 December 2003 to 31 August 2013).
 
 ## 5CA placement
 
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-12-13; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-28; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -32,6 +37,7 @@ Party spells, as the source dates them: SVP (1 December 2003 to 31 August 2013).
 Recorded positions (186): “Ja” 93, “Nein” 90, “Enthaltung” 2, “Nicht teilgenommen” 1.
 By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Nein” 6, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 29, “Nein” 24, “Enthaltung” 1; free speech and civil liberties: “Ja” 11, “Nein” 10; religious freedom: “Ja” 8, “Nein” 4; marriage and family: “Nein” 38, “Ja” 29, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Ja” 17, “Nein” 17; organ donation: “Ja” 5, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 183 vote(s): with their party's majority 176, against it 7.
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 18, against us 13 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,16 +53,16 @@ The latest 20:
 | 3 Jun 2013 | Ja | V (at the vote) | [Art. 133 Abs. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 17 Apr 2013 | Nein | V (at the vote) | [Annahme der Motion; on: Indirekte Diskriminierung angehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113516) · bill's areas | sex-based rights |
 | 17 Apr 2013 | Nein | V (at the vote) | [Annahme der Motion; on: Gleichstellungsgesetz. Umfassende Informationskampagne](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113514) · bill's areas | sex-based rights |
-| 17 Apr 2013 | Ja | V (at the vote) | [Art. 2; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsab…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · **against their party's majority** (derived from the roll call) · their vote meant: for the committee majority's proposal (to reject) on the text “Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 17 Apr 2013 | Ja | V (at the vote) | [Art. 2; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsab…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · **against their party's majority** (derived from the roll call) · their vote meant: a Yes vote backed the committee majority, recommending rejection of the popular initiative to remove abortion costs from compulsory basic health insurance (read by the free session judge) | abortion, tier 1 |
 | 20 Mar 2013 | Nein | V (at the vote) | [Antrag der Mehrheit (Annahme des Postulates; on: Soziale Auswirkungen der festen Altersgrenze für Ausbildungszulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123973) · bill's areas | marriage and family |
 | 14 Dec 2012 | Nein | V (at the vote) | [Annahme des Postulates; on: Facebook-Zugang für Kinder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123545) · bill's areas | parental rights and education |
 | 14 Dec 2012 | Nein | V (at the vote) | [Annahme des Postulates; on: Anlauf- und Beratungsstellen für Opfer von fürsorgerischen Zwangsmassnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123608) · bill's areas | religious freedom |
 | 14 Dec 2012 | Nein | V (at the vote) | [Annahme des Postulates; on: Zeitgemässes kohärentes Zivil- und insbesondere Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123607) · bill's areas | marriage and family |
-| 13 Dec 2012 | Nein | V (at the vote) | [Annahme der Motion; on: Mediation. Gemeinsame elterliche Verantwortung fördern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113094) · bill's areas | marriage and family |
+| 13 Dec 2012 | Nein | V (at the vote) | [Annahme der Motion; on: Mediation. Gemeinsame elterliche Verantwortung fördern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113094) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 13 Dec 2012 | Nein | V (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
-| 28 Sep 2012 | Nein | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas | religious freedom |
+| 28 Sep 2012 | Nein | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2012 | Nein | V (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
-| 26 Sep 2012 | Ja | V (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas | assisted dying |
+| 26 Sep 2012 | Ja | V (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 
 166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

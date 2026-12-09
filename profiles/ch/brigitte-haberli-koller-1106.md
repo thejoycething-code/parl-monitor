@@ -20,6 +20,12 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 
 ## 5CA placement
 
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-03; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-17; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-06-03; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-28; weak (automatic verdict, not signed off)).
 - abortion (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
 - assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
@@ -28,7 +34,7 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 - religious freedom (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (4 items)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 8 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 3 of these 14 rest on speech readings.
 
 ## Party history
 
@@ -39,7 +45,7 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 Recorded positions (316): “Ja” 211, “Nein” 61, “Präsident” 18, “Enthaltung” 17, “Nicht teilgenommen” 6, “Entschuldigt” 3.
 By area (every vote): abortion: “Ja” 5, “Nein” 3, “Enthaltung” 2; assisted dying: “Ja” 3, “Nein” 2; gender medicine and children: “Ja” 2, “Nein” 1; conversion practices: “Enthaltung” 1, “Ja” 1; sex-based rights: “Ja” 20, “Nein” 6, “Enthaltung” 2, “Nicht teilgenommen” 2, “Präsident” 2, “Entschuldigt” 1; parental rights and education: “Ja” 21, “Nein” 6, “Präsident” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 24, “Nein” 3; religious freedom: “Ja” 8, “Präsident” 7, “Nein” 4; marriage and family: “Ja” 123, “Nein” 38, “Enthaltung” 14, “Präsident” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; surrogacy and embryology: “Nein” 4, “Ja” 3, “Präsident” 1; prostitution and trafficking: “Ja” 18, “Nein” 5, “Entschuldigt” 1, “Nicht teilgenommen” 1, “Präsident” 1; organ donation: “Ja” 12, “Präsident” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 269 vote(s): with their party's majority 249, against it 20.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 28, against us 12 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 44, against us 21 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,9 +103,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 664 of 688 recorded vote(s) (24 absent), 2025-12-03 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 630 of 654 recorded vote(s) (24 absent), 2025-12-08 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

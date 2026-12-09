@@ -20,8 +20,14 @@ Party spells, as the source dates them: SP (3 March 1997 to 3 March 2013).
 
 ## 5CA placement
 
-- marriage and family (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-12-13; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-15; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-09-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -32,6 +38,7 @@ Party spells, as the source dates them: SP (3 March 1997 to 3 March 2013).
 Recorded positions (174): “Ja” 110, “Nein” 61, “Nicht teilgenommen” 3.
 By area (every vote): abortion: “Ja” 1, “Nein” 1; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 4, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 25, “Nein” 23; free speech and civil liberties: “Ja” 18, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 4; marriage and family: “Ja” 45, “Nein” 22; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 27, “Nein” 6, “Nicht teilgenommen” 1; organ donation: “Ja” 5, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 168, against it 2.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 14, against us 15 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,11 +47,11 @@ The latest 20:
 | 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Facebook-Zugang für Kinder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123545) · bill's areas | parental rights and education |
 | 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Anlauf- und Beratungsstellen für Opfer von fürsorgerischen Zwangsmassnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123608) · bill's areas | religious freedom |
 | 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Zeitgemässes kohärentes Zivil- und insbesondere Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123607) · bill's areas | marriage and family |
-| 13 Dec 2012 | Ja | S (at the vote) | [Annahme der Motion; on: Mediation. Gemeinsame elterliche Verantwortung fördern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113094) · bill's areas | marriage and family |
+| 13 Dec 2012 | Ja | S (at the vote) | [Annahme der Motion; on: Mediation. Gemeinsame elterliche Verantwortung fördern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113094) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 13 Dec 2012 | Ja | S (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
-| 28 Sep 2012 | Ja | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas | religious freedom |
+| 28 Sep 2012 | Ja | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2012 | Ja | S (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
-| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas | assisted dying |
+| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 26 Sep 2012 | Ja | S (at the vote) | [Gesamtabstimmung; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 26 Sep 2012 | Nein | S (at the vote) | [Ziff. III; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 26 Sep 2012 | Nein | S (at the vote) | [Schlusstitel, Art. 12, Abs. 5; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |

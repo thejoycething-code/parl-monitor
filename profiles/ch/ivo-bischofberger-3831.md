@@ -33,7 +33,7 @@ Party spells, as the source dates them: CVP (4 June 2007 to 2 June 2019).
 Recorded positions (36): “Ja” 21, “Präsident” 8, “Nein” 7.
 By area (every vote): sex-based rights: “Ja” 4, “Präsident” 2; parental rights and education: “Präsident” 3, “Ja” 1; free speech and civil liberties: “Ja” 2; marriage and family: “Ja” 13, “Nein” 5, “Präsident” 3; surrogacy and embryology: “Ja” 2, “Nein” 2; organ donation: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 27, against it 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
