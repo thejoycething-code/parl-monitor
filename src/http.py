@@ -1707,7 +1707,7 @@ class HttpClient:
         done = subprocess.run(
             [curl, "-sS", "--max-time", str(int(timeout))] + follow +
             ["-w", "\n%{http_code}", "-A", self.user_agent, url],
-            stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL)
         body, _, status = done.stdout.rpartition(b"\n")
         code = status.decode(errors="replace").strip()
         if follow and code.isdigit() and not code.startswith("2"):
