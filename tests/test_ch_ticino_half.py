@@ -50,6 +50,12 @@ class CourtsHalfTests(unittest.TestCase):
         self.assertLess(half, JOB.index("tools/ch_rollcalls.py --budget-seconds"))
         self.assertIn("tools/country_courts.py ch", JOB[half:JOB.index("\n  fi\n", half)])
 
+    def test_an_imperva_challenge_counts_as_a_refusal(self):
+        """9 December 2026: curl got 200 with the challenge page, so the Mini
+        read the court itself and was refused 403."""
+        self.assertIn('grep -q "_Incapsula_Resource"', JOB)
+        self.assertIn('[[ "$bger_code" == *challenge ]]', JOB)
+
     def test_the_workflow_takes_the_input(self):
         wf = yaml.safe_load(WF)
         self.assertIn("courts_github", wf[True]["workflow_dispatch"]["inputs"])

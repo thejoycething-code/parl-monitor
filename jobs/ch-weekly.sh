@@ -82,10 +82,17 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
     echo "ch-weekly: www4.ti.ch does not answer this machine; asking GitHub for the Ticino half"
     HALF_ARGS+=(-f ti_github=true)
   fi
-  bger_code=$(curl -sS -o /dev/null -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
+  # 9 December 2026: the court's Imperva front answers curl 200 with its
+  # JavaScript challenge page (_Incapsula_Resource, under 1 KB) while the
+  # collector itself gets 403, so a 200 alone does not mean the Mini may read it.
+  bger_body=$(mktemp)
+  bger_code=$(curl -sS -o "$bger_body" -m 30 -A "CitizenGO-ParlMonitor/1.0" -w '%{http_code}' \
     "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index_aza.php?date=$(date -u +%Y%m%d)&lang=de&mode=news" \
     2>/dev/null || true)
-  if [ -z "$bger_code" ] || [ "$bger_code" = "000" ] || [ "$bger_code" = "403" ]; then
+  grep -q "_Incapsula_Resource" "$bger_body" 2>/dev/null && bger_code="$bger_code challenge"
+  rm -f "$bger_body"
+  if [ -z "$bger_code" ] || [ "$bger_code" = "000" ] || [ "$bger_code" = "403" ] \
+     || [[ "$bger_code" == *challenge ]]; then
     echo "ch-weekly: search.bger.ch refuses this machine ($bger_code); asking GitHub for the court half"
     HALF_ARGS+=(-f courts_github=true)
   fi
