@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-09T19:00:12+00:00",
+ "source": "division_brief",
+ "text": ":ballot_box_with_ballot: *Commons division: Opposition day: Curriculum review*\nAyes 96, Noes 300 — rejected by 204.\nBy party: Labour 0–294; Conservative 92–0; Independent 2–2; Democratic Unionist Party 2–0; Green Party 0–1.\nBrief with the full lists by party: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/division-c2525.md\nRecord: https://votes.parliament.uk/Votes/Commons/Division/2525\n_No meaning is attached. Read the question, then run prep_division.py to sign the verdict._",
+ "job": "division-watch"
+}
