@@ -227,8 +227,17 @@ def pull(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None, log=pr
         log("  {0}: the Senate publishes no recorded votes online before {1}-{2}; "
             "nothing to collect, and not a gap".format(session, *FIRST_PUBLISHED))
         return 0, 0, 0, 0
-    votes = parse_list(client.get_text(LIST.format(session), FEED,
-                                       "list-" + session, archive=False))
+    try:
+        page = client.get_text(LIST.format(session), FEED, "list-" + session, archive=False)
+    except FetchError as exc:
+        # 8 December 2026: sencanada.ca reset the connection four times and the
+        # traceback failed the whole Canada weekly. An unreadable list is a gap;
+        # the stored votes stand and the next run reads it again.
+        _gap(conn, today, "{0}: vote list unreadable: {1}".format(session, exc))
+        conn.commit()
+        log("  [gap] {0}: the vote list was unreadable: {1}".format(session, str(exc)[:120]))
+        return 0, 0, 0, 1
+    votes = parse_list(page)
     if not votes:
         # A session with no recorded votes is possible on its first day and
         # on no other; a list we could not read looks identical.
