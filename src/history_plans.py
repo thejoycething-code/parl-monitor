@@ -738,7 +738,13 @@ QUESTIONS = [
                     ("tools/fr_chamber.py", "--only", "questions", "--term", str(leg),
                      "--since", s0, "--until", e0, "--budget-seconds", B), 4)
              for leg, s0, e0 in ((16, "2022-06-22", "2024-06-09"), (15, "2017-06-21", "2022-06-21"),
-                                 (14, "2012-06-20", "2017-06-20"))),
+                                 (14, "2012-06-20", "2017-06-20")))
+         # The 14th again (9 December 2026): its 134 MB QE dump failed on 2 and
+         # 3 December (the host drops a whole GET 3 to 12 MB in), so leg-14 settled
+         # with the QG only; the dumps are now read in Range parts.
+         + (Period("leg-14-r2", "2012-06-20", "2017-06-20",
+                   ("tools/fr_chamber.py", "--only", "questions", "--term", "14",
+                    "--since", "2012-06-20", "--until", "2017-06-20", "--budget-seconds", B), 70),),
          hosts=("data.assemblee-nationale.fr",), after=answers("fr")),
     Plan("pl", "questions", "ready", "Sejm API interpelacje and zapytania, a term at a time",
          "2011-11-08",

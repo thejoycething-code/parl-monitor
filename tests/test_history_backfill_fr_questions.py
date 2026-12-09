@@ -71,6 +71,49 @@ class FranceQuestionsTests(unittest.TestCase):
         reader.fetch({"key": "QE 14/7", "url": None, "date": "2015-01-14", "title": ""})
         self.assertEqual(len(c.urls), 1)                    # one download, one index
 
+    def test_the_dumps_are_read_in_parts_where_the_client_can(self):
+        blob = zip_of({"Questions_ecrites_XIV.json": {"export": {"questionsEcrites": {
+            "question": [q(7)]}}}}).read()
+
+        class Client:
+            def __init__(self):
+                self.parts, self.whole = [], []
+
+            def get_bytes_in_parts(self, url, *a, **k):
+                self.parts.append(url)
+                return blob
+
+            def get_bytes(self, url, *a, **k):
+                self.whole.append(url)
+                return blob
+        c = Client()
+        got = ans.make_reader(c).fetch({"key": "QE 14/7", "url": None, "date": "2015-01-14", "title": ""})
+        self.assertEqual(got.status, "answered")
+        self.assertEqual((len(c.parts), c.whole), (1, []))
+
+        class Run:
+            client, since, until, today, questions, taxes = c, "2012-06-20", "2017-06-20", "2026-12-09", [], []
+            reads = []
+
+            def out_of_time(self, *a):
+                return False
+
+            def gap(self, msg):
+                raise AssertionError(msg)
+
+            def read(self, *a):
+                self.reads.append(a)
+
+            def log(self, *a):
+                pass
+
+            def question(self, *a):
+                pass
+        c.parts.clear()
+        fc.past_questions(Run(), 14)
+        self.assertEqual(len(c.parts), 2)                   # QE and QG, both in parts
+        self.assertEqual(c.whole, [])
+
 
 if __name__ == "__main__":
     unittest.main()

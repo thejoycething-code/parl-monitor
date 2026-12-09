@@ -371,8 +371,12 @@ class Dumps:
             self.errors[k] = "no dump for question type {0} of the {1}th".format(code, leg)
             raise LookupError(self.errors[k])
         try:
-            blob = self.client.get_bytes(url, FEED, "questions-" + code.lower() + (
-                "" if leg == LEGISLATURE else "-{0}".format(leg)), archive=False, timeout=600)
+            slug = "questions-" + code.lower() + ("" if leg == LEGISLATURE else "-{0}".format(leg))
+            # In Range parts where the client offers it (9 December 2026): the
+            # host drops whole GETs of the 14th's 134 MB QE dump part-way.
+            parts = getattr(self.client, "get_bytes_in_parts", None)
+            blob = (parts(url, FEED, slug, timeout=45) if callable(parts)
+                    else self.client.get_bytes(url, FEED, slug, archive=False, timeout=600))
             self.zips[k] = zipfile.ZipFile(io.BytesIO(blob))
         except Exception as exc:                        # noqa: BLE001 - one failure per run
             self.errors[k] = "{0} dump unreadable: {1}: {2}".format(
