@@ -15,18 +15,17 @@ Group spells, as the source dates them: Klub von NEOS und LIF (29 October 2013 t
 
 ## 5CA placement
 
-- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-24; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; thin (only 1 evidence item on record)).
 - gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-25; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-17; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Votes on our ground (299)
 
@@ -105,7 +104,7 @@ The latest 20:
 ## Committees and groups (19)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Obmann, since 26 February 2025)** (on our ground: the human rights committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 14 March 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Obfraustellvertreter, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025); Verfassungsausschuss (Obfraustellvertreter, since 26 February 2025).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Obmann); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Obmann); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

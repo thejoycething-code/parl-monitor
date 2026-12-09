@@ -73,7 +73,7 @@ The latest 20:
 ## Committees and groups (11)
 
 - **Committees:** **Justizausschuss (Mitglied, since 7 March 2025)** (on our ground: the justice committee); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 7 March 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 7 March 2025); Geschäftsordnungsausschuss (Mitglied, since 7 March 2025); Verfassungsausschuss (Mitglied, since 7 March 2025); Verfassungsausschuss (Obfrau, since 13 March 2025).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 19 November 2025); Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Schriftführerin, since 20 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

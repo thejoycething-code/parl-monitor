@@ -87,9 +87,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 6 Oct 2026 | [Der schleppende ÖGK-Workflow beim Kinderbetreuungsgeld - Frist für die Beantwortung 06.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7139) | XXVIII/J/7139 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 6 Oct 2026 | [Der schleppende ÖGK-Workflow beim Kinderbetreuungsgeld - beantwortet durch 6544/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7139) | XXVIII/J/7139 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 6 Oct 2026 | [Der schleppende ÖGK-Workflow beim Kinderbetreuungsgeld - beantwortet durch 6507/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7138) | XXVIII/J/7138 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 5 Oct 2026 | [Folgeanfrage zu 6329/J "Aktuelle Maßnahmen zum Schutz von Sexarbeitern und gegen Menschenhandel" - Frist für die Beantwortung 05.12.2026 (F…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7132) | XXVIII/J/7132 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 5 Oct 2026 | [Folgeanfrage zu 6329/J "Aktuelle Maßnahmen zum Schutz von Sexarbeitern und gegen Menschenhandel" - beantwortet durch 6531/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7132) | XXVIII/J/7132 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 1 Oct 2026 | [Folgeanfrage zu 6362/J "Maßnahmen zum Schutz von Sexarbeiterinnen und Sexarbeitern" - beantwortet durch 6462/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7046) | XXVIII/J/7046 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 29 Jun 2026 | [Schutz von Frauen in der Prostitution - beantwortet durch 5831/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6439) | XXVIII/J/6439 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 25 Jun 2026 | [Bewerbung von Leihmutterschaften über soziale Medien und internationale Vermittlungsagenturen - beantwortet durch 5782/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6403) | XXVIII/J/6403 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |

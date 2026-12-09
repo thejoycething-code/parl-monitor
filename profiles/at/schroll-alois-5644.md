@@ -63,7 +63,7 @@ The latest 20:
 ## Committees and groups (13)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Immunitätsausschuss (Mitglied, since 25 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 6 March 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 24 October 2024).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Obmann); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Obmann); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

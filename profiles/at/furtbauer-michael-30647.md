@@ -61,7 +61,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | [Folgeanfrage zu 5904/J "NGO-Business: 14.100,00 € für trans∗gender und inter∗geschlechtliche Beratung und queere Projekte?" - Frist für die…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7177) | XXVIII/J/7177 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 7 Oct 2026 | [Folgeanfrage zu 5904/J "NGO-Business: 14.100,00 € für trans∗gender und inter∗geschlechtliche Beratung und queere Projekte?" - beantwortet d…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7177) | XXVIII/J/7177 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 21 Apr 2026 | [NGO-Business: 14.100,00 € für trans∗gender und inter∗geschlechtliche Beratung und queere Projekte? - beantwortet durch 5308/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5904) | XXVIII/J/5904 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 21 Apr 2026 | [NGO-Business: 14.100,00 € für trans∗gender und inter∗geschlechtliche Beratung und queere Projekte? - beantwortet durch 5306/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5903) | XXVIII/J/5903 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 21 Apr 2026 | [NGO-Business: 14.100,00 € für trans∗gender und inter∗geschlechtliche Beratung und queere Projekte? - beantwortet durch 5302/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5902) | XXVIII/J/5902 | named on the item (Schriftliche Anfrage) | sex-based rights |

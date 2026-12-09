@@ -15,7 +15,6 @@ Group spells, as the source dates them: ÖVP (9 September 2011 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-06-07; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-16; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
@@ -69,7 +68,7 @@ The latest 20:
 ## Committees and groups (18)
 
 - **Committees:** Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 24 September 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Mitglied, since 21 March 2025); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Schriftführer, since 24 October 2024); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 24 October 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Schriftführer, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025); Verfassungsausschuss (Obfraustellvertreter, since 26 February 2025).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Obmann); Parlamentarische Gruppe Österreich-Ukraine (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Obmann); Parlamentarische Gruppe Österreich-Ukraine (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
