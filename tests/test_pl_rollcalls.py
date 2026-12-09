@@ -94,6 +94,8 @@ class FakeClient:
 
     def get_json(self, url, feed, slug, timeout=None, archive=True):
         self.calls.append(url)
+        self.timeouts = getattr(self, "timeouts", {})
+        self.timeouts[url] = timeout
         if url not in self.pages:
             raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
         return self.pages[url]
@@ -209,6 +211,11 @@ class CollectTests(unittest.TestCase):
         plr.pull_processes(conn, client, T, tax, "2026-10-09", log=quiet)
         plr.pull_stages(conn, client, T, "2026-10-09", log=quiet)
         return client, plr.pull_divisions(conn, client, T, tax, "2026-10-09", log=quiet)[2]
+
+    def test_the_prints_list_gets_a_long_timeout(self):
+        client, _ = self.run_all(store())
+        self.assertEqual(client.timeouts[plr.PRINTS.format(T)], plr.PRINTS_TIMEOUT)
+        self.assertGreaterEqual(plr.PRINTS_TIMEOUT, 300)
 
     def test_members_prints_processes(self):
         conn = store()

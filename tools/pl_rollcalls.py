@@ -58,6 +58,10 @@ API = "https://api.sejm.gov.pl/sejm"
 TERMS = API + "/term"
 MEMBERS = API + "/term{0}/MP"
 PRINTS = API + "/term{0}/prints"
+# The whole term's list is one reply (21,643 prints by 26 November 2026) and
+# outgrew the client's 60 s read timeout: all four attempts timed out on
+# 6 December 2026 and pl_prints went overdue. Five minutes a try.
+PRINTS_TIMEOUT = 300
 PROCESSES = API + "/term{0}/processes?limit={1}&offset={2}"
 PROCESS = API + "/term{0}/processes/{1}"
 VOTE_INDEX = API + "/term{0}/votings"
@@ -220,7 +224,8 @@ def pull_members(conn, client, term, today, log=print):
 def pull_prints(conn, client, term, today, declared=None, log=print):
     """Every print of the term, in one reply. Returns (stored, gaps)."""
     try:
-        rows = client.get_json(PRINTS.format(term), FEED, "prints-{0}".format(term))
+        rows = client.get_json(PRINTS.format(term), FEED, "prints-{0}".format(term),
+                               timeout=PRINTS_TIMEOUT)
     except (FetchError, ValueError) as exc:
         _gap(conn, today, "prints: {0}".format(exc), log)
         return 0, 1
