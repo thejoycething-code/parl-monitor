@@ -212,6 +212,83 @@ au-qld:
   fetch: youtube
   channel: UC5trk-kQZAcl_Jj-7U7OzIQ
 
+au-nsw:
+  # Chris, 9 December 2026 (09:07): "Some with no online archive do have them:
+  # https://www.parliament.nsw.gov.au/webcasts and https://www.youtube.com/nswparliament". Clips rest on UK
+  # fair dealing (Chris, 5 December 2026, for the Australian states), played as broadcast.
+  status: manual
+  basis: fair-dealing
+  name: Parliament of New South Wales
+  edits: playback
+  logo: false
+  crop: false
+  credit: "Video: Parliament of New South Wales"
+  post_credit: "Video: Parliament of New South Wales (its YouTube channel), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  source: "Parliament of New South Wales, its own YouTube channel (UClgsVwcaQKkD9zikJKVH42g)"
+  how: >-
+    By name and day: a member's own speech, posted alone by the Parliament (inaugural and valedictory
+    speeches, the Budget reply), within 14 days of the sitting. Sittings are not posted whole; the
+    webcasts page answers only a Cloudflare challenge, which we never pass. Anything else: attach the file.
+  terms: >-
+    Broadcast copyright belongs to the Parliament of New South Wales; no unauthorised use (its copyright
+    page). Cleared by Chris under fair dealing. See au-states.
+  terms_url: "https://www.parliament.nsw.gov.au/copyright"
+  warning: >-
+    NSW Parliament reserves its broadcast copyright; Chris cleared clips under fair dealing (9 December 2026).
+    Check before posting.
+  fetch: youtube
+  channel: UClgsVwcaQKkD9zikJKVH42g
+
+au-wa:
+  # Chris, 9 December 2026 (09:07): "Find ways around all blockers ... Some with no online archive do have
+  # them". Clips rest on UK fair dealing (Chris, 5 December 2026, for the Australian states), as broadcast.
+  status: manual
+  basis: fair-dealing
+  name: Parliament of Western Australia
+  edits: playback
+  logo: false
+  crop: false
+  credit: "Video: Parliament of Western Australia"
+  post_credit: "Video: Parliament of Western Australia (its YouTube channel), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  source: "Parliament of Western Australia, its own YouTube channel (UCky_PN1fexRYv7pKlMOO5Xg)"
+  how: >-
+    By name and day: a member's first speech, posted alone by the Parliament within 30 days of the sitting.
+    Sittings are not posted whole; the Parliament's site refuses us (Azure firewall), which we never get round. Anything else: attach the file.
+  terms: >-
+    Chamber broadcasts are the Parliament's copyright. Cleared by Chris under fair dealing. See au-states.
+  warning: >-
+    Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  fetch: youtube
+  channel: UCky_PN1fexRYv7pKlMOO5Xg
+
+au-sa:
+  # Chris, 9 December 2026 (09:07): "Find ways around all blockers ... Some with no online archive do have
+  # them". Clips rest on UK fair dealing (Chris, 5 December 2026, for the Australian states), as broadcast.
+  status: manual
+  basis: fair-dealing
+  name: Parliament of South Australia
+  edits: playback
+  logo: false
+  crop: false
+  credit: "Video: Parliament of South Australia"
+  post_credit: "Video: Parliament of South Australia (its YouTube channel), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  source: "Parliament of South Australia, its own YouTube channel (UCs2P4izFb3Ue8yKK-TTwcCA)"
+  how: >-
+    By name and day: a member's first speech, posted alone by the Parliament within 30 days of the sitting.
+    Sittings are not posted whole; its video on demand is for registered users, and no account is made for us. Anything else: attach the file.
+  terms: >-
+    Chamber broadcasts are the Parliament's copyright. Cleared by Chris under fair dealing. See au-states.
+  warning: >-
+    Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  fetch: youtube
+  channel: UCs2P4izFb3Ue8yKK-TTwcCA
+
 au-states:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
@@ -300,6 +377,18 @@ ca-qc:
   edits: trim-only
   logo: false
   retention_days: 30
+  basis: fair-dealing
+  fetch: youtube
+  channel: UC3FW22U-kHcu6z8GjmBynJQ
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Assemblée nationale's own YouTube channel (captioned), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    The Assemblée nationale allows reuse only if reasonable, non-commercial, unaltered and not promotional;
+    Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  post_credit: "Video: Assemblée nationale du Québec (YouTube)"
+  language: fr
   language: fr
 
 ca-ab:
@@ -385,8 +474,7 @@ ca-mb:
   language: en
 
 ca-bc:
-  status: needs-agreement
-  agreement: null
+  status: manual
   source: "Legislative Assembly of British Columbia (video.leg.bc.ca, @BCLegislatureChannel)"
   terms: >-
     Guidelines for use of Hansard video: private study, research, criticism,
@@ -394,10 +482,23 @@ ca-bc:
     party advertising, election campaigns "or any other politically partisan
     activity". Ask first (HansardServices@leg.bc.ca, or the media request form).
   terms_url: "https://www.leg.bc.ca/parliamentary-business/broadcasts-and-webcasts/guidelines-for-use-of-hansard-video"
+  basis: fair-dealing
+  fetch: isilive
+  host: "videoarchive.leg.bc.ca (Sliq Harmony; every House sitting whole, morning and afternoon apart)"
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Legislative Assembly of British Columbia's own video archive (heard on the Mini), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    BC's Hansard video guidelines bar political party advertising, election campaigns and other politically partisan activity; Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  credit: "Video: Legislative Assembly of British Columbia"
+  post_credit: "Video: Legislative Assembly of British Columbia"
+  logo: false
+  retention_days: 30
+  language: en
 
 ca-ns:
-  status: needs-agreement
-  agreement: null
+  status: manual
   source: "Nova Scotia House of Assembly (Legislative TV)"
   terms: >-
     Legislative TV terms (from search snippets; the site reset every
@@ -405,16 +506,43 @@ ca-ns:
     not for political party advertising, election campaigns or any other
     politically partisan activity. Ask first (LTV@novascotia.ca).
   terms_url: "https://nslegislature.ca/legislative-business/legislative-tv"
+  basis: fair-dealing
+  fetch: youtube
+  channel: UC7uGg4Vl72PojfywgKz8gmA
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Nova Scotia House of Assembly's own YouTube channel (captioned), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    Legislative TV's terms bar political party advertising, election campaigns and other politically partisan activity; Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  credit: "Video: Nova Scotia House of Assembly"
+  post_credit: "Video: Nova Scotia House of Assembly (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
 
 ca-pe:
-  status: needs-agreement
-  agreement: null
+  status: manual
   source: "Legislative Assembly of Prince Edward Island (archive.assembly.pe.ca)"
   terms: >-
     Reproduction "must be accurate, factual and complete and in no way serves
     to editorialize, dramatize or misrepresent the video record"; breaches
     may be an offence against the Assembly. Ask first.
   terms_url: "https://www.assembly.pe.ca/node/3662"
+  basis: fair-dealing
+  fetch: youtube
+  channel: UCdjcb2yJDV-Xmb3nzmCNnmw
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Legislative Assembly of Prince Edward Island's own YouTube channel (captioned), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    PEI's Assembly wants reproduction accurate, complete and not editorialised; Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  credit: "Video: Legislative Assembly of Prince Edward Island"
+  post_credit: "Video: Legislative Assembly of Prince Edward Island (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
 
 ca-sk:
   status: manual

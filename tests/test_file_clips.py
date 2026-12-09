@@ -149,10 +149,9 @@ class Request(unittest.TestCase):
             req = fc.request({"text": "Ontario, Queen's Park question period", "files": [video(tmp)]},
                              store(), today=TODAY, src=src)
             self.assertEqual((req["country"], req["settings"]["edits"]), ("ca-on", "full"))
-            with self.assertRaises(ValueError) as e:
-                fc.request({"text": "clip this from British Columbia", "files": [video(tmp)]}, store(),
-                           today=TODAY, src=src)
-            self.assertIn("British Columbia", str(e.exception))
+            req = fc.request({"text": "clip this from British Columbia", "files": [video(tmp)]}, store(),
+                             today=TODAY, src=src)     # cleared under fair dealing (Chris, 9 December 2026)
+            self.assertEqual("ca-bc", req["country"])
 
     def test_brazil_and_spain_carry_their_rules(self):
         src = fc.sources()

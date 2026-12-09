@@ -44,6 +44,9 @@ CHANNELS = {
     # 8 December 2026: "Sesión Plenaria,  jueves 10 de diciembre de 2026", captioned; the Mediateca link route
     # (es_video.LINKED) still works for a sitting sent by link
     "es-md": ("UCqACQgeFG_-PmQCn3tdAFpg", "Asamblea de Madrid", "es"),
+    "au-nsw": ("UClgsVwcaQKkD9zikJKVH42g", "Parliament of New South Wales", "en"),
+    "au-wa": ("UCky_PN1fexRYv7pKlMOO5Xg", "Parliament of Western Australia", "en"),
+    "au-sa": ("UCs2P4izFb3Ue8yKK-TTwcCA", "Parliament of South Australia", "en"),
     # Argentina, 5 December 2026 (Chris: "Can we add Argentina and its provinces too"): each chamber's own
     # channel, keyed ar-<ISO 3166-2:AR letter>[-dip|-sen]; the chair names the member after "tiene la palabra"
     "ar-dip": ("UC5KfW9_wv4tqbIPgY8tMG-w", "Cámara de Diputados de la Nación", "es"),
@@ -322,6 +325,15 @@ RIDING_CHANNELS = {
     # Session, Day 109" (the stream's own date places it; "Member for Frame Lake."), both captioned
     "ca-yt": ("UCkfXmEH90uJkCTGMa0wlK5A", "Yukon Legislative Assembly", "en"),
     "ca-nt": ("UCIq8Byxm2nyaAjTZ_-8ovrA", "Legislative Assembly of the Northwest Territories", "en"),
+    # 9 December 2026 (Chris: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing"), each captioned on its
+    # own channel: Quebec's "Question Period | December 8, 2026" (in French: "En question principale, le député
+    # de Gouin. Monsieur le Président, ..."); BC's "May 28 2026 Question Period" (">> Member for North
+    # Island"); Nova Scotia's "Sep. 17, 2026 - House of Assembly Proceedings (Part 2)" ("I recognize the
+    # honourable member for Halifax-Citadel-Sable Island"); PEI's "December 4th, 2026" ("Next, the member from
+    # Morell-Donagh")
+    "ca-qc": ("UC3FW22U-kHcu6z8GjmBynJQ", "Assemblée nationale du Québec", "fr"),
+    "ca-ns": ("UC7uGg4Vl72PojfywgKz8gmA", "Nova Scotia House of Assembly", "en"),
+    "ca-pe": ("UCdjcb2yJDV-Xmb3nzmCNnmw", "Legislative Assembly of Prince Edward Island", "en"),
     # "Queensland Parliament Live", the Parliament's own channel: each sitting whole, in parts ("Legislative
     # Assembly Live - Thursday 3rd December 2026 - Morning Sitting"); the Speaker calls members by seat
     # (src/au_qld.py)
@@ -376,6 +388,9 @@ SITTING.update({
     "ca-nl": r"NL HoA Live Stream",
     "ca-yt": r"coverage of proceedings",
     "ca-nt": r"assembly, \d+\w* session, day \d+",
+    "ca-qc": r"question period|p[ée]riode de questions",
+    "ca-ns": r"house of assembly proceedings",
+    "ca-pe": r"^[a-z]+ \d{1,2}(st|nd|rd|th), \d{4}$",
     "us-ky-house": r"House Legislative Session",
     "us-ky-sen": r"Senate Legislative Session",
     "us-nc-house": r"^House: Session",
@@ -495,6 +510,8 @@ def _proc(args, timeout=300, lang=None):
 
 MONATE = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
           "November", "Dezember")
+MOIS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+        "novembre", "décembre")
 MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre",
         "novembre", "dicembre")
 MESES_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
@@ -535,8 +552,12 @@ def date_forms(day, cc=""):
         return {day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
     if str(cc).startswith("au-"):    # "Thursday 3rd December 2026", "Thursday 19th Nov 2026"
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
-    if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too
-        return us_date_forms(day) | {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+    if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too, and Quebec's "18 février 2026", "1er décembre 2026"
+        own = {"%s %d%s, %d" % (MONTHS[day.month - 1], day.day, nth, day.year)}
+        if cc == "ca-qc":
+            mois = MOIS[day.month - 1]
+            own |= {"%d %s %d" % (day.day, mois, day.year), "%s %s %d" % ("1er" if day.day == 1 else day.day, mois, day.year)}
+        return us_date_forms(day) | own
     if cc == "es-ex":                # "2026_12_03 Sesión Plenaria nº 22"
         return {day.strftime("%Y_%m_%d")}
     if cc == "nl":                   # Debat Indirect's "2026-11-24 - Begroting ..."
@@ -992,7 +1013,7 @@ def riding_score(heard, riding):
 CALLS = ("call", "recognize", "recognise")      # "I call the member for Redlands", "I recognize the member for ..."
 
 
-def turns_riding(words, riding, ridings=(), called_only=False, change_only=False):
+def turns_riding(words, riding, ridings=(), called_only=False, change_only=False, member_from=False):
     """A member's turns where the Speaker calls them by riding ("I recognize the member for Hamilton Mountain.
     >>") to the next handover: the next call, or a minister's ("Minister of Education. >>"). The riding heard
     must be theirs more than any other on the roster ("Hamilton Mountain", not "Hamilton Centre").
@@ -1001,7 +1022,7 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
     and every other "I call" (the Premier, a minister, the Clerk) ends a turn."""
     marks = []
     for i in range(1, len(words)):
-        if _w(words, i) in (("for", "from") if called_only else ("for",)) and _w(words, i - 1) == "member":
+        if _w(words, i) in (("for", "from") if called_only or member_from else ("for",)) and _w(words, i - 1) == "member":
             if change_only and not any(words[k][1] == ">>" for k in range(i + 1, min(i + 9, len(words)))):
                 continue    # "the amendment moved by the member for Kooyong", said in debate
             if not called_only or any(_w(words, k) in CALLS for k in range(max(0, i - 10), i - 1)):
@@ -1017,7 +1038,8 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
             continue
         stop = marks[n + 1][0] if n + 1 < len(marks) else len(words)
         after = next((k for k in range(i + 1, min(i + 10, stop)) if words[k][1] == ">>"), None)
-        heard = [_w(words, k) for k in range(i + 1, min(after if after is not None else i + 8, stop))]
+        said = [_w(words, k) for k in range(i + 1, min(after if after is not None else i + 8, stop))]
+        heard = [t for h in said for t in h.split()]     # "Morell-Donagh." folds to "morell donagh": two words
         mine = riding_score(heard, riding)
         if mine[1] < 0.5 or any(riding_score(heard, r)[0] >= mine[0] for r in ridings if r != riding):
             continue
@@ -1025,13 +1047,61 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
             first = after + 1
         else:       # words heard, not captions (no ">>"): the speech starts after the riding's last word heard
             want = riding_words(riding)
-            hits = [k for k, h in enumerate(heard) if any(_like(h, w) or _like(h, w[:len(h)]) for w in want)]
+            hits = [k for k, h in enumerate(said) if any(_like(t, w) or _like(t, w[:len(t)]) for t in h.split() for w in want)]
             first = i + 1 + (max(hits) + 1 if hits else len(heard))
         start = words[min(first, len(words) - 1)][0] + 0.5
         end = words[stop][0] if stop < len(words) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
         if after is None:   # words heard: the member's own closing "Thank you, Madam Speaker." ends it
             end = closing(words, start, end)
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
+MEMBER_FROM = {"ca-pe"}               # PEI's Speaker: "Next, the member from Morell-Donagh."
+CHAIR_FR = ("monsieur le president", "madame la presidente", "merci monsieur le president",
+            "merci madame la presidente", "merci beaucoup monsieur le president", "m le president")
+
+
+def _sentences(words):
+    """[(first, last)] word indexes of each sentence the words heard make."""
+    out, first = [], 0
+    for k, (_t, w) in enumerate(words):
+        if w[-1:] in ".?!":
+            out.append((first, k))
+            first = k + 1
+    if first < len(words):
+        out.append((first, len(words) - 1))
+    return out
+
+
+def turns_qc(words, riding, ridings=()):
+    """A member's turns in Quebec's question period (9 December 2026). The President calls each member by riding
+    in a short sentence and the member opens by addressing the chair ("En question principale, le député de
+    Gouin. Monsieur le Président, ..."); a minister is called the same way ("Mme la ministre de l'Emploi.
+    Merci, Monsieur le Président."), and each call ends the turn before it. A member thanked in passing ("Je
+    remercie le député de Verchères pour cette question") is never called: no address to the chair follows."""
+    sents = _sentences(words)
+    text = lambda a, b: " ".join(ev.fold(words[k][1]) for k in range(a, b + 1))
+    calls = []
+    for n in range(len(sents) - 1):
+        a, b = sents[n]
+        if b - a > 16 or not text(*sents[n + 1]).startswith(CHAIR_FR):
+            continue
+        toks = text(a, b).split()
+        at = next((k for k, t in enumerate(toks) if t in ("depute", "deputee")), None)
+        calls.append((a, sents[n + 1][0], toks[at + 1:] if at is not None else None))
+    found = set()
+    for n, (_call, first, heard) in enumerate(calls):
+        if not heard:
+            continue
+        mine = riding_score(heard, riding)
+        if mine[1] < 0.5 or any(riding_score(heard, r)[0] >= mine[0] for r in ridings if r != riding):
+            continue
+        start = words[first][0]
+        end = words[calls[n + 1][0]][0] if n + 1 < len(calls) else start + OPEN_END   # at the next call's words
+        end = min(end, start + LONGEST_TURN)
         if end - start > 5:
             found.add((start, end))
     return sorted(found)
@@ -1071,6 +1141,16 @@ def captions(video, lang, folder, run=None):
         return []
     with open(files[0], encoding="utf-8") as fh:
         return words_of(json.load(fh))
+
+
+# Channels with no sitting whole, only a member's own speech posted alone (9 December 2026): the Parliament of New
+# South Wales posts each inaugural and valedictory speech, and the Budget reply, as a video of its own
+# ("Valedictory Speech - Mark Hodges, Member for Castle Hill"), undated, within days of the sitting. Its
+# webcasts page (parliament.nsw.gov.au/webcasts) answers only a Cloudflare challenge. Western Australia's and
+# South Australia's channels post each member's first speech the same way ("Chantelle Thomas MP - First Speech
+# on 20 May 2026"); WA's site is behind an Azure firewall and SA's video on demand wants registration. Days
+# allowed after the sitting.
+OWN_ONLY = {"au-nsw": 14, "au-wa": 30, "au-sa": 30}
 
 
 def video_facts(video, lang=None):
@@ -1127,6 +1207,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
             listed = []
     if not listed:
         listed = list_fn(channel, lang) if list_fn is listing else list_fn(channel)
+    if cc in OWN_ONLY:            # the member's own video, posted from that day to OWN_ONLY days after
+        for video, title in [v for v in listed if own_video([v], name)]:
+            when, secs = facts_fn(video, lang)
+            if when and 0 <= (when - day).days <= OWN_ONLY[cc]:
+                return [{"video": video, "title": title, "at": 0.0, "end": secs or 600.0, "whole_video": True}]
+        return []
     if cc in SITTING:
         listed = [(i, t) for i, t in listed if re.search(SITTING[cc], t, re.I)]
     days = on_day(listed, day, cc)
@@ -1168,7 +1254,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                             continue
                     else:
                         heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
-            got = (turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY)
+            got = (turns_qc(heard, riding, ridings) if cc == "ca-qc"
+                   else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY,
+                                     member_from=cc in MEMBER_FROM)
                    if cc in RIDING_CHANNELS
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en"
