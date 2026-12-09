@@ -6002,21 +6002,24 @@
       "sha256": "3acd0135b43be2e3b763ae64315289cab1bcf5675b6f9d59e196bef62df9312e"
     },
     "2026-12-09": {
-      "bytes": 4909966,
+      "bytes": 219317006,
       "feeds": [
+        "ch-pq-answers",
+        "hr-transcripts",
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
+        "pl-chamber",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 484,
-      "parts": 2,
+      "files": 8405,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-09T03:33:34Z",
-      "sha256": "99a2cec1b8d813baa0f3200d916e48f27d6920b7891345c7eb9ad10d0bcb16cf"
+      "published_utc": "2026-12-09T04:44:44Z",
+      "sha256": "361b4850b27792c01f11d753f23b796959f57498eb3836e5ef2a08920ca8995c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
