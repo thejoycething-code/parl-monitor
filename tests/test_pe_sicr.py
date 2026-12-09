@@ -43,6 +43,21 @@ class ParseTests(unittest.TestCase):
         self.assertGreater(r["unread"], 0)
         self.assertFalse(pe_sicr.adds_up(r))
 
+    def test_the_2026_form(self):
+        # 2026: a wider margin (columns found from the bancada codes), totals
+        # read by label (a new 'Lic. sin goce de haber (L25A)' row; no Comisión,
+        # CEI, Junta or Bancada rows), bancadas with hyphens, and 'q4us' for aus.
+        r = page("vote-2026-03-05-p15")
+        self.assertEqual((r["kind"], r["date"], r["record"]), ("vote", "2026-03-05", "32456-50802-09532"))
+        self.assertEqual((r["totals"]["SI"], r["totals"]["AUS"], r["totals"]["L25A"], r["totals"]["COM"]),
+                         (49, 48, 1, 0))
+        self.assertEqual(len(r["cells"]), 130)
+        self.assertTrue(pe_sicr.adds_up(r))
+        cells = {c["name_raw"]: c for c in r["cells"]}
+        self.assertEqual(cells["CHIRINOS VENEGAS, PATRICIA ROSA"]["position"], "L25A")
+        self.assertEqual(cells["HERRERA MEDINA, NOELIA ROSSVITH"]["position"], "AUS")
+        self.assertEqual(cells["ROSPIGLIOSI CAPURRO FERNANDO MIGUEL"]["position"], "PRES")
+
     def test_attendance(self):
         r = page("attendance-2023-10-19-p4")
         self.assertEqual((r["kind"], r["totals"]["PRE"], len(r["cells"])), ("attendance", 112, 130))
@@ -93,6 +108,23 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(len(unmatched), 129)
         row = tuple(self.conn.execute("SELECT yes, counts_match, chamber FROM pe_divisions").fetchone())
         self.assertEqual(row, (93, 1, "congreso"))
+
+    def test_a_reread_never_undoes_a_vote_that_added_up(self):
+        key, ok, _ = self.store("vote-2019-05-02-p3")
+        self.conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
+                          "VALUES ('https://x/y.pdf', 'congreso', '2019-05-02', 0, 1, '2026-12-09')")
+        self.assertTrue(tool.file_done(self.conn, "https://x/y.pdf", redo_untrusted=True))
+        bad = page("vote-2019-05-02-p3")
+        bad["cells"][0]["position"] = None
+        bad["unread"] = 1
+        import pe_rollcalls as rc
+        self.assertEqual(tool.store_vote(self.conn, bad, 3, "https://x/y.pdf", 2016, rc.load_taxonomy(),
+                                         rc.empty_watchlist(), tool.member_index(self.conn), "2026-12-10", {}),
+                         (key, True))
+        self.assertEqual(self.conn.execute("SELECT counts_match FROM pe_divisions").fetchone()[0], 1)
+        self.conn.execute("UPDATE pe_divisions SET counts_match=0")
+        self.assertFalse(tool.file_done(self.conn, "https://x/y.pdf", redo_untrusted=True))
+        self.assertTrue(tool.file_done(self.conn, "https://x/y.pdf"))
 
     def test_untrusted_vote_keeps_totals_and_no_positions(self):
         key, ok, _ = self.store("vote-2023-10-19-p3")

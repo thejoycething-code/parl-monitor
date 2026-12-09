@@ -13,6 +13,8 @@
 #              newest first
 #     MINUTES  clock for the reading (default 200)
 #     WORKERS  Tesseract processes (default 4)
+#     REDO=1   read again the files with a vote that did not add up (after a
+#              reader fix); a vote that added up is never undone
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -27,11 +29,12 @@ MINUTES="${MINUTES:-200}"
 [[ "$MINUTES" =~ ^[0-9]+$ ]] || { echo "MINUTES must be a number, not '$MINUTES'"; exit 2; }
 WORKERS="${WORKERS:-4}"
 [[ "$WORKERS" =~ ^[1-4]$ ]] || { echo "WORKERS must be 1 to 4, not '$WORKERS'"; exit 2; }
+case "${REDO:-}" in "") redo= ;; 1) redo=--redo-untrusted ;; *) echo "REDO must be 1 or unset"; exit 2 ;; esac
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 r=0
 python3 tools/pe_sicr_votes.py --period "$PERIOD" --workers "$WORKERS" \
-  --budget-seconds $(( MINUTES * 60 )) || r=$?
+  --budget-seconds $(( MINUTES * 60 )) $redo || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pe-sicr-votes: files remain, or votes flagged or names gapped; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
 # The archive before the store; both merge, never clobber.

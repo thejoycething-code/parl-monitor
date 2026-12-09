@@ -90,9 +90,16 @@ def list_files(page):
     return out
 
 
-def file_done(conn, url):
+def file_done(conn, url, redo_untrusted=False):
+    """True for a file read before; with redo_untrusted, not when any of its
+    votes is still untrusted (a reader that has learned to read more)."""
     row = conn.execute("SELECT read_at FROM pe_vote_files WHERE url=?", (url,)).fetchone()
-    return bool(row and row[0])
+    if not (row and row[0]):
+        return False
+    if redo_untrusted:
+        return not conn.execute("SELECT 1 FROM pe_divisions WHERE source_url=? AND counts_match=0 "
+                                "LIMIT 1", (url,)).fetchone()
+    return True
 
 
 def read_pdf(raw, workers=4):
@@ -130,6 +137,9 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
     key = division_key(rec, page)
     t = rec["totals"]
     trusted = pe_sicr.adds_up(rec)
+    held = conn.execute("SELECT counts_match FROM pe_divisions WHERE division_key=?", (key,)).fetchone()
+    if held and held[0] and not trusted:
+        return key, True        # a re-read never undoes a record that added up before
     refs = rc.resolve_bills(conn, CHAMBER, rec.get("subject"), period=period)
     own, areas = rc.classify_division(tax, wl, rec, rc._bill_areas(conn, refs))
     on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t else None
@@ -160,7 +170,8 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
     return key, True
 
 
-def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print):
+def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print,
+        redo_untrusted=False):
     """{'files', 'votes', 'trusted', 'untrusted', 'attendance', 'attendance_ok'}, gaps, finished."""
     t0 = time.monotonic()
     page = client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120)
@@ -172,7 +183,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
     members = member_index(conn)
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
-    todo = [f for f in files if not file_done(conn, f["url"])]
+    todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
     log("pe-sicr-votes {0}: {1} file(s) listed, {2} to read".format(period, len(files), len(todo)))
     finished = True
     for f in todo:
@@ -243,6 +254,8 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=None)
     ap.add_argument("--max-files", type=int, default=None)
     ap.add_argument("--list", action="store_true", help="count the listed files and stop")
+    ap.add_argument("--redo-untrusted", action="store_true",
+                    help="read again the files with a vote that did not add up (after a reader fix)")
     args = ap.parse_args(argv)
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
     if args.list:
@@ -259,7 +272,7 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     pe_store.ensure_schema(conn)
     stats, gaps, finished = run(conn, client, args.period, today, args.workers,
-                                args.budget_seconds, args.max_files)
+                                args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted)
     conn.close()
     print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted, {5} "
           "flagged (totals only); attendance {6}, {7} adding up{8}.".format(

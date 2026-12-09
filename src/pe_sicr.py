@@ -36,10 +36,19 @@ import re
 import unicodedata
 
 # The order the totals are printed in, and what each is stored as.
-TOTALS = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP", "COM", "CEI", "JP", "BAN", "SUS", "F")
-ATTENDANCE_TOTALS = ("PRE", "AUS", "LO", "LE", "LP", "COM", "CEI", "JP", "BAN", "SUS", "F")
+TOTALS = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F")
+ATTENDANCE_TOTALS = ("PRE", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F")
+# The totals' labels (2006-2025: Comisión, CEI, Junta, Bancada; 2026: 'Lic. sin
+# goce de haber (L25A)' and none of those four), read by name, not by order.
+TOTAL_LABELS = (
+    ("SR", r"^S\S{0,2}N\s*R|^SINRES"), ("SUS", r"^SUSP"), ("SI", r"^[S5$][I1L!|T]{0,2}\W*\+|^SI\b"),
+    ("NO", r"^N[O0Q]\W"), ("ABST", r"^A\S?ST|^ABS"), ("AUS", r"^AUSENT"), ("PRE", r"^PRESENT"),
+    ("LO", r"OFICIAL|\(LO\)"), ("LE", r"ENFERMEDAD|\(LE\)"), ("L25A", r"GOCE|HABER|L25A"),
+    ("LP", r"PERSONAL|\(LP\)"), ("CEI", r"INTERNACIONAL|\(CEI\)"), ("COM", r"^COMISION|\(COM\)"),
+    ("JP", r"PORTAVOCES"), ("BAN", r"^BANCADA"), ("F", r"^FALLEC"))
 COLUMN_STARTS = (0.0, 0.338, 0.634)     # fractions of the page width
-TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit
+TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit (to 0.35 in 2026)
+ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN")   # categories a year's form may not print: 0
 CODE = re.compile(r"^[A-Z][A-Z0-9-]{0,9}$")
 
 
@@ -125,10 +134,11 @@ def zone_position(text):
     AUS, 'tE' LE): a wrong one cannot pass the guard, which counts every
     category against its printed total."""
     t = re.sub(r"\s+", "", fold(text or "")).lstrip("\"'`.,:;")
+    t = re.sub(r"^[\W_]+(?=\w)", "", t)          # '—5I+++': a rule's dash before the mark
     if not t:
         return None
     u = t.upper()
-    if re.match(r"^S[I1L]?N.{0,2}RES", u) or u.startswith("SINR"):
+    if re.match(r"^S[I1L]?N.{0,2}RES", u) or u.startswith("SINR") or re.match(r"^S[I1L]?[NM][A-Z]?[RKFP]?ES\W*$", u):
         return "SR"
     if re.fullmatch(r"SUS\W*", u):
         return "SUS"
@@ -138,9 +148,9 @@ def zone_position(text):
         return "PRES"
     if re.fullmatch(r"[S5$][I1LT!|]?[+4H\W]*", u) and ("+" in u or "4" in u or re.fullmatch(r"[S5$][I1LT!|]\W*", u)):
         return "SI"
-    if re.fullmatch(r"N[O0QG][-=~_'\W]*", u):
+    if re.fullmatch(r"N[O0QGD][-=~_'\W]*", u) or re.fullmatch(r"M[O0][-=~_]+\W*", u):
         return "NO"
-    if re.fullmatch(r"[ADÁ]U[S5]\W*", u):
+    if re.fullmatch(r"[ADÁ34QJ][A-Z0-9]?U[S5]\W*", u):
         return "AUS"
     if re.fullmatch(r"[L1I|][O0]\W*", u):
         return "LO"
@@ -148,6 +158,8 @@ def zone_position(text):
         return "LE"
     if re.fullmatch(r"[L1I|]P\W*", u):
         return "LP"
+    if re.fullmatch(r"[L1I|][2Z][5S][A4]\W*", u):
+        return "L25A"
     if u in ("COM", "CEI", "JP", "BAN", "PRE"):
         return u
     return None
@@ -189,7 +201,7 @@ def parse_cell(words, width=None):
 
 def _number(text):
     t = text.strip(".,:;'\"()")
-    t = {"O": "0", "o": "0", "D": "0"}.get(t, t)
+    t = {"O": "0", "o": "0", "D": "0", "l": "1", "I": "1", "|": "1", "!": "1"}.get(t, t)
     return int(t) if t.isdigit() else None
 
 
@@ -216,12 +228,13 @@ def parse_page(tsv):
     res_at = next((i for i, t in enumerate(texts) if re.match(r"\s*Resultados\s+de", fold(t))), None)
     first = next((i for i, t in enumerate(texts) if re.search(r"(VOTACI|ASISTENCIA)", fold(t).upper())), 0) + 1
     subject, cells, unread = [], [], 0
+    starts = column_starts(lines, first, res_at, width)
     for i in range(first, res_at if res_at is not None else len(lines)):
         ws = lines[i]
         cols = [[], [], []]
         for w in ws:
             f = w["x"] / width
-            cols[2 if f >= COLUMN_STARTS[2] else 1 if f >= COLUMN_STARTS[1] else 0].append(w)
+            cols[2 if f >= starts[2] else 1 if f >= starts[1] else 0].append(w)
         parsed = [parse_cell(c, width) for c in cols]
         # The table starts at the first line with two cells read whole; the
         # subject above it has commas and capitals too ('LEY 4218, 4954, ...').
@@ -231,7 +244,7 @@ def parse_page(tsv):
             for p in parsed:
                 if p is None or (p["name_raw"] is None and p["position"] is None):
                     continue        # specks: a cell with nothing read is no cell
-                if not p["bancada"] and "," not in (p["name_raw"] or "") and not p["position"]:
+                if "," not in (p["name_raw"] or "") and not p["position"]:
                     continue        # the seal's ink beside the last rows; a member lost
                                     # here leaves the cells short of the totals
                 if p["position"] is None and p["name_raw"] and presiding_name and kind == "vote":
@@ -251,11 +264,18 @@ def parse_page(tsv):
     totals = {}
     if res_at is not None:
         order = TOTALS if kind == "vote" else ATTENDANCE_TOTALS
-        rows = [ws for ws in lines[res_at + 1:]
-                if ws and ws[0]["x"] / width < 0.08]
-        for code, ws in zip(order, rows):
-            nums = [w for w in ws if TOTAL_X[0] <= w["x"] / width < TOTAL_X[1]]
+        for ws in lines[res_at + 1:]:
+            if not ws or ws[0]["x"] / width >= 0.12:
+                continue
+            label = [w for w in ws if w["x"] / width < TOTAL_X[0] + 0.01]
+            code = total_code(" ".join(w["text"] for w in label))
+            if code not in order or code in totals:
+                continue
+            nums = [w for w in ws if TOTAL_X[0] + 0.01 <= w["x"] / width < TOTAL_X[1] + 0.01
+                    and not w["text"].startswith("(")]
             totals[code] = _number(nums[0]["text"]) if nums else None
+        for code in order:
+            totals.setdefault(code, 0 if code in ABSENT_LATER and totals else None)
     rid = None
     for t in reversed(texts[-6:]):
         r = re.search(r"(\d{5})\s*-\s*(\d{5})\s*-\s*(\d{5})\s*$", t)
@@ -266,6 +286,43 @@ def parse_page(tsv):
             "presiding": pres.group(1).strip() if pres else None,
             "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
             "cells": cells, "unread": unread, "totals": totals}
+
+
+def total_code(label):
+    """The category a totals row's label names, or None."""
+    t = fold(label).upper().strip()
+    for code, rx in TOTAL_LABELS:
+        if re.search(rx, t):
+            return code
+    return None
+
+
+def column_starts(lines, first, res_at, width):
+    """The three columns' left edges for this page, from where the bancada
+    codes the results table lists sit in the member table (2026's margin is
+    wider than earlier years'); COLUMN_STARTS when they cannot be found."""
+    if res_at is None:
+        return COLUMN_STARTS
+    codes = set()
+    for ws in lines[res_at + 1:]:
+        inside = [w for w in ws if 0.29 <= w["x"] / width < 0.40 and len(w["text"]) >= 2
+                  and CODE.match(w["text"]) and not w["text"].isdigit()]
+        if inside:                           # 2026 prints the totals' numbers in this band too
+            codes.add(inside[0]["text"])     # a group's code, not 'NO' of 'NO AGRUPADOS'
+    codes.discard("NO")
+    xs = sorted(w["x"] / width for ws in lines[first:res_at] for w in ws if w["text"] in codes)
+    groups, cur = [], []
+    for x in xs:
+        if cur and x - cur[-1] > 0.1:
+            groups.append(cur)
+            cur = []
+        cur.append(x)
+    if cur:
+        groups.append(cur)
+    groups = [g for g in groups if len(g) >= 5]
+    if len(groups) != 3:
+        return COLUMN_STARTS
+    return (0.0,) + tuple(g[len(g) // 2] - 0.015 for g in groups[1:])
 
 
 def _near(a, b):

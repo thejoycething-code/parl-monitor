@@ -556,8 +556,16 @@ archived; a file read is listed in `pe_vote_files` and skipped next time.
   Dominican Republic's are; no positions are stored for it.
 - A name not matched to a member is a gap, never a guess; so is a cell read as
   nothing.
-- Measured on two sessions before the run (2023 and 2019): 18 of 31 votes added
-  up and 21 of 24 attendance records. Attendance pages are read and counted
+- The 2026 form (from about March 2026) differs: a wider left margin, so the
+  columns are found from where the results table's bancada codes sit; a new
+  category, 'Lic. sin goce de haber (L25A)', and no Comisión, CEI, Junta or
+  Bancada rows, so the totals are read by their labels, not by order. The first
+  run read 14 files of 2026 under the old reader with 0 votes trusted; it was
+  stopped before it saved anything.
+- Measured after that fix on three sessions (2026, 2023 and 2019): 25 of 41
+  votes added up (8 of 10, 14 of 18, 6 of 13), and 26 of 34 attendance records.
+- REDO=1 reads again the files with a vote that did not add up, after a reader
+  fix; a vote that added up before is never undone. Attendance pages are read and counted
   only; they are not stored (phase 2 if wanted).
 - Order: 2021-26 first, then 2016-21; 2006-16 only once those have gone cleanly.
 
