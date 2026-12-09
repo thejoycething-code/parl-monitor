@@ -1024,3 +1024,33 @@ Probed with our user agent from the laptop and the Mini (both reach the internet
 - **No archive:** Illinois keeps floor video on DVD with the House Clerk (Capitol Fax, 6 January 2026), the
   American Samoa House has none online (the Fono's channel carries the Senate), and the Tennessee Senate's
   Digital Tennessee collection is empty.
+
+### Quebec, British Columbia, Nova Scotia, PEI, NSW, WA and SA (9 December 2026)
+
+Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing. Find ways around all blockers
+and requested logins. Some with no online archive do have them".
+
+- **Quebec, Nova Scotia, PEI**: each Assembly's own YouTube channel, captioned, by riding from prov_members.
+  Quebec's President calls in French ("En question principale, le député de Gouin. Monsieur le Président, ...":
+  `turns_qc`), and its titles are French ("18 février 2026", "1er décembre 2026"). PEI's Speaker says "the
+  member from Morell-Donagh"; hyphenated ridings fold to two words. Tested live: Monsef Derraji (Nelligan),
+  8 December; Lisa Lachance (Halifax Citadel-Sable Island), 7 April; Sidney MacEwen (Morell-Donagh), 4 December.
+- **British Columbia**: YouTube carries only Question Period, and serves the Mini only its podcast copy (a
+  still picture) under the same title. The Assembly's own archive does better: each Hansard day on leg.bc.ca
+  links (api.lims.leg.bc.ca/hdms/debates/43rd2nd) to videoarchive.leg.bc.ca, a keyless Sliq Harmony site with
+  every House sitting whole, morning and afternoon apart. Built on the isilive route, heard on request, the
+  Speaker's "Member for North Island." read by riding. **Not yet live:** vod.leg.bc.ca leaves its Sectigo
+  intermediate certificate out of the TLS handshake, so the Mini's ffmpeg refuses the stream (curl, which
+  fills the gap from the system store, reads it). Fix waiting on Chris: give ffmpeg a CA file with that
+  intermediate, or read the stream over plain HTTP, which the server also answers.
+- **New South Wales**: its webcasts page answers only a Cloudflare challenge (not passed). Its YouTube channel
+  posts no sitting whole, but does post members' own speeches alone (inaugural, valedictory, the Budget reply),
+  undated, within days. By name: the member's own video uploaded within 14 days of the day asked. Tested live:
+  Mark Hodges, valedictory, 19 November 2026.
+- **Western Australia and South Australia**: the same route for first speeches, within 30 days (WA's site is
+  behind an Azure firewall; SA's video on demand wants registration). Tested live: Luke Herdegen (WA), 22
+  October; Chantelle Thomas (SA), 20 May.
+- Looked at again and still without an official route: Tasmania (the House's channel has one 2025 video), the
+  ACT (party channels only), the Northern Territory (every Question Time is re-posted by a third party,
+  "Ulimaroa", not the Assembly: not used without Chris's say), Massachusetts, Ohio and Montana's public affairs
+  channels (no floor sessions), New York Assembly (no official channel).

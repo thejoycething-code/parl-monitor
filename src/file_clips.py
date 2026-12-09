@@ -120,6 +120,9 @@ NAMED = [
     ("de-br", r"\b(bundesrat(es)?|german federal council)\b"),
     ("de", r"\b(bundestag|german parliament|germany|german)\b"),
     ("au-qld", r"\b(queensland|qld)\b"),
+    ("au-nsw", r"\b(new south wales|nsw)\b"),
+    ("au-wa", r"\b(western australian?|parliament of wa)\b"),
+    ("au-sa", r"\b(south australian?|parliament of sa)\b"),
     ("au-states", r"\b(new south wales|nsw parliament|parliament of victoria|victorian parliament|queensland|"
                   r"western australia|south australia|tasmania|tasmanian|northern territory|"
                   r"act legislative assembly)\b"),
@@ -197,7 +200,7 @@ NAMED = [
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
 
-NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "pt-az": "the Assembleia Legislativa dos Açores", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "de-nw": "the Landtag Nordrhein-Westfalen", "de-sn": "the Sächsischer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-cl": "the Consiglio regionale della Calabria", "it-ve": "the Consiglio regionale del Veneto", "it-lz": "the Consiglio regionale del Lazio", "it-ml": "the Consiglio regionale del Molise", "it-er": "the Assemblea legislativa dell'Emilia-Romagna", "it-sic": "the Assemblea Regionale Siciliana", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-yt": "Yukon", "ca-nt": "the Northwest Territories", "ca-nu": "Nunavut",
+NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "pt-az": "the Assembleia Legislativa dos Açores", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "de-nw": "the Landtag Nordrhein-Westfalen", "de-sn": "the Sächsischer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-cl": "the Consiglio regionale della Calabria", "it-ve": "the Consiglio regionale del Veneto", "it-lz": "the Consiglio regionale del Lazio", "it-ml": "the Consiglio regionale del Molise", "it-er": "the Assemblea legislativa dell'Emilia-Romagna", "it-sic": "the Assemblea Regionale Siciliana", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-nsw": "the Parliament of New South Wales", "au-wa": "the Parliament of Western Australia", "au-sa": "the Parliament of South Australia", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-yt": "Yukon", "ca-nt": "the Northwest Territories", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
@@ -993,7 +996,7 @@ def _yt_party(conn, cc, name):
                              .fetchall(), name)
         except Exception:                                   # noqa: BLE001 - a store without the roster
             return None
-    if cc in ("ca-on", "ca-ab", "ca-mb", "ca-yt", "ca-nt"):
+    if cc in ("ca-on", "ca-ab", "ca-mb", "ca-yt", "ca-nt", "ca-qc", "ca-ns", "ca-pe"):
         try:
             return esm_match(conn.execute("SELECT name, party FROM prov_members WHERE prov = ? AND sitting = 1",
                                           (cc.split("-", 1)[1],)).fetchall(), name)
@@ -1884,21 +1887,31 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
     try:
-        mp4 = iv.sitting(cc, last, get=get or iv._get)
+        found = iv.sittings(cc, last, get=get or iv._get)
     except OSError as e:
         raise ValueError("%s's webcasts didn't answer (%s)." % ("The " + house[4:], e))
-    if not mp4:
+    if not found:
         raise ValueError("%s has no sitting on %s among its webcasts." % ("The " + house[4:], last.strftime("%-d %B")))
-    k = iv.key(cc, last)
-    words = (heard_words or heard.words)(k)
-    if words is None:
-        (ask or heard.ask)(k, {"url": mp4, "lang": "en"}, "%s's sitting of %s" % (house, last.strftime("%-d %B")),
-                           tag=tag, seconds=None)       # a sitting of about three hours
-    if cc == "ca-nu":       # "Member for Tununiq, Mr. Kunuk.": the riding or the surname heard
-        member_name = next((n for n, r in roster if r == riding), name)
-        got = iv.turns_nu(words, member_name, riding, [r for _n, r in roster])
-    else:
-        got = yt.turns_riding(words, riding, [r for _n, r in roster], called_only=True)
+    got, mp4, pending = [], found[0][1], None
+    for k, url in found:          # every sitting that day is asked for before waiting (BC: morning and afternoon)
+        words = (heard_words or heard.words)(k)
+        if words is None:
+            try:
+                (ask or heard.ask)(k, {"url": url, "lang": "en"}, "%s's sitting of %s" % (
+                    house, last.strftime("%-d %B")), tag=tag, seconds=None)
+            except heard.Queued as q:
+                pending = pending or q
+            continue
+        if cc == "ca-nu":       # "Member for Tununiq, Mr. Kunuk.": the riding or the surname heard
+            member_name = next((n for n, r in roster if r == riding), name)
+            mine = iv.turns_nu(words, member_name, riding, [r for _n, r in roster])
+        else:
+            mine = yt.turns_riding(words, riding, [r for _n, r in roster],       # BC's Speaker: "Member for
+                                   called_only=cc != "ca-bc")                     # North Island." (no "I call")
+        if mine and (not got or max(b - a for a, b in mine) > max(b - a for a, b in got)):
+            got, mp4 = mine, url
+    if not got and pending is not None:
+        raise pending
     if not got:
         raise ValueError("I couldn't hear %s (the member for %s) called in %s's sitting of %s. Ministers are called "
                          "by office: send the times instead (\"from 1:02:10 to 1:05:00\")."

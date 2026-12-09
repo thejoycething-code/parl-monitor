@@ -26,12 +26,19 @@ NB_PAGE = "https://www.legnb.ca/en/webcasts/%s"
 NU_LIST = "https://www.assembly.nu.ca/webcasts"
 NB_DELAY = 10.0          # legnb.ca's robots.txt: Crawl-delay 10
 HOUSES = {"ca-nb": "the Legislative Assembly of New Brunswick", "ca-nu": "the Legislative Assembly of Nunavut",
-          "ca-sk": "the Legislative Assembly of Saskatchewan"}
+          "ca-sk": "the Legislative Assembly of Saskatchewan", "ca-bc": "the Legislative Assembly of British Columbia"}
 # Saskatchewan (8 December 2026): legassembly.sk.ca's "Watch Legislative Proceedings" is Sliq Harmony site 00298 on
 # csg001; its keyless API names each day's chamber sitting ("20261202Debates", location "Chamber") and its HLS
 SK_HARMONY = "https://csg001-harmony.sliq.net/00298/Harmony/en/api"
 SK_DAY = SK_HARMONY + "/Data/GetContentEntityByYMD/%s/-1"
 SK_STREAM = SK_HARMONY + "/PowerBrowserData/GetStreamData?id=%d"
+# British Columbia (9 December 2026): YouTube carries only Question Period, and serves the Mini only its podcast
+# copy; the Assembly's own archive (videoarchive.leg.bc.ca, Sliq Harmony, keyless, linked from each Hansard
+# day) has every House sitting whole ("Meeting of the Legislative Assembly", location "House"), morning and
+# afternoon apart.
+BC_HARMONY = "https://videoarchive.leg.bc.ca/Harmony/en/api"
+BC_DAY = BC_HARMONY + "/Data/GetContentEntityByYMD/%s/-1"
+BC_STREAM = BC_HARMONY + "/PowerBrowserData/GetStreamData?id=%d"
 _last = [0.0]
 
 
@@ -93,6 +100,30 @@ def sk_sitting(day, get):
         if got:
             return got[0]
     return None
+
+
+def bc_sittings(day, get):
+    """The HLS of each of British Columbia's House sittings on `day`, morning first: [(entity id, url)]."""
+    import json
+    from src import us_floor_video as uv
+    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"])
+            for e in (json.loads(_text(get(BC_DAY % day.strftime("%Y%m%d")))) or {}).get("ContentEntityDatas") or []
+            if (e.get("Location") or "") == "House" and re.match(r"^Meeting of the Legislative Assembly",
+                                                                  e.get("Title") or "")]
+    out = []
+    for _start, eid in sorted(rows):
+        got = uv.hls(json.loads(_text(get(BC_STREAM % eid))))
+        if got:
+            out.append((eid, got[0]))
+    return out
+
+
+def sittings(cc, day, get=_get):
+    """[(key, url)]: each sitting that day (British Columbia sits mornings and afternoons apart)."""
+    if cc == "ca-bc":
+        return [("%s-%s-%d" % (cc, day.isoformat(), eid), url) for eid, url in bc_sittings(day, get)]
+    one = sitting(cc, day, get)
+    return [(key(cc, day), one)] if one else []
 
 
 def sitting(cc, day, get=_get):

@@ -1,0 +1,53 @@
+{
+  "ContentEntityDatas": [
+    {
+      "Title": "Meeting of the Legislative Assembly",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "House",
+      "Description": "Video recording of debate in one sitting of the Legislative Assembly of British Columbia in the main Chamber.",
+      "ThumbnailUri": "/Harmony/images/bcleg_small.jpg",
+      "ScheduledStart": "2026-05-28T10:00:00",
+      "ScheduledEnd": "2026-05-28T12:00:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-05-28T09:55:00",
+      "ActualEnd": "2026-05-28T12:05:00",
+      "LastModifiedTime": "2026-05-28T13:00:02",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": "202605281000-house",
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 15996,
+      "Tag": null
+    },
+    {
+      "Title": "Meeting of the Legislative Assembly",
+      "IconUri": "",
+      "EntityStatus": -1,
+      "EntityStatusDesc": "Adjourned",
+      "Location": "House",
+      "Description": "Video recording of debate in one sitting of the Legislative Assembly of British Columbia in the main Chamber.",
+      "ThumbnailUri": "/Harmony/images/bcleg_small.jpg",
+      "ScheduledStart": "2026-05-28T13:00:00",
+      "ScheduledEnd": "2026-05-28T18:15:00",
+      "HasArchiveStream": false,
+      "ActualStart": "2026-05-28T12:55:00",
+      "ActualEnd": "2026-05-28T18:20:00",
+      "LastModifiedTime": "2026-05-28T19:00:02",
+      "CommitteeId": null,
+      "VenueId": null,
+      "AssemblyProgress": 0,
+      "AssemblyStatus": 0,
+      "ForeignKey": "202605281300-house",
+      "Handouts": null,
+      "PublishStatus": 2,
+      "Id": 15997,
+      "Tag": null
+    }
+  ],
+  "LastModifiedTime": "2026-11-21T13:01:00.601Z"
+}

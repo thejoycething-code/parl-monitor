@@ -175,3 +175,50 @@ class Closing(unittest.TestCase):
         said = " ".join(w for t, w in ws if a <= t <= b)
         self.assertIn("not voting on it today", said)
         self.assertNotIn("Any other speakers", said)
+
+
+BC_RIDINGS = [("Anna Kindy", "North Island"), ("David Eby", "Vancouver-Point Grey"),
+              ("Kristina Loewen", "Kelowna Centre")]
+
+
+def bc_get(url):
+    for path, name in ((iv.BC_DAY % "20260528", "bc-20260528.json"), (iv.BC_STREAM % 15996, "bc-stream-15996.json"),
+                       (iv.BC_STREAM % 15997, "bc-stream-15997.json")):
+        if url == path:
+            return page(name)
+    raise OSError("404 " + url)
+
+
+class BritishColumbia(unittest.TestCase):
+    """videoarchive.leg.bc.ca's Sliq Harmony archive, read 9 December 2026: each House sitting that day, the
+    morning's and the afternoon's apart, every one asked to be heard before the request waits."""
+
+    def test_both_sittings(self):
+        got = iv.sittings("ca-bc", datetime.date(2026, 5, 28), get=bc_get)
+        self.assertEqual(["ca-bc-2026-05-28-15996", "ca-bc-2026-05-28-15997"], [k for k, _u in got])
+        self.assertTrue(all(u.startswith("https://vod.leg.bc.ca/") and u.endswith(".m3u8") for _k, u in got), got)
+
+    def test_every_sitting_queued(self):
+        asked = []
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.append(key)
+            raise heard.Queued("Queued: %s" % label)
+        self.assertEqual("ca-bc", fc.named_country("clip Anna Kindy in the British Columbia Legislature on 28 May"))
+        with self.assertRaises(heard.Queued):
+            fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 28 May"}, None,
+                             today=datetime.date(2026, 12, 9), get=bc_get, heard_words=lambda k: None, ask=ask,
+                             ridings=BC_RIDINGS)
+        self.assertEqual(["ca-bc-2026-05-28-15996", "ca-bc-2026-05-28-15997"], asked)
+
+    def test_found_in_the_afternoon(self):
+        said = ("Thank you, Speaker. The member for North Island. Thank you, Speaker. My question is for the "
+                "minister of health about the clinic in Port Hardy and the families waiting there. Thank you. "
+                "The member for Kelowna Centre.").split()
+        words = [(10.0 + 2 * i, w) for i, w in enumerate(said)]
+        req = fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 28 May"}, None,
+                               today=datetime.date(2026, 12, 9), get=bc_get,
+                               heard_words=lambda k: words if k.endswith("15997") else [], ridings=BC_RIDINGS)
+        self.assertEqual("ca-bc", req["country"])
+        self.assertIn("15997", req["source"]["mp4"])
+        self.assertIn("Anna Kindy (the member for North Island)", req["found"])
