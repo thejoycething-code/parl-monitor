@@ -222,3 +222,19 @@ class BritishColumbia(unittest.TestCase):
         self.assertEqual("ca-bc", req["country"])
         self.assertIn("15997", req["source"]["mp4"])
         self.assertIn("Anna Kindy (the member for North Island)", req["found"])
+
+
+class Certificates(unittest.TestCase):
+    """vod.leg.bc.ca leaves Sectigo's OV R36 intermediate out of its handshake (9 December 2026): ffmpeg is given
+    a bundle of the trusted roots plus config/tls's intermediates, and verification stays on."""
+
+    def test_bundle_holds_the_intermediate(self):
+        from src.http import ffmpeg_env
+        env = ffmpeg_env({"PATH": "/usr/bin"})
+        self.assertEqual("/usr/bin", env["PATH"])
+        with open(env["SSL_CERT_FILE"], encoding="utf-8") as fh:
+            bundle = fh.read()
+        with open(os.path.join(os.path.dirname(HERE), "..", "..", "config", "tls", "sectigo-ov-r36.pem"),
+                  encoding="utf-8") as fh:
+            self.assertIn(fh.read().strip(), bundle)
+        self.assertGreater(bundle.count("BEGIN CERTIFICATE"), 50)      # the roots too, not the intermediates alone

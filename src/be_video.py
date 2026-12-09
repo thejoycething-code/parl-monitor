@@ -124,6 +124,7 @@ def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720):
     import shutil
     import subprocess
     from src.es_video import user_agent
+    from src.http import ffmpeg_env
     pre = max(0.0, lo - 4.0)
     tail = ["-y", "-v", "error", "-user_agent", user_agent(), "-ss", "%.3f" % pre, "-i", mp4,
             "-ss", "%.3f" % (lo - pre), "-t", "%.3f" % (hi - lo), "-vf", "scale=-2:%d" % height,
@@ -132,7 +133,8 @@ def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720):
     others = [p for p in (shutil.which("ffmpeg"), "/opt/homebrew/bin/ffmpeg", "/usr/local/bin/ffmpeg")
               if p and os.path.exists(p) and os.path.realpath(p) != os.path.realpath(ffmpeg)]
     for n, ff in enumerate([ffmpeg] + list(dict.fromkeys(others))):
-        got = subprocess.run([ff] + tail, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL)
+        got = subprocess.run([ff] + tail, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL,
+                             env=ffmpeg_env())    # intermediates a host leaves out (config/tls): BC's archive
         if got.returncode == 0:
             return
         if "TLS" not in got.stderr or n == len(others):

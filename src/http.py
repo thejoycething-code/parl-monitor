@@ -111,6 +111,44 @@ def tls_context():
     return ctx
 
 
+def ffmpeg_env(base=None):
+    """The environment for an ffmpeg (or other OpenSSL) child: SSL_CERT_FILE names a bundle of the trusted roots
+    plus the intermediates in config/tls, so a host that leaves its intermediate out of the handshake still
+    verifies. 9 December 2026: vod.leg.bc.ca (British Columbia's video archive) omits Sectigo Public Server
+    Authentication CA OV R36; ffmpeg's -ca_file reaches only an HLS stream's first request, the environment
+    reaches every one. Verification stays on. Without a root store to start from, the environment is unchanged."""
+    import tempfile
+    env = dict(os.environ if base is None else base)
+    roots = None
+    try:
+        import certifi
+        roots = certifi.where()
+    except ImportError:
+        paths = ssl.get_default_verify_paths()
+        roots = next((p for p in (paths.cafile, paths.openssl_cafile) if p and os.path.exists(p)), None)
+    if not roots or not os.path.isdir(TLS_DIR):
+        return env
+    parts = [open(roots, encoding="utf-8").read()]
+    for name in sorted(os.listdir(TLS_DIR)):
+        if name.endswith(".pem"):
+            with open(os.path.join(TLS_DIR, name), encoding="utf-8") as fh:
+                parts.append(fh.read())
+    path = os.path.join(tempfile.gettempdir(), "parl-monitor-ca-%d.pem" % os.getuid())
+    text = "\n".join(parts)
+    try:
+        with open(path, encoding="utf-8") as fh:
+            same = fh.read() == text
+    except OSError:
+        same = False
+    if not same:
+        tmp = path + ".%d" % os.getpid()
+        with open(tmp, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        os.replace(tmp, path)
+    env["SSL_CERT_FILE"] = path
+    return env
+
+
 # THE ONE PLACE PLAIN HTTP IS ALLOWED. Every source is fetched over https
 # (tests/test_db_state.PlainHttpTests fails on any other http:// URL in src/
 # or tools/). Each entry here is a single, dated, named exception decided by
@@ -1669,7 +1707,7 @@ class HttpClient:
         done = subprocess.run(
             [curl, "-sS", "--max-time", str(int(timeout))] + follow +
             ["-w", "\n%{http_code}", "-A", self.user_agent, url],
-            stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL)
         body, _, status = done.stdout.rpartition(b"\n")
         code = status.decode(errors="replace").strip()
         if follow and code.isdigit() and not code.startswith("2"):
