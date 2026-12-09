@@ -154,6 +154,10 @@ def member_index(conn, listed=()):
             continue
         if k in seen and seen[k] != mid:
             out[k] = None
+            out.shared.setdefault(k, [seen[k]])
+            if mid not in out.shared[k]:
+                out.shared[k].append(mid)
+            out.names.setdefault(mid, name)
             continue
         seen[k] = mid
         out.setdefault(k, mid)
@@ -165,6 +169,54 @@ class MemberIndex(dict):
     def __init__(self):
         super().__init__()
         self.names = {}
+        self.shared = {}    # name_key -> [member_id, ...] when two members share a name
+
+    def resolve(self, conn, name, group, ts):
+        """The member a shared name means on one vote (9 December 2026: since
+        felicitas added former members, Bencsik János, Ferenczi Gábor, Kiss
+        János and Németh Zsolt each named two people and 65 votes a name
+        were stored as 'hu-name:'). The one whose group spell covers the
+        vote's day in the vote's group; failing that, the one whose spell
+        covers the day. Never a guess: two or none -> None."""
+        k = name_key(name)
+        mid = self.get(k)
+        if mid or k not in self.shared:
+            return mid
+        day = (ts or "")[:10].replace(".", "-")
+        if not day:
+            return None
+        covering = []
+        for cand in self.shared[k]:
+            for grp, start, end in conn.execute(
+                    "SELECT grp, start, end FROM hu_group_spells WHERE member_id = ?", (cand,)):
+                if (start or "") <= day and (not end or day <= end):
+                    covering.append((cand, grp))
+        for pool in ([c for c, g in covering if group and g == group], [c for c, g in covering]):
+            pool = list(dict.fromkeys(pool))
+            if len(pool) == 1:
+                return pool[0]
+        return None
+
+
+def relink_shared_names(conn, index):
+    """Rows kept as 'hu-name:<name>' whose name the index can now resolve
+    (MemberIndex.resolve) take the member's id and stored name. Nothing is
+    deleted. Returns the number of rows changed."""
+    if not index.shared:
+        return 0
+    changed = 0
+    rows = conn.execute("SELECT vote_ts, member_id, faction FROM hu_votes "
+                        "WHERE member_id LIKE 'hu-name:%'").fetchall()
+    for ts, mid, faction in rows:
+        name = mid[len("hu-name:"):]
+        got = index.resolve(conn, name, faction, ts)
+        if not got or conn.execute("SELECT 1 FROM hu_votes WHERE vote_ts = ? AND member_id = ?",
+                                   (ts, got)).fetchone():
+            continue
+        conn.execute("UPDATE hu_votes SET member_id = ?, name = ? WHERE vote_ts = ? AND member_id = ?",
+                     (got, index.names.get(got) or name, ts, mid))
+        changed += 1
+    return changed
 
 
 # --- storing ----------------------------------------------------------------------
@@ -339,7 +391,8 @@ def store_positions(conn, v, index, today):
     names, unknown words)."""
     rows, unplaced, unknown = [], [], []
     for name, group, word in v["positions"]:
-        mid = index.get(name_key(name))
+        mid = (index.resolve(conn, name, group, v["ts"]) if hasattr(index, "resolve")
+               else index.get(name_key(name)))
         if not mid:
             mid = "hu-name:" + name
             unplaced.append(name)
@@ -750,6 +803,10 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None, te
     drain_positions(only_ours=False)
     read_committees()
     drain_details(ranks_first=False)
+    conn.commit()
+    s["relinked"] = relink_shared_names(conn, index)
+    if s["relinked"]:
+        log("  {0} position(s) kept under a shared name joined to their member".format(s["relinked"]))
     conn.commit()
     link_divisions(conn, tax, wl)
     s["left_positions"] = len(positions_queue(conn))

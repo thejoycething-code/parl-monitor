@@ -128,7 +128,8 @@ def store_positions(conn, ts, voters, index, today, complete=True):
         # The record's own id is the W-API's p_azon: kept even for a member the
         # store does not hold yet (a new member, read while the W-API's
         # members list is refused), who is added from the record's name.
-        mid = pid or index.get(hu_rollcalls.name_key(name))
+        mid = pid or (index.resolve(conn, name, faction, ts) if hasattr(index, "resolve")
+                      else index.get(hu_rollcalls.name_key(name)))
         if not mid:
             mid = "hu-name:" + name
             unplaced.append(name)

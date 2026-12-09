@@ -711,3 +711,40 @@ class FlattenSpeechBodyTests(unittest.TestCase):
         self.assertTrue(paras[0].startswith("MIRKÓCZKI ÁDÁM, a Jobbik képviselőcsoportja részéről"))
         self.assertGreater(len(paras), 3)
         self.assertEqual(root.findtext("felsz_oka"), "vezérszónoki felszólalás")
+
+
+class SharedNameTests(unittest.TestCase):
+    """9 December 2026: two members sharing a name (a sitting Fidesz MP and a
+    former Jobbik one) are told apart by the group spell covering the vote."""
+
+    def setUp(self):
+        self.conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(self.conn)
+        c = self.conn
+        for mid, src in (("b034", "wapi"), ("b132", "felicitas")):
+            c.execute("INSERT INTO hu_members (member_id, name, source) VALUES (?,?,?)",
+                      (mid, "Bencsik János", src))
+        c.executemany("INSERT INTO hu_group_spells (member_id, term, ciklus, grp, start, end, "
+                      "source, as_of) VALUES (?,?,?,?,?,?,?,?)",
+                      [("b034", 43, "2026-", "Fidesz", "2026-05-09", None, "wapi", "2026-12-09"),
+                       ("b132", 41, "2018-2022", "Jobbik", "2019-02-18", "2020-02-19", "wapi",
+                        "2026-12-09")])
+        c.execute("INSERT INTO hu_votes (vote_ts, member_id, name, faction, position, source, as_of) "
+                  "VALUES (?,?,?,?,?,?,?)", ("2026.11.23.13:34:01", "hu-name:Bencsik János",
+                                             "Bencsik János", "Fidesz", "igen", "wapi", "2026-12-09"))
+        c.commit()
+
+    def test_the_spell_covering_the_day_decides(self):
+        index = hr.member_index(self.conn)
+        self.assertIsNone(index.get(hr.name_key("Bencsik János")))
+        self.assertEqual(index.resolve(self.conn, "Bencsik János", "Fidesz", "2026.11.23.13:34:01"),
+                         "b034")
+        self.assertEqual(index.resolve(self.conn, "Bencsik János", "Jobbik", "2019.03.01.10:00:00"),
+                         "b132")
+        self.assertIsNone(index.resolve(self.conn, "Bencsik János", "Fidesz", "2024.01.01.10:00:00"))
+
+    def test_kept_rows_are_relinked_not_deleted(self):
+        index = hr.member_index(self.conn)
+        self.assertEqual(hr.relink_shared_names(self.conn, index), 1)
+        rows = [tuple(r) for r in self.conn.execute("SELECT member_id FROM hu_votes")]
+        self.assertEqual(rows, [("b034",)])
