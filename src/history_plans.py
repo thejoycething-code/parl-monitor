@@ -865,8 +865,14 @@ QUESTIONS = [
          hosts=("ws.parlament.ch",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
-    Plan("pe", "questions", "needs-code", "Congreso API", "2021",
-         "pe_questions has PERIOD = 2026 and no period argument.", est_requests=2000),
+    Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",
+         "tools/pe_questions.py --period 2021: the register's `/pedidos` listing (60 pages of 200, "
+         "11,876 requests, nothing after March 2025: asked live 9 December 2026), keyed "
+         "'congreso/PI <n>/<year>', the detail read for those on our ground; pq_answers_pe reads "
+         "their answers (2025's are readable, the migrated ones' host no longer resolves).",
+         periods=(Period("congreso-2021", "2021-07-26", "2026-07-26",
+                         ("tools/pe_questions.py", "--period", "2021"), 200),),
+         hosts=("api.congreso.gob.pe",)),
     Plan("au", "questions", "blocked", "aph.gov.au Questions on Notice", "",
          "Only on www.aph.gov.au / parlinfo, which refuse us (WAF 403); OpenAustralia has no "
          "written questions."),

@@ -3,6 +3,7 @@
 chambers to the executive and public bodies (20 October 2026, branch gaps-latam).
 
     python3 tools/pe_questions.py               # the weekly read: the current period, every page
+    python3 tools/pe_questions.py --period 2021 # history: the 2021-2026 Congress's register, once
     python3 tools/pe_questions.py --reclassify  # offline
     python3 tools/pe_questions.py --db /tmp/pe.db
 
@@ -30,9 +31,11 @@ date. The answer itself (its documents and PDF) is pq_answers' business
 
 Measured on 20 October 2026: 398 Diputados' and 104 Senators' requests since
 the bicameral Congress was installed (27 July 2026), three listing pages a
-week. The 2021-2026 Congress's requests (`/pedidos`, 11,876) are not read:
-the register holds nothing after March 2025 and its migrated answers sit on a
-host that no longer resolves.
+week. The 2021-2026 Congress's requests (`/pedidos`, 11,876, chamber 'congreso')
+are read once with --period 2021 by the history backfill (9 December 2026):
+the register holds nothing after March 2025, and the answers migrated from
+the old system sit on a host that no longer resolves (pq_answers_pe says so
+per request); 2025's own answers are readable.
 
 CLASSIFIED: the sumilla and the body asked, with taxonomy-es for `pe` (as
 Bolivia's written questions, tools/bo_questions.py). A request records what a
@@ -66,12 +69,22 @@ from src.robots_guard import guard  # noqa: E402
 CC = "pe"
 FEED = "pe-questions"
 API = "https://api.congreso.gob.pe/visor-pedidos-informacion-service/reporte-web"
-VIEWER = "https://wb2server.congreso.gob.pe/visor-pedidos-informacion/#/publico/consulta/pedidos-{0}"
+VIEWER = "https://wb2server.congreso.gob.pe/visor-pedidos-informacion/#/publico/consulta/{0}"   # endpoint(kind)
 PERIOD = 2026
 SIZE = 200
 MAX_PAGES = 30
 THROTTLE_S = 1.0
 KINDS = (("diputado", "diputados"), ("senador", "senado"))
+# The 2021-2026 single chamber's register: one listing (`/pedidos`) and its
+# own detail (`/pedidos-web-detail/<id>`); keys 'congreso/PI 02924/2025'.
+# Read once by the history backfill (--period 2021): 11,876 requests, 60
+# pages of 200, nothing after March 2025 (9 December 2026).
+PERIOD_KINDS = {2026: KINDS, 2021: (("", "congreso"),)}
+
+
+def endpoint(kind):
+    """'pedidos-diputado' for a 2026 chamber, 'pedidos' for the 2021 Congress."""
+    return "pedidos-" + kind if kind else "pedidos"
 
 
 def fold(text):
@@ -97,10 +110,10 @@ def key_of(chamber, seq):
     return "{0}/PI {1}".format(chamber, (seq or "").strip())
 
 
-def parse_list(reply, kind):
+def parse_list(reply, kind, chamber=None):
     """(total pages, [request dicts]) from a listing reply."""
     data = (reply or {}).get("data") or {}
-    chamber = dict(KINDS)[kind]
+    chamber = chamber or dict(KINDS)[kind]
     out = []
     for r in data.get("content") or []:
         seq = (r.get("secuenciaNumeroPedido") or "").strip()
@@ -113,7 +126,8 @@ def parse_list(reply, kind):
                     "source_id": int(r["pedidoId"]), "summary": clean(r.get("sumilla")),
                     "addressee": clean(r.get("entidad")),
                     "askers": [clean(r.get("autor"))] if clean(r.get("autor")) else [],
-                    "attention": clean(r.get("tipoAtencion")), "url": VIEWER.format(kind)})
+                    "attention": clean(r.get("tipoAtencion")),
+                    "url": VIEWER.format(endpoint(kind))})
     return int(data.get("totalPages") or 0), out
 
 
@@ -160,26 +174,27 @@ def store_detail(conn, key, d, today):
                  (d["date"], d["due"], d["origin"], d["committee"], d["oficio"], today, key))
 
 
-def pull(conn, client, today, tax, log=print):
+def pull(conn, client, today, tax, log=print, period=PERIOD, max_pages=MAX_PAGES):
     """{chamber: (read, new, ours, details)}, gaps."""
     by_name = members(conn)
     out, gaps = {}, 0
-    for kind, chamber in KINDS:
+    for kind, chamber in PERIOD_KINDS[period]:
         read = new = ours = details = 0
         ground = []
         page, last = 0, 1
-        while page < min(last, MAX_PAGES):
-            body = json.dumps({"periodoParlamentarioId": PERIOD, "size": SIZE, "page": page, "paginar": 1})
+        while page < min(last, max_pages):
+            body = json.dumps({"periodoParlamentarioId": period, "size": SIZE, "page": page, "paginar": 1})
             try:
-                reply = client.post_json("{0}/pedidos-{1}".format(API, kind), body, FEED,
-                                         "{0}-p{1}".format(kind, page),
+                reply = client.post_json("{0}/{1}".format(API, endpoint(kind)), body, FEED,
+                                         "{0}-p{1}".format(kind or "congreso-{0}".format(period), page),
                                          headers={"Content-Type": "application/json"})
             except (FetchError, ValueError) as exc:
                 db.record_gap(conn, FEED, "{0} listing page {1} unreadable: {2}".format(
                     chamber, page, str(exc)[:110]), today)
+                conn.commit()
                 gaps += 1
                 break
-            last, rows = parse_list(reply, kind)
+            last, rows = parse_list(reply, kind, chamber)
             if page == 0 and not rows:
                 db.record_gap(conn, FEED, "{0} listing answered with no request".format(chamber), today)
                 gaps += 1
@@ -198,14 +213,17 @@ def pull(conn, client, today, tax, log=print):
             if held and held[0]:
                 continue
             try:
-                d = parse_detail(client.get_json("{0}/pedidos-{1}-web-detail/{2}".format(
-                    API, kind, q["source_id"]), FEED, "{0}-detail-{1}".format(kind, q["source_id"])))
+                d = parse_detail(client.get_json("{0}/{1}-web-detail/{2}".format(
+                    API, endpoint(kind), q["source_id"]), FEED,
+                    "{0}-detail-{1}".format(kind or "congreso", q["source_id"])))
             except (FetchError, ValueError) as exc:
                 db.record_gap(conn, FEED, "{0} detail unreadable: {1}".format(
                     q["question_key"], str(exc)[:110]), today)
+                conn.commit()
                 gaps += 1
                 continue
             store_detail(conn, q["question_key"], d, today)
+            conn.commit()          # each item before the next request (a history run is long)
             details += 1
             log("  [question] {0} {1}: {2}".format(q["question_key"], d["date"], (q["summary"] or "")[:70]))
         conn.commit()
@@ -230,6 +248,8 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--reclassify", action="store_true")
+    ap.add_argument("--period", type=int, default=PERIOD, choices=sorted(PERIOD_KINDS),
+                    help="2021: the 2021-2026 single chamber's register, every page (history)")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     tax = courts.load_taxonomy(CC)
@@ -239,7 +259,8 @@ def main(argv=None):
         print("pe-questions: {0} request(s) reclassified".format(reclassify(conn, tax)))
         return 0
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
-    got, gaps = pull(conn, client, today, tax)
+    got, gaps = pull(conn, client, today, tax, period=args.period,
+                     max_pages=MAX_PAGES if args.period == PERIOD else 10 ** 6)
     print("pe-questions: " + "; ".join(
         "{0} {1} read, {2} new, {3} on our ground, {4} detail(s) read".format(ch, *v)
         for ch, v in got.items()) + ".")

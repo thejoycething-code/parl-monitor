@@ -1,0 +1,48 @@
+{
+ "code": 200,
+ "status": "success",
+ "data": {
+  "totalItems": 11876,
+  "totalPages": 1,
+  "currentPage": 1,
+  "content": [
+   {
+    "numeroPedido": "02924",
+    "pedidoId": 12896,
+    "secuenciaNumeroPedido": "02924/2025",
+    "sumilla": "Solicita información sobre las acciones implementadas en el reconocimiento de actas de acuerdo de límites intradepartamentales de la provincia de Tambopata en las que no existe controversia limítrofe.",
+    "entidad": "Secretaría  de Demarcación y OrganizaciónTerritorial de la PCM",
+    "destino": "AUGUSTO MENDOZA CASTILLO",
+    "autor": "Salhuana Cavides, Eduardo",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 11876
+   },
+   {
+    "numeroPedido": "02923",
+    "pedidoId": 12895,
+    "secuenciaNumeroPedido": "02923/2025",
+    "sumilla": "Solicita información sobre las medidas inmediatas para hacer frente una serie de actos delincuenciales en la ciudad de Puerto Maldonado – Madre de Dios, que incluyen homicidios, asaltos a mano armada en el centro de la ciudad, a bancos, pollerías, tiendas, diversos negocios, en horas del día como en la noche.",
+    "entidad": "Ministerio del Interior",
+    "destino": "JUAN JOSÉ SANTIVÁÑEZ ANTÚNEZ",
+    "autor": "Salhuana Cavides, Eduardo",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 11876
+   },
+   {
+    "numeroPedido": "02922",
+    "pedidoId": 12894,
+    "secuenciaNumeroPedido": "02922/2025",
+    "sumilla": "Solicita información sobre datos estadísticos en cifras sobre comercio, turismo y agroexportación con la República Federativa de Brasil, asimismo, información detallada sobre proyectos binacionales como el Corredor de Cárnicos, el proyecto del Corredor Bioceánico, entre otros.",
+    "entidad": "Ministerio de Comercio Exterior y Turismo",
+    "destino": "URSULA DESILÚ LEÓN CHEMPÉN",
+    "autor": "Salhuana Cavides, Eduardo",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 11876
+   }
+  ]
+ },
+ "timestamp": "2026-12-09T03:21:38.986-05:00"
+}

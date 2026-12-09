@@ -52,7 +52,7 @@ from src import pq_answers
 
 FEED = "pe-pq-answers"
 API = "https://api.congreso.gob.pe/visor-pedidos-informacion-service/reporte-web"
-KIND = {"diputados": "diputado", "senado": "senador"}
+KIND = {"diputados": "diputado", "senado": "senador", "congreso": ""}   # '' : the 2021-2026 Congress
 
 
 def iso(dmy):
@@ -133,10 +133,11 @@ class PeruReader(pq_answers.Reader):
     def fetch(self, row):
         key = str(row["key"])
         kind = KIND.get(row.get("chamber"))
-        if not kind or not row.get("source_id"):
+        if kind is None or not row.get("source_id"):
             return pq_answers.unreadable("no pedidoId for {0}".format(key), [key])
         refs = [key, "pedidoId {0}".format(row["source_id"])]
-        reply = self.client.get_json("{0}/pedidos-{1}-web-documentos/{2}".format(API, kind, row["source_id"]),
+        reply = self.client.get_json("{0}/{1}-web-documentos/{2}".format(
+            API, "pedidos-" + kind if kind else "pedidos", row["source_id"]),
                                      FEED, "docs-{0}".format(row["source_id"]))
         docs = documents(reply)
         if not (docs["request"] or docs["answers"]):
