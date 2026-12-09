@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-09T11:11:47+00:00",
+ "source": "response_drafts",
+ "text": "*Drafted responses ready to edit* (2026-12-09)\nAsk the Parliamentary Monitor for get_response_draft with the key, or run `tools/response_drafts.py --show KEY` on the Mini.\n• <https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-fejezeti-kezelesu-eloiranyzatok-es-kozponti-kezelesu-eloiranyzatok-kezeleserol-es-felhasznalasarol-1|Társadalmi egyeztetés a fejezeti kezelésű előirányzatok és központi kezelésű előirányzatok kezeléséről és felhasználásáról> (consultation abroad, closes 2026-12-12): `intl:hu:c6c4fcde6ce8`\n• <https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_4E405456_B8ED_4F87_8A27_6881361B6546|Bundesgesetz, mit dem das Schulunterrichtsgesetz, das Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge, das Schulpflichtgesetz 1985 und das Schulzeitgesetz 1985 geändert werden> (consultation abroad, closes 2026-12-18): `intl:at:3b089c69a92a`\n• <https://www.canada.ca/en/employment-social-development/programs/sustainable-development-goals/2026-vnr-consultation.html|Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review> (consultation abroad, closes 2026-12-18): `intl:ca:c1cd93296cfd`",
+ "job": "bluesky-posts"
+}
