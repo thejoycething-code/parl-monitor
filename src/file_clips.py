@@ -2016,7 +2016,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
-                (ask or heard.ask)(k, {"url": url, "lang": lang},
+                (ask or heard.ask)(k, {"url": getattr(mod, "hear_url", str)(url), "lang": lang},
                                    label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
             except heard.Queued as e:       # every unheard part queued at once; the first message answers
                 queued = queued or e
@@ -2024,7 +2024,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         heard_all.append((n, url, words))
     if queued:
         raise queued
-    marker = yt.mark_facolta if mod is av else None
+    marker = yt.mark_facolta if mod is av else getattr(mod, "marker", lambda _cc: None)(cc)
     turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
     if mod is av:      # ended at the chair's thanks, before the Assessore answers
         turns = [(n, url, words, (lo_, av.thanked(words, name, lo_, hi_))) for n, url, words, (lo_, hi_) in turns]

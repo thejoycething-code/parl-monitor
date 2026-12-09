@@ -2821,7 +2821,10 @@ us-ar-house:
   name: Arkansas House
   status: manual
   route: attached-file
-  host: arkansashouse.org video archive (Sliq; unverified)
+  fetch: us-floor-video
+  host: the Arkansas Legislature's own Sliq Harmony archive (site 00284), whose keyless API names each day's "House Meeting" and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'Ark. Code 10-2-131: House video may not be used "in political or campaign advertising"'
   advocacy_source: https://talkbusiness.net/2011/04/questions-raised-with-new-arkansas-house-video-audio-rules/
@@ -2896,7 +2899,10 @@ us-ct-sen:
   name: Connecticut Senate
   status: manual
   route: attached-file
-  host: CT-N
+  fetch: us-floor-video
+  host: CT-N (ct-n.com), whose player pages name each "Connecticut State Senate <day> Session", its date and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'CT-N: use "in the context of political advertising or communication is expressly forbidden"'
   advocacy_source: https://ct-n.com/terms.asp
@@ -2909,7 +2915,10 @@ us-ct-house:
   name: Connecticut House
   status: manual
   route: attached-file
-  host: CT-N (ct-n.com) archive
+  fetch: us-floor-video
+  host: CT-N (ct-n.com), whose player pages name each "Connecticut House of Representatives <day> Session", its date and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   advocacy: banned
   advocacy_quote: 'CT-N: use "in the context of political advertising or communication is expressly forbidden"'
   advocacy_source: https://ct-n.com/terms.asp
@@ -3683,7 +3692,10 @@ us-ri-sen:
   name: Rhode Island Senate
   status: manual
   route: attached-file
-  host: Capitol TV
+  fetch: us-floor-video
+  host: Capitol TV on Cablecast (capitoltvri.cablecast.tv), whose home page lists each day's "Rhode Island Senate" show and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Rhode Island Senate'
   post_credit: 'Video: Rhode Island Senate'
   logo: true
@@ -3693,7 +3705,10 @@ us-ri-house:
   name: Rhode Island House
   status: manual
   route: attached-file
-  host: Capitol TV, rilegislature.gov/CapTV
+  fetch: us-floor-video
+  host: Capitol TV on Cablecast (capitoltvri.cablecast.tv), whose home page lists each day's "House of Representatives" show and its HLS
+    (measured 8 December 2026); heard on the Mini on request and found by the chair's recognition
+    (src/us_floor_video.py)
   credit: 'Source: Rhode Island House'
   post_credit: 'Video: Rhode Island House'
   logo: true
