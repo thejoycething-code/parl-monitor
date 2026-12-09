@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (26)
@@ -54,12 +54,13 @@ Recorded positions (26): “Yea” 23, “Nay” 2, “Abstain” 1. Only divisi
 | 31 January 2023 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 108-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, freedom of religion |
 | 31 January 2023 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 119-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 2 December 2026 | [Paul St-Pierre Plamondon](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/journal-debats/20261202/450035.html) | 1 | freedom of religion, surrogacy embryology, migration | Nous devons donc y veiller et donner à notre laïcité les outils nécessaires pour qu'elle demeure au fondement de notre modèle de société. |
 | 2 April 2026 | [Démission du poste de premier ministre par le député de l'Assomption, M. François Legault](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260402/431789.html) | 1 | freedom of religion | Mme la Présidente, les seules fois que j'ai réussi à faire rire le premier ministre, c'est lors... c'est lorsque, durant la pandémie, il y avait des rencontres |
 | 10 February 2026 | [Motions sans préavis](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260210/427063.html) | 1 | freedom of religion | Merci, M. le Président. Je sollicite le consentement des membres de cette Assemblée afin de présenter, conjointement avec le ministre responsable de la Laïcité |
 | 25 November 2025 | [Projet de loi n° 220 - Adoption](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20251125/421503.html) | 1 | marriage family | Merci, Mme la Présidente. Chers collègues, aujourd'hui, j'ai la chance et l'honneur de prendre la parole pour souligner l'aboutissement d'une démarche qui est p |

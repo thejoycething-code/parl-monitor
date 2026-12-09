@@ -14,11 +14,11 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 42th Legislature: PC, Fort Whyte; 4 April 2022 to 1 June 2023 (hansard-cover)
 - 43th Legislature: PC, Fort Whyte; 9 November 2023 to 1 June 2026 (hansard-cover)
-- 43th Legislature: Ind., Fort Whyte; 29 September 2026 to 30 November 2026 (hansard-cover)
+- 43th Legislature: Ind., Fort Whyte; 29 September 2026 to 3 December 2026 (hansard-cover)
 
 ## 5CA placement
 
-- Abortion (Manitoba): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Manitoba): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Manitoba): **+**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 

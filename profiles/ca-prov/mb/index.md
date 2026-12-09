@@ -31,7 +31,7 @@ Legislative Assembly of Manitoba. One profile per member with a record on our gr
 | [Trevor King](trevor-king-trevor-king.md) | PC | Lakeside | sitting | 2 | 5 | 2 |
 | [Ron Kostyshyn](ron-kostyshyn-ron-kostyshyn.md) | NDP | Dauphin | sitting | 3 | 6 | 1 |
 | [Bob Lagassé](bob-lagasse-bob-lagasse.md) | Ind. | Dawson Trail | sitting | 3 | 9 | 4 |
-| [Cindy Lamoureux](cindy-lamoureux-cindy-lamoureux.md) | Lib. | Tyndall Park | sitting | 3 | 10 | 9 |
+| [Cindy Lamoureux](cindy-lamoureux-cindy-lamoureux.md) | Lib. | Tyndall Park | sitting | 3 | 10 | 10 |
 | [Tom Lindsey](tom-lindsey-tom-lindsey.md) | NDP | Flin Flon | sitting | 1 | 6 | 6 |
 | [Robert Loiselle](robert-loiselle-robert-loiselle.md) | NDP | St. Boniface | sitting | 3 | 6 | 0 |
 | [Jim Maloway](jim-maloway-jim-maloway.md) | NDP | Elmwood | sitting | 3 | 12 | 2 |

@@ -12,7 +12,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 30th Legislature: NDP, Regina Rochdale; 25 November 2024 to 30 November 2026 (hansard-cover)
+- 30th Legislature: NDP, Regina Rochdale; 25 November 2024 to 7 December 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (2)
 

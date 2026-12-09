@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-09T11:42:44+00:00",
+ "source": "prov_monitor",
+ "text": ":flag-ca: *Canadian Provinces Monitor - week ending 2026-12-09*\n\n• *Alberta*: 1 bill assented\n• *Saskatchewan*: 7 speaker-debates in Hansard\n• *Manitoba*: 1 speaker-debate in Hansard\n• *Quebec*: 10 speaker-debates in Hansard\nQuiet: British Columbia, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Yukon, Northwest Territories, Nunavut.\nMuted as noise (config/prov-noise.yaml): 1 item(s).\n_Scored by the provincial judge._\nFull edition: https://github.com/thejoycething-code/parl-monitor/blob/main/editions/prov-monitor-2026-12-09.md",
+ "job": "prov-weekly"
+}

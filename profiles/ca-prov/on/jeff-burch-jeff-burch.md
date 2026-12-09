@@ -15,7 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: NDP, Niagara Centre; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 42th Legislature: NDP, NiagaraCentre; 9 December 2021 to 9 December 2021 (hansard-cover)
 - 43th Legislature: NDP, Niagara Centre; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: NDP, Niagara Centre; 14 April 2025 to 1 December 2026 (hansard-cover)
+- 44th Legislature: NDP, Niagara Centre; 14 April 2025 to 8 December 2026 (hansard-cover)
 
 ## Votes on our ground (3)
 

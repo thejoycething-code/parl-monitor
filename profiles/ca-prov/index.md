@@ -14,6 +14,6 @@ The provincial and territorial legislatures the monitor collects, one profile pe
 | [Nunavut](nu/index.md) | 26 |
 | [Ontario](on/index.md) | 271 |
 | [Prince Edward Island](pe/index.md) | 5 |
-| [Quebec](qc/index.md) | 337 |
+| [Quebec](qc/index.md) | 343 |
 | [Saskatchewan](sk/index.md) | 118 |
 | [Yukon](yt/index.md) | 43 |

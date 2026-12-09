@@ -14,11 +14,11 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 41th Legislature: Lib., Burrows; 16 May 2016 to 3 June 2019 (hansard-cover)
 - 42th Legislature: Lib., Tyndall Park; 30 September 2019 to 1 June 2023 (hansard-cover)
-- 43th Legislature: Lib., Tyndall Park; 9 November 2023 to 30 November 2026 (hansard-cover)
+- 43th Legislature: Lib., Tyndall Park; 9 November 2023 to 3 December 2026 (hansard-cover)
 
 ## 5CA placement
 
-- Abortion (Manitoba): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Manitoba): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
@@ -40,12 +40,13 @@ Recorded positions (10): “Yea” 7, “Nay” 3. Only divisions whose printed 
 | 30 May 2017 | Yea | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (9)
+## Debates on our ground they spoke in (10)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 1 December 2026 | [Educational Initiatives Addressing Religious Discrimination](https://www.gov.mb.ca/legislature/hansard/43rd_4th/vol_10b/h10b.html) | 1 | free speech, privacy and civil liberties | (2) Government educational initiatives addressing a single community's experience, for example, the Anti-Islamophobia Action Plan, risk being perceived as eleva |
 | 3 June 2024 | [Bill 8-The Safe Access to Abortion Services Act](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_66/h66.html) | 1 | abortion | I did just want to be able to rise and speak just very briefly. This legislation has been brought forward over the last few years. Several times, we have had th |
 | 7 December 2023 | [International Human Rights Day](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_14b/h14b.html) | 1 | free speech, privacy and civil liberties | Honourable Speaker, days like Human Rights Day remind us of many individuals in our everyday lives whose rights and existence seem continually up to debate in o |
 | 22 November 2023 | [Call for Ceasefire in Gaza](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_03/h03.html) | 1 | free speech, privacy and civil liberties | The events of the escalated armed conflict are affecting millions of people. The suffering has reverberated beyond the Middle East. In Canada and around the wor |

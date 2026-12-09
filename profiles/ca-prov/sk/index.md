@@ -14,17 +14,17 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Lori Carr](lori-carr-lori-carr.md) | SP | Estevan-Big Muddy | sitting | 1 | 11 | 4 |
 | [David Chan](david-chan-david-chan.md) | SP | Yorkton | sitting | 0 | 0 | 1 |
 | [Ken Cheveldayoff](ken-cheveldayoff-ken-cheveldayoff.md) | SP | Saskatoon Willowgrove | sitting | 1 | 10 | 4 |
-| [April ChiefCalf](april-chiefcalf-april-chiefcalf.md) | NDP | Saskatoon Westview | sitting | 0 | 0 | 3 |
+| [April ChiefCalf](april-chiefcalf-april-chiefcalf.md) | NDP | Saskatoon Westview | sitting | 0 | 0 | 4 |
 | [Jared Clarke](jared-clarke-jared-clarke.md) | NDP | Regina Walsh Acres | sitting | 1 | 11 | 5 |
 | [Jeremy Cockrill](jeremy-cockrill-jeremy-cockrill.md) | SP | The Battlefords | sitting | 1 | 11 | 17 |
 | [Meara Conway](meara-conway-meara-conway.md) | NDP | Regina Elphinstone-Centre | sitting | 1 | 11 | 15 |
 | [Hugh Gordon](hugh-gordon-hugh-gordon.md) | NDP | Saskatoon Silverspring | sitting | 0 | 0 | 2 |
 | [Todd Goudy](todd-goudy-todd-goudy.md) | SP | Melfort | sitting | 1 | 2 | 0 |
-| [Tajinder Grewal](tajinder-grewal-tajinder-grewal.md) | NDP | Saskatoon University-Sutherland | sitting | 0 | 0 | 2 |
+| [Tajinder Grewal](tajinder-grewal-tajinder-grewal.md) | NDP | Saskatoon University-Sutherland | sitting | 0 | 0 | 3 |
 | [Daryl Harrison](daryl-harrison-daryl-harrison.md) | SP | Cannington | sitting | 1 | 11 | 1 |
 | [Jeremy Harrison](jeremy-harrison-jeremy-harrison.md) | SP | Meadow Lake | sitting | 1 | 11 | 5 |
 | [Everett Hindley](everett-hindley-everett-hindley.md) | SP | Swift Current | sitting | 1 | 11 | 2 |
-| [Sally Housser](sally-housser-sally-housser.md) | NDP | Regina University | sitting | 0 | 0 | 3 |
+| [Sally Housser](sally-housser-sally-housser.md) | NDP | Regina University | sitting | 0 | 0 | 4 |
 | [Terry Jenson](terry-jenson-terry-jenson.md) | SP | Warman | sitting | 1 | 11 | 1 |
 | [Keith Jorgenson](keith-jorgenson-keith-jorgenson.md) | NDP | Saskatoon Churchill-Wildwood | sitting | 0 | 0 | 1 |
 | [Warren Kaeding](warren-kaeding-warren-kaeding.md) | SP | Melville-Saltcoats | sitting | 1 | 11 | 1 |
@@ -46,7 +46,7 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Nicole Sarauer](nicole-sarauer-nicole-sarauer.md) | NDP | Regina Douglas Park | sitting | 1 | 11 | 17 |
 | [Brittney Senger](brittney-senger-brittney-senger.md) | NDP | Saskatoon Southeast | sitting | 0 | 0 | 3 |
 | [Doug Steele](doug-steele-doug-steele.md) | SP | Cypress Hills | sitting | 1 | 1 | 0 |
-| [Nathaniel Teed](nathaniel-teed-nathaniel-teed.md) | NDP | Saskatoon Meewasin | sitting | 1 | 11 | 30 |
+| [Nathaniel Teed](nathaniel-teed-nathaniel-teed.md) | NDP | Saskatoon Meewasin | sitting | 1 | 11 | 31 |
 | [James Thorsteinson](james-thorsteinson-james-thorsteinson.md) | SP | Cut Knife-Turtleford | sitting | 0 | 0 | 1 |
 | [Darcy Warrington](darcy-warrington-darcy-warrington.md) | NDP | Saskatoon Stonebridge | sitting | 0 | 0 | 1 |
 | [Kevin Weedmark](kevin-weedmark-kevin-weedmark.md) | SP | Moosomin-Montmartre | sitting | 0 | 0 | 1 |

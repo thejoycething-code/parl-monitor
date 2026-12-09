@@ -12,11 +12,11 @@ Manitoba, Legislative Assembly of Manitoba. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 43th Legislature: NDP, Seine River; 27 November 2023 to 30 November 2026 (hansard-cover)
+- 43th Legislature: NDP, Seine River; 27 November 2023 to 3 December 2026 (hansard-cover)
 
 ## 5CA placement
 
-- Abortion (Manitoba): **--**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Manitoba): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).

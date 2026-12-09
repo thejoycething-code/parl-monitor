@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - Freedom of religion (Quebec): **-**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
@@ -77,12 +77,13 @@ Recorded positions (48): “Yea” 34, “Nay” 10, “Abstain” 4. Only divis
 | 31 January 2023 | Abstain | QS (at the vote) | [Motion (La motion est adoptée, 108-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, freedom of religion |
 | 31 January 2023 | Yea | QS (at the vote) | [Motion (La motion est adoptée, 119-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (6)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 4 December 2026 | [Etienne Grandmont](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/journal-debats/20261204/450333.html) | 1 | prostitution, trafficking and sexual exploitation | Vous le savez sans doute, on a eu des commissions spéciales à chacune des législatures. La 42e portait notamment sur l'exploitation sexuelle des mineurs. En 200 |
 | 27 November 2025 | [Demander au gouvernement de réitérer son engagement envers le respect du libre-choix en prenant les ](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20251127/421767.html) | 1 | abortion | M. le Président, je vous demanderais un vote électronique, s'il vous plaît. |
 | 26 November 2025 | [Souligner les 12 jours d'action contre les violences faites aux femmes](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20251126/421605.html) | 1 | abortion | Ça veut dire aussi d'assurer un accès sans restriction à l'avortement partout sur le territoire et d'écouter les groupes d'expertes qui demandent de ne pas imbr |
 | 7 October 2025 | [Motion formulant un grief](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20251007/417083.html) | 1 | freedom of religion | J'ai bien écouté le discours du premier ministre, qui a duré 45 minutes, et, selon le premier ministre, on vivrait dans une société qui est sous assaut, M. le P |
