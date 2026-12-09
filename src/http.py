@@ -184,6 +184,12 @@ USER_AGENT_TEMPLATE = "CitizenGO-ParlMonitor/1.0 (contact: {contact})"
 # and backoff, while single-word terms returned in 14-18s. 35s was cutting off
 # queries that were going to answer.
 DEFAULT_TIMEOUT = 60.0
+# Hosts whose first byte comes later than DEFAULT_TIMEOUT allows on a bad day:
+# the per-attempt timeout is raised to this floor for them, whatever the
+# caller asked (9 December 2026). nslegislature.ca's Hansard pages took 18 s
+# and 39 s to the first byte from the Mini that morning, and on 2 December the
+# index timed out at 60 s, so the session's sittings were not listed.
+HOST_TIMEOUT_FLOOR = {"nslegislature.ca": 150.0}
 # handoff section 3: exponential backoff with jitter, 2s/8s/20s between tries.
 DEFAULT_BACKOFF = (2.0, 8.0, 20.0)
 DEFAULT_MAX_RETRIES = 3
@@ -875,6 +881,14 @@ class _HostState:
         self.last_request_at = None           # monotonic timestamp of last call
         self.min_interval = None              # per-host floor above the client throttle
 
+
+
+def host_timeout(url, timeout):
+    """`timeout` raised to the host's HOST_TIMEOUT_FLOOR, if it has one."""
+    floor = HOST_TIMEOUT_FLOOR.get((urlsplit(url).hostname or "").lower().removeprefix("www."))
+    if floor and (timeout is None or timeout < floor):
+        return floor
+    return timeout
 
 class HttpClient:
     """Archiving, throttled, retrying JSON/text fetcher.
@@ -1587,6 +1601,7 @@ class HttpClient:
         return base + self._rng() * (base * 0.25)
 
     def _request_once(self, url, timeout, extra_headers=None):
+        timeout = host_timeout(url, timeout)
         refused = _refused_plain(url, "GET")
         if refused:
             # Not a transient fault: _request_with_retries gives up at once.
