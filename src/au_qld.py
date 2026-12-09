@@ -16,6 +16,10 @@ import re
 
 URL = "https://en.wikipedia.org/wiki/Members_of_the_Queensland_Legislative_Assembly,_2024%E2%80%932028"
 RAW = os.path.join("data", "raw", "au-qld")
+# The Northern Territory (9 December 2026): Wikipedia's list of the 2024 to 2028 Assembly, columns Name, Party,
+# Electorate, Term in office; nt.gov.au's Assembly pages sit behind a firewall that refuses us.
+NT_URL = "https://en.wikipedia.org/wiki/Members_of_the_Northern_Territory_Legislative_Assembly,_2024%E2%80%932028"
+NT_RAW = os.path.join("data", "raw", "au-nt")
 
 
 def _get(url):
@@ -44,15 +48,29 @@ def parse(page):
     return out
 
 
-def roster(get=_get, today=None):
+def parse_nt(page):
+    """The Northern Territory list's first table (Name, Party, Electorate, Term) -> [(member, electorate, party)]
+    of the sitting members."""
+    table = re.search(r'<table class="wikitable.*?</table>', page, re.S)
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", table.group(0) if table else "", re.S):
+        cells = [_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+        cells = [c for c in cells if c]                     # a party colour cell is empty
+        if len(cells) == 4 and re.search(r"present\s*$", cells[3]):
+            out.append((re.sub(r"\[.*?\]", "", cells[0]).strip(), cells[2], cells[1]))
+    return out
+
+
+def roster(get=_get, today=None, cc="au-qld"):
     """[(member, electorate, party)], from today's archived copy when there is one."""
+    url, raw, read = (NT_URL, NT_RAW, parse_nt) if cc == "au-nt" else (URL, RAW, parse)
     today = today or datetime.date.today()
-    folder = os.path.join(RAW, today.isoformat())
+    folder = os.path.join(raw, today.isoformat())
     path = os.path.join(folder, "wikipedia-members.html")
     if not os.path.exists(path):
-        body = get(URL)
+        body = get(url)
         os.makedirs(folder, exist_ok=True)
         with open(path, "wb") as fh:
             fh.write(body)
     with open(path, encoding="utf-8", errors="replace") as fh:
-        return parse(fh.read())
+        return read(fh.read())

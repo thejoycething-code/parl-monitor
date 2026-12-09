@@ -107,3 +107,35 @@ class FirstSpeeches(unittest.TestCase):
                           list_fn=lambda _c: [("oJF4gyWAReE", "Chantelle Thomas MP – First Speech on 20 May 2026")],
                           facts_fn=lambda v, _l: (datetime.date(2026, 6, 2), 1506.0))
         self.assertEqual("oJF4gyWAReE", got[0]["video"])
+
+
+class NorthernTerritory(unittest.TestCase):
+    """Question Time re-posted whole by a third party, Ulimaroa (Chris, 9 December 2026: "Yes use it"); the
+    caption lines are those of 26 November 2026."""
+
+    def test_only_the_question_call(self):
+        w = words(">> Member for Nightcliff, what is your question? >> Thank you, Madam Speaker. My question is to "
+                  "the Minister for Essential Services about the community battery pilot program in Darwin. >> "
+                  "Minister for Essential Services. >> Thank you, Madam Speaker, and I thank the member for "
+                  "Nightcliff for his question. Last year we said >> What's your point of order, member for "
+                  "Nightcliff? >> Relevance. >> Minister. >> We will not commit without due diligence.")
+        got = yt.turns_riding(w, "Nightcliff", ["Nightcliff", "Fannie Bay", "Johnston"], change_only=True,
+                              asked_only=True)
+        self.assertEqual(1, len(got))
+        self.assertTrue(got[0][1] <= 31, got)        # ends at the Speaker's "Minister for Essential Services"
+
+    def test_wired(self):
+        self.assertIn("au-nt", yt.RIDING_CHANNELS)
+        self.assertTrue(yt.on_day([("4U1yaXav9wI", "Question Time 26/11/2026 - NT Legislative Assembly")],
+                                  datetime.date(2026, 11, 26), "au-nt"))
+        self.assertEqual("au-nt", fc.named_country("clip Ed Smelt in the Northern Territory Legislative Assembly on "
+                                                   "26 November"))
+        self.assertIn("third party", fc.sources()["au-nt"]["warning"])
+
+    def test_roster(self):
+        from src import au_qld
+        page = ('<table class="wikitable sortable"><tr><th>Name</th><th>Party</th><th>Electorate</th><th>Term in '
+                'office</th></tr><tr><td>Ed Smelt</td><td style="background:red"></td><td>Labor</td>'
+                '<td>Nightcliff</td><td>2024–present</td></tr><tr><td>Old Member</td><td>CLP</td><td>Daly</td>'
+                '<td>2016–2020</td></tr></table>')
+        self.assertEqual([("Ed Smelt", "Nightcliff", "Labor")], au_qld.parse_nt(page))

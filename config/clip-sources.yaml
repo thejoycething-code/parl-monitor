@@ -289,6 +289,34 @@ au-sa:
   fetch: youtube
   channel: UCs2P4izFb3Ue8yKK-TTwcCA
 
+au-nt:
+  # Chris, 9 December 2026 (10:05): "Yes use it", on the Northern Territory's Question Time re-posted by a
+  # third party. Clips rest on UK fair dealing (Chris, 5 December 2026, for the Australian states), as
+  # broadcast; the post credits the Assembly, whose broadcast it is.
+  status: manual
+  basis: fair-dealing
+  name: Legislative Assembly of the Northern Territory
+  edits: playback
+  logo: false
+  crop: false
+  credit: "Video: Legislative Assembly of the Northern Territory"
+  post_credit: "Video: Legislative Assembly of the Northern Territory (its broadcast, re-posted on YouTube by a third party), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  source: "The Assembly's broadcast of Question Time, re-posted whole by a third party, Ulimaroa (YouTube UC7aUAcQ_FXu40vVeRQrkc4A)"
+  how: >-
+    By name and day: "Question Time 26/11/2026 - NT Legislative Assembly", the Speaker's ">> Member for
+    Nightcliff, what is your question?" in its captions, the electorate from Wikipedia's list of members
+    (src/au_qld.py). Question Time only; the Assembly's own site refuses us (firewall). The channel's other
+    uploads, which carry its own titles, are never used.
+  terms: >-
+    The broadcast is the Assembly's. Cleared by Chris under fair dealing. See au-states.
+  warning: >-
+    This is a third party's re-upload of the Assembly's broadcast (Ulimaroa), not the Assembly's own channel:
+    check the clip against Hansard before posting. Chris cleared it under fair dealing (9 December 2026).
+  fetch: youtube
+  channel: UC7aUAcQ_FXu40vVeRQrkc4A
+
 au-states:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
