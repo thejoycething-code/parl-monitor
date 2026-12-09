@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Mexico's Senate roll calls from Gobernación's SIL on the Mac Mini
-     (jobs/mx-senate-backfill.sh): every two hours at half past the odd hour, London
+     (jobs/mx-senate-backfill.sh): every two hours at twenty past the odd hour (03:45 for the 03 slot, clear of the
+     Friday au-session-judge; 9 December 2026: 19:30 clashed with us-session-judge
+     and failed the deploy test gate), London
      (nightly from 5 December 2026; four slots from 6 December, Chris: "Do 1, 2 and 4";
      every two hours from 8 December: the block page of 05:43 had cleared by 07:31).
      SIL serves its block page after about 100 requests a run, even at one request every
@@ -31,18 +33,18 @@
   </dict>
   <key>StartCalendarInterval</key>
   <array>
-    <dict><key>Hour</key><integer>1</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>30</integer></dict>
-    <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>1</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>45</integer></dict>
+    <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>20</integer></dict>
+    <dict><key>Hour</key><integer>23</integer><key>Minute</key><integer>20</integer></dict>
   </array>
   <key>StandardOutPath</key>
   <string>/Users/christopherjoyce/runner/logs/mx-senate-backfill.log</string>
