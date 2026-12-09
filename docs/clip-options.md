@@ -1054,3 +1054,7 @@ and requested logins. Some with no online archive do have them".
   ACT (party channels only), the Northern Territory (every Question Time is re-posted by a third party,
   "Ulimaroa", not the Assembly: not used without Chris's say), Massachusetts, Ohio and Montana's public affairs
   channels (no floor sessions), New York Assembly (no official channel).
+- **BC, live (9 December 2026, later):** ffmpeg now runs with SSL_CERT_FILE naming a bundle of the trusted
+  roots plus config/tls's intermediates (src/http.ffmpeg_env), so vod.leg.bc.ca verifies with Sectigo's OV
+  R36 intermediate supplied; verification stays on (ffmpeg's -ca_file reaches only an HLS stream's first
+  request). Tested: a cut from the House sitting of 28 May 2026.
