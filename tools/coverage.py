@@ -1498,6 +1498,9 @@ ON_DEMAND = {
     "Argentina Diputados backfill": "Mac Mini only, by hand (jobs/ar-argdatos-backfill.sh, "
                                     "27 November 2026): the Diputados roll calls from "
                                     "ArgentinaDatos, the read the Argentina weekly also runs",
+    "Peru SICR votes backfill": "Mac Mini only, by hand (jobs/pe-votes-backfill.sh, 9 December 2026): "
+                                "Peru's plenary votes 2006-2026 read from the SICR's scanned PDFs "
+                                "(tools/pe_sicr_votes.py, Tesseract)",
     "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
                                         "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
                                         "Machine's copies of the Chamber's vote pages",

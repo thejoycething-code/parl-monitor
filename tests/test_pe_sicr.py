@@ -1,0 +1,120 @@
+"""Peru's 2006-2026 plenary vote scans on SICR (src/pe_sicr.py,
+tools/pe_sicr_votes.py), 9 December 2026. Fixtures: Tesseract's TSV (spa,
+--psm 6) of three real pages, read on the Mac Mini: the vote of 2 May 2019
+(page 3 of its session's record), and the vote and attendance of 19 October
+2023 (pages 3 and 4). No network, no Tesseract."""
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, pe_sicr, pe_store  # noqa: E402
+import pe_sicr_votes as tool  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "pe_sicr")
+
+
+def page(name):
+    with open(os.path.join(FIX, name + ".tsv"), encoding="utf-8") as fh:
+        return pe_sicr.parse_page(fh.read())
+
+
+class ParseTests(unittest.TestCase):
+    def test_a_vote_that_adds_up(self):
+        r = page("vote-2019-05-02-p3")
+        self.assertEqual((r["kind"], r["date"], r["time"], r["record"]),
+                         ("vote", "2019-05-02", "11:06", "15474-20258-02184"))
+        self.assertTrue(r["subject"].startswith("DICTAMEN DE LA COMISIÓN DE LEVANTAMIENTO DE INMUNIDAD"))
+        self.assertEqual(len(r["cells"]), 130)
+        self.assertEqual(r["totals"]["SI"], 93)
+        self.assertEqual(pe_sicr.tally(r)["SI"], 93)
+        self.assertTrue(pe_sicr.adds_up(r))
+        cells = {c["name_raw"]: c for c in r["cells"]}
+        self.assertEqual(cells["SALAVERRY VILLA, DANIEL"]["position"], "PRES")   # presiding: '***'
+        self.assertEqual(cells["AGUILAR MONTENEGRO, WILMER"]["bancada"], "GPFP")
+
+    def test_a_vote_with_cells_not_read_is_never_trusted(self):
+        r = page("vote-2023-10-19-p3")
+        self.assertEqual(r["totals"]["SI"], 74)
+        self.assertGreater(r["unread"], 0)
+        self.assertFalse(pe_sicr.adds_up(r))
+
+    def test_attendance(self):
+        r = page("attendance-2023-10-19-p4")
+        self.assertEqual((r["kind"], r["totals"]["PRE"], len(r["cells"])), ("attendance", 112, 130))
+        self.assertTrue(pe_sicr.adds_up(r))
+
+    def test_totals_must_match_category_by_category(self):
+        r = page("vote-2019-05-02-p3")
+        for c in r["cells"]:
+            if c["position"] == "SI":
+                c["position"] = "NO"        # one SI read as NO: SI 92, NO 1
+                break
+        self.assertFalse(pe_sicr.adds_up(r))
+
+    def test_positions(self):
+        P = pe_sicr.position_of
+        self.assertEqual(P(["SURNAME,", "NAME", "SI", "+++"])[0], "SI")
+        self.assertEqual(P(["SURNAME,", "NAME", "NO", "---"])[0], "NO")
+        self.assertEqual(P(["SURNAME,", "NAME", "SI", "444"])[0], "SI")
+        self.assertEqual(P(["SURNAME,", "NAME", "aus"])[0], "AUS")
+        self.assertEqual(P(["SURNAME,", "NAME", "Abst."])[0], "ABST")
+        self.assertEqual(P(["SURNAME,", "NAME", "SinRes"])[0], "SR")
+        self.assertIsNone(P(["SURNAME,", "NAME", "ao"])[0])
+
+
+class StoreTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(self.conn)
+        self.conn.execute("INSERT INTO pe_members (member_key, chamber, name) VALUES "
+                          "('senado/aguilar-montenegro-wilmer', 'senado', 'Aguilar Montenegro, Wilmer')")
+
+    def store(self, name):
+        import pe_rollcalls as rc
+        unmatched = {}
+        key, ok = tool.store_vote(self.conn, page(name), 3, "https://x/y.pdf", 2016,
+                                  rc.load_taxonomy(), rc.empty_watchlist(), tool.member_index(self.conn),
+                                  "2026-12-09", unmatched)
+        return key, ok, unmatched
+
+    def test_trusted_vote_stores_positions_and_links_only_exact_members(self):
+        key, ok, unmatched = self.store("vote-2019-05-02-p3")
+        self.assertEqual((key, ok), ("congreso/15474-20258-02184", True))
+        n = self.conn.execute("SELECT COUNT(*) FROM pe_votes WHERE division_key=?", (key,)).fetchone()[0]
+        self.assertEqual(n, 130)
+        linked = [tuple(r) for r in self.conn.execute(
+            "SELECT name_raw FROM pe_votes WHERE member_key IS NOT NULL")]
+        self.assertEqual(linked, [("AGUILAR MONTENEGRO, WILMER",)])
+        self.assertEqual(len(unmatched), 129)
+        row = tuple(self.conn.execute("SELECT yes, counts_match, chamber FROM pe_divisions").fetchone())
+        self.assertEqual(row, (93, 1, "congreso"))
+
+    def test_untrusted_vote_keeps_totals_and_no_positions(self):
+        key, ok, _ = self.store("vote-2023-10-19-p3")
+        self.assertFalse(ok)
+        self.assertEqual(tuple(self.conn.execute("SELECT yes, counts_match FROM pe_divisions WHERE "
+                                                 "division_key=?", (key,)).fetchone()), (74, 0))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_votes").fetchone()[0], 0)
+
+
+class ListTests(unittest.TestCase):
+    def test_list_files(self):
+        page = ("<b>Congreso de la República - Periodo Parlamentario 2021 - 2026</b>"
+                "<tr><td><font>06/24/2026</font></td><td><A HREF=javascript:openWindow("
+                "'Apleno/6133/$FILE/Asistencia_y_votación_sesión_24_6_2026.pdf')><div>Asistencias y "
+                "votaciones de la sesión del 24-6-2026</A></td></tr>"
+                "<b>Congreso de la República - Periodo Parlamentario 2016 - 2021</b>"
+                "<tr><td><font>07/16/2021</font></td><td><A HREF=javascript:openWindow("
+                "'Apleno/E48E/$FILE/Asis-vot-OFICIAL-16-07-21.pdf')><div>Asistencias</A></td></tr>")
+        got = tool.list_files(page)
+        self.assertEqual([(f["period"], f["date"]) for f in got], [(2021, "2026-06-24"), (2016, "2021-07-16")])
+        self.assertTrue(got[0]["url"].endswith("/Apleno/6133/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf"))
+
+
+if __name__ == "__main__":
+    unittest.main()
