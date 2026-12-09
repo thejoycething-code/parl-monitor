@@ -30,6 +30,10 @@ A weekly parliamentary monitoring pipeline: ingest UK Parliament open data (plus
   full suite's known baseline failures aside), all without asking; then report the PR in one line. This does
   not override a refusal by the safety check, the Mini rules below, or a decision the spec or Chris keeps for
   himself (sign-offs, clip use under a source's terms, paid AI flags).
+- **Start Mini jobs when the work needs them** (Chris, 9 December 2026): a thread starts backfills,
+  re-runs and on-demand jobs on the Mac Mini itself, through `tools/mini_run.sh` in their lanes, as soon
+  as the work calls for them, without asking Chris to name each one. A brief must not forbid it. The
+  Mini rules below still hold (one writer, backfills on the Mini, never the M3 MacBook).
 - After a PR merges, remove its worktree and delete its local branch, and delete any other local branch with no commits outside `main`; do it without asking and say so in one line. (Chris, 22 November 2026.)
 - Small single-purpose commits with plain descriptive messages. Write tests alongside each ingester using the fixtures. Run the full test suite before reporting any build step complete.
 
