@@ -80,7 +80,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (24)
+## Declared interests (25)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -98,6 +98,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Stiftung | Stiftung Mühlhof, Tübach | Präsident(in) | bezahlt |  |
 | Stiftung | Stiftung pro Stadion SG, St.Gallen | Präsident(in) | ehrenamtlich |  |
 | Stiftung | Stiftung tunSchweiz, Basel | Mitglied | ehrenamtlich |  |
+| Verein | Allianz Sicherheit Schweiz, Zürich | Vizepräsident(in) | ehrenamtlich |  |
 | Verein | Churfirsten-Club, Neu St. Johann SG | Mitglied | ehrenamtlich |  |
 | Verein | Elektrizitätswerke-Verband St.Gallen-Appenzell (ESA), St.Gallen | Präsident(in) | bezahlt |  |
 | Verein | POWERLOOP Schweizerischer Fachverband, Zürich | Co-Präsident(in) | ehrenamtlich |  |
