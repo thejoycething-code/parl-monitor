@@ -81,6 +81,16 @@ def day_date(text):
 
 # -- the Hansard index ---------------------------------------------------------
 
+# The Assembly's old website (www.assembly.pe.ca/sittings/<year><season>/
+# hansard|journal/<date>-hansard.pdf, up to 2019) is gone; the Wayback
+# Machine kept 155 Hansard days since 2010 (10 December 2026: Chris OK'd its
+# copies for gap filling, 5 December). Only its id_ (unaltered) captures of
+# Assembly files are accepted, never a link built from a pattern.
+ARCHIVED = re.compile(r"^https://web\.archive\.org/web/\d{14}id_/https?://"
+                      r"(?:www\.assembly\.pe\.ca/sittings/\d{4}[a-z]+/(?:hansard|journal)/[^/?#]+\.pdf"
+                      r"|docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&\S+)$")
+
+
 def load_index(path=INDEX):
     """[{date, url}] from config/prov_pe_hansard.yaml, oldest first. Each url
     must be a docs.assembly.pe.ca download link with its objectId."""
@@ -92,8 +102,9 @@ def load_index(path=INDEX):
     out = []
     for row in data.get("hansard") or []:
         url, date = str(row.get("url") or ""), str(row.get("date") or "")
-        if not re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url):
-            raise ValueError("config/prov_pe_hansard.yaml: not a dms link: {0!r}".format(url))
+        if not (re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url)
+                or ARCHIVED.match(url)):
+            raise ValueError("config/prov_pe_hansard.yaml: not a dms or archived link: {0!r}".format(url))
         datetime.date.fromisoformat(date)
         out.append({"date": date, "url": url})
     return sorted(out, key=lambda r: r["date"])

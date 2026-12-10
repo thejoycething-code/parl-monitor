@@ -232,3 +232,17 @@ class Speeches(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArchivedLinks(unittest.TestCase):
+    def test_wayback_captures_of_assembly_files_only(self):
+        ok = ("https://web.archive.org/web/20190601000000id_/http://www.assembly.pe.ca/sittings/"
+              "2018spring/hansard/2018-04-10-hansard.pdf")
+        self.assertTrue(pe.ARCHIVED.match(ok))
+        self.assertFalse(pe.ARCHIVED.match(ok.replace("id_/", "/")))
+        self.assertFalse(pe.ARCHIVED.match("https://web.archive.org/web/20190601000000id_/http://example.org/a.pdf"))
+
+    def test_the_index_loads(self):
+        days = pe.load_index()
+        self.assertGreater(len(days), 200)
+        self.assertEqual(days, sorted(days, key=lambda d: d["date"]))
