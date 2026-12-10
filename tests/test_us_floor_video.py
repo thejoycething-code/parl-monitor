@@ -300,6 +300,16 @@ class MassachusettsNebraska(unittest.TestCase):
         self.assertTrue(got[0][0].endswith("/50030201/master.m3u8"))
         self.assertEqual([], uv.sitting("us-ne", datetime.date(2026, 4, 8), get=lambda u: read("ne-20260409.json")))
 
+    def test_nebraska_the_thanked_senator_is_not_the_one_called(self):      # 9 April 2026
+        from src import es_youtube as yt
+        ws = said("Thank you, Mr. President. Thank you, Senator Storm. Senator Kauth, you're recognized to speak. "
+                  + "I rise in support of this bill. " * 20 + "Thank you, Senator Kauth. Senator Von Gillern, "
+                  + "you are recognized to speak. " + "I do too. " * 20)
+        mark = uv.marker("us-ne")
+        self.assertEqual([], yt.turns_en(ws, "Jared Storm", marker=mark))
+        self.assertEqual(1, len(yt.turns_en(ws, "Kathleen Kauth", marker=mark)))
+        self.assertEqual(1, len(yt.turns_en(ws, "Brad von Gillern", marker=mark)))
+
     def test_new_jersey(self):
         asked = []
 

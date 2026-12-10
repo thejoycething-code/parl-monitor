@@ -338,6 +338,10 @@ def marker(cc):
     """The chair's handover to look for in a heard session: Connecticut's bare "Senator Cohen." and Rhode
     Island's "Representative Knight, please." as well."""
     from src import es_youtube as yt
+    if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
+        return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
+    if cc in MA_FLOOR or cc in NJ_FLOOR:       # so too the one thanked just before "the chair recognizes ..."
+        return lambda ws, k: (3, 10) if yt.mark_recognised(ws, k) else None
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
 
 
