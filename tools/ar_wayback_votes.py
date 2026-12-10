@@ -268,6 +268,16 @@ def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl, deputie
     former deputies the page names and our roster lacks; `again` re-reads a
     vote this reader stored before (its own time is not 'another route')."""
     header, rows = parse_page(page)
+    url = header["record"] or "https://votaciones.hcdn.gob.ar/votacion/{0}".format(vid)
+    return store_rows(conn, "dip-vot-{0}".format(vid), header, rows, roster, terms, held, today, tax, wl,
+                      deputies, again, url)
+
+
+def store_rows(conn, key, header, rows, roster, terms, held, today, tax, wl, deputies=None, again=False,
+               url=None):
+    """store_page's work for a vote already parsed: header as parse_page
+    gives it, rows {diputado, bloque, distrito, tipoVoto}. Also used by
+    tools/ar_hcdn_supplied.py for the actas the Chamber emails us."""
     if not header["date"] or not rows:
         return "unreadable", 0, 0
     stamp = "{0} {1}".format(header["date"], header["time"] or "")
@@ -282,22 +292,21 @@ def store_page(conn, vid, ts, page, roster, terms, held, today, tax, wl, deputie
     exps = []
     arr = _ad()._rollcalls()
     for num, origin, year in _ad().EXPEDIENTE.findall((title or "").upper()):
-        key = arr.dip_key("{0}-{1}-{2}".format(num, origin, year))
-        if key and key not in exps:
-            exps.append(key)
+        ekey = arr.dip_key("{0}-{1}-{2}".format(num, origin, year))
+        if ekey and ekey not in exps:
+            exps.append(ekey)
     acta = header["meeting"].rsplit("/", 1)[-1] if header["meeting"] else ""
     head = {"date": header["date"], "time": header["time"], "number": int(acta) if acta.isdigit() else None,
             "title": title, "exp_keys": exps, "result": header["result"], "majority": header["majority"],
-            "counts": header["counts"]}
+            "counts": dict(header["counts"])}
     pos, lost = _ad().positions_for(rows, roster, header["date"], terms)
     if not head["counts"]:
         for p in pos:
             word = COUNTED.get(p["position"])
             if word:
                 head["counts"][word] = head["counts"].get(word, 0) + 1
-    doc = {"url": header["record"] or "https://votaciones.hcdn.gob.ar/votacion/{0}".format(vid),
-           "date": header["date"]}
-    _ad()._actas_tool().store_division(conn, doc, head, pos, today, tax, wl, key="dip-vot-{0}".format(vid))
+    doc = {"url": url, "date": header["date"]}
+    _ad()._actas_tool().store_division(conn, doc, head, pos, today, tax, wl, key=key)
     t = _ds()._minutes(header["date"], header["time"])
     if t:
         held.setdefault(header["date"], []).append(t)

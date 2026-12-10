@@ -1,0 +1,17 @@
+# Acta PDFs the Chamber of Deputies emailed us
+
+The Chamber's Dirección de Información Parlamentaria sends its roll-call actas
+by email in answer to our request (Trabajo Especial 584, ex 516; Gmail label
+"Parliamentary Monitor"), because its sites show us a bot check (rule AR4:
+we never ask any hcdn.gob.ar host).
+
+- `<year>/received.txt` lists every file in that year's email.
+- Only the actas no other route held when they arrived are committed here.
+  The other files' votes were already stored, and the same acta file name
+  appears as their `source_url`.
+- `tools/ar_hcdn_supplied.py` reads them, through
+  `jobs/ar-wayback-votes-backfill.sh` on the Mac Mini.
+
+| Year | Received | Files | New votes committed |
+|------|----------|-------|---------------------|
+| 2019 | 9 Dec 2026, Dra. Sandra Pastran | 95 (137OE08_12 missing) | 15: 20 Nov 2019 (6) and 20 Dec 2019 (9, Ley de Solidaridad Social) |
