@@ -119,7 +119,13 @@ def read_pdf(raw, workers=4):
 
 def member_index(conn, period=None):
     """The period's Congress members (tools/pe_congress_roster.py) when it has a
-    roster; otherwise every stored member, either chamber. [(key, surname, given, bancada)]."""
+    roster; otherwise every stored member, either chamber. [(key, surname, given, bancada)].
+    A file period that holds two Congresses (2016: the 2016 and 2020 ones) gets
+    a function of the vote's date: the roster of the Congress then sitting,
+    empty (nothing linked; --relink later) before its roster is stored."""
+    if period in roster.SICR_SPLIT:
+        rosters = {p: roster.roster_index(conn, p) for p in roster.SICR_SPLIT[period]}
+        return lambda date: rosters.get(roster.period_of(date, roster.SICR_SPLIT[period])) or []
     if period in roster.PERIODS:
         got = roster.roster_index(conn, period)
         if got:
@@ -166,6 +172,8 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
          pe_store.dumps(own.matched_terms), own.tier, today, today))
     if not trusted:
         return key, False
+    if callable(members):
+        members = members(rec.get("date"))
     for c in rec["cells"]:
         mkey = roster.resolve(members, c["name_raw"])
         if not mkey:
