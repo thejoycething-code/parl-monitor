@@ -3209,7 +3209,12 @@ us-il-sen:
   name: Illinois Senate
   status: manual
   route: attached-file
-  host: ilga.gov (unverified)
+  host: ilga.gov, live only (the Senate Chamber's Vimeo live event, 4800109, keeps no recordings; none offered
+    online; read through the US in-country route 10 December 2026)
+  terms: 'ilga.gov: "Any use of this broadcast without the prior written consent of the Illinois General Assembly
+    is prohibited"'
+  warning: the Illinois General Assembly says any use of its broadcast without its prior written consent is
+    prohibited. Check before posting.
   credit: 'Source: Illinois Senate'
   post_credit: 'Video: Illinois Senate'
   logo: true
@@ -3219,7 +3224,12 @@ us-il-house:
   name: Illinois House
   status: manual
   route: attached-file
-  host: ilga.gov live and archived video (unverified)
+  host: ilga.gov, live only (the House Chamber's Vimeo live event, 4443380, keeps no recordings; the House Clerk
+    sells them on DVD; read through the US in-country route 10 December 2026)
+  terms: 'ilga.gov: "Any use of this broadcast without the prior written consent of the Illinois General Assembly
+    is prohibited"; "Unauthorized duplication of these recordings is prohibited"'
+  warning: the Illinois General Assembly says any use of its broadcast without its prior written consent is
+    prohibited. Check before posting.
   credit: 'Source: Illinois House'
   post_credit: 'Video: Illinois House'
   logo: true
@@ -3755,7 +3765,9 @@ us-oh-sen:
   name: Ohio Senate
   status: manual
   route: attached-file
-  host: Ohio Channel
+  fetch: oh-channel
+  host: The Ohio Channel (ohiochannel.org, series 25), through the US in-country route; as the House
+    (src/oh_channel.py)
   advocacy: banned
   advocacy_quote: The Ohio Channel bars use of its footage "for political purposes"
   advocacy_source: https://www.wcbe.org/post/ohio-channel-says-cordray-cant-use-its-footage-campaign-ads
@@ -3768,7 +3780,10 @@ us-oh-house:
   name: Ohio House
   status: manual
   route: attached-file
-  host: The Ohio Channel (ohiochannel.org)
+  fetch: oh-channel
+  host: The Ohio Channel (ohiochannel.org, series 26), through the US in-country route (config/geo_routes.yaml);
+    its keyless API lists each floor session by date with its 720p MP4 and the Channel's own markers, which name
+    every member given the floor. Found by name, no hearing (src/oh_channel.py). Verified 10 December 2026
   advocacy: banned
   advocacy_quote: The Ohio Channel bars use of its footage "for political purposes"
   advocacy_source: https://www.wcbe.org/post/ohio-channel-says-cordray-cant-use-its-footage-campaign-ads

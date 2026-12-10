@@ -1,0 +1,1421 @@
+{
+ "records": [
+  {
+   "time": 0,
+   "description": "Prayer by Pastor Brian Soloman of Capitol Ministries",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Convene Session/Invocation"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 135,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Journal of Previous Day"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 170,
+   "description": "Senator McColley recognizing the Liberty Center High School Girls Cross Country Team as 2026 Division IV State Champions",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 280,
+   "description": "Senator Gavarone recognizing Perkins High School Baseball Team as 2026 Division IV State Champions",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 295,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 400,
+   "description": "Senator Brenner recognizing Jodie Han from Olentanfy High School as the 2026 OHSSA Division I State Champion in Girls golf",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 421,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 548,
+   "description": "Senator Brenner recognizing River View High School Boys Golf Team as the Division 2026 OHSSA Division II State Champions",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 626,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 689,
+   "description": "Senator Gavarone recognizing Jeremy Normington-Slay, President and CEO of Firelands Health on their 175th Anniversary",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 699,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 795,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 817,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Catherine",
+      "lastName": "Ingram",
+      "displayName": "Catherine D. Ingram"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 919,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 927,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 997,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 1005,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Louis",
+      "lastName": "Blessing",
+      "displayName": "Louis W. Blessing III"
+     },
+     "children": []
+    },
+    {
+     "time": 1054,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Steve",
+      "lastName": "Wilson",
+      "displayName": "Steve Wilson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 1121,
+   "description": "Senator Gaverone with a moment of silence for Sergeant Jacob Reeler, a 26 year old police officer from Clay Township in Ottawa County who died in the line of duty",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 1131,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 1221,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Reports"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 1523,
+   "description": "Farewell remarks to Senator Craig",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 1588,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Michele",
+      "lastName": "Reynolds",
+      "displayName": "Michele Reynolds"
+     },
+     "children": []
+    },
+    {
+     "time": 1943,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 2409,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Hearcel F.",
+      "lastName": "Craig",
+      "displayName": "Hearcel F. Craig"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 3428,
+   "description": "Farewell remarks by Senator Brenner",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 3473,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 4330,
+   "description": "Farewell remarks to Senator Roegner",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 4343,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Hearcel F.",
+      "lastName": "Craig",
+      "displayName": "Hearcel F. Craig"
+     },
+     "children": []
+    },
+    {
+     "time": 4915,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kristina",
+      "lastName": "Roegner",
+      "displayName": "Kristina Roegner"
+     },
+     "children": []
+    },
+    {
+     "time": 4551,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Michele",
+      "lastName": "Reynolds",
+      "displayName": "Michele Reynolds"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 5308,
+   "description": "Farewell remarks by Steve Wilson",
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Point of Personal Privilege"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 5324,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Steve",
+      "lastName": "Wilson",
+      "displayName": "Steve Wilson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 6346,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Recess"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 6821,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "125",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 6845,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    },
+    {
+     "time": 7072,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Catherine",
+      "lastName": "Ingram",
+      "displayName": "Catherine D. Ingram"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 7258,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "485",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 7279,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    },
+    {
+     "time": 7843,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Terry",
+      "lastName": "Johnson",
+      "displayName": "Terry Johnson"
+     },
+     "children": []
+    },
+    {
+     "time": 8301,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 7522,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Beth",
+      "lastName": "Liston",
+      "displayName": "Beth Liston"
+     },
+     "children": []
+    },
+    {
+     "time": 8457,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Jerry",
+      "lastName": "Cirino",
+      "displayName": "Jerry Cirino"
+     },
+     "children": []
+    },
+    {
+     "time": 8034,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kent",
+      "lastName": "Smith",
+      "displayName": "Kent Smith"
+     },
+     "children": []
+    },
+    {
+     "time": 8193,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kristina",
+      "lastName": "Roegner",
+      "displayName": "Kristina Roegner"
+     },
+     "children": []
+    },
+    {
+     "time": 7374,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "William",
+      "lastName": "Demora",
+      "displayName": "William P. Demora"
+     },
+     "children": []
+    },
+    {
+     "time": 8614,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Catherine",
+      "lastName": "Ingram",
+      "displayName": "Catherine D. Ingram"
+     },
+     "children": []
+    },
+    {
+     "time": 8786,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 9012,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 9164,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "486",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 9721,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kent",
+      "lastName": "Smith",
+      "displayName": "Kent Smith"
+     },
+     "children": []
+    },
+    {
+     "time": 9584,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "William",
+      "lastName": "Demora",
+      "displayName": "William P. Demora"
+     },
+     "children": []
+    },
+    {
+     "time": 9189,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Andrew",
+      "lastName": "Brenner",
+      "displayName": "Andrew Brenner"
+     },
+     "children": []
+    },
+    {
+     "time": 9446,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Terry",
+      "lastName": "Johnson",
+      "displayName": "Terry Johnson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 10008,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "162",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 10024,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Stephen A.",
+      "lastName": "Huffman",
+      "displayName": "Stephen A. Huffman"
+     },
+     "children": []
+    },
+    {
+     "time": 10182,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Beth",
+      "lastName": "Liston",
+      "displayName": "Beth Liston"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 10330,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "852",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 10373,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Hearcel F.",
+      "lastName": "Craig",
+      "displayName": "Hearcel F. Craig"
+     },
+     "children": []
+    },
+    {
+     "time": 10442,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Terry",
+      "lastName": "Johnson",
+      "displayName": "Terry Johnson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 10576,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "503",
+   "markerType": null,
+   "person": null,
+   "children": [
+    {
+     "time": 10703,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "William",
+      "lastName": "Demora",
+      "displayName": "William P. Demora"
+     },
+     "children": []
+    },
+    {
+     "time": 10601,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Louis",
+      "lastName": "Blessing",
+      "displayName": "Louis W. Blessing III"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 10926,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "249",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 10938,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    },
+    {
+     "time": 11905,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 11424,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "William",
+      "lastName": "Demora",
+      "displayName": "William P. Demora"
+     },
+     "children": []
+    },
+    {
+     "time": 11221,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kent",
+      "lastName": "Smith",
+      "displayName": "Kent Smith"
+     },
+     "children": []
+    },
+    {
+     "time": 11502,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Beth",
+      "lastName": "Liston",
+      "displayName": "Beth Liston"
+     },
+     "children": []
+    },
+    {
+     "time": 11673,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 12173,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "478",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 12200,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    },
+    {
+     "time": 12280,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 12470,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "260",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 12500,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "532",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 12702,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    },
+    {
+     "time": 12526,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 12859,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "252",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 12964,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    },
+    {
+     "time": 12958,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 13186,
+   "description": null,
+   "legislationType": "HOUSE_BILL",
+   "legislationNumber": "372",
+   "markerType": {
+    "name": "Third Consideration"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 13199,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    },
+    {
+     "time": 13314,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 13280,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 13452,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Resolution"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 13464,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 13479,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 13544,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Recess"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 20322,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Reconvene Session"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 20341,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 20350,
+   "description": null,
+   "legislationType": "SENATE_BILL",
+   "legislationNumber": "61",
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 20753,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Paula",
+      "lastName": "Hicks-Hudson",
+      "displayName": "Paula Hicks-Hudson"
+     },
+     "children": []
+    },
+    {
+     "time": 21193,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "William",
+      "lastName": "Demora",
+      "displayName": "William P. Demora"
+     },
+     "children": []
+    },
+    {
+     "time": 21391,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 20513,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Jane",
+      "lastName": "Timken",
+      "displayName": "Jane Timken"
+     },
+     "children": []
+    },
+    {
+     "time": 21003,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kent",
+      "lastName": "Smith",
+      "displayName": "Kent Smith"
+     },
+     "children": []
+    },
+    {
+     "time": 20366,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Theresa",
+      "lastName": "Gavarone",
+      "displayName": "Theresa Gavarone"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 21408,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 21440,
+   "description": null,
+   "legislationType": "SENATE_BILL",
+   "legislationNumber": "151",
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 21737,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Nickie",
+      "lastName": "Antonio",
+      "displayName": "Nickie J. Antonio"
+     },
+     "children": []
+    },
+    {
+     "time": 21529,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Shane",
+      "lastName": "Wilkin",
+      "displayName": "Shane Wilkin"
+     },
+     "children": []
+    },
+    {
+     "time": 21596,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kent",
+      "lastName": "Smith",
+      "displayName": "Kent Smith"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 21755,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 21778,
+   "description": null,
+   "legislationType": "SENATE_BILL",
+   "legislationNumber": "181",
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 21794,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Shane",
+      "lastName": "Wilkin",
+      "displayName": "Shane Wilkin"
+     },
+     "children": []
+    },
+    {
+     "time": 21903,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Beth",
+      "lastName": "Liston",
+      "displayName": "Beth Liston"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 21992,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 22017,
+   "description": null,
+   "legislationType": "SENATE_BILL",
+   "legislationNumber": "306",
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 22035,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "George",
+      "lastName": "Lang",
+      "displayName": "George F. Lang"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 22413,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Message"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 22444,
+   "description": null,
+   "legislationType": "SENATE_BILL",
+   "legislationNumber": "328",
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": [
+    {
+     "time": 22458,
+     "description": null,
+     "legislationType": null,
+     "legislationNumber": null,
+     "markerType": null,
+     "person": {
+      "firstName": "Kyle",
+      "lastName": "Koehler",
+      "displayName": "Kyle Koehler"
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "time": 22612,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Motion"
+   },
+   "person": null,
+   "children": []
+  },
+  {
+   "time": 22622,
+   "description": null,
+   "legislationType": null,
+   "legislationNumber": null,
+   "markerType": {
+    "name": "Adjournment"
+   },
+   "person": null,
+   "children": []
+  }
+ ],
+ "recordCount": 46
+}

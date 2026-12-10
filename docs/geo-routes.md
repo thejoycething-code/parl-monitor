@@ -85,6 +85,10 @@ verdicts above rest on the pages the sites served.
 - **Mexico weekly**: with the Chamber answering through the Mexican route, the
   Mini queues `tools/mini_run.sh mx-collect` and does the work itself
   (MX_ON_MINI=0 for the old GitHub dispatch).
+- **Clips**: Ohio's House and Senate from The Ohio Channel (src/oh_channel.py:
+  the API through src/http.py, the MP4 cut and any hearing through
+  `ffmpeg_env(url=...)`, in src/be_video.py and src/heard.py). Illinois
+  (ilga.gov) has no recordings online, live only: attached files.
 - **Regional agendas** (10 December 2026): Durango's Congress
   (`src/regional_agendas/mx.py`, "dgo": the gaceta tables and each gaceta's
   contents) and the Abruzzo council (`src/regional_agendas/it.py`, "abr":

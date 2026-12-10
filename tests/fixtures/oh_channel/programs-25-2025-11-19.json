@@ -1,0 +1,41 @@
+{
+ "records": [
+  {
+   "id": 194437,
+   "name": "Ohio Senate - 11-19-2025 part 4",
+   "releaseDate": "2025-11-19 00:00:00",
+   "duration": 2465,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-ohio-senate-11-19-2025-part-4"
+  },
+  {
+   "id": 194436,
+   "name": "Ohio Senate - 11-19-2025 part 3",
+   "releaseDate": "2025-11-19 00:00:00",
+   "duration": 2547,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-ohio-senate-11-19-2025-part-3"
+  },
+  {
+   "id": 194396,
+   "name": "Ohio Senate - 11-19-2025 part 2",
+   "releaseDate": "2025-11-19 00:00:00",
+   "duration": 12675,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-ohio-senate-11-19-2025-part-2"
+  },
+  {
+   "id": 176287,
+   "name": "11-19-2025",
+   "releaseDate": "2025-11-19 00:00:00",
+   "duration": 18906,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-11-19-2025"
+  }
+ ],
+ "recordCount": 4
+}
