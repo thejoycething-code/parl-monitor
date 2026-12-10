@@ -197,6 +197,14 @@ class PdfAnnex(unittest.TestCase):
         self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF)", 2)])
 
 
+    def test_pdf_without_proposiciones_is_read(self):
+        conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados",
+                                 pdf=PdfAnexo.NONE)
+        self.assertEqual(run.gaps, 0)
+        reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
+        self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF): no proposiciones", 0)])
+
+
 class Backlog(unittest.TestCase):
     """The older issues' proposiciones (13 November 2026): newest first, each
     day once, a day with no issue remembered, stopped by its own clock."""
@@ -379,6 +387,41 @@ class PdfAnexo(unittest.TestCase):
         self.assertIn("aborto", got[0]["text"])
         self.assertNotIn("carreteras", got[0]["text"])
         self.assertEqual(got[1]["party"], "PAN")
+
+    # From the real 2020-03-26 IV and 2018-10-15 I PDFs (pypdf text, trimmed).
+    CONTENTS = ("GacetaParlamentaria\n"
+                "Año XXIII Palacio Legislativo de San Lázaro, jueves 26 de marzo de 2020 Número 5487-IV\n"
+                "Jueves 26 de marzo\nCONTENIDO\nProposiciones\n"
+                "Con punto de acuerdo, a fin de exhortar al gobierno\nfederal a modificar el reglamento, "
+                "a cargo del diputado Alejandro Viedma\nVelázquez, del Grupo Parlamentario de Morena\n"
+                "Con punto de acuerdo, a fin de exhortar al gobierno\nfederal a adoptar medidas, "
+                "suscrita por los\ndiputados René Juárez Cisneros y Héctor Yunes\nLanda e integrantes "
+                "del Grupo Parlamentario del\nPRI\n"
+                "3\n11\nPase a la página 2\nAnexo IV\n"
+                "Gaceta Parlamentaria Jueves 26 de marzo de 2020\n"
+                "Con punto de acuerdo, para exhortar a la Profeco a\nvigilar los precios, a cargo de la\n"
+                "diputada Ana Laura Bernal Camarena, del Grupo\nParlamentario del PT\n"
+                "Efemérides\nCon motivo del 30 de marzo, a cargo de la diputada X, del Grupo\n"
+                "Parlamentario del PT\n"
+                "59\n65\n1 \n \nPROPOSICIÓN CON PUNTO DE ACUERDO PARA EXHORTAR\n"
+                "Con punto de acuerdo, para exhortar a la Secretaria de Hacienda, a cargo de Z, del "
+                "Grupo Parlamentario de Morena.\n")
+    NONE = ("GacetaParlamentaria\nLunes 15 de octubr e\nCONTENIDO\nAcuerdos\n"
+            "De la Junta de Coordinación Política, relativo al procedimien-\nto a seguir\n"
+            "Anexo I\nJunta de Coordinación Política\n")
+
+    def test_contents_list_is_read(self):
+        got = g.pdf_proposiciones(self.CONTENTS, "2020-03-26", "u")
+        self.assertEqual(len(got), 3)
+        self.assertEqual((got[0]["asker"], got[0]["party"]), ("Alejandro Viedma Velázquez", "Morena"))
+        self.assertEqual((got[1]["asker"], got[1]["party"]),
+                         ("René Juárez Cisneros y Héctor Yunes Landa", "PRI"))
+        self.assertEqual((got[2]["asker"], got[2]["party"]), ("Ana Laura Bernal Camarena", "PT"))
+        self.assertTrue(got[2]["text"].startswith("Con punto de acuerdo, para exhortar a la Profeco"))
+
+    def test_contents_without_proposiciones(self):
+        self.assertEqual(g.pdf_contents(self.NONE), (True, False, []))
+        self.assertEqual(g.pdf_proposiciones(self.NONE, "2018-10-15", "u"), [])
 
     def test_no_heading_is_nothing(self):
         self.assertEqual(g.pdf_proposiciones("Programa de trabajo de la comisión", "2023-07-21", "u"), [])
