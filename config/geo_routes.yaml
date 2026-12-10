@@ -14,6 +14,7 @@ routes:
   - {host: ohiosenate.gov, country: us}
   - {host: legislature.mi.gov, country: us}       # Michigan Legislature
   - {host: www.senate.gov, country: us}           # Akamai "Access Denied" from both UK routes, real page from the US
+  - {host: dlttx48mxf9m3.cloudfront.net, country: us}  # Michigan Senate's Castus recordings: CloudFront 403 from both UK routes, the MP4 from a US exit (10 Dec 2026)
   # Mexico
   - {host: gaceta.diputados.gob.mx, country: mx}  # Gaceta Parlamentaria (X9)
   - {host: sitl.diputados.gob.mx, country: mx}    # SITL votes

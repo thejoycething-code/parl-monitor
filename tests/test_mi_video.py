@@ -60,9 +60,32 @@ class Floor(unittest.TestCase):
         self.assertTrue(2055 < lo < 2070 and 2290 < hi < 2310 and vid == VID, turns)
         with self.assertRaises(ValueError) as e:
             fc.mi_floor({"text": "clip Bellino in the Michigan Senate on 25 June 2025"}, None, today=TODAY, src={},
-                        find=self.find)
+                        find=self.find, routed=lambda vid: False)
         self.assertIn("Bellino has the floor in the Michigan Senate's session on 25 June 2025 from 0:34:", str(e.exception))
         self.assertIn(mi.PAGE % VID, str(e.exception))
+
+    def test_fetched_through_the_us_route(self):
+        # 10 December 2026: the recordings' host serves only the United States; with the US route up the
+        # stretch is a request the lane fetches (tools/live_clip.py "mi-senate").
+        req = fc.mi_floor({"text": "clip Bellino in the Michigan Senate on 25 June 2025"}, None, today=TODAY,
+                          src={}, find=self.find, routed=lambda vid: vid == VID)
+        self.assertEqual(("mi-senate", "us-mi-sen", VID, "2025-06-25"),
+                         (req["kind"], req["country"], req["source"]["video"], req["date"]))
+        self.assertTrue(2055 < req["from_s"] < 2070 and 2290 < req["to_s"] < 2310)
+        self.assertEqual(mi.PAGE % VID, req["link"])
+
+    def test_media_url_and_route(self):
+        def post_get(url, obj):
+            self.assertEqual((url, obj["file"]), (mi.API + "/upload/get", {"_id": VID}))
+            return {"response": {"success": True, "payload": {"data": mi.MEDIA % VID}}}
+        self.assertEqual(mi.media_url(VID, post_get), mi.MEDIA % VID)
+        self.assertEqual(mi.media_url(VID, lambda u, o: {}), mi.MEDIA % VID)
+        from src import geo_routes
+        self.assertEqual(geo_routes.country_for(mi.MEDIA % VID), "us")
+        with self.assertRaises(ValueError):
+            from unittest import mock
+            with mock.patch.object(geo_routes, "proxy_for", return_value=None):
+                mi.fetch_stretch(VID, 1, 2, "/nonexistent.mp4", "ffmpeg", post=post_get)
 
     def test_no_session(self):
         with self.assertRaises(ValueError) as e:
