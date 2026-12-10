@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 123528272,
+      "bytes": 142652843,
       "feeds": [
         "ar-hcdn-supplied",
         "ar-wayback-votes",
@@ -6103,6 +6103,7 @@
         "co-courts",
         "co-petitions",
         "co-rollcalls",
+        "gt-rollcalls",
         "ie-rollcalls",
         "igov",
         "member-intel",
@@ -6126,11 +6127,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 3348,
-      "parts": 12,
+      "files": 4637,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-10T15:14:46Z",
-      "sha256": "b360deb085f984acbd08389dcec1a3f262c4928920617573a4dccbac8551fca8"
+      "published_utc": "2026-12-10T15:20:16Z",
+      "sha256": "3fcec28adf9c5fbecaf73d518caf848e7dfcbc8ba5bb3d47b9242f076ce2dace"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
