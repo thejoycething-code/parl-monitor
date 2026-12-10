@@ -246,5 +246,25 @@ class InferOneTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM pe_votes WHERE inferred IS NULL").fetchone()[0], 7)
 
 
+
+class UndatedVoteTests(unittest.TestCase):
+    """10 December 2026: a vote whose header went unread takes its file's date."""
+
+    def test_backfilled_from_the_file(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
+                     "VALUES ('u', 'congreso', '2024-10-17', 0, 1, '2026-12-09')")
+        conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, source_url, counts_match) "
+                     "VALUES ('k', 'congreso', NULL, 'u', 1)")
+        n = conn.execute(
+            "UPDATE pe_divisions SET date = (SELECT f.uploaded FROM pe_vote_files f WHERE f.url = "
+            "pe_divisions.source_url) WHERE date IS NULL AND source_url IN (SELECT url FROM pe_vote_files "
+            "WHERE uploaded IS NOT NULL)").rowcount
+        self.assertEqual(n, 1)
+        self.assertEqual(conn.execute("SELECT date FROM pe_divisions").fetchone()[0], "2024-10-17")
+        self.assertIn("rec[\"date\"] = f[\"date\"]", open(tool.__file__).read())
+
+
 if __name__ == "__main__":
     unittest.main()
