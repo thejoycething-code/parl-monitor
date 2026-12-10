@@ -24,7 +24,10 @@ import subprocess
 import sys
 import time
 
-UA = "CitizenGO-ParlMonitor/1.0 (contact: monitor@citizengo.org)"
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from src.http import DEFAULT_CONTACT, USER_AGENT_TEMPLATE  # noqa: E402
+
+UA = USER_AGENT_TEMPLATE.format(contact=DEFAULT_CONTACT)
 HOSTS = os.path.join(os.path.dirname(__file__), "..", "config", "geo_probe_hosts.tsv")
 CHALLENGE = re.compile(
     r"just a moment|cf-chl|challenge-platform|captcha|attention required|"
