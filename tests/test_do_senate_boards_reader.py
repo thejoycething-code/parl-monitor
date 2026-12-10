@@ -68,7 +68,49 @@ class FrameTest(unittest.TestCase):
                 return iter(seq)
             return iter([(t, f) for t, f in seq if start <= t <= start + length])
         got = B.read_video("x.mp4", frame_source=source)
-        self.assertEqual(got, [(114, B.tiles(done))])
+        self.assertEqual([g[:2] for g in got], [(114, B.tiles(done))])
+
+
+class PortraitTest(unittest.TestCase):
+    """Seats move between sittings, so a tile is known by its picture."""
+
+    def setUp(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            self.portraits = json.load(fh)["periods"][0]["portraits"]
+
+    def test_a_moved_and_greyed_portrait_is_found(self):
+        def grey(hx):
+            return bytes(round(255 - (255 - q) * 0.3) for q in bytes.fromhex(hx)).hex()
+        order = [(i * 5 + 3) % 32 for i in range(32)]
+        board = [grey(self.portraits[k]) if i % 3 == 0 else self.portraits[k] for i, k in enumerate(order)]
+        seats = B.seating([board], self.portraits)
+        self.assertEqual([seats.get(i) for i in range(32)], order)
+        tl = "".join("R" if k == 13 else "G" for k in order)
+        self.assertEqual(B.by_portrait(tl, seats, 32).index("R"), 13)
+
+    def test_a_covered_tile_is_not_identified_nor_learned(self):
+        covered = list(self.portraits)
+        covered[31] = bytes((i * 37) % 251 for i in range(144)).hex()
+        self.assertNotIn(31, B.seating([covered], self.portraits))
+        known = list(self.portraits)
+        B.learn([covered, self.portraits], known)
+        self.assertEqual(len(known), 32)
+
+    def test_two_tiles_claiming_one_portrait_are_both_left_out(self):
+        twin = list(self.portraits)
+        twin[4] = twin[7]
+        seats = B.seating([twin], self.portraits)
+        self.assertNotIn(4, seats)
+        self.assertNotIn(7, seats)
+
+    def test_a_new_senate_s_portraits_are_learned(self):
+        known = []
+        B.learn([self.portraits, self.portraits], known)
+        self.assertEqual(len(known), 32)
+
+    def test_storing_is_off_until_a_person_has_checked(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            self.assertIs(json.load(fh)["store"], False)
 
 
 class TitleTest(unittest.TestCase):
@@ -124,7 +166,7 @@ class StoreBase(unittest.TestCase):
 
     def maps_copy(self):
         with open(B.MAPS, encoding="utf-8") as fh:
-            return json.load(fh)
+            return dict(json.load(fh), store=True)
 
     def tearDown(self):
         for m, a, v in self.saved:
@@ -191,6 +233,12 @@ class ApplyTest(StoreBase):
                                 "AND member_key=?", (tool.senator_key("Omar Leonel Fernández Domínguez"),)).fetchone()
         self.assertEqual(tuple(row), ("NO", "No (tablero de votación)"))
         self.assertFalse([g for g in self.gaps() if "breaks" in g])
+
+    def test_with_storing_off_nothing_reaches_the_store(self):
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=dict(self.maps_copy(), store=False),
+                     write=False, log=lambda *_: None)
+        self.assertEqual(st["verified"], ["2024-2028"])
+        self.assertEqual((st["days_written"], self.tablero()), (0, 0))
 
     def test_an_unnamed_tile_is_named_by_attendance(self):
         maps = copy.deepcopy(self.maps_copy())

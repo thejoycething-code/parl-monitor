@@ -34,16 +34,22 @@ Senate's channel, matched by the title's date and session number):
 A board that matches no vote, or matches the yes count but not the present
 count, is a gap.
 
-NAMES (data/do/senate-tile-maps.json). Tiles are seats, so one map per
-Senate (2020-2024, 2024-2028). The 2024-2028 map starts from the 22 July
-2026 read. A tile is then named, or checked, by attendance: a live tile's
-senator must be on one of that day's roll calls (opening, late arrivals,
-final), and a vote the store already holds by name (a sheet, a press report,
-a deduction) must agree with the tile's colour. A tile with one candidate left
-after every day read is named ("medium", "attendance over N sittings"). A day
-whose mapped tiles break that rule is a gap and stores nothing; a map is
-VERIFIED, and stores positions, once three clean days and no more than one
-day in ten break it.
+SEATS MOVE (10 December 2026). On 29 April 2025 the attendance does not fit
+the 22 July 2026 tile order (tile 23, read as Velazquez, is dark all day while
+he is present; Tineo, read on tile 13, is excused while it votes), so a tile
+number is no senator. Each tile is recognised by its picture instead: its
+fingerprint (12 x 12 grey levels) against the Senate's known portraits
+(data/do/senate-tile-maps.json, per Senate), and `tiles` in a read is in
+PORTRAIT order. A tile that is not clearly one portrait is left out.
+
+NAMES (data/do/senate-tile-maps.json). Portraits are named from the 22 July
+2026 read, and otherwise by attendance: a live portrait's senator must be on
+one of that day's roll calls, and a vote the store already holds by name must
+agree with its colour. One candidate left after three days read: named
+("medium"). A portrait that breaks the rule on more than one day in ten is
+doubtful and stores nothing; a map is verified by three clean days. Attendance
+cannot see two always-present senators swapped, so STORING IS OFF ("store":
+false in the map file) until a person has checked a sitting.
 
 STORE. For each clean day of a verified map the boards are written to
 data/do/senate-boards/<date>.json in the PR 956 form, and the day's actas are
@@ -131,6 +137,81 @@ def tiles(raw, w=W, h=H):
     return "".join(out)
 
 
+FP_N = 12                                     # a tile's portrait as 12 x 12 grey levels
+FP_SAME, FP_MARGIN, FP_NEW = 0.96, 0.03, 0.96   # two senators' pictures score up to 0.945 (22 July 2026)
+
+
+def fingerprints(raw, w=W, h=H):
+    """The 32 tiles' portraits as hex strings of FP_N x FP_N grey levels: too
+    coarse to show a face, enough to tell the Senate's own pictures apart."""
+    s, out = w / REF_W, []
+    for y in YS:
+        for c in range(8):
+            x0, x1 = (38 + 229.6 * c + 10) * s, (38 + 229.6 * c + 180) * s
+            y0, y1 = (y - 160) * s, (y - 14) * s
+            v = bytearray()
+            for a in range(FP_N):
+                ya = int(y0 + (y1 - y0) * a / FP_N)
+                yb = max(int(y0 + (y1 - y0) * (a + 1) / FP_N), ya + 1)
+                for b in range(FP_N):
+                    xa = int(x0 + (x1 - x0) * b / FP_N)
+                    xb = max(int(x0 + (x1 - x0) * (b + 1) / FP_N), xa + 1)
+                    px = [q for yy in range(ya, yb) for q in raw[(yy * w + xa) * 3:(yy * w + xb) * 3]]
+                    v.append(round(sum(px) / len(px)))
+            out.append(v.hex())
+    return out
+
+
+def likeness(a, b):
+    """Correlation of two fingerprints, 1 the same picture. A greyed tile is
+    the same picture faded towards white, which correlation ignores."""
+    def unit(hx):
+        v = bytes.fromhex(hx)
+        m = sum(v) / len(v)
+        n = sum((q - m) ** 2 for q in v) ** 0.5 or 1.0
+        return [(q - m) / n for q in v]
+    return sum(x * y for x, y in zip(unit(a), unit(b)))
+
+
+def seating(prints, portraits):
+    """{tile: portrait index} for one sitting, from the fingerprints of its
+    boards (a list of 32 per board). A tile is identified only when one known
+    portrait is clearly it on some board, and no two tiles claim the same one."""
+    got = {}
+    for i in range(32):
+        best = None
+        for fp in prints:
+            sc = sorted(((likeness(fp[i], q), k) for k, q in enumerate(portraits)), reverse=True)
+            if sc and sc[0][0] >= FP_SAME and (len(sc) == 1 or sc[0][0] - sc[1][0] >= FP_MARGIN):
+                if best is None or sc[0] > best:
+                    best = sc[0]
+        if best:
+            got[i] = best[1]
+    claimed = list(got.values())
+    return {i: k for i, k in got.items() if claimed.count(k) == 1}
+
+
+def learn(prints, portraits):
+    """Append to `portraits` the pictures of one sitting that are like none
+    known and the same on two boards (so never the interpreter's box)."""
+    for i in range(32):
+        seen = [fp[i] for fp in prints]
+        if any(likeness(a, q) >= FP_NEW for a in seen for q in portraits):
+            continue
+        twice = [a for k, a in enumerate(seen) if any(likeness(a, b) >= FP_SAME for b in seen[k + 1:])]
+        if twice:
+            portraits.append(twice[-1])
+
+
+def by_portrait(tl, seats, n):
+    """A board's colours in portrait order (n portraits): "." for a portrait
+    not on it. Tiles no portrait identifies are left out."""
+    out = ["."] * n
+    for i, k in seats.items():
+        out[k] = tl[i]
+    return "".join(out)
+
+
 def is_grid(t):
     """A board frame: nearly every tile reads, and enough of them are live."""
     return sum(c in LIVE + "." for c in t) >= 28 and sum(c in LIVE for c in t) >= 10
@@ -204,9 +285,9 @@ def closing_boards(seq):
     """From (t, tiles) frames in time order, the board as each run of grid
     frames closed: the last grid frame before a non-grid stretch."""
     out, last = [], None
-    for t, tl in seq:
-        if is_grid(tl):
-            last = (t, tl)
+    for item in seq:
+        if is_grid(item[1]):
+            last = item
         elif last is not None:
             out.append(last)
             last = None
@@ -216,18 +297,18 @@ def closing_boards(seq):
 
 
 def read_video(path, frame_source=frames):
-    """[(seconds, tiles)]: every board as it closed, in time order."""
+    """[(seconds, tiles, fingerprints)]: every board as it closed, in order."""
     grid = [t for t, raw in frame_source(path, keyframes=True) if is_grid(tiles(raw))]
     boards = []
     for a, b in runs(grid):
-        seq = [(t, tiles(raw)) for t, raw in frame_source(path, start=a - 4, length=b - a + 24, fps=2)]
-        boards += closing_boards(seq)
+        seq = ((t, tiles(raw), raw) for t, raw in frame_source(path, start=a - 4, length=b - a + 24, fps=2))
+        boards += [(t, tl, fingerprints(raw)) for t, tl, raw in closing_boards(seq)]
     out = []
-    for t, tl in boards:              # the same board seen twice in a row is one board
-        if out and out[-1][1] == tl and t - out[-1][0] < 120:
-            out[-1] = (t, tl)
+    for t, tl, fp in boards:          # the same board seen again at once (overlapping windows) is one board
+        if out and out[-1][1] == tl and t - out[-1][0] < 5:
+            out[-1] = (t, tl, fp)
         else:
-            out.append((t, tl))
+            out.append((t, tl, fp))
     return out
 
 
@@ -440,20 +521,20 @@ def solve(period, days, known):
     while True:
         taken = {_mk(v["name"]) for v in tilemap.values()}
         progress = False
-        for i in range(32):
+        for i in range(len(period.get("portraits") or ()) or 32):
             if str(i) in tilemap:
                 continue
             cands = {mk for mk in names if mk not in taken}
             live_days = 0
             for read, rolled in days:
-                live = any(b["tiles"][i] in LIVE for b in read["boards"] if b.get("fit") == 2)
+                live = any(b["tiles"][i:i + 1] in tuple(LIVE) for b in read["boards"] if b.get("fit") == 2)
                 if not live:
                     continue
                 live_days += 1
                 if rolled is not None:
                     cands &= set(rolled)
                 for b in read["boards"]:
-                    if b.get("fit") != 2 or b["tiles"][i] not in "GR":
+                    if b.get("fit") != 2 or b["tiles"][i:i + 1] not in ("G", "R"):
                         continue
                     key = division_key(read["date"], b["acta"], b["vote"])
                     for mk in list(cands):
@@ -481,8 +562,8 @@ def verify(period, days, known):
     for read, rolled in days:
         bad = day_conflicts(read, period.get("tiles") or {}, rolled, known)
         per_day[read["date"]] = bad
-        for i in range(32):
-            if any(b["tiles"][i] in LIVE for b in read["boards"] if b.get("fit") == 2):
+        for i in range(len(period.get("portraits") or ()) or 32):
+            if any(b["tiles"][i:i + 1] in tuple(LIVE) for b in read["boards"] if b.get("fit") == 2):
                 live[i] = live.get(i, 0) + 1
     hits = {}
     for d, bad in per_day.items():
@@ -523,7 +604,7 @@ def board_file(read, tilemap, drop=()):
     for b in read["boards"]:
         if b.get("fit") != 2:
             continue
-        c = counts(b["tiles"])
+        c = counts(b.get("board") or b["tiles"])
         positions, no_vote, unread, unnamed = [], [], [], 0
         for i, ch in enumerate(b["tiles"]):
             t = None if i in drop else tilemap.get(str(i))
@@ -583,6 +664,10 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
         if not ok:
             continue
         stats["verified"].append(p["name"])
+        if not maps.get("store"):
+            log("do-senate-boards: map %s checks out over %d clean days; storing is off "
+                "(senate-tile-maps.json, \"store\")" % (p["name"], len(clean)))
+            continue
         for d in clean:
             if hand_read(d):
                 continue
@@ -601,7 +686,7 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
 
 # ---------------------------------------------------------------- run
 
-def read_day(conn, today, date, videos, read_video_=read_video, download_=download, log=print):
+def read_day(conn, today, date, videos, read_video_=read_video, download_=download, log=print, portraits=None):
     """Read one sitting day's videos and match its boards. Returns the read."""
     votes, _ = day_votes(conn, date)
     boards = []
@@ -613,9 +698,18 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
             if os.path.exists(path):
                 os.remove(path)
     pairs = match(boards, votes)
+    prints = [b[2] for b in boards if len(b) > 2]
+    seats = None
+    if prints and portraits is not None:
+        learn(prints, portraits)
+        seats = seating(prints, portraits)
+        if len(seats) < 32:
+            gap(conn, today, "vote board %s: %d of 32 tiles not identified by portrait" % (date, 32 - len(seats)))
     out = []
-    for i, (t, tl) in enumerate(boards):
-        b = {"t": round(t, 1), "tiles": tl}
+    for i, board in enumerate(boards):
+        t, tl = board[0], board[1]
+        # `tiles` is in portrait order, so a senator keeps one place whatever seat the board shows them in
+        b = {"t": round(t, 1), "board": tl, "tiles": by_portrait(tl, seats, len(portraits)) if seats else tl}
         if i in pairs:
             j, f = pairs[i]
             b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
@@ -629,12 +723,14 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
             date, len(loose), ", ".join(clock(b["t"]) for b in loose[:6])))
     log("  %s: %d boards read, %d matched of %d acta votes" % (
         date, len(boards), sum(1 for b in out if b.get("fit") == 2), len(votes)))
-    return {"date": date, "videos": [v for _, v in videos], "read_on": today, "boards": out}
+    return {"date": date, "videos": [v for _, v in videos], "read_on": today,
+            "seats": [seats.get(i) for i in range(32)] if seats else None, "boards": out}
 
 
 def run(conn, today, budget, max_days, lister=None, log=print, **kw):
     vids = channel_videos(lister)
     have = load_reads()
+    maps = load_maps()
     dates = [d for (d,) in conn.execute(
         "SELECT DISTINCT date FROM do_senate_actas WHERE date>=? AND parsed IS NOT NULL", (FIRST_DATE,))]
     todo = sorted((d for d in dates if d in vids and d not in have), reverse=True)
@@ -646,12 +742,15 @@ def run(conn, today, budget, max_days, lister=None, log=print, **kw):
             log(budget.disclose("sitting days", stats["read"]))
             break
         try:
-            r = read_day(conn, today, d, vids[d], log=log, **kw)
+            p = period_of(maps, d)
+            r = read_day(conn, today, d, vids[d], log=log,
+                         portraits=p.setdefault("portraits", []) if p else None, **kw)
         except (OSError, subprocess.SubprocessError, ValueError) as e:
             gap(conn, today, "vote board %s: video not read (%s)" % (d, str(e)[:160]))
             continue
         with open(os.path.join(READS, d + ".json"), "w", encoding="utf-8") as fh:
             fh.write(json.dumps(r, ensure_ascii=False, indent=1) + "\n")
+        save_maps(maps)
         have[d] = r
         conn.commit()
         stats["read"] += 1

@@ -619,15 +619,15 @@ route (thread "Find another route to Dominican Senate votes"):
   read again at 2 a second and its last frame kept, the boards matched in
   order to the day's acta votes (green = the acta's yes, live tiles = its
   present), the read saved under data/do/senate-boards/reads/ and the video
-  deleted. Tiles are seats: data/do/senate-tile-maps.json holds one map per
-  Senate, 2024-2028 seeded from 22 July (28 tiles; the 4 excused absentees'
-  tiles are left to the tool), 2020-2024 empty. The tool names a tile when one
-  senator is left who was roll-called on every day the tile was live and
-  whose stored votes agree with its colours; a day whose mapped tiles break
-  that is a gap and stores nothing. A map stores positions once three clean
-  days verify it. Boards go to data/do/senate-boards/<date>.json and into the
-  store as on 22 July ("Sí/No (tablero de votación)"); a hand-read day keeps
-  its own file.
+  deleted. Seats move: on 29
+  April 2025 the attendance does not fit the 22 July 2026 tile order, so a
+  tile is known by its picture (a 12x12 grey fingerprint against the known
+  portraits in data/do/senate-tile-maps.json, one set per Senate), never by
+  its number. Portraits are named from the 22 July read, else by attendance
+  and stored votes. **Storing is off** ("store": false in that file):
+  attendance cannot see two always-present senators swapped, so a person
+  checks a sitting first. Two sample sittings (29 April 2025, 5 July 2023)
+  were read before this: 26 of 28 boards fitted an acta vote exactly.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in
