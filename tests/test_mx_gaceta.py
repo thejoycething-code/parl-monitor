@@ -162,7 +162,7 @@ class PdfAnnex(unittest.TestCase):
     """A PDF Anexo III (25 November 2026, mx-annex-probe): read when it is not
     the proposiciones, a gap when it is."""
 
-    def run_day(self, title):
+    def run_day(self, title, pdf=None):
         conn = sqlite3.connect(":memory:")
         cs.ensure_schema(conn, ("mx",))
         issue = ('<a class="Anexo" href="/PDF/66/2026/jul/20260722-III.pdf">Anexo III</a> '
@@ -170,11 +170,11 @@ class PdfAnnex(unittest.TestCase):
         run = cs.Run("mx", conn, mock.Mock(), "2026-11-25", "2026-11-25",
                      mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
                      log=lambda *a: None)
-        client = mock.Mock()
+        client = mock.Mock(get_bytes=mock.Mock(return_value=b"%PDF"))
         with mock.patch.object(g.mxa, "anexos",
-                               return_value=[("III", "/PDF/66/2026/jul/20260722-III.pdf", title)]):
+                               return_value=[("III", "/PDF/66/2026/jul/20260722-III.pdf", title)]), \
+                mock.patch.object(g, "pdf_text", return_value=pdf or ""):
             g.read_proposiciones(run, client, {"2026-07-22": ("U", issue)})
-        client.get_bytes.assert_not_called()
         return conn, run
 
     def test_other_contents_are_read_not_a_gap(self):
@@ -183,10 +183,18 @@ class PdfAnnex(unittest.TestCase):
         reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
         self.assertEqual(reads, [("prop/2026-07-22", "Anexo III is not proposiciones", 0)])
 
-    def test_pdf_proposiciones_stay_a_gap(self):
+    def test_pdf_proposiciones_unrecognised_stay_a_gap(self):
         conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados")
         self.assertEqual(run.gaps, 1)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_record_reads").fetchone()[0], 0)
+
+    def test_pdf_proposiciones_are_read(self):
+        # 10 December 2026: the PDF-only anexos read through pypdf.
+        conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados",
+                                 pdf=PdfAnexo.TEXT)
+        self.assertEqual(run.gaps, 0)
+        reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
+        self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF)", 2)])
 
 
 class Backlog(unittest.TestCase):
@@ -349,6 +357,32 @@ class Wiring(unittest.TestCase):
     def test_edition_has_the_week_ahead(self):
         from src.editions import mx as ed
         self.assertIsNotNone(ed.COUNTRY.week_ahead)
+
+
+class PdfAnexo(unittest.TestCase):
+    """The PDF-only proposiciones anexos (10 December 2026)."""
+
+    TEXT = ("Gaceta Parlamentaria\n"
+            "Con punto de acuerdo, por el que se exhorta a la Secretaría de Salud a garantizar "
+            "la atención materna,\na cargo de la diputada Ana López Pérez, del Grupo "
+            "Parlamentario de Morena.\n"
+            "La que suscribe somete a consideración la siguiente proposición sobre el aborto.\n"
+            "Proposición con punto de acuerdo, relativo a la infraestructura carretera, suscrita "
+            "por el diputado Luis Gómez, del Grupo Parlamentario del PAN.\n"
+            "El suscrito expone las carreteras.\n")
+
+    def test_split_at_each_heading_with_asker_and_party(self):
+        got = g.pdf_proposiciones(self.TEXT, "2023-07-21", "https://x/a.pdf")
+        self.assertEqual(len(got), 2)
+        self.assertEqual(got[0]["asker"], "Ana López Pérez")
+        self.assertEqual(got[0]["party"], "Morena")
+        self.assertIn("aborto", got[0]["text"])
+        self.assertNotIn("carreteras", got[0]["text"])
+        self.assertEqual(got[1]["party"], "PAN")
+
+    def test_no_heading_is_nothing(self):
+        self.assertEqual(g.pdf_proposiciones("Programa de trabajo de la comisión", "2023-07-21", "u"), [])
+        self.assertEqual(g.pdf_text(b"not a pdf"), "")
 
 
 if __name__ == "__main__":

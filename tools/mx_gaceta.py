@@ -194,6 +194,50 @@ def proposiciones(page, date, url):
     return out
 
 
+# PDF-ONLY ANEXOS (10 December 2026, the 2018-24 backfill): five day issues
+# (2018-10-15, 2020-03-26, 2020-03-31, 2021-11-25, 2023-07-21) carry their
+# proposiciones anexo as a PDF only. Its text (pypdf) is split at each heading
+# "(Proposición) con punto de acuerdo ..., a cargo/suscrita del diputado X, del
+# Grupo Parlamentario de Y." and read like the HTML. No heading found: the gap
+# stays, "PDF text layout not recognised"; a PDF with no text layer the same.
+PDF_HEADING = re.compile(
+    r"(?m)^\s*((?:\d+\.\s*)?(?:Proposici[oó]n\s+)?[Cc]on\s+punto\s+de\s+acuerdo\b.{10,900}?"
+    r"(?:a\s+cargo|suscrita|presentada)\s+(?:de|del|de\s+la|de\s+los|de\s+las|por)\b.{3,300}?"
+    r"(?:Grupo\s+Parlamentario|Partido)\b[^.\n]*(?:\n[^.\n]*)?\.)", re.S)
+
+
+def pdf_text(data):
+    """The words of a PDF, or '' (never raises)."""
+    try:
+        import io
+        import logging
+        import pypdf
+        logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+        reader = pypdf.PdfReader(io.BytesIO(data))
+        return "\n".join((pg.extract_text() or "") for pg in reader.pages)
+    except Exception:                                   # noqa: BLE001
+        return ""
+
+
+def pdf_proposiciones(text, date, url):
+    """[{n, title, text, asker, party, url}] from a PDF anexo's text."""
+    heads = list(PDF_HEADING.finditer(text or ""))
+    out = []
+    for i, m in enumerate(heads):
+        title = " ".join(re.sub(r"^\s*\d+\.\s*", "", m.group(1)).split())
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+        body = " ".join(text[m.end():end].split())
+        pm = PRESENTER.search(title)
+        asker = party = None
+        if pm:
+            asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "", pm.group(1).strip(),
+                           flags=re.I)
+            party = (pm.group(2) or "").strip().rstrip(".") or None
+        out.append({"n": i + 1, "title": title, "text": body, "asker": asker, "party": party,
+                    "url": url, "date": date})
+    return out
+
+
 def sub_pages(page, code="III"):
     """The per-group pages an Anexo III (or the proposiciones anexo `code`)
     lists: [(code, href, title)]."""
@@ -244,7 +288,31 @@ def read_proposiciones(run, client, issues, wl=None):
                 # Gaceta's lists). No proposiciones to read: the day is read.
                 run.read(doc_id, "questions", iso, "Anexo III is not proposiciones", 0, 0, 0)
                 continue
-            run.gap("proposiciones of {0}: Anexo III is a PDF ({1})".format(iso, href[-30:]))
+            try:
+                data = client.get_bytes(BASE + href, FEED, "gaceta-{0}-{1}-pdf".format(iso, code))
+            except FetchError as exc:
+                run.gap("proposiciones of {0}: PDF anexo unreadable: {1}".format(iso, str(exc)[:100]))
+                continue
+            got = pdf_proposiciones(pdf_text(data), iso, BASE + href)
+            if not got:
+                run.gap("proposiciones of {0}: Anexo III is a PDF ({1}); PDF text layout not "
+                        "recognised (the file is in the raw archive)".format(iso, href[-30:]))
+                continue
+            n = matched = chars = 0
+            for prop in got:
+                n += 1
+                chars += len(prop["text"])
+                m = cs.classify_question(run.taxes, prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
+                if not m:
+                    continue
+                matched += 1
+                run.question({"question_id": "{0}/prop/{1}-pdf#{2}".format(mxa.leg_of(iso), iso, prop["n"]),
+                              "kind": "proposicion", "date": iso, "title": prop["title"],
+                              "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
+                              "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
+            run.read(doc_id, "questions", iso, "Anexo III (PDF)", n, matched, chars)
+            run.log("  mx-gaceta: proposiciones of {0}: {1} read from the PDF anexo, {2} on our "
+                    "ground".format(iso, n, matched))
             continue
         pages = []
         try:
