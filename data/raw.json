@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 91109315,
+      "bytes": 118544905,
       "feeds": [
         "attendance",
         "cl-agenda",
@@ -6117,16 +6117,17 @@
         "pl-regional-agenda",
         "pl-regions",
         "pl-rollcalls",
+        "sv-rollcalls",
         "uncal",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 2952,
-      "parts": 9,
+      "files": 3066,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-10T13:09:48Z",
-      "sha256": "124aaaf9dc5dcb9c7d60d81030fcf304321e59f7aa2784e41e7e5eb9c42d774b"
+      "published_utc": "2026-12-10T13:24:11Z",
+      "sha256": "428e0c791167cb0f59142d702ce2ca8a252a828f9d036db69a9365dbafae8adb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
