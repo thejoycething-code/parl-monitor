@@ -1057,17 +1057,22 @@ SPEECHES.append(
                                                    "--budget-seconds", B], 670),
          hosts=("data.niassembly.gov.uk",)))
 SPEECHES.append(
-    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...)",
-         "2017-06-27",
+    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...; the 14th's /14/cri/ pages)",
+         "2012-06-26",
          "fr_chamber --only speeches --term L walks each session's sittings (60 a run, said when "
          "capped). Asked 23 October 2026: the 15th's comptes rendus are at the same address "
-         "(CRSANR5L15S2018O1N100), the 14th's are not (404), so the plan starts with the 15th; "
+         "(CRSANR5L15S2018O1N100), the 14th's are not (404): the 14th is read from its sitting pages "
+         "(www.assemblee-nationale.fr/14/cri/<session>/<page>.asp, src/fr_cri14.py, 10 December 2026); "
          "www.assemblee-nationale.fr's robots.txt disallows /opendata/, not /dyn/opendata/.",
          periods=tuple(Period("leg-{0}".format(leg), s0, e0,
                               ("tools/fr_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 1000)
                        for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
-                                           (15, "2017-06-27", "2022-06-21"))),
+                                           (15, "2017-06-27", "2022-06-21"),
+                                           # 10 December 2026: the 14th from its sitting
+                                           # pages, /14/cri/<session>/<page>.asp
+                                           # (src/fr_cri14.py), 2 s apart
+                                           (14, "2012-06-26", "2017-06-20"))),
          hosts=("www.assemblee-nationale.fr",)))
 SPEECHES.append(
     Plan("hr", "speeches", "ready", "Sabor transcripts (e-Doc fonogrami), walked down by id", "2003",
