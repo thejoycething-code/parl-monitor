@@ -6089,11 +6089,12 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 142652843,
+      "bytes": 142688238,
       "feeds": [
         "ar-hcdn-supplied",
         "ar-wayback-votes",
         "attendance",
+        "au-tas-wayback",
         "cl-agenda",
         "cl-bcn",
         "cl-govdocs",
@@ -6127,11 +6128,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 4637,
-      "parts": 13,
+      "files": 4642,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-10T15:20:16Z",
-      "sha256": "3fcec28adf9c5fbecaf73d518caf848e7dfcbc8ba5bb3d47b9242f076ce2dace"
+      "published_utc": "2026-12-10T16:27:04Z",
+      "sha256": "c97f3c4b7c784e4a31b1f3382ac6b421c1a195d570f21d9431fa0fb7754755b6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
