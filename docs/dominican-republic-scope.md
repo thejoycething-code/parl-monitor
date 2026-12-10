@@ -607,6 +607,27 @@ route (thread "Find another route to Dominican Senate votes"):
   writes 702 positions, 450 new and 252 confirming deduced rows, with none
   contradicted (487, 307 and 180 before the last 8 tiles were named). A contradiction, or a name off the day's roll calls, would
   be a gap.
+- **Every sitting's vote board** (10 December 2026; Chris: "keep going
+  across all threads to solve gaps"). tools/do_senate_boards.py, run by hand
+  on the Mini (jobs/do-senate-boards.sh), scales the 22 July read to every
+  sitting since April 2022. The Senate's channel (UC5wG3-R0EpUwbbgqLERXQyQ)
+  carries a sitting video for 247 of the 262 DSpace actas from 2022 on (210
+  by session number and date, 37 by date only; the 15 without are mostly the
+  27 February and 16 August ceremonial sittings). Per day: the video (at most
+  480p, the read being exact at 480x270 on the 22 July boards) is downloaded
+  to the SSD, its keyframes scanned for the board, each run of board frames
+  read again at 2 a second and its last frame kept, the boards matched in
+  order to the day's acta votes (green = the acta's yes, live tiles = its
+  present), the read saved under data/do/senate-boards/reads/ and the video
+  deleted. Tiles are seats: data/do/senate-tile-maps.json holds one map per
+  Senate, 2024-2028 seeded from 22 July (28 tiles; the 4 excused absentees'
+  tiles are left to the tool), 2020-2024 empty. The tool names a tile when one
+  senator is left who was roll-called on every day the tile was live and
+  whose stored votes agree with its colours; a day whose mapped tiles break
+  that is a gap and stores nothing. A map stores positions once three clean
+  days verify it. Boards go to data/do/senate-boards/<date>.json and into the
+  store as on 22 July ("Sí/No (tablero de votación)"); a hand-read day keeps
+  its own file.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in

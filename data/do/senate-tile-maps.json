@@ -1,0 +1,164 @@
+{
+ "about": "Which senator each of the vote board's 32 tiles (row by row, 0-31) shows, one map per Senate. Read by tools/do_senate_boards.py, which names the tiles left empty by attendance and stored votes, and checks every tile against each sitting's roll calls ('checked'). Hand edits are fine: the tool only adds tiles.",
+ "periods": [
+  {
+   "name": "2024-2028",
+   "from": "2024-08-16",
+   "to": "2028-08-15",
+   "tiles": {
+    "0": {
+     "name": "Ricardo De Los Santos Polanco",
+     "confidence": "high",
+     "how": "22 July 2026 read: presiding officer throughout"
+    },
+    "2": {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "confidence": "high",
+     "how": "22 July 2026 read: woman present from the opening roll; the other, Ortiz Diloné, is captioned"
+    },
+    "3": {
+     "name": "Aracelis Villanueva Figueroa",
+     "confidence": "high",
+     "how": "22 July 2026 read: late arrival 3:30 p.m.; only other woman"
+    },
+    "6": {
+     "name": "Moisés Ayala Pérez",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to his on-screen caption"
+    },
+    "7": {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face; arrived 3:24"
+    },
+    "8": {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face; arrived 3:37"
+    },
+    "10": {
+     "name": "Jonhson Encarnación Díaz",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "11": {
+     "name": "Julito Fulcar Encarnación",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "12": {
+     "name": "Carlos Manuel Gómez Ureña",
+     "confidence": "high",
+     "how": "22 July 2026 read: the one arrival between votes 004 and 005 (3:56 p.m.)"
+    },
+    "13": {
+     "name": "Pedro Antonio Tineo Núñez",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to his caption"
+    },
+    "14": {
+     "name": "Gustavo Lara Salazar",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face; arrived 4:53"
+    },
+    "15": {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "16": {
+     "name": "María Mercedes Ortiz Diloné",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face"
+    },
+    "17": {
+     "name": "Dagoberto Rodríguez Adames",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "18": {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "19": {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "20": {
+     "name": "Manuel María Rodríguez Ortega",
+     "confidence": "high",
+     "how": "22 July 2026 read: arrival timing: last unplaced late arrival (4:58)"
+    },
+    "21": {
+     "name": "Franklin Martín Romero Morillo",
+     "confidence": "medium",
+     "how": "22 July 2026 read: arrived with Zorrilla between votes 003 and 004; face matched to caption"
+    },
+    "22": {
+     "name": "Andrés Guillermo Lama Pérez",
+     "confidence": "medium",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "23": {
+     "name": "Secundino Velázquez Pimentel",
+     "confidence": "high",
+     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+    },
+    "24": {
+     "name": "Alexis Victoria Yeb",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to caption"
+    },
+    "25": {
+     "name": "Santiago José Zorrilla",
+     "confidence": "medium",
+     "how": "22 July 2026 read: arrived with Romero between votes 003 and 004; face matched to caption"
+    },
+    "26": {
+     "name": "Ramón Rogelio Genao Durán",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face; arrived 5:00"
+    },
+    "27": {
+     "name": "Casimiro Antonio Marte Familia",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to caption"
+    },
+    "28": {
+     "name": "Félix Ramón Bautista Rosario",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to caption"
+    },
+    "29": {
+     "name": "Eduard Alexis Espiritusanto Castillo",
+     "confidence": "medium",
+     "how": "22 July 2026 read: face matched to caption"
+    },
+    "30": {
+     "name": "Omar Leonel Fernández Domínguez",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face"
+    },
+    "31": {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "confidence": "high",
+     "how": "22 July 2026 read: caption face; arrived 3:31"
+    }
+   },
+   "checked": {
+    "days": 3,
+    "clean": 3,
+    "broken": 0,
+    "verified": true
+   }
+  },
+  {
+   "name": "2020-2024",
+   "from": "2022-04-01",
+   "to": "2024-08-15",
+   "tiles": {}
+  }
+ ]
+}

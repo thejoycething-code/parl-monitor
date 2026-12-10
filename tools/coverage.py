@@ -1501,6 +1501,9 @@ ON_DEMAND = {
     "Peru SICR votes backfill": "Mac Mini only, by hand (jobs/pe-votes-backfill.sh, 9 December 2026): "
                                 "Peru's plenary votes 2006-2026 read from the SICR's scanned PDFs "
                                 "(tools/pe_sicr_votes.py, Tesseract)",
+    "Dominican Senate vote boards backfill": "Mac Mini only, by hand (jobs/do-senate-boards.sh, "
+                                             "10 December 2026): per-senator positions read from the "
+                                             "Senate's broadcast vote board, every sitting since April 2022",
     "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
                                         "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
                                         "Machine's copies of the Chamber's vote pages",

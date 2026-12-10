@@ -1,0 +1,672 @@
+#!/usr/bin/env python3
+"""The Dominican Senate's electronic vote board, read from every sitting's
+broadcast since the voting system came in (April 2022), for the per-senator
+positions the actas do not print.
+
+    python3 tools/do_senate_boards.py [--db PATH] [--budget-seconds S] [--max-days N]
+    python3 tools/do_senate_boards.py --apply-only        # maps and board files only, no video
+
+WHY (10 December 2026). Chris: "keep going across all threads to solve gaps";
+the coordinator's brief scales the 22 July 2026 read (PR 956, PR 972) to every
+sitting with electronic voting, to fill the per-senator vote gap of the ~260
+DSpace actas.
+
+THE BOARD. After each electronic vote the Senate's broadcast shows a grid of
+32 photo tiles (4 rows of 8), each with a coloured bar: green Sí, red No,
+yellow not voted when the board closed, none (greyed tile) absent. The board
+prints no names. Its geometry is fixed (1920x1080 reference: tile column c at
+x = 38 + 229.6c, bars sampled 95 px in, rows at y = 337, 547, 757, 967), so a
+frame at any 16:9 size is read by scaling. A tile the sign-language
+interpreter's box covers reads "?" and is never a position.
+
+PER SITTING DAY (a date with an acta in the store and a sitting video on the
+Senate's channel, matched by the title's date and session number):
+  1. the video (video only, at most 480p: the read is exact at 480x270 on the
+     22 July boards) is downloaded to the SSD (~/runner/do-senate-boards-video);
+  2. its keyframes are scanned for the grid; each run of grid frames is read
+     again at 2 frames a second, and the run's LAST grid frame is the board as
+     it closed;
+  3. the boards are matched, in order, to the day's acta votes: a board is that
+     vote's only when its green count is the acta's yes count and its live
+     tiles (green, red, yellow) are the acta's present count;
+  4. the read is saved to data/do/senate-boards/reads/<date>.json, and the
+     video deleted.
+A board that matches no vote, or matches the yes count but not the present
+count, is a gap.
+
+NAMES (data/do/senate-tile-maps.json). Tiles are seats, so one map per
+Senate (2020-2024, 2024-2028). The 2024-2028 map starts from the 22 July
+2026 read. A tile is then named, or checked, by attendance: a live tile's
+senator must be on one of that day's roll calls (opening, late arrivals,
+final), and a vote the store already holds by name (a sheet, a press report,
+a deduction) must agree with the tile's colour. A tile with one candidate left
+after every day read is named ("medium", "attendance over N sittings"). A day
+whose mapped tiles break that rule is a gap and stores nothing; a map is
+VERIFIED, and stores positions, once three clean days and no more than one
+day in ten break it.
+
+STORE. For each clean day of a verified map the boards are written to
+data/do/senate-boards/<date>.json in the PR 956 form, and the day's actas are
+re-stored through tools/do_senate_actas.apply_boards: "Sí/No (tablero de
+votación)", below a vote sheet, over deduced and press rows in place, never a
+delete. A day with a hand-read board file (no "generated_by") is left to it.
+
+Exit 3 when days remain or gaps. The Mac Mini only (jobs/do-senate-boards.sh).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+FEED = "do-senate-boards"
+CHANNEL = "UC5wG3-R0EpUwbbgqLERXQyQ"         # Senado de la República Dominicana
+FIRST_DATE = "2022-04-01"                     # the electronic voting system
+BOARDS = os.path.join(ROOT, "data", "do", "senate-boards")
+READS = os.path.join(BOARDS, "reads")
+MAPS = os.path.join(ROOT, "data", "do", "senate-tile-maps.json")
+VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or os.path.expanduser("~/runner/do-senate-boards-video")
+GAPS_EXIT = 3
+
+W, H = 480, 270                               # frames are read at this size
+REF_W = 1920
+XS = [38 + 229.6 * c + 95 for c in range(8)]
+YS = [337, 547, 757, 967]
+LIVE = "GRY"
+RUN_GAP_S = 60                                # grid frames further apart start a new board
+MIN_CLEAN_DAYS = 3
+
+MESES = {m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre "
+                                         "octubre noviembre diciembre".split())}
+MONTHS = {m: i + 1 for i, m in enumerate("january february march april may june july august september "
+                                          "october november december".split())}
+
+
+# ---------------------------------------------------------------- the frame
+
+def points(w=W, h=H):
+    """The 32 bar sample points at frame size w x h, tile order (row by row)."""
+    s = w / REF_W
+    return [(int(round(x * s)), int(round(y * s))) for y in YS for x in XS]
+
+
+def colour(r, g, b):
+    if r > 200 and g > 200 and b > 200:
+        return "."                            # no bar: absent
+    if g > 150 and r < 140:
+        return "G"
+    if r > 200 and g > 180 and b < 140:
+        return "Y"
+    if r > 170 and g < 110:
+        return "R"
+    return "?"
+
+
+def tiles(raw, w=W, h=H):
+    """The board's 32 bars from one rgb24 frame: a 32-character string of
+    G, R, Y, "." (absent) and "?" (unreadable)."""
+    out = []
+    for x, y in points(w, h):
+        px = []
+        for dy in (-1, 0, 1):
+            for dx in (-6, -3, 0, 3, 6):
+                xx, yy = min(max(x + dx, 0), w - 1), min(max(y + dy, 0), h - 1)
+                i = (yy * w + xx) * 3
+                px.append(raw[i:i + 3])
+        med = [sorted(p[k] for p in px)[len(px) // 2] for k in range(3)]
+        out.append(colour(*med))
+    return "".join(out)
+
+
+def is_grid(t):
+    """A board frame: nearly every tile reads, and enough of them are live."""
+    return sum(c in LIVE + "." for c in t) >= 28 and sum(c in LIVE for c in t) >= 10
+
+
+def counts(t):
+    return {"yes": t.count("G"), "no": t.count("R"), "no_vote": t.count("Y"), "unread": t.count("?")}
+
+
+# ---------------------------------------------------------------- the video
+
+def _ffmpeg():
+    for p in (shutil.which("ffmpeg"), "/opt/homebrew/bin/ffmpeg"):
+        if p and os.path.exists(p):
+            return p
+    raise OSError("ffmpeg isn't installed")
+
+
+def _ffprobe():
+    for p in (shutil.which("ffprobe"), "/opt/homebrew/bin/ffprobe"):
+        if p and os.path.exists(p):
+            return p
+    raise OSError("ffprobe isn't installed")
+
+
+def frames(path, start=None, length=None, fps=None, keyframes=False):
+    """(seconds, rgb24 frame at W x H) from the video. keyframes: every
+    keyframe, timed by ffprobe; else `fps` frames a second from `start`."""
+    vf = "scale=%d:%d" % (W, H)
+    cmd = [_ffmpeg(), "-v", "error"]
+    if keyframes:
+        times = [float(x) for x in subprocess.run(
+            [_ffprobe(), "-v", "error", "-skip_frame", "nokey", "-select_streams", "v:0", "-show_entries",
+             "frame=pts_time", "-of", "csv=p=0", path], capture_output=True, text=True,
+            check=True).stdout.split() if x.strip() not in ("", "N/A")]
+        cmd += ["-skip_frame", "nokey", "-i", path, "-vsync", "0"]
+    else:
+        times = None
+        cmd += ["-ss", "%.2f" % max(start, 0), "-i", path, "-t", "%.2f" % length]
+        vf = "fps=%g,%s" % (fps, vf)
+    cmd += ["-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stdin=subprocess.DEVNULL)
+    size, i = W * H * 3, 0
+    try:
+        while True:
+            raw = proc.stdout.read(size)
+            if len(raw) < size:
+                break
+            t = times[i] if times is not None and i < len(times) else (
+                None if times is not None else max(start, 0) + i / fps)
+            i += 1
+            if t is not None:
+                yield t, raw
+    finally:
+        proc.stdout.close()
+        proc.wait()
+
+
+def runs(times, gap=RUN_GAP_S):
+    """Grid keyframe times -> [(first, last)] runs."""
+    out = []
+    for t in sorted(times):
+        if out and t - out[-1][1] <= gap:
+            out[-1][1] = t
+        else:
+            out.append([t, t])
+    return [tuple(r) for r in out]
+
+
+def closing_boards(seq):
+    """From (t, tiles) frames in time order, the board as each run of grid
+    frames closed: the last grid frame before a non-grid stretch."""
+    out, last = [], None
+    for t, tl in seq:
+        if is_grid(tl):
+            last = (t, tl)
+        elif last is not None:
+            out.append(last)
+            last = None
+    if last is not None:
+        out.append(last)
+    return out
+
+
+def read_video(path, frame_source=frames):
+    """[(seconds, tiles)]: every board as it closed, in time order."""
+    grid = [t for t, raw in frame_source(path, keyframes=True) if is_grid(tiles(raw))]
+    boards = []
+    for a, b in runs(grid):
+        seq = [(t, tiles(raw)) for t, raw in frame_source(path, start=a - 4, length=b - a + 24, fps=2)]
+        boards += closing_boards(seq)
+    out = []
+    for t, tl in boards:              # the same board seen twice in a row is one board
+        if out and out[-1][1] == tl and t - out[-1][0] < 120:
+            out[-1] = (t, tl)
+        else:
+            out.append((t, tl))
+    return out
+
+
+# ---------------------------------------------------------------- listing
+
+def _norm(s):
+    return unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+
+
+def title_sitting(title):
+    """(ISO date, session number) from a sitting video's title, or None.
+    'Transmision en vivo de la sesión No. 0126, Miércoles 22 de julio del 2026';
+    'Live stream of session No. 0150, Friday, December 4, 2026'."""
+    t = _norm(title)
+    n = re.search(r"(?:sesion|session)\D{0,12}?(\d{1,5})\b", t)
+    m = re.search(r"(\d{1,2})\s+de\s+([a-z]+)\s+(?:de|del)?\s*(\d{4})", t)
+    d = None
+    if m and m.group(2) in MESES:
+        d = "%s-%02d-%02d" % (m.group(3), MESES[m.group(2)], int(m.group(1)))
+    else:
+        m = re.search(r"([a-z]+)\s+(\d{1,2}),\s*(\d{4})", t)
+        if m and m.group(1) in MONTHS:
+            d = "%s-%02d-%02d" % (m.group(3), MONTHS[m.group(1)], int(m.group(2)))
+    if not d or not n:
+        return None
+    return d, int(n.group(1))
+
+
+def channel_videos(lister=None):
+    """{date: [(session number, video id)]} for the Senate's sitting videos."""
+    if lister is None:
+        from src import es_youtube as yt
+
+        def lister():
+            out = []
+            for tab in ("streams", "videos"):
+                text = yt._run(["--flat-playlist", "--print", "%(id)s\t%(title)s",
+                                "https://www.youtube.com/channel/%s/%s" % (CHANNEL, tab)], timeout=900, lang="es")
+                out += [tuple(x.split("\t", 1)) for x in text.splitlines() if "\t" in x]
+            return out
+    out = {}
+    for vid, title in lister():
+        got = title_sitting(title)
+        if got and got[0] >= FIRST_DATE:
+            out.setdefault(got[0], [])
+            if (got[1], vid) not in out[got[0]]:
+                out[got[0]].append((got[1], vid))
+    for d in out:
+        out[d].sort()
+    return out
+
+
+def download(vid, dest_dir=None):
+    from src import es_youtube as yt
+    dest_dir = dest_dir or VIDEO_DIR
+    os.makedirs(dest_dir, exist_ok=True)
+    out = os.path.join(dest_dir, vid + ".%(ext)s")
+    yt._run(["-f", "bv*[height<=480]/b[height<=480]", "-o", out, "--no-part",
+             "https://www.youtube.com/watch?v=" + vid], timeout=3600)
+    for fn in os.listdir(dest_dir):
+        if fn.startswith(vid + "."):
+            return os.path.join(dest_dir, fn)
+    raise OSError("yt-dlp left no file for " + vid)
+
+
+# ---------------------------------------------------------------- matching
+
+def day_votes(conn, date):
+    """[(acta, vote n, yes, present)] for the day's stored actas, in order,
+    and the day's roll calls as {member key: name} (or None when a roll call
+    did not parse to its printed count)."""
+    from src import do_senate_actas as sa
+    votes, rolled, complete = [], {}, True
+    rows = conn.execute("SELECT acta, parsed FROM do_senate_actas WHERE date=? AND parsed IS NOT NULL",
+                        (date,)).fetchall()
+    seen = set()
+    for acta, parsed in sorted(rows, key=lambda r: int(r[0])):
+        if acta in seen:                   # a re-upload of the same acta
+            continue
+        seen.add(acta)
+        a = json.loads(parsed)
+        complete = complete and sa.complete(a)
+        for n in (a.get("opening") or []) + (a.get("late") or []) + (a.get("final") or []):
+            rolled.setdefault(sa.member_key(n), n)
+        for v in sa.resolve(a):
+            votes.append((acta, v["n"], v["yes"], v.get("present")))
+    return votes, (rolled if complete else None)
+
+
+def fits(board, vote):
+    c = counts(board)
+    live = c["yes"] + c["no"] + c["no_vote"]
+    yes, present = vote[2], vote[3]
+    if c["yes"] != yes:
+        return 0
+    if present is None or live <= present <= live + c["unread"]:
+        return 2
+    return 1                                  # the yes count only: a gap, never stored
+
+
+def match(boards, votes):
+    """Order-preserving best pairing of boards to votes, as a sequence
+    alignment: a fitting pair scores, a board and a vote passed over together
+    score a little (so where two votes in a row carry the same yes count, the
+    board stays in step with its own vote rather than sliding onto the
+    other), and a board or a vote passed over alone scores nothing. Returns
+    {board index: (vote index, fit)} for fits of 1 or 2."""
+    nb, nv = len(boards), len(votes)
+    best = [[0.0] * (nv + 1) for _ in range(nb + 1)]
+    for i in range(nb - 1, -1, -1):
+        for j in range(nv - 1, -1, -1):
+            f = fits(boards[i][1], votes[j])
+            best[i][j] = max(best[i + 1][j], best[i][j + 1], (f * 10 + 1 if f else 0.1) + best[i + 1][j + 1])
+    out, i, j = {}, 0, 0
+    while i < nb and j < nv:
+        f = fits(boards[i][1], votes[j])
+        if abs(best[i][j] - ((f * 10 + 1 if f else 0.1) + best[i + 1][j + 1])) < 1e-9:
+            if f:
+                out[i] = (j, f)
+            i, j = i + 1, j + 1
+        elif abs(best[i][j] - best[i + 1][j]) < 1e-9:
+            i += 1
+        else:
+            j += 1
+    return out
+
+
+# ---------------------------------------------------------------- maps
+
+def load_maps(path=None):
+    with open(path or MAPS, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def save_maps(maps, path=None):
+    with open(path or MAPS, "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(maps, ensure_ascii=False, indent=1) + "\n")
+
+
+def period_of(maps, date):
+    for p in maps["periods"]:
+        if p["from"] <= date <= p["to"]:
+            return p
+    return None
+
+
+def load_reads(path=None):
+    path = path or READS
+    out = {}
+    if os.path.isdir(path):
+        for fn in sorted(os.listdir(path)):
+            if fn.endswith(".json"):
+                with open(os.path.join(path, fn), encoding="utf-8") as fh:
+                    r = json.load(fh)
+                out[r["date"]] = r
+    return out
+
+
+def known_positions(conn):
+    """{(division key, member key): 'SI'|'NO'} the store holds by name from
+    anything but a board."""
+    out = {}
+    for key, mk, pos, label in conn.execute(
+            "SELECT division_key, member_key, position, label FROM do_votes WHERE division_key LIKE 'sen/%'"):
+        if "tablero" in (label or "") or pos not in ("SI", "NO", "NOT_YES"):
+            continue
+        out[(key, mk)] = "SI" if pos == "SI" else "NO"
+    return out
+
+
+def _mk(name):
+    from src import do_senate_actas as sa
+    return sa.member_key(name)
+
+
+def day_conflicts(read, tilemap, rolled, known):
+    """The mapped tiles that break the rules on one day: a live tile whose
+    senator was on no roll call, or a colour against a vote the store holds
+    by name."""
+    from tools.do_senate_actas import division_key, senator_key
+    bad = []
+    for b in read["boards"]:
+        if not b.get("vote") or b.get("fit") != 2:
+            continue
+        key = division_key(read["date"], b["acta"], b["vote"])
+        for i, c in enumerate(b["tiles"]):
+            name = (tilemap.get(str(i)) or {}).get("name")
+            if not name or c not in LIVE:
+                continue
+            if rolled is not None and _mk(name) not in rolled:
+                bad.append("tile %d (%s) live, not on the roll calls" % (i, name))
+            k = known.get((key, senator_key(name)))
+            if c in "GR" and k and (k == "SI") != (c == "G"):
+                bad.append("tile %d (%s) %s, the store has %s on %s" % (i, name, c, k, key))
+    return sorted(set(bad))
+
+
+def solve(period, days, known):
+    """Name the period's unnamed tiles by elimination over the days read:
+    `days` is [(read, rolled)]. A tile keeps the senators who were roll-called
+    on every day it was live and whose stored votes agree with its colours;
+    one left and live on three days or more: named. Returns the tiles named."""
+    from tools.do_senate_actas import division_key, senator_key
+    tilemap = period.setdefault("tiles", {})
+    names = {}
+    for _, rolled in days:
+        for mk, n in (rolled or {}).items():
+            names.setdefault(mk, n)
+    named_now = []
+    while True:
+        taken = {_mk(v["name"]) for v in tilemap.values()}
+        progress = False
+        for i in range(32):
+            if str(i) in tilemap:
+                continue
+            cands = {mk for mk in names if mk not in taken}
+            live_days = 0
+            for read, rolled in days:
+                live = any(b["tiles"][i] in LIVE for b in read["boards"] if b.get("fit") == 2)
+                if not live:
+                    continue
+                live_days += 1
+                if rolled is not None:
+                    cands &= set(rolled)
+                for b in read["boards"]:
+                    if b.get("fit") != 2 or b["tiles"][i] not in "GR":
+                        continue
+                    key = division_key(read["date"], b["acta"], b["vote"])
+                    for mk in list(cands):
+                        k = known.get((key, "sen/" + mk.replace(" ", "-")))
+                        if k and (k == "SI") != (b["tiles"][i] == "G"):
+                            cands.discard(mk)
+            if len(cands) == 1 and live_days >= MIN_CLEAN_DAYS:
+                mk = cands.pop()
+                tilemap[str(i)] = {"name": names[mk], "confidence": "medium",
+                                   "how": "attendance and stored votes over %d sittings" % live_days}
+                named_now.append(i)
+                progress = True
+        if not progress:
+            return named_now
+
+
+def verify(period, days, known):
+    """(verified, clean dates, broken {date: [reasons]})."""
+    clean, broken = [], {}
+    for read, rolled in days:
+        bad = day_conflicts(read, period.get("tiles") or {}, rolled, known)
+        if bad:
+            broken[read["date"]] = bad
+        else:
+            clean.append(read["date"])
+    ok = len(clean) >= MIN_CLEAN_DAYS and len(broken) * 10 <= len(clean) + len(broken)
+    return ok, clean, broken
+
+
+# ---------------------------------------------------------------- store
+
+def hand_read(date, path=None):
+    p = os.path.join(path or BOARDS, date + ".json")
+    if not os.path.exists(p):
+        return False
+    with open(p, encoding="utf-8") as fh:
+        return not json.load(fh).get("generated_by")
+
+
+def clock(s):
+    s = int(s)
+    return "%d:%02d:%02d" % (s // 3600, s % 3600 // 60, s % 60)
+
+
+def board_file(read, tilemap):
+    """The day's board file in the PR 956 form, from the read and the map."""
+    from tools.do_senate_actas import division_key
+    boards = {}
+    for b in read["boards"]:
+        if b.get("fit") != 2:
+            continue
+        c = counts(b["tiles"])
+        positions, no_vote, unread, unnamed = [], [], [], 0
+        for i, ch in enumerate(b["tiles"]):
+            t = tilemap.get(str(i))
+            if ch in LIVE + "?" and not t:
+                unnamed += ch in LIVE
+                continue
+            if not t:
+                continue
+            if ch in "GR":
+                positions.append({"name": t["name"], "position": "SI" if ch == "G" else "NO",
+                                  "confidence": t.get("confidence", "medium")})
+            elif ch == "Y":
+                no_vote.append(t["name"])
+            elif ch == "?":
+                unread.append(t["name"])
+        boards[division_key(read["date"], b["acta"], b["vote"])] = {
+            "video_time": clock(b["t"]), "board_yes": c["yes"], "board_no": c["no"], "board_no_vote": c["no_vote"],
+            "positions": positions, "no_vote": no_vote, "unread": unread, "unnamed_tiles": unnamed}
+    return {"source": "https://www.youtube.com/watch?v=" + ",".join(read["videos"]), "date": read["date"],
+            "read_on": read["read_on"], "generated_by": "tools/do_senate_boards.py",
+            "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); "
+                      "tiles named from data/do/senate-tile-maps.json.",
+            "boards": boards}
+
+
+def gap(conn, today, detail):
+    conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)", (today, FEED, detail))
+
+
+def apply(conn, today, reads=None, maps=None, log=print, write=True):
+    """Name tiles, check each day, write the board files of the clean days of
+    verified maps and re-store their actas. Returns stats."""
+    from tools import do_senate_actas as tool
+    reads = load_reads() if reads is None else reads
+    maps = load_maps() if maps is None else maps
+    known = known_positions(conn)
+    stats = {"named": 0, "verified": [], "days_written": 0, "broken": 0}
+    written = {}
+    for p in maps["periods"]:
+        days = []
+        for d, r in sorted(reads.items()):
+            if p["from"] <= d <= p["to"]:
+                days.append((r, day_votes(conn, d)[1]))
+        if not days:
+            continue
+        stats["named"] += len(solve(p, days, known))
+        ok, clean, broken = verify(p, days, known)
+        p["checked"] = {"days": len(days), "clean": len(clean), "broken": len(broken), "verified": ok}
+        stats["broken"] += len(broken)
+        for d, why in broken.items():
+            gap(conn, today, "vote board %s: the tile map breaks (%s); nothing stored" % (d, "; ".join(why[:3])))
+        if not ok:
+            continue
+        stats["verified"].append(p["name"])
+        for d in clean:
+            if hand_read(d):
+                continue
+            written[d] = board_file(reads[d], p["tiles"])
+    if write:
+        save_maps(maps)
+        for d, f in written.items():
+            with open(os.path.join(BOARDS, d + ".json"), "w", encoding="utf-8") as fh:
+                fh.write(json.dumps(f, ensure_ascii=False, indent=1) + "\n")
+    stats["days_written"] = len(written)
+    if written:
+        boards = {k: v for d, f in written.items() for k, v in f["boards"].items()}
+        tool.apply_boards(conn, today, tool.load_dissent(), boards=boards, log=log)
+    return stats
+
+
+# ---------------------------------------------------------------- run
+
+def read_day(conn, today, date, videos, read_video_=read_video, download_=download, log=print):
+    """Read one sitting day's videos and match its boards. Returns the read."""
+    votes, _ = day_votes(conn, date)
+    boards = []
+    for _, vid in videos:
+        path = download_(vid)
+        try:
+            boards += read_video_(path)
+        finally:
+            if os.path.exists(path):
+                os.remove(path)
+    pairs = match(boards, votes)
+    out = []
+    for i, (t, tl) in enumerate(boards):
+        b = {"t": round(t, 1), "tiles": tl}
+        if i in pairs:
+            j, f = pairs[i]
+            b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
+            if f == 1:
+                gap(conn, today, "vote board %s acta %s vote %s: %d live tiles, the acta %s present" % (
+                    date, votes[j][0], votes[j][1], sum(c in LIVE for c in tl), votes[j][3]))
+        out.append(b)
+    loose = [b for b in out if not b.get("vote")]
+    if loose:
+        gap(conn, today, "vote board %s: %d board(s) match no acta vote (%s)" % (
+            date, len(loose), ", ".join(clock(b["t"]) for b in loose[:6])))
+    log("  %s: %d boards read, %d matched of %d acta votes" % (
+        date, len(boards), sum(1 for b in out if b.get("fit") == 2), len(votes)))
+    return {"date": date, "videos": [v for _, v in videos], "read_on": today, "boards": out}
+
+
+def run(conn, today, budget, max_days, lister=None, log=print, **kw):
+    vids = channel_videos(lister)
+    have = load_reads()
+    dates = [d for (d,) in conn.execute(
+        "SELECT DISTINCT date FROM do_senate_actas WHERE date>=? AND parsed IS NOT NULL", (FIRST_DATE,))]
+    todo = sorted((d for d in dates if d in vids and d not in have), reverse=True)
+    stats = {"days": len(dates), "with_video": sum(d in vids for d in dates), "todo": len(todo), "read": 0,
+             "boards": 0, "matched": 0}
+    os.makedirs(READS, exist_ok=True)
+    for d in todo[:max_days]:
+        if budget.exhausted():
+            log(budget.disclose("sitting days", stats["read"]))
+            break
+        try:
+            r = read_day(conn, today, d, vids[d], log=log, **kw)
+        except (OSError, subprocess.SubprocessError, ValueError) as e:
+            gap(conn, today, "vote board %s: video not read (%s)" % (d, str(e)[:160]))
+            continue
+        with open(os.path.join(READS, d + ".json"), "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(r, ensure_ascii=False, indent=1) + "\n")
+        have[d] = r
+        conn.commit()
+        stats["read"] += 1
+        stats["boards"] += len(r["boards"])
+        stats["matched"] += sum(1 for b in r["boards"] if b.get("fit") == 2)
+    stats["left"] = len(todo) - stats["read"]
+    return stats
+
+
+def counts_in_store(conn):
+    return conn.execute("SELECT COUNT(*) FROM do_votes WHERE label LIKE '%tablero%'").fetchone()[0]
+
+
+def main(argv=None):
+    from src import db, do_store, drain
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--max-days", type=int, default=400)
+    ap.add_argument("--apply-only", action="store_true")
+    ap.add_argument("--date")
+    args = ap.parse_args(argv)
+    today = args.date or datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    do_store.ensure_schema(conn)
+    before = counts_in_store(conn)
+    stats = {"left": 0}
+    if not args.apply_only:
+        stats = run(conn, today, drain.Budget(args.budget_seconds), args.max_days)
+        print("do-senate-boards: {days} sitting days since April 2022, {with_video} with a video; {read} read this "
+              "run ({boards} boards, {matched} matched to acta votes); {left} left".format(**stats))
+    ap_stats = apply(conn, today)
+    conn.commit()
+    after = counts_in_store(conn)
+    gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE edition=? AND feed=?", (today, FEED)).fetchone()[0]
+    conn.close()
+    print("do-senate-boards: {named} tiles named; verified maps: {v}; {days_written} day(s) written; "
+          "{broken} day(s) where the map breaks; board rows in the store {b} -> {a}; {g} gap(s)".format(
+              v=", ".join(ap_stats["verified"]) or "none", b=before, a=after, g=gaps, **ap_stats))
+    return GAPS_EXIT if stats.get("left") or gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
