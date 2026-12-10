@@ -639,3 +639,31 @@ degrees, the 21 December 2022 record's vote page reads 130 cells that add up.
 `read_pdf` now turns a page it reads as nothing, 270 degrees first and then
 90 (`ocr.rotated`, macOS sips). REDO=1 also reads again every file that gave
 no vote.
+
+### One covered cell, proven from the totals (10 December 2026)
+
+From 2025, the seal or the signature often covers the bottom-right cells: the
+last names of the list (ZEGARRA SABOYA, ZETA CHUNGA). Their marks read as
+noise, and the vote stays flagged even when every other cell adds up.
+
+Chris's rulings cover this. A vote one name short of the Clerk's count is
+trusted, with that member flagged. For the Dominican actas: "positions proven
+from attendance + totals are scored, flagged; merely probable ones are not
+scored". So `pe_sicr.infer_one` proves the one unread cell when all of these
+hold:
+
+- exactly one cell is unread;
+- every printed total was read;
+- the cells number the totals' sum;
+- the read positions fall short by exactly one in exactly one category and
+  match in every other.
+
+The vote is then trusted (counts_match 1). That member's position is stored
+with `pe_votes.inferred = 1`, shown as derived (an asterisk) in member
+profiles, and each file's inferred cells are listed in the gaps. Two unread
+cells, a lost total, or any other difference stays flagged.
+
+On the 16 April 2025 record, 8 of 36 votes are now trusted (2 before), 7 of
+them with one inferred position. ZETA CHUNGA is inferred AUS each time, which
+agrees with the attendance page. The other 28 have two to six covered cells
+and stay flagged.

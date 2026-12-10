@@ -163,6 +163,14 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
     key = division_key(rec, page)
     t = rec["totals"]
     trusted = pe_sicr.adds_up(rec)
+    inferred = None
+    if not trusted:
+        got = pe_sicr.infer_one(rec)
+        if got:
+            inferred = got[0]
+            rec["cells"][got[0]]["position"] = got[1]
+            rec["inferred"] = rec["cells"][got[0]]["name_raw"]
+            trusted = True
     held = conn.execute("SELECT counts_match FROM pe_divisions WHERE division_key=?", (key,)).fetchone()
     if held and held[0] and not trusted:
         return key, True        # a re-read never undoes a record that added up before
@@ -193,8 +201,9 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
         if not mkey:
             unmatched[c["name_raw"]] = unmatched.get(c["name_raw"], 0) + 1
         conn.execute("INSERT OR REPLACE INTO pe_votes (division_key, name_raw, member_key, bancada, "
-                     "position) VALUES (?,?,?,?,?)",
-                     (key, c["name_raw"], mkey, c["bancada"], c["position"]))
+                     "position, inferred) VALUES (?,?,?,?,?,?)",
+                     (key, c["name_raw"], mkey, c["bancada"], c["position"],
+                      1 if inferred is not None and c is rec["cells"][inferred] else None))
     return key, True
 
 
@@ -236,6 +245,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
             continue
         pages = read_pdf(raw, workers)
         n_div = untrusted = 0
+        inferred = []
         for n, rec in pages:
             stats["pages"] += 1
             if not rec:
@@ -250,18 +260,27 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
             stats["trusted" if ok else "untrusted"] += 1
             if not ok:
                 untrusted += 1
+            elif rec.get("inferred"):
+                inferred.append("{0} ({1})".format(rec["inferred"], rec.get("time") or "p{0}".format(n)))
         if untrusted:
             gaps += 1
             db.record_gap(conn, FEED, "{0}: {1} of {2} vote record(s) do not add up when read; their "
                           "totals are stored (counts_match 0), their positions are not ({3})".format(
                               f["date"], untrusted, n_div, f["url"]), today)
+        if inferred:
+            gaps += 1
+            stats["inferred"] = stats.get("inferred", 0) + len(inferred)
+            db.record_gap(conn, FEED, "{0}: {1} vote(s) trusted with one position not read but proven "
+                          "from the printed totals, stored flagged (pe_votes.inferred 1): {2} ({3})".format(
+                              f["date"], len(inferred), "; ".join(inferred[:20]), f["url"]), today)
         conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
                      "VALUES (?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET divisions=excluded.divisions, "
                      "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, today))
         conn.commit()
         stats["files"] += 1
-        log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted".format(
-            f["date"], len(pages), n_div, n_div - untrusted))
+        log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted{4}".format(
+            f["date"], len(pages), n_div, n_div - untrusted,
+            " ({0} with one position inferred)".format(len(inferred)) if inferred else ""))
     if unmatched:
         gaps += 1
         names = sorted(unmatched, key=lambda k: -unmatched[k])
@@ -302,11 +321,12 @@ def main(argv=None):
     stats, gaps, finished = run(conn, client, args.period, today, args.workers,
                                 args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted)
     conn.close()
-    print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted, {5} "
-          "flagged (totals only); attendance {6}, {7} adding up{8}.".format(
+    print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted ({9} with one "
+          "position inferred), {5} flagged (totals only); attendance {6}, {7} adding up{8}.".format(
               args.period, stats.get("files", 0), stats.get("pages", 0), stats.get("votes", 0),
               stats.get("trusted", 0), stats.get("untrusted", 0), stats.get("attendance", 0),
-              stats.get("attendance_ok", 0), "" if finished else "; the rest drains on later runs"))
+              stats.get("attendance_ok", 0), "" if finished else "; the rest drains on later runs",
+              stats.get("inferred", 0)))
     return 3 if gaps else 0
 
 
