@@ -54,6 +54,7 @@ import json
 import os
 import re
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -136,12 +137,34 @@ def json_link(page, stem, leg):
     return None
 
 
+PAGE_WAITS_S = (20, 60)     # a page with no folder at all is asked for twice more
+_CHALLENGE = re.compile(r"captcha|challenge|Attention Required|Request Rejected|Access Denied", re.I)
+
+
+def _dataset_page(client, name, page_path):
+    """The dataset page, asked for again when it comes without any
+    legislature's folder: on 9 December 2026 it did once, and the same page
+    listed every one the next day. A browser check is never asked again:
+    it stops there and says so."""
+    for wait in PAGE_WAITS_S + (None,):
+        page = client.get_text(SITE + page_path, FEED, "page-" + name, archive=False)
+        if any(text.endswith(" Legislatura") and "Path=" in href for href, text in anchors(page)):
+            return page
+        title = re.search(r"<title[^>]*>([^<]*)", page or "", re.I)
+        what = "{0} character(s), title '{1}'".format(
+            len(page or ""), re.sub(r"\s+", " ", title.group(1)).strip()[:60] if title else "")
+        if _CHALLENGE.search(page or ""):
+            raise ValueError("{0}: {1} answered with a browser check ({2})".format(name, page_path, what))
+        if wait is not None:
+            time.sleep(wait)
+    raise ValueError("{0}: {1} lists no legislature's folder ({2})".format(name, page_path, what))
+
+
 def fetch_dataset(client, name, leg):
     """The parsed JSON of one dataset for one legislature. Raises FetchError
     or ValueError (a page that no longer links what it did)."""
     page_path, stem = DATASETS[name]
-    page = client.get_text(SITE + page_path, FEED, "page-" + name, archive=False)
-    folder = folder_link(page, leg)
+    folder = folder_link(_dataset_page(client, name, page_path), leg)
     if not folder:
         raise ValueError("{0}: no '{1} Legislatura' folder on {2}".format(name, leg, page_path))
     listing = client.get_text(folder, FEED, "folder-{0}-{1}".format(name, leg), archive=False)

@@ -110,6 +110,30 @@ class InitiativeTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_a_dataset_page_with_no_folder_is_asked_for_again(self):
+        good = '<a href="/x.aspx?Path=abc">XVI Legislatura</a>'
+
+        class Client:
+            def __init__(self, pages):
+                self.pages, self.asked = list(pages), 0
+
+            def get_text(self, *a, **k):
+                self.asked += 1
+                return self.pages.pop(0)
+        from unittest import mock
+        with mock.patch.object(ptr.time, "sleep"):
+            c = Client(["<title>Vazio</title>", good])
+            self.assertEqual(ptr._dataset_page(c, "questions", "/p.aspx"), good)
+            self.assertEqual(c.asked, 2)
+            c = Client(["<title>Vazio</title>"] * 3)
+            with self.assertRaisesRegex(ValueError, "no legislature's folder .*title 'Vazio'"):
+                ptr._dataset_page(c, "questions", "/p.aspx")
+            # a browser check is never asked again
+            c = Client(["<title>Attention Required!</title> captcha"])
+            with self.assertRaisesRegex(ValueError, "browser check"):
+                ptr._dataset_page(c, "questions", "/p.aspx")
+            self.assertEqual(c.asked, 1)
+
     def test_folder_link_finds_the_exact_legislature(self):
         page = fixture("page_iniciativas.html", parse=False)
         xvii = ptr.folder_link(page, "XVII")
