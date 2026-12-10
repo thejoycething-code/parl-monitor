@@ -205,6 +205,59 @@ class PdfAnnex(unittest.TestCase):
         self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF): no proposiciones", 0)])
 
 
+class MissingGroupPage(unittest.TestCase):
+    """10 December 2026: a group page that will not download leaves the day
+    owed; 2023-09-19, marked read before this, is asked once more."""
+
+    def run_(self, conn):
+        return cs.Run("mx", conn, mock.Mock(), "2026-12-10", "2026-12-10",
+                      mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
+                      log=lambda *a: None)
+
+    def client(self, fail):
+        def get(url, feed, slug):
+            if fail and slug.endswith("III-3"):
+                raise g.FetchError(url, feed, slug, 3, "timeout")
+            return b"<html></html>"
+        return mock.Mock(get_bytes=mock.Mock(side_effect=get))
+
+    def read_day(self, conn, fail):
+        run = self.run_(conn)
+        issue = '<a href="/Gaceta/65/2023/sep/20230919-III.html">Anexo III</a> Proposiciones'
+        with mock.patch.object(g, "proposiciones_anexo",
+                               return_value=("III", "/Gaceta/65/2023/sep/20230919-III.html", "Proposiciones")), \
+                mock.patch.object(g, "sub_pages", return_value=[
+                    ("III-1", "/Gaceta/65/2023/sep/20230919-III-1.html", "a"),
+                    ("III-3", "/Gaceta/65/2023/sep/20230919-III-3.html", "b")]):
+            g.read_proposiciones(run, self.client(fail), {"2023-09-19": ("U", issue)})
+        return run
+
+    def test_missing_page_is_partial(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.read_day(conn, fail=True)
+        self.assertEqual(run.gaps, 1)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "partial"))
+        self.read_day(conn, fail=False)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+
+    def test_old_read_of_the_listed_day_is_asked_again(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.run_(conn)
+        run.read("prop/2023-09-19", "questions", "2023-09-19", "Anexo III", 10, 0, 0)
+        run.read("prop/2023-09-18", "questions", "2023-09-18", "Anexo III", 3, 0, 0)
+        asked = []
+        with mock.patch.object(g.mxa, "LOOKBACK_DAYS", 0), \
+                mock.patch.object(g, "read_proposiciones",
+                                  side_effect=lambda r, c, d: asked.extend(d)), \
+                mock.patch.object(g, "proposiciones_anexo", return_value=("III", "h", "t")):
+            g.read_backlog(run, mock.Mock(get_bytes=mock.Mock(return_value=b"<html></html>")),
+                           mock.Mock(exhausted=lambda: False), floor="2023-09-18")
+        self.assertIn("2023-09-19", asked)
+        self.assertNotIn("2023-09-18", asked)
+
+
 class Backlog(unittest.TestCase):
     """The older issues' proposiciones (13 November 2026): newest first, each
     day once, a day with no issue remembered, stopped by its own clock."""

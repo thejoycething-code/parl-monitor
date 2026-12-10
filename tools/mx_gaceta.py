@@ -396,6 +396,7 @@ def read_proposiciones(run, client, issues, wl=None):
             run.gap("proposiciones of {0} unreadable: {1}".format(iso, str(exc)[:100]))
             continue
         pages.append((BASE + href, ipage))
+        missed = 0
         for sub_code, sub, _t in sub_pages(ipage, code):
             if run.out_of_time("proposiciones pages", len(pages)):
                 break
@@ -403,6 +404,7 @@ def read_proposiciones(run, client, issues, wl=None):
                 pages.append((BASE + sub, mxa.decode(client.get_bytes(
                     BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
             except FetchError as exc:
+                missed += 1
                 run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
         n = matched = chars = 0
         for purl, p in pages:
@@ -418,10 +420,18 @@ def read_proposiciones(run, client, issues, wl=None):
                               "kind": "proposicion", "date": iso, "title": prop["title"],
                               "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
                               "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
-        status = "partial" if run.stopped else "read"
-        run.read(doc_id, "questions", iso, "Anexo III", n, matched, chars, status)
+        # A group page that would not download leaves the day 'partial', still
+        # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
+        # III-7 missing). A whole read says so in its version.
+        status = "partial" if run.stopped or missed else "read"
+        run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
+
+
+# Days marked read (version "Anexo III") before a missing group page kept a
+# day owed; asked once more, until a whole read replaces the version.
+REREAD = {"prop/2023-09-19"}
 
 
 def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
@@ -441,7 +451,8 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
             doc_id = "prop/{0}".format(iso)
             if shard and (day + datetime.timedelta(days=1)).toordinal() % shard[1] != shard[0]:
                 continue
-            if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            version, status = cs.read_state(run.conn, CC, doc_id)
+            if status == "read" and not (doc_id in REREAD and version == "Anexo III"):
                 continue
             if run.out_of_time("older Gaceta issues", asked):
                 break
