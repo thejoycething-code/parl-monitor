@@ -61,7 +61,7 @@ only, to check before relying on it.
 | Belgian Chamber | media.lachambre.be | yes (Crawl-delay 5) | yes | no video licence | needs-permission | the Chamber |
 | Belgian Senate | senate.be | allowed | not checked | none found | needs-permission | communication service |
 | Tweede Kamer | Debat Direct | no | - | edited extracts allowed | attached-file | - |
-| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **fetched on request** (Chris's override, 4 Dec); permission asked | pers@eerstekamer.nl |
+| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **complete**: clipped under UK fair dealing (Chris, 10 Dec); press office's answer of 7 Dec noted, no reply planned | none |
 | Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
 | Spain Congreso | per-intervention MP4 (open data) | **yes** from the Mini (the laptop gets 403) | yes | unaltered, source cited; never the interpretation (read) | **fetched on request**, trim-only, floor sound only (4 Dec) | comunicacion@congreso.es (via search) |
 | Parlamento de Cantabria | videoteca MP4 + per-speaker marks | **yes** | yes | none published | **fetched on request** (Chris's override, 4 Dec; permission assumed, no email) | presidencia@parlamento-cantabria.es |
@@ -456,9 +456,14 @@ src/nl_ek_video.py), with credit and the chamber's own picture untouched, and
 recorded as `override` in clip-sources. Permission letters were drafted the same
 day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press office).
 
+**Eerste Kamer, complete (10 December 2026):** Chris marked it complete, clipped under UK fair dealing.
+The press office's answer of 7 December is noted; no permission is pending and no reply is planned. Its
+clip-sources entry is now `manual`, basis `fair-dealing`, with no override.
+
 ## What would open the most
 
-1. **Replies from the Sejm and the Eerste Kamer** turn the override into consent.
+1. **A reply from the Sejm** turns the override into consent. (The Eerste Kamer is complete under fair
+   dealing, Chris, 10 December 2026; no permission is pending.)
 2. **Mexico's Senado**: speeches are not in the store; adding its stenographic
    record would let James Bot find a senator in the Canal's session as it does a
    deputy.

@@ -2251,24 +2251,24 @@ de-br:
   credit: "Bundesrat"
 
 nl-ek:
-  status: needs-agreement
-  agreement: null
-  route: needs-permission
+  # Chris, 10 December 2026: complete, clipped under UK fair dealing. The press office's answer of
+  # 7 December is noted; no permission is pending and no reply is planned (Chris chose "Keep clipping,
+  # no reply").
+  status: manual
+  basis: fair-dealing
   source: "Eerste Kamer: a per-speech MP4 for each spreekbeurt (debatgemistaccount.blob.core.windows.net)"
+  how: >-
+    By name and day ("clip Oplaat on 7 October 2025, Eerste Kamer"): the spreekbeurt's own MP4, in house
+    style (src/nl_ek_video.py).
   terms: >-
-    Technically open: each speech is its own MP4 on a blob host with no
-    robots.txt, byte ranges served (checked 4 December 2026). But the
-    colofon says image material may not be republished without the Eerste
-    Kamer's permission. Ask via its contact form (postbus@eerstekamer.nl);
-    once granted this becomes open.
+    The colofon says image material may not be republished without the Eerste Kamer's permission. Clips
+    rest on UK fair dealing for reporting and comment (Chris, 10 December 2026; first built under his
+    4 December 2026 override, "This is democracy."), credited, the chamber's picture untouched.
+  warning: >-
+    Chris cleared clips under fair dealing. Check before posting.
   fetch: eerste-kamer
-  override: >-
-    Chris, 4 December 2026: "Email for permission but build regardless. This
-    is democracy." James Bot fetches a speech asked for by name ("clip Oplaat
-    on 7 October 2025, Eerste Kamer"): the spreekbeurt's own MP4, in house
-    style (src/nl_ek_video.py). The Eerste Kamer is being asked.
   credit: "Video: Eerste Kamer der Staten-Generaal"
-  post_credit: "Video: Eerste Kamer der Staten-Generaal (eerstekamer.nl)"
+  post_credit: "Video: Eerste Kamer der Staten-Generaal (eerstekamer.nl), used for reporting and comment."
   logo: true
   retention_days: 30
   language: nl

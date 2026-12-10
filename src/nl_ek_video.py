@@ -2,8 +2,9 @@
 
 Chris, 4 December 2026: "Email for permission but build regardless. This is
 democracy." The Eerste Kamer's colofon asks permission before image material
-is republished; it is being asked, and until it answers this is Chris's
-decision (config/clip-sources.yaml, nl-ek.override).
+is republished. Chris, 10 December 2026: complete, clipped under UK fair
+dealing; its press office's answer of 7 December is noted and no reply is
+planned (config/clip-sources.yaml, nl-ek).
 
 Every spreekbeurt has its own page and its own MP4 (robots.txt allows both;
 the video host has no robots.txt):
