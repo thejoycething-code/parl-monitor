@@ -3151,6 +3151,10 @@ TABLES = (
     "do_record_reads",
     # Guatemala's plenary speeches from the Diario de Sesiones (19 November
     # 2026, tools/gt_chamber.py).
+    # Peru's plenary speeches from the Diario de los Debates (10 December
+    # 2026, tools/pe_chamber.py).
+    "pe_speeches",
+    "pe_record_reads",
     "gt_speeches",
     "gt_record_reads",
     "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)

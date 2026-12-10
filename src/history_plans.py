@@ -996,6 +996,16 @@ SPEECHES += [
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
                           "--until", "2024-08-15", "--budget-seconds", B), 600)),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
+    Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript", "2006",
+         "pe_chamber: 882 sittings from August 2006 to July 2017; nothing later is published "
+         "there. The rosters (tools/pe_congress_roster.py) name the speakers, so they come first.",
+         periods=tuple(Period("congreso-" + a[:4], a, b,
+                              ("tools/pe_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), n)
+                       for a, b, n in (("2016-07-27", "2017-07-31", 60),
+                                       ("2011-07-27", "2016-07-26", 370),
+                                       ("2006-07-27", "2011-07-26", 460))),
+         hosts=("www2.congreso.gob.pe",)),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
          periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
