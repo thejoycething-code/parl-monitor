@@ -1,0 +1,111 @@
+"""Spain's regional parliaments' questions (tools/esr_questions.py), on the pages scoped on
+11 December 2026 (tests/fixtures/es_regions_q)."""
+
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import esr_chamber  # noqa: E402
+import esr_questions as q  # noqa: E402
+from src import db, drain, es_regions_store  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "es_regions_q")
+
+
+def text(name, enc="utf-8"):
+    with open(os.path.join(FIX, name), encoding=enc, errors="replace") as fh:
+        return fh.read()
+
+
+class Parsers(unittest.TestCase):
+    def test_cantabria_list_carries_asker_and_date(self):
+        rows = q.parse_cb_list(text("cb-q-list.html"), "written")
+        self.assertEqual(len(rows), 20)
+        r = [x for x in rows if x["question_id"] == "cb:11L/5300-2454"][0]
+        self.assertEqual((r["date"], r["asker"], r["party"]),
+                         ("2026-12-02", "Pedro José Hernando García", "Grupo Parlamentario Regionalista"))
+
+    def test_andalucia_pairs_askers_with_their_own_number(self):
+        rows = q.parse_an_list(text("an-q-list.html", "latin-1"))
+        self.assertEqual(len(rows), 5)
+        self.assertEqual(rows[0]["question_id"], "an:13-26/POP-000688")
+        self.assertTrue(rows[0]["asker"].startswith("José Aurelio Aguilar Román; "))
+        self.assertEqual(rows[0]["party"], "G.P. Socialista")
+        self.assertEqual(rows[0]["date"], "2026-12-04")
+        self.assertTrue(rows[0]["title"].endswith("listas de espera sanitarias en Andalucía"))
+        self.assertEqual(rows[2]["asker"], "Esperanza Gómez Corona")
+
+    def test_la_rioja(self):
+        rows = q.parse_ri_list(text("ri-q-list-proponent.html"), "written")
+        self.assertEqual(len(rows), 10)
+        self.assertEqual(rows[0]["question_id"], "ri:11L/PES-2568")
+        self.assertEqual(rows[0]["date"], "2026-10-21")
+        self.assertEqual(q.parse_ri_item(text("ri-q-item.html")),
+                         ("Miguel María González de Legarra", "Grupo Parlamentario Socialista"))
+        self.assertTrue(q.parse_ri_list(text("ri-q-list-last-page.html"), "written"))
+
+    def test_canarias_item(self):
+        self.assertEqual(q.parse_cn_item(text("cn-q-item.html")), ("Paula Jover Linares", "GP VOX", "2026-01-15"))
+
+    def test_aragon(self):
+        rows = q.parse_ar_view(text("ar-q-view.html"))
+        self.assertEqual(rows[0]["question_id"], "ar:1/26")
+        self.assertTrue(all(r["question_id"].endswith("/26") for r in rows))
+        asker, party, kind, boca = q.parse_ar_item(text("ar-q-item.html"))
+        self.assertEqual((asker, party, kind), ("Darío Villagrasa Villagrasa", "G.P. Socialista", "escrita"))
+        self.assertTrue(boca.startswith(q.AR_HOST + "/bases/boca2.nsf/"))
+        self.assertEqual(q.ar_dates(text("ar-q-boca.html")), "2026-03-17")
+
+    def test_extremadura(self):
+        rows = q.parse_ex_list(text("ex-q-list.html", "cp1252"), "written")
+        self.assertEqual(len(rows), 20)
+        self.assertEqual(rows[0]["question_id"], "ex:PREE-798")
+        self.assertEqual(rows[0]["url"], q.EX_HOST + "gdocparlamentario-MTJ8UFJFRS03OTg=-GP")
+        self.assertEqual(q.parse_ex_item(text("ex-q-item.html", "cp1252")),
+                         ("Bibiano Serrano Calurano", "Grupo Parlamentario Popular", "2026-10-29"))
+
+
+class Reader(unittest.TestCase):
+    def setUp(self):
+        self.conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+
+    def ctx(self, client, max_items=5):
+        return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
+                     max_items=max_items, log=lambda *a: None)
+
+    def test_item_page_asked_only_for_questions_on_our_ground_and_once(self):
+        listing = (
+            '<p class="tileItem"><span class="muestra-block">11L/PES-1</span>'
+            '<span class="discreet muestra-block">01/12/2026</span>'
+            '<a href="https://x/pes-1">PREGUNTA sobre el aborto en los hospitales públicos de La Rioja</a></p>'
+            '<p class="tileItem"><span class="muestra-block">11L/PES-2</span>'
+            '<span class="discreet muestra-block">01/12/2026</span>'
+            '<a href="https://x/pes-2">PREGUNTA sobre carreteras</a></p>')
+        item = ('<h3 class="h4-size">Proponentes:</h3><ul><li>Ana Pérez - Diputado/a - '
+                'Grupo Parlamentario Popular</li></ul>')
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                Client.asked.append(url)
+                if url.startswith("https://x/"):
+                    return item
+                return listing if "tipologia=PE&" in url and "b_start:int=0" in url else ""
+        c = self.ctx(Client())
+        q.la_rioja(c)
+        rows = self.conn.execute("SELECT question_id, asker, party, date FROM esr_questions").fetchall()
+        self.assertEqual(rows, [("ri:11L/PES-1", "Ana Pérez", "Grupo Parlamentario Popular", "2026-12-01")])
+        self.assertEqual([u for u in Client.asked if u.startswith("https://x/")], ["https://x/pes-1"])
+        Client.asked = []
+        q.la_rioja(self.ctx(Client()))
+        self.assertEqual([u for u in Client.asked if u.startswith("https://x/")], [])
+
+
+if __name__ == "__main__":
+    unittest.main()
