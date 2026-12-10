@@ -1247,6 +1247,32 @@ OTHER += [
               "plenary and committee debates by week) and their divisions with the votes plan "
               "(ie_rollcalls reads committee divisions per Dáil)."),
 ]
+# Austria's Bundesgesetzblatt years with more than the reader's 10 pages of 100
+# (src/gov_doc_sources/at.RIS_PAGES): each stopped at 1,000 documents on 24
+# October 2026, newest first, so its first weeks were never listed. Read a
+# half-year at a time instead (10 December 2026); the cap, RIS-IT Support's
+# no-bulk condition, stays.
+AT_BGBL_BUSY = (2022, 2021, 2020, 2013)
+
+
+def at_bgbl_periods():
+    """The Bundesgesetzblatt a year a period, newest first, the busy years in halves."""
+    out = []
+
+    def add(label, start, end, upto, days):
+        out.append(Period(label, start, end, ("tools/country_gov_docs.py", "at", "--sources", "bgbl",
+                                              "--date", upto, "--window-days", str(days)), 8))
+    for y in range(int(TODAY[:4]), 2009, -1):
+        if y == int(TODAY[:4]):
+            add(str(y), "{0}-01-01".format(y), "", TODAY, 366)
+        elif y in AT_BGBL_BUSY:
+            add("{0}-h2".format(y), "{0}-07-01".format(y), "{0}-12-31".format(y), "{0}-12-31".format(y), 184)
+            add("{0}-h1".format(y), "{0}-01-01".format(y), "{0}-06-30".format(y), "{0}-06-30".format(y), 181)
+        else:
+            add(str(y), "{0}-01-01".format(y), "{0}-12-31".format(y), "{0}-12-31".format(y), 366)
+    return tuple(out)
+
+
 OTHER += [
     Plan("us", "secondary", "ready", "Federal Register API (documented): rules and notices, by year",
          "1994", "On our ground; the API answers at most 10,000 documents a query (API_CAP), so "
@@ -1303,14 +1329,10 @@ OTHER += [
     Plan("at", "secondary", "ready",
          "RIS OGD API (BgblAuth), by year, under RIS-IT Support's conditions", "2004",
          "BGBl I, II and III by Kundmachung date, a year a period (about 750 a year: 8 pages of "
-         "100), classified as the weekly does; the mirror then reads gov_docs back to 2010. "
+         "100; the four years past the reader's 10-page cap are two halves), classified as the weekly "
+         "does; the mirror then reads gov_docs back to 2010. "
          "Only inside RIS's hours (src/ris_ogd.py); a period refused for the hour is retried.",
-         periods=tuple(Period(str(y), "{0}-01-01".format(y),
-                              "" if y == int(TODAY[:4]) else "{0}-12-31".format(y),
-                              ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
-                               TODAY if y == int(TODAY[:4]) else "{0}-12-31".format(y),
-                               "--window-days", "366"), 8)
-                       for y in range(int(TODAY[:4]), 2009, -1)),
+         periods=at_bgbl_periods(),
          hosts=("data.bka.gv.at",), slow_hosts={"data.bka.gv.at": 2.0}, quiet_hours=(19, 4),
          after=("tools/country_secondary_leg.py", "at", "--window-days", str(SECLEG_WINDOW))),
     needs("hu", "secondary", "Magyar Közlöny (hu_gazette_entries)", "2010",
