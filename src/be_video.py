@@ -134,7 +134,7 @@ def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720):
               if p and os.path.exists(p) and os.path.realpath(p) != os.path.realpath(ffmpeg)]
     for n, ff in enumerate([ffmpeg] + list(dict.fromkeys(others))):
         got = subprocess.run([ff] + tail, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL,
-                             env=ffmpeg_env())    # intermediates a host leaves out (config/tls): BC's archive
+                             env=ffmpeg_env(url=mp4))   # config/tls intermediates (BC); a routed host's proxy (Ohio)
         if got.returncode == 0:
             return
         if "TLS" not in got.stderr or n == len(others):
