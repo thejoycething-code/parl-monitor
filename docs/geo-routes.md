@@ -105,3 +105,11 @@ verdicts above rest on the pages the sites served.
 - **Mexico registers stay a gap**: the declaraciones are on
   www.diputados.gob.mx (a 79-byte stub through the Mexican exit, down on
   every route) and senado.gob.mx (a challenge). Not routed.
+- **Michigan Senate recordings** (10 December 2026): the Castus archive's
+  CloudFront (dlttx48mxf9m3.cloudfront.net) answered 403 from the UK and a UK
+  exit and the MP4 (206, real bytes) from a US exit, no challenge: routed to
+  us, and file_clips.mi_floor now returns a request the lane fetches.
+- **Left alone on the same probe**: the New York Assembly's Granicus
+  (nystateassembly.granicus.com robots.txt: `User-agent: *` / `Disallow: /`,
+  so its media was not asked; its clips are barred for advocacy anyway),
+  insession.idaho.gov (times out from the UK, a UK exit and a US exit).

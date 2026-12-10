@@ -1689,11 +1689,12 @@ def fl_floor(tag, conn, today=None, src=None, find=None, **_):
         " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
     return req
 
-def mi_floor(tag, conn, today=None, src=None, find=None, **_):
+def mi_floor(tag, conn, today=None, src=None, find=None, routed=None, **_):
     """A speech on the Michigan Senate's floor by name and day, found in the captions of the Senate's own Castus
-    Cloud archive of the session (src/mi_video.py). The archive's video host refuses its recordings from here
-    (403, in a browser too, 8 December 2026) while its captions answer, so the answer is in words: the stretch
-    found, and the file asked for. None when the message isn't about the Senate."""
+    Cloud archive of the session (src/mi_video.py) -> the request. The archive's video host serves its recordings
+    only in the United States (10 December 2026): with the US in-country route up (GEO_PROXY_US, on the Mini) the
+    stretch is fetched through it; without it the answer is in words: the stretch found, and the file asked for.
+    None when the message isn't about the Senate."""
     from src import clip_describe as cd
     from src import mi_video as mv
     text = tag.get("text") or ""
@@ -1720,6 +1721,20 @@ def mi_floor(tag, conn, today=None, src=None, find=None, **_):
     lo, hi, vid = max(got["turns"], key=lambda t: t[1] - t[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
     clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    if (routed or mv.routed)(vid):
+        try:
+            party = _us_state_party(conn, cc, name) if conn is not None else ""
+        except Exception:                                       # noqa: BLE001 - a store without the roster
+            party = ""
+        member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+        req = {"kind": "mi-senate", "country": cc, "name": name, "member": member,
+               "source": {"video": vid}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+               "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text),
+               "clean": cd.clean(text), "settings": settings(cc, cfg), "link": mv.PAGE % vid, "date": last.isoformat()}
+        req["found"] = "%s in the %s's session (its Castus archive), %s, %s to %s into the recording%s" % (
+            name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+            " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+        return req
     raise ValueError(("%s has the floor in the %s's session on %s from %s to %s into the video%s (%s). Its video "
                       "host won't serve the recording here, so I can't fetch it: download it from that page (or ask "
                       "Senate TV for it) and send it to me with \"clip %s in the %s from %s to %s\".%s")
