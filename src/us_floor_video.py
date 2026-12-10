@@ -37,7 +37,8 @@ Measured 7 December 2026 (tests/fixtures/us_floor_video/).
     is read by a GitHub runner (src/us_relay.py); the recordings (Massachusetts' MP4s on Azure, Nebraska's HLS on
     CloudFront) answer the UK. malegislature.gov lists a day's sessions, and each session's page its recordings
     with start and length; Nebraska's archive has its own API. Nebraska asks that its video not be used for
-    political purposes: the clip carries that warning.
+    political purposes: the clip carries that warning. New Jersey's recordings (Wowza) refuse the UK too: their
+    sound and their cut are made on the runner.
 """
 
 from __future__ import annotations
@@ -86,9 +87,13 @@ RI_HOME = "https://capitoltvri.cablecast.tv/"
 RI_FLOOR = {"us-ri-house": "House of Representatives", "us-ri-sen": "Rhode Island Senate"}
 MA = "https://malegislature.gov"
 MA_FLOOR = {"us-ma-house": "House", "us-ma-sen": "Senate"}
+NJ = "https://www.njleg.state.nj.us"
+NJ_MEDIA = "https://5b73e41adb3b9.streamlock.net/archive/_definst_/"
+NJ_FLOOR = {"us-nj-sen": "S", "us-nj-asm": "A", "us-nj-house": "A"}
 NE = "https://video.legislature.ne.gov/api"
 HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
-          "us-ne": "Nebraska Legislature",
+          "us-ne": "Nebraska Legislature", "us-nj-sen": "New Jersey Senate",
+          "us-nj-asm": "New Jersey General Assembly", "us-nj-house": "New Jersey General Assembly",
           "us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
           "us-ar-house": "Arkansas House of Representatives",
           "us-ct-house": "Connecticut House of Representatives", "us-ct-sen": "Connecticut State Senate",
@@ -341,7 +346,11 @@ def hear_url(url):
     rendition, and ffmpeg reading it from the start stops after the first five seconds (8 December 2026; a cut,
     which seeks, reads it whole): its sound is heard from the audio rendition's own file instead."""
     m = re.match(r"(%svod/\d+-v2/)vod\.m3u8$" % re.escape(RI_HOME), url)
-    return m.group(1) + "1080p_audio.mp4" if m else url
+    if m:
+        return m.group(1) + "1080p_audio.mp4"
+    if url.startswith(NJ_MEDIA):        # the smallest picture: only the sound is wanted
+        return url.replace(".mp4/playlist.m3u8", "_360p.mp4/playlist.m3u8")
+    return url
 
 
 def ri_sitting(cc, day, get):
@@ -421,6 +430,25 @@ def ne_sitting(day, get):
     return [(s["url"], None, s.get("title") or "") for s in sorted(rows, key=lambda s: s["start_date"])]
 
 
+def nj_list_url(cc, day):
+    """The chamber's sessions in the Legislature's two years, named by the first (even) year."""
+    return NJ + "/api/videoRetrieval/getCommitteeParams/%s/%d" % (NJ_FLOOR[cc], day.year - day.year % 2)
+
+
+def nj_sitting(cc, day, get):
+    url = nj_list_url(cc, day)
+    doc = json.loads(_relayed([url], "", get)(url))
+    out = {}
+    for group in doc if isinstance(doc, list) else []:
+        for r in group if isinstance(group, list) else []:
+            name = r.get("Archive_Name") or ""
+            if (r.get("Agenda_Type") == "S" and r.get("Audio_Video") == "V" and str(r.get("Media_Version")) in "23"
+                    and (r.get("Agenda_Date_Parameter") or "").startswith(day.isoformat())
+                    and re.match(r"^\d{4}/%s/[\w-]+\.mp4$" % NJ_FLOOR[cc], name)):
+                out[name] = (r["Agenda_Date_Parameter"], NJ_MEDIA + name + "/playlist.m3u8")
+    return [(u, None, "Session") for _at, u in sorted(out.values())]
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -441,6 +469,8 @@ def sitting(cc, day, get=_get):
         return ma_sitting(cc, day, get)
     if cc == "us-ne":
         return ne_sitting(day, get)
+    if cc in NJ_FLOOR:
+        return nj_sitting(cc, day, get)
     raise KeyError(cc)
 
 

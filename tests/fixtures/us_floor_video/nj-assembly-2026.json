@@ -1,0 +1,158 @@
+[
+ [
+  {
+   "LegPosition": "Speaker",
+   "Title": "Assemblyman ",
+   "Full_Name": "Craig J. Coughlin",
+   "LegPosition2": null,
+   "Title2": null,
+   "Full_Name2": null,
+   "LegLink": "/legislative-roster/319/assemblyman-coughlin",
+   "LegLink2": null
+  }
+ ],
+ [
+  {
+   "Code_Description": "Assembly Sessions",
+   "CommitteeLink": "/committees/assembly-committees?committee=A",
+   "ShowMembership": 0
+  }
+ ],
+ [
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-10-29T13:00:00.000Z",
+   "AgendaFullDate": "Thursday, October 29, 2026",
+   "AgendaTime": "1:00 PM",
+   "Agenda_Date_Parameter": "2026-10-29-13:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/1029-0100PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-09-24T12:00:00.000Z",
+   "AgendaFullDate": "Thursday, September 24, 2026",
+   "AgendaTime": "12:00 PM",
+   "Agenda_Date_Parameter": "2026-09-24-12:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/0924-1200PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-06-30T11:00:00.000Z",
+   "AgendaFullDate": "Tuesday, June 30, 2026",
+   "AgendaTime": "11:00 AM",
+   "Agenda_Date_Parameter": "2026-06-30-11:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/0630-1100AM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-06-11T13:00:00.000Z",
+   "AgendaFullDate": "Thursday, June 11, 2026",
+   "AgendaTime": "1:00 PM",
+   "Agenda_Date_Parameter": "2026-06-11-13:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/0611-0100PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-05-18T13:00:00.000Z",
+   "AgendaFullDate": "Monday, May 18, 2026",
+   "AgendaTime": "1:00 PM",
+   "Agenda_Date_Parameter": "2026-05-18-13:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/0518-0100PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-03-23T13:00:00.000Z",
+   "AgendaFullDate": "Monday, March 23, 2026",
+   "AgendaTime": "1:00 PM",
+   "Agenda_Date_Parameter": "2026-03-23-13:00:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "3",
+   "Archive_Name": "2026/A/0323-0100PM-S0-2.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-02-24T14:30:00.000Z",
+   "AgendaFullDate": "Tuesday, February 24, 2026",
+   "AgendaTime": "2:30 PM",
+   "Agenda_Date_Parameter": "2026-02-24-14:30:00",
+   "Agenda_Location": "Assembly Chambers",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "A",
+   "Media_Version": "2",
+   "Archive_Name": "2026/A/0224-0230PM-S0-1.m4a",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-02-05T13:00:00.000Z",
+   "AgendaFullDate": "Thursday, February 5, 2026",
+   "AgendaTime": "1:00 PM",
+   "Agenda_Date_Parameter": "2026-02-05-13:00:00",
+   "Agenda_Location": "Princeton University",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "2",
+   "Archive_Name": "2026/A/0205-0100PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  },
+  {
+   "Committee_House": "A",
+   "Agenda_Date": "2026-01-13T12:00:00.000Z",
+   "AgendaFullDate": "Tuesday, January 13, 2026",
+   "AgendaTime": "12:00 PM",
+   "Agenda_Date_Parameter": "2026-01-13-12:00:00",
+   "Agenda_Location": "War Memorial",
+   "Agenda_Type": "S",
+   "Live_Stream": "N",
+   "Audio_Video": "V",
+   "Media_Version": "2",
+   "Archive_Name": "2026/A/0113-1200PM-S0-1.mp4",
+   "DescriptionForLink": "assembly",
+   "AgendaTypeDesc": "Session"
+  }
+ ]
+]

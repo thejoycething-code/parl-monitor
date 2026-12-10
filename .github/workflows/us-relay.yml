@@ -6,7 +6,9 @@ name: US relay
 # on the Mini dispatches it and reads the artifact). READ-ONLY: no store, no
 # commit, no secrets. Only hosts under `github:` in config/geo_routes.yaml are
 # asked, with the project's own User-Agent; a refusal or a challenge is left
-# as it is. One short run per request, well under a minute of work.
+# as it is. One short run per request: under a minute for pages. New Jersey's
+# recordings answer only US addresses too, so its sound (a few minutes) and
+# its cut are made here; it sits about ten days a year.
 
 run-name: "US relay ${{ inputs.token }}"
 
@@ -17,6 +19,19 @@ on:
         description: "Space-separated URLs (hosts in config/geo_routes.yaml, github:)"
         type: string
         required: true
+      mode:
+        description: "pages; or one recording's sound, or a cut of it"
+        type: choice
+        options: [pages, sound, cut]
+        default: pages
+      lo:
+        description: "cut: from this second"
+        type: string
+        default: ""
+      hi:
+        description: "cut: to this second"
+        type: string
+        default: ""
       follow:
         description: "Regex: also fetch links on those pages that match it"
         type: string
@@ -32,16 +47,22 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
         with:
           sparse-checkout: |
             src
             config
+      - name: ffmpeg
+        if: inputs.mode != 'pages'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Fetch
         env:
           URLS: ${{ inputs.urls }}
+          MODE: ${{ inputs.mode }}
+          LO: ${{ inputs.lo }}
+          HI: ${{ inputs.hi }}
           FOLLOW: ${{ inputs.follow }}
         run: |
           python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml

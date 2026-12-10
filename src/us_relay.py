@@ -4,13 +4,14 @@ Chris, 10 December 2026: geographic blocks on public parliamentary sites may be 
 never bot checks or CAPTCHAs, and no paid routes. malegislature.gov and video.legislature.ne.gov time out from the
 UK and refuse Tor's US exits, but answer GitHub's US runners. So one short run of .github/workflows/us-relay.yml
 fetches the few pages a clip needs (a day's session list), and the Mini, which asked, reads them from the run's
-artifact. The recordings themselves answer the UK and are cut on the Mini as usual.
+artifact. Their recordings answer the UK and are cut on the Mini as usual. New Jersey's do not: for a host marked
+`media`, a run also makes the sound the Mini hears, and later the stretch it clips.
 
 Only the hosts under `github:` in config/geo_routes.yaml are ever asked. A 401, 403 or 429, a server error or a
 challenge page is a failure here, as anywhere.
 
     fetch(["https://malegislature.gov/..."], follow=r"/Events/Sessions/Detail/\\d+") -> {url: text}   (the Mini)
-    python3 -m src.us_relay run <folder>   (URLS and FOLLOW in the environment)                     (the runner)
+    python3 -m src.us_relay run <folder>   (MODE, URLS ... in the environment)                      (the runner)
 """
 
 import hashlib
@@ -18,6 +19,7 @@ import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -33,14 +35,17 @@ WORKFLOW = "us-relay.yml"
 MOST = 15                 # pages in one run
 KEEP_S = 6 * 3600         # a request repeated after the sitting is heard is answered from here
 WAIT_S = 300
+MEDIA_WAIT_S = 1200       # a queued start, then the workflow's own 15 minutes
+LONGEST_CUT = 3600
 CHALLENGE = re.compile(r"captcha|cf-challenge|challenge-platform|_Incapsula_|Just a moment|validate\.perfdrive", re.I)
 
 
-def hosts(path=CONFIG):
-    """The hosts the relay may ask (config/geo_routes.yaml, `github:`)."""
+def hosts(path=CONFIG, media=False):
+    """The hosts the relay may ask (config/geo_routes.yaml, `github:`); `media`: those whose recordings it reads."""
     import yaml
     with open(path, encoding="utf-8") as fh:
-        return {str(r["host"]).lower() for r in (yaml.safe_load(fh) or {}).get("github") or []}
+        return {str(r["host"]).lower() for r in (yaml.safe_load(fh) or {}).get("github") or []
+                if not media or r.get("media")}
 
 
 def allowed(url, listed=None):
@@ -105,6 +110,23 @@ def run(urls, follow, out, listed=None, get=None, pause=1.0):
     return index
 
 
+def run_media(mode, url, lo, hi, out, listed=None, sh=subprocess.run):
+    """One recording's whole sound, or [lo, hi] of it, made here into `out`."""
+    if not allowed(url, hosts(media=True) if listed is None else listed):
+        raise ValueError("%s is not a listed recording" % url)
+    os.makedirs(out, exist_ok=True)
+    if mode == "sound":
+        from src.es_video import user_agent
+        sh(["ffmpeg", "-v", "error", "-y", "-user_agent", user_agent(), "-i", url, "-vn", "-ac", "1", "-ar", "16000",
+            "-c:a", "libopus", "-b:a", "24k", os.path.join(out, "sound.ogg")], check=True, stdin=subprocess.DEVNULL)
+        return
+    lo, hi = float(lo), float(hi)
+    if not 0 <= lo < hi <= lo + LONGEST_CUT:
+        raise ValueError("a cut runs from lo to hi, an hour at most")
+    from src import be_video
+    be_video.fetch_stretch(url, lo, hi, os.path.join(out, "cut.mp4"), "ffmpeg", relay=False)
+
+
 # --- on the Mini ------------------------------------------------------------------------------------------------
 
 def read(folder):
@@ -122,7 +144,7 @@ def read(folder):
     return out
 
 
-def _gh(args, timeout=90):
+def _gh(args, timeout=600):
     got = subprocess.run(["gh"] + args + ["--repo", REPO], capture_output=True, text=True, timeout=timeout,
                          stdin=subprocess.DEVNULL)
     if got.returncode:
@@ -130,22 +152,17 @@ def _gh(args, timeout=90):
     return got.stdout
 
 
-def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time):
-    """{url: text} of the pages, read by one GitHub run; kept for six hours."""
-    for u in urls:
-        if not allowed(u):
-            raise ValueError("%s is not a host the GitHub relay reads" % u)
-    gh, cache = gh or _gh, cache or CACHE
-    kept = os.path.join(cache, hashlib.sha1(json.dumps([sorted(urls), follow]).encode()).hexdigest()[:20] + ".json")
-    if os.path.exists(kept) and now() - os.path.getmtime(kept) < KEEP_S:
-        with open(kept, encoding="utf-8") as fh:
-            return json.load(fh)
+def _ask(fields, use, wait, gh=None, sleep=time.sleep, now=time.time):
+    """Dispatches one run, waits for it and gives its artifact's folder to `use`."""
+    gh = gh or _gh
     token = uuid.uuid4().hex[:12]
+    args = ["workflow", "run", WORKFLOW, "--ref", "main", "-f", "token=" + token]
+    for k, v in fields.items():
+        args += ["-f", "%s=%s" % (k, v)]
     try:
-        gh(["workflow", "run", WORKFLOW, "--ref", "main", "-f", "urls=" + " ".join(urls), "-f", "follow=" + follow,
-            "-f", "token=" + token])
+        gh(args)
         run_, began = None, now()
-        while now() - began < WAIT_S:
+        while now() - began < wait:
             sleep(5)
             rows = json.loads(gh(["run", "list", "--workflow", WORKFLOW, "-L", "10", "--json",
                                   "databaseId,displayTitle,status,conclusion"]) or "[]")
@@ -153,14 +170,54 @@ def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time)
             if run_ and run_.get("status") == "completed":
                 break
         else:
-            raise OSError("the GitHub run did not finish in %d seconds" % WAIT_S)
+            raise OSError("the GitHub run did not finish in %d seconds" % wait)
         if run_.get("conclusion") != "success":
             raise OSError("the GitHub run ended '%s'" % run_.get("conclusion"))
         with tempfile.TemporaryDirectory() as tmp:
             gh(["run", "download", str(run_["databaseId"]), "-n", "relay-out", "-D", tmp])
-            out = read(tmp)
+            return use(tmp)
     except (subprocess.SubprocessError, FileNotFoundError) as e:
         raise OSError("gh: %s" % e)
+
+
+def carries(url):
+    """A recording only the relay can read: on a listed host marked `media`."""
+    return (urllib.parse.urlsplit(url).hostname or "").lower() in hosts(media=True)
+
+
+def _file(name, out_path):
+    def use(folder):
+        shutil.copyfile(os.path.join(folder, name), out_path)
+        return out_path
+    return use
+
+
+def sound(url, out_path, **kw):
+    """The whole recording's sound, made on a runner, at `out_path` (Opus in Ogg)."""
+    if not carries(url):
+        raise ValueError("%s is not a recording the GitHub relay reads" % url)
+    return _ask({"mode": "sound", "urls": url}, _file("sound.ogg", out_path), MEDIA_WAIT_S, **kw)
+
+
+def cut(url, lo, hi, out_path, **kw):
+    """[lo, hi] seconds of the recording, cut on a runner as src/be_video.fetch_stretch cuts it, at `out_path`."""
+    if not carries(url):
+        raise ValueError("%s is not a recording the GitHub relay reads" % url)
+    return _ask({"mode": "cut", "urls": url, "lo": "%.3f" % lo, "hi": "%.3f" % hi}, _file("cut.mp4", out_path),
+                MEDIA_WAIT_S, **kw)
+
+
+def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time):
+    """{url: text} of the pages, read by one GitHub run; kept for six hours."""
+    for u in urls:
+        if not allowed(u):
+            raise ValueError("%s is not a host the GitHub relay reads" % u)
+    cache = cache or CACHE
+    kept = os.path.join(cache, hashlib.sha1(json.dumps([sorted(urls), follow]).encode()).hexdigest()[:20] + ".json")
+    if os.path.exists(kept) and now() - os.path.getmtime(kept) < KEEP_S:
+        with open(kept, encoding="utf-8") as fh:
+            return json.load(fh)
+    out = _ask({"mode": "pages", "urls": " ".join(urls), "follow": follow}, read, WAIT_S, gh, sleep, now)
     os.makedirs(cache, exist_ok=True)
     for name in os.listdir(cache):          # nothing here outlives a week
         p = os.path.join(cache, name)
@@ -175,5 +232,9 @@ def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time)
 if __name__ == "__main__":
     if len(sys.argv) != 3 or sys.argv[1] != "run":
         sys.exit("usage: URLS=... FOLLOW=... python3 -m src.us_relay run FOLDER")
-    for u_, r_ in run(os.environ.get("URLS", "").split(), os.environ.get("FOLLOW", ""), sys.argv[2]).items():
-        print(u_, r_)
+    mode_, urls_ = os.environ.get("MODE") or "pages", os.environ.get("URLS", "").split()
+    if mode_ in ("sound", "cut"):
+        run_media(mode_, urls_[0], os.environ.get("LO"), os.environ.get("HI"), sys.argv[2])
+    else:
+        for u_, r_ in run(urls_, os.environ.get("FOLLOW", ""), sys.argv[2]).items():
+            print(u_, r_)

@@ -24,7 +24,8 @@ class OnTheRunner(unittest.TestCase):
         for url in ("http://malegislature.gov/", "https://evil.example/", "https://malegislature.gov.evil.example/",
                     "https://malegislature.gov@evil.example/", "file:///etc/passwd"):
             self.assertFalse(ur.allowed(url, LISTED), url)
-        self.assertEqual({"malegislature.gov", "video.legislature.ne.gov"}, ur.hosts())
+        self.assertLessEqual({"malegislature.gov", "video.legislature.ne.gov"}, ur.hosts())
+        self.assertEqual({"5b73e41adb3b9.streamlock.net"}, ur.hosts(media=True))
 
     def test_follows_listed_links_from_the_seeds_only(self):
         pages = {LIST: '<a href="/D/1">x</a><a href="/D/1">x</a><a href="https://evil.example/D/2">y</a><a href="/z">',
@@ -84,6 +85,42 @@ class OnTheMini(unittest.TestCase):
         with self.assertRaises(ValueError):
             ur.fetch(["https://example.org/"], gh=self.gh(), cache=self.tmp.name)
         self.assertEqual([], self.calls)
+
+
+MEDIA = "https://5b73e41adb3b9.streamlock.net/archive/_definst_/2026/S/x.mp4/playlist.m3u8"
+
+
+class Recordings(unittest.TestCase):
+    def test_only_marked_hosts(self):
+        self.assertTrue(ur.carries(MEDIA))
+        self.assertFalse(ur.carries("https://malegislature.gov/x.mp4"))
+        for call in (lambda: ur.sound("https://malegislature.gov/x", "o"), lambda: ur.cut("https://x.org/", 1, 2, "o"),
+                     lambda: ur.run_media("sound", "https://malegislature.gov/x", "", "", "o")):
+            with self.assertRaises(ValueError):
+                call()
+
+    def test_a_cut_of_an_hour_at_most(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for lo, hi in (("5", "4"), ("-1", "4"), ("0", "3700"), ("nan", "4")):
+                with self.assertRaises(ValueError):
+                    ur.run_media("cut", MEDIA, lo, hi, tmp)
+
+    def test_the_lane_cuts_it_on_the_runner(self):
+        from unittest import mock
+        from src import be_video
+        with mock.patch.object(ur, "_ask") as ask:
+            be_video.fetch_stretch(MEDIA, 10, 70.5, "out.mp4", "ffmpeg")
+        self.assertEqual({"mode": "cut", "urls": MEDIA, "lo": "10.000", "hi": "70.500"}, ask.call_args[0][0])
+
+    def test_the_hearer_hears_the_runners_sound(self):
+        from unittest import mock
+        from src import heard
+        with mock.patch.object(ur, "sound", return_value="/t/source.ogg") as sound, \
+                mock.patch.object(heard.subprocess, "run") as run:
+            heard._audio({"url": MEDIA}, "/t/a.wav", "ffmpeg")
+        sound.assert_called_once()
+        self.assertIn("/t/source.ogg", run.call_args[0][0])
+        self.assertNotIn("-user_agent", run.call_args[0][0])
 
 
 class TheWorkflow(unittest.TestCase):
