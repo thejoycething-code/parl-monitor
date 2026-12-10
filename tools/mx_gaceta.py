@@ -340,7 +340,7 @@ def read_proposiciones(run, client, issues, wl=None):
             continue
         third = [chosen]
         doc_id = "prop/{0}".format(iso)
-        if not run.dry_run and cs.read_state(run.conn, CC, doc_id)[1] == "read" and iso < run.today:
+        if not run.dry_run and done_day(run.conn, doc_id) and iso < run.today:
             cs.seen(run.conn, CC, doc_id, run.today)
             continue
         code, href, title = third[0][0], third[0][1], third[0][2] or ""
@@ -435,6 +435,13 @@ def read_proposiciones(run, client, issues, wl=None):
 REREAD = {"prop/2023-09-19"}
 
 
+def done_day(conn, doc_id):
+    """True when a day's proposiciones need no more reading (both the backlog
+    and read_proposiciones ask this, so a REREAD day gets through both)."""
+    version, status = cs.read_state(conn, CC, doc_id)
+    return status == "read" and not (doc_id in REREAD and version == "Anexo III")
+
+
 def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
     """Proposiciones of the day issues older than the walk, newest first, back
     to floor, until budget runs out. Returns the days asked. shard (k, n):
@@ -452,8 +459,7 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
             doc_id = "prop/{0}".format(iso)
             if shard and (day + datetime.timedelta(days=1)).toordinal() % shard[1] != shard[0]:
                 continue
-            version, status = cs.read_state(run.conn, CC, doc_id)
-            if status == "read" and not (doc_id in REREAD and version == "Anexo III"):
+            if done_day(run.conn, doc_id):
                 continue
             if run.out_of_time("older Gaceta issues", asked):
                 break
