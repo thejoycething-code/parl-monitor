@@ -119,6 +119,24 @@ SCHEMA = (
         fetched_at   TEXT,
         PRIMARY KEY (legislature, day)
     )""",
+    # The Senado's senators (tools/es_senado.py, 11 December 2026), as its vote
+    # files print them: 'OLEAGA ZALVIDEA, JOSÉ MARÍA'. Their votes are es_divisions
+    # rows with chamber 'senado' and es_votes rows under that name.
+    """CREATE TABLE IF NOT EXISTS es_senators (
+        legislature  INTEGER NOT NULL,
+        name         TEXT NOT NULL,       -- 'APELLIDOS, NOMBRE', as the vote file prints it
+        senator_id   TEXT,                -- the Senado's own id (fichasenador id1)
+        grupo        TEXT,                -- group initials at the latest vote seen: 'GPP', 'GPS'
+        grupo_name   TEXT,
+        procedencia  TEXT,                -- 'Bizkaia' (elected) or the designating parliament
+        tipo         TEXT,                -- 'Electo' / 'Designado'
+        comunidad    TEXT,
+        first_vote   TEXT,
+        last_vote    TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (legislature, name)
+    )""",
     "CREATE INDEX IF NOT EXISTS es_divisions_initiative ON es_divisions (initiative_key)",
     "CREATE INDEX IF NOT EXISTS es_votes_member ON es_votes (name)",
 )
@@ -129,7 +147,8 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("es")
 
-TABLES = ("es_members", "es_initiatives", "es_divisions", "es_votes", "es_vote_days", "es_rulings")
+TABLES = ("es_members", "es_initiatives", "es_divisions", "es_votes", "es_vote_days", "es_rulings",
+          "es_senators")
 
 
 def ensure_schema(conn):
