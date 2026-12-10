@@ -962,6 +962,7 @@ class HttpClient:
         rng=None,
         opener=None,
         accept_gzip=False,
+        route_context=None,
     ):
         self.raw_dir = str(raw_dir)
         self.contact = contact
@@ -1010,8 +1011,13 @@ class HttpClient:
             urllib.request.HTTPSHandler(context=tls_context()), _RedirectHandler(self))
         # In-country routes (src/geo_routes.py, Chris 10 December 2026): a host
         # behind a country-only block goes through that country's proxy when
-        # GEO_PROXY_<CC> is set. Injected openers (tests) are never rerouted.
-        self._geo = opener is None
+        # GEO_PROXY_<CC> is set. Injected openers (tests) are never rerouted,
+        # unless the caller passes route_context: the TLS context its own
+        # opener uses (10 December 2026: the Mexican collectors inject an
+        # opener for the Chamber's missing intermediates, so SITL and the
+        # Gaceta were still asked directly on the first routed Mini run).
+        self._geo = opener is None or route_context is not None
+        self._route_context = route_context
         self._geo_openers = {}
         if opener is not None:
             _install_redirect_check(opener, self)
@@ -1062,7 +1068,8 @@ class HttpClient:
                 op = self._geo_openers.get(proxy)
                 if op is None:
                     op = urllib.request.build_opener(
-                        *geo_routes.handlers(proxy, context=tls_context()), _RedirectHandler(self))
+                        *geo_routes.handlers(proxy, context=self._route_context or tls_context()),
+                        _RedirectHandler(self))
                     self._geo_openers[proxy] = op
                 return op.open(request, timeout=timeout)
         return self._opener.open(request, timeout=timeout)

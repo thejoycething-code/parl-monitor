@@ -111,6 +111,7 @@ SCHEMA = (
         member_key   TEXT,               -- NULL unless exactly one member matches
         bancada      TEXT,               -- AT THE VOTE: 'FP', 'JP', ...
         position     TEXT,               -- 'SI' / 'NO' / 'ABST' / 'AUS' / 'LO' / 'LE' / 'LP' / 'LV' / 'SUS' / 'PRES' / 'SR'
+        inferred     INTEGER,            -- 1: not read, proven from the printed totals (flagged)
         PRIMARY KEY (division_key, name_raw)
     ) WITHOUT ROWID""",
     """CREATE TABLE IF NOT EXISTS pe_vote_files (
@@ -224,6 +225,9 @@ TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files",
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    # pe_votes gained `inferred` on 10 December 2026, after rows existed.
+    if "inferred" not in {r[1] for r in conn.execute("PRAGMA table_info(pe_votes)")}:
+        conn.execute("ALTER TABLE pe_votes ADD COLUMN inferred INTEGER")
     conn.commit()
     return conn
 

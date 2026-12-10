@@ -393,10 +393,12 @@ class Spec:
 
 def sql_positions(sql):
     """fn(conn, division_key) -> [{member_id, name, party, position, derived}]
-    from a statement returning member_id, name, party, position."""
+    from a statement returning member_id, name, party, position, and optionally
+    a fifth column true when the position was not read but derived (Peru's
+    pe_votes.inferred, 10 December 2026: shown with an asterisk)."""
     def run(conn, key):
         return [{"member_id": r[0], "name": r[1], "party": r[2], "position": r[3],
-                 "derived": False} for r in _rows(conn, sql, (key,))]
+                 "derived": bool(r[4]) if len(r) > 4 else False} for r in _rows(conn, sql, (key,))]
     return run
 
 
@@ -1184,7 +1186,7 @@ SPECS = {
     "pe": Spec(
         "pe", "SELECT member_key, name, bancada, chamber, district, status = 'en-ejercicio' "
               "FROM pe_members",
-        sql_positions("SELECT member_key, name_raw, bancada, position FROM pe_votes "
+        sql_positions("SELECT member_key, name_raw, bancada, position, inferred FROM pe_votes "
                       "WHERE division_key = ?"),
         vote_parties="SELECT v.member_key, v.name_raw, v.bancada, MIN(d.date), MAX(d.date) FROM "
                      "pe_votes v JOIN pe_divisions d USING (division_key) GROUP BY 1, 2, 3",

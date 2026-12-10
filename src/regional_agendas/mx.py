@@ -25,6 +25,13 @@ first (docs/mexico-regions-scope.md, "Forward agenda").
   bcs   Baja California Sur: the period's "Orden del Día" category (Joomla,
         one article a sesión, linked from the home page) and the article of
         each sesión in the window (roman-numbered points).
+  dgo   Durango (10 December 2026, through the Mexican in-country route,
+        config/geo_routes.yaml: the site's Wordfence answers the UK with a
+        country block): the Gaceta Parlamentaria tables of the Pleno and of
+        the Comisión Permanente, and for a gaceta dated in the window its
+        PDF's "CONTENIDO" (the orden del día's points with their pages; the
+        orden del día page itself is an image). A gaceta is posted on the
+        day of its sesión, so the window shows a sesión from that day only.
 
 Not read, each with its reason on every run: see REGIONS.
 """
@@ -49,12 +56,16 @@ JAL = "https://www.congresojal.gob.mx"
 CHIH = "https://www.congresochihuahua.gob.mx/"
 QROO = "https://www.congresoqroo.gob.mx"
 BCS = "https://www.cbcs.gob.mx"
+DGO = "https://congresodurango.gob.mx"
+DGO_LISTS = ((DGO + "/gacetas-de-la-lxx-legislatura/", "Pleno", "g"),
+             (DGO + "/comision-permanente/", "Comisión Permanente", "p"))
 
 THROTTLES = {"www.congresojal.gob.mx": 10.0, "congresoyucatan.gob.mx": 2.0,
              "www.congresochihuahua.gob.mx": 2.0, "www.congresoqroo.gob.mx": 2.0,
-             "www.cbcs.gob.mx": 2.0}
+             "www.cbcs.gob.mx": 2.0, "congresodurango.gob.mx": 3.0}
 
 YUC_PDF_CAP = 6
+DGO_PDF_CAP = 6
 
 
 def _one(text):
@@ -132,7 +143,8 @@ _ROUTINE = re.compile(r"^(?:lista de (?:asistencia|presentes)|pase de lista|decl
                       r"verificaci[óo]n del qu[óo]rum|instalaci[óo]n|lectura.{0,40}\bacta\b|lectura (?:y aprobaci[óo]n )?"
                       r"(?:del orden|de la s[íi]ntesis|del acta)|lectura,? discusi[óo]n y (?:votaci[óo]n|"
                       r"aprobaci[óo]n) del acta|discusi[óo]n y votaci[óo]n de la s[íi]ntesis|"
-                      r"correspondencia|turnos? a comisiones|asuntos generales|clausura|"
+                      r"correspondencia|lectura (?:a|de) la lista de (?:la )?correspondencia|"
+                      r"turnos? a comisiones|asuntos generales|clausura|"
                       r"presentaci[óo]n de iniciativas de ley, decreto|lectura, discusi[óo]n y "
                       r"aprobaci[óo]n, en su caso, de los dict[áa]menes, informes)", re.I)
 
@@ -474,6 +486,76 @@ def read_bcs(client, ctx):
                          source="cbcs.gob.mx Orden del Día (one article a sesión)", gaps=gaps)
 
 
+# --- Durango ---------------------------------------------------------------------------------
+
+def parse_dgo_gacetas(page):
+    """A Gaceta Parlamentaria table (TablePress) -> [(number, dated, pdf url)],
+    newest first."""
+    out = []
+    for row in re.findall(r'<tr class="row-\d+">(.*?)</tr>', page or "", re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        if len(cells) < 3:
+            continue
+        num = re.search(r"\d+", ra.clean(cells[0]))
+        pdf = re.search(r'href="([^"]+\.pdf)"', cells[2], re.I)
+        dated = es_date(ra.clean(cells[1]).replace(",", " "))
+        if num and pdf and dated:
+            out.append((num.group(0).lstrip("0") or "0", dated, urllib.parse.urljoin(DGO + "/", pdf.group(1))))
+    return out
+
+
+_DGO_PAGE = re.compile(r"(?:\.{2,}|\.\s)\s*\d{1,3}\s*$")
+
+
+def parse_dgo_contenido(text):
+    """A gaceta's 'CONTENIDO' (pypdf text) -> [(label, text, None)]: each
+    entry runs until its dotted leader and page number. The gaceta's own
+    headings (CONTENIDO, ORDEN DEL DÍA) are dropped."""
+    text = repair_pdf_caps(text or "")
+    i = text.find("CONTENIDO")
+    if i < 0:
+        return []
+    points, buf = [], []
+    for raw in text[i + len("CONTENIDO"):].split("\n"):
+        line = _one(raw)
+        if not line or re.match(r"^(?:\d{1,3}|C\.)$", line):
+            continue
+        if re.match(r"^ORDEN DEL D[ÍI]A$", line):        # the next page's heading: the end
+            break
+        buf.append(line)
+        if _DGO_PAGE.search(line):
+            entry = _one(re.sub(r"[\s.]*\d{1,3}\s*$", "", " ".join(buf)))
+            buf = []
+            if entry and not re.match(r"^(?:CONTENIDO|ORDEN DEL D[ÍI]A)$", entry):
+                points.append((str(len(points) + 1), entry.rstrip(" .") + ".", None))
+    return points
+
+
+def read_dgo(client, ctx):
+    items, gaps, ok, meetings, pdfs = [], [], True, [], 0
+    for url, body, tag in DGO_LISTS:
+        for num, dated, pdf in parse_dgo_gacetas(client.get_text(url, FEED, "dgo-gacetas-" + tag)):
+            if not ctx.in_window(dated):
+                continue
+            mid = "dgo-{0}{1}".format(tag, num)
+            got = None
+            if pdfs < DGO_PDF_CAP and not ctx.out_of_time():
+                try:
+                    pdfs += 1
+                    got = point_items(parse_dgo_contenido(pdf_text(client.get_bytes(pdf, FEED, mid))),
+                                      dated, body, mid, url=pdf)
+                except FetchError as exc:
+                    gaps.append("dgo: gaceta {0} ({1}): {2}".format(num, dated, exc))
+                    ok = False
+            items += got or [ra.item(dated, "", body, meeting_id=mid,
+                                     detail="Gaceta No. {0}".format(num), url=pdf)]
+            meetings.append(mid)
+    return ra.RegionRead(items, _units(ctx, ok, meetings),
+                         source="congresodurango.gob.mx Gaceta Parlamentaria (Pleno, Permanente) PDFs",
+                         note="a gaceta is posted on the day of its sesión; read through the "
+                              "Mexican in-country route", gaps=gaps)
+
+
 # --- the regions ---------------------------------------------------------------------------
 
 _UK = ("does not answer UK addresses (tools/mxs_collect.py, 12 October 2026; asked again on 16 "
@@ -533,8 +615,7 @@ REGIONS = {
     "mor": ra.region("Morelos", status="no-route", note=(
         "Gaceta DOCX/PDFs posted months after the sitting")),
     "qroo": ra.region("Quintana Roo", reader=read_qroo),
-    "dgo": ra.region("Durango", status="blocked", note=(
-        "congresodurango.gob.mx: Wordfence geo block (503) from the UK, never bypassed")),
+    "dgo": ra.region("Durango", reader=read_dgo),
     "tab": ra.region("Tabasco", status="no-route", note=(
         "congresotabasco.gob.mx (WordPress) lists sesiones ordinarias and actas after the "
         "sitting; no orden del día ahead found on the home page")),

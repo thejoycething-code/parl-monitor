@@ -3,6 +3,11 @@
 28 October 2026: Lazio and Toscana are built too (section "Lazio and
 Toscana" below), so six councils are read.
 
+10 December 2026: Abruzzo is built too (section "Abruzzo" below): its bills
+from the council's bill app, which answers the UK, and its forward agenda
+through the Italian in-country route (docs/geo-routes.md), so seven
+councils are read.
+
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
 cjoyce@citizengo.net)`), unreachable hosts retried from the Mac Mini (also
@@ -65,7 +70,7 @@ and then by source quality.
 | 11 | Sardegna | 1.57 | consiglio.regione.sardegna.it (CNAME consregsardegna.it) | | | timed out (www host NXDOMAIN) | Unreachable |
 | 12 | Liguria | 1.5 | the council's pages inside regione.liguria.it (Joomla), atom/rss of the council's home page | HTML, feed of news | no robots.txt (404) | yes | Not built: the feed is news; the acts pages were not reduced to a list |
 | 13 | **Marche** | 1.48 | consiglio.marche.it iter degli atti, PdL index of the XII legislature (10 a page, with "Esito") | HTML (Latin-1) | no robots.txt (404) | yes | **BUILT** |
-| 14 | Abruzzo | 1.27 | consiglio.regione.abruzzo.it | | | timed out, laptop and Mini | Unreachable |
+| 14 | **Abruzzo** | 1.27 | iter.crabruzzo.it/crabiterfo ("Progetti di legge", linked from the council's site): "Ricerca per Legislatura - Anno", asked by GET per half-year, 25 a page | HTML (Struts) | none (404) | the bill app yes; consiglio.regione.abruzzo.it only through the Italian route (10 December 2026) | **BUILT 10 December 2026** (below) |
 | 15 | Friuli Venezia Giulia | 1.19 | consiglio.regione.fvg.it/cms/leggi/IterLeggiRicerca.aspx | ASP.NET form | disallows /pagine/attivita/ and others | yes | Not built: a postback form |
 | 16a | **Provincia autonoma di Trento** | 0.54 | consiglio.provincia.tn.it/open_data/{DDL,MOZ,ODG,PET,INR}_opendata.xml | XML, rebuilt nightly | disallows `/opendata/` (not `/open_data/`) and `/normattiva/` | yes | **BUILT** (DDL, MOZ, ODG, PET; questions not read) |
 | 16b | Provincia autonoma di Bolzano (Südtiroler Landtag) | 0.53 | consiglio-bz.org | JavaScript app | allows | yes | Not built: nothing without running its JavaScript; German first |
@@ -184,6 +189,44 @@ with a public JSON API. No search form, POST or postback is involved.
   match, because area 1 tier 2 has only the plural "culle per la vita". The
   singular "culla per la vita" would catch it.
 
+## Abruzzo (built 10 December 2026)
+
+The council's site (`www.consiglio.regione.abruzzo.it`) does not answer UK
+addresses; `tools/geo_probe.py` found it behind a country-only block, so it
+is routed through an Italian exit (`config/geo_routes.yaml`; no challenge,
+CAPTCHA or login on any page read through it). Its bill app is another
+host, `iter.crabruzzo.it/crabiterfo`, which answers the UK directly over
+HTTPS (the site links it over plain HTTP; the reader asks HTTPS only).
+
+- **Bills** (`tools/it_regions.py`, region `abr`): the app's "Ricerca per
+  Legislatura - Anno" is an HTML form, but it answers a GET with the same
+  fields (legislature 12 = XII, year, half-year), so each half-year of the
+  legislature since its start (27 March 2024) is one request, 25 bills a
+  page. The next page is kept in the server's session (`continuaRicerca.do`),
+  so `main()` keeps cookies for the run (nothing between runs). Each row is
+  the number, the title and the proponents; the label is the council's own
+  citation, "Progetto di legge n. 173/2026". The detail page
+  (`mostraDettaglio.do?idAtto=N`) of the newest 15 bills dates them
+  ("numero: 144 del 09/07/26") and names the committee in charge ("Merito");
+  an older bill keeps the date and committee stored when it was new
+  (`store_act` keeps a stored `presented` and `committee` when a read has
+  none). No status: the detail page lists committee steps only, so no stage
+  moves are reported. Key `abr/XII/pdl-<number>`.
+- **Forward agenda** (`src/regional_agendas/it.py`, region `abr`): the
+  convened Council sittings and each convocation PDF (above).
+- Live read of 10 December 2026 (from the laptop, no store written): 179
+  bills of the XII legislature (numbers 1 to 180) over six half-years,
+  ten list pages and 15 detail pages, newest presented 30 November 2026;
+  six on our ground under taxonomy-it: the regional assisted-dying bill
+  (PdL 107/2025, "suicidio medicalmente assistito"), two bills reorganising
+  the abortion service (96/2025, 111/2026), one on advance treatment
+  directives (81/2025, law 219/2017) and two gender and anti-discrimination
+  bills (40/2024, 63/2025). The first half-year's search also listed XI's
+  last ten bills (389 to 398, February 2024); `abr_this_legislature` drops
+  them.
+- Committees: no dated agenda found; Piemonte, Valle d'Aosta and Sardegna
+  stay down from the Italian route as well (docs/geo-routes.md).
+
 ## Terms the regional titles suggest (APPLIED 12 October 2026, taxonomy-it v0.3)
 
 Chris, 12 October 2026: "Add the Mexico and Italy keyword terms too", and
@@ -230,7 +273,9 @@ store and on the 958 acts of the 12 October regional archive:
    (Abruzzo, Piemonte, Sardegna, Umbria, Valle d'Aosta: no answer from UK
    addresses): ask the councils' open-data offices, or accept the gap. A
    runner on an Italian address would probably reach the unreachable five;
-   that is a new service, so only on your say-so.
+   that is a new service, so only on your say-so. (10 December 2026: the
+   free Italian Tor route, docs/geo-routes.md, reaches Abruzzo, now read;
+   Piemonte, Valle d'Aosta and Sardegna stay down from it too.)
 3. **Lombardia's vote PDFs** as a later phase (per-member votes, if the
    verbale prints them).
 4. ~~The proposed terms~~: applied 12 October 2026 (taxonomy-it v0.3, above);
@@ -257,6 +302,7 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | mar | Marche | `/attivita/assemblea/sedute/index.php`, the convened sitting's `odg.php?convocazione=N` | HTML (Windows-1252) | the next sitting | no robots.txt (404) | 1 sitting, 42 items |
 | tn | Trento | `/attivita/convocazioni/Pages/Convocazioni-per-data.aspx` | HTML (SharePoint) | two weeks | allowed (`/opendata/`, `/normattiva/` disallowed, not used) | 8 convocations, booked slots (the order of the day is loaded by script) |
 | cal | Calabria | home page links to each committee's next sitting, `/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=...&DataSeduta=...` | HTML | the next committee sittings | allowed | 4 sittings, 12 items, 2 on our ground |
+| abr | Abruzzo (10 December 2026, through the Italian in-country route) | `www.consiglio.regione.abruzzo.it/agenda-sedute-consiliari` ('Calendario sedute', the convened Council sittings) and each one's 'Ordine del giorno' PDF under `/sites/default/files/seduta_consiliare/documenti/` | HTML + PDF (pypdf) | as convened (16 December on 10 December) | `Crawl-delay: 10` honoured (THROTTLES 10 s) | 1 sitting, 7 items (four acts, an election, the Vigilanza report, one resolution) |
 
 Not read, with what was tried:
 
@@ -269,8 +315,11 @@ Not read, with what was tried:
 - **pug Puglia: blocked.** robots.txt `User-agent: *` `Disallow: /`.
 - **bas Basilicata: blocked.** JavaScript shell over `/consiglio-api`, which
   robots.txt disallows.
-- **pie, abr, vda, sar, lig: no route.** No answer from the UK (timeouts or
-  refused connections on 16 October, as on 12 October).
+- **pie, vda, sar, lig: no route.** No answer from the UK (timeouts or
+  refused connections on 16 October, as on 12 October). Abruzzo, in this
+  list until 10 December 2026, is read through the Italian route (table
+  above); its committees publish no dated agenda (the 'Calendario dei
+  lavori' is the weekly pattern of slots).
 - **umb Umbria: no route.** alumbria.it answers now (it timed out on 12
   October), but 'odg-assemblea' and 'convocazioni-assemblea' are an Angular
   app (acta.alumbria.it) with no server-rendered list, and the home page

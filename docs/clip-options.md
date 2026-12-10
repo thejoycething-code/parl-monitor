@@ -902,7 +902,12 @@ captions: rolling three-line cues, unrolled to words, in which the President's r
 recognizes Senator Bellino") finds the speech (src/mi_video.py). The recordings themselves are refused here by the
 host's CloudFront (403 for the HLS and the MP4, in a browser too), so, as for South Carolina, the lane names the
 stretch and the page, and the file is attached (file_clips.mi_floor). Tested live: Dan Bellino, 25 June 2025,
-34:20 to 38:23. Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
+34:20 to 38:23. **Fetched since 10 December 2026:** the recordings' CloudFront answers 403 from the UK and a UK
+Tor exit and the MP4 itself from a US exit, with no challenge (a country rule), so the host
+(dlttx48mxf9m3.cloudfront.net) is in config/geo_routes.yaml and the lane cuts the stretch through the US route
+(request kind "mi-senate", src/mi_video.fetch_stretch; ffmpeg gets the proxy from ffmpeg_env(url=...)); a 5-second
+cut of the same session was made through it on the Air. Without GEO_PROXY_US the answer is in words, as before.
+Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
 laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
 video (403); South Dakota publishes floor audio only, and Alabama live streams only.
 

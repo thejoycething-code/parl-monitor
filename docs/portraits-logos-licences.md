@@ -189,7 +189,7 @@ round only, not on a partner page.
 | Brazil Senado | API `UrlFotoParlamentar`: `senado.leg.br/senadores/img/fotos-oficiais/senador{code}.jpg` | https://www12.senado.leg.br/assessoria-de-imprensa/politica-de-uso | "reprodução de matérias e fotografias é livre, mediante a citação da Agência Senado" | none (404) | **OK with attribution** | "Agência Senado" |
 | Argentina Diputados | `parlamentaria.hcdn.gob.ar/image/{id}_{ts}_small.png` | https://www.hcdn.gob.ar/diputados/ (footer) | "es de dominio público y puede ser utilizada libremente" | www bars named AI bots; parlamentaria none | OK with attribution | "Fuente: Honorable Cámara de Diputados de la Nación" |
 | Argentina Senado | `senado.gob.ar/bundles/senadosenadores/images/fsenaG/{id}.gif` | none found | none | allowed | Used, licence unclear (12 Oct 2026) | |
-| Mexico Diputados, Senado | SITL (refused connection); senado.gob.mx (403) | none found | none | unverified | Used, licence unclear (12 Oct 2026) | |
+| Mexico Diputados, Senado | Diputados: `sitl.diputados.gob.mx/LXVI_leg/fotos_lxviconfondo/{n}_foto_chica.jpg`, named on each deputy's curricula page, read through the Mexican in-country route since 10 December 2026 (docs/geo-routes.md); Senado: senado.gob.mx (403 challenge, not read) | none found | none | unverified | Used, licence unclear (12 Oct 2026) | |
 | Chile Cámara | `camara.cl/img.aspx?prmID=...` (extract) | https://www.camara.cl/camara/camara_tc.aspx (403) | none | bars AI bots; `ai-train=no` | Used, licence unclear (12 Oct 2026) | |
 | Chile Senado | unverified | none found | none | allowed | Used, licence unclear (12 Oct 2026) | |
 | Chile BCN reseñas | `bcn.cl/historiapolitica/resenas_parlamentarias/getimagenbiografia/{Name}.jpg` | no licence on bcn.cl; Commons cites VRT permission | Commons: "Creative Commons Attribution-ShareAlike 3.0 Chile" (second-hand) | robots.txt unreadable | Used, licence unclear (12 Oct 2026) (second-hand; metadata says Cámara, "Editorial") | |
@@ -397,7 +397,6 @@ October 2026.
 | France | both | Not allowed (photographs need prior agreement) |
 | Slovakia | NR SR | Not allowed; www.nrsr.sk admits programs to /opendata/ only |
 | Hungary | Országgyűlés | parlament.hu answers programs with a CAPTCHA; the W-API's member services carry no photo we have seen |
-| Mexico | Diputados | the Chamber's hosts refuse UK addresses (the Mini's and the laptop's); only GitHub's runners reach SITL |
 | Chile | both | camara.cl answers 403 to its photo service; senado.cl a Cloudflare challenge; the open-data services carry no photo |
 | Colombia | both | the store keys members by name from datos.gov.co; no route from it to a photo found |
 | Ecuador | Asamblea | members keyed by name; the photos are private files with tokens |

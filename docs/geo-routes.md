@@ -36,7 +36,10 @@ refusal like any other: the fetcher records the gap and stops.
 - `src/http.py` sends a routed host's requests through that proxy with
   CONNECT (TLS end to end, verified against the real host); same honest
   User-Agent, throttle, retry and raw archive. Without the variable the host
-  is asked directly, as before.
+  is asked directly, as before. A client built with its own opener (the
+  Mexican collectors', for the Chamber's missing intermediates) is routed
+  only when it passes `route_context=` (its TLS context); without it the
+  first routed Mini run asked SITL directly (10 December 2026).
 - ffmpeg, curl and yt-dlp children: `ffmpeg_env(url=...)` adds the proxy as
   `http_proxy`/`https_proxy` for a routed URL.
 - Tor is slow (a few seconds a request) and its exits change; keep requests
@@ -49,7 +52,7 @@ refusal like any other: the fetcher records the gap and stops.
 Routed (geo): Illinois (ilga.gov), the Ohio Channel, Ohio House, Ohio Senate,
 Michigan Legislature, www.senate.gov (Akamai "Access Denied" from both UK
 routes, the real page from a US exit: a country rule, not a challenge),
-gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), the Durango Congress
+gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), and on a recheck the same day cronica.diputados.gob.mx (the Crónica, read by tools/mx_chamber.py) and web.diputados.gob.mx (UK and UK exit time out, the Mexican exit gets the page; micrositios.diputados.gob.mx:4001 answers 403 from the UK and times out from Mexico, so it is not routed), the Durango Congress
 (Wordfence geo page), the Puebla state gazette, the Abruzzo regional council.
 
 Left alone (challenge or WAF on every route, including in-country): North
@@ -86,5 +89,31 @@ verdicts above rest on the pages the sites served.
   the API through src/http.py, the MP4 cut and any hearing through
   `ffmpeg_env(url=...)`, in src/be_video.py and src/heard.py). Illinois
   (ilga.gov) has no recordings online, live only: attached files.
+- **Regional agendas** (10 December 2026): Durango's Congress
+  (`src/regional_agendas/mx.py`, "dgo": the gaceta tables and each gaceta's
+  contents) and the Abruzzo council (`src/regional_agendas/it.py`, "abr":
+  the convened sittings and their convocations) are read through the
+  Mexican and Italian routes; neither showed a challenge. Abruzzo's bills
+  come from its bill app, iter.crabruzzo.it, which answers the UK directly
+  (tools/it_regions.py).
 - Everything through `src/http.py` (state readers, agendas, clips via
   `ffmpeg_env(url=...)`) follows the routes with no change.
+
+## What the routes filled
+
+- **Mexico member photos** (10 December 2026): the Diputados photo route in
+  `src/member_photos.py` was held because only GitHub reached SITL. It now
+  reads each sitting deputy's curricula page through the Mexican route and
+  takes the photo it names (the number is not the dipt). The Mini's
+  member-photos run picks it up; nothing to install.
+- **Mexico registers stay a gap**: the declaraciones are on
+  www.diputados.gob.mx (a 79-byte stub through the Mexican exit, down on
+  every route) and senado.gob.mx (a challenge). Not routed.
+- **Michigan Senate recordings** (10 December 2026): the Castus archive's
+  CloudFront (dlttx48mxf9m3.cloudfront.net) answered 403 from the UK and a UK
+  exit and the MP4 (206, real bytes) from a US exit, no challenge: routed to
+  us, and file_clips.mi_floor now returns a request the lane fetches.
+- **Left alone on the same probe**: the New York Assembly's Granicus
+  (nystateassembly.granicus.com robots.txt: `User-agent: *` / `Disallow: /`,
+  so its media was not asked; its clips are barred for advocacy anyway),
+  insession.idaho.gov (times out from the UK, a UK exit and a US exit).

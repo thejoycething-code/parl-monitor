@@ -154,7 +154,7 @@ import threading
 import time
 import unicodedata
 from typing import Callable, Optional
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 
 from src import portraits as pt
 
@@ -375,6 +375,8 @@ def _page_photo(pattern, base="", page_fmt=None, flags=re.I):
             src = "https:" + src
         elif src.startswith("/"):
             src = (base or "{0.scheme}://{0.netloc}".format(urlsplit(page))) + src
+        elif not re.match(r"https?://", src, re.I):
+            src = urljoin(page, src)   # relative to the page (SITL's ./fotos_.../)
         return _ascii_url(src), page
     return fn
 
@@ -1088,10 +1090,16 @@ ROUTES = {
     "mx": [
         _r("mx", "Cámara de Diputados", "LXVI Legislatura", "unclear_used", _P["mx"].licence,
            _P["mx"].terms_url, _P["mx"].credit,
+           # SITL refuses UK addresses (X9): read through the Mexican
+           # in-country route since 10 December 2026 (config/geo_routes.yaml,
+           # docs/geo-routes.md). The curricula page names the photo, whose
+           # number is not the dipt; deputies known only by name (dipt 0,
+           # from the Gaceta's vote lists) have no page.
            "SELECT member_key, name, NULL FROM mx_members WHERE legislature = "
-           "(SELECT MAX(legislature) FROM mx_members)",
-           hold="the Chamber's hosts refuse UK addresses (the Mini's and the laptop's); only "
-                "GitHub's runners reach SITL (X9)"),
+           "(SELECT MAX(legislature) FROM mx_members) AND dipt > 0",
+           photo_from_page=_page_photo(
+               r"""<img[^>]*src=\s*["']?(\.?/?fotos_[a-z0-9_]+/\d+_foto_[a-z]+\.jpe?g)""",
+               page_fmt="https://sitl.diputados.gob.mx/LXVI_leg/curricula.php?dipt={k}")),
     ],
     "cl": [
         _r("cl", "Cámara de Diputadas y Diputados and Senado", "2026-2030", "unclear_used",

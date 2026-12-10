@@ -1,6 +1,9 @@
 """Italy's regional forward agendas (src/regional_agendas/it.py): parsers on
 trimmed live captures of 16 October 2026, an end-to-end collect with
-FakeClient, and a dead host. No network; no pypdf needed."""
+FakeClient, and a dead host. Abruzzo's (abr_*) are replies of 10 December
+2026 through the Italian in-country route (config/geo_routes.yaml): the
+'Calendario sedute' view and the convocation PDF as the text pypdf
+extracts. No network; no pypdf needed."""
 import json
 import os
 import sys
@@ -112,6 +115,36 @@ class MarcheTrentoCalabriaTest(unittest.TestCase):
         self.assertTrue(items[0]["body"].startswith("Sesta Commissione"))
         self.assertEqual(items[0]["reference"], "Proposta di Legge n.81/13^")
         self.assertNotIn("Relatore", items[0]["business"])
+
+
+class AbruzzoTest(unittest.TestCase):
+    def test_list_and_convocation(self):
+        ss = it.parse_abr_list(fx("abr_agenda.html"))
+        self.assertEqual(len(ss), 1)
+        self.assertEqual((ss[0]["date"], ss[0]["time"], ss[0]["id"]), ("2026-12-16", "15:00", "20261216"))
+        self.assertTrue(ss[0]["url"].endswith("/documenti/20261216-prot0011768-2026.pdf"))
+        items = it.parse_abr_convocation(fx("abr_conv_20261216.txt"), ss[0])
+        self.assertEqual(len(items), 7)
+        self.assertEqual(items[1]["reference"], "Progetto di legge n. 18/2024")   # 'n .' mended
+        self.assertIn("elezione del Consiglio regionale", items[1]["business"])
+        self.assertEqual(items[0]["item_time"], "15:00")
+        self.assertEqual(items[6]["reference"], "Risoluzione n. 58/V")
+        self.assertTrue(items[6]["detail"].startswith("Risoluzioni iscritte"))
+        self.assertFalse(any("Cordiali" in i["business"] or "Sospiri" in i["business"] for i in items))
+
+    def test_read_abr(self):
+        ss = it.parse_abr_list(fx("abr_agenda.html"))
+        pages = {it.ABR_AGENDA: fx("abr_agenda.html"), ss[0]["url"]: b"%PDF"}
+        with mock.patch.object(it, "pdf_text", return_value=fx("abr_conv_20261216.txt")):
+            read = it.read_abr(FakeClient(pages), ra.Ctx("2026-12-10", "2027-02-04"))
+        self.assertEqual(len(read.items), 7)
+        self.assertEqual(read.units, [ra.window("2026-12-10", "2027-02-04")])
+        self.assertEqual({i["meeting_id"] for i in read.items}, {"abr-20261216"})
+
+    def test_a_failed_convocation_is_a_gap(self):
+        read = it.read_abr(FakeClient({it.ABR_AGENDA: fx("abr_agenda.html")}),
+                           ra.Ctx("2026-12-10", "2027-02-04"))
+        self.assertEqual((read.items, read.units, len(read.gaps)), ([], [], 1))
 
 
 class CollectTest(unittest.TestCase):

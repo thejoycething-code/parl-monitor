@@ -77,7 +77,7 @@ def main(argv=None):
         ctx.load_verify_locations(cafile=args.extra_ca)
     opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
     client = HttpClient(args.raw_dir, max_retries=1, backoff=(5.0,), default_timeout=45,
-                        opener=opener)
+                        opener=opener, route_context=ctx)
     follow = re.compile(args.follow, re.I) if args.follow else None
     robots, stopped, seen = {}, {}, set()
     queue = list(args.urls)
