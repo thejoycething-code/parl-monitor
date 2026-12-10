@@ -36,7 +36,10 @@ refusal like any other: the fetcher records the gap and stops.
 - `src/http.py` sends a routed host's requests through that proxy with
   CONNECT (TLS end to end, verified against the real host); same honest
   User-Agent, throttle, retry and raw archive. Without the variable the host
-  is asked directly, as before.
+  is asked directly, as before. A client built with its own opener (the
+  Mexican collectors', for the Chamber's missing intermediates) is routed
+  only when it passes `route_context=` (its TLS context); without it the
+  first routed Mini run asked SITL directly (10 December 2026).
 - ffmpeg, curl and yt-dlp children: `ffmpeg_env(url=...)` adds the proxy as
   `http_proxy`/`https_proxy` for a routed URL.
 - Tor is slow (a few seconds a request) and its exits change; keep requests
@@ -49,7 +52,7 @@ refusal like any other: the fetcher records the gap and stops.
 Routed (geo): Illinois (ilga.gov), the Ohio Channel, Ohio House, Ohio Senate,
 Michigan Legislature, www.senate.gov (Akamai "Access Denied" from both UK
 routes, the real page from a US exit: a country rule, not a challenge),
-gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), the Durango Congress
+gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), and on a recheck the same day cronica.diputados.gob.mx (the Crónica, read by tools/mx_chamber.py) and web.diputados.gob.mx (UK and UK exit time out, the Mexican exit gets the page; micrositios.diputados.gob.mx:4001 answers 403 from the UK and times out from Mexico, so it is not routed), the Durango Congress
 (Wordfence geo page), the Puebla state gazette, the Abruzzo regional council.
 
 Left alone (challenge or WAF on every route, including in-country): North
