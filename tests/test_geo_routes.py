@@ -33,6 +33,8 @@ class RoutesTest(unittest.TestCase):
                                               routes=self.routes), ("127.0.0.1", 9252))
         self.assertEqual(geo_routes.proxy_for(url, env={"GEO_PROXY_MX": "http://10.0.0.2:8080/"},
                                               routes=self.routes), ("10.0.0.2", 8080))
+        self.assertEqual(geo_routes.proxy_for(url, env={"GEO_PROXY_MX": "http://u%40x:p@gw.example:7000"},
+                                              routes=self.routes), ("gw.example", 7000, "u@x:p"))
 
     def test_child_env(self):
         env = geo_routes.child_env("https://ilga.gov/v.mp4", base={"GEO_PROXY_US": "127.0.0.1:9251"},
@@ -78,6 +80,11 @@ class TunnelTest(unittest.TestCase):
         self.assertEqual(body, b"ok")
         self.assertTrue(seen["connect"].startswith("CONNECT www.tsj.gob.ve:80 "))
         self.assertTrue(seen["get"].startswith("GET /page "))
+
+    def test_paid_proxy_sends_auth(self):
+        self.assertEqual(geo_routes._tunnel_headers(("h", 1, "u:p")),
+                         {"Proxy-Authorization": "Basic dTpw"})
+        self.assertIsNone(geo_routes._tunnel_headers(("h", 1)))
 
 
 class FfmpegEnvTest(unittest.TestCase):

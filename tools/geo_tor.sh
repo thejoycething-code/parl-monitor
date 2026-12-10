@@ -43,11 +43,15 @@ RC
 
 case "${1:-status}" in
   ensure) shift; ccs="${*:-$(listed)}"; rc=0
-          for cc in $ccs; do ensure_one "$cc" || rc=1; done; exit $rc ;;
+          for cc in $ccs; do v="GEO_PROXY_$(echo "$cc" | tr a-z A-Z)"
+            [ -n "${!v:-}" ] && continue   # paid proxy set: no Tor needed
+            ensure_one "$cc" || rc=1; done; exit $rc ;;
   status) for cc in ar us mx it es ca au ve ni gb; do i=$(idx $cc); s=$((9150+i))
             if up "$s"; then echo "$cc up $(curl -s -m 20 --socks5-hostname 127.0.0.1:$s https://ipinfo.io/country)"
             else echo "$cc down"; fi; done ;;
-  env)    for cc in $(listed); do i=$(idx "$cc"); [ -n "$i" ] && up $((9250 + i)) &&
-            echo "GEO_PROXY_$(echo "$cc" | tr a-z A-Z)=127.0.0.1:$((9250 + i))"; done ;;
+  env)    # A GEO_PROXY_<CC> already set (a paid proxy in ~/runner/env) wins over Tor.
+          for cc in $(listed); do i=$(idx "$cc"); v="GEO_PROXY_$(echo "$cc" | tr a-z A-Z)"
+            [ -n "${!v:-}" ] && continue
+            [ -n "$i" ] && up $((9250 + i)) && echo "$v=127.0.0.1:$((9250 + i))"; done ;;
   *) echo "usage: geo_tor.sh ensure [cc ...] | status | env" >&2; exit 2 ;;
 esac

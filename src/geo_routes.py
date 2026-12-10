@@ -69,8 +69,23 @@ def proxy_for(url, env=None, routes=None):
     if not value:
         return None
     value = value.split("://", 1)[-1].rstrip("/")
+    auth = None
+    if "@" in value:
+        # A paid in-country proxy (Chris's go needed to buy one): user:pass@host:port,
+        # kept in ~/runner/env from Pass, never in the repo.
+        auth, _, value = value.rpartition("@")
+        auth = urllib.parse.unquote(auth)
     host, _, port = value.rpartition(":")
+    if auth:
+        return (host or "127.0.0.1", int(port), auth)
     return (host or "127.0.0.1", int(port))
+
+
+def _tunnel_headers(proxy):
+    if len(proxy) > 2 and proxy[2]:
+        import base64
+        return {"Proxy-Authorization": "Basic " + base64.b64encode(proxy[2].encode()).decode()}
+    return None
 
 
 def child_env(url, base=None, env=None, routes=None):
@@ -79,7 +94,9 @@ def child_env(url, base=None, env=None, routes=None):
     out = dict(os.environ if base is None else base)
     proxy = proxy_for(url, env=env if env is not None else out, routes=routes)
     if proxy:
-        p = "http://{0}:{1}".format(*proxy)
+        p = "http://{0}:{1}".format(*proxy[:2])
+        if len(proxy) > 2:
+            p = "http://{0}@{1}:{2}".format(urllib.parse.quote(proxy[2], safe=":"), *proxy[:2])
         for k in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"):
             out[k] = p
     return out
@@ -101,11 +118,12 @@ class TunnelHTTPHandler(urllib.request.HTTPHandler):
 
     def http_open(self, req):
         target = _split_hostport(req.host, 80)
-        phost, pport = self.proxy
+        phost, pport = self.proxy[:2]
+        hdrs = _tunnel_headers(self.proxy)
 
         def factory(_host, **kw):
             conn = http.client.HTTPConnection(phost, pport, **kw)
-            conn.set_tunnel(*target)
+            conn.set_tunnel(*target, headers=hdrs)
             return conn
         return self.do_open(factory, req)
 
@@ -120,13 +138,14 @@ class TunnelHTTPSHandler(urllib.request.HTTPSHandler):
 
     def https_open(self, req):
         target = _split_hostport(req.host, 443)
-        phost, pport = self.proxy
+        phost, pport = self.proxy[:2]
+        hdrs = _tunnel_headers(self.proxy)
         ctx = self._ctx
 
         def factory(_host, **kw):
             kw.pop("context", None)
             conn = http.client.HTTPSConnection(phost, pport, context=ctx, **kw)
-            conn.set_tunnel(*target)
+            conn.set_tunnel(*target, headers=hdrs)
             return conn
         return self.do_open(factory, req, context=ctx)
 
