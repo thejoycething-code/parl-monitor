@@ -93,5 +93,54 @@ class FfmpegEnvTest(unittest.TestCase):
         self.assertNotIn("https_proxy", env)
 
 
+class InjectedOpenerTest(unittest.TestCase):
+    """10 December 2026: the Mexican collectors inject their own opener (the
+    Chamber's missing intermediates); with route_context their routed hosts
+    still go through the proxy, with that TLS context."""
+
+    def _client(self, **kw):
+        import urllib.request
+        from src.http import HttpClient
+
+        class Injected:
+            def open(self, request, timeout=None):
+                return "direct"
+        return HttpClient(tempfile.mkdtemp(), opener=Injected(), **kw), urllib.request.Request(
+            "https://sitl.diputados.gob.mx/LXVI_leg/x")
+
+    def test_route_context_routes_an_injected_opener(self):
+        from unittest import mock
+        import ssl
+        ctx = ssl.create_default_context()
+        client, req = self._client(route_context=ctx)
+        seen = {}
+
+        class Routed:
+            def open(self, request, timeout=None):
+                return "routed"
+
+        def handlers(proxy, context=None):
+            seen["proxy"], seen["context"] = proxy, context
+            return []
+        with mock.patch.object(geo_routes, "proxy_for", return_value=("127.0.0.1", 9252)), \
+                mock.patch.object(geo_routes, "handlers", side_effect=handlers), \
+                mock.patch("src.http.urllib.request.build_opener", return_value=Routed()):
+            self.assertEqual(client._open(req, 5), "routed")
+        self.assertEqual(seen["proxy"], ("127.0.0.1", 9252))
+        self.assertIs(seen["context"], ctx)
+
+    def test_injected_opener_without_route_context_stays_direct(self):
+        from unittest import mock
+        client, req = self._client()
+        with mock.patch.object(geo_routes, "proxy_for", return_value=("127.0.0.1", 9252)):
+            self.assertEqual(client._open(req, 5), "direct")
+
+    def test_mexican_collectors_pass_their_context(self):
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for name in ("mx_rollcalls.py", "mx_gaceta.py", "mx_probe.py"):
+            with open(os.path.join(root, "tools", name)) as fh:
+                self.assertIn("route_context=ctx", fh.read(), name)
+
+
 if __name__ == "__main__":
     unittest.main()

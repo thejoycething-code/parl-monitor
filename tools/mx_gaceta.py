@@ -114,7 +114,8 @@ def make_client(raw_dir=None):
     if os.path.exists(EXTRA_CA):
         ctx.load_verify_locations(cafile=EXTRA_CA)
     opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
-    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
+    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener,
+                              route_context=ctx), FEED)
     for host in ("sitl.diputados.gob.mx", "gaceta.diputados.gob.mx"):
         client.set_host_throttle(host, HOST_DELAY)
     return client

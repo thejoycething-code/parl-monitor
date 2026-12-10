@@ -36,7 +36,10 @@ refusal like any other: the fetcher records the gap and stops.
 - `src/http.py` sends a routed host's requests through that proxy with
   CONNECT (TLS end to end, verified against the real host); same honest
   User-Agent, throttle, retry and raw archive. Without the variable the host
-  is asked directly, as before.
+  is asked directly, as before. A client built with its own opener (the
+  Mexican collectors', for the Chamber's missing intermediates) is routed
+  only when it passes `route_context=` (its TLS context); without it the
+  first routed Mini run asked SITL directly (10 December 2026).
 - ffmpeg, curl and yt-dlp children: `ffmpeg_env(url=...)` adds the proxy as
   `http_proxy`/`https_proxy` for a routed URL.
 - Tor is slow (a few seconds a request) and its exits change; keep requests
