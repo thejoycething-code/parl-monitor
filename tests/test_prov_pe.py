@@ -246,3 +246,37 @@ class ArchivedLinks(unittest.TestCase):
         days = pe.load_index()
         self.assertGreater(len(days), 200)
         self.assertEqual(days, sorted(days, key=lambda d: d["date"]))
+
+
+class Journal(unittest.TestCase):
+    """The Journal of 24 November 2015 (Wayback capture of the old site)."""
+
+    def setUp(self):
+        from src.ingest import prov_pe_journal as pj
+        self.pj = pj
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "pe", "journal-2015-11-24.txt"),
+                  encoding="utf-8") as fh:
+            self.text = fh.read()
+
+    def test_two_divisions_with_printed_totals(self):
+        ds = self.pj.parse(self.text)
+        self.assertEqual([(d["yeas"], d["nays"], d["result"]) for d in ds], [(10, 15, "defeated"), (8, 17, "defeated")])
+        self.assertEqual([(len(d["yea_labels"]), len(d["nay_labels"])) for d in ds], [(10, 15), (8, 17)])
+        self.assertTrue(ds[0]["question"].startswith("Motion 56 (Protecting food safety"))
+        self.assertEqual(self.pj.parse_date(self.text), "2015-11-24")
+
+    def test_offices_and_names_resolve_and_tally(self):
+        stored = [("brad-trivers", "Brad", "Trivers"), ("peter-bevan-baker", "Peter", "Bevan-Baker")]
+        r = self.pj.JournalResolver(stored, self.pj.load_roles(), "2015-11-24", pe.slug)
+        journal = {"resolver": r}
+        for d in self.pj.parse(self.text):
+            votes, ok, note = pe.journal_division(d, journal)
+            self.assertTrue(ok, note)
+        self.assertEqual(r.resolve("Bradley G. Trivers (Rustico-Emerald)")[0], "brad-trivers")
+        self.assertEqual(r.resolve("Leader of the Third Party")[0], "peter-bevan-baker")
+        self.assertEqual(r.resolve("Hon. Premier")[0], "wade-maclauchlan")
+        self.assertEqual(r.resolve("Hon. Richard Brown (Workforce and Advanced Learning)")[0], "richard-brown")
+
+    def test_an_office_with_no_dated_holder_stays_unknown(self):
+        r = self.pj.JournalResolver([], self.pj.load_roles(), "2015-06-01", pe.slug)
+        self.assertIsNone(r.resolve("Hon. Leader of the Opposition")[0])

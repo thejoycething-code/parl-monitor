@@ -42,6 +42,7 @@ from urllib.parse import quote
 import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src.ingest import prov_pe_journal as pj
 from src.prov_fetch import Unreadable, pdf_text
 
 PROV = "pe"
@@ -91,16 +92,18 @@ ARCHIVED = re.compile(r"^https://web\.archive\.org/web/\d{14}id_/https?://"
                       r"|docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&\S+)$")
 
 
-def load_index(path=INDEX):
+def load_index(path=INDEX, key="hansard"):
     """[{date, url}] from config/prov_pe_hansard.yaml, oldest first. Each url
-    must be a docs.assembly.pe.ca download link with its objectId."""
+    must be a docs.assembly.pe.ca download link with its objectId, or the
+    Wayback Machine's unaltered capture of an Assembly file. key="journals"
+    gives the Journals (src/ingest/prov_pe_journal.py)."""
     try:
         with open(path, encoding="utf-8") as fh:
             data = yaml.safe_load(fh) or {}
     except FileNotFoundError:
         return []
     out = []
-    for row in data.get("hansard") or []:
+    for row in data.get(key) or []:
         url, date = str(row.get("url") or ""), str(row.get("date") or "")
         if not (re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url)
                 or ARCHIVED.match(url)):
@@ -361,6 +364,66 @@ def store_cover(ctx, cover, legislature, current, date):
     return ps.store_cover_members(ctx.conn, PROV, people, legislature, date, current, party=True)
 
 
+def journals_by_date(path=INDEX):
+    return {d["date"]: d for d in load_index(path, "journals")}
+
+
+def journal_day(ctx, day, legislature, index=None):
+    """The day's Journal, read (src/ingest/prov_pe_journal.py): {url,
+    divisions, resolver}, or None when no Journal is listed or it cannot be
+    read (the Hansard's roll calls are then used). Members it names that the
+    store does not hold are stored, and those printed with their district
+    are seen on that day as a cover would show them, so the older Hansard
+    days have members to read against."""
+    jd = (index if index is not None else journals_by_date()).get(day["date"])
+    if not jd:
+        return None
+    raw = ctx.bytes(jd["url"], "journal-pe-{0}".format(day["date"]), archive=True)
+    if raw is None:
+        return None
+    try:
+        text = pdf_text(raw)
+    except Unreadable as exc:
+        ctx.gap("pe journal {0}: {1}".format(jd["url"], exc))
+        return None
+    if pj.parse_date(text) not in (None, day["date"]):
+        ctx.gap("pe journal {0}: dated {1}, listed for {2}".format(jd["url"], pj.parse_date(text), day["date"]))
+        return None
+    stored = ctx.conn.execute("SELECT member_key, COALESCE(given, ''), COALESCE(surname, '') FROM prov_members "
+                              "WHERE prov=?", (PROV,)).fetchall()
+    resolver = pj.JournalResolver(stored, pj.load_roles(), day["date"], slug)
+    divisions = pj.parse(text)
+    for d in divisions:
+        for label in d["yea_labels"] + d["nay_labels"]:
+            key, _how = resolver.resolve(label)
+            if key and key not in resolver.new:
+                district = pj.split_entry(label)[1] if not pj.split_entry(label)[2] else None
+                if district and not pj.role_holder({}, label, day["date"]):
+                    ps.see_on_cover(ctx.conn, PROV, key, legislature, None, district, day["date"])
+    for m in resolver.new.values():
+        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
+                         riding=m["riding"])
+        if m["riding"]:
+            ps.see_on_cover(ctx.conn, PROV, m["key"], legislature, None, m["riding"], day["date"])
+    return {"url": jd["url"], "divisions": divisions, "resolver": resolver}
+
+
+def journal_division(raw, journal):
+    """(votes, ok, note) for one Journal division: the names against the
+    Journal's PRINTED totals."""
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+        for k, label in enumerate(labels, 1):
+            key, how = journal["resolver"].resolve(label)
+            votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
+                          "how": how, "party_at_vote": None})
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"], "Abstain": None}, votes)
+    if raw.get("problem"):
+        ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    return votes, ok, (note if not ok or (note or "").startswith("*") else
+                       "names and printed totals from the Journal")
+
+
 def read_day(ctx, day, wl, newest):
     try:
         got = fetch_day(ctx, day)
@@ -378,10 +441,14 @@ def read_day(ctx, day, wl, newest):
     party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
     resolver = SurnameResolver(cover)
     gaps = 0
-    divisions = parse_votes(text)
+    journal = journal_day(ctx, day, leg)
+    divisions = journal["divisions"] if journal else parse_votes(text)
     for d in divisions:
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
-        votes, ok, note = resolve_division(d, resolver)
+        if journal:
+            votes, ok, note = journal_division(d, journal)
+        else:
+            votes, ok, note = resolve_division(d, resolver)
         for v in votes:
             v["party_at_vote"] = party.get(v["member_key"])
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
@@ -396,7 +463,8 @@ def read_day(ctx, day, wl, newest):
             "vote_on": d["vote_on"], "bill_key": bkey, "also_bill_keys": [],
             "stage": d["stage"], "result": d["result"],
             "yeas": d["yeas"], "nays": d["nays"], "abstentions": None,
-            "source_url": day["url"], "areas": res.areas, "matched_terms": res.terms, "tier": res.tier,
+            "source_url": journal["url"] if journal else day["url"], "areas": res.areas,
+            "matched_terms": res.terms, "tier": res.tier,
             "excerpt": res.excerpt, "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
     ps.store_sitting(ctx.conn, PROV, ps.sitting_key(PROV, leg, sess, day["date"]), day["date"], day["url"],
                      divisions=len(divisions), status="gap" if gaps else "ok")
