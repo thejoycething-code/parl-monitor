@@ -815,6 +815,9 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             gaps += 1
             continue
         expected = est["total"][5] if est.get("total") else None
+        if expected is not None and len(positions) == expected:
+            positions, est = undouble(positions, est)
+            expected = est["total"][5]
         if expected is not None and len(positions) != expected:
             _gap(conn, today, "sitl vote {0}: {1} position(s) listed, totals say {2}".format(
                 vt, len(positions), expected))
@@ -994,6 +997,68 @@ def relink(conn, gaceta, legislature=LEGISLATURE):
 
 # --- offline -------------------------------------------------------------------
 
+# DOUBLED VOTES (10 December 2026): SITL prints eight LXV votes (dip-65-194
+# to 201) with every group's counts and every deputy listed twice (total
+# 1000 for a 500-seat chamber). Each deputy is kept once and the counts are
+# halved, only when every count is even and the deduplicated names add up.
+POSITION_COLUMN = {"a favor": 0, "en contra": 1, "abstención": 2, "abstencion": 2,
+                   "solo asistencia": 3, "sólo asistencia": 3, "ausente": 4}
+
+
+def undouble(positions, est):
+    """(positions, est) with a doubled SITL vote made single; else unchanged."""
+    once = list({p[0]: p for p in positions}.values())
+    total = est.get("total") or []
+    if (len(total) != 6 or len(once) * 2 != len(positions)
+            or any(n is None or n % 2 for n in total)):
+        return positions, est
+    counts = [0] * 5
+    for _dipt, _name, pos, _group in once:
+        col = POSITION_COLUMN.get((pos or "").strip().lower())
+        if col is None:
+            return positions, est
+        counts[col] += 1
+    halved = [n // 2 for n in total]
+    if counts != halved[:5]:
+        return positions, est
+    est = dict(est, total=halved,
+               groups={g: [n // 2 if n is not None else n for n in v] for g, v in est["groups"].items()})
+    return once, est
+
+
+def undouble_stored(conn, log=print):
+    """The doubled votes already stored: counts halved where the stored names
+    are exactly half and match the halved counts. Returns how many."""
+    done = 0
+    for key, f, c, a, s_, au, t, groups, positions in conn.execute(
+            "SELECT division_key, favor, contra, abstencion, solo_asistencia, ausente, total, groups, "
+            "positions FROM mx_divisions WHERE positions IS NOT NULL AND positions > 0 "
+            "AND positions = total").fetchall():
+        rows = conn.execute("SELECT position FROM mx_votes WHERE division_key=?", (key,)).fetchall()
+        if len(rows) * 2 != positions or any(n is None or n % 2 for n in (f, c, a, s_, au, t)):
+            continue
+        counts = [0] * 5
+        for (pos,) in rows:
+            col = POSITION_COLUMN.get((pos or "").strip().lower())
+            if col is None:
+                break
+            counts[col] += 1
+        else:
+            if counts != [f // 2, c // 2, a // 2, s_ // 2, au // 2]:
+                continue
+            g = json.loads(groups or "{}")
+            g = {k: [n // 2 if isinstance(n, int) else n for n in v] for k, v in g.items()}
+            conn.execute("UPDATE mx_divisions SET favor=?, contra=?, abstencion=?, solo_asistencia=?, "
+                         "ausente=?, total=?, positions=?, groups=? WHERE division_key=?",
+                         (f // 2, c // 2, a // 2, s_ // 2, au // 2, t // 2, len(rows),
+                          json.dumps(g, ensure_ascii=False), key))
+            done += 1
+    conn.commit()
+    if done:
+        log("mx-rollcalls: {0} doubled vote(s) halved to their listed deputies".format(done))
+    return done
+
+
 RETITLE_PATH = os.path.join(ROOT, "config", "mx-lxv-titles.json")
 
 
@@ -1109,6 +1174,7 @@ def main(argv=None):
         return 0
     conn = db.init_db(db.connect(args.db))
     retitle(conn, tax)
+    undouble_stored(conn)
     if args.reclassify:
         reclassify(conn, tax)
         summary(conn)

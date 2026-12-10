@@ -287,6 +287,37 @@ class LxvTitles(unittest.TestCase):
         self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 0)
 
 
+class Doubled(unittest.TestCase):
+    """10 December 2026: SITL lists dip-65-194..201 twice over."""
+
+    EST = {"total": [4, 0, 0, 0, 2, 6], "groups": {"A": [4, 0, 0, 0, 2, 6]}}
+    POS = [(1, "a", "A favor", "A"), (2, "b", "A favor", "A"), (3, "c", "Ausente", "A")] * 2
+
+    def test_doubled_lists_are_made_single(self):
+        pos, est = mxr.undouble(self.POS, self.EST)
+        self.assertEqual(len(pos), 3)
+        self.assertEqual(est["total"], [2, 0, 0, 0, 1, 3])
+        self.assertEqual(est["groups"]["A"], [2, 0, 0, 0, 1, 3])
+
+    def test_a_true_vote_is_untouched(self):
+        pos = [(1, "a", "A favor", "A"), (2, "b", "Ausente", "A")]
+        est = {"total": [1, 0, 0, 0, 1, 2], "groups": {}}
+        self.assertEqual(mxr.undouble(pos, est), (pos, est))
+
+    def test_stored_doubled_vote_is_halved_once(self):
+        conn = store()
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, favor, contra, "
+                     "abstencion, solo_asistencia, ausente, total, positions, groups, first_seen, last_seen) "
+                     "VALUES ('dip-65-194','diputados',65,194,4,0,0,0,2,6,6,'{\"A\": [4,0,0,0,2,6]}','d','d')")
+        for m, p in ((1, "A favor"), (2, "A favor"), (3, "Ausente")):
+            conn.execute("INSERT INTO mx_votes (division_key, member_key, position, party) VALUES (?,?,?,?)",
+                         ("dip-65-194", "m%d" % m, p, "A"))
+        self.assertEqual(mxr.undouble_stored(conn, log=lambda *a: None), 1)
+        self.assertEqual(tuple(conn.execute("SELECT favor, ausente, total, positions FROM mx_divisions").fetchone()),
+                         (2, 1, 3, 3))
+        self.assertEqual(mxr.undouble_stored(conn, log=lambda *a: None), 0)
+
+
 class Store(unittest.TestCase):
     def test_db_declares_and_creates_the_tables(self):
         conn = store()
