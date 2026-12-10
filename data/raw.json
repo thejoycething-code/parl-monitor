@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 146493579,
+      "bytes": 148210545,
       "feeds": [
         "ar-hcdn-supplied",
         "ar-wayback-votes",
@@ -6113,6 +6113,7 @@
         "mx-reservas",
         "mx-senate",
         "niassembly",
+        "pe-congress-roster",
         "pga",
         "pl-agenda",
         "pl-chamber",
@@ -6129,11 +6130,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 5014,
-      "parts": 17,
+      "files": 5163,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-10T17:34:43Z",
-      "sha256": "e690a46739c86d073fe50fb3761500b4fb6a39a228e05dbc4e4b15a6393063e6"
+      "published_utc": "2026-12-10T17:43:50Z",
+      "sha256": "0e08eea7be5334421663cb72a7e110d588c521168c839eb43eb6f54f69edb79e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
