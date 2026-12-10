@@ -70,6 +70,19 @@ class Parsers(unittest.TestCase):
                          ("Bibiano Serrano Calurano", "Grupo Parlamentario Popular", "2026-10-29"))
 
 
+class CastillaLeon(unittest.TestCase):
+    def test_items(self):
+        title, body, asker, party, date = q.parse_cl_item(text("cl-q-item.html"), "POP", 1)
+        self.assertTrue(title.startswith("hasta dónde está dispuesto"))
+        self.assertEqual((asker, party, date), ("Carlos Martínez Mínguez", "Grupo Parlamentario Socialista",
+                                                "2026-09-10"))
+        got = q.parse_cl_item(text("cl-q-item-pe.html"), "PE", 400)
+        self.assertEqual(got[2], "Virginia Jiménez Campano; Daniel de la Rosa Villahoz; Luis Briones Martínez; "
+                                 "Aída Estrella Paredes García")
+        self.assertEqual(got[4], "2026-09-09")
+        self.assertIsNone(q.parse_cl_item(text("cl-q-item-pe.html"), "PE", 401))
+
+
 class Reader(unittest.TestCase):
     def setUp(self):
         self.conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
@@ -105,6 +118,25 @@ class Reader(unittest.TestCase):
         Client.asked = []
         q.la_rioja(self.ctx(Client()))
         self.assertEqual([u for u in Client.asked if u.startswith("https://x/")], [])
+
+    def test_castilla_leon_counts_up_and_keeps_a_cursor(self):
+        page = ('<h4>PE {n}/12 sobre el aborto en Burgos</h4><div class="cc_pub_Publicacionfecha"><div>01/10/2026'
+                '</div></div><div class="cc_pub_PublicacionTextos">Pregunta para respuesta escrita formulada a la '
+                'Junta por el Procurador D. Juan Ruiz, relativa a el aborto en Burgos.</div>')
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                Client.asked.append(url)
+                n = int(url.rsplit("=", 1)[1])
+                return page.format(n=n) if "CodigoIniciativa=PE" in url and n <= 3 else "<html></html>"
+        q.castilla_leon(self.ctx(Client(), max_items=50))
+        ids = [r[0] for r in self.conn.execute("SELECT question_id FROM esr_questions ORDER BY 1")]
+        self.assertEqual(ids, ["cl:PE 1/12", "cl:PE 2/12", "cl:PE 3/12"])
+        Client.asked = []
+        q.castilla_leon(self.ctx(Client(), max_items=50))
+        self.assertTrue(all(int(u.rsplit("=", 1)[1]) >= 4 for u in Client.asked if "CodigoIniciativa=PE" in u))
 
 
 if __name__ == "__main__":
