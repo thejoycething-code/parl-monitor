@@ -14,7 +14,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
 - assisted dying (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-19; weak (automatic verdict, not signed off)).
 - conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sejm): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-04; weak (automatic verdict, not signed off)).
@@ -28,18 +28,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Lewica (first 26 June 2024, last 4 December 2026).
 
-## Votes on our ground (378)
+## Votes on our ground (379)
 
-Recorded positions (378): “YES” 207, “NO” 158, “ABSTAIN” 8, “ABSENT” 5.
-By area (every vote): abortion: “YES” 11, “NO” 8; assisted dying: “YES” 2; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 8, “NO” 3; parental rights and education: “NO” 61, “YES” 58, “ABSTAIN” 8, “ABSENT” 1; free speech and civil liberties: “YES” 71, “NO” 46, “ABSENT” 3; religious freedom: “YES” 4, “NO” 3; marriage and family: “YES” 64, “NO” 52, “ABSENT” 1; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 365 vote(s): with their party's majority 362, against it 3.
-With us or against us, on the 109 recorded vote(s) with a verdict: with us 29, against us 80 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (379): “YES” 208, “NO” 158, “ABSTAIN” 8, “ABSENT” 5.
+By area (every vote): abortion: “YES” 11, “NO” 8; assisted dying: “YES” 2; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 8, “NO” 3; parental rights and education: “NO” 61, “YES” 58, “ABSTAIN” 8, “ABSENT” 1; free speech and civil liberties: “YES” 71, “NO” 46, “ABSENT” 3; religious freedom: “YES” 5, “NO” 3; marriage and family: “YES” 64, “NO” 52, “ABSENT” 1; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 366 vote(s): with their party's majority 363, against it 3.
+With us or against us, on the 110 recorded vote(s) with a verdict: with us 30, against us 80 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Dec 2026 | YES | Lewica (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas | marriage and family, tier 2 |
+| 4 Dec 2026 | YES | Lewica (at the vote) | [wniosek mniejszości 2; on: Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr 3150, 3387 i 3387-A) -…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=71&NrGlosowania=22) · bill's areas · their vote meant: to adopt the committee minority's motion to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 3 Dec 2026 | YES | Lewica (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 3 Dec 2026 | NO | Lewica (at the vote) | [wniosek mniejszości 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=28) · bill's areas | marriage and family, tier 2 |
 | 3 Dec 2026 | NO | Lewica (at the vote) | [poprawka 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=27) · bill's areas | marriage and family, tier 2 |
 | 19 Nov 2026 | NO | Lewica (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas · their vote meant: a No voted to reject those Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act (read by the free session judge) | marriage and family, tier 1 |
@@ -58,9 +59,8 @@ The latest 20:
 | 22 Oct 2026 | NO | Lewica (at the vote) | [poprawki nr 6 i 8; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=240) | parental rights and education, tier 2 |
 | 22 Oct 2026 | YES | Lewica (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Lewica (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
-| 22 Oct 2026 | NO | Lewica (at the vote) | [poprawka 2; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=237) | parental rights and education, tier 2 |
 
-358 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+359 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2528 of 2666 recorded vote(s) (104 absent, 34 present, not voting), 2025-12-04 to 2026-12-04.
+- **Plenary votes** (derived): cast a vote in 2540 of 2678 recorded vote(s) (104 absent, 34 present, not voting), 2025-12-04 to 2026-12-04.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

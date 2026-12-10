@@ -80,6 +80,17 @@
   "sha": "f5dcd2e495760a40c537a2c1731a1179dfcf0e6cb7da995c14e173e591c8ed8c",
   "title": "Rozpatrzenie rządowego projektu ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druk nr 2697)."
  },
+ "pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "eb40f98b0394df7f10425e271d80243084c8b9e31912ba169cc0fe1714e1ec78",
+  "generated": "2026-12-10",
+  "key": "10/2697",
+  "ready": false,
+  "sha": "14c5f449611629a5cc39f6cd8a6729d2d82e677431ca5edb164068d8530379e4",
+  "title": "Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie"
+ },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",

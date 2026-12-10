@@ -20,18 +20,19 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 13 November 2023); Kukiz15 (first 14 November 2023, last 16 October 2024); Republikanie (first 18 October 2024, last 21 January 2026); Demokracja (first 23 January 2026, last 4 December 2026).
 
-## Votes on our ground (426)
+## Votes on our ground (427)
 
-Recorded positions (426): “NO” 143, “YES” 142, “ABSENT” 84, “ABSTAIN” 57.
-By area (every vote): abortion: “YES” 14, “NO” 10, “ABSTAIN” 1; assisted dying: “ABSTAIN” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 9, “YES” 4; parental rights and education: “YES” 52, “NO” 39, “ABSTAIN” 26, “ABSENT” 19; free speech and civil liberties: “NO” 68, “YES” 37, “ABSTAIN” 22, “ABSENT” 8; religious freedom: “YES” 11, “ABSTAIN” 2, “NO” 2; marriage and family: “ABSENT” 54, “YES” 43, “NO” 27, “ABSTAIN” 7; surrogacy and embryology: “ABSTAIN” 2, “YES” 2, “ABSENT” 1, “NO” 1; organ donation: “YES” 1; watched only: “YES” 4, “ABSENT” 2, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 233, against it 2.
-With us or against us, on the 68 recorded vote(s) with a verdict: with us 53, against us 15 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (427): “NO” 144, “YES” 142, “ABSENT” 84, “ABSTAIN” 57.
+By area (every vote): abortion: “YES” 14, “NO” 10, “ABSTAIN” 1; assisted dying: “ABSTAIN” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 9, “YES” 4; parental rights and education: “YES” 52, “NO” 39, “ABSTAIN” 26, “ABSENT” 19; free speech and civil liberties: “NO” 68, “YES” 37, “ABSTAIN” 22, “ABSENT” 8; religious freedom: “YES” 11, “NO” 3, “ABSTAIN” 2; marriage and family: “ABSENT” 54, “YES” 43, “NO” 27, “ABSTAIN” 7; surrogacy and embryology: “ABSTAIN” 2, “YES” 2, “ABSENT” 1, “NO” 1; organ donation: “YES” 1; watched only: “YES” 4, “ABSENT” 2, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 236 vote(s): with their party's majority 234, against it 2.
+With us or against us, on the 69 recorded vote(s) with a verdict: with us 54, against us 15 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Dec 2026 | YES | Demokracja (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas | marriage and family, tier 2 |
+| 4 Dec 2026 | NO | Demokracja (at the vote) | [wniosek mniejszości 2; on: Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr 3150, 3387 i 3387-A) -…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=71&NrGlosowania=22) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 3 Dec 2026 | YES | Demokracja (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 3 Dec 2026 | YES | Demokracja (at the vote) | [wniosek mniejszości 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=28) · bill's areas | marriage and family, tier 2 |
 | 3 Dec 2026 | YES | Demokracja (at the vote) | [poprawka 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=27) · bill's areas | marriage and family, tier 2 |
 | 19 Nov 2026 | ABSTAIN | Demokracja (at the vote) | [poprawki nr 2-3, 12-14, 19, 23-24 i 29; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniach…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=69&NrGlosowania=91) · bill's areas | marriage and family, tier 1 |
@@ -50,9 +51,8 @@ The latest 20:
 | 22 Oct 2026 | NO | Demokracja (at the vote) | [poprawki nr 6 i 8; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=240) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Demokracja (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Demokracja (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
-| 22 Oct 2026 | NO | Demokracja (at the vote) | [poprawka 2; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=237) | parental rights and education, tier 2 |
 
-406 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -62,7 +62,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2396 of 2666 recorded vote(s) (233 absent, 37 present, not voting), 2025-12-04 to 2026-12-04.
+- **Plenary votes** (derived): cast a vote in 2408 of 2678 recorded vote(s) (233 absent, 37 present, not voting), 2025-12-04 to 2026-12-04.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
