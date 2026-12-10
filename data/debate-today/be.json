@@ -2,67 +2,17 @@
  "agenda": [
   {
    "areas": [
-    1
+    9
    ],
-   "body": "Commissie voor Justitie",
-   "time": "10:15",
-   "title": "Wetsvoorstel (Sofie Merckx, Greet Daems, Nadia Moscufo, Ayse Yigit, Farah Jacquet, Natalie Eggermont, Annik Van den Bosch) tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren, nrs. 42/1 en 2. (Voortzetting, sluiting en stemmingen). (Rapporteur : mevrouw Caroline Désir).",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-09",
-   "watched": true
-  },
-  {
-   "areas": [
-    1
-   ],
-   "body": "Commissie voor Justitie",
-   "time": "10:15",
-   "title": "Wetsvoorstel (Katja Gabriëls, Irina De Knop) betreffende de zwangerschapsafbreking, nrs. 44/1 en 2.",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-09",
-   "watched": true
-  },
-  {
-   "areas": [
-    1
-   ],
-   "body": "Commissie voor Justitie",
-   "time": "10:15",
-   "title": "Wetsvoorstel (Caroline Désir, Patrick Prévot, Pierre-Yves Dermagne, Marie Meunier, Christophe Lacroix, Ludivine Dedonder, Khalil Aouasti, Sophie Thémont, Paul Magnette) tot wijziging van diverse wetsbepalingen, teneinde de voorwaarden voor een vrijwillige zwangerschapsafbreking te versoepelen, nr. 822/1. (Voortzetting, sluiting en stemmingen). (Rapporteur : de heer Julien Ribaudo).",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-09",
-   "watched": true
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "Commissie voor Justitie",
-   "time": "10:15",
-   "title": "Wetsvoorstel (Carmen Ramlot, Jean-François Gatelier, Aurore Tourneur, Anne Pirson, Ismaël Nuino, Isabelle Hansez) tot wijziging van het Nieuw Strafwetboek teneinde seksisme in de openbare ruimte effectiever te bestrijden, nr. 1687/1.",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-09",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "Commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken",
-   "time": "13:00",
-   "title": "Vraag van Claire Hugon Lecharlier (Ecolo-Groen) over \"De UPR van België en de rechten van het kind op het vlak van migratie\" (56021151C)",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=2&date=2026-12-09",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "Commissie voor Justitie",
+   "body": "Plenary",
    "time": "14:15",
-   "title": "Vraag van François De Smet (DéFI) over \"Het verslag van de Défenseur des droits de l'enfant over seksueel geweld\" (56021507C)",
-   "url": "https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=3&date=2026-12-09",
+   "title": "Wetsvoorstel (Nahima Lanjri) tot verlening van het recht op ouderschapsverlof tot het kind de leeftijd van 18 jaar heeft bereikt, nr. 1746/1.",
+   "url": "https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-12-10",
    "watched": false
   }
  ],
  "cc": "be",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -70,6 +20,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-12-09T16:55",
+ "read_at": "2026-12-10T16:56",
  "source": "Integraal Verslag / Compte rendu intégral (lachambre.be)"
 }

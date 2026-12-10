@@ -2,37 +2,47 @@
  "agenda": [
   {
    "areas": [
-    10
+    7
    ],
    "body": "Séance publique",
    "time": "09:00",
-   "title": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31138",
+   "title": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31117",
    "watched": false
   },
   {
    "areas": [
     10
+   ],
+   "body": "Office parlementaire d'évaluation des choix scientifiques et technologiques",
+   "time": "09:30",
+   "title": "Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758",
+   "watched": false
+  },
+  {
+   "areas": [
+    7
    ],
    "body": "Séance publique",
    "time": "15:00",
-   "title": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31139",
+   "title": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31118",
    "watched": false
   },
   {
    "areas": [
-    10
+    7
    ],
    "body": "Séance publique",
    "time": "21:30",
-   "title": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31140",
+   "title": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31119",
    "watched": false
   }
  ],
  "cc": "fr",
- "date": "2026-12-04",
+ "date": "2026-12-10",
  "debates": [],
  "documents": 0,
  "gaps": [],
@@ -40,6 +50,6 @@
  "key_speakers": 5,
  "live": false,
  "published": false,
- "read_at": "2026-12-04T16:55",
+ "read_at": "2026-12-10T16:55",
  "source": "compte rendu (Assemblée nationale open data)"
 }

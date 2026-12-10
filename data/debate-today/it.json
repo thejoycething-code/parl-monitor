@@ -1,17 +1,50 @@
 {
  "agenda": [],
  "cc": "it",
- "date": "2026-12-09",
- "debates": [],
- "documents": 1,
- "gaps": [
-  "dati.camera.it sittings since 2026-12-08 unreadable: HTTP Error 503: Service Unavailable",
-  "dati.camera.it sittings since 2026-11-17 unreadable: HTTP Error 503: Service Unavailable"
+ "date": "2026-12-10",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [],
+   "chamber": null,
+   "debate_id": "e0d49ccc1cf0",
+   "speakers": 5,
+   "speeches": 6,
+   "tier": 1,
+   "title": "Si riprende la discussione",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=stenografico#sed0759.stenografico.tit00060.sub00010.int00400"
+  },
+  {
+   "agenda_point": false,
+   "areas": [],
+   "chamber": null,
+   "debate_id": "080d0fda0053",
+   "speakers": 3,
+   "speeches": 3,
+   "tier": 1,
+   "title": "Comunicazioni del Presidente del Consiglio dei ministri in vista della riunione del Consiglio europeo del 17 e 18 dicembre 2026",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=stenografico#sed0759.stenografico.tit00020.sub00020.int00680"
+  }
  ],
- "key": null,
+ "documents": 2,
+ "gaps": [
+  "dati.camera.it sittings since 2026-12-09 unreadable: HTTP Error 503: Service Unavailable",
+  "dati.camera.it sittings since 2026-11-18 unreadable: HTTP Error 503: Service Unavailable"
+ ],
+ "key": {
+  "agenda_point": false,
+  "areas": [],
+  "chamber": null,
+  "debate_id": "e0d49ccc1cf0",
+  "speakers": 5,
+  "speeches": 6,
+  "tier": 1,
+  "title": "Si riprende la discussione",
+  "url": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=stenografico#sed0759.stenografico.tit00060.sub00010.int00400"
+ },
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-09T16:57",
+ "read_at": "2026-12-10T16:57",
  "source": "resoconto stenografico (Camera dei deputati)"
 }

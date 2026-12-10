@@ -1,146 +1,37 @@
 {
  "agenda": [
   {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Digitale Zaken",
-   "time": "09:45",
-   "title": "Rondetafelgesprek Sociale media en kinderrechten",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Digitale Zaken",
-   "time": "09:45",
-   "title": "Position papers",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876",
-   "watched": false
-  },
-  {
-   "areas": [
-    12
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
+   "areas": [],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
    "time": "10:00",
-   "title": "Onderzoeksrapport 'Wet seksuele misdrijven: voorbereiding evaluatie en nulmeting'",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    12
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Onderzoeksrapport ‘Risicotaxatie bij plegers van transnationaal seksueel kindermisbruik’",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    6
-   ],
-   "body": "vaste commissie voor Digitale Zaken",
-   "time": "10:00",
-   "title": "Rondetafelgesprek Sociale media en kinderrechten",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876",
-   "watched": false
-  },
-  {
-   "areas": [
-    12
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Beleidsreactie op het onderzoeksrapport ‘Risicotaxatie bij plegers van transnationaal seksueel kindermisbruik’",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Onderzoeksrapport ‘Femicide in de Nederlandse rechtspraktijk: juridische erkenning en straftoemeting’",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    5
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Beleidsreactie op de bevindingen uit het onderzoeksrapport: 'Femicide in de Nederlandse rechtspraktijk: juridische erkenning en straftoemeting'",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    12
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Onderzoeksrapport ‘Evaluatie Handhaving Strafbaarstelling seksuele intimidatie in het openbaar'",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    7
-   ],
-   "body": "vaste commissie voor Justitie en Veiligheid",
-   "time": "10:00",
-   "title": "Aanpak seksuele deepfakes",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9",
-   "watched": false
-  },
-  {
-   "areas": [
-    2
-   ],
-   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
-   "time": "15:30",
-   "title": "Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559",
-   "watched": false
-  },
-  {
-   "areas": [
-    3,
-    5
-   ],
-   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
-   "time": "15:30",
-   "title": "Reactie op verzoek commissie over de brief van Genspect mede namens ouders Oudergroep Gendervisie en oudergroep Troost met betrekking tot afzegging van rondetafelgesprek Transgenderzorg van 5 november 2026",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559",
-   "watched": false
-  },
-  {
-   "areas": [
-    13
-   ],
-   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
-   "time": "15:30",
-   "title": "Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening)",
-   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559",
-   "watched": false
+   "title": "RSJ-advies Strafrechtelijke aanpak van schoolverzuim",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94dfe3dc-57fd-4800-927b-d87ebcd624a8",
+   "watched": true
   }
  ],
  "cc": "nl",
- "date": "2026-12-09",
- "debates": [],
+ "date": "2026-12-10",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    1
+   ],
+   "chamber": null,
+   "debate_id": "a6c2e9b8d177",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "Regeling van werkzaamheden (stemmingen)",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(6e60af8b-95db-4953-9389-e13a5af1df5f)/resource"
+  }
+ ],
  "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-12-09T16:48",
+ "read_at": "2026-12-10T16:48",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

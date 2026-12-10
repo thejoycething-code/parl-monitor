@@ -1,14 +1,26 @@
 {
  "agenda": [],
  "cc": "ch",
- "date": "2026-12-09",
- "debates": [],
- "documents": 1,
+ "date": "2026-12-10",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [],
+   "chamber": "Ständerat",
+   "debate_id": "63abdc152c71",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "25.320: Palästina. Dringendes Ersuchen um Familiennachzug. Genf kann, die Schweiz muss handeln",
+   "url": "https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83552"
+  }
+ ],
+ "documents": 2,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-12-09T16:48",
+ "read_at": "2026-12-10T16:48",
  "source": "Amtliches Bulletin (ws.parlament.ch, Transcript)"
 }
