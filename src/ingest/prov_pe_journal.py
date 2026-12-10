@@ -49,7 +49,6 @@ from src import prov_names as pn
 
 ROLES = os.path.join(os.path.dirname(__file__), "..", "..", "config", "prov_pe_roles.yaml")
 
-_TRIGGER = re.compile(r"A\s+Recorded\s+Division\s+being\s+(?:sought|requested|called)", re.I)
 _HEAD = re.compile(r"^[ \t]*(Yeas|Nays)[ \t]*\((\d{1,2})\)[ \t]*$", re.M | re.I)
 _PAGE_LINE = re.compile(r"^(?:JOURNAL\s+OF\s+THE\s+LEGISLATIVE\s+ASSEMBLY|\d{1,4}|"
                         r"(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+\d{1,2}\s+[A-Z]+,?\s+\d{4})$", re.I)
@@ -64,67 +63,96 @@ ROLE_KEYS = {"premier": "premier", "leader of the opposition": "leader_of_the_op
              "deputy speaker": "deputy_speaker"}
 
 
+def _looks_like_entry(s):
+    return bool(_ENTRY.match(s) or _ROLE.match(s)
+                or re.match(r"^(?:Hon\.\s+)?[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){1,4}\s*\(", s))
+
+
 def _entries_after(text, pos, limit):
-    """The member lines after a 'Yeas (N)' head, to the next head or the
-    first line that is not an entry. A line opened with '(' and not closed
-    runs on to the next ("Hon. Doug Currie (Health and Wellness; Family\n
-    and Human Services)")."""
-    names, carry = [], ""
-    for line in text[pos:limit].splitlines()[1:]:
-        s = " ".join(line.split())
+    """(names, end) for the member lines after a 'Yeas (N)' head, to the next
+    head or the first line that is not an entry. A line whose '(' is not
+    closed runs on to the next, unless the next is itself an entry (the
+    Journal sometimes drops the ')': "Hon. Doug Currie (Education, Early
+    Learning and Culture", 7 April 2016)."""
+    names, carry, end = [], "", None
+    lines = text[pos:limit].splitlines(True)
+    at = pos + len(lines[0]) if lines else pos
+    for raw in lines[1:]:
+        here, at = at, at + len(raw)
+        s = " ".join(raw.split())
         if not s:
             continue
-        if carry:
-            s, carry = carry + " " + s, ""
         if _PAGE_LINE.match(s):
             continue
+        if carry:
+            if _looks_like_entry(s) or _HEAD.match(s):
+                names.append(carry + ")")
+                carry = ""
+            else:
+                s, carry = carry + " " + s, ""
         if _HEAD.match(s):
+            end = here
             break
         if s.count("(") > s.count(")"):
             carry = s
             continue
         if not _ENTRY.match(s):
+            end = here
             break
         names.append(s)
-    return names
+    if carry:
+        names.append(carry + ")")
+    return names, (end if end is not None else at)
 
 
 def parse(text):
     """[division]: {seq, yeas, nays, yea_labels, nay_labels, abs_labels,
     result, question, motion_text, problem}, in the order the Journal
-    prints them. yeas/nays are the PRINTED totals."""
+    prints them. yeas/nays are the PRINTED totals. A division is a
+    'Yeas (N)' or 'Nays (N)' head, with the other side's head when it
+    follows straight after the first side's names; what is said before the
+    first head is the question."""
     text = text or ""
-    trigs = list(_TRIGGER.finditer(text))
+    heads = list(_HEAD.finditer(text))
+    groups, i = [], 0
+    while i < len(heads):
+        h = heads[i]
+        names, end = _entries_after(text, h.start(), heads[i + 1].start() if i + 1 < len(heads) else len(text))
+        group = [(h, names)]
+        if i + 1 < len(heads):
+            nxt = heads[i + 1]
+            gap = text[end:nxt.start()]
+            gap = "\n".join(l for l in gap.splitlines() if l.strip() and not _PAGE_LINE.match(" ".join(l.split())))
+            if nxt.group(1).lower() != h.group(1).lower() and not gap.strip():
+                names2, end = _entries_after(text, nxt.start(),
+                                             heads[i + 2].start() if i + 2 < len(heads) else len(text))
+                group.append((nxt, names2))
+                i += 1
+        groups.append((group, end))
+        i += 1
     out = []
-    for i, trig in enumerate(trigs):
-        end = trigs[i + 1].start() if i + 1 < len(trigs) else len(text)
-        window_end = min(end, trig.end() + 8000)
-        heads = [h for h in _HEAD.finditer(text, trig.end(), window_end)][:2]
-        if not heads:
-            continue
+    prev_end = 0
+    for group, end in groups:
+        first = group[0][0]
         sides = {"yeas": None, "nays": None}
         labels = {"yeas": [], "nays": []}
-        for k, h in enumerate(heads):
-            side = h.group(1).lower()
-            if sides[side] is not None:
-                break
-            limit = heads[k + 1].start() if k + 1 < len(heads) else window_end
-            sides[side] = int(h.group(2))
-            labels[side] = _entries_after(text, h.start(), limit)
-        after = text[heads[-1].end():window_end]
+        for h, names in group:
+            sides[h.group(1).lower()] = int(h.group(2))
+            labels[h.group(1).lower()] = names
+        after = text[end:end + 1500]
         word = re.search(r"resolved\s+in\s+the\s+(Negative|Affirmative)|\b(carried|defeated|lost|negatived|"
                          r"passed|adopted)\b", after, re.I)
         result = None
         if word:
             w = (word.group(1) or word.group(2)).lower()
             result = "defeated" if w in ("negative", "defeated", "lost", "negatived") else "carried"
-        before = text[max(0, trig.start() - 3000):trig.start()]
+        before = text[max(prev_end, first.start() - 3000):first.start()]
+        prev_end = end
         heading = list(re.finditer(r"(?:Motion\s+(?:No\.\s*)?\d+\s*\([^)]{3,200}\)|\(Bill\s+No\.\s*\d+\)|"
                                    r"Motion\s+\(No\.\s*\d+\))", before))
         question = " ".join(heading[-1].group(0).split()) if heading else None
         bill = re.findall(r"\(Bill\s+No\.\s*(\d{1,3})\)", before)
         motion = re.findall(r"Motion\s+(?:\(No\.\s*)?(\d{1,3})", before)
-        problems = [s for s in ("yeas", "nays") if sides[s] is None]
         out.append({
             "seq": len(out) + 1,
             "yeas": sides["yeas"] if sides["yeas"] is not None else 0,
@@ -137,10 +165,7 @@ def parse(text):
                       else "Second Reading" if re.search(r"read\s+a\s+second\s+time|second\s+reading", before[-800:], re.I)
                       else None),
             "vote_on": "amendment" if re.search(r"\bamendment\b", before[-600:], re.I) else "motion",
-            # A side the Journal prints no head for had nobody standing.
-            "problem": None})
-        if problems and not (labels["yeas"] or labels["nays"]):
-            out[-1]["problem"] = "no names under Yeas or Nays"
+            "problem": None if (labels["yeas"] or labels["nays"]) else "no names under Yeas or Nays"})
     return out
 
 
@@ -176,7 +201,12 @@ def split_entry(label):
     minister = s.startswith("Hon.")
     s = re.sub(r"^(?:Hon\.\s+)?(?:Dr|Mr|Mrs|Ms)\.?\s+", "", re.sub(r"^Hon\.\s+", "", s))
     m = re.match(r"^(.*?)\s*\(([^)]*)\)$", s)
-    return ((m.group(1).strip(), m.group(2).strip(), minister) if m else (s.strip(), None, minister))
+    if not m:
+        return s.strip(), None, minister
+    # A district is hyphenated ("Summerside-Wilmot"); a portfolio printed
+    # without "Hon." ("Robert Henderson (Health and Wellness)") is not one.
+    district = re.sub(r"\s*[–—-]\s*", "-", m.group(2).strip())
+    return m.group(1).strip(), (district if "-" in district else None), minister
 
 
 def name_parts(full):
@@ -185,6 +215,18 @@ def name_parts(full):
     if len(toks) < 2:
         return None, None
     return toks[0], toks[-1]
+
+
+def _near(a, b):
+    """One letter changed, added, dropped, or two neighbours swapped."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        diff = [i for i in range(len(a)) if a[i] != b[i]]
+        return len(diff) == 1 or (len(diff) == 2 and diff[1] == diff[0] + 1
+                                  and a[diff[0]] == b[diff[1]] and a[diff[1]] == b[diff[0]])
+    short, long_ = (a, b) if len(a) < len(b) else (b, a)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
 
 
 class JournalResolver:
@@ -217,6 +259,15 @@ class JournalResolver:
         hits = sorted({k for k, sg, ss in self.stored if pn.fold(ss) == pn.fold(surname)
                        and (pn.fold(sg).split() or [""])[0][:3] == g[:3]
                        and (pn.fold(sg).split()[0].startswith(g) or g.startswith(pn.fold(sg).split()[0]))})
+        if not hits:
+            # A misprinted surname ("McIssac", 20 December 2017): the ONE
+            # stored member with the same first name and a surname one
+            # letter or one swap away.
+            hits = sorted({k for k, sg, ss in self.stored
+                           if (pn.fold(sg).split() or [""])[0] == g and _near(pn.fold(ss), pn.fold(surname))})
+            if len(hits) == 1:
+                return hits[0], how + "; surname misprinted"
+            hits = [] if len(hits) != 1 else hits
         if len(hits) == 1:
             return hits[0], how
         if len(hits) > 1:
@@ -228,10 +279,19 @@ class JournalResolver:
 
 
 def parse_date(text):
+    head = (text or "")[:600]
     m = re.search(r"\b(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+(\d{1,2})\s+([A-Z]+),?\s+(\d{4})",
-                  (text or "")[:600], re.I)
+                  head, re.I)
     if not m:
-        return None
+        # "TUESDAY, NOVEMBER 17 2015"
+        m2 = re.search(r"\b(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+([A-Z]+)\s+(\d{1,2}),?\s+(\d{4})",
+                       head, re.I)
+        if not m2:
+            return None
+        class _M:
+            def group(self, i, _g=(None, m2.group(2), m2.group(1), m2.group(3))):
+                return _g[i]
+        m = _M()
     months = ("january", "february", "march", "april", "may", "june", "july", "august", "september",
               "october", "november", "december")
     if m.group(2).lower() not in months:

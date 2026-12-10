@@ -280,3 +280,24 @@ class Journal(unittest.TestCase):
     def test_an_office_with_no_dated_holder_stays_unknown(self):
         r = self.pj.JournalResolver([], self.pj.load_roles(), "2015-06-01", pe.slug)
         self.assertIsNone(r.resolve("Hon. Leader of the Opposition")[0])
+
+
+class JournalLayouts(unittest.TestCase):
+    def test_an_empty_side_and_a_dropped_paren(self):
+        from src.ingest import prov_pe_journal as pj
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "pe", "journal-2016-04-07.txt"),
+                  encoding="utf-8") as fh:
+            ds = pj.parse(fh.read())
+        self.assertEqual((ds[0]["yeas"], ds[0]["nays"], len(ds[0]["yea_labels"])), (24, 0, 24))
+        self.assertIn("Hon. Doug Currie (Education, Early Learning and Culture)", ds[0]["yea_labels"])
+
+    def test_a_portfolio_without_hon_is_not_a_district(self):
+        from src.ingest import prov_pe_journal as pj
+        self.assertEqual(pj.split_entry("Robert Henderson (Health and Wellness)")[1], None)
+        self.assertEqual(pj.split_entry("Kathleen Casey (Charlottetown – Lewis Point)")[1], "Charlottetown-Lewis Point")
+
+    def test_dates_and_misprints(self):
+        from src.ingest import prov_pe_journal as pj
+        self.assertEqual(pj.parse_date("JOURNAL\n  TUESDAY, NOVEMBER 17 2015\n"), "2015-11-17")
+        r = pj.JournalResolver([("alan-mcisaac", "Alan", "McIsaac")], {}, "2017-12-20", pe.slug)
+        self.assertEqual(r.resolve("Hon. Alan McIssac (Agriculture and Fisheries)")[0], "alan-mcisaac")
