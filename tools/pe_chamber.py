@@ -187,6 +187,7 @@ def speeches(run):
         if not due(run.conn, doc_id):
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                run.conn.commit()
             continue
         if run.out_of_time("transcripts", done):
             return
@@ -197,6 +198,7 @@ def speeches(run):
             continue
         done += 1
         process(run, doc_id, date, title, url, turns(decode(raw)), rolls)
+        run.conn.commit()
 
 
 def process(run, doc_id, date, title, url, said, rolls):
