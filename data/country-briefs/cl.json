@@ -33,13 +33,14 @@
  },
  "cl-fija-la-edad-de-educacion-sexual-a-los-catorce-a-18907-04": {
   "changelog": [
-   "2026-11-29 tools/country_briefs.py drafted every cell"
+   "2026-11-29 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "dc9be614f67db4f318355e6031138760a7300e2655106461856e359d91ba41d6",
+  "content": "3789bd84b13494a9a9eb0df366c7a9c3f40aff0666443e7757f57502a9df12bc",
   "generated": "2026-11-29",
   "key": "18907-04",
   "ready": false,
-  "sha": "24d5d0f7bac2d49b18dcac20db0ec4f7580329f113b745ddbbb81cf99e021640",
+  "sha": "598ac0739877e59b8104c4f3acbd5b469a035591323ed4ad4e23c1b92e06e7fc",
   "title": "Fija la edad de educación sexual a los catorce años"
  },
  "cl-fortalece-el-ejercicio-del-derecho-preferente-de-18733-04": {
@@ -154,25 +155,27 @@
  },
  "cl-modifica-la-ley-n-20-418-para-establecer-el-cons-18905-04": {
   "changelog": [
-   "2026-11-29 tools/country_briefs.py drafted every cell"
+   "2026-11-29 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6ebe43a218049a4b9e5af8990e309022a0a41eaf15754343e05091337475d17f",
+  "content": "3ae7822dca84887afaf5771876dd7b375f19d8e436527d1a6dd624f932cf80e8",
   "generated": "2026-11-29",
   "key": "18905-04",
   "ready": false,
-  "sha": "30bcd00281a11914f2787844d54cda3fb01477dea4120007a98013d29048ef20",
+  "sha": "e3cb15f89d036b371231a0387ebb95ff80556a35bed9789e7516a55da6d355e3",
   "title": "Modifica la ley N° 20.418 para establecer el consentimiento informado de los padres en materia de educación sexual, actividades sobre género y controles de salud en los establecimientos educacionales"
  },
  "cl-tipifica-como-delito-el-acceso-a-material-pornog-18875-07": {
   "changelog": [
    "2026-11-19 tools/country_briefs.py drafted every cell",
-   "2026-11-29 tools/country_briefs.py refreshed by the builder"
+   "2026-11-29 tools/country_briefs.py refreshed by the builder",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f17d58267f37d2920a9fd5d65eca8f95f12efd5234a27f88a3238a83e7f98a7a",
+  "content": "0361faaf323350fc5e00e46f196e70f691164af1d0d76f64715b9deac135f771",
   "generated": "2026-11-19",
   "key": "18875-07",
   "ready": false,
-  "sha": "b9cb74de4e6d9d77a0c68887c534663c5e03877d29bceb25154fc779f6097468",
+  "sha": "798a0b35a10719cf3c01be8fb8d5f08b923f79d98d512eadf9f77dff976f77d7",
   "title": "Tipifica como delito el acceso a material pornográfico infantil"
  }
 }

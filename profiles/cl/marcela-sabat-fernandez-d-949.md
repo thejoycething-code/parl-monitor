@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (204)
 
 Recorded positions (204): “Afirmativo” 131, “En Contra” 57, “Abstención” 16.
 By area (every vote): abortion: “Afirmativo” 38, “En Contra” 10, “Abstención” 7; sex-based rights: “Afirmativo” 36, “En Contra” 32, “Abstención” 8; parental rights and education: “Afirmativo” 12, “En Contra” 8; free speech and civil liberties: “Afirmativo” 5, “En Contra” 2, “Abstención” 1; religious freedom: “Afirmativo” 18, “En Contra” 7; marriage and family: “Afirmativo” 21, “En Contra” 7; prostitution and trafficking: “Afirmativo” 17, “En Contra” 2, “Abstención” 1; organ donation: “Afirmativo” 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 17, against us 7 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -22,7 +22,7 @@ The latest 20:
 | 22 Jul 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13630-07 En votación particular la letra b) del numeral 2 del artículo único del proyecto en los términos aprobados por la Comis… | prostitution and trafficking |
 | 22 Jul 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13630-07 En votación particular la letra a) del numeral 2 del artículo único del proyecto en los términos aprobados por la Comis… | prostitution and trafficking |
 | 22 Jul 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13630-07 | prostitution and trafficking |
-| 2 Jul 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13465-18 | marriage and family |
+| 2 Jul 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13465-18 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 12 Mar 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12702-34 | sex-based rights |
 | 4 Mar 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13130-07 | sex-based rights |
 | 30 Jan 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13130-07 | sex-based rights |

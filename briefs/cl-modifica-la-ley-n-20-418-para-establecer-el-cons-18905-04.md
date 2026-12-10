@@ -35,13 +35,13 @@ Family & Education
 
 What: Modifica la ley N° 20.418 para establecer el consentimiento informado de los padres en materia de educación sexual, actividades sobre género y controles de salud en los establecimientos educacionales. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputadas y Diputados. Where it stands: En tramitación (last recorded event: 2026-11-18). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 154 with us, 120 against, 344 undecided or with no record (Cámara de Diputadas y Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 154 with us, 203 against, 261 undecided or with no record (Cámara de Diputadas y Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifica la ley N° 20.418 para establecer el consentimiento informado de los padres en materia de educación sexual, actividades sobre género y controles de salud en los establecimientos educacionales (18905-04)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputadas y Diputados
 - Stage: En tramitación (2026-11-18)
 - Next date: none published
-- 5CA summary: 154 with us, 120 against, 344 undecided or with no record (Cámara de Diputadas y Diputados).
+- 5CA summary: 154 with us, 203 against, 261 undecided or with no record (Cámara de Diputadas y Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 618; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 154 with us, 120 against, 344 undecided or with no record (Cámara de Diputadas y Diputados).
+1. **Vote arithmetic:** 154 with us, 203 against, 261 undecided or with no record (Cámara de Diputadas y Diputados).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Cámara de Diputadas y Diputados): ++ x0  + x154  0 x344  - x120  -- x0. Targets (Y): 618. The sheet is beside this file: cl-modifica-la-ley-n-20-418-para-establecer-el-cons-18905-04-5ca.csv.
+Five Column Analysis (Cámara de Diputadas y Diputados): ++ x0  + x154  0 x261  - x203  -- x0. Targets (Y): 618. The sheet is beside this file: cl-modifica-la-ley-n-20-418-para-establecer-el-cons-18905-04-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,7 +166,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-02; delivery 2026-12-23 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `18905-04`. Add a `bill_directions` line (direction with/against, why) to config/cl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc cl --confirm-direction 18905-04 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: camara parental rights and education, from CONFIRMED readings only. NO SIGNED READINGS for area 6: 6 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 4 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: camara parental rights and education, from CONFIRMED readings only. NO SIGNED READINGS for area 6: 9 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 7 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Chile).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -174,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-29 tools/country_briefs.py drafted every cell
+- 2026-12-10 tools/country_briefs.py refreshed by the builder

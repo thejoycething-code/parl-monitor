@@ -24,7 +24,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 Recorded positions (396): “Afirmativo” 254, “En Contra” 66, “No Vota” 57, “Abstención” 19.
 By area (every vote): abortion: “Afirmativo” 22, “En Contra” 7; assisted dying: “Afirmativo” 36, “En Contra” 21, “Abstención” 1, “No Vota” 1; gender medicine and children: “No Vota” 8, “Afirmativo” 1; sex-based rights: “Afirmativo” 83, “En Contra” 14, “No Vota” 8, “Abstención” 2; parental rights and education: “Afirmativo” 40, “No Vota” 40, “En Contra” 2; free speech and civil liberties: “Afirmativo” 11, “En Contra” 11, “Abstención” 9, “No Vota” 4; religious freedom: “Afirmativo” 4; marriage and family: “Afirmativo” 38, “En Contra” 13, “Abstención” 7; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 34, “En Contra” 4, “Abstención” 2; organ donation: “Afirmativo” 2.
-With us or against us, on the 34 recorded vote(s) with a verdict: with us 24, against us 10 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 45, against us 20 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

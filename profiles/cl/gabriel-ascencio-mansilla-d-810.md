@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (307)
 
 Recorded positions (307): “Afirmativo” 259, “En Contra” 40, “Abstención” 8.
 By area (every vote): abortion: “Afirmativo” 33, “En Contra” 3; assisted dying: “Afirmativo” 36, “En Contra” 11; sex-based rights: “Afirmativo” 53, “En Contra” 10, “Abstención” 1; parental rights and education: “Afirmativo” 24, “En Contra” 3; free speech and civil liberties: “Afirmativo” 22, “En Contra” 3, “Abstención” 1; religious freedom: “Afirmativo” 13, “En Contra” 6; marriage and family: “Afirmativo” 58, “En Contra” 11, “Abstención” 5; prostitution and trafficking: “Afirmativo” 41, “En Contra” 2, “Abstención” 1; organ donation: “Afirmativo” 3.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 10, against us 15 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 29, against us 31 (60 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

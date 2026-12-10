@@ -35,13 +35,13 @@ Freedom
 
 What: Tipifica como delito el acceso a material pornográfico infantil. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputadas y Diputados. Where it stands: En tramitación (last recorded event: 2026-11-09). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 242 with us, 52 against, 324 undecided or with no record (Cámara de Diputadas y Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 279 with us, 44 against, 295 undecided or with no record (Cámara de Diputadas y Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Tipifica como delito el acceso a material pornográfico infantil (18875-07)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputadas y Diputados
 - Stage: En tramitación (2026-11-09)
 - Next date: none published
-- 5CA summary: 242 with us, 52 against, 324 undecided or with no record (Cámara de Diputadas y Diputados).
+- 5CA summary: 279 with us, 44 against, 295 undecided or with no record (Cámara de Diputadas y Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 618; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 242 with us, 52 against, 324 undecided or with no record (Cámara de Diputadas y Diputados).
+1. **Vote arithmetic:** 279 with us, 44 against, 295 undecided or with no record (Cámara de Diputadas y Diputados).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Cámara de Diputadas y Diputados): ++ x0  + x242  0 x324  - x52  -- x0. Targets (Y): 618. The sheet is beside this file: cl-tipifica-como-delito-el-acceso-a-material-pornog-18875-07-5ca.csv.
+Five Column Analysis (Cámara de Diputadas y Diputados): ++ x0  + x279  0 x295  - x44  -- x0. Targets (Y): 618. The sheet is beside this file: cl-tipifica-como-delito-el-acceso-a-material-pornog-18875-07-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-24; delivery 2026-12-15 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `18875-07`. Add a `bill_directions` line (direction with/against, why) to config/cl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc cl --confirm-direction 18875-07 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: camara free speech and civil liberties, from CONFIRMED readings only. NO SIGNED READINGS for area 7: 13 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 10 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: camara free speech and civil liberties, from CONFIRMED readings only. NO SIGNED READINGS for area 7: 15 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 12 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Chile).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-11-19 tools/country_briefs.py drafted every cell
 - 2026-11-29 tools/country_briefs.py refreshed by the builder
+- 2026-12-10 tools/country_briefs.py refreshed by the builder
