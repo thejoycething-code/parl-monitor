@@ -283,6 +283,36 @@ def _upscaled(path, min_width, run=subprocess.run):
         return None
 
 
+def rotated(data, name="page.png", degrees=270, run=subprocess.run):
+    """The image turned clockwise by `degrees` as PNG bytes (macOS sips), or
+    None without sips. Peru's SICR scans of 2022-2023 are often landscape
+    pages scanned on their side: Tesseract reads only noise from them, and
+    the same page turned 270 degrees reads and adds up (10 December 2026,
+    the 21 December 2022 record)."""
+    sips = shutil.which("sips") or ("/usr/bin/sips" if os.path.exists("/usr/bin/sips") else None)
+    if not sips:
+        return None
+    suffix = os.path.splitext(name or "")[1] or ".png"
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False,
+                                     dir=os.path.realpath(tempfile.gettempdir())) as fh:
+        fh.write(data)
+        path = fh.name
+    out = path + ".rot.png"
+    try:
+        run([sips, "-r", str(int(degrees)), path, "-s", "format", "png", "--out", out],
+            capture_output=True, timeout=120)
+        if not os.path.exists(out):
+            return None
+        with open(out, "rb") as fh:
+            return fh.read()
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+    finally:
+        os.unlink(path)
+        if os.path.exists(out):
+            os.unlink(out)
+
+
 def image_tsv(data, name="page.png", lang="spa", psm=6, run=subprocess.run, min_width=0):
     """Tesseract's TSV (a row per word with its box and confidence) for one
     image; '' when it reads nothing, None without Tesseract. Peru's SICR vote

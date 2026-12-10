@@ -1,7 +1,8 @@
 
 - EU votes 2019 to mid-2024 (8 December 2026): the EP open data API has no
   tallies or positions for the 9th term (docs/api-notes.md). A reader of the
-  minutes' roll-call annexes (PV-9-<date>-RCV XML) would fill it; not built.
+  minutes' roll-call annexes (PV-9-<date>-RCV XML) would fill it. DONE 10 December
+  2026 (Chris: "Build it"): tools/eu_rcv.py, history plan eu votes rcv-2019 to rcv-2024.
 
 - Slovakia votes from Parlament SR (9 December 2026, weekly routes check):
   parlamentsr.sk/hlasovania (Civis Actum, Kristián Zgibor) now lists NR SR

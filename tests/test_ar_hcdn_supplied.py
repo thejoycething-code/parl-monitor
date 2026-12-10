@@ -99,5 +99,25 @@ class RunTests(unittest.TestCase):
                                                "division_key='dip-acta-137OE08_14_R08'").fetchone())
 
 
+class LooseMatchTests(unittest.TestCase):
+    ROSTER = {"SAND, NANCY": ["dip/1"], "BARBARO, HECTOR CACHO": ["dip/2"], "GUEVARA, FRANCISCO": ["dip/3"],
+              "GUTIERREZ, CARLOS": ["dip/4"], "GUTIERREZ, RAMIRO": ["dip/5"], "GUEVARA, CRISTINA ROSALIA": ["dip/6"]}
+    PROV = {"dip/4": "CORDOBA", "dip/5": "BUENOS AIRES"}
+
+    def test_both_surnames_and_extra_given_names(self):
+        self.assertEqual(S.loose_match("SAND GIORASI, Nancy Aracely", self.ROSTER), "SAND, NANCY")
+        self.assertEqual(S.loose_match("BÁRBARO, Hector Orlando", self.ROSTER), "BARBARO, HECTOR CACHO")
+        self.assertEqual(S.loose_match("GUEVARA OLIVERA, Alejandro Francisco", self.ROSTER), "GUEVARA, FRANCISCO")
+
+    def test_two_fits_need_the_province_or_stay_unmatched(self):
+        name = "GUTIÉRREZ, Carlos Ramiro"
+        self.assertIsNone(S.loose_match(name, self.ROSTER))
+        self.assertEqual(S.loose_match(name, self.ROSTER, province="Buenos Aires", provinces=self.PROV),
+                         "GUTIERREZ, RAMIRO")
+
+    def test_no_shared_given_name_is_no_match(self):
+        self.assertIsNone(S.loose_match("SAND GIORASI, Aracely", self.ROSTER))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -219,8 +219,78 @@ def pdf_text(data):
         return ""
 
 
+# The real PDFs (10 December 2026, raw archive of run 48547508746) open with a
+# CONTENIDO page listing each item: a section heading ("Proposiciones",
+# "Iniciativas", "Efemérides", ...), then entries "Con punto de acuerdo, ...,
+# a cargo de la diputada X, del Grupo Parlamentario de Y" (no full stop),
+# then a column of page numbers; a long list goes on after "Pase a la página
+# 2" / "Anexo IV" / the running head. The bodies have no regular heading, so
+# the contents entry is the title and the text. A CONTENIDO with no
+# "Proposiciones" section (an acuerdo, dictámenes, comunicaciones) holds none.
+CONTENTS_START = re.compile(r"^\s*CONTENIDO\s*$")
+CONTENTS_ENTRY = re.compile(r"^\s*Con\s+punto\s+de\s+acuerdo\b")
+CONTENTS_SECTION = re.compile(r"^\s*(Proposiciones|Iniciativas|Efem[eé]rides|Comunicaciones|Acuerdos|"
+                              r"Dict[aá]menes\b.*|Agenda\s+pol[ií]tica|Convocatorias|Avisos|"
+                              r"Informes|Minutas|Declaratorias?)\s*$")
+CONTENTS_SKIP = re.compile(r"^\s*(\d+\s*|Pase a la p[aá]gina.*|Anexo\s+[IVX]+(-\d+)?\s*|"
+                           r"Gaceta Parlamentaria\b.*)$")
+
+
+def pdf_contents(text):
+    """(found, proposiciones_section, [entry title]) from a PDF's CONTENIDO."""
+    lines = (text or "").splitlines()
+    start = next((i for i, ln in enumerate(lines[:40]) if CONTENTS_START.match(ln)), None)
+    if start is None:
+        return False, False, []
+    section = False
+    entries, cur, skipped = [], None, False
+    for ln in lines[start + 1:]:
+        if not ln.strip():
+            continue
+        sec = CONTENTS_SECTION.match(ln)
+        if sec:
+            section = section or sec.group(1) == "Proposiciones"
+            cur, skipped = None, False
+            continue
+        if CONTENTS_SKIP.match(ln):
+            cur, skipped = None, True
+            continue
+        if CONTENTS_ENTRY.match(ln):
+            cur = [ln.strip()]
+            entries.append(cur)
+            skipped = False
+            continue
+        if cur is not None and not skipped:
+            cur.append(ln.strip())
+            continue
+        if skipped or cur is None:
+            if entries or skipped:
+                break            # the body begins
+            continue             # an entry of another section
+    titles = [" ".join(" ".join(e).split()) for e in entries]
+    return True, section, titles
+
+
 def pdf_proposiciones(text, date, url):
-    """[{n, title, text, asker, party, url}] from a PDF anexo's text."""
+    """[{n, title, text, asker, party, url}] from a PDF anexo's text: its
+    CONTENIDO list, else headings in the body."""
+    found, _section, titles = pdf_contents(text)
+    if found and titles:
+        out = []
+        for i, title in enumerate(titles):
+            pm = PRESENTER.search(title)
+            asker = party = None
+            if pm:
+                asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "",
+                               pm.group(1).strip(), flags=re.I)
+                party = (pm.group(2) or "").strip().rstrip(".") or None
+                both = re.match(r"(.+?)\s+e\s+integrantes\s+del\s+Grupo\s+Parlamentario\s+(?:del?\s+)?(.+)$",
+                                asker)
+                if both and not party:
+                    asker, party = both.group(1), both.group(2).rstrip(".")
+            out.append({"n": i + 1, "title": title, "text": title, "asker": asker,
+                        "party": party, "url": url, "date": date})
+        return out
     heads = list(PDF_HEADING.finditer(text or ""))
     out = []
     for i, m in enumerate(heads):
@@ -293,7 +363,12 @@ def read_proposiciones(run, client, issues, wl=None):
             except FetchError as exc:
                 run.gap("proposiciones of {0}: PDF anexo unreadable: {1}".format(iso, str(exc)[:100]))
                 continue
-            got = pdf_proposiciones(pdf_text(data), iso, BASE + href)
+            ptext = pdf_text(data)
+            got = pdf_proposiciones(ptext, iso, BASE + href)
+            found, section, _t = pdf_contents(ptext)
+            if not got and found and not section:
+                run.read(doc_id, "questions", iso, "Anexo III (PDF): no proposiciones", 0, 0, 0)
+                continue
             if not got:
                 run.gap("proposiciones of {0}: Anexo III is a PDF ({1}); PDF text layout not "
                         "recognised (the file is in the raw archive)".format(iso, href[-30:]))
@@ -321,6 +396,7 @@ def read_proposiciones(run, client, issues, wl=None):
             run.gap("proposiciones of {0} unreadable: {1}".format(iso, str(exc)[:100]))
             continue
         pages.append((BASE + href, ipage))
+        missed = 0
         for sub_code, sub, _t in sub_pages(ipage, code):
             if run.out_of_time("proposiciones pages", len(pages)):
                 break
@@ -328,6 +404,7 @@ def read_proposiciones(run, client, issues, wl=None):
                 pages.append((BASE + sub, mxa.decode(client.get_bytes(
                     BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
             except FetchError as exc:
+                missed += 1
                 run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
         n = matched = chars = 0
         for purl, p in pages:
@@ -343,10 +420,18 @@ def read_proposiciones(run, client, issues, wl=None):
                               "kind": "proposicion", "date": iso, "title": prop["title"],
                               "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
                               "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
-        status = "partial" if run.stopped else "read"
-        run.read(doc_id, "questions", iso, "Anexo III", n, matched, chars, status)
+        # A group page that would not download leaves the day 'partial', still
+        # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
+        # III-7 missing). A whole read says so in its version.
+        status = "partial" if run.stopped or missed else "read"
+        run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
+
+
+# Days marked read (version "Anexo III") before a missing group page kept a
+# day owed; asked once more, until a whole read replaces the version.
+REREAD = {"prop/2023-09-19"}
 
 
 def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
@@ -366,7 +451,8 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
             doc_id = "prop/{0}".format(iso)
             if shard and (day + datetime.timedelta(days=1)).toordinal() % shard[1] != shard[0]:
                 continue
-            if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            version, status = cs.read_state(run.conn, CC, doc_id)
+            if status == "read" and not (doc_id in REREAD and version == "Anexo III"):
                 continue
             if run.out_of_time("older Gaceta issues", asked):
                 break

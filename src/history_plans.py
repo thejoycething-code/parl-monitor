@@ -420,9 +420,14 @@ VOTES = [
          "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "
          "ground, the roster of the year's term. Asked 23 October 2026: the API lists no "
          "meetings for 2012 or 2018 (answered 500 for 2019 that day): before the 9th term the "
-         "roll calls are only in the EP's minutes, not the API.",
-         periods=years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
-                       last=int(TODAY[:4]) - 1, per=600),
+         "roll calls are only in the EP's minutes, not the API. And the API's vote-results "
+         "carry no tallies or positions before 2024 (8 December 2026): the rcv- periods read "
+         "the 9th term's roll calls from the minutes' RCV annex XML (tools/eu_rcv.py, 10 "
+         "December 2026).",
+         periods=years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
+                       first=2019, last=2024, per=250, prefix="rcv-")
+         + years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
+                 last=int(TODAY[:4]) - 1, per=600),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "votes", "ready", "Congreso open data: votaciones day pages and vote files by legislature",
          "2012-01-11",
