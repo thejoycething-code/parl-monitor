@@ -90,7 +90,7 @@ RESERVA = re.compile(
     r"• ([A-ZÁÉÍÓÚÑ][^•;]{3,80}?), (?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)"
     r"(?=[,.;]| misma| quien| que)(.{0,4000}?)(?=• |[Ll]a Presidencia, de conformidad|$)")
 PARTY = r"(?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)(?=[,.;]| misma| quien| que)"
-NAME = r"(?<=[.:] )[A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?"
+NAME = r"(?:(?<=[.:] )|(?<= - ))[A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?"     # the LXIV dashes each reserva
 UNBULLETED = re.compile(r"(" + NAME + r"), " + PARTY + r"(.{0,4000}?)(?=" + NAME + r", (?:de |del )(?:Morena|"
                         r"Partido|Movimiento Ciudadano)|[Ll]a Presidencia, de conformidad|$)")
 NOMINAL = re.compile(r"En votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
@@ -98,8 +98,10 @@ UNANIMOUS = re.compile(r"unanimidad (?:y mayoría calificada )?de (\S+(?: \S+){0
 COUNT = re.compile(r"(\d+|[a-zé]+(?: [a-zé]+){0,5}?) (?:votos? )?"
                    r"(?:a favor|en pro|en contra|(?:en |de )?abs?t?enci\w*)")
 NEAR = 3                                # SITL's tally and the acta's may differ by a late vote or two
+# The LXIV's actas say "... en lo general y en lo particular los artículos no
+# reservados" where the LXVI's say "lo no reservado" (10 December 2026).
 NO_RESERVADO = re.compile(r"(?=En votación nominal,? por [^.]{3,220}?,? se aprueba,? en lo general y en lo "
-                          r"particular,? lo no reservado)")
+                          r"particular,? (?:lo no reservado|los artículos no reservados))")
 SESSION = re.compile(r"Cámara de Diputados del Congreso de la Unión,? celebrada el (?:lunes|martes|miércoles|"
                      r"jueves|viernes|sábado|domingo) (\d{1,2}|primero) de ([a-z]+) de (\d{4})")
 MONTH_NAMES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
@@ -115,17 +117,23 @@ UNITS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco":
          "seiscientos": 600}
 
 
-# The Gaceta's day issues are read under /Gaceta/66/ (day_url): the LXVI
-# only. The earlier legislatures' votes in the store since 13-23 November
-# 2026 (tools/mx_rollcalls.py history) were asked under that path and gave
-# 12 unreadable days a run (21 November 2026); they wait for a reader of
-# their own issues.
-LEGISLATURE = 66
+# The Gaceta files each day issue under the legislature sitting that day
+# (10 December 2026: the LXIV's actas read too, and the LXV's once its votes
+# carry their real titles; before, every day was asked under /Gaceta/66/ and
+# the older votes' days were 404s or "unreadable").
+LEGISLATURES = (64, 65, 66)
+LEGISLATURE = 66                        # the current one (kept for callers)
 
 
 def day_url(iso):
     y, m, d = iso.split("-")
-    return "{0}/Gaceta/66/{1}/{2}/{1}{3}{4}.html".format(BASE, y, MONTHS[int(m) - 1], m, d)
+    return "{0}/Gaceta/{1}/{2}/{3}/{2}{4}{5}.html".format(BASE, leg_of(iso), y, MONTHS[int(m) - 1], m, d)
+
+
+def leg_of(iso):
+    """The legislature sitting on an ISO date: LXIV from 1 Sept 2018, LXV from
+    1 Sept 2021, LXVI from 1 Sept 2024."""
+    return 66 if iso >= "2024-09-01" else 65 if iso >= "2021-09-01" else 64
 
 
 def text_of(page):
@@ -253,9 +261,10 @@ def candidates(conn):
     newest first."""
     return [dict(zip(("division_key", "date", "favor", "contra"), r)) for r in conn.execute(
         "SELECT d.division_key, d.date, d.favor, d.contra FROM mx_divisions d WHERE d.chamber='diputados' "
-        "AND d.legislature = ? AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
-        "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC",
-        (LEGISLATURE, RESERVED, REREAD_BEFORE))]
+        "AND d.legislature IN ({0}) AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
+        "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC".format(
+        ",".join(str(n) for n in LEGISLATURES)),
+        (RESERVED, REREAD_BEFORE))]
 
 
 def store(conn, key, block, url, tax, today):
@@ -283,7 +292,7 @@ def run(conn, client, today, tax, budget=None, log=print):
             break
         divs = [dict(zip(("division_key", "favor", "contra"), r)) for r in conn.execute(
             "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND "
-            "legislature=? AND date=?", (LEGISLATURE, date))]
+            "legislature=? AND date=?", (leg_of(date), date))]
         blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):
