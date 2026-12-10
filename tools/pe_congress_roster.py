@@ -262,8 +262,6 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
         n = store_roster(conn, period, names, today)
         log("pe-congress-roster 2020: {0} member(s) on the register's authors list".format(n))
         return n, 0, True
-    conn.execute("CREATE TABLE IF NOT EXISTS pe_roster_docs (period TEXT, number TEXT, proponent TEXT, "
-                 "authors INTEGER, read_on TEXT, PRIMARY KEY (period, number))")
     label, start, end = PERIODS[period]
     done = {r[0] for r in conn.execute("SELECT number FROM pe_roster_docs WHERE period=?", (label,))}
     t0, gaps, rows, at = time.monotonic(), 0, [], 1
