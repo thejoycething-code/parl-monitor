@@ -61,6 +61,7 @@ import pe_congress_roster as roster  # noqa: E402
 FEED = "pe-sicr-votes"
 CHAMBER = "congreso"
 LANG = "spa"
+ROTATIONS = (270, 90)   # a page read as nothing is tried turned, 270 first (the 2022 scans)
 MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
 BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
 LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
@@ -93,11 +94,14 @@ def list_files(page):
 
 def file_done(conn, url, redo_untrusted=False):
     """True for a file read before; with redo_untrusted, not when any of its
-    votes is still untrusted (a reader that has learned to read more)."""
-    row = conn.execute("SELECT read_at FROM pe_vote_files WHERE url=?", (url,)).fetchone()
+    votes is still untrusted, or none was read from it (a reader that has
+    learned to read more)."""
+    row = conn.execute("SELECT read_at, divisions FROM pe_vote_files WHERE url=?", (url,)).fetchone()
     if not (row and row[0]):
         return False
     if redo_untrusted:
+        if not row[1]:
+            return False        # no vote read from it at all: the sideways scans (10 December 2026)
         return not conn.execute("SELECT 1 FROM pe_divisions WHERE source_url=? AND counts_match=0 "
                                 "LIMIT 1", (url,)).fetchone()
     return True
@@ -112,7 +116,17 @@ def read_pdf(raw, workers=4):
         if not imgs:
             return n, None
         name, data = max(imgs, key=lambda x: len(x[1]))
-        return n, pe_sicr.parse_page(ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or "")
+        rec = pe_sicr.parse_page(ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or "")
+        if rec is None:
+            # A page scanned on its side (2022-2023): turned and read again.
+            for deg in ROTATIONS:
+                turned = ocr.rotated(data, name, deg)
+                if turned:
+                    rec = pe_sicr.parse_page(ocr.image_tsv(turned, "turned.png", LANG,
+                                                           min_width=MIN_WIDTH) or "")
+                if rec is not None:
+                    break
+        return n, rec
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         return sorted(pool.map(one, pages), key=lambda x: x[0])
 

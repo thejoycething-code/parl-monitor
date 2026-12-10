@@ -629,3 +629,13 @@ between, so the split is the Congress's own:
   pe_roster_docs remembering what has been read.
 
 A vote is linked against the roster of the Congress sitting on its date.
+
+### Sideways scans, 2022-2023 (10 December 2026)
+
+The 2021 run read many 2022 and 2023 files and found no vote in them: 43 of
+45 files dated 2022 and 39 of 78 dated 2023. Their pages are landscape
+records scanned on their side, so Tesseract reads only noise. Turned 270
+degrees, the 21 December 2022 record's vote page reads 130 cells that add up.
+`read_pdf` now turns a page it reads as nothing, 270 degrees first and then
+90 (`ocr.rotated`, macOS sips). REDO=1 also reads again every file that gave
+no vote.
