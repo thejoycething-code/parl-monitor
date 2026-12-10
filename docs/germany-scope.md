@@ -501,6 +501,12 @@ number only where it is the next one due. Where DIP's own number is wrong (it
 says 56, the Drucksache prints 50), the question is the one in the document by
 that asker, answered by that answerer; two such stay a gap.
 
-A trial over the 197 read 143 answers in full. 50 have a question and no
-separate answer in print (asked orally in the Fragestunde, or answered
-together), which is stored as such; 4 stay unreadable.
+A second cause: the Plenarprotokolle of the 17th Wahlperiode print a written
+answer in an Anlage as "Antwort des ... auf die Frage der Abgeordneten ...
+(Drucksache x/y, Frage n)", a layout the reader did not know
+(`frage_from_anlage`).
+
+A trial over the 197 read 169 answers in full. 25 have a question and no
+separate answer to read (answered orally in the Fragestunde, where DIP gives
+no XML for the early 17th Wahlperiode, or answered with another member's
+question), which is stored as such; 3 stay unreadable.
