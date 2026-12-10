@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 79408304,
+      "bytes": 80503696,
       "feeds": [
         "attendance",
         "cl-agenda",
@@ -6121,11 +6121,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2756,
-      "parts": 5,
+      "files": 2842,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-10T09:45:38Z",
-      "sha256": "1b232733307b5a4f985cb8ecbc3a3bf2ea797e94bbfe1877d2dc55c385ec25aa"
+      "published_utc": "2026-12-10T10:20:55Z",
+      "sha256": "6d5f4f1e72da387fd49b987f71845494a7859a2bf41488c605249e5f09076709"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
