@@ -958,6 +958,13 @@ if ! git diff --cached --quiet; then
 else
   echo "  nothing to commit"
 fi
+# A save's stages are retired only now, with the store's sidecar on main
+# (tools/collect_save.sh): a power cut before this leaves them to apply again.
+if [ "${COLLECT_PHASE:-}" = save ] && [ -n "${COLLECT_STAGE:-}" ] && [ -f "$COLLECT_STAGE/.published" ] \
+    && [ -z "$store_unpublished" ]; then
+  rm -f "$COLLECT_STAGE/.published"
+  python3 tools/collect_stage.py done || echo "  save: stages not retired (they apply again harmlessly)"
+fi
 
 # 4a. A store that was not published fails the run now that the raw
 # archive's sidecar (if it moved) is safely on main.

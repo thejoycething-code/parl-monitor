@@ -76,11 +76,22 @@ github_half() {
     echo "  github-half: could not dispatch $workflow"
     return 3
   fi
+  # CLAIM THE RUN (10 December 2026): two proposiciones shards dispatched
+  # together both took the newest run, so shard 2 staged shard 3's change and
+  # its own was lost. Each lane now takes the oldest run since its dispatch
+  # that no other lane has claimed (mkdir is atomic), so side-by-side
+  # dispatches of one workflow each get their own run.
+  local claims="${HALF_CLAIMS:-${HOME:-/tmp}/runner/logs/.half-claims}" cand
+  mkdir -p "$claims" 2>/dev/null || claims=/tmp/.half-claims
+  mkdir -p "$claims"
+  find "$claims" -mindepth 1 -maxdepth 1 -type d -mtime +2 -exec rm -rf {} + 2>/dev/null
   for _ in $(seq 1 20); do
     sleep 6
-    run_id=$(gh run list -R "$repo" --workflow "$workflow" --event workflow_dispatch \
-             --branch "$branch" -L 5 --json databaseId,createdAt \
-             --jq "[.[] | select(.createdAt >= \"$since\")][0].databaseId // empty")
+    for cand in $(gh run list -R "$repo" --workflow "$workflow" --event workflow_dispatch \
+             --branch "$branch" -L 10 --json databaseId,createdAt \
+             --jq "[.[] | select(.createdAt >= \"$since\")] | sort_by(.createdAt) | .[].databaseId"); do
+      if mkdir "$claims/$cand" 2>/dev/null; then run_id=$cand; break; fi
+    done
     [ -n "$run_id" ] && break
   done
   # Judge the run by its pull job, not the whole run (21 October 2026): run
