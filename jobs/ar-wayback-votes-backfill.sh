@@ -20,6 +20,12 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Argentina Wayback votes backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
+# First the actas the Chamber emails us (data/ar/hcdn-supplied; no network but
+# the deputies list on raw.githubusercontent.com): tools/ar_hcdn_supplied.py.
+r=0
+python3 tools/ar_hcdn_supplied.py || r=$?
+if [ "$r" -eq 3 ]; then echo "  [gap] ar-hcdn-supplied: a file could not be read"
+elif [ "$r" -ne 0 ]; then rc=$r; fi
 r=0
 python3 tools/ar_wayback_votes.py --budget-seconds 9000 || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] ar-wayback-votes: pages remain or gaps; what it read is saved"
