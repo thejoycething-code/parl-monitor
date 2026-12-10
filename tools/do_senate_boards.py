@@ -22,7 +22,7 @@ interpreter's box covers reads "?" and is never a position.
 PER SITTING DAY (a date with an acta in the store and a sitting video on the
 Senate's channel, matched by the title's date and session number):
   1. the video (video only, at most 480p: the read is exact at 480x270 on the
-     22 July boards) is downloaded to the SSD (~/runner/do-senate-boards-video);
+     22 July boards) is downloaded to the Mini's SSD (/Volumes/M6 Mini SSD/runner/do-senate-boards-video);
   2. its keyframes are scanned for the grid; each run of grid frames is read
      again at 2 frames a second, and the run's LAST grid frame is the board as
      it closed;
@@ -75,7 +75,10 @@ FIRST_DATE = "2022-04-01"                     # the electronic voting system
 BOARDS = os.path.join(ROOT, "data", "do", "senate-boards")
 READS = os.path.join(BOARDS, "reads")
 MAPS = os.path.join(ROOT, "data", "do", "senate-tile-maps.json")
-VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or os.path.expanduser("~/runner/do-senate-boards-video")
+SSD = "/Volumes/M6 Mini SSD/runner"          # the Mini's SSD; ~/runner itself is on the internal disk
+VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or (
+    os.path.join(SSD, "do-senate-boards-video") if os.path.isdir(SSD)
+    else os.path.expanduser("~/runner/do-senate-boards-video"))
 GAPS_EXIT = 3
 
 W, H = 480, 270                               # frames are read at this size

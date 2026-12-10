@@ -3,7 +3,7 @@
 # broadcast since April 2022, on the Mac Mini, BY HAND (10 December 2026,
 # Chris: "keep going across all threads to solve gaps"; the per-senator vote
 # gap of the DSpace actas): tools/do_senate_boards.py. Each sitting day's
-# video is downloaded to the SSD (~/runner/do-senate-boards-video, video only,
+# video is downloaded to the SSD (/Volumes/M6 Mini SSD/runner/do-senate-boards-video, video only,
 # at most 480p), its boards read and matched to the day's acta votes, the
 # read saved to data/do/senate-boards/reads/ and the video deleted. Tiles are
 # named from data/do/senate-tile-maps.json; boards are stored only for the
