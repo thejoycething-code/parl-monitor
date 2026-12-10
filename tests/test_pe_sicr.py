@@ -172,5 +172,39 @@ class MarkMisreadTests(unittest.TestCase):
                          ("SP", "AZURIN LOAYZA, ALFREDO", "SI"))
 
 
+
+class SidewaysScanTests(unittest.TestCase):
+    """10 December 2026: 2022-2023 pages scanned on their side read as noise;
+    turned 270 degrees, the 21 December 2022 vote page reads and adds up."""
+
+    def test_the_turned_page_adds_up(self):
+        rec = page("vote-2022-12-21-p3")
+        self.assertEqual((rec["kind"], len(rec["cells"]), rec["date"]), ("vote", 130, "2022-12-21"))
+        self.assertTrue(pe_sicr.adds_up(rec))
+
+    def test_a_page_read_as_nothing_is_turned_and_read_again(self):
+        from unittest import mock
+        sv = tool
+        with open(os.path.join(FIX, "vote-2022-12-21-p3.tsv"), encoding="utf-8") as fh:
+            good = fh.read()
+        turned = []
+        with mock.patch.object(sv.ocr, "page_images", return_value=[(1, [("p.jpg", b"sideways")])]), \
+                mock.patch.object(sv.ocr, "rotated", side_effect=lambda d, n, deg: turned.append(deg) or b"T%d" % deg), \
+                mock.patch.object(sv.ocr, "image_tsv",
+                                  side_effect=lambda d, *a, **k: good if d == b"T270" else "level\tpage\n"):
+            got = sv.read_pdf(b"%PDF", workers=1)
+        self.assertEqual(turned, [270])
+        self.assertEqual(got[0][1]["kind"], "vote")
+
+    def test_redo_reads_a_file_that_gave_no_vote(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, divisions, read_at) VALUES "
+                     "('u0', 'congreso', 0, '2026-12-09'), ('u5', 'congreso', 5, '2026-12-09')")
+        self.assertTrue(tool.file_done(conn, "u0"))
+        self.assertFalse(tool.file_done(conn, "u0", redo_untrusted=True))
+        self.assertTrue(tool.file_done(conn, "u5", redo_untrusted=True))
+
+
 if __name__ == "__main__":
     unittest.main()

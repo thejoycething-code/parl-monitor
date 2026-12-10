@@ -15,7 +15,8 @@
 #     WORKERS  Tesseract processes (default 4)
 #     ROSTER_MINUTES  clock for the 2016 Congress's roster (default 120): the
 #              register answers a proposal in ~25 s, so it fills over runs
-#     REDO=1   read again the files with a vote that did not add up (after a
+#     REDO=1   read again the files with a vote that did not add up, or with
+#              no vote read at all (the sideways 2022-23 scans) (after a
 #              reader fix); a vote that added up is never undone
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
