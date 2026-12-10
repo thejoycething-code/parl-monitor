@@ -119,5 +119,13 @@ class LooseMatchTests(unittest.TestCase):
         self.assertIsNone(S.loose_match("SAND GIORASI, Aracely", self.ROSTER))
 
 
+class WeeklyStep(unittest.TestCase):
+    def test_weekly_reads_the_emailed_actas_on_the_mini(self):
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        job = open(os.path.join(root, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
+        self.assertIn("python3 tools/ar_hcdn_supplied.py ||", job)
+        self.assertLess(job.index("ar_votaciones_ds.py"), job.index("ar_hcdn_supplied.py"))
+
+
 if __name__ == "__main__":
     unittest.main()
