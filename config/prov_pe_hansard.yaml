@@ -20,3 +20,73 @@ hansard:
   - {date: 2025-11-18, url: "https://docs.assembly.pe.ca/download/dms?objectId=515a8343-8cf6-4dc6-bea5-956ff5b229cb&fileName=Hansard-18+November+2025.pdf"}
   - {date: 2026-04-08, url: "https://docs.assembly.pe.ca/download/dms?objectId=dad2ab92-5f6f-4c09-83ec-4dfd277482c4&fileName=Hansard-8+April+2026.pdf"}
   - {date: 2026-05-29, url: "https://docs.assembly.pe.ca/download/dms?objectId=9a318bf4-a18c-4ded-bb05-3d3bc3613761&fileName=Hansard-29+May+2026.pdf"}
+  # 10 December 2026: days whose links the Wayback Machine and Common Crawl
+  # captured (Chris OK'd both archives for gap filling, 5 December 2026).
+  # Each link is the Assembly's own; the PDF is fetched from docs.assembly.pe.ca.
+  - {date: 2012-04-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=43f54ce0-1794-493c-9e28-aed2290c2602&fileName=2012-04-04-hansard.pdf"}
+  - {date: 2014-05-13, url: "https://docs.assembly.pe.ca/download/dms?objectId=058936ec-f7aa-409a-a2d9-3a1029adda72&fileName=2014-05-13-hansard.pdf"}
+  - {date: 2014-11-21, url: "https://docs.assembly.pe.ca/download/dms?objectId=e26d74f0-893b-4375-8ec2-7dbf6b60584b&fileName=2014-11-21-hansard.pdf"}
+  - {date: 2015-06-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=853021f8-6b25-45fd-8a7f-a03c0fbd194e&fileName=2015-06-04-hansard.pdf"}
+  - {date: 2016-04-22, url: "https://docs.assembly.pe.ca/download/dms?objectId=7d8bb9ae-8e7e-4b2f-8681-80fa7d849014&fileName=2016-04-22-hansard.pdf"}
+  - {date: 2016-05-13, url: "https://docs.assembly.pe.ca/download/dms?objectId=6d7d11df-982a-4a9b-80ad-08a91f20ff84&fileName=2016-05-13-hansard.pdf"}
+  - {date: 2017-05-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=7a2cda06-3ca2-4bbf-a382-e840be17dac4&fileName=2017-05-04-hansard.pdf"}
+  - {date: 2018-05-17, url: "https://docs.assembly.pe.ca/download/dms?objectId=fa81b22e-7784-4b4f-b8a1-97e1d164df48&fileName=2018-05-17-hansard.pdf"}
+  - {date: 2018-11-29, url: "https://docs.assembly.pe.ca/download/dms?objectId=4f3f5836-2f21-4af5-b4fd-ddde23a054cf&fileName=2018-11-29-hansard.pdf"}
+  - {date: 2019-07-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=37030515-9cd4-4714-98ea-101a5dcbdb4f&fileName=4%20July%202019-Hansard.pdf"}
+  - {date: 2019-07-11, url: "https://docs.assembly.pe.ca/download/dms?objectId=d4646625-f119-4e28-85d8-615cb1cee574&fileName=11%20July%202019-Hansard.pdf"}
+  - {date: 2020-05-26, url: "https://docs.assembly.pe.ca/download/dms?objectId=b8ebfe1d-547a-4275-8189-62bad4522556&fileName=Hansard-26%20May%202020.pdf"}
+  - {date: 2020-06-02, url: "https://docs.assembly.pe.ca/download/dms?objectId=31d1c6be-8c89-49c8-84ca-caa30e2a9b4b&fileName=Hansard%20-%202%20June%202020.pdf"}
+  - {date: 2020-06-17, url: "https://docs.assembly.pe.ca/download/dms?objectId=c50aabe5-a6af-4245-9c11-3dd2164b990f&fileName=Hansard%20-%2017%20June%202020.pdf"}
+  - {date: 2020-06-30, url: "https://docs.assembly.pe.ca/download/dms?objectId=6040e7ca-b6cc-480a-811d-a0992e5d8cef&fileName=Hansard%20-%2030%20June%202020.pdf"}
+  - {date: 2020-07-02, url: "https://docs.assembly.pe.ca/download/dms?objectId=2af737c4-2c7c-46e9-ad20-9d0078886163&fileName=Hansard%20-%202%20July%202020.pdf"}
+  - {date: 2020-07-07, url: "https://docs.assembly.pe.ca/download/dms?objectId=5cb3ca81-96db-4caa-bfd8-2fc1a3b54304&fileName=Hansard%20-7%20July%202020-1.pdf"}
+  - {date: 2020-07-14, url: "https://docs.assembly.pe.ca/download/dms?objectId=c7ceb6ad-a06c-41b4-ba91-560bf5b2dcc3&fileName=Hansard%20-%2014%20July%202020.pdf"}
+  - {date: 2020-11-19, url: "https://docs.assembly.pe.ca/download/dms?objectId=16eb8a76-0f37-40bb-854d-8f99303f5fba&fileName=Hansard-19%20November%202020.pdf"}
+  - {date: 2020-11-20, url: "https://docs.assembly.pe.ca/download/dms?objectId=5a4ed6d3-9fcf-41a0-9d8f-5004394372b7&fileName=Hansard-20%20November%202020.pdf"}
+  - {date: 2020-11-24, url: "https://docs.assembly.pe.ca/download/dms?objectId=cdb80a02-67d2-46b0-a17d-222810492692&fileName=Hansard-24-November%202020.pdf"}
+  - {date: 2020-11-26, url: "https://docs.assembly.pe.ca/download/dms?objectId=997898a1-7f18-4d0e-9859-28bbfd65de87&fileName=Hansard-26%20November%202020.pdf"}
+  - {date: 2021-03-23, url: "https://docs.assembly.pe.ca/download/dms?objectId=78820122-db8c-4b82-bd5b-89d423f3b3e6&fileName=Hansard-23%20March%202021.pdf"}
+  - {date: 2021-03-30, url: "https://docs.assembly.pe.ca/download/dms?objectId=27d86480-c4d1-4b2f-8711-403de90da31b&fileName=Hansard-30%20March%202021.pdf"}
+  - {date: 2021-04-06, url: "https://docs.assembly.pe.ca/download/dms?objectId=40b69c90-e8e4-4ce9-b71d-c4f6144022dd&fileName=Hansard-6%20April%202021.pdf"}
+  - {date: 2021-04-22, url: "https://docs.assembly.pe.ca/download/dms?objectId=74640abd-2b38-41de-b244-4642e71571d8&fileName=Hansard-22-April%202021.pdf"}
+  - {date: 2021-04-29, url: "https://docs.assembly.pe.ca/download/dms?objectId=9114d510-95e1-4a75-94a9-3ead6d26a50a&fileName=Hansard-29%20April%202021.pdf"}
+  - {date: 2021-05-05, url: "https://docs.assembly.pe.ca/download/dms?objectId=e7acfab0-9fad-46b1-8ba9-82826ae77159&fileName=Hansard-5%20May%202021.pdf"}
+  - {date: 2021-05-06, url: "https://docs.assembly.pe.ca/download/dms?objectId=a6e41295-9d7a-4d93-9602-93a66431414c&fileName=Hansard-6%20May%202021.pdf"}
+  - {date: 2021-05-11, url: "https://docs.assembly.pe.ca/download/dms?objectId=d69a4b26-8736-4c52-bb58-dd6afb197719&fileName=Hansard-11%20May%202021.pdf"}
+  - {date: 2021-05-12, url: "https://docs.assembly.pe.ca/download/dms?objectId=1290c2c9-fe0b-4b87-9dcd-3ab831995ef7&fileName=Hansard-12%20May%202021.pdf"}
+  - {date: 2021-10-20, url: "https://docs.assembly.pe.ca/download/dms?objectId=daf05b4b-6ec8-498b-905e-d4609215448e&fileName=Hansard-20%20October%202021.pdf"}
+  - {date: 2021-10-22, url: "https://docs.assembly.pe.ca/download/dms?objectId=efcd3d05-36be-4bac-9c43-ad3ec6ff7e27&fileName=Hansard-22%20October%202021.pdf"}
+  - {date: 2021-10-28, url: "https://docs.assembly.pe.ca/download/dms?objectId=09269293-8645-44ce-949f-b64c89e0b5ec&fileName=Hansard-28%20October%202021.pdf"}
+  - {date: 2021-11-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=1e9cf89d-1b76-4b09-9f13-25ebbfdc6f5b&fileName=Hansard-4%20November%202021.pdf"}
+  - {date: 2021-11-16, url: "https://docs.assembly.pe.ca/download/dms?objectId=33288261-fc90-4cff-a022-c1656bee03bc&fileName=Hansard-16%20November%202021.pdf"}
+  - {date: 2021-11-17, url: "https://docs.assembly.pe.ca/download/dms?objectId=62220f01-3be6-4a08-ae77-c779f0985f1d&fileName=Hansard-17%20November%202021.pdf"}
+  - {date: 2022-02-24, url: "https://docs.assembly.pe.ca/download/dms?objectId=5bc14dca-5d8a-4426-a11e-8319e6576440&fileName=Hansard-24%20February%202022.pdf"}
+  - {date: 2022-03-04, url: "https://docs.assembly.pe.ca/download/dms?objectId=6d8b4e28-a097-476a-86d9-472b9ee544c7&fileName=Hansard-4%20March%202022.pdf"}
+  - {date: 2022-03-23, url: "https://docs.assembly.pe.ca/download/dms?objectId=761eaa64-e837-4bff-a766-408e7beeaa94&fileName=Hansard-23%20March%202022.pdf"}
+  - {date: 2022-03-25, url: "https://docs.assembly.pe.ca/download/dms?objectId=efa6d4b1-f522-476b-b600-6a2ed1fbd6dd&fileName=Hansard-25%20March%202022.pdf"}
+  - {date: 2022-04-01, url: "https://docs.assembly.pe.ca/download/dms?objectId=c3e3dbb7-aa8f-4091-ae1e-7f9b47f14af5&fileName=Hansard-1%20April%202022.pdf"}
+  - {date: 2022-04-06, url: "https://docs.assembly.pe.ca/download/dms?objectId=73f31953-e916-4d3b-bfa8-56c3d5bea701&fileName=Hansard-6%20April%202022.pdf"}
+  - {date: 2022-04-28, url: "https://docs.assembly.pe.ca/download/dms?objectId=75ea35d5-2f51-4b7d-a49d-e5896f07129c&fileName=Hansard-28%20April%202022.pdf"}
+  - {date: 2022-05-03, url: "https://docs.assembly.pe.ca/download/dms?objectId=97be6857-08ed-45a8-9567-f6a58efc95e6&fileName=Hansard-3%20May%202022.pdf"}
+  - {date: 2022-05-06, url: "https://docs.assembly.pe.ca/download/dms?objectId=a9b323e5-9756-4126-b13c-cff174739cfd&fileName=Hansard-6%20May%202022.pdf"}
+  - {date: 2022-11-01, url: "https://docs.assembly.pe.ca/download/dms?objectId=e4004afa-f4da-4f84-b32e-ff2a66aa7854&fileName=Hansard-1%20November%202022.pdf"}
+  - {date: 2022-11-09, url: "https://docs.assembly.pe.ca/download/dms?objectId=0339c55d-0757-4098-85e3-d63a656664d6&fileName=Hansard-9%20November%202022.pdf"}
+  - {date: 2022-11-15, url: "https://docs.assembly.pe.ca/download/dms?objectId=7396c168-ffe1-4959-b0c2-97b02fde735c&fileName=Hansard-15%20November%202022.pdf"}
+  - {date: 2022-11-17, url: "https://docs.assembly.pe.ca/download/dms?objectId=360df124-d074-419f-9b38-beaa5177bda2&fileName=Hansard-17%20November%202022.pdf"}
+  - {date: 2022-11-30, url: "https://docs.assembly.pe.ca/download/dms?objectId=ed43856b-8fc4-41df-91e3-b6ffed1b6438&fileName=Hansard-30%20November%202022.pdf"}
+  - {date: 2023-05-18, url: "https://docs.assembly.pe.ca/download/dms?objectId=306c9ea8-c263-491b-8874-4222b9813dbd&fileName=Hansard-18%20May%202023.pdf"}
+  - {date: 2023-06-02, url: "https://docs.assembly.pe.ca/download/dms?objectId=7153cdb6-4047-4d58-983f-167334356fb3&fileName=Hansard-2%20June%202023.pdf"}
+  - {date: 2023-11-15, url: "https://docs.assembly.pe.ca/download/dms?objectId=28d31320-f5aa-4b07-b7aa-a6ff5a37fa00&fileName=Hansard-15%20November%202023.pdf"}
+  - {date: 2023-11-22, url: "https://docs.assembly.pe.ca/download/dms?objectId=9fb96332-b3e9-4c3d-bb16-a8cdca6f7777&fileName=Hansard-22%20November%202023.pdf"}
+  - {date: 2023-11-29, url: "https://docs.assembly.pe.ca/download/dms?objectId=bedb9cf2-c29b-413b-b269-4b8b027bb663&fileName=Hansard-29%20November%202023.pdf"}
+  - {date: 2024-03-05, url: "https://docs.assembly.pe.ca/download/dms?objectId=744f7be1-f661-420b-a88b-a65c78440fbf&fileName=Hansard-5%20March%202024.pdf"}
+  - {date: 2024-03-14, url: "https://docs.assembly.pe.ca/download/dms?objectId=02c11517-7ea9-4d62-b5b1-5716b2f9cd4f&fileName=Hansard-14%20March%202024.pdf"}
+  - {date: 2024-04-16, url: "https://docs.assembly.pe.ca/download/dms?objectId=c4d38c93-c2a2-4b38-ba45-195aa78a8c3e&fileName=Hansard-16%20April%202024.pdf"}
+  - {date: 2024-04-17, url: "https://docs.assembly.pe.ca/download/dms?objectId=ca6cf361-6a4d-44e5-8446-6146eddf9493&fileName=Hansard-17%20April%202024.pdf"}
+  - {date: 2024-11-08, url: "https://docs.assembly.pe.ca/download/dms?objectId=72d8d849-3669-4ef7-92e8-312060c4b445&fileName=Hansard-8%20November%202024.pdf"}
+  - {date: 2024-11-13, url: "https://docs.assembly.pe.ca/download/dms?objectId=dccb1f5c-d514-4c4a-84f3-6b5a17f108d6&fileName=Hansard-13%20November%202024.pdf"}
+  - {date: 2024-11-26, url: "https://docs.assembly.pe.ca/download/dms?objectId=3c0485de-329f-438f-b2b4-cc2cd2c36855&fileName=Hansard-26+November+2024.pdf"}
+  - {date: 2025-04-02, url: "https://docs.assembly.pe.ca/download/dms?objectId=fe67a918-d264-475b-adca-8a616afda5c8&fileName=Hansard-2%20April%202025.pdf"}
+  - {date: 2025-04-03, url: "https://docs.assembly.pe.ca/download/dms?objectId=d342e79d-513b-4d94-a59d-96c336d49cc9&fileName=Hansard-3%20April%202025.pdf"}
+  - {date: 2025-11-05, url: "https://docs.assembly.pe.ca/download/dms?objectId=abdff455-5a10-4eb0-93de-f4d5091465ee&fileName=Hansard-5%20November%202025.pdf"}
+  - {date: 2025-11-06, url: "https://docs.assembly.pe.ca/download/dms?objectId=6f642ff3-fe21-4840-8b54-8ca193bdebe3&fileName=Hansard-6%20November%202025.pdf"}
