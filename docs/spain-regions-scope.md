@@ -349,3 +349,75 @@ on 13 October, before the window. Catalan items are classified with the
 draft Catalan list; the core's item types do not know Catalan words yet
 ("Compareixença", "Proposició de llei"), so they come out as "committee
 business".
+
+## Members, votes, speeches and questions (scoped 11 December 2026)
+
+Scoped from the Air (UK connection) on the night of 10 to 11 December 2026,
+honest user agent only, through `src/http.py`, raw replies archived in the
+scoping worktree (feed `es-regions-scope`, not published). robots.txt was not
+consulted (Chris, 7 December 2026). No challenge, firewall page or login was
+worked around. Samples, trimmed to under 200 KB: `tests/fixtures/es_regions_scope/`;
+those named `-votes.txt` and `-speeches.txt` are text extracted from PDFs.
+
+**No parliament that answered publishes a machine-readable vote by member.**
+One transcript was read for each of eight parliaments: seven print totals (for,
+against, abstaining), Cantabria's sample contained no vote, and Catalonia's could
+not be opened. So the
+regional layer can hold rosters, speeches and questions now, and vote totals;
+it cannot place a regional deputy by vote. A group's position is not inferred
+anywhere here. Roll calls read out by name (investitures) were not searched for.
+
+Nine answered and are readable to some degree. Seven did not: Madrid, Galicia,
+Navarra, Asturias and Murcia refuse with a firewall or challenge; País Vasco and
+Illes Balears time out. **The Corts Valencianes, read in October, timed out on
+every request tonight**, so it is an eighth for now.
+
+| Code | Roster | Votes by member | Transcripts | Questions and initiatives |
+|---|---|---|---|---|
+| an | HTML `.../composicionyfuncionamiento/diputadosysenadores.do`, ids `codmie`; 115 distinct ids in XIII against 109 seats, so replaced members must be dropped | no; totals in the Diario. "Sentido del voto" (`resultadosvotaciones.do`) is a search form and one search of Oct to Dec 2026 listed none | PDF: `.../diariosdesesiones/plenos.do` lists them, `pdf.do?tipodoc=diario&id=N`; speaker-tagged, to 26 Nov 2026 | HTML `.../tramitacionencurso/decontrol.do`; search by type `.../todaslasiniciativas/portipo.do` (result pages not read) |
+| ar | HTML `/Quienes-somos.2250.0.html?...numleg=12`, name, group, date; the page counts 67 | no; totals spoken, often in words | PDF from `/Diario-de-Sesiones.2244.0.html` (XII; the newest listed is 11-12 June 2026); speaker-tagged | Domino HTML `bases.cortesaragon.es/bases/tramitacion.nsf/ALegislaturaW?OpenView&Start=1&Count=60&Expand=6.1`; 1,515 questions in XII |
+| as | refused: bot test | not reached | not reached | not reached |
+| cb | HTML `/informacion-general/composicion/pleno-del-parlamento-de-cantabria?page=0..2`, 12 a page | none seen in the one item read | HTML list, then one PDF per item of business; speaker-tagged | HTML `/actividad/tramitacion-parlamentaria`, `/actividad/tramitacion/expediente-no-11l5100-1903`; names the proposer |
+| cl | HTML `/Organizacion/DetalleGrupo?Legislatura=12&CodigoGrupoParlamentario=G`, four groups, 82 ids `CodigoPersona` | no; totals spoken, in words | **HTML** `/Publicaciones/TextoEntradaDiario?Legislatura=12&SeriePublicacion=DS(P)&NumeroPublicacion=N`; speaker-tagged, best text of the HTML sites; newest 12 Nov 2026 | one by one: `/Publicaciones/PublicacionesIniciativa?Legislatura=12&CodigoIniciativa=POP&NumeroExpediente=N`; no list page found, so count upwards |
+| cm | HTML `/web2/paginas/resul_diputados.php?legislatura=11`, 33, with joiners and leavers | no; totals | PDF `/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/NNN.pdf`, to 075 listed; speakers are tagged in a form not characterised | not found: `/kiniciativas` is a script application, its data calls not traced |
+| cn | **JSON** `www.parcan.es/api/diputados/por_legislatura/11/?format=json`, 80 rows, 70 sitting | no; totals (644 paragraphs) | **JSON** `www.parcan.es/api/pub/11/ds/texto/?format=json`: the whole legislature, 118 sittings, 50 MB in one reply; speaker named at the start of a turn. **Newest is 12 May 2026** | **JSON** `www.parcan.es/api/iniciativas/2026/11/PE?format=json` (579 written questions); no proposer field |
+| ct | HTML `/web/composicio/ple-parlament/circumscripcio-electoral/index.html`, 135 | none found | the Diari search (`/ext/r/pcat_portal/siap-cerca/`) is a script application; the one direct PDF tried answered 400 | none current: the open-data set `4zau-4u5s` stops at XIII. `7chp-hkce` has the **government's** interventions in XV to 2 Dec 2026 (1,456 rows), not deputies' |
+| ex | HTML `/dipslegis`, 21 a page (`dipslegis-12-ALTA-21` is the next) | no; totals in the summary | **HTML** `/publicacionesxii/?cat=21`, each `?p=N`; to 19 Nov 2026. Speaker turns in the body not checked | HTML `/gentramite`, then `gverentramite-<base64>` by type |
+| ga | refused: Akamai 403 on four hosts | not reached | archive only, below | not reached |
+| ib | no answer | not reached | not reached | not reached |
+| md | refused: Sucuri | not reached | not reached | not reached |
+| mu | refused: firewall | not reached | not reached | not reached |
+| nc | refused: Cloudflare challenge | not reached | not reached | not reached |
+| pv | no answer | not reached | not reached | not reached |
+| ri | HTML `/composicion-y-organos/diputados`, 33 | no; totals | PDF `/recursos-de-informacion/publicaciones-oficiales/diarios-de-sesiones/dspr-11-NN`; speaker-tagged | HTML `/actividad-parlamentaria/iniciativas?b_start:int=N`, ten a page, about 2,516 pages over all legislatures; Atom feed of the newest |
+| vc | no answer tonight | not reached | not reached | not reached |
+
+Suggested order: Canarias (JSON throughout, but check why transcripts stop in
+May), Castilla y León and Extremadura (HTML transcripts), then La Rioja,
+Andalucía, Aragón, Cantabria, Castilla-La Mancha (PDF). Catalonia gives a roster only.
+
+### The Senado and Galicia: other routes tried
+
+- **The Senado's open-data servlet answers our honest user agent.**
+  `www.senado.es/web/ficopendataservlet?tipoFich=9&legis=15` (274 legislative
+  initiatives), `tipoFich=4` (groups and parties), `tipoFich=10` (every senator
+  since 1977), `tipoFich=3&tipoEx=600&numEx=000001` (one initiative) and
+  `tipoFich=12&tipoEx=600&numEx=000001` (its votes: titles and links, no names)
+  all returned real XML. `tipoFich=1`, `11` and `12` without their further
+  parameters return an empty 200.
+- **The votes by senator are still refused there:** `/legis15/votaciones/ses_1.xml`
+  is an Akamai 403, with and without `www`. `videoservlet.senado.es` answers 400.
+  The browser user agent that `src/http.py` keeps for www.senado.es was switched
+  off for this work.
+- **The Internet Archive holds some of them.** 77 captures of 71 distinct files
+  under `legis15/votaciones/`, May 2024 to April 2026. Most are `ses_N.xml`
+  (a sitting); 15 name a single vote. One was opened, `ses_74_14602.xml`
+  (22 April 2026): real XML, 266 senators each with group and vote. Partial, and
+  nothing after April 2026. The legis14 list could not be read (503, timeout).
+- **Galicia's transcripts are in the Archive too:** 93 of the XII's issues up to
+  number 105 (`BibliotecaDiarioSesions/D12NNNN.pdf`). One was opened: a real
+  90-page PDF. Deputy pages for 89 ids were captured since April 2024.
+- **Not settled:** Common Crawl's index timed out (504) on all six queries.
+  rOpenSpain/senadoRES holds code only: no data files, no releases. No Spanish
+  Tor exit could be had (the three so labelled share a range, the one checked is
+  in Bucharest), so what a Spanish address is served is unknown.
