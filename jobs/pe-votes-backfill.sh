@@ -18,6 +18,8 @@
 #     REDO=1   read again the files with a vote that did not add up, or with
 #              no vote read at all (the sideways 2022-23 scans) (after a
 #              reader fix); a vote that added up is never undone
+#     ORDER=oldest  read the oldest files first (a redo's tail, which a
+#              newest-first run's clock never reaches)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -34,12 +36,13 @@ WORKERS="${WORKERS:-4}"
 [[ "$WORKERS" =~ ^[1-4]$ ]] || { echo "WORKERS must be 1 to 4, not '$WORKERS'"; exit 2; }
 ROSTER_MINUTES="${ROSTER_MINUTES:-120}"
 [[ "$ROSTER_MINUTES" =~ ^[0-9]+$ ]] || { echo "ROSTER_MINUTES must be a number, not '$ROSTER_MINUTES'"; exit 2; }
+case "${ORDER:-}" in "") order= ;; oldest) order=--oldest-first ;; *) echo "ORDER must be oldest or unset"; exit 2 ;; esac
 case "${REDO:-}" in "") redo= ;; 1) redo=--redo-untrusted ;; *) echo "REDO must be 1 or unset"; exit 2 ;; esac
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 r=0
 python3 tools/pe_sicr_votes.py --period "$PERIOD" --workers "$WORKERS" \
-  --budget-seconds $(( MINUTES * 60 )) $redo || r=$?
+  --budget-seconds $(( MINUTES * 60 )) $redo $order || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pe-sicr-votes: files remain, or votes flagged or names gapped; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
 # The period's members from the Congress's bill register (SPLey for 2021),
@@ -47,7 +50,7 @@ elif [ "$r" -ne 0 ]; then rc=$r; fi
 # (tools/pe_congress_roster.py): unique matches only, the rest stay as printed.
 # 2016-2021 was two Congresses (2016 and 2020), each its own roster from the
 # 2016-2021 bill register; the 2016 one reads ~4,800 proposals, resumable.
-case "$PERIOD" in 2021) rosters="2021" ;; 2016) rosters="2020 2016" ;; *) rosters="" ;; esac
+case "$PERIOD" in 2021) rosters="2021" ;; 2016) rosters="2020 2016" ;; 2011) rosters="2011" ;; 2006) rosters="2006" ;; *) rosters="" ;; esac
 for p in $rosters; do
   r=0
   python3 tools/pe_congress_roster.py --period "$p" --relink --budget-seconds $(( ROSTER_MINUTES * 60 )) || r=$?

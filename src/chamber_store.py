@@ -113,10 +113,14 @@ COUNTRIES["do"] = ("speeches",)
 # information request 727-2026 and read from a folder on the Mac Mini
 # (tools/gt_chamber.py --dir; congreso.gob.gt's robots.txt disallows *.pdf).
 COUNTRIES["gt"] = ("speeches",)
+# Peru (10 December 2026): the Diario de los Debates, 2006 to July 2017, a
+# history only (tools/pe_chamber.py; no weekly).
+COUNTRIES["pe"] = ("speeches",)
 # Countries with no src/editions/<cc>.py: the taxonomy files their chamber
 # collector reads (as their vote collector does).
 NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
-                         "gt": (("taxonomy-es.yaml", "gt"),)}
+                         "gt": (("taxonomy-es.yaml", "gt"),),
+                         "pe": (("taxonomy-es.yaml", "pe"),)}
 
 
 def heartbeat(cc):

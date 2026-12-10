@@ -1311,6 +1311,7 @@ AWAITING_FIRST_RUN.update({
                                      else "23 October 2026" if cc == "mx"
                                      else "13 November 2026" if cc == "do"
                                      else "19 November 2026" if cc == "gt"
+                                     else "10 December 2026" if cc == "pe"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 

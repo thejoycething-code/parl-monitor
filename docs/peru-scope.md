@@ -531,6 +531,10 @@ Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of
 - **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
 - **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).
 
+## Speeches, 2006 to July 2017 (10 December 2026, branch `pe-diario`)
+
+`tools/pe_chamber.py` (shared chamber layer, tables `pe_speeches`, `pe_record_reads`) reads the Diario de los Debates on www2.congreso.gob.pe: one list of 882 sittings (plenary and Comisión Permanente), each page its whole transcript in HTML. A contribution opens "El señor MULDER BEDOYA (GPCP).—"; the chair and the relator are never stored, and a paragraph opening on a dash is the record's own note. A speaker is joined to the roster of the Congress sitting that day when one member alone bears those surnames. The Diario heads no debates, so a speech is classified on its own words. Chris ruled on 7 December that robots.txt may be ignored; the host answers plainly, with no bot check. By hand only: `HB_COUNTRY=pe HB_KIND=speeches` with jobs/history-backfill.sh. After July 2017 no transcript is published there: a gap. The section below is how it stood before.
+
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
 The Diario de los Debates sits on www2.congreso.gob.pe, whose robots.txt is `User-Agent: * / Disallow: /` (only Google is let in), and its view stops at the 2011-2016 period; the bicameral Congress's own transcripts were not found on www.congreso.gob.pe. A gap; a written request to diariodebates@congreso.gob.pe would be the route.
@@ -667,3 +671,23 @@ On the 16 April 2025 record, 8 of 36 votes are now trusted (2 before), 7 of
 them with one inferred position. ZETA CHUNGA is inferred AUS each time, which
 agrees with the attendance page. The other 28 have two to six covered cells
 and stay flagged.
+
+### 2006-2016: the older form (10 December 2026)
+
+The 2011-16 (262 files) and 2006-11 (38 files, November 2010 on) records read
+very well, but the reader stored nothing from them. Four differences:
+
+- The header is "VOTACION Fecha: ..." with no colon after the word.
+- The totals have a "Representación (Rep)" row, and no personal leave.
+- The totals leave the presiding member out; later forms count them in SinRes.
+  When every other member is read and adds up, and nobody reads as presiding,
+  the one mark left unread (often under the seal) is theirs, stored flagged.
+- Long names run past their column ('MARÍA SOL PRE', 'FREDDY FERNAN NO---').
+
+On nine sampled vote pages, none was read before and seven now add up.
+
+The rosters come from each Congress's own bill register, as for 2020. The
+2006-11 register prints no mark between surnames and given names, so a name is
+cut where the vote records print their comma; one they never print stays a gap.
+
+`ORDER=oldest` reads the oldest files first, for a redo's tail.

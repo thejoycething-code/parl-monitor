@@ -266,5 +266,42 @@ class UndatedVoteTests(unittest.TestCase):
         self.assertIn("rec[\"date\"] = f[\"date\"]", open(tool.__file__).read())
 
 
+class OlderFormTests(unittest.TestCase):
+    """10 December 2026: the 2006-2016 form. 'VOTACION Fecha:' with no colon, a
+    'Representación (Rep)' row and no personal leave, and totals that leave the
+    presiding member out."""
+
+    def test_2010_adds_up_without_the_presiding_member(self):
+        r = page("vote-2010-11-29-p4")
+        self.assertEqual((r["kind"], r["date"], r["time"]), ("vote", "2010-11-29", "20:35"))
+        self.assertEqual((len(r["cells"]), r["unread"], r["totals"]["SI"], r["totals"]["LP"]), (120, 0, 86, 0))
+        self.assertEqual(pe_sicr.tally(r)["SR"], 2)     # the presiding member and one other
+        self.assertEqual(r["totals"]["SR"], 1)
+        self.assertTrue(pe_sicr.adds_up(r))
+
+    def test_the_one_mark_unread_is_the_presiding_member(self):
+        r = page("vote-2015-06-18-p8")
+        self.assertFalse(pe_sicr.adds_up(r))
+        at, pos = pe_sicr.infer_one(r)
+        self.assertEqual((r["cells"][at]["name_raw"], pos), ("SOLÓRZANO FLORES, ANA MARIA", "PRES"))
+        # names that run past their column keep every word, and their mark is read
+        cells = {c["name_raw"]: c["position"] for c in r["cells"]}
+        self.assertEqual(cells["PÉREZ TELLO DE RODRÍGUEZ, MARÍA SOL"], "SI")
+        self.assertEqual(cells["SARMIENTO BETANCOURT, FREDDY FERNAN"], "NO")
+
+    def test_not_inferred_when_another_mark_does_not_add_up(self):
+        r = page("vote-2015-06-18-p8")
+        next(c for c in r["cells"] if c["position"] == "SI")["position"] = "NO"
+        self.assertIsNone(pe_sicr.infer_one(r))
+
+    def test_not_inferred_on_the_later_form(self):
+        r = page("vote-2015-06-18-p8")
+        r["apart"] = False
+        self.assertIsNone(pe_sicr.infer_one(r))
+
+    def test_representation_is_a_mark(self):
+        self.assertEqual(pe_sicr.zone_position("Rep"), "REP")
+
+
 if __name__ == "__main__":
     unittest.main()

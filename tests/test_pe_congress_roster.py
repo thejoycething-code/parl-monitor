@@ -119,6 +119,20 @@ class Register2016Tests(unittest.TestCase):
                          "congreso/2020-2021/acuna-peralta-humberto")
         self.assertEqual(members("2019-12-01"), [])     # the interregnum: no Congress sat
 
+    def test_2006_names_are_cut_where_the_votes_print_the_comma(self):
+        page = ('<select name="word3"><option>&lt; Seleccione Autores &gt;\n<option>Abugattás Majluf Daniel '
+                'Fernando\n<option>Bruce Montes de Oca Carlos Ricardo\n<option>Nadie Visto Juan\n</select>')
+        self.assertEqual(roster.form_authors(page), {})
+        names = roster.form_unsplit(page)
+        self.assertEqual(len(names), 3)
+        got, left = roster.split_by_votes(names, ["Abugattás Majluf, Daniel Fernando",
+                                                  "Bruce Montes de Oca, Carlos Ricardo"])
+        self.assertEqual(list(got), ["Abugattás Majluf, Daniel Fernando", "Bruce Montes de Oca, Carlos Ricardo"])
+        self.assertEqual(left, ["Nadie Visto Juan"])
+        # two records that cut it differently: not split
+        got, left = roster.split_by_votes(["Díaz Dios Juan"], ["Díaz, Dios", "Díaz Dios, Juan"])
+        self.assertEqual((got, left), ({}, ["Díaz Dios Juan"]))
+
 
 if __name__ == "__main__":
     unittest.main()
