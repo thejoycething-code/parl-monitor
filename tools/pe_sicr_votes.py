@@ -182,7 +182,8 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
         "source_url, provisional, yes, no, abstain, no_answer, absent, on_leave, counts_match, "
         "own_areas, areas, matched_terms, tier, first_seen, last_seen) "
         "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
-        "ON CONFLICT(division_key) DO UPDATE SET subject=excluded.subject, "
+        "ON CONFLICT(division_key) DO UPDATE SET date=COALESCE(pe_divisions.date, excluded.date), "
+        "subject=excluded.subject, "
         "bill_refs=excluded.bill_refs, source_url=excluded.source_url, yes=excluded.yes, "
         "no=excluded.no, abstain=excluded.abstain, no_answer=excluded.no_answer, "
         "absent=excluded.absent, on_leave=excluded.on_leave, counts_match=excluded.counts_match, "
@@ -218,6 +219,14 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
         return {}, 1, True
     tax, wl = rc.load_taxonomy(), rc.empty_watchlist()
     members = member_index(conn, period)
+    # Votes stored before 10 December 2026 with their header unread have no
+    # date; the file they came from carries the session's.
+    dated = conn.execute(
+        "UPDATE pe_divisions SET date = (SELECT f.uploaded FROM pe_vote_files f WHERE f.url = "
+        "pe_divisions.source_url) WHERE date IS NULL AND source_url IN (SELECT url FROM pe_vote_files "
+        "WHERE uploaded IS NOT NULL)").rowcount
+    if dated:
+        log("  {0} vote(s) with an unread header dated from their file".format(dated))
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
@@ -254,6 +263,8 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                 stats["attendance"] += 1
                 stats["attendance_ok"] += int(pe_sicr.adds_up(rec))
                 continue
+            if not rec.get("date"):
+                rec["date"] = f["date"]     # the header went unread: the session's own date
             key, ok = store_vote(conn, rec, n, f["url"], period, tax, wl, members, today, unmatched)
             n_div += 1
             stats["votes"] += 1
