@@ -15,7 +15,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against passing the bill allowing divorce by the sole will of either spouse in the Senate (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

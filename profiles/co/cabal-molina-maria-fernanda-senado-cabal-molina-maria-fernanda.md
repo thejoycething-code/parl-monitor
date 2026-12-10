@@ -15,7 +15,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes approved the conciliation report on the bill allowing divorce by the sole will of either spouse (read by the free session judge) | marriage and family, tier 1 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |
