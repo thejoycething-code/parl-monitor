@@ -42,6 +42,15 @@ import json
 import os
 
 SCHEMA = (
+    # The 2016-2021 bill register's proposals read for the 2016 Congress's
+    # roster (tools/pe_congress_roster.py, 10 December 2026): one row each.
+    """CREATE TABLE IF NOT EXISTS pe_roster_docs (
+        period    TEXT NOT NULL,      -- '2016-2019'
+        number    TEXT NOT NULL,      -- '00051'
+        proponent TEXT,               -- 'Congreso', 'Poder Ejecutivo', ...
+        authors   INTEGER,
+        read_on   TEXT,
+        PRIMARY KEY (period, number))""",
     """CREATE TABLE IF NOT EXISTS pe_members (
         member_key   TEXT PRIMARY KEY,   -- 'senado/velasquez-garcia-miguel-angel'
         chamber      TEXT NOT NULL,      -- 'senado' / 'diputados'
@@ -209,7 +218,7 @@ SCHEMA = SCHEMA + (
 )
 
 TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files", "pe_rulings",
-          "pe_vote_ocr", "pe_questions")
+          "pe_vote_ocr", "pe_questions", "pe_roster_docs")
 
 
 def ensure_schema(conn):

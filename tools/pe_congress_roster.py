@@ -12,7 +12,21 @@ Congress spells them. A member of the period is a name that authors a
 congressional proposal ('NNNN/YYYY-CR'); the executive's, the courts' and the
 citizens' proposals are left out. A member who authored nothing in five years
 is not on it, and their printed votes stay gaps. SPLey holds 2021 onward
-only: 2016-2021 needs another official list.
+only.
+
+2016-2021 (10 December 2026) was two Congresses, the one elected in 2016
+(dissolved 30 September 2019) and the one elected in January 2020, so it is
+two rosters, both from the 2016-2021 bill register (Lotus Notes,
+www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf):
+  * 2020 (2020-2021): the register's search form lists its authors
+    ("SURNAMES  GIVEN NAMES", two spaces between), 137 names: the 2020
+    Congress's 130 and their replacements;
+  * 2016 (2016-2019): each proposal's page lists its authors the same way;
+    every congressional proposal presented before 1 October 2019 is read
+    (4,849; the register answers each in about 25 s, so it fills over several
+    runs, resumable: pe_roster_docs remembers each; each run relinks).
+SICR's 2016 files hold both Congresses' votes: a vote is linked against the
+roster of the Congress sitting on its date.
 
 STORE. pe_members, chamber 'congreso', member_key 'congreso/<period>/<slug>',
 period '2021-2026'. Never deleted; a name seen again is stamped last_seen.
@@ -28,6 +42,8 @@ from __future__ import annotations
 import argparse
 import datetime
 import functools
+import html
+import time
 import os
 import re
 import sys
@@ -44,8 +60,74 @@ import pe_rollcalls as rc  # noqa: E402
 from pe_rollcalls import fold  # noqa: E402
 
 FEED = "pe-congress-roster"
-PERIODS = {2021: ("2021-2026", "2021-07-26", "2026-07-26")}
+PERIODS = {2021: ("2021-2026", "2021-07-26", "2026-07-26"),
+           2020: ("2020-2021", "2020-03-16", "2021-07-26"),
+           2016: ("2016-2019", "2016-07-27", "2019-10-01")}
+# SICR's file periods that hold more than one Congress's votes.
+SICR_SPLIT = {2016: (2016, 2020)}
 THROTTLE_S = 2.0
+REGISTER = "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf/"
+REGISTER_FORM = REGISTER + "searchFormv2?OpenForm"
+REGISTER_VIEW = REGISTER + "Local%20Por%20Numero?OpenView&Start={0}&Count=1000"
+
+
+def period_of(date, periods=None):
+    """The roster period (a PERIODS key) whose Congress sat on `date`, or None."""
+    for p in (periods or PERIODS):
+        _, start, end = PERIODS[p]
+        if date and start <= date < end:
+            return p
+    return None
+
+
+def _decode(raw):
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("iso-8859-1")
+
+
+def register_name(text):
+    """'Glave Remy  Marisa' (two spaces between surnames and given names) ->
+    'Glave Remy, Marisa'; None without the two spaces."""
+    text = html.unescape(text or "").replace("\xa0", " ").strip(" ,")
+    if not re.search(r"\S {2,}\S", text):
+        return None
+    s, g = re.split(r" {2,}", text, maxsplit=1)
+    return "{0}, {1}".format(re.sub(r"\s+", " ", s).strip(), re.sub(r"\s+", " ", g).strip())
+
+
+def form_authors(page):
+    """The 2020 Congress's members: the register search form's authors list."""
+    m = re.search(r'<select[^>]*name="word3"[^>]*>(.*?)</select>', page, re.S | re.I)
+    out = {}
+    for opt in re.findall(r"<option[^>]*>([^<\n]*)", m.group(1) if m else "", re.I):
+        name = register_name(opt)
+        if name:
+            out[name] = 1
+    return out
+
+
+def view_rows(page):
+    """[(doc path, number, presented ISO date)] of one register view page."""
+    out = []
+    for path, num, pres in re.findall(
+            r'href="([^"]+\?OpenDocument)">(\d{5})</a>.*?<td[^>]*>.*?</td>\s*<td[^>]*><font[^>]*>'
+            r'(\d\d/\d\d/\d{4})</font>', page, re.S):
+        mm, dd, yy = pres.split("/")
+        out.append((html.unescape(path), num, "{0}-{1}-{2}".format(yy, mm, dd)))
+    return out
+
+
+def doc_authors(page):
+    """(proponent, [authors]) of one proposal's page."""
+    prop = re.search(r"Proponente:.*?<font[^>]*>([^<]*)</font>", page, re.S)
+    grp = re.search(r"Grupo Parlamentario:.*?<p>(.*?)</td>", page, re.S)
+    names = []
+    if grp:
+        text = re.sub(r"<[^>]+>", "", grp.group(1))
+        names = [n for n in (register_name(x) for x in text.split(",")) if n]
+    return (prop.group(1).strip() if prop else None), names
 
 
 def authors_of(rows):
@@ -165,8 +247,75 @@ def relink(conn, period):
     return linked, left
 
 
-def pull(conn, client, period, today, log=print):
+def pull_register(conn, client, period, today, budget_s=None, log=print):
+    """The 2016 or 2020 Congress from the 2016-2021 register; (stored, gaps, finished)."""
+    if period == 2020:
+        try:
+            page = _decode(client.get_bytes(REGISTER_FORM, FEED, "register-form", archive=False))
+        except FetchError as exc:
+            db.record_gap(conn, FEED, "2016-2021 register's form unreadable: {0}".format(str(exc)[:110]), today)
+            return 0, 1, True
+        names = form_authors(page)
+        if not names:
+            db.record_gap(conn, FEED, "2016-2021 register's form lists no author", today)
+            return 0, 1, True
+        n = store_roster(conn, period, names, today)
+        log("pe-congress-roster 2020: {0} member(s) on the register's authors list".format(n))
+        return n, 0, True
+    label, start, end = PERIODS[period]
+    done = {r[0] for r in conn.execute("SELECT number FROM pe_roster_docs WHERE period=?", (label,))}
+    t0, gaps, rows, at = time.monotonic(), 0, [], 1
+    while True:
+        try:
+            page = _decode(client.get_bytes(REGISTER_VIEW.format(at), FEED, "register-view-{0}".format(at),
+                                            archive=False))
+        except FetchError as exc:
+            db.record_gap(conn, FEED, "2016-2021 register view at {0} unreadable: {1}".format(at, str(exc)[:100]),
+                          today)
+            return 0, 1, False
+        got = view_rows(page)
+        rows.extend(got)
+        if len(got) < 1000 or got[-1][2] >= end:
+            break
+        at += 1000
+    todo = [r for r in rows if start <= r[2] < end and r[1] not in done]
+    log("pe-congress-roster 2016: {0} proposal(s) presented {1} to {2}, {3} to read".format(
+        sum(1 for r in rows if start <= r[2] < end), start, end, len(todo)))
+    names, read, t0 = {}, 0, time.monotonic()        # the clock is the proposals'
+    for path, num, _ in todo:
+        if budget_s and time.monotonic() - t0 > budget_s:
+            log("  time budget ({0:.0f} s) reached after {1} proposal(s); the rest next run".format(budget_s, read))
+            break
+        try:
+            page = _decode(client.get_bytes("https://www2.congreso.gob.pe" + path, FEED,
+                                            "register-doc-{0}".format(num), archive=False))
+        except FetchError as exc:
+            db.record_gap(conn, FEED, "2016-2021 register proposal {0} unreadable: {1}".format(num, str(exc)[:90]),
+                          today)
+            gaps += 1
+            continue
+        prop, authors = doc_authors(page)
+        if prop == "Congreso":
+            got = {a: 1 for a in authors}
+            store_roster(conn, period, got, today)
+            names.update(got)
+        conn.execute("INSERT OR REPLACE INTO pe_roster_docs VALUES (?,?,?,?,?)",
+                     (label, num, prop, len(authors), today))
+        conn.commit()
+        read += 1
+    finished = read == len(todo)
+    total = conn.execute("SELECT COUNT(*) FROM pe_members WHERE chamber='congreso' AND period=?",
+                         (label,)).fetchone()[0]
+    log("pe-congress-roster 2016: {0} proposal(s) read this run; {1} member(s) named as authors so far".format(
+        read, total))
+    return total, gaps, finished
+
+
+def pull(conn, client, period, today, log=print, budget_s=None):
     """(authors stored, gaps)."""
+    if period in (2016, 2020):
+        n, gaps, finished = pull_register(conn, client, period, today, budget_s=budget_s, log=log)
+        return n, gaps + (0 if finished else 1)
     names, row_start, total = {}, 0, None
     while total is None or row_start < total:
         try:
@@ -200,12 +349,13 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--period", type=int, choices=sorted(PERIODS), default=2021)
     ap.add_argument("--relink", action="store_true", help="link the period's stored, unlinked votes")
+    ap.add_argument("--budget-seconds", type=float, default=None, help="2016: stop reading proposals after this")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     pe_store.ensure_schema(conn)
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
-    n, gaps = pull(conn, client, args.period, today)
+    n, gaps = pull(conn, client, args.period, today, budget_s=args.budget_seconds)
     if args.relink:
         linked, left = relink(conn, args.period)
         print("pe-congress-roster {0}: {1} vote(s) linked; {2} printed name(s) still unlinked".format(

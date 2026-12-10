@@ -81,5 +81,44 @@ class RosterTests(unittest.TestCase):
         self.assertIsNone(got[("congreso/2", "LUQUE IBARRA, RUTH")])    # 2019: another Congress
 
 
+
+class Register2016Tests(unittest.TestCase):
+    """2016-2021: two Congresses, from the 2016-2021 bill register (10 December 2026)."""
+
+    FORM = ('<select name="word3"><option>&lt; Seleccione Autores &gt;\n<option>ACUÑA PERALTA  HUMBERTO\n'
+            '<option>SILVA SANTISTEBAN MANRIQUE  ROCÍO YOLANDA ANGÉLICA\n</select>')
+    DOC = ('<b><font>Proponente:</font></b></td><td><font size="2" face="Arial">Congreso</font></td></tr>'
+           '<tr><td colspan="2"><b><font>Grupo Parlamentario: </font></b><font>Frente Amplio por Justicia, '
+           'Vida y Libertad</font><br>\n<p><font>Glave Remy  Marisa,Dammert Ego Aguirre  Manuel Enrique '
+           'Ernesto</font><font> </font><br>\n</td></tr>')
+    VIEW = ('<tr valign="top"><td align="center"><font><a href="/Sicr/x/1?OpenDocument">00051</a></font></td>'
+            '<td align="center"><font size="2" face="Verdana">03/29/2017</font></td><td align="center">'
+            '<font size="2" face="Verdana">08/16/2016</font></td></tr>')
+
+    def test_register_names_split_at_the_two_spaces(self):
+        self.assertEqual(roster.register_name("Dammert Ego Aguirre  Manuel Enrique Ernesto"),
+                         "Dammert Ego Aguirre, Manuel Enrique Ernesto")
+        self.assertIsNone(roster.register_name("Congreso"))
+        self.assertEqual(list(roster.form_authors(self.FORM)),
+                         ["ACUÑA PERALTA, HUMBERTO", "SILVA SANTISTEBAN MANRIQUE, ROCÍO YOLANDA ANGÉLICA"])
+        self.assertEqual(roster.doc_authors(self.DOC),
+                         ("Congreso", ["Glave Remy, Marisa", "Dammert Ego Aguirre, Manuel Enrique Ernesto"]))
+        self.assertEqual(roster.view_rows(self.VIEW), [("/Sicr/x/1?OpenDocument", "00051", "2016-08-16")])
+
+    def test_a_vote_links_to_the_congress_sitting_that_day(self):
+        import pe_sicr_votes as sv
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        roster.store_roster(conn, 2016, {"Glave Remy, Marisa": 1}, "2026-12-10")
+        roster.store_roster(conn, 2020, {"ACUÑA PERALTA, HUMBERTO": 1}, "2026-12-10")
+        members = sv.member_index(conn, 2016)
+        self.assertEqual(roster.resolve(members("2017-05-04"), "GLAVE REMY, MARISA"),
+                         "congreso/2016-2019/glave-remy-marisa")
+        self.assertIsNone(roster.resolve(members("2017-05-04"), "ACUÑA PERALTA, HUMBERTO"))
+        self.assertEqual(roster.resolve(members("2020-06-01"), "ACUÑA PERALTA, HUMBERTO"),
+                         "congreso/2020-2021/acuna-peralta-humberto")
+        self.assertEqual(members("2019-12-01"), [])     # the interregnum: no Congress sat
+
+
 if __name__ == "__main__":
     unittest.main()

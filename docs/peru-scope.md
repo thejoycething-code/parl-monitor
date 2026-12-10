@@ -613,3 +613,19 @@ were read as a cell ('ARE DE LA REGA,'). With those read, the sample adds up
 in 25 of 41 votes (12 before) and 23 of 30 attendance pages (22 before). The
 rest are a single illegible mark ('aer', 'Qs', '2.'). They stay flagged:
 the guard never fills a cell from what the totals leave over.
+
+### 2016-2021: two Congresses, two rosters (10 December 2026)
+
+SICR's 2016 files hold the votes of two Congresses. The one elected in 2016
+was dissolved on 30 September 2019, and the one elected in January 2020 sat
+until July 2021. Both rosters come from the 2016-2021 bill register
+(CLProLey2016.nsf), which prints a name as "SURNAMES  GIVEN" with two spaces
+between, so the split is the Congress's own:
+
+- **2020:** the register's search form lists its 137 authors.
+- **2016:** each of the 4,849 proposals presented before 1 October 2019 is
+  read for its authors. The register answers each in about 25 s, so the
+  roster fills over several runs of pe-votes-backfill (ROSTER_MINUTES), with
+  pe_roster_docs remembering what has been read.
+
+A vote is linked against the roster of the Congress sitting on its date.
