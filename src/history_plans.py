@@ -1324,7 +1324,14 @@ OTHER += [
                               ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
                                TODAY if y == int(TODAY[:4]) else "{0}-12-31".format(y),
                                "--window-days", "366"), 8)
-                       for y in range(int(TODAY[:4]), 2009, -1)),
+                       for y in range(int(TODAY[:4]), 2009, -1))
+         # The years with over 1,000 entries stopped at RIS_PAGES' ten pages
+         # (24 October 2026); each half fits (10 December 2026).
+         + tuple(Period("{0}-{1}".format(y, h), "{0}-{1}".format(y, a), "{0}-{1}".format(y, b),
+                        ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
+                         "{0}-{1}".format(y, b), "--window-days", "184"), 8)
+                 for y in (2022, 2021, 2020, 2013)
+                 for h, a, b in (("h1", "01-01", "06-30"), ("h2", "07-01", "12-31"))),
          hosts=("data.bka.gv.at",), slow_hosts={"data.bka.gv.at": 2.0}, quiet_hours=(19, 4),
          after=("tools/country_secondary_leg.py", "at", "--window-days", str(SECLEG_WINDOW))),
     needs("hu", "secondary", "Magyar Közlöny (hu_gazette_entries)", "2010",
