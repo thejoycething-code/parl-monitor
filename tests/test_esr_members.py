@@ -175,8 +175,13 @@ class Bulletin(unittest.TestCase):
         self.assertTrue(tool.not_due(conn, "es-cm", "2026-12-31"))
         self.assertFalse(tool.not_due(conn, "es-cm", "2027-01-01"))
         self.assertFalse(tool.not_due(conn, "es-mu", "2026-12-05"))           # weekly: always read
+        from src.http import FetchError
+
+        class Refusing:
+            def get_text(self, url, feed, slug):
+                raise FetchError(url, feed, slug, 1, "403")
         with self.assertRaises(ValueError):
-            tool.read(object(), "es-cm", None)                                  # never through the guard by mistake
+            tool.read(Refusing(), "es-cm", None)        # own list refused: the notice, never through the guard
 
     def test_the_proclamation_list(self):
         rows = esm.parse_proclamation(BORM, "borm:2023-3692")
@@ -247,6 +252,64 @@ class Requests(unittest.TestCase):
         req = fc.es_yt_floor({"text": "clip Rubén Martínez Alpañez on 11 November, Murcia"}, None,
                              today=datetime.date(2026, 12, 4), src={}, speeches=lambda *a: [turn])
         self.assertEqual(req["member"]["party"], "")                    # no roster: the name alone
+
+
+
+class OwnLists(unittest.TestCase):
+    """The parliaments' own lists scoped on 11 December 2026 (tests/fixtures/es_regions_scope)."""
+
+    @staticmethod
+    def page(name, enc="utf-8"):
+        import os
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(root, "tests", "fixtures", "es_regions_scope", name), encoding=enc,
+                  errors="replace") as fh:
+            return fh.read()
+
+    def parties(self, rows):
+        out = {}
+        for r in rows:
+            out[r["party"]] = out.get(r["party"], 0) + 1
+        return out
+
+    def test_canarias_api_sitting_only(self):
+        import json
+        rows = esm.parse_canarias_api(json.loads(self.page("cn-roster.json")))
+        self.assertEqual(len(rows), 70)
+        self.assertEqual(rows[0]["name"], "Manuel Jesús Abrante Brito")
+        self.assertEqual(rows[0]["party"], "PSOE")
+
+    def test_andalucia_without_resignations(self):
+        rows = esm.parse_andalucia(self.page("an-roster.html", "latin-1"))
+        self.assertEqual(len(rows), 108)
+        self.assertEqual(rows[0]["name"], "José Aurelio Aguilar Román")
+        self.assertNotIn(None, self.parties(rows))
+
+    def test_aragon_current_with_groups(self):
+        rows = esm.parse_aragon(self.page("ar-roster.html"))
+        self.assertEqual(len(rows), 67)
+        self.assertEqual(self.parties(rows), {"PP": 26, "PSOE": 18, "VOX": 14, "CHA": 6, None: 3})
+
+    def test_cantabria_castilla_leon_extremadura_la_rioja_clm(self):
+        self.assertEqual(len(esm.parse_cantabria(self.page("cb-roster.html"))), 12)
+        cl = esm.parse_castilla_leon(self.page("cl-roster.html"))
+        self.assertEqual((len(cl), cl[0]["party"]), (14, "VOX"))
+        ex = esm.parse_extremadura(self.page("ex-roster.html", "latin-1"))
+        self.assertEqual(len(ex), 20)
+        self.assertNotIn(None, self.parties(ex))
+        ri = esm.parse_la_rioja(self.page("ri-roster.html"))
+        self.assertEqual(self.parties(ri), {"PP": 17, "PSOE": 12, "VOX": 2, "Podemos": 2})
+        cm = esm.parse_castilla_la_mancha(self.page("cm-roster.html", "latin-1"))
+        self.assertEqual(self.parties(cm), {"PSOE": 17, "PP": 12, "VOX": 4})
+
+    def test_own_list_retires_the_fallbacks_rows(self):
+        conn = store_with({})
+        esm.store(conn, "es-ri", [{"key": "wikidata:Q1", "name": "Ana Pérez López", "party": "PP"}],
+                  "wikidata", "https://w", "2026-12-01")
+        esm.store(conn, "es-ri", [{"key": "own:1", "name": "Ana Pérez López", "party": "PP"}], "own", "https://o",
+                  "2026-12-11", exclusive=True)
+        self.assertEqual(conn.execute("SELECT member_key FROM esr_members WHERE current=1").fetchall(),
+                         [("own:1",)])
 
 
 if __name__ == "__main__":
