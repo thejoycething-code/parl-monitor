@@ -287,6 +287,13 @@ class LxvTitles(unittest.TestCase):
         self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 0)
 
 
+class ExtraTables(unittest.TestCase):
+    def test_lxii_extra_tables_have_their_own_numbers(self):
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla1extra2-4.php3"), 132004)
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla1ex2-4.php3"), 122004)
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla2or1-14.php3"), 211014)
+
+
 class Doubled(unittest.TestCase):
     """10 December 2026: SITL lists dip-65-194..201 twice over."""
 
