@@ -13,7 +13,10 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     ar  Aragón       the Domino view (number, title); asker from the item, date from its BOCA page
     ex  Extremadura  the list by type (title, number); asker and date from the item
 
-Castilla y León has no list (one page per number) and is left for later. Stored in esr_questions
+    cl  Castilla y León  no list: one page per number (POP, PE, POC), read upwards from where the
+                         last run stopped (a cursor row in esr_record_reads); five missing in a row end it
+
+Stored in esr_questions
 (src/chamber_store's questions shape under the prefix 'esr'); question_id is '<region>:<number>'.
 Never asks a host that refuses us; no challenge is ever answered.
 """
@@ -61,6 +64,9 @@ AR_COUNT = 200
 # (scoped 11 December 2026). A Domino Start is a position, so each year is paged as 6.k.1, 6.k.201...
 # and only numbers of that year ('n/26') are taken: the page runs on into the next category.
 AR_YEARS = (("6.1", "26"), ("6.2", "25"), ("6.3", "24"), ("6.4", "23"))
+CL_ITEM = "https://www.ccyl.es/Publicaciones/PublicacionesIniciativa?Legislatura={leg}&CodigoIniciativa={k}&NumeroExpediente={n}"
+CL_LEG = 12
+CL_KINDS = {"POP": "oral", "PE": "written", "POC": "oral-committee"}
 EX_HOST = "https://www.asambleaex.es/"
 EX_TYPES = {"MTJ8MTE=": "written", "MTJ8MTI=": "oral", "MTJ8MTM=": "oral-committee",
             "MTJ8MTQ=": "oral-president"}
@@ -409,7 +415,62 @@ def extremadura(ctx):
                 break
 
 
-READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "ar": aragon, "ex": extremadura}
+# --- Castilla y León ---------------------------------------------------------------------------------
+
+def parse_cl_item(page, code, n, leg=CL_LEG):
+    """(title, text, askers, party, date) from one initiative's page, or None when it has no such number."""
+    m = re.search(r"<h4>\s*" + re.escape("{0} {1}/{2}".format(code, n, leg)) + r"\s+(.*?)</h4>", page or "", re.S)
+    if not m:
+        return None
+    title = _text(m.group(1))
+    body = re.search(r'(?s)cc_pub_PublicacionTextos"[^>]*>(.*?)</div>', page)
+    body = _text(body.group(1)) if body else ""
+    date = re.search(r'(?s)cc_pub_Publicacionfecha">.*?(\d{2}/\d{2}/\d{4})', page)
+    who = re.search(r"por (?:el|la|los|las) Procurador(?:a|es|as)? (.+?)(?:, relativa|, sobre|$)", body)
+    askers, party = [], None
+    if who:
+        names = who.group(1)
+        g = re.search(r",\s*(?:Portavoz )?del (Grupo Parlamentario [^,.]+)", names)
+        if g:
+            party, names = g.group(1).strip(), names[:g.start()]
+        for part in re.split(r",\s*|\s+y\s+", names):
+            part = re.sub(r"^(?:D\.ª|Dña\.|D\.|Dª)\s*", "", part.strip())
+            if part and not part.lower().startswith(("portavoz", "procurador")):
+                askers.append(part)
+    return title, body, "; ".join(askers) or None, party, _dmy(date.group(1)) if date else None
+
+
+def castilla_leon(ctx, leg=CL_LEG, misses_end=5):
+    for code, kind in CL_KINDS.items():
+        cursor = "cl-q-cursor:{0}-{1}".format(leg, code)
+        row = ctx.conn.execute("SELECT segments FROM esr_record_reads WHERE doc_id=?", (cursor,)).fetchone()
+        n, last_found, misses = (row[0] if row else 0), (row[0] if row else 0), 0
+        while misses < misses_end:
+            n += 1
+            if not ctx.may_fetch("cl"):
+                break
+            try:
+                page = ctx.client.get_text(CL_ITEM.format(leg=leg, k=code, n=n), FEED, "cl-q-{0}-{1}".format(code, n))
+            except FetchError as e:
+                if cs.not_found(e):
+                    misses += 1
+                    continue
+                ctx.gap("cl {0} {1}: {2}".format(code, n, str(e)[:120]))
+                break
+            got = parse_cl_item(page, code, n, leg)
+            if not got:
+                misses += 1
+                continue
+            misses, last_found = 0, n
+            title, body, asker, party, date = got
+            consider(ctx, {"question_id": "cl:{0} {1}/{2}".format(code, n, leg), "kind": kind, "date": date,
+                           "title": title, "text": body, "asker": asker, "party": party,
+                           "url": CL_ITEM.format(leg=leg, k=code, n=n)})
+        if not ctx.dry_run and last_found:
+            cs.mark_read(ctx.conn, CC, cursor, "questions", ctx.today, None, last_found, 0, 0, ctx.today)
+
+
+READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "ar": aragon, "ex": extremadura, "cl": castilla_leon}
 
 
 def main(argv=None):

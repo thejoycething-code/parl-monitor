@@ -75,7 +75,7 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
 fi
 # Their questions on our ground (tools/esr_questions.py, 11 December 2026): the
 # newest list pages of each type in Cantabria, Andalucía, La Rioja, Canarias,
-# Aragón and Extremadura; item pages only for questions on our ground.
+# Aragón, Extremadura and Castilla y León; item pages only for questions on our ground.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/esr_questions.py --pages 2 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] esr-questions: some regional question lists were not read; next run"
