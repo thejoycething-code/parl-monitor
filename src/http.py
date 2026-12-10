@@ -1033,6 +1033,7 @@ class HttpClient:
         # rate limit off them (Open States, 9 October 2026). Sequential
         # callers only: a parallel caller would see another request's.
         self.last_headers = {}
+        self.last_set_cookies = []
 
         # Opt-in compression (X14, country decisions of 10 October 2026).
         # Off by default, so every existing feed sends exactly the headers it
@@ -1698,6 +1699,11 @@ class HttpClient:
             return self._fetch_via_curl(url, timeout, exc)
         headers = getattr(response, "headers", None)
         self.last_headers = dict(headers.items()) if headers is not None else {}
+        # Every Set-Cookie of the last reply (10 December 2026): last_headers
+        # keeps one per name, and the House's written-question returns need
+        # the page's cookies sent back with its token (src/pq_answers_ca.py).
+        get_all = getattr(headers, "get_all", None)
+        self.last_set_cookies = list(get_all("Set-Cookie") or []) if get_all else []
         geturl = getattr(response, "geturl", None)
         if geturl is not None and self._guards_alive():
             try:

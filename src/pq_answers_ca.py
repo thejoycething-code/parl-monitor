@@ -35,7 +35,8 @@ holds the status, the date, the responding institution and the sessional
 paper number, and the edition says "Answered on <date> by <institution>."
 with the link; no key line. Asking the House for a documented route (an
 export, or written permission for the file-content requests) is drafted
-in the report of 19 October 2026; nothing is sent.
+in the report of 19 October 2026; nothing is sent. (Superseded by Chris's
+choice of 10 December 2026, below.)
 
 12 November 2026: the answered pages checked from the Mini carry no token
 form; the "Response" link goes to the Library of Parliament's catalogue
@@ -43,8 +44,20 @@ form; the "Response" link goes to the Library of Parliament's catalogue
 read there either. An answer given in the House is printed in full in the
 Hansard, and tools/ca_openparliament.py fills this row's empty text from
 openparliament.ca's copy, keeping the House's status, date, institution and
-sessional paper number. A return ("Return tabled") has no text anywhere we
-may read.
+sessional paper number.
+
+10 December 2026 (Chris chose "Both" on the gaps card: read returns "using
+the page's own token, as a browser does"): A RETURN'S TEXT IS READ. The
+question page names each response (data-government-response-id); its viewer
+/written-questions/<parl-sess>/q-<n>/<response id>?section=all carries the
+token in <meta name="request-verification-token"> and sets cookies, and
+/written-questions/<..>/<response id>/ajax/file-content?section=all, asked
+with those cookies and the token in a RequestVerificationToken header,
+answers newline-delimited {"key", "content"} objects whose content is the
+return's HTML, one div per section (data-section-code: "cov" the House's
+cover page, then one per institution, "GAC", "JUS"...). The cover page is
+dropped; each institution's reply is kept under its heading. Only questions
+on our ground are read (candidates()), three requests each.
 
 THE LINK is the House's own: session and question number (the key,
 '45-1/q-1200', is the page's path); the sessional paper number is kept in
@@ -59,9 +72,11 @@ from __future__ import annotations
 
 import datetime
 import html as htmlmod
+import json
 import re
 
 from src import pq_answers
+from src.http import FetchError
 
 BASE = "https://www.ourcommons.ca"
 PAGE = BASE + "/written-questions/{0}"
@@ -147,9 +162,58 @@ def to_answer(q):
     return pq_answers.unreadable("status not recognised: {0!r}".format(status[:60]), refs)
 
 
+_RESPONSE_ID = re.compile(r'data-government-response-id="(\d+)"')
+_TOKEN = re.compile(r'<meta\s+name="request-verification-token"\s+content="([^"]+)"')
+_SECTION = re.compile(r'<div class="section-content" data-section-code="([^"]*)">')
+RETURN_VIEW = BASE + "/written-questions/{0}/{1}?section=all"
+RETURN_TEXT = BASE + "/written-questions/{0}/{1}/ajax/file-content?section=all"
+
+
+def response_ids(page):
+    """The question page's government responses, in order, once each."""
+    return list(dict.fromkeys(_RESPONSE_ID.findall(page or "")))
+
+
+def cookie_header(set_cookies):
+    """'a=1; b=2' from a reply's Set-Cookie lines (name=value only)."""
+    pairs = [c.split(";", 1)[0].strip() for c in set_cookies or []]
+    return "; ".join(p for p in pairs if "=" in p)
+
+
+def return_text(ndjson):
+    """The file-content reply -> the return's text without the House's
+    cover page, or "" when it holds none. Each institution's reply keeps
+    its own heading ("Global Affairs Canada")."""
+    html = []
+    for line in (ndjson or "").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            obj = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(obj, dict):
+            html.append(str(obj.get("content") or ""))
+    markup = "".join(html)
+    parts = _SECTION.split(markup)
+    out = []
+    # split() gives [before, code1, body1, code2, body2, ...]
+    for code, body in zip(parts[1::2], parts[2::2]):
+        if code.lower() == "cov":
+            continue
+        body = re.sub(r"(?i)<(?:/p|br\s*/?|/h\d|/li|/tr)>", "\n", body)
+        text = "\n".join(" ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", ln)).split())
+                          for ln in body.split("\n"))
+        text = re.sub(r"\n{2,}", "\n", text).strip()
+        if text:
+            out.append(text)
+    return "\n\n".join(out)
+
+
 class CanadaReader(pq_answers.Reader):
     cc = "ca"
-    version = "1"
+    version = "2"   # 10 December 2026: a return's text is read
     table = "ca_questions"
     key_col = "question_id"
     member_table = "ca_members"
@@ -171,7 +235,30 @@ class CanadaReader(pq_answers.Reader):
         q = parse_page(page, key)
         if q is None:
             return pq_answers.unreadable("the page is not a written question's")
-        return to_answer(q)
+        a = to_answer(q)
+        if a.status == "answered" and not a.answer_text:
+            texts = [t for t in (self.read_return(key, rid) for rid in response_ids(page)) if t]
+            if texts:
+                a.answer_text = "\n\n".join(texts)
+        return a
+
+    def read_return(self, key, rid):
+        """One response's text through the House's viewer, or None."""
+        slug = "ret-{0}-{1}".format(key.replace("/", "-"), rid)
+        try:
+            view = self.client.get_text(RETURN_VIEW.format(key, rid), FEED, slug + "-view")
+            token = _TOKEN.search(view or "")
+            if not token:
+                return None
+            headers = {"RequestVerificationToken": htmlmod.unescape(token.group(1)),
+                       "Referer": RETURN_VIEW.format(key, rid)}
+            cookies = cookie_header(getattr(self.client, "last_set_cookies", None))
+            if cookies:
+                headers["Cookie"] = cookies
+            body = self.client.get_text(RETURN_TEXT.format(key, rid), FEED, slug, headers=headers)
+        except FetchError:
+            return None
+        return return_text(body) or None
 
 
 def make_reader(client):

@@ -2352,3 +2352,9 @@ Raw listings: scratch/probe-20261210-canada/ on branch claude/probe-ca-1210.
 - **Quebec 44-1.** Procès-verbaux from 1 December 2026; recorded divisions
   are headed "Votes électroniques" (vote n° 1 to 3 on 4 December, n° 4 on
   8 December), already read by src/ingest/prov_qc.py.
+- **Federal returns, read from 10 December 2026** (Chris chose "Both" on
+  the gaps card). The viewer page's `<meta name="request-verification-token">`
+  plus its cookies, sent back on `/<..>/<response id>/ajax/file-content?
+  section=all` with a `RequestVerificationToken` header, answer the return's
+  HTML as newline-delimited JSON (src/pq_answers_ca.py). PEI's wdf search
+  answers a Radware CAPTCHA (probe 10 December, Air): not used.
