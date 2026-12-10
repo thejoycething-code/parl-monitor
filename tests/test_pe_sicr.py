@@ -206,5 +206,45 @@ class SidewaysScanTests(unittest.TestCase):
         self.assertTrue(tool.file_done(conn, "u5", redo_untrusted=True))
 
 
+
+class InferOneTests(unittest.TestCase):
+    """10 December 2026: one unread cell proven from the printed totals."""
+
+    def vote(self, positions, **totals):
+        cells = [{"bancada": "FP", "name_raw": "SOCIO{0}, ANA".format(i), "position": p}
+                 for i, p in enumerate(positions)]
+        t = {code: 0 for code in pe_sicr.TOTALS}
+        t.update(totals)
+        return {"kind": "vote", "cells": cells, "totals": t, "unread": sum(1 for p in positions if not p)}
+
+    def test_one_covered_cell_one_short_column(self):
+        rec = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        self.assertFalse(pe_sicr.adds_up(rec))
+        self.assertEqual(pe_sicr.infer_one(rec), (7, "AUS"))
+
+    def test_anything_looser_stays_flagged(self):
+        two = self.vote(["SI"] * 5 + ["AUS"] + [None, None], SI=6, AUS=2)
+        lost = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=None, AUS=3)
+        two_cols = self.vote(["SI"] * 6 + ["AUS"] + [None], SI=5, NO=1, AUS=2)
+        short_cells = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=4)
+        noname = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        noname["cells"][7]["name_raw"] = "DE LA REGA"
+        for rec in (two, lost, two_cols, short_cells, noname):
+            self.assertIsNone(pe_sicr.infer_one(rec))
+
+    def test_stored_trusted_and_flagged(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        rec = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        rec.update(date="2025-04-16", time="12:01", record="1-2-3", subject="X")
+        key, ok = tool.store_vote(conn, rec, 6, "u", 2021, tool.rc.load_taxonomy(),
+                                  tool.rc.empty_watchlist(), [], "2026-12-10", {})
+        self.assertTrue(ok)
+        self.assertEqual(conn.execute("SELECT counts_match FROM pe_divisions").fetchone()[0], 1)
+        rows = conn.execute("SELECT name_raw, position, inferred FROM pe_votes WHERE inferred=1").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("SOCIO7, ANA", "AUS", 1)])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM pe_votes WHERE inferred IS NULL").fetchone()[0], 7)
+
+
 if __name__ == "__main__":
     unittest.main()

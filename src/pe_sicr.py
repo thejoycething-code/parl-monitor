@@ -157,6 +157,8 @@ def zone_position(text):
         return "SI"
     if re.fullmatch(r"[NM][A-Z0-9();.:]{0,3}[-=~_<>]+\W*", u) and re.search(r"[-=]", u):
         return "NO"
+    if re.fullmatch(r"N[O0]M{1,3}\W*", u):
+        return "NO"                                  # 'NO mm': the dashes read as m's
     if re.fullmatch(r"U[S5]\W*", u):
         return "AUS"
     if re.fullmatch(r"AB.{0,3}ST\W*", u):
@@ -384,6 +386,37 @@ def tally(rec):
             k = "SR" if c["position"] == "PRES" else c["position"]
             out[k] = out.get(k, 0) + 1
     return out
+
+
+def infer_one(rec):
+    """(index, position) of the one cell a vote leaves unread when the totals
+    prove it, else None (10 December 2026). Chris's rulings: a vote one name
+    short of the Clerk's count is trusted with that member's position flagged,
+    and "positions proven from attendance + totals are scored, flagged; merely
+    probable ones are not scored" (the Dominican actas, 19 November). Proven
+    here means all of: a vote, exactly one unread cell (a named member under
+    the seal, usually the last of the list), every printed total read, the
+    cells numbering their sum, and the read positions short of the totals by
+    exactly one in exactly one category and matching in every other. Two
+    unread cells, a lost total or any other difference: None."""
+    if rec.get("kind") != "vote" or not rec.get("cells") or not rec.get("totals"):
+        return None
+    unread = [i for i, c in enumerate(rec["cells"]) if not c["position"]]
+    if len(unread) != 1 or not rec["cells"][unread[0]].get("name_raw") \
+            or "," not in rec["cells"][unread[0]]["name_raw"]:
+        return None
+    printed = rec["totals"]
+    if any(printed.get(code) is None for code in TOTALS):
+        return None
+    if len(rec["cells"]) != sum(printed[code] for code in TOTALS):
+        return None
+    t = tally(rec)
+    if any(k not in TOTALS for k in t):
+        return None
+    short = [code for code in TOTALS if printed[code] - t.get(code, 0) != 0]
+    if len(short) != 1 or printed[short[0]] - t.get(short[0], 0) != 1:
+        return None
+    return unread[0], short[0]
 
 
 def adds_up(rec):
