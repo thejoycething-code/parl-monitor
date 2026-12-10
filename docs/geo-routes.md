@@ -87,3 +87,14 @@ verdicts above rest on the pages the sites served.
   (MX_ON_MINI=0 for the old GitHub dispatch).
 - Everything through `src/http.py` (state readers, agendas, clips via
   `ffmpeg_env(url=...)`) follows the routes with no change.
+
+## What the routes filled
+
+- **Mexico member photos** (10 December 2026): the Diputados photo route in
+  `src/member_photos.py` was held because only GitHub reached SITL. It now
+  reads each sitting deputy's curricula page through the Mexican route and
+  takes the photo it names (the number is not the dipt). The Mini's
+  member-photos run picks it up; nothing to install.
+- **Mexico registers stay a gap**: the declaraciones are on
+  www.diputados.gob.mx (a 79-byte stub through the Mexican exit, down on
+  every route) and senado.gob.mx (a challenge). Not routed.
