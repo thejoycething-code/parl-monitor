@@ -148,5 +148,29 @@ class ListTests(unittest.TestCase):
         self.assertTrue(got[0]["url"].endswith("/Apleno/6133/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf"))
 
 
+
+class MarkMisreadTests(unittest.TestCase):
+    """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
+
+    def test_misread_marks(self):
+        z = pe_sicr.zone_position
+        for text, want in (("SIT +++", "SI"), ("SI+2+", "SI"), ("Si HH", "SI"), ("SE ++", "SI"),
+                           ("i++", "SI"), ("+44", "SI"), ("Ny-===", "NO"), ("MO. --=", "NO"),
+                           ("NI =>", "NO"), ("us", "AUS"), ("AbDSst.", "ABST")):
+            self.assertEqual(z(text), want, text)
+
+    def test_still_unread(self):
+        z = pe_sicr.zone_position
+        for text in ("aer", "Qs", "2.", "SE", "+", "---", "NA"):
+            self.assertIsNone(z(text), text)
+
+    def test_lowercase_group_and_rule_ink(self):
+        words = [{"text": t, "x": x} for t, x in (("sP", 100), ("AZURIN", 300), ("LOAYZA,", 450),
+                                                  ("ALFREDO", 600), ("SI", 1060), ("+++", 1120))]
+        cell = pe_sicr.parse_cell(words, width=3400)
+        self.assertEqual((cell["bancada"], cell["name_raw"], cell["position"]),
+                         ("SP", "AZURIN LOAYZA, ALFREDO", "SI"))
+
+
 if __name__ == "__main__":
     unittest.main()
