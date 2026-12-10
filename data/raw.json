@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 146196286,
+      "bytes": 146493579,
       "feeds": [
         "ar-hcdn-supplied",
         "ar-wayback-votes",
@@ -6129,11 +6129,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 4942,
-      "parts": 16,
+      "files": 5014,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-10T16:36:48Z",
-      "sha256": "daf44583199ff07adfc4b9f3a94d46bff3232a721119311ecaaaa720c8c6de1d"
+      "published_utc": "2026-12-10T17:34:43Z",
+      "sha256": "e690a46739c86d073fe50fb3761500b4fb6a39a228e05dbc4e4b15a6393063e6"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
