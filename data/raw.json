@@ -6096,16 +6096,18 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 392085,
+      "bytes": 1221154,
       "feeds": [
+        "mx-senate",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 33,
+      "files": 145,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-10T01:39:21Z",
-      "sha256": "252b2e38735feaf13371051066e3ed50acc701b3851adf409aa39ba7dd1400c0"
+      "published_utc": "2026-12-10T02:05:53Z",
+      "sha256": "e96a50e5b14c81efa95126787b0eabcae8b6243c5ad34a269ac96c8a48fed0bf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
