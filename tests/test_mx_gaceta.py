@@ -241,6 +241,14 @@ class MissingGroupPage(unittest.TestCase):
         self.read_day(conn, fail=False)
         self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
 
+    def test_old_read_of_the_listed_day_is_read_again(self):
+        # 10 December 2026, run 48666646234: read_proposiciones skipped it too.
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        self.run_(conn).read("prop/2023-09-19", "questions", "2023-09-19", "Anexo III", 10, 0, 0)
+        self.read_day(conn, fail=False)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+
     def test_old_read_of_the_listed_day_is_asked_again(self):
         conn = sqlite3.connect(":memory:")
         cs.ensure_schema(conn, ("mx",))
