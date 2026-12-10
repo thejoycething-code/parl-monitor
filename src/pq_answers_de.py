@@ -349,6 +349,51 @@ def frage_from_protocol(text, number, asker):
     return b[:am.start()].strip(), b[am.end():].strip() or None, flat(am.group(1)), None
 
 
+_ANLAGE = re.compile(
+    r"\nAntwort\s+(?P<head>de[rs]\s+[^()]{3,200}?)\s+auf\s+die\s+Fragen?\s+de[rs]\s+Abgeordneten\s+"
+    r"(?P<asker>.{3,140}?)\s*\(\s*Drucksache\s+\d+/\d+,\s*Fragen?\s+(?P<nums>[\d\s,und]+)\)\s*:", re.S)
+
+
+def _letters(text):
+    return len(re.findall(r"[^\W\d_]", text or ""))
+
+
+def frage_from_anlage(text, number, asker, questions):
+    """The older Plenarprotokoll (to about 2019; 10 December 2026): 'Antwort /
+    des Parl. Staatssekretärs X auf die Frage der Abgeordneten Y (Drucksache
+    17/12763, Frage 57):', the question, then the answer with no mark between
+    them. `questions` is {number: the question as its Drucksache prints it};
+    the cut is the line-final '?' that leaves a question of that length, give
+    or take a fifth, and without one the answer stays a gap. The same tuple
+    as frage_from_protocol."""
+    text = clean(text)
+    hits = []
+    for m in _ANLAGE.finditer(text):
+        nums = [int(n) for n in re.findall(r"\d+", m.group("nums"))]
+        if number in nums and (not asker or _surname_in(asker, m.group("asker"))):
+            hits.append((m, nums))
+    if len(hits) != 1:
+        return None, None, None, "Frage {0} {1} in the protocol's written answers".format(
+            number, "not found" if not hits else "found {0} times".format(len(hits)))
+    m, nums = hits[0]
+    if any(n not in questions for n in nums):
+        return None, None, None, "Frage {0} is answered with questions of another record ({1})".format(
+            number, ", ".join(map(str, nums)))
+    want = sum(_letters(questions[n]) for n in nums)
+    rest = text[m.end():]
+    end = re.search(r"\nAnlage\s+\d+\s*\n", rest)
+    body = rest[:end.start()] if end else rest[:20000]
+    cuts = [c.end() for c in re.finditer(r"\?[ \t]*(?=\n)", body)]
+    cuts = [c for c in cuts if want and abs(_letters(body[:c]) - want) <= want / 5.0]
+    if not cuts:
+        return None, None, None, "Frage {0}: where the question ends is not clear".format(number)
+    cut = min(cuts, key=lambda c: abs(_letters(body[:c]) - want))
+    answer = body[cut:].strip()
+    if not answer:
+        return body[:cut].strip(), None, None, "nothing printed under Frage {0}".format(number)
+    return body[:cut].strip(), answer, flat(m.group("head")), None
+
+
 class GermanyPQReader(pq_answers.Reader):
     cc = "de"
     version = "3"
@@ -366,6 +411,11 @@ class GermanyPQReader(pq_answers.Reader):
         if self._key is None:
             self._key = dip.api_key(self.client) or ""
         return self._key
+
+    @staticmethod
+    def _written(proto, number, asker, asked):
+        got = frage_from_protocol(proto, number, asker)
+        return got if got[1] else frage_from_anlage(proto, number, asker, asked)
 
     def candidates(self, conn):
         self._conn = conn
@@ -542,9 +592,11 @@ class GermanyPQReader(pq_answers.Reader):
         purl = pf.get("pdf_url") or url
         if "schriftliche antwort" in (p.get("vorgangsposition") or "").lower():
             proto = self._text("Plenarprotokoll", pf.get("id"))
-            got = [frage_from_protocol(proto, n, a_name) for n in numbers] if proto.strip() else \
+            asked = dict(zip(numbers, qs))
+            got = [self._written(proto, n, a_name, asked) for n in numbers] if proto.strip() else \
                 [(None, None, None, "DIP holds no text for Plenarprotokoll {0} yet".format(pf.get("dokumentnummer")))]
-            a2 = "\n\n".join(g[1] for g in got if g[1]) or None
+            # a joint answer, found once for each of its questions, is stored once
+            a2 = "\n\n".join(dict.fromkeys(g[1] for g in got if g[1])) or None
             head2 = next((g[2] for g in got if g[2]), None)
             why2 = "; ".join(g[3] for g in got if g[3])
             if a2:

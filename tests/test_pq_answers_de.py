@@ -298,6 +298,34 @@ class GluedTests(unittest.TestCase):
         self.assertIsNone(de.frage_from_collection(twice, 43, "Hubert Hüppe", "Elke Ferner")[0])
 
 
+class AnlageTests(unittest.TestCase):
+    """The older Plenarprotokoll's written answers (10 December 2026), from 17/218 and 17/230."""
+    Q = {57: "Welche verfassungsrechtlichen Vorgaben sind der Bundesregierung bekannt, und welche Fehlanreize "
+             "sieht sie im Ehegattensplitting?"}
+    TEXT = ("\nAnlage 41\nAntwort\ndes Parl. Staatssekretärs Hartmut Koschyk auf die Frage \nder Abgeordneten "
+            "Dr. Barbara Höll (DIE LINKE) \n(Drucksache 17/12763, Frage 57):\nWelche verfassungsrechtlichen "
+            "Vorgaben sind der\nBundesregierung bekannt, und welche Fehlanreize sieht sie im \n"
+            "Ehegattensplitting?\nNach der Rechtsprechung entspricht es der Verfassung. Was\nfolgt daraus?\n"
+            "Nichts Neues.\nAnlage 42\nAntwort\n")
+
+    def test_question_and_answer(self):
+        q, a, head, why = de.frage_from_anlage(self.TEXT, 57, "Dr. Barbara Höll", self.Q)
+        self.assertIsNone(why)
+        self.assertTrue(q.endswith("Ehegattensplitting?"), q)
+        self.assertTrue(a.startswith("Nach der Rechtsprechung") and a.endswith("Nichts Neues."), a)
+        self.assertIn("Hartmut Koschyk", head)
+
+    def test_not_cut_when_no_question_of_that_length_ends(self):
+        got = de.frage_from_anlage(self.TEXT, 57, "Dr. Barbara Höll", {57: "Kurz?"})
+        self.assertIsNone(got[1])
+        self.assertIn("not clear", got[3])
+
+    def test_not_another_members_nor_anothers_joint_answer(self):
+        self.assertIsNone(de.frage_from_anlage(self.TEXT, 57, "Caren Marks", self.Q)[1])
+        joint = self.TEXT.replace("Frage 57)", "Fragen 57 und 58)")
+        self.assertIn("another record", de.frage_from_anlage(joint, 57, "Dr. Barbara Höll", self.Q)[3])
+
+
 class ReaderTests(unittest.TestCase):
     def setUp(self):
         self.conn = store()
