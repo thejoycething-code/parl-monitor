@@ -436,11 +436,14 @@ def parse_tabla(page):
 def gaceta_votaciont(tabla):
     """A stable vote number for a Gaceta table, where SITL gives none:
     'tabla2ex1-14.php3' -> 221014 (year, ordinary 1 / extraordinary 2,
-    period, table). None for a name of another shape."""
-    m = re.search(r"tabla(\d)(or|ex)(\d)-(\d{1,3})\.php3$", tabla or "")
+    period, table). None for a name of another shape. The LXII also names
+    eight tables 'tabla1extra<P>-<N>' (10 December 2026): numbered with 3 in
+    the kind's place, so they cannot meet an 'ex' table's number."""
+    m = re.search(r"tabla(\d)(or|extra|ex)(\d)-(\d{1,3})\.php3$", tabla or "")
     if not m:
         return None
-    return (int(m.group(1)) * 100000 + (1 if m.group(2) == "or" else 2) * 10000
+    kind = {"or": 1, "ex": 2, "extra": 3}[m.group(2)]
+    return (int(m.group(1)) * 100000 + kind * 10000
             + int(m.group(3)) * 1000 + int(m.group(4)))
 
 
