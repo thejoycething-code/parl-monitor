@@ -172,11 +172,24 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS esr_bills_region ON esr_bills (region, first_seen)",
 )
 
-TABLES = ("esr_laws", "esr_bills", "esr_reads", "esr_members")
+TABLES = ("esr_laws", "esr_bills", "esr_reads", "esr_members", "esr_speeches", "esr_record_reads")
+
+
+def _chamber_schema():
+    """The regional parliaments' speeches on our ground and the transcripts read (tools/esr_chamber.py,
+    11 December 2026): the shared chamber layer's shape (src/chamber_store.SCHEMA) under the prefix
+    'esr', its `chamber` column holding the region ('cn', 'an', ...). Questions are not kept yet."""
+    from src import chamber_store as cs
+    out = []
+    for stmt in cs.SCHEMA:
+        if "{cc}_questions" in stmt:
+            continue
+        out.append(stmt.format(cc="esr"))
+    return tuple(out)
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
+    for stmt in SCHEMA + _chamber_schema():
         conn.execute(stmt)
     conn.commit()
     return conn

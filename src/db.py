@@ -2931,6 +2931,8 @@ TABLES = (
     "esr_bills",
     "esr_reads",
     "esr_members",                # regional deputies and parties, tools/esr_members.py (4 December 2026)
+    "esr_speeches",               # regional speeches on our ground, tools/esr_chamber.py (11 December 2026)
+    "esr_record_reads",           # the regional transcripts read, tools/esr_chamber.py
     # Poland's regional layer (tools/pl_regions.py, 13 October 2026): the
     # sixteen sejmiki's acts from the voivodeship journals and the sejmiki's
     # own registers, created by src/pl_regions_store.ensure_schema.

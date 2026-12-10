@@ -64,6 +64,15 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/esr_members.py \
     || echo "  [gap] esr-members: some regions were not read; their stored rows stand"
 fi
+# The regional parliaments' plenary speeches on our ground (tools/esr_chamber.py,
+# 11 December 2026): each region's new Diarios since the last read (Canarias'
+# API, the Andalucía, Aragón and Castilla-La Mancha PDFs, Galicia's Wayback
+# copies). At most five minutes; what is left is read next week, or by
+# jobs/esr-chamber-backfill.sh.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/esr_chamber.py --max-docs 10 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] esr-chamber: some regional Diarios were not read; next run"
+fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the regional parliaments' upcoming plenary and committee agendas, orders of
 # the day and session calendars into regional_agenda, for the countdown. At

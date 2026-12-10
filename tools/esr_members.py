@@ -54,7 +54,7 @@ OWN = {
     "es-cb": (["https://parlamento-cantabria.es/informacion-general/composicion/pleno-del-parlamento-de-cantabria"
                "?page=%d" % n for n in range(3)], esm.parse_cantabria, 30),    # 35 seats
     "es-cl": (["https://www.ccyl.es/Organizacion/DetalleGrupo?Legislatura=12&CodigoGrupoParlamentario=" + g
-               for g in ("PP", "PSOE", "VOX", "MX")], esm.parse_castilla_leon, 70),   # 82 seats, XII
+               for g in ("POPULAR", "SOCIALISTA", "VOX", "MIXTO")], esm.parse_castilla_leon, 70),  # 82, XII
     "es-cm": ("https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=11",
               esm.parse_castilla_la_mancha, 30),                           # 33 seats
     "es-ex": (["https://www.asambleaex.es/dipslegis"] + ["https://www.asambleaex.es/dipslegis-12-ALTA-%d" % n
