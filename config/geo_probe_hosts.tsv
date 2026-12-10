@@ -39,3 +39,11 @@ ve	https://www.asambleanacional.gob.ve/	clip-options: timed out
 ve	http://www.tsj.gob.ve/	venezuela-scope: timed out
 ni	https://www.asamblea.gob.ni/	clip-options: blocked / timed out
 ar	https://votaciones.hcdn.gob.ar/	hcdn: Argentina-only (other thread owns collection)
+es	https://www.senado.es/web/index.html	spain-scope: Akamai 403 from the UK and GitHub (10 Dec 2026 thread "Bring Spain and its regions up to date")
+es	https://www.asambleamadrid.es/	spain-regions: Sucuri 403
+es	https://www.parlamentodegalicia.gal/	spain-regions: Akamai 403
+es	https://parlamentodenavarra.es/	spain-regions: Cloudflare challenge
+es	https://www.jgpa.es/	spain-regions: bot test since 16 Oct 2026
+es	https://www.asambleamurcia.es/	esr_members: firewall 400
+es	https://www.asambleaex.es/	spain-regions: robots only (now ignored, 7 Dec)
+es	https://www.cortesclm.es/	spain-regions: robots only
