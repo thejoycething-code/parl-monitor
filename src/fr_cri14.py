@@ -128,3 +128,15 @@ def parse(raw):
         if current is not None:
             current[4].append(words)
     return date, [(d, a, n, q, "\n".join(ws)) for d, a, n, q, ws in out if ws]
+
+
+CHAIR = re.compile(r"(?:M\.|Mme)\s+(?:le|la)\s+pr(?:é|&eacute;)sidente?\b")
+
+
+def chair_only(raw):
+    """True when a sitting page that gave no member's speech still shows the
+    chair speaking: the opening or the close of a session, or a sitting
+    adjourned at once (10 December 2026: five of the 14th's 1,351). A page
+    with no chair either is unreadable, a gap."""
+    return bool(CHAIR.search(decode(raw)))
+

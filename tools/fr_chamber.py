@@ -342,10 +342,16 @@ def speeches_14(run):
                 run.gap("compte rendu {0}: {1}".format(doc_id, str(exc)[:100]))
                 continue
             date, items = fr_cri14.parse(blob)
-            if not date or not items:
+            if not date or (not items and not fr_cri14.chair_only(blob)):
                 run.gap("compte rendu {0}: no date or no speech read".format(doc_id))
                 continue
             if not (run.since[:10] <= date <= until):
+                continue
+            if not items:
+                # Only the chair spoke (a session opened or closed, a sitting
+                # adjourned): read, nothing to keep (10 December 2026).
+                run.read(doc_id, "speeches", date, None, 0, 0, len(blob))
+                run.log("  [compte rendu 14] {0} {1}: only the chair spoke".format(doc_id, date))
                 continue
             titles, kept, matched = {}, [], 0
             for i, (debate, actor, name, quality, text) in enumerate(items):

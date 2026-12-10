@@ -630,3 +630,14 @@ the url, and each sitting read once. The site's robots.txt Crawl-delay of
 30 s is honoured, so the roughly 1,800 sittings take several nightly runs of
 the history backfill (fr speeches, period leg-14). A live check read three
 sittings of 1-2 October 2012: 1,418 speeches, 2 on our ground.
+
+**Sittings where only the chair spoke (10 December 2026).** Five of the
+14th's sittings have no member's speech:
+- the opening of the 2013-14, 2014-15 and 2015-16 sessions;
+- the close of the July 2016 extraordinary session;
+- 6 December 2016, adjourned when a new government was named.
+
+The parser leaves the chair out, so they read as empty. They were recorded
+as gaps, which kept leg-14 from ever showing as done. Such a page is now read
+with no speech to keep. A page with neither a member's speech nor the chair
+is still a gap.
