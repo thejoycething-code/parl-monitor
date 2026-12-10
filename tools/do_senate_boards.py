@@ -163,7 +163,7 @@ def frames(path, start=None, length=None, fps=None, keyframes=False):
             [_ffprobe(), "-v", "error", "-skip_frame", "nokey", "-select_streams", "v:0", "-show_entries",
              "frame=pts_time", "-of", "csv=p=0", path], capture_output=True, text=True,
             check=True).stdout.split() if x.strip() not in ("", "N/A")]
-        cmd += ["-skip_frame", "nokey", "-i", path, "-vsync", "0"]
+        cmd += ["-skip_frame", "nokey", "-i", path, "-fps_mode", "passthrough"]
     else:
         times = None
         cmd += ["-ss", "%.2f" % max(start, 0), "-i", path, "-t", "%.2f" % length]
@@ -468,16 +468,33 @@ def solve(period, days, known):
 
 
 def verify(period, days, known):
-    """(verified, clean dates, broken {date: [reasons]})."""
-    clean, broken = [], {}
+    """(verified, clean dates, broken {date: [reasons]}, doubtful tiles).
+    A tile that breaks the rules on more than one day in ten of those it was
+    live is DOUBTFUL: it stores nothing and is left out of the day checks (29
+    April 2025: tile 13, read as Tineo on 22 July, live while he is on no roll
+    call). A day where a tile that is not doubtful breaks them stores nothing.
+    A map is verified by three clean days, with no more than one in ten broken."""
+    per_day, live = {}, {}
     for read, rolled in days:
         bad = day_conflicts(read, period.get("tiles") or {}, rolled, known)
+        per_day[read["date"]] = bad
+        for i in range(32):
+            if any(b["tiles"][i] in LIVE for b in read["boards"] if b.get("fit") == 2):
+                live[i] = live.get(i, 0) + 1
+    hits = {}
+    for d, bad in per_day.items():
+        for i in {int(re.match(r"tile (\d+)", x).group(1)) for x in bad}:
+            hits[i] = hits.get(i, 0) + 1
+    doubtful = sorted(i for i, n in hits.items() if n * 10 > live.get(i, 0))
+    clean, broken = [], {}
+    for d, bad in per_day.items():
+        bad = [x for x in bad if int(re.match(r"tile (\d+)", x).group(1)) not in doubtful]
         if bad:
-            broken[read["date"]] = bad
+            broken[d] = bad
         else:
-            clean.append(read["date"])
+            clean.append(d)
     ok = len(clean) >= MIN_CLEAN_DAYS and len(broken) * 10 <= len(clean) + len(broken)
-    return ok, clean, broken
+    return ok, clean, broken, doubtful
 
 
 # ---------------------------------------------------------------- store
@@ -495,8 +512,9 @@ def clock(s):
     return "%d:%02d:%02d" % (s // 3600, s % 3600 // 60, s % 60)
 
 
-def board_file(read, tilemap):
-    """The day's board file in the PR 956 form, from the read and the map."""
+def board_file(read, tilemap, drop=()):
+    """The day's board file in the PR 956 form, from the read and the map;
+    the tiles in `drop` (doubtful) are counted as unnamed."""
     from tools.do_senate_actas import division_key
     boards = {}
     for b in read["boards"]:
@@ -505,7 +523,7 @@ def board_file(read, tilemap):
         c = counts(b["tiles"])
         positions, no_vote, unread, unnamed = [], [], [], 0
         for i, ch in enumerate(b["tiles"]):
-            t = tilemap.get(str(i))
+            t = None if i in drop else tilemap.get(str(i))
             if ch in LIVE + "?" and not t:
                 unnamed += ch in LIVE
                 continue
@@ -549,9 +567,14 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
         if not days:
             continue
         stats["named"] += len(solve(p, days, known))
-        ok, clean, broken = verify(p, days, known)
-        p["checked"] = {"days": len(days), "clean": len(clean), "broken": len(broken), "verified": ok}
+        ok, clean, broken, doubtful = verify(p, days, known)
+        p["checked"] = {"days": len(days), "clean": len(clean), "broken": len(broken), "verified": ok,
+                        "doubtful_tiles": doubtful}
         stats["broken"] += len(broken)
+        stats.setdefault("doubtful", {})[p["name"]] = doubtful
+        for i in doubtful:
+            gap(conn, today, "vote board map %s: tile %d (%s) breaks the roll calls on more than one sitting in "
+                             "ten; it stores nothing" % (p["name"], i, p["tiles"][str(i)]["name"]))
         for d, why in broken.items():
             gap(conn, today, "vote board %s: the tile map breaks (%s); nothing stored" % (d, "; ".join(why[:3])))
         if not ok:
@@ -560,7 +583,7 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
         for d in clean:
             if hand_read(d):
                 continue
-            written[d] = board_file(reads[d], p["tiles"])
+            written[d] = board_file(reads[d], p["tiles"], drop=set(doubtful))
     if write:
         save_maps(maps)
         for d, f in written.items():

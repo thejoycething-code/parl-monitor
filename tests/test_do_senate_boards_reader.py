@@ -203,14 +203,23 @@ class ApplyTest(StoreBase):
         for t in ("1", "4", "5", "9"):          # the excused absentees' tiles: never live, never named
             self.assertNotIn(t, p["tiles"])
 
-    def test_a_tile_mapped_to_an_absent_senator_breaks_the_day(self):
+    def test_a_tile_mapped_to_an_absent_senator_is_doubtful_and_stores_nothing(self):
         maps = copy.deepcopy(self.maps_copy())
         maps["periods"][0]["tiles"]["0"]["name"] = "Héctor Elpidio Acosta Restituyo"
         st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
-        self.assertEqual(st["verified"], [])
-        self.assertEqual(st["broken"], 3)
-        self.assertEqual(self.tablero(), 0)
-        self.assertTrue(any("not on the roll calls" in g for g in self.gaps()))
+        self.assertEqual(st["doubtful"]["2024-2028"], [0])
+        self.assertEqual(st["verified"], ["2024-2028"])       # the other tiles still verify the map
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE member_key=? AND label LIKE "
+                                           "'%tablero%'", (tool.senator_key("Héctor Elpidio Acosta Restituyo"),)
+                                           ).fetchone()[0], 0)
+        self.assertTrue(any("tile 0" in g and "stores nothing" in g for g in self.gaps()))
+
+    def test_the_22_july_map_has_no_doubtful_tile_on_its_own_day(self):
+        maps = copy.deepcopy(self.maps_copy())
+        reads = self.reads()
+        st = B.apply(self.conn, self.today, reads=reads, maps=maps, write=False, log=lambda *_: None)
+        self.assertEqual(st["doubtful"]["2024-2028"], [])
+        self.assertEqual(st["broken"], 0)
 
     def test_a_hand_read_day_is_left_to_its_own_file(self):
         with open(os.path.join(B.BOARDS, "2026-07-22.json"), "w") as fh:
