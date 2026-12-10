@@ -281,9 +281,11 @@ def read_proposiciones(run, client, issues, wl=None):
                 .format(iso, n, len(pages), matched))
 
 
-def read_backlog(run, client, budget, floor=HISTORY_FROM):
+def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
     """Proposiciones of the day issues older than the walk, newest first, back
-    to floor, until budget runs out. Returns the days asked."""
+    to floor, until budget runs out. Returns the days asked. shard (k, n):
+    only the days whose ordinal is k mod n (the history backfill side by side,
+    10 December 2026)."""
     if run.stopped:
         return 0
     main_budget, run.budget = run.budget, budget
@@ -294,6 +296,8 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM):
             iso = day.isoformat()
             day -= datetime.timedelta(days=1)
             doc_id = "prop/{0}".format(iso)
+            if shard and (day + datetime.timedelta(days=1)).toordinal() % shard[1] != shard[0]:
+                continue
             if cs.read_state(run.conn, CC, doc_id)[1] == "read":
                 continue
             if run.out_of_time("older Gaceta issues", asked):
@@ -494,7 +498,17 @@ def main(argv=None):
     ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
                     help="for the older issues' proposiciones, back to {0} (0: none)".format(HISTORY_FROM))
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
+    ap.add_argument("--backlog-only", action="store_true",
+                    help="the older issues' proposiciones only (the history backfill): no "
+                         "agenda, no recent walk, no seat changes, no profiles")
+    ap.add_argument("--shard", help="K/N with --backlog-only: the days whose ordinal is K mod N")
     args = ap.parse_args(argv)
+    shard = None
+    if args.shard:
+        m = re.fullmatch(r"(\d+)/(\d+)", args.shard.strip())
+        if not m or not int(m.group(1)) < int(m.group(2)):
+            ap.error("--shard is K/N with K < N")
+        shard = (int(m.group(1)), int(m.group(2)))
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     mx_store.ensure_schema(conn)
@@ -502,6 +516,15 @@ def main(argv=None):
     client = make_client(args.raw_dir)
     run = cs.Run(CC, conn, client, today, today, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
+    if args.backlog_only:
+        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds), shard=shard)
+        if not args.dry_run:
+            conn.commit()
+        print("mx-gaceta: backlog only{0}: {1} older day(s) asked back to {2}, {3} proposición(es) "
+              "on our ground, {4} gap(s)".format(" (shard {0}/{1})".format(*shard) if shard else "",
+                                                 asked, HISTORY_FROM, run.questions, run.gaps))
+        conn.close()
+        return 3 if run.gaps else 0
     # 1. The agenda (and the walk every other reader uses).
     if args.dry_run:
         got = mxa.fetch(client, today, agenda.FETCH_DAYS)
