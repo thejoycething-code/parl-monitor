@@ -318,11 +318,27 @@ def _spoken_results(text, pos):
     return out
 
 
+# The Speaker's result with no "results of the vote" before it: "18 for
+# those in favour, zero opposed, zero abstentions." (28 February 2024).
+_RESULT_BARE = re.compile(r"(?m)^\s*" + _N + r"\s+for\s+those\s+in\s+favou?r\s*,\s*" + _N +
+                          r"\s+opposed\s*,\s*" + _N + r"\s+" + _ABS + r"\b")
+
+
+def _bare_results(text, pos):
+    out = []
+    for m in _RESULT_BARE.finditer(text, pos):
+        counts = [m.group(1), m.group(2), m.group(3)]
+        if all(count_value(c) is not None for c in counts):
+            out.append(_Spoken(text, m.start(), m.end(), counts))
+    return out
+
+
 def _results(text, pos=0):
     """The spoken results from pos on, in order, in either form."""
     found = sorted(list(_RESULT.finditer(text, pos)) + list(_RESULT_AFTER.finditer(text, pos)) +
                    list(_RESULT_LATE.finditer(text, pos)) + list(_RESULT_NAMED.finditer(text, pos)) +
-                   list(_RESULT_NOABS.finditer(text, pos)) + _spoken_results(text, pos),
+                   list(_RESULT_NOABS.finditer(text, pos)) + _spoken_results(text, pos) +
+                   _bare_results(text, pos),
                    key=lambda m: m.start())
     out = []
     for m in found:
@@ -597,8 +613,14 @@ def _one_letter(a, b):
 class CoverResolver:
     """Constituency -> member on ONE day, from that day's cover."""
 
-    def __init__(self, cover):
+    def __init__(self, cover, assembly=None, date=None):
         self.by_riding, self.by_surname = {}, {}
+        # The Assembly's members on its other covers ([(key, riding, start,
+        # end)], assembly_terms()): a cover that leaves a member out (12
+        # December 2019 prints neither Simpson, yet the Clerk calls "the
+        # Member for Hay River North") is completed from them, for a
+        # constituency the day's cover does not print at all.
+        self.assembly, self.date = assembly or [], date
         for m in cover["members"]:
             self.by_riding.setdefault(riding_key(m["riding"]), []).append(m["key"])
             # the last word: the cover prints "Robert C. McLeod"
@@ -645,8 +667,23 @@ class CoverResolver:
                     if len(k) == 1 and len(words) >= 2 and r != want and gap.fullmatch(r)]
             if len(near) == 1:
                 return near[0][0], "constituency (the day's cover, a word dropped)"
+        if not keys:
+            held = {k for k, r, a, b in self.assembly if riding_key(r) == want}
+            if len(held) > 1 and self.date:
+                held = {k for k, r, a, b in self.assembly if riding_key(r) == want
+                        and (a is None or a <= self.date) and (b is None or b >= self.date)}
+            if len(held) == 1:
+                return held.pop(), "constituency (the Assembly's other covers; not on this day's)"
         return None, "unknown: no member for {0!r} on the day's cover".format(label) if not keys \
             else "ambiguous: {0}".format(", ".join(keys))
+
+
+def assembly_terms(conn, legislature):
+    """[(member_key, riding, start, end)] of the stored cover terms of one
+    Assembly (CoverResolver's fallback)."""
+    return conn.execute(
+        "SELECT member_key, riding, start, end FROM prov_member_terms WHERE prov=? AND legislature=? "
+        "AND source='hansard-cover' AND riding IS NOT NULL", (PROV, legislature)).fetchall()
 
 
 def resolve_division(raw, cover_resolver):
@@ -735,7 +772,7 @@ def read_day(ctx, day, wl, newest, want=None):
     store_cover(ctx, cover, leg, current=(day["date"] == newest
                                           and (leg, sess)[0] == parse_session(CURRENT_SESSION)[0]),
                 date=day["date"])
-    resolver = CoverResolver(cover)
+    resolver = CoverResolver(cover, assembly_terms(ctx.conn, leg), day["date"])
     gaps = 0
     divisions = parse_votes(text)
     called = recorded_votes_called(text)
