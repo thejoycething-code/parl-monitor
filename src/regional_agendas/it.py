@@ -35,6 +35,14 @@ Routes read (each probed live on 16 October 2026, robots.txt asked):
     cal  Calabria: the home page links each committee's next sitting
          (VisualizzaOdG?Comm=...&DataSeduta=...), whose page prints the
          numbered order of the day.
+    abr  Abruzzo (10 December 2026, through the Italian in-country route,
+         config/geo_routes.yaml: the council's site does not answer the UK):
+         'Calendario sedute' (the convened Council sittings, Drupal view)
+         and each one's 'Ordine del giorno', the convocation PDF (numbered
+         points, then the resolutions put down under art. 158 of the
+         Rules). robots.txt asks a crawl delay of 10 s. Committees publish
+         no forward agenda there (the 'Calendario dei lavori' is the weekly
+         pattern of slots, not dates).
 
 Every other council is declared with what was tried (status no-route or
 blocked). Classification: taxonomy-it for it; Bolzano would need German.
@@ -55,7 +63,8 @@ TAXONOMIES = (("taxonomy-it.yaml", "it"),)
 THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.ars.sicilia.it": 1.5, "www.assemblea.emr.it": 1.5,
              "www.consiglio.regione.toscana.it": 1.5, "www.consiglio.marche.it": 1.5,
-             "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5}
+             "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
+             "www.consiglio.regione.abruzzo.it": 10.0}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -716,6 +725,87 @@ def read_cal(client, ctx):
                               "listed there".format(len(read)), gaps=gaps)
 
 
+# --- Abruzzo ---------------------------------------------------------------------------------
+
+ABR = "https://www.consiglio.regione.abruzzo.it"
+ABR_AGENDA = ABR + "/agenda-sedute-consiliari"
+
+
+def parse_abr_list(page):
+    """[{date, time, url, id}] of the convened sittings ('Calendario sedute')."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", re.S):
+        when = re.search(r'content="(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})', row)
+        if not when:
+            continue
+        pdf = re.search(r'href="([^"]+\.pdf)"[^>]*>\s*Ordine del giorno', row, re.I) or \
+            re.search(r'href="([^"]+\.pdf)"', row, re.I)
+        url = _html.unescape(pdf.group(1)) if pdf else None
+        if url and url.startswith("/"):
+            url = ABR + url
+        out.append({"date": when.group(1), "time": when.group(2), "url": url,
+                    "id": when.group(1).replace("-", "")})
+    return out
+
+
+def parse_abr_convocation(text, sitting):
+    """The numbered points after 'con il seguente ordine del giorno:', then
+    the resolutions listed under their own heading ('- Risoluzione n. ...')."""
+    t = text or ""
+    i = t.lower().find("seguente ordine del giorno")
+    if i < 0:
+        return []
+    body = t[i:].split(":", 1)[1] if ":" in t[i:i + 80] else t[i:]
+    body = re.split(r"\n\s*Cordiali saluti", body)[0]
+    mid = "abr-" + sitting["id"]
+    items, section = [], None
+    for p in re.split(r"\n\s*(?=\d{1,2}\)\s|-\s|Risoluzioni iscritte)", "\n" + body):
+        p = ra.one_line(p)
+        if p.startswith("Risoluzioni iscritte"):
+            section = p.rstrip(" :")
+            continue
+        m = re.match(r"^(?:\d{1,2}\)|-)\s+(.+)$", p)
+        if not m:
+            continue
+        what = re.sub(r"\bn\s+\.\s*", "n. ", m.group(1)).strip(" ;.")
+        ref = re.match(r"^((?:Progetto di legge|Provvedimento amministrativo|Risoluzione)"
+                       r"\s+n\.\s*[\w/]+)", what, re.I)
+        if len(what) > 8:
+            items.append(ra.item(sitting["date"], what, "Consiglio regionale", sitting["time"],
+                                 len(items) + 1, mid, section, ref.group(1) if ref else None,
+                                 sitting["url"]))
+    return items
+
+
+def read_abr(client, ctx):
+    sittings = [s for s in parse_abr_list(_text(client, ABR_AGENDA, "abr-agenda"))
+                if ctx.in_window(s["date"])]
+    items, read, ok, gaps, nopdf = [], [], True, [], False
+    for s in sittings[:MAX_MEETINGS]:
+        got = []
+        if s["url"] and not ctx.out_of_time():
+            try:
+                text = pdf_text(client.get_bytes(s["url"], _feed(), "abr-conv-" + s["id"]))
+            except FetchError as e:
+                ok = False
+                gaps.append("Abruzzo convocation {0} not read: {1}".format(s["date"], str(e)[:120]))
+                continue
+            if text is None:
+                nopdf = True
+            else:
+                got = parse_abr_convocation(text, s)
+        items += got or [ra.item(s["date"], "", "Consiglio regionale", s["time"], 1,
+                                 "abr-" + s["id"], url=s["url"])]
+        read.append("abr-" + s["id"])
+    note = "{0} sitting(s) convened; read through the Italian in-country route".format(len(sittings))
+    if nopdf:
+        note += "; pypdf not installed, convocations not read"
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if ok else
+                         [ra.meeting(m) for m in read],
+                         source="consiglio.regione.abruzzo.it calendario sedute + ordine del giorno",
+                         note=note, gaps=gaps)
+
+
 REGIONS = {
     "lom": ra.region("Lombardia", status="blocked",
                      note="consiglio.regione.lombardia.it robots.txt: 'User-agent: *' "
@@ -747,9 +837,7 @@ REGIONS = {
                           "2026); the council's pages inside regione.liguria.it carry news, "
                           "no agenda list"),
     "mar": ra.region("Marche", reader=read_mar),
-    "abr": ra.region("Abruzzo", status="no-route",
-                     note="consiglio.regione.abruzzo.it timed out from the UK (16 October 2026; "
-                          "robots.txt again on 23 October)"),
+    "abr": ra.region("Abruzzo", reader=read_abr),
     "fvg": ra.region("Friuli Venezia Giulia", status="no-route",
                      note="consiglio.regione.fvg.it home redirects to a 404 for our client; "
                           "its acts are an ASP.NET postback form and robots.txt disallows "
