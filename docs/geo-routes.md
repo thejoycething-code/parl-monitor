@@ -82,5 +82,9 @@ verdicts above rest on the pages the sites served.
 - **Mexico weekly**: with the Chamber answering through the Mexican route, the
   Mini queues `tools/mini_run.sh mx-collect` and does the work itself
   (MX_ON_MINI=0 for the old GitHub dispatch).
+- **Clips**: Ohio's House and Senate from The Ohio Channel (src/oh_channel.py:
+  the API through src/http.py, the MP4 cut and any hearing through
+  `ffmpeg_env(url=...)`, in src/be_video.py and src/heard.py). Illinois
+  (ilga.gov) has no recordings online, live only: attached files.
 - Everything through `src/http.py` (state readers, agendas, clips via
   `ffmpeg_env(url=...)`) follows the routes with no change.
