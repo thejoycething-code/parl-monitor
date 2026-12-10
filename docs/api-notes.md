@@ -2322,3 +2322,10 @@ and no per-MEP positions for those years, and nothing a reader of it can fix.
 The 9th term's roll calls (2019 to mid-2024) are only in the plenary minutes'
 roll-call annexes (PV-9-<date>-RCV, XML and PDF on europarl.europa.eu): a
 separate reader, not built (docs/phase-2-notes.md).
+Update, 10 December 2026: the annex is on the open data host, not only on
+doceo (which answers a bot challenge). `api/v2/plenary-session-documents/
+PV-9-<date>-RCV` lists its expressions; the English XML is
+`distribution/reds_iPlPv_Rcv/PV-9-<date>-RCV/PV-9-<date>-RCV-FNL_en.xml`
+(about 2 MB). Each `RollCallVote.Result` has the description, and
+`Result.For/Against/Abstention Number=` with members by `PersId`, which is
+the API's person id. tools/eu_rcv.py reads it.
