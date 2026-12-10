@@ -6096,7 +6096,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 55434027,
+      "bytes": 71616419,
       "feeds": [
         "member-intel",
         "mx-gaceta",
@@ -6114,11 +6114,10 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2023,
-      "parts": 5,
+      "files": 2596,
       "published_by": "local",
-      "published_utc": "2026-12-10T02:40:23Z",
-      "sha256": "7bac5bdeeb82b381bafef3183f0afb26cff1341e04826c03ac89309bf7826066"
+      "published_utc": "2026-12-10T07:39:28Z",
+      "sha256": "7f187220a01a94f3b90134b88794b028656a24e87fbcadb8250144a5cc75a684"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
