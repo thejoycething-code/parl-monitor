@@ -261,6 +261,43 @@ class ParsingTests(unittest.TestCase):
                          ("Christian Hirte", "Parl. Staatssekr.", "Bundesministerium für Verkehr"))
 
 
+class GluedTests(unittest.TestCase):
+    """The 18th Wahlperiode's texts, Drucksache 18/2568 as DIP gives it."""
+
+    TEXT = ("Bundesministeriums für Wirtschaft und Energie43. Abgeordnete\nPetra\nPau\n(DIE LINKE.)Wie viele?"
+            "Antwort des Staatssekretärs Rainer Baake\nvom 12. September 2014Deutscher Bundestag – 18. "
+            "WahlperiodeDrucksache 18/2568 – 34 –Keine.Geschäftsbereich des "
+            "Bundesministeriums für Familie,\nSenioren, Frauen und Jugend44. Abgeordneter\nHubert\nHüppe\n"
+            "(CDU/CSU)Ist es nach Kenntnis der Bundesregierung bei\nGegendemonstrationen zu Gewalt gekommen?"
+            "Antwort der Parlamentarischen Staatssekretärin Elke Ferner\nvom 16. September 2014Die "
+            "Bundesregierung hat keine Erkenntnisse aus 201445. Abgeordneter\nOmid\nNouripour\n"
+            "(BÜNDNIS 90/\nDIE GRÜNEN)Wann?")
+
+    def test_headings_without_their_line_breaks(self):
+        q, a, date, head, why = de.frage_from_collection(self.TEXT, 44, "Hubert Hüppe")
+        self.assertIsNone(why)
+        self.assertTrue(q.startswith("Ist es nach Kenntnis"), q)
+        self.assertTrue(q.endswith("gekommen?"), q)
+        self.assertEqual(date, "2014-09-16")
+        self.assertIn("Elke Ferner", head)
+        self.assertEqual(a, "Die Bundesregierung hat keine Erkenntnisse aus 2014")
+        self.assertEqual(de.frage_from_collection(self.TEXT, 43, "Petra Pau")[1], "Keine.")
+        self.assertEqual(de.frage_from_collection(self.TEXT, 45, "Omid Nouripour")[0], "Wann?")
+
+    def test_text_with_its_breaks_is_untouched(self):
+        t = "\n44. Abgeordneter\nHubert Hüppe\n(CDU/CSU)\nWas?\nAntwort des Staatssekretärs X\nvom 1. Mai 2020\nJa."
+        self.assertEqual(de.unglue(t), t)
+
+    def test_dip_number_wrong_one_block_of_asker_and_answerer(self):
+        got = de.frage_from_collection(self.TEXT, 43, "Hubert Hüppe", "Elke Ferner")
+        self.assertTrue(got[0].startswith("Ist es nach Kenntnis"))
+        # nobody to check it by, another answerer, or two such blocks: not found
+        self.assertIsNone(de.frage_from_collection(self.TEXT, 43, "Hubert Hüppe")[0])
+        self.assertIsNone(de.frage_from_collection(self.TEXT, 43, "Hubert Hüppe", "Rainer Baake")[0])
+        twice = self.TEXT + self.TEXT[self.TEXT.index("44. Abg"):].replace("44. Abg", "\n46. Abg")
+        self.assertIsNone(de.frage_from_collection(twice, 43, "Hubert Hüppe", "Elke Ferner")[0])
+
+
 class ReaderTests(unittest.TestCase):
     def setUp(self):
         self.conn = store()

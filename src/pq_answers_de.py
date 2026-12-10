@@ -38,7 +38,9 @@ THE LINK, only by DIP's own identifiers:
     Antworten der Bundesregierung") and the question's NUMBER in it
     (frage_nummer). The block is the one opening "<n>. Abgeordnete(r)" up to
     the next numbered question; the asker DIP names (aktivitaet_anzeige
-    "Frage") must be in its head, or the block is not trusted. The question
+    "Frage") must be in its head, or the block is not trusted. Where DIP's
+    number is not the printed one, the block is the only one of that asker
+    answered by the person DIP names (misnumbered, 10 December 2026). The question
     is the text before "Antwort des/der ... vom <date>", the answer after it.
     Two questions answered together ("Die Fragen 89 und 90 werden gemeinsam
     beantwortet") carry the answer under the last; that answer is taken for
@@ -161,6 +163,43 @@ def _strip_heading(text):
     return text
 
 
+_GLUED_BLOCK = re.compile(r"(\d+)\.[ \t\u2002\xa0]+Abgeordnete[r]?[ \t]*\n")
+_GLUED_ANTWORT = re.compile(r"(?<=\S)(?=Antwort[ ]+de[rs][ ]+[^\n]{3,160}(?:\n[^\n]{0,80}?){0,2}"
+                            r"vom\s+\d{1,2}\.\s*[A-Za-zäÄ]+\s+\d{4})")
+_FOOTER = re.compile(r"Deutscher Bundestag – \d+\. Wahlperiode\s*Drucksache \d+/\d+\s*– \d+ –")
+_GLUED_HEADING = re.compile(r"(?<=[^\s\d])(?=Geschäftsbereich[ ]+de[rs][ ])")
+
+
+def unglue(text):
+    """DIP's 18th-Wahlperiode texts (2013-2017) lose the line breaks before
+    the headings: 'Frauen und Jugend44. Abgeordneter', 'Kassen?Antwort der
+    Parlamentarischen Staatssekretärin Elke Ferner / vom 16. September 2014'.
+    The breaks are put back (10 December 2026). A question number glued to
+    other digits ('201445. Abgeordnete') is split only where it is the next
+    number due."""
+    text = _FOOTER.sub("\n", text or "")
+    text = _GLUED_ANTWORT.sub("\n", text)
+    text = _GLUED_HEADING.sub("\n", text)
+    out, at, last = [], 0, 0
+    for m in _GLUED_BLOCK.finditer(text):
+        digits, pos = m.group(1), m.start(1)
+        if not text[text.rfind("\n", 0, pos) + 1:pos].strip():
+            last = int(digits)                      # already a line of its own
+            continue
+        due = str(last + 1)
+        if len(digits) > len(due) and digits.endswith(due):
+            cut = m.end(1) - len(due)
+            last += 1
+        elif not text[pos - 1].isspace() and len(digits) <= 4:
+            cut, last = pos, int(digits)
+        else:
+            continue                                # running text
+        out.append(text[at:cut])
+        at = cut
+    out.append(text[at:])
+    return "\n".join(out)
+
+
 def blocks(text):
     """{number: [(start, end)]} of the numbered question blocks of a
     Schriftliche Fragen or Fragen Drucksache."""
@@ -182,12 +221,17 @@ def split_block(block):
     return q, a or None, german_date(*m.groups()), flat(m.group(0)).rstrip(":")
 
 
+_GLUED_NAME = re.compile(r"((?:(?!\)).){0,120}\))(?=[A-ZÄÖÜ])(.*)", re.S)
+
+
 def _question_body(q):
     """The question without its '<n>. Abgeordnete / Name / (Fraktion)' head."""
     m = re.match(r"\s*\d{1,4}\.[ \t  ]+Abgeordnete[r]?\s*\n(.*)", q, re.S)
     body = m.group(1) if m else q
     # the name and the Fraktion in brackets, possibly over several lines
-    m2 = re.match(r"(.{0,120}?\))\s*\n(.*)", body, re.S)
+    # (the 18th's texts print the question straight after the bracket)
+    m2 = (re.match(r"(.{0,120}?\))\s*\n(.*)", body, re.S) if not _GLUED_NAME.match(body) else None) or \
+        _GLUED_NAME.match(body)
     return (m2.group(2) if m2 else body).strip()
 
 
@@ -226,13 +270,40 @@ def government_text(text):
     return (text or "").strip()
 
 
-def frage_from_collection(text, number, asker):
+def misnumbered(text, found, asker, answerer):
+    """The number of the one block that is this asker's and that this
+    answerer answered, or None (10 December 2026: DIP's Frage number is
+    sometimes not the printed one, 105 for 106). Both people are DIP's own
+    for the question; two such blocks are not told apart, so neither is taken."""
+    if not asker or not answerer:
+        return None
+    first = (de_names.key(asker) or ("", ""))[0]
+    hits = []
+    for n, spans in found.items():
+        for s, e in spans:
+            head = text[s:s + 200]
+            if not _surname_in(asker, head) or first not in de_names.fold(head).split():
+                continue
+            by = split_block(text[s:e])[3]
+            if by and _surname_in(answerer, by):
+                hits.append(n)
+    return hits[0] if len(hits) == 1 else None
+
+
+def frage_from_collection(text, number, asker, answerer=None):
     """From a Schriftliche Fragen / Fragen Drucksache: (question, answer,
     date, heading, why). answer None with `why` when it cannot be isolated;
     question None when the block itself cannot be trusted."""
-    text = clean(text)
+    text = unglue(clean(text))
     found = blocks(text)
-    spans = [s for s in found.get(number, []) if not asker or _surname_in(asker, text[s[0]:s[0] + 200])]
+
+    def named(n):
+        return [s for s in found.get(n, []) if not asker or _surname_in(asker, text[s[0]:s[0] + 200])]
+    spans = named(number)
+    if not spans:
+        other = misnumbered(text, found, asker, answerer)
+        if other is not None:
+            number, spans = other, named(other)
     if len(spans) != 1:
         return None, None, None, None, "question {0} {1} in the Drucksache{2}".format(
             number, "not found" if not spans else "found {0} times".format(len(spans)),
@@ -430,7 +501,9 @@ class GermanyPQReader(pq_answers.Reader):
                 qf.get("dokumentnummer")), refs)
         qs, ans, date, head, whys = [], [], None, None, []
         for n in numbers:
-            q1, a1, d1, h1, why1 = frage_from_collection(text, n, a_name)
+            # DIP's number may be off by some only where it names ONE question.
+            q1, a1, d1, h1, why1 = frage_from_collection(
+                text, n, a_name, b_name if len(numbers) == 1 and typ == "Schriftliche Frage" else None)
             if q1 is None:
                 return pq_answers.unreadable(why1, refs)
             qs.append(q1)
