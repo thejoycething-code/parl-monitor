@@ -57,6 +57,7 @@ PROVINCES = sorted(["Buenos Aires", "C.A.B.A.", "Catamarca", "Chaco", "Chubut", 
                     "Santiago del Estero", "Tierra del Fuego", "Tucumán"], key=len, reverse=True)
 _ROW = re.compile(r"^(?P<bloc>.*?)\s*\b(?P<vote>PRESENTE NO IDENTIFICADO|AFIRMATIVO|NEGATIVO|ABSTENCI[OÓ]N|"
                   r"AUSENTE|PRESIDENTE)\s+(?P<rest>\S.*,.*)$")
+MATCHER = 2   # 2 (10 Dec 2026): loose_match for compound surnames and extra given names
 _STEM = re.compile(r"^(\d+)([OE])([ET])(\d+)_(\d+)_R(\d+)$")
 
 
@@ -143,14 +144,91 @@ def parse_acta(lines, stem=""):
     return header, rows
 
 
+def loose_match(name, roster, dated=None, terms=None, province=None, provinces=None):
+    """The roster name a printed name stands for when ar_argdatos.match_name
+    finds no one: the acta prints both surnames and every given name
+    ('SAND GIORASI, Nancy Aracely', 'BÁRBARO, Hector Orlando') where the
+    roster holds one of each ('SAND, NANCY', 'BARBARO, HECTOR CACHO'). The
+    roster name's surname must be the printed surname or its first word, and
+    one of its given names must be one of the printed ones; taken only when
+    exactly one roster name fits (or exactly one of them sat on that date).
+    Never a guess between two ('GUTIERREZ, CARLOS' / 'GUTIERREZ, RAMIRO')."""
+    W = _wv()
+    A = W._ad()._actas_tool()
+    key = A._name_key(name)
+    if "," not in key:
+        return None
+    sur, given = [x.strip() for x in key.split(",", 1)]
+    first = sur.split()[0] if sur.split() else ""
+    gwords = set(given.split())
+    hits = []
+    for cand in roster:
+        if "," not in cand or len(roster[cand]) != 1:
+            continue
+        cs, cg = [x.strip() for x in cand.split(",", 1)]
+        if cs not in (sur, first):
+            continue
+        if gwords & set(cg.split()):
+            hits.append(cand)
+    if len(hits) > 1 and province and provinces:
+        # 'GUTIÉRREZ, Carlos Ramiro' (Buenos Aires) fits 'GUTIERREZ, CARLOS'
+        # (Córdoba) and 'GUTIERREZ, RAMIRO' (Buenos Aires): the province decides.
+        same = [h for h in hits if _plain(provinces.get(roster[h][0]) or "") == _plain(province)]
+        if same:
+            hits = same
+    if len(hits) == 1:
+        return hits[0]
+    if len(hits) > 1 and dated and terms:
+        sitting = [h for h in hits if roster[h][0] in terms and terms[roster[h][0]][0]
+                   and terms[roster[h][0]][0] <= dated
+                   and (not terms[roster[h][0]][1] or dated <= terms[roster[h][0]][1])]
+        if len(sitting) == 1:
+            return sitting[0]
+    return None
+
+
+def member_provinces(conn):
+    return {k: p for k, p in conn.execute("SELECT member_key, province FROM ar_members "
+                                          "WHERE chamber='diputados'")}
+
+
+def with_roster_names(rows, roster, dated=None, terms=None, provinces=None):
+    """rows, with a printed name that match_name misses replaced by the roster
+    name loose_match finds for it."""
+    W = _wv()
+    out = []
+    for r in rows:
+        if W._ad().match_name(r["diputado"], roster, dated, terms) is None:
+            hit = loose_match(r["diputado"], roster, dated, terms, r.get("distrito"), provinces)
+            if hit:
+                r = dict(r, diputado=hit)
+        out.append(r)
+    return out
+
+
 def held_files(conn):
     """Acta file names any route stored as its source_url, or read here."""
     out = set()
     for (url,) in conn.execute("SELECT source_url FROM ar_divisions WHERE chamber='diputados' "
                                "AND source_url LIKE '%.pdf'"):
         out.add(os.path.basename(url or ""))
-    for (key,) in conn.execute("SELECT read_key FROM ar_reads WHERE read_key LIKE 'hcdn-supplied/%'"):
+    for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'hcdn-supplied/%'"):
         out.add(key.split("/", 1)[1])
+    return out - reread_files(conn)
+
+
+def reread_files(conn):
+    """Files stored under an older matcher that left real names unmatched (the
+    'LEGISLADOR A DESIGNAR' placeholder of a vacant seat aside): read again,
+    their vote kept and topped up, never deleted."""
+    out = set()
+    for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'hcdn-supplied/%'"):
+        try:
+            d = json.loads(payload or "{}")
+        except ValueError:
+            continue
+        if d.get("status") == "ok" and d.get("matcher", 1) < MATCHER and d.get("dropped", 0) > 1:
+            out.add(key.split("/", 1)[1])
     return out
 
 
@@ -214,7 +292,8 @@ def run(conn, folder, today, log=print, deputies=None):
     arr, A = W._ad()._rollcalls(), W._ad()._actas_tool()
     tax, wl = arr.load_terms(), arr.empty_watchlist()
     roster, terms, held = A.roster_index(conn), W._ad().terms_index(conn), W.held_times(conn)
-    have, index = held_files(conn), held_actas(conn)
+    have, index, again = held_files(conn), held_actas(conn), reread_files(conn)
+    provinces = member_provinces(conn)
     stats = {"files": 0, "read": 0, "stored": 0, "held": 0, "votes": 0, "dropped": 0, "gaps": 0}
     for path in files_in(folder):
         name = os.path.basename(path)
@@ -230,7 +309,8 @@ def run(conn, folder, today, log=print, deputies=None):
             stats["gaps"] += 1
             continue
         number = int(header["meeting"].rsplit("/", 1)[-1]) if header["meeting"] else None
-        if header["date"] and already_held(index, header["date"], header["time"], number):
+        rows = with_roster_names(rows, roster, header["date"], terms, provinces)
+        if name not in again and header["date"] and already_held(index, header["date"], header["time"], number):
             status, votes, dropped = "held", 0, 0
         else:
             # Checked above by acta number; store_rows' own time-only check is too coarse here.
@@ -244,7 +324,7 @@ def run(conn, folder, today, log=print, deputies=None):
             arr._gap(conn, today, "HCDN supplied acta {0}: no date or no deputies read".format(name))  # noqa: SLF001
             stats["gaps"] += 1
             continue
-        note(conn, name, today, {"status": status, "votes": votes, "dropped": dropped,
+        note(conn, name, today, {"status": status, "votes": votes, "dropped": dropped, "matcher": MATCHER,
                                  "date": header["date"], "time": header["time"]})
         stats["read"] += 1
         stats["stored"] += status == "ok"
