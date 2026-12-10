@@ -1040,8 +1040,10 @@ Probed with our user agent from the laptop and the Mini (both reach the internet
   Massachusetts (malegislature.gov), New Jersey (njleg), Ohio (Ohio Channel, ohiohouse.gov, ohiosenate.gov;
   Illinois and Ohio now through the US in-country route, 10 December 2026, above),
   Nebraska (nebraskalegislature.gov), Oregon (OLIS), Tennessee (wapp.capitol.tn.gov). DNS resolves; TCP times
-  out. They look US-only. Reaching them from GitHub's US runners would be getting round a network block, so it
-  is not done without Chris's say.
+  out. They look US-only. Massachusetts and Nebraska: since 11 December 2026 the day's
+  session list is read by a GitHub runner in the US (Chris, 10 December 2026: country-only blocks may be routed
+  around; docs/geo-routes.md), and the recordings, which answer the UK, are heard and cut on the Mini. Nebraska asks
+  that its media not be used for political purposes: the clip carries the warning.
 - **Blocked by a bot check, WAF, key or login (left alone):** Alaska (Gavel Alaska at KTOO: Cloudflare
   challenge; akleg.gov has no archive video), Texas House (house.texas.gov: Cloudflare block), Indiana
   (api.iga.in.gov wants a registered key), Montana (Nomad Media API: 401, guest registration), the New York

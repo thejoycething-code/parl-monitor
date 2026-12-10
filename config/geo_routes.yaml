@@ -25,3 +25,11 @@ routes:
   - {host: periodicooficial.puebla.gob.mx, country: mx}
   # Italy
   - {host: consiglio.regione.abruzzo.it, country: it}
+
+# US sites that refuse the UK and Tor's US exits but answer GitHub's US runners
+# (11 December 2026): their session lists are read by one short GitHub run per
+# clip request (src/us_relay.py, .github/workflows/us-relay.yml). Exact hosts,
+# no subdomains. src/http.py does not use these.
+github:
+  - {host: malegislature.gov, via: github}          # Massachusetts: the recordings (Azure) answer the UK
+  - {host: video.legislature.ne.gov, via: github}   # Nebraska: the recordings (CloudFront) answer the UK

@@ -33,6 +33,11 @@ chair's recognition by name, as Louisiana's is (src/us_la_video.py).
     AWS WAF's challenge and are not read.
 
 Measured 7 December 2026 (tests/fixtures/us_floor_video/).
+  * Massachusetts and Nebraska (11 December 2026): the sites answer only US addresses, so the day's session list
+    is read by a GitHub runner (src/us_relay.py); the recordings (Massachusetts' MP4s on Azure, Nebraska's HLS on
+    CloudFront) answer the UK. malegislature.gov lists a day's sessions, and each session's page its recordings
+    with start and length; Nebraska's archive has its own API. Nebraska asks that its video not be used for
+    political purposes: the clip carries that warning.
 """
 
 from __future__ import annotations
@@ -79,7 +84,12 @@ CT_ANCHORS = ((25900, datetime.date(2026, 2, 10)), (26200, datetime.date(2026, 3
 CT_PER_DAY = 8.0
 RI_HOME = "https://capitoltvri.cablecast.tv/"
 RI_FLOOR = {"us-ri-house": "House of Representatives", "us-ri-sen": "Rhode Island Senate"}
-HOUSES = {"us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
+MA = "https://malegislature.gov"
+MA_FLOOR = {"us-ma-house": "House", "us-ma-sen": "Senate"}
+NE = "https://video.legislature.ne.gov/api"
+HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
+          "us-ne": "Nebraska Legislature",
+          "us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
           "us-ar-house": "Arkansas House of Representatives",
           "us-ct-house": "Connecticut House of Representatives", "us-ct-sen": "Connecticut State Senate",
           "us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
@@ -338,6 +348,79 @@ def ri_sitting(cc, day, get):
     return [("%svod/%s-v2/vod.m3u8" % (RI_HOME, sid), None, title) for sid, title in ri_shows(get(RI_HOME), cc, day)]
 
 
+# --- Massachusetts and Nebraska: the day's list through GitHub's US runners (src/us_relay.py) --------------------
+
+def _relayed(urls, follow, get):
+    """A reader of the pages: the relay's, or the one given (tests, and anything that reaches the site itself)."""
+    if get is not _get:
+        return get
+    from src import us_relay
+    pages = us_relay.fetch(urls, follow)
+
+    def read(url):
+        if url not in pages:
+            raise OSError("%s was not read" % url)
+        return pages[url]
+    return read
+
+
+def ma_list_url(day):
+    """The sessions of the day and the two after: a Senate session that runs over days has one page, under its
+    last day, with every day's recordings on it."""
+    last = day + datetime.timedelta(days=2)
+    return MA + "/Events/Sessions/List/%s/%s" % (day.strftime("%m-%d-%Y"), last.strftime("%m-%d-%Y"))
+
+
+def ma_events(page, cc):
+    """The paths of the chamber's sessions with a recording in a list page."""
+    out = []
+    for row in re.split(r"<tr>", page or ""):
+        if "Archived video" in row and re.search(r"<td>\s*%s Chamber\s*</td>" % MA_FLOOR[cc], row):
+            m = re.search(r'href="(/Events/Sessions/Detail/\d+)"', row)
+            if m and m.group(1) not in out:
+                out.append(m.group(1))
+    return out
+
+
+def ma_videos(page, day):
+    """[(start, url, seconds, title)] of the recordings a session page dates to the day."""
+    out = []
+    for name, start, length, url in re.findall(
+            r"<td>([^<]+)</td>\s*<td>([^<]+)</td>\s*<td>\s*([\d:]*)\s*</td>\s*<td[^>]*>\s*<button[^>]*?"
+            r"switchVideo\('(https://[^']+)'", page or ""):
+        try:
+            at = datetime.datetime.strptime(start.strip(), "%m/%d/%Y %I:%M %p")
+        except ValueError:
+            continue
+        secs = 0
+        for n in [x for x in length.split(":") if x]:
+            secs = secs * 60 + int(n)
+        if at.date() == day:
+            out.append((at, html.unescape(url), float(secs) or None, html.unescape(name).strip()))
+    return out
+
+
+def ma_sitting(cc, day, get):
+    url = ma_list_url(day)
+    get = _relayed([url], r"/Events/Sessions/Detail/\d+$", get)
+    found = {}
+    for path in ma_events(get(url), cc):
+        for at, video, secs, title in ma_videos(get(MA + path), day):
+            found.setdefault(video, (at, title, video, secs))
+    return [(video, secs, title) for _at, title, video, secs in sorted(found.values(), key=lambda v: v[:2])]
+
+
+def ne_day_url(day):
+    return NE + "/sessions?keyword=&date=%s&page=1&limit=20" % day.isoformat()
+
+
+def ne_sitting(day, get):
+    doc = json.loads(_relayed([ne_day_url(day)], "", get)(ne_day_url(day)))
+    rows = [s for s in doc.get("sessions") or [] if s.get("series_title") == "Unicameral"
+            and (s.get("start_date") or "").startswith(day.isoformat()) and (s.get("url") or "").startswith("https://")]
+    return [(s["url"], None, s.get("title") or "") for s in sorted(rows, key=lambda s: s["start_date"])]
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -354,6 +437,10 @@ def sitting(cc, day, get=_get):
         return ct_sitting(cc, day, get)
     if cc in RI_FLOOR:
         return ri_sitting(cc, day, get)
+    if cc in MA_FLOOR:
+        return ma_sitting(cc, day, get)
+    if cc == "us-ne":
+        return ne_sitting(day, get)
     raise KeyError(cc)
 
 
