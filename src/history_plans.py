@@ -438,8 +438,13 @@ VOTES = [
          periods=terms("es_rollcalls.py", "--legislature",
                        [(14, "2019-12-03", "2023-05-29", 4500), (13, "2019-05-21", "2019-09-24", 300),
                         (12, "2016-07-19", "2019-03-05", 3000), (11, "2016-01-13", "2016-05-03", 200),
-                        (10, "2011-12-13", "2015-10-27", 6000), (9, "2008-04-01", "2011-09-27", 5000)]),
-         hosts=("www.congreso.es",)),
+                        (10, "2011-12-13", "2015-10-27", 6000), (9, "2008-04-01", "2011-09-27", 5000)])
+         # The Senado (11 December 2026): www.senado.es refuses its vote files to
+         # us, so tools/es_senado.py reads the Wayback Machine's copies of them,
+         # every legislature from the X, until none is left.
+         + (Period("senado-wayback", "2011-12-13", "",
+                   ("tools/es_senado.py", "--budget-seconds", B), 300, hosts=("web.archive.org",)),),
+         hosts=("www.congreso.es", "web.archive.org")),
     Plan("be", "votes", "ready", "La Chambre plenary records (CRI) by legislature",
          "2007",
          "be_rollcalls lists an earlier legislature's sittings with legislat=N (asked 23 October "

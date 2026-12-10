@@ -1410,6 +1410,8 @@ EXEMPT = {
                          "(tools/es_history.py) keep only questions on our ground; no cadence",
     "es_hist_interventions": "written only by the by-hand history backfill (tools/es_history.py); "
                              "no cadence",
+    "es_senators": "the Senado's senators, written only by tools/es_senado.py (the Wayback "
+                   "Machine's copies of its vote files, by hand on the Mini); no cadence",
     "es_hist_reads": "what tools/es_history.py has read (by-hand history backfill); no cadence",
     "uk_committee_pubs_history": "written only by the by-hand history backfill "
                                  "(tools/uk_committees_history.py); no cadence",

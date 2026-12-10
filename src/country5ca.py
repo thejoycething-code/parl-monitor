@@ -458,10 +458,15 @@ SPECS = {
         "SELECT name AS member_id, name, grupo AS party, position FROM es_votes WHERE division_key=?",
         "SELECT name AS member_id, name, grupo AS party, 'congreso' AS chamber, "
         "CASE WHEN baja IS NULL AND legislature = (SELECT MAX(legislature) FROM es_members) "
-        "THEN 1 ELSE 0 END AS sitting FROM es_members",
+        "THEN 1 ELSE 0 END AS sitting FROM es_members "
+        # The Senado's senators (tools/es_senado.py, 11 December 2026), sitting
+        # when seen at a vote of the newest legislature held for the Senado.
+        "UNION ALL SELECT name AS member_id, name, grupo AS party, 'senado' AS chamber, "
+        "CASE WHEN legislature = (SELECT MAX(legislature) FROM es_senators) THEN 1 ELSE 0 END "
+        "AS sitting FROM es_senators",
         ("Sí", "Si"), ("No",), ("Abstención",),
         refs=lambda r: [r["initiative_key"] or r["key"]], labels=("Sí", "No"),
-        watchlist=_edition_watchlist("es"), chambers={"congreso": "Congreso"}),
+        watchlist=_edition_watchlist("es"), chambers={"congreso": "Congreso", "senado": "Senado"}),
     "br": Spec(
         "br", "Brazil",
         "SELECT d.division_key AS key, d.chamber, d.date, d.description AS question, "
