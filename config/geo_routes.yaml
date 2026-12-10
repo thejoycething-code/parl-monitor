@@ -1,6 +1,7 @@
 # In-country routes for hosts behind a country-only block (src/geo_routes.py).
 # Chris, 10 December 2026: geographic blocks on public parliamentary sites may
-# be routed around with a VPN or proxy in that country; never bot checks,
+# be routed around in that country (free routes only for now, no paid route or
+# VPN: Chris, the same day); never bot checks,
 # CAPTCHAs, WAF challenges or logins. A host goes here only after
 # tools/geo_probe.py found it "geo" (UK and a UK exit refused, an exit in its
 # own country answered with no challenge). The proxy comes from the

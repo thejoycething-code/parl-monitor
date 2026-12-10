@@ -6,6 +6,10 @@ VPN or proxy in that country. It does not extend to bot checks, CAPTCHAs, WAF
 challenges, logins or IP blocks aimed at us. Free routes first; Chris decides
 any spending.
 
+**No paid routes and no VPNs for now (Chris, 10 December 2026, 23:13 UTC):** only
+the free in-country routes below are used. A host they cannot reach is a gap;
+do not propose a paid proxy or a VPN for it.
+
 ## How a host qualifies
 
 `tools/geo_probe.py` asks each host in `config/geo_probe_hosts.tsv` once from
@@ -44,8 +48,8 @@ refusal like any other: the fetcher records the gap and stops.
   `http_proxy`/`https_proxy` for a routed URL.
 - Tor is slow (a few seconds a request) and its exits change; keep requests
   at the normal per-host pace. Where a country has no Tor exits, the
-  fallback is GitHub's US runners (US hosts only, minutes permitting) or a
-  paid in-country VPN, which needs Chris's go.
+  only fallback is GitHub's US runners (US hosts only, minutes permitting);
+  otherwise the host is a gap.
 
 ## Probe results (10 December 2026, the Air)
 
@@ -68,8 +72,7 @@ Down from every route, a retry included: Idaho (US exit: Apache 403), Massachuse
 New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both), Georgia web
 services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
 and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
-exits themselves, so an in-country non-Tor connection might still answer:
-that would need a paid VPN (Chris's call).
+exits themselves. They stay gaps: no paid routes or VPNs for now.
 
 No Tor exits: Argentina, Venezuela, Nicaragua.
 
