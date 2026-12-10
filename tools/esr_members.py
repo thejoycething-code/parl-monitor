@@ -44,6 +44,26 @@ OWN = {
               esm.parse_canarias, 60),                      # 70 seats, XI legislature
     "es-ct": ("https://www.parlament.cat/web/composicio/ple-parlament/circumscripcio-electoral/index.html",
               esm.parse_catalunya, 120),                    # 135 seats
+    # 11 December 2026 (thread "Bring Spain and its regions up to date"): the parliaments' own lists the
+    # regional scoping found readable (docs/spain-regions-scope.md). A list of URLs is read page by page and
+    # joined; the json ones parse the reply as JSON. robots.txt is not obeyed (Chris, 7 December 2026).
+    "es-an": ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/composicionyfuncionamiento/"
+              "diputadosysenadores.do", esm.parse_andalucia, 100),          # 109 seats, XIII
+    "es-ar": ("https://www.cortesaragon.es/Quienes-somos.2250.0.html?&no_cache=1"
+              "&tx_t3comunicacion_pi3%5Bnumleg%5D=12", esm.parse_aragon, 60),  # 67 seats, XII
+    "es-cb": (["https://parlamento-cantabria.es/informacion-general/composicion/pleno-del-parlamento-de-cantabria"
+               "?page=%d" % n for n in range(3)], esm.parse_cantabria, 30),    # 35 seats
+    "es-cl": (["https://www.ccyl.es/Organizacion/DetalleGrupo?Legislatura=12&CodigoGrupoParlamentario=" + g
+               for g in ("PP", "PSOE", "VOX", "MX")], esm.parse_castilla_leon, 70),   # 82 seats, XII
+    "es-cm": ("https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=11",
+              esm.parse_castilla_la_mancha, 30),                           # 33 seats
+    "es-ex": (["https://www.asambleaex.es/dipslegis"] + ["https://www.asambleaex.es/dipslegis-12-ALTA-%d" % n
+                                                          for n in (21, 41, 61)], esm.parse_extremadura, 58),  # 65
+    "es-ri": ("https://www.parlamento-larioja.org/composicion-y-organos/diputados", esm.parse_la_rioja, 30),  # 33
+}
+# The Parlamento de Canarias's own API (scoped 11 December 2026): replaces its HTML list above when it answers.
+OWN_JSON = {
+    "es-cn": ("https://www.parcan.es/api/diputados/por_legislatura/11/?format=json", esm.parse_canarias_api, 60),
 }
 # region -> (article, floor): the Spanish Wikipedia's legislature article, "Pleno" table
 WIKI = {
@@ -78,9 +98,35 @@ WIKIDATA = {
 def read(client, region, plain=None):
     """(rows, source, url, floor) for one region. `plain` is the unguarded client for a bulletin read under
     a robots.txt override (BULLETIN[...]["robots"] False)."""
+    if region in OWN_JSON:
+        url, parse, floor = OWN_JSON[region]
+        try:
+            return parse(client.get_json(url, FEED, region + "-api")), "own", url, floor
+        except (FetchError, ValueError, TypeError):
+            if region not in OWN:
+                raise
     if region in OWN:
-        url, parse, floor = OWN[region]
-        return parse(client.get_text(url, FEED, region + "-own")), "own", url, floor
+        urls, parse, floor = OWN[region]
+        urls = [urls] if isinstance(urls, str) else list(urls)
+        rows, seen, read_any, last_err = [], set(), False, None
+        for i, url in enumerate(urls):
+            try:
+                page = client.get_text(url, FEED, "%s-own%s" % (region, "-%d" % i if len(urls) > 1 else ""))
+            except FetchError as exc:      # one page of several missing: the floor decides
+                last_err = exc
+                continue
+            read_any = True
+            for r in parse(page):
+                if r["key"] not in seen:
+                    seen.add(r["key"])
+                    rows.append(r)
+        if read_any and len(rows) >= floor:
+            return rows, "own", urls[0], floor
+        if region not in WIKIDATA and region not in WIKI and region not in BULLETIN:
+            if not read_any and last_err is not None:
+                raise last_err
+            return rows, "own", urls[0], floor
+        # the own list failed or came up short: the region's fallback below
     if region in WIKI:
         article, floor = WIKI[region]
         url = WIKI_API + "?" + urlencode([("action", "parse"), ("page", article), ("prop", "wikitext|revid"),
@@ -133,7 +179,7 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only", help="comma-separated regions (es-mu,es-ct)")
     args = ap.parse_args(argv)
-    regions = [r for r in list(OWN) + list(WIKI) + list(BULLETIN) + list(WIKIDATA)
+    regions = [r for r in dict.fromkeys(list(OWN_JSON) + list(OWN) + list(WIKI) + list(BULLETIN) + list(WIKIDATA))
                if not args.only or r in args.only.split(",")]
     client = make_client(args.raw_dir)
     plain = make_plain_client(args.raw_dir) if any(BULLETIN[r].get("robots", True) is False
@@ -144,7 +190,7 @@ def main(argv=None):
     with open(CHANGES, encoding="utf-8") as fh:
         changes = yaml.safe_load(fh) or {}
     for region in regions:
-        if not_due(conn, region, today):
+        if region not in OWN and region not in OWN_JSON and not_due(conn, region, today):
             print("esr-members %s: read within %d days; not due" % (region, BULLETIN[region]["every_days"]))
             continue
         try:
@@ -168,7 +214,7 @@ def main(argv=None):
             continue
         print("esr-members %s: %d deputies from %s, %d with a party" % (region, len(rows), source, with_party))
         if conn is not None:
-            esm.store(conn, region, rows, source, url, today)
+            esm.store(conn, region, rows, source, url, today, exclusive=(source == "own"))
             conn.execute("INSERT INTO esr_reads (source, last_seen, items, status) VALUES (?,?,?,?) "
                          "ON CONFLICT(source) DO UPDATE SET last_seen=excluded.last_seen, items=excluded.items, "
                          "status=excluded.status", ("members-" + region, today, len(rows), "ok"))
