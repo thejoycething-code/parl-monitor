@@ -62,6 +62,20 @@ if [ "${MX_HISTORY_WHAT:-votes}" = "speeches" ]; then
   fi
   exit "$rc"
 fi
+# PROPOSICIONES (10 December 2026: Chris, "keep going across all threads to
+# solve gaps"): MX_HISTORY_WHAT=proposiciones reads the Gaceta's older day
+# issues back to 2018 (tools/mx_gaceta.py --backlog-only) on the run's whole
+# clock; MX_HISTORY_SHARD=K/N takes the days whose ordinal is K mod N.
+if [ "${MX_HISTORY_WHAT:-votes}" = "proposiciones" ]; then
+  args=(--backlog-only --backlog-seconds "$BUDGET")
+  [ -n "${MX_HISTORY_SHARD:-}" ] && args+=(--shard "$MX_HISTORY_SHARD")
+  rc=0
+  python3 tools/mx_gaceta.py "${args[@]}" || rc=$?
+  if [ "$rc" -eq 3 ]; then
+    echo "  [gap] mx-history: proposiciones recorded gaps; kept what it stored"; rc=0
+  fi
+  exit "$rc"
+fi
 failed=0
 for leg in $LEGS; do
   left=$(( BUDGET - SECONDS ))

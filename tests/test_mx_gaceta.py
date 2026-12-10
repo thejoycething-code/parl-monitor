@@ -232,6 +232,24 @@ class Backlog(unittest.TestCase):
                                         mock.Mock(exhausted=lambda: False), floor=floor), 0)
         self.assertEqual(asked, [])
 
+    def test_shards_split_the_days_once_each(self):
+        # The history backfill side by side (10 December 2026).
+        today = "2026-10-30"
+        first = datetime.date(2026, 10, 30) - datetime.timedelta(days=mx.LOOKBACK_DAYS + 1)
+        floor = (first - datetime.timedelta(days=7)).isoformat()
+        seen = []
+        for k in range(3):
+            conn = sqlite3.connect(":memory:")
+            cs.ensure_schema(conn, ("mx",))
+
+            def get_bytes(url, feed, slug, **_):
+                seen.append(url)
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+            g.read_backlog(self.run_for(conn, today), mock.Mock(get_bytes=get_bytes),
+                           mock.Mock(exhausted=lambda: False), floor=floor, shard=(k, 3))
+        self.assertEqual(sorted(seen), sorted(mx.day_url((first - datetime.timedelta(days=i)).isoformat())
+                                              for i in range(8)))
+
     def test_stops_on_its_own_clock_and_restores_the_runs(self):
         conn = sqlite3.connect(":memory:")
         cs.ensure_schema(conn, ("mx",))

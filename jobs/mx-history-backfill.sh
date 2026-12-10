@@ -17,7 +17,8 @@
 #     MX_HISTORY_SECONDS  the GitHub run's clock (default 2700)
 #     MX_HISTORY_LEGS     legislatures, in order (default "65 64")
 #     MX_HISTORY_SHARD    K/N: this run's share of the votes (default all)
-#     MX_HISTORY_WHAT     votes (default) or speeches: the Crónica's unread
+#     MX_HISTORY_WHAT     votes (default), proposiciones (the Gaceta's older
+#                         day issues back to 2018, 10 December 2026) or speeches: the Crónica's unread
 #                         sittings back to 2018 (7 December 2026: Chris,
 #                         "build an mx-chamber speeches backfill on the Mini")
 #
