@@ -73,6 +73,13 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/esr_chamber.py --max-docs 10 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] esr-chamber: some regional Diarios were not read; next run"
 fi
+# Their questions on our ground (tools/esr_questions.py, 11 December 2026): the
+# newest list pages of each type in Cantabria, Andalucía, La Rioja, Canarias,
+# Aragón and Extremadura; item pages only for questions on our ground.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/esr_questions.py --pages 2 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] esr-questions: some regional question lists were not read; next run"
+fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the regional parliaments' upcoming plenary and committee agendas, orders of
 # the day and session calendars into regional_agenda, for the countdown. At
