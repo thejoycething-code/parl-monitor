@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 7070040064,
+  "bytes": 7070093312,
   "form": "shards",
   "gz_bytes": 163242883,
-  "gz_total_bytes": 1423992669,
-  "manifest_sha256": "578fe44d25e258e8635a6fe783f67863e4bcc5f3d7c8090ad77110367c307a8b",
+  "gz_total_bytes": 1423996677,
+  "manifest_sha256": "91ccaf82e86db9ddba37a68b30e1bad07ca9f3f6917519d2fd001e27b427be38",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-10T09:48:11Z",
-  "sha256": "901ef94cf982d79e1f38367695a3e1945c546aec24d8c34998b7afad28b10a03",
+  "published_utc": "2026-12-10T10:16:38Z",
+  "sha256": "9ae7f2f692505c56d4023ad212db5fc48d38c2f9a0692867147e7b358fa33dcd",
   "shards": {
     "ar": {
       "asset": "store-ar-1b19ad4eb9488118.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "d992ceec23291b0e93aacd46298c7e6987d1c89cd7f9395c6dbf998bedcc5eb8"
     },
     "core": {
-      "asset": "store-core-70b85b613113e0bf.db.gz",
-      "bytes": 326160384,
-      "gz_bytes": 54386668,
-      "gz_sha256": "70b85b613113e0bf4647474b9d6f2e7e1bf6dd2fdf1af1ad4b06000694de8d3c",
-      "sha256": "559ddc4c6214f73f7215d7c4d3e871fc0e6a4d196c97f0c199cc8e316865250a"
+      "asset": "store-core-5f0e3c964822aa18.db.gz",
+      "bytes": 326184960,
+      "gz_bytes": 54390295,
+      "gz_sha256": "5f0e3c964822aa18f10ee1e2f92e868f02863a8a4086bd340d0d45f571102b66",
+      "sha256": "de1edd8f31c3b5e2a919fc92b4c1320a5b3edaec46da8e7395e11349141d4e60"
     },
     "de": {
       "asset": "store-de-d1e087ef1591cafe.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "64f40ff3781f62d40b0141e956c0e4a672cb9d967b383ff46a27960cf90f7973"
     },
     "runs": {
-      "asset": "store-runs-6ab4dd4ae3c95616.db.gz",
+      "asset": "store-runs-b785752978eef9be.db.gz",
       "bytes": 126976,
-      "gz_bytes": 39255,
-      "gz_sha256": "6ab4dd4ae3c95616be4be39d93388394404e2188074a7d92ee45f23adfa3e8ba",
-      "sha256": "c8202ef41c1df35e3d217f593ae4988100c506bc87c006438c7757708f3a9938"
+      "gz_bytes": 39263,
+      "gz_sha256": "b785752978eef9bef3b65234238eed3aa76f5d22a10168d76d92390779951281",
+      "sha256": "0e6124d6e4e053e74f661ec7cf68c6b806864b7ff38040869e0547050718adb8"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "852cb21fe77a496240cb9b684ea76ac2a5ac98a604a859793a41c36260bdfd16"
     },
     "uk": {
-      "asset": "store-uk-d97e9ff9fb991a03.db.gz",
+      "asset": "store-uk-305ca98e2813305b.db.gz",
       "bytes": 200101888,
-      "gz_bytes": 49245913,
-      "gz_sha256": "d97e9ff9fb991a0366e993e1251c4e724c1d7304bbfa7eea41fb5f14defe3225",
-      "sha256": "612b72ed75d5d4512728779e2093b6cd45653fc659898f8863611832d94a9d79"
+      "gz_bytes": 49246286,
+      "gz_sha256": "305ca98e2813305b1a809fd9042bdc84d3f36b26c2d6868c6891596ad4d5a2b1",
+      "sha256": "49557209baca7d46bb1c0e2db2e879dc17d5544a1d600724a1eb57faadef90f4"
     },
     "un": {
       "asset": "store-un-f9bc3e991aa152fd.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "617f53cb02b7763ae93b50c71f7aaf64e03a6274fbc33277928b8dd058f67aaf",
+  "store_sha": "5d5ca13092057591f52a06cf9f942ebecf85b07f63690217bf851d6c2d5cc2db",
   "tables": {
     "_delta_applied": 836,
     "ad_spend": 1360,
@@ -604,7 +604,7 @@
     "dv_contact": 281,
     "dv_petition_snapshots": 206,
     "dv_petitions": 23,
-    "dv_post": 5046,
+    "dv_post": 5058,
     "ec_divisions": 2558,
     "ec_donations": 18,
     "ec_members": 798,
@@ -770,10 +770,10 @@
     "looker_campaigns": 104,
     "loose_verdicts": 981,
     "member_aliases": 259,
-    "member_contact": 2467,
+    "member_contact": 2481,
     "member_interest": 4597,
-    "member_party": 3878,
-    "member_post": 6124,
+    "member_party": 3889,
+    "member_post": 6209,
     "member_posts": 7952,
     "member_seat": 650,
     "member_service": 5228,
