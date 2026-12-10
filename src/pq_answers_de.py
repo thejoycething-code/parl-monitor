@@ -38,7 +38,9 @@ THE LINK, only by DIP's own identifiers:
     Antworten der Bundesregierung") and the question's NUMBER in it
     (frage_nummer). The block is the one opening "<n>. Abgeordnete(r)" up to
     the next numbered question; the asker DIP names (aktivitaet_anzeige
-    "Frage") must be in its head, or the block is not trusted. The question
+    "Frage") must be in its head, or the block is not trusted. Where DIP's
+    number is not the printed one, the block is the only one of that asker
+    answered by the person DIP names (misnumbered, 10 December 2026). The question
     is the text before "Antwort des/der ... vom <date>", the answer after it.
     Two questions answered together ("Die Fragen 89 und 90 werden gemeinsam
     beantwortet") carry the answer under the last; that answer is taken for
@@ -161,6 +163,43 @@ def _strip_heading(text):
     return text
 
 
+_GLUED_BLOCK = re.compile(r"(\d+)\.[ \t\u2002\xa0]+Abgeordnete[r]?[ \t]*\n")
+_GLUED_ANTWORT = re.compile(r"(?<=\S)(?=Antwort[ ]+de[rs][ ]+[^\n]{3,160}(?:\n[^\n]{0,80}?){0,2}"
+                            r"vom\s+\d{1,2}\.\s*[A-Za-zäÄ]+\s+\d{4})")
+_FOOTER = re.compile(r"Deutscher Bundestag – \d+\. Wahlperiode\s*Drucksache \d+/\d+\s*– \d+ –")
+_GLUED_HEADING = re.compile(r"(?<=[^\s\d])(?=Geschäftsbereich[ ]+de[rs][ ])")
+
+
+def unglue(text):
+    """DIP's 18th-Wahlperiode texts (2013-2017) lose the line breaks before
+    the headings: 'Frauen und Jugend44. Abgeordneter', 'Kassen?Antwort der
+    Parlamentarischen Staatssekretärin Elke Ferner / vom 16. September 2014'.
+    The breaks are put back (10 December 2026). A question number glued to
+    other digits ('201445. Abgeordnete') is split only where it is the next
+    number due."""
+    text = _FOOTER.sub("\n", text or "")
+    text = _GLUED_ANTWORT.sub("\n", text)
+    text = _GLUED_HEADING.sub("\n", text)
+    out, at, last = [], 0, 0
+    for m in _GLUED_BLOCK.finditer(text):
+        digits, pos = m.group(1), m.start(1)
+        if not text[text.rfind("\n", 0, pos) + 1:pos].strip():
+            last = int(digits)                      # already a line of its own
+            continue
+        due = str(last + 1)
+        if len(digits) > len(due) and digits.endswith(due):
+            cut = m.end(1) - len(due)
+            last += 1
+        elif not text[pos - 1].isspace() and len(digits) <= 4:
+            cut, last = pos, int(digits)
+        else:
+            continue                                # running text
+        out.append(text[at:cut])
+        at = cut
+    out.append(text[at:])
+    return "\n".join(out)
+
+
 def blocks(text):
     """{number: [(start, end)]} of the numbered question blocks of a
     Schriftliche Fragen or Fragen Drucksache."""
@@ -182,12 +221,17 @@ def split_block(block):
     return q, a or None, german_date(*m.groups()), flat(m.group(0)).rstrip(":")
 
 
+_GLUED_NAME = re.compile(r"((?:(?!\)).){0,120}\))(?=[A-ZÄÖÜ])(.*)", re.S)
+
+
 def _question_body(q):
     """The question without its '<n>. Abgeordnete / Name / (Fraktion)' head."""
     m = re.match(r"\s*\d{1,4}\.[ \t  ]+Abgeordnete[r]?\s*\n(.*)", q, re.S)
     body = m.group(1) if m else q
     # the name and the Fraktion in brackets, possibly over several lines
-    m2 = re.match(r"(.{0,120}?\))\s*\n(.*)", body, re.S)
+    # (the 18th's texts print the question straight after the bracket)
+    m2 = (re.match(r"(.{0,120}?\))\s*\n(.*)", body, re.S) if not _GLUED_NAME.match(body) else None) or \
+        _GLUED_NAME.match(body)
     return (m2.group(2) if m2 else body).strip()
 
 
@@ -226,13 +270,40 @@ def government_text(text):
     return (text or "").strip()
 
 
-def frage_from_collection(text, number, asker):
+def misnumbered(text, found, asker, answerer):
+    """The number of the one block that is this asker's and that this
+    answerer answered, or None (10 December 2026: DIP's Frage number is
+    sometimes not the printed one, 105 for 106). Both people are DIP's own
+    for the question; two such blocks are not told apart, so neither is taken."""
+    if not asker or not answerer:
+        return None
+    first = (de_names.key(asker) or ("", ""))[0]
+    hits = []
+    for n, spans in found.items():
+        for s, e in spans:
+            head = text[s:s + 200]
+            if not _surname_in(asker, head) or first not in de_names.fold(head).split():
+                continue
+            by = split_block(text[s:e])[3]
+            if by and _surname_in(answerer, by):
+                hits.append(n)
+    return hits[0] if len(hits) == 1 else None
+
+
+def frage_from_collection(text, number, asker, answerer=None):
     """From a Schriftliche Fragen / Fragen Drucksache: (question, answer,
     date, heading, why). answer None with `why` when it cannot be isolated;
     question None when the block itself cannot be trusted."""
-    text = clean(text)
+    text = unglue(clean(text))
     found = blocks(text)
-    spans = [s for s in found.get(number, []) if not asker or _surname_in(asker, text[s[0]:s[0] + 200])]
+
+    def named(n):
+        return [s for s in found.get(n, []) if not asker or _surname_in(asker, text[s[0]:s[0] + 200])]
+    spans = named(number)
+    if not spans:
+        other = misnumbered(text, found, asker, answerer)
+        if other is not None:
+            number, spans = other, named(other)
     if len(spans) != 1:
         return None, None, None, None, "question {0} {1} in the Drucksache{2}".format(
             number, "not found" if not spans else "found {0} times".format(len(spans)),
@@ -278,6 +349,51 @@ def frage_from_protocol(text, number, asker):
     return b[:am.start()].strip(), b[am.end():].strip() or None, flat(am.group(1)), None
 
 
+_ANLAGE = re.compile(
+    r"\nAntwort\s+(?P<head>de[rs]\s+[^()]{3,200}?)\s+auf\s+die\s+Fragen?\s+de[rs]\s+Abgeordneten\s+"
+    r"(?P<asker>.{3,140}?)\s*\(\s*Drucksache\s+\d+/\d+,\s*Fragen?\s+(?P<nums>[\d\s,und]+)\)\s*:", re.S)
+
+
+def _letters(text):
+    return len(re.findall(r"[^\W\d_]", text or ""))
+
+
+def frage_from_anlage(text, number, asker, questions):
+    """The older Plenarprotokoll (to about 2019; 10 December 2026): 'Antwort /
+    des Parl. Staatssekretärs X auf die Frage der Abgeordneten Y (Drucksache
+    17/12763, Frage 57):', the question, then the answer with no mark between
+    them. `questions` is {number: the question as its Drucksache prints it};
+    the cut is the line-final '?' that leaves a question of that length, give
+    or take a fifth, and without one the answer stays a gap. The same tuple
+    as frage_from_protocol."""
+    text = clean(text)
+    hits = []
+    for m in _ANLAGE.finditer(text):
+        nums = [int(n) for n in re.findall(r"\d+", m.group("nums"))]
+        if number in nums and (not asker or _surname_in(asker, m.group("asker"))):
+            hits.append((m, nums))
+    if len(hits) != 1:
+        return None, None, None, "Frage {0} {1} in the protocol's written answers".format(
+            number, "not found" if not hits else "found {0} times".format(len(hits)))
+    m, nums = hits[0]
+    if any(n not in questions for n in nums):
+        return None, None, None, "Frage {0} is answered with questions of another record ({1})".format(
+            number, ", ".join(map(str, nums)))
+    want = sum(_letters(questions[n]) for n in nums)
+    rest = text[m.end():]
+    end = re.search(r"\nAnlage\s+\d+\s*\n", rest)
+    body = rest[:end.start()] if end else rest[:20000]
+    cuts = [c.end() for c in re.finditer(r"\?[ \t]*(?=\n)", body)]
+    cuts = [c for c in cuts if want and abs(_letters(body[:c]) - want) <= want / 5.0]
+    if not cuts:
+        return None, None, None, "Frage {0}: where the question ends is not clear".format(number)
+    cut = min(cuts, key=lambda c: abs(_letters(body[:c]) - want))
+    answer = body[cut:].strip()
+    if not answer:
+        return body[:cut].strip(), None, None, "nothing printed under Frage {0}".format(number)
+    return body[:cut].strip(), answer, flat(m.group("head")), None
+
+
 class GermanyPQReader(pq_answers.Reader):
     cc = "de"
     version = "3"
@@ -295,6 +411,11 @@ class GermanyPQReader(pq_answers.Reader):
         if self._key is None:
             self._key = dip.api_key(self.client) or ""
         return self._key
+
+    @staticmethod
+    def _written(proto, number, asker, asked):
+        got = frage_from_protocol(proto, number, asker)
+        return got if got[1] else frage_from_anlage(proto, number, asker, asked)
 
     def candidates(self, conn):
         self._conn = conn
@@ -430,7 +551,9 @@ class GermanyPQReader(pq_answers.Reader):
                 qf.get("dokumentnummer")), refs)
         qs, ans, date, head, whys = [], [], None, None, []
         for n in numbers:
-            q1, a1, d1, h1, why1 = frage_from_collection(text, n, a_name)
+            # DIP's number may be off by some only where it names ONE question.
+            q1, a1, d1, h1, why1 = frage_from_collection(
+                text, n, a_name, b_name if len(numbers) == 1 and typ == "Schriftliche Frage" else None)
             if q1 is None:
                 return pq_answers.unreadable(why1, refs)
             qs.append(q1)
@@ -469,9 +592,11 @@ class GermanyPQReader(pq_answers.Reader):
         purl = pf.get("pdf_url") or url
         if "schriftliche antwort" in (p.get("vorgangsposition") or "").lower():
             proto = self._text("Plenarprotokoll", pf.get("id"))
-            got = [frage_from_protocol(proto, n, a_name) for n in numbers] if proto.strip() else \
+            asked = dict(zip(numbers, qs))
+            got = [self._written(proto, n, a_name, asked) for n in numbers] if proto.strip() else \
                 [(None, None, None, "DIP holds no text for Plenarprotokoll {0} yet".format(pf.get("dokumentnummer")))]
-            a2 = "\n\n".join(g[1] for g in got if g[1]) or None
+            # a joint answer, found once for each of its questions, is stored once
+            a2 = "\n\n".join(dict.fromkeys(g[1] for g in got if g[1])) or None
             head2 = next((g[2] for g in got if g[2]), None)
             why2 = "; ".join(g[3] for g in got if g[3])
             if a2:
