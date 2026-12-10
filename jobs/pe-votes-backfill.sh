@@ -37,6 +37,15 @@ python3 tools/pe_sicr_votes.py --period "$PERIOD" --workers "$WORKERS" \
   --budget-seconds $(( MINUTES * 60 )) $redo || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pe-sicr-votes: files remain, or votes flagged or names gapped; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
+# The period's members from the Congress's bill register (SPLey, 2021 onward),
+# and every stored vote of the period that names one of them, linked
+# (tools/pe_congress_roster.py): unique matches only, the rest stay as printed.
+if [ "$PERIOD" = "2021" ]; then
+  r=0
+  python3 tools/pe_congress_roster.py --period "$PERIOD" --relink || r=$?
+  if [ "$r" -eq 3 ]; then echo "  [gap] pe-congress-roster: printed names left unlinked (gaps table)"
+  elif [ "$r" -ne 0 ]; then rc=$r; fi
+fi
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
