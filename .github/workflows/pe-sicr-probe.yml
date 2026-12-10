@@ -35,7 +35,7 @@ jobs:
           n=0
           for u in $URLS; do
             case "$u" in https://www2.congreso.gob.pe/Sicr/*) ;; *) echo "SKIP not SICR: $u"; continue;; esac
-            n=$((n+1)); f="out/$(printf %02d $n)-$(basename "${u%%\?*}" | tr -c 'A-Za-z0-9._-\n' _)"
+            n=$((n+1)); f="out/$(printf %02d $n)-$(basename "${u%%\?*}" | tr -c 'A-Za-z0-9._\n-' _)"
             set +e
             w=$(curl -sS -o "$f.part" --max-time 900 -A "parl-monitor/1.0 (CitizenGO parliamentary monitor; one-off timing probe)" \
                  -w '%{http_code} %{size_download} %{time_total} %{speed_download}' "$u")
