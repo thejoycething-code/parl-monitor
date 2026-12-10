@@ -6,7 +6,8 @@ Toscana" below), so six councils are read.
 10 December 2026: Abruzzo is built too (section "Abruzzo" below): its bills
 from the council's bill app, which answers the UK, and its forward agenda
 through the Italian in-country route (docs/geo-routes.md), so seven
-councils are read.
+councils are read. Later the same day: Sardegna too (section "Sardegna"
+below), whose real site answers the UK, so eight.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -67,7 +68,7 @@ and then by source quality.
 | 8 | Puglia | 3.9 | consiglio.puglia.it | | **`User-agent: *` / `Disallow: /`** | yes | Blocked by robots.txt |
 | 9 | **Toscana** | 3.65 | iterlegis.consiglio.regione.toscana.it ("Iter legis", linked from the council's "Leggi atti documenti"), public JSON API | JSON API | iterlegis disallows only account, audits, logs, users, management and api-docs paths; the council site has none (404) | yes | **BUILT 28 October 2026** (below). High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025, legislature XI, before this reader's window) |
 | 10 | Calabria | 1.84 | consiglioregionale.calabria.it/portale/BancheDati/PL (bill search forms), OpenData CSVs (members, organs) | HTML forms, CSV | allows these paths | yes | Not built: forms; feasible later (members CSV now) |
-| 11 | Sardegna | 1.57 | consiglio.regione.sardegna.it (CNAME consregsardegna.it) | | | timed out (www host NXDOMAIN) | Unreachable |
+| 11 | **Sardegna** | 1.57 | www.consregsardegna.it (consiglio.regione.sardegna.it is an old name with a certificate for another host): WordPress, its public REST API `/wp-json/wp/v2/posts` by category | JSON API | disallows only `/wp-admin/` | yes (10 December 2026) | **BUILT 10 December 2026** (below) |
 | 12 | Liguria | 1.5 | the council's pages inside regione.liguria.it (Joomla), atom/rss of the council's home page | HTML, feed of news | no robots.txt (404) | yes | Not built: the feed is news; the acts pages were not reduced to a list |
 | 13 | **Marche** | 1.48 | consiglio.marche.it iter degli atti, PdL index of the XII legislature (10 a page, with "Esito") | HTML (Latin-1) | no robots.txt (404) | yes | **BUILT** |
 | 14 | **Abruzzo** | 1.27 | iter.crabruzzo.it/crabiterfo ("Progetti di legge", linked from the council's site): "Ricerca per Legislatura - Anno", asked by GET per half-year, 25 a page | HTML (Struts) | none (404) | the bill app yes; consiglio.regione.abruzzo.it only through the Italian route (10 December 2026) | **BUILT 10 December 2026** (below) |
@@ -224,8 +225,45 @@ HTTPS (the site links it over plain HTTP; the reader asks HTTPS only).
   bills (40/2024, 63/2025). The first half-year's search also listed XI's
   last ten bills (389 to 398, February 2024); `abr_this_legislature` drops
   them.
-- Committees: no dated agenda found; Piemonte, Valle d'Aosta and Sardegna
-  stay down from the Italian route as well (docs/geo-routes.md).
+- Committees: no dated agenda found.
+
+## Sardegna (built 10 December 2026)
+
+Listed as unreachable, then blocked, until 10 December 2026 because the
+probes asked `consiglio.regione.sardegna.it`. The council's site is
+`www.consregsardegna.it`, which answers the UK directly. It sends its
+certificate without the intermediate (GlobalSign GCC R46 AlphaSSL CA 2025);
+GlobalSign's own file is in `config/tls/`, so verification stays on.
+
+- **Bills, motions, orders of the day** (`tools/it_regions.py`, region
+  `sar`): the site is WordPress and its public REST API gives the XVII
+  legislature's acts by category, 100 a page, six pages (about 3 MB, 25
+  seconds): bills (category 1253), statutory bills (1254), popular
+  initiatives (1255), proposals to Parliament (1256), motions (1271),
+  orders of the day the council approved (1267) and committee resolutions
+  (1266). Questions (599) and petitions (which name petitioners by their
+  initials) are not read. Key `sar/XVII/<kind>-<number>` (a disegno and a
+  proposta di legge share one run of numbers, so both are `pdl-`).
+  `presented` is the day the council published the act, which its list
+  orders by; the 'iter' on a bill's page gives the committee, the chamber's
+  approval and the law it became, and a motion's heading its outcome, each
+  dated, so a stage move is the council's own date.
+- **Forward agenda** (`src/regional_agendas/it.py`, region `sar`): the
+  Assembly's convocations with the order of business, and the committees'
+  weekly convocations. A notice that adds to, moves or cancels a sitting is
+  applied to the sitting it names, oldest first.
+- Live read of 10 December 2026 (from the laptop, no store written): 531
+  acts (209 proposte and 38 disegni di legge, 15 statutory, national or
+  popular bills, 142 motions, 115 orders of the day, 12 resolutions), 91
+  of the bills laws by now; ten on our ground, among them the assisted-dying
+  law (PdL 59, l.r. 26/2025), a bill supporting abortion services (PdL 110)
+  and one on "educazione affettiva" (PdL 223, in committee). The agenda: 7
+  committee sittings, 17 items, to 17 December; no Assembly sitting was
+  convened ahead.
+- Six posts of late 2024 and early 2025 carry a script from an unrelated
+  domain that the council did not write (the site was tampered with at some
+  point). The reader strips scripts and runs nothing; open those pages in a
+  browser with care.
 
 ## Terms the regional titles suggest (APPLIED 12 October 2026, taxonomy-it v0.3)
 
@@ -269,13 +307,13 @@ store and on the 958 acts of the 12 October regional archive:
    agendas of Sicilia, Marche and Calabria (a regional week ahead). Each is a
    reader in `tools/it_regions.py`.
 2. **The blocked six** (Veneto's Akamai refusal; Puglia's, Basilicata's and
-   ARS's robots.txt; Molise's certificate) and **the unreachable five**
-   (Abruzzo, Piemonte, Sardegna, Umbria, Valle d'Aosta: no answer from UK
+   ARS's robots.txt; Molise's certificate) and **the unreachable four**
+   (Abruzzo, Piemonte, Umbria, Valle d'Aosta: no answer from UK
    addresses): ask the councils' open-data offices, or accept the gap. A
    runner on an Italian address would probably reach the unreachable five;
    that is a new service, so only on your say-so. (10 December 2026: the
    free Italian Tor route, docs/geo-routes.md, reaches Abruzzo, now read;
-   Piemonte, Valle d'Aosta and Sardegna stay down from it too.)
+   Sardegna answers the UK at its real address, now read.)
 3. **Lombardia's vote PDFs** as a later phase (per-member votes, if the
    verbale prints them).
 4. ~~The proposed terms~~: applied 12 October 2026 (taxonomy-it v0.3, above);
@@ -303,6 +341,7 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | tn | Trento | `/attivita/convocazioni/Pages/Convocazioni-per-data.aspx` | HTML (SharePoint) | two weeks | allowed (`/opendata/`, `/normattiva/` disallowed, not used) | 8 convocations, booked slots (the order of the day is loaded by script) |
 | cal | Calabria | home page links to each committee's next sitting, `/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=...&DataSeduta=...` | HTML | the next committee sittings | allowed | 4 sittings, 12 items, 2 on our ground |
 | abr | Abruzzo (10 December 2026, through the Italian in-country route) | `www.consiglio.regione.abruzzo.it/agenda-sedute-consiliari` ('Calendario sedute', the convened Council sittings) and each one's 'Ordine del giorno' PDF under `/sites/default/files/seduta_consiliare/documenti/` | HTML + PDF (pypdf) | as convened (16 December on 10 December) | `Crawl-delay: 10` honoured (THROTTLES 10 s) | 1 sitting, 7 items (four acts, an election, the Vigilanza report, one resolution) |
+| sar | Sardegna (10 December 2026) | `www.consregsardegna.it/xvii-legislatura/lavori/assemblea/convocazioni/` (every convocation of the legislature, newest first) and `/xvii-legislatura/lavori/commissioni/convocazioni/` with the weekly pages it lists (`/convocazione/xvii-legislatura-convocazione-settimanale-14-19-dicembre-2026/`, one panel per committee) | HTML (WordPress) | as convened (to 17 December on 10 December) | allowed (only `/wp-admin/` disallowed) | 7 sittings, 17 items |
 
 Not read, with what was tried:
 
@@ -315,7 +354,7 @@ Not read, with what was tried:
 - **pug Puglia: blocked.** robots.txt `User-agent: *` `Disallow: /`.
 - **bas Basilicata: blocked.** JavaScript shell over `/consiglio-api`, which
   robots.txt disallows.
-- **pie, vda, sar, lig: no route.** No answer from the UK (timeouts or
+- **pie, vda, lig: no route.** No answer from the UK (timeouts or
   refused connections on 16 October, as on 12 October). Abruzzo, in this
   list until 10 December 2026, is read through the Italian route (table
   above); its committees publish no dated agenda (the 'Calendario dei

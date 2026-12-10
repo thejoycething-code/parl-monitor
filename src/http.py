@@ -98,6 +98,8 @@ from urllib.parse import urlsplit
 # bip.warmia.mazury.pl), home pl DV TLS G2 R35 CA (Lublin's dzienniki.luw.pl)
 # and Certum DV TLS G2 R39 CA (Lodz's dziennik.lodzkie.eu, Lesser Poland's
 # edziennik.malopolska.uw.gov.pl).
+# 10 December 2026, one more the same way: GlobalSign GCC R46 AlphaSSL CA 2025
+# (Sardegna's www.consregsardegna.it; GlobalSign's own file, valid to 2029).
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 

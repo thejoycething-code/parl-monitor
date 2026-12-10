@@ -27,6 +27,8 @@ class TlsContextTests(unittest.TestCase):
         # The Azores assembly (agenda.alra.pt) serves its leaf alone (21 October 2026).
         self.assertIn("digicert-global-g2-tls-rsa-sha256-2020-ca1.pem", names)
         self.assertIn("DigiCert Global G2 TLS RSA SHA256 2020 CA1", subjects)
+        # Sardegna's council (www.consregsardegna.it) does the same (10 December 2026).
+        self.assertIn("GlobalSign GCC R46 AlphaSSL CA 2025", subjects)
 
 
 if __name__ == "__main__":

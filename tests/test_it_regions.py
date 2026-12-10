@@ -454,6 +454,77 @@ class AbruzzoTests(unittest.TestCase):
                          ("2026-07-09", "Quinta Commissione"))
 
 
+class SardegnaTests(unittest.TestCase):
+    def acts(self):
+        return by_key(R.parse_sardegna(json.loads(fixture("sardegna_posts.json"))))
+
+    def test_a_bill_that_became_law(self):
+        a = self.acts()["sar/XVII/pdl-248"]
+        self.assertEqual((a["label"], a["presented"], a["initiative"]),
+                         ("Proposta di legge n. 248", "2026-11-27", "DERIU and 9 other(s)"))
+        self.assertEqual((a["status"], a["status_date"], a["law"], a["committee"]),
+                         ("Approvata: diventata legge regionale n. 25/2026", "2026-11-27",
+                          "l.r. 25/2026", "III Commissione"))
+        self.assertTrue(a["title"].startswith("Modifiche e integrazioni alla legge regionale 21 settembre"))
+
+    def test_a_bill_in_two_committees(self):
+        a = self.acts()["sar/XVII/pdl-223"]
+        self.assertEqual(a["status"], "Assegnata alla II Commissione e VI Commissione")
+        self.assertIn("educazione affettiva", a["title"])
+        self.assertIsNone(a["law"])
+
+    def test_the_other_kinds(self):
+        acts = self.acts()
+        self.assertEqual(acts["sar/XVII/pdl-208-i"]["label"], "Disegno di legge n. 208, parte I")
+        self.assertEqual(acts["sar/XVII/pdl-208-i"]["initiative"], "Giunta regionale")
+        self.assertEqual(acts["sar/XVII/pln-6"]["status"], "Approvata in Aula")
+        self.assertEqual(acts["sar/XVII/plip-1"]["number"], "1")
+        self.assertEqual(acts["sar/XVII/plip-1"]["initiative"], "Comitato giovani dell’UDS")
+        self.assertEqual((acts["sar/XVII/odg-113"]["status"], acts["sar/XVII/odg-113"]["status_date"]),
+                         ("Approvato dal Consiglio regionale", "2026-11-24"))
+        self.assertEqual(acts["sar/XVII/ris-12"]["status"], "Approvata dalla VI Commissione permanente")
+        self.assertEqual(acts["sar/XVII/pdl-57"]["status"], "Ritirata")
+
+    def test_a_motions_outcome(self):
+        acts = self.acts()
+        self.assertEqual((acts["sar/XVII/moz-132"]["status"], acts["sar/XVII/moz-132"]["status_date"]),
+                         ("Approvata in Aula", "2026-12-01"))
+        # '(Discussa in Aula il 17/12/2024 - Respinta in Aula il 17/12/2024)'
+        self.assertEqual(acts["sar/XVII/moz-28"]["status"], "Respinta in Aula")
+        self.assertEqual(R.sar_status("<p>Mozione n. 9</p><p>SORU, sulla mozione approvata in Aula il "
+                                      "1/1/2025</p>", "MOZ")[0], None)
+
+    def test_an_injected_script_is_never_read(self):
+        # Posts of late 2024 carry a third-party loader the council did not write.
+        self.assertIn("<script>", fixture("sardegna_posts.json"))
+        a = self.acts()["sar/XVII/pdl-65"]
+        self.assertEqual(a["law"], "l.r. 21/2024")
+        self.assertNotIn("function", json.dumps(a))
+
+    def test_pages_until_a_short_one_or_the_400_after_the_last(self):
+        rows = fixture("sardegna_posts.json")
+        n = len(json.loads(rows))
+        client = FakeClient([(R.sar_url(1), rows)])
+        acts, gaps = R.fetch_sardegna(client)
+        self.assertEqual((len(acts), gaps, len(client.urls)), (n, 0, 1))
+        full = json.dumps(json.loads(rows)[:1] * R.SAR_PAGE)
+
+        class Last(FakeClient):
+            def get_json(self, url, feed, slug, **kw):
+                if url == R.sar_url(2):
+                    raise R.FetchError(url, feed, slug, 1, "HTTP Error 400: Bad Request")
+                return FakeClient.get_json(self, url, feed, slug, **kw)
+        acts, gaps = R.fetch_sardegna(Last([(R.sar_url(1), full)]))
+        self.assertEqual((len(acts), gaps), (R.SAR_PAGE, 0))
+
+    @unittest.skipUnless(os.path.exists(TAX), "config/taxonomy-it.yaml is missing")
+    def test_classified(self):
+        tax = filt.load_taxonomy(TAX, country="it")
+        acts = self.acts()
+        self.assertIn(2, R.classify(tax, R.empty_watchlist(), acts["sar/XVII/pdl-59"]).issue_areas)
+        self.assertIn(6, R.classify(tax, R.empty_watchlist(), acts["sar/XVII/pdl-223"]).issue_areas)
+
+
 class StoreTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
