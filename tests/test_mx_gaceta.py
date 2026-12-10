@@ -205,6 +205,13 @@ class PdfAnnex(unittest.TestCase):
         self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF): no proposiciones", 0)])
 
 
+class CommentedLinks(unittest.TestCase):
+    def test_links_in_comments_are_not_anexos(self):
+        page = ('<p><a href="/Gaceta/65/2023/sep/20230919-III-1.html">Anexo III-1</a> Morena</p>'
+                '<!-- <p><a href="/Gaceta/65/2023/sep/20230919-III-3.html">Anexo III-3</a> PRI</p> -->')
+        self.assertEqual([c for c, _h, _t in g.mxa.anexos(page)], ["III-1"])
+
+
 class MissingGroupPage(unittest.TestCase):
     """10 December 2026: a group page that will not download leaves the day
     owed; 2023-09-19, marked read before this, is asked once more."""
