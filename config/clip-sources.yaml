@@ -317,6 +317,31 @@ au-nt:
   fetch: youtube
   channel: UC7aUAcQ_FXu40vVeRQrkc4A
 
+au-vic:
+  # Chris, 9 December 2026: "Fulfil all gaps". Clips rest on UK fair dealing (Chris, 5 December 2026, for the
+  # Australian states), played as broadcast.
+  status: manual
+  basis: fair-dealing
+  name: Legislative Assembly of Victoria
+  edits: playback
+  logo: false
+  crop: false
+  credit: "Video: Parliament of Victoria"
+  post_credit: "Video: Parliament of Victoria (its YouTube channel), played as broadcast, used for reporting and comment."
+  retention_days: 30
+  language: en
+  source: "Parliament of Victoria, its own YouTube channel (UCbt8SycZej80mabDtc-wuEQ): each Question Time whole"
+  how: >-
+    By name and day: the Legislative Assembly's Question Time, heard on the Mini on request (no captions),
+    the Speaker's "Member for Brighton, on a question." matched to the seat from Wikipedia's list of the
+    2022 to 2026 Assembly. Ministers answering are called by office: send times. Question Time only.
+  terms: >-
+    Broadcast copyright is the Parliament's. Cleared by Chris under fair dealing. See au-states.
+  warning: >-
+    Chris cleared clips under fair dealing. Check before posting.
+  fetch: youtube
+  channel: UCbt8SycZej80mabDtc-wuEQ
+
 au-states:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:

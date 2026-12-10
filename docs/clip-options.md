@@ -1064,3 +1064,9 @@ and requested logins. Some with no online archive do have them".
   next call (a point of order called by electorate gives no turn); electorates from Wikipedia's list of
   members. The post credits the Assembly and the reply warns it is a third-party upload. Tested: Ed Smelt
   (Nightcliff), 26 November 2026, his question to the Minister for Essential Services.
+- **Victoria (10 December 2026):** the Legislative Assembly's Question Time from the Parliament's own channel,
+  heard on request (no captions). A turn is the Speaker's "Member for Brighton, on a question." (or "On a
+  question, the member for Ringwood."), not a minister's "I thank the member for ..." nor a point of order;
+  heard without captions, the answer follows unannounced, so a question runs at most 75 seconds. Seats from
+  Wikipedia's list of the 2022 to 2026 Assembly. Tested: Will Fowles (Ringwood) and James Newbury (Brighton),
+  24 September 2026. The new Assembly (elected 28 November) needs the next list when its Question Times start.

@@ -20,6 +20,10 @@ RAW = os.path.join("data", "raw", "au-qld")
 # Electorate, Term in office; nt.gov.au's Assembly pages sit behind a firewall that refuses us.
 NT_URL = "https://en.wikipedia.org/wiki/Members_of_the_Northern_Territory_Legislative_Assembly,_2024%E2%80%932028"
 NT_RAW = os.path.join("data", "raw", "au-nt")
+# Victoria (9 December 2026): the 2022 to 2026 Assembly, the same columns; its Question Time archive is that
+# Parliament's (the next was elected on 28 November 2026).
+VIC_URL = "https://en.wikipedia.org/wiki/Members_of_the_Victorian_Legislative_Assembly,_2022%E2%80%932026"
+VIC_RAW = os.path.join("data", "raw", "au-vic")
 
 
 def _get(url):
@@ -55,15 +59,17 @@ def parse_nt(page):
     out = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", table.group(0) if table else "", re.S):
         cells = [_text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
-        cells = [c for c in cells if c]                     # a party colour cell is empty
-        if len(cells) == 4 and re.search(r"present\s*$", cells[3]):
-            out.append((re.sub(r"\[.*?\]", "", cells[0]).strip(), cells[2], cells[1]))
+        cells = [c for c in cells if c]                     # a party colour cell is empty (or markup, Victoria's)
+        if len(cells) >= 4 and re.search(r"present\s*$", cells[-1]):
+            name = re.sub(r"\s*(\[.*|\.mw-parser-output.*)$", "", cells[0])
+            out.append((re.sub(r"^Hon\.? ", "", name).strip(), cells[-2], cells[-3]))
     return out
 
 
 def roster(get=_get, today=None, cc="au-qld"):
     """[(member, electorate, party)], from today's archived copy when there is one."""
-    url, raw, read = (NT_URL, NT_RAW, parse_nt) if cc == "au-nt" else (URL, RAW, parse)
+    url, raw, read = {"au-nt": (NT_URL, NT_RAW, parse_nt), "au-vic": (VIC_URL, VIC_RAW, parse_nt)}.get(
+        cc, (URL, RAW, parse))
     today = today or datetime.date.today()
     folder = os.path.join(raw, today.isoformat())
     path = os.path.join(folder, "wikipedia-members.html")
