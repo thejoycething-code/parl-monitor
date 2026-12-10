@@ -855,7 +855,11 @@ QUESTIONS = [
          periods=tuple(Period("leg-{0}".format(n), s0, e0,
                               ("tools/es_history.py", "--questions", "--legislature", str(n),
                                "--budget-seconds", B), est)
-                       for n, s0, e0, est in ((14, "2019-12-03", "2023-05-29", 3500),
+                       # The XV (10 December 2026): closed by the dissolution of
+                       # 6 October 2026; the weekly's --recent step read only its
+                       # newest pages, so the whole legislature is backfilled here.
+                       for n, s0, e0, est in ((15, "2023-08-17", "2026-10-06", 1800),
+                                              (14, "2019-12-03", "2023-05-29", 3500),
                                               (13, "2019-05-21", "2019-09-24", 300),
                                               (12, "2016-07-19", "2019-03-05", 3000),
                                               (11, "2016-01-13", "2016-05-03", 300),
@@ -1101,7 +1105,7 @@ SPEECHES.append(
          periods=years("es_history.py", lambda y, s0, e0: ["--interventions", "--since", s0,
                                                            "--until", min(e0, TODAY),
                                                            "--budget-seconds", B],
-                       last=2023, per=1000),
+                       last=2026, per=1000),
          hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}))
 # Slovakia (23 October 2026: Chris, 'Try everything here now'). The NR SR's
 # debate record and its transcript library are both on www.nrsr.sk (/web/,
