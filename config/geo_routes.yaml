@@ -1,0 +1,23 @@
+# In-country routes for hosts behind a country-only block (src/geo_routes.py).
+# Chris, 10 December 2026: geographic blocks on public parliamentary sites may
+# be routed around with a VPN or proxy in that country; never bot checks,
+# CAPTCHAs, WAF challenges or logins. A host goes here only after
+# tools/geo_probe.py found it "geo" (UK and a UK exit refused, an exit in its
+# own country answered with no challenge). The proxy comes from the
+# environment: GEO_PROXY_<COUNTRY>=127.0.0.1:<port> (docs/geo-routes.md).
+# A listed host covers its subdomains. Probe of 10 December 2026 (the Air).
+routes:
+  # United States
+  - {host: ilga.gov, country: us}                 # Illinois General Assembly
+  - {host: ohiochannel.org, country: us}          # Ohio Channel (floor video)
+  - {host: ohiohouse.gov, country: us}
+  - {host: ohiosenate.gov, country: us}
+  - {host: legislature.mi.gov, country: us}       # Michigan Legislature
+  - {host: www.senate.gov, country: us}           # Akamai "Access Denied" from both UK routes, real page from the US
+  # Mexico
+  - {host: gaceta.diputados.gob.mx, country: mx}  # Gaceta Parlamentaria (X9)
+  - {host: sitl.diputados.gob.mx, country: mx}    # SITL votes
+  - {host: congresodurango.gob.mx, country: mx}   # Wordfence geo block
+  - {host: periodicooficial.puebla.gob.mx, country: mx}
+  # Italy
+  - {host: consiglio.regione.abruzzo.it, country: it}
