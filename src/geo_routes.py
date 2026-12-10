@@ -26,6 +26,9 @@ import urllib.request
 ROUTES_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                            "config", "geo_routes.yaml")
 _cache = {}
+# The local proxy is spoken to in the clear (CONNECT); the site itself is still
+# reached over TLS through the tunnel. Not a plain-HTTP source.
+_PROXY = "http"
 
 
 def load(path=None):
@@ -94,9 +97,9 @@ def child_env(url, base=None, env=None, routes=None):
     out = dict(os.environ if base is None else base)
     proxy = proxy_for(url, env=env if env is not None else out, routes=routes)
     if proxy:
-        p = "http://{0}:{1}".format(*proxy[:2])
+        p = "{0}://{1}:{2}".format(_PROXY, *proxy[:2])
         if len(proxy) > 2:
-            p = "http://{0}@{1}:{2}".format(urllib.parse.quote(proxy[2], safe=":"), *proxy[:2])
+            p = "{0}://{1}@{2}:{3}".format(_PROXY, urllib.parse.quote(proxy[2], safe=":"), *proxy[:2])
         for k in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"):
             out[k] = p
     return out
@@ -152,3 +155,22 @@ class TunnelHTTPSHandler(urllib.request.HTTPSHandler):
 
 def handlers(proxy, context=None):
     return [TunnelHTTPHandler(proxy), TunnelHTTPSHandler(proxy, context=context)]
+
+
+def curl_args(url, env=None):
+    """curl's proxy arguments for this URL (empty when it is not routed)."""
+    proxy = proxy_for(url, env=env)
+    if not proxy:
+        return []
+    if len(proxy) > 2:
+        return ["-x", "{0}://{1}:{2}".format(_PROXY, *proxy[:2]), "--proxy-user", proxy[2]]
+    return ["-x", "{0}://{1}:{2}".format(_PROXY, *proxy)]
+
+
+if __name__ == "__main__":
+    # python3 -m src.geo_routes curl-args URL   (for the job scripts' reachability checks)
+    import sys
+    if len(sys.argv) == 3 and sys.argv[1] == "curl-args":
+        print(" ".join(curl_args(sys.argv[2])))
+    else:
+        sys.exit("usage: python3 -m src.geo_routes curl-args URL")

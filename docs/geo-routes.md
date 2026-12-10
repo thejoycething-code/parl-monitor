@@ -44,6 +44,43 @@ refusal like any other: the fetcher records the gap and stops.
   fallback is GitHub's US runners (US hosts only, minutes permitting) or a
   paid in-country VPN, which needs Chris's go.
 
-## Probe results
+## Probe results (10 December 2026, the Air)
 
-See the table below, updated each probe run.
+Routed (geo): Illinois (ilga.gov), the Ohio Channel, Ohio House, Ohio Senate,
+Michigan Legislature, www.senate.gov (Akamai "Access Denied" from both UK
+routes, the real page from a US exit: a country rule, not a challenge),
+gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), the Durango Congress
+(Wordfence geo page), the Puebla state gazette, the Abruzzo regional council.
+
+Left alone (challenge or WAF on every route, including in-country): North
+Carolina (Cloudflare), the Mexican Senate (403 challenge; redirect loop from
+Mexico), ACT and NT (Cloudflare), Western Australia (Azure WAF from Australia
+too), aph.gov.au (WAF from the UK; the Australian exit failed on TLS).
+
+Open from the UK now (old notes out of date): Florida Senate, NY Open
+Legislation (key still needed), bases.cortesaragon.es, alumbria.it (refuses
+Tor exits), asambleanacional.gob.ve.
+
+Down from every route, a retry included: Idaho (US exit: Apache 403), Massachusetts,
+New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both), Georgia web
+services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
+and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
+exits themselves, so an in-country non-Tor connection might still answer:
+that would need a paid VPN (Chris's call).
+
+No Tor exits: Argentina, Venezuela, Nicaragua.
+
+Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
+verdicts above rest on the pages the sites served.
+
+## What uses the routes
+
+- **US weekly**: the Senate half runs on the Mini when senate.gov answers
+  through the US route; GitHub only when it does not. Michigan's check goes
+  through the route; New Jersey and Massachusetts still send the states half
+  to GitHub.
+- **Mexico weekly**: with the Chamber answering through the Mexican route, the
+  Mini queues `tools/mini_run.sh mx-collect` and does the work itself
+  (MX_ON_MINI=0 for the old GitHub dispatch).
+- Everything through `src/http.py` (state readers, agendas, clips via
+  `ffmpeg_env(url=...)`) follows the routes with no change.
