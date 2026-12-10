@@ -594,3 +594,22 @@ linked variant checked belongs to its member. SPLey holds 2021 onward only;
 
 SPLey now answers 400 to pages over 100 rows; `tools/pe_rollcalls.py` pages
 by 100 (it asked for 1,000).
+
+### Why two thirds of the 2021-26 votes did not add up (10 December 2026)
+
+A sample of 41 vote pages and 30 attendance pages, from four sessions
+(2022-2025), was read again with the failures sorted by cause. Almost every
+failure was one or two cells whose mark could not be read. The printed
+totals were read well. The marks were misread like this:
+
+- the tail misread: 'SIT +++', 'SI+2+', 'Si HH', 'SE ++';
+- only the marks left: 'i++', '+44';
+- NO's dashes run on: 'Ny-===', 'MO. --=', 'NI =>';
+- AUS's first letter lost: 'us';
+- 'AbDSst.' for Abst.
+
+Groups were also printed in lower case ('sP', 'pp'), and the seal's words
+were read as a cell ('ARE DE LA REGA,'). With those read, the sample adds up
+in 25 of 41 votes (12 before) and 23 of 30 attendance pages (22 before). The
+rest are a single illegible mark ('aer', 'Qs', '2.'). They stay flagged:
+the guard never fills a cell from what the totals leave over.
