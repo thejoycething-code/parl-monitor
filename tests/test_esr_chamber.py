@@ -106,6 +106,41 @@ class Reader(unittest.TestCase):
         self.assertEqual([x[0] for x in ga], ["ga:D120105", "ga:D120036"])
         self.assertTrue(ga[1][1].startswith("https://web.archive.org/web/20260101000000id_/"))
 
+    def test_castilla_leon_plenary_list(self):
+        items = ch.parse_cl_list(text("cl-transcripts.html"))
+        self.assertEqual(len(items), 14)
+        self.assertEqual(items[0], ("cl:DSPLN1200014",
+                                    "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200014A.pdf"))
+        self.assertEqual(items[-1][0], "cl:DSPLN1200001")
+        self.assertIn("cl", ch.READERS)
+
+    def test_cantabria_plenary_list_skips_committees(self):
+        items = ch.parse_cb_list(text("cb-transcripts.html"))
+        self.assertTrue(items)
+        self.assertFalse([d for d, _ in items if d.endswith("b11")])
+        self.assertIn(("cb:diario-de-sesion-no-113-fasc-211",
+                       "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
+                      items)
+
+    def test_rioja_and_cantabria_turns(self):
+        ri = d.turns(text("ri-votes.txt").splitlines())
+        self.assertIn("COTELO BALMASEDA", [t["speaker"] for t in ri if t["role"] == "member"])
+        cb = d.turns(text("cb-speeches.txt").splitlines())
+        self.assertIn("PÉREZ SALAZAR", [t["speaker"] for t in cb if t["role"] == "member"])
+        self.assertTrue(ch.pdf_link('<a href="/x/dspr-11-68/@@download/file">PDF</a>', ch.RI_BASE + "dspr-11-68")
+                        .endswith("/x/dspr-11-68/@@download/file"))
+
+    def test_extremadura_post_as_html(self):
+        lines = ch.html_lines(text("ex-votes.html"))
+        turns = d.turns(lines)
+        self.assertIn("DE MIGUEL PÉREZ", [t["speaker"] for t in turns if t["role"] == "member"])
+        self.assertIn("Guardiola Martín", [t["speaker"] for t in turns if t["role"] == "government"])
+        head = next(i for i, ln in enumerate(lines) if ln.startswith("DSAE"))
+        self.assertEqual(d.first_date("\n".join(lines[head:head + 300])), "2026-11-19")
+        self.assertEqual(ch.parse_ex_list('<a href="https://www.asambleaex.es/publicacionesxii/?p=812">x</a>'
+                                          '<a href="/publicacionesxii/?p=812">y</a>'),
+                         [("ex:p-812", "https://www.asambleaex.es/publicacionesxii/?p=812")])
+
     def test_castilla_la_mancha_stops_after_three_missing(self):
         class Client:
             asked = []
