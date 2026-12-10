@@ -4543,7 +4543,7 @@
       ],
       "files": 142489,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "666dda2f0b289aca8eadf2b48ddb977de4214ce7215a4543059a41193e9ee46a"
     },
     "2026-11-24": {
@@ -4637,7 +4637,7 @@
       ],
       "files": 134167,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
@@ -4735,7 +4735,7 @@
       ],
       "files": 121953,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "3c8e51b647b6eaab8867f8c331ee3f9512db19de0d24bc41a0da061793da3343"
     },
     "2026-11-26": {
@@ -4919,9 +4919,8 @@
         "whatson"
       ],
       "files": 82123,
-      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "87bd69b7adba6d2eb0572f76c09ce150c799cde414240fc80f3fe1893d7cbc7d"
     },
     "2026-11-28": {
@@ -5231,9 +5230,8 @@
         "whatson"
       ],
       "files": 12666,
-      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "abd3d570c0fdf7c6ff546f49f9c1d0e854926907874c521a62e40e1ff10d3b20"
     },
     "2026-12-01": {
@@ -5326,9 +5324,8 @@
         "whatson"
       ],
       "files": 20889,
-      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "61d706a0af0ca2836f483c3bfd2df8796b8fca70f8992e0800d2cdaa94275611"
     },
     "2026-12-02": {
@@ -5421,9 +5418,8 @@
         "whatson"
       ],
       "files": 13413,
-      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "86b10d55ac0281ee66c05171d97f76d9d13bf136252aab2eab0a6679419c0bc4"
     },
     "2026-12-03": {
@@ -5518,9 +5514,8 @@
         "whatson"
       ],
       "files": 16112,
-      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "5b8174bfab1e2158c99751129bbd3d9e0fb4bc4665c2630697f3fa6018e49589"
     },
     "2026-12-04": {
@@ -5623,9 +5618,8 @@
         "whatson"
       ],
       "files": 14255,
-      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "66cd48180797753ccd2a458a42e98d29a2aebd75f1b3d79772cdb71b318d2ba6"
     },
     "2026-12-05": {
@@ -5996,9 +5990,8 @@
         "whatson"
       ],
       "files": 18811,
-      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-09T17:34:46Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "3acd0135b43be2e3b763ae64315289cab1bcf5675b6f9d59e196bef62df9312e"
     },
     "2026-12-09": {
@@ -6090,22 +6083,92 @@
         "whatson"
       ],
       "files": 15198,
-      "parts": 32,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-09T23:33:34Z",
+      "published_utc": "2026-12-10T08:45:55Z",
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 392085,
+      "bytes": 262646799,
       "feeds": [
+        "ar-agenda",
+        "ar-hcdn-supplied",
+        "ar-wayback-votes",
+        "at-agenda",
+        "at-rollcalls",
+        "attendance",
+        "au-agenda",
+        "au-tas-wayback",
+        "bo-rollcalls",
+        "br-agenda",
+        "br-chamber",
+        "br-rollcalls",
+        "ca-agenda",
+        "ca-chamber",
+        "ch-agenda",
+        "ch-rollcalls",
+        "cl-agenda",
+        "cl-bcn",
+        "cl-govdocs",
+        "cl-resolutions",
+        "cl-rollcalls",
+        "co-agenda",
+        "co-courts",
+        "co-petitions",
+        "co-rollcalls",
+        "de-agenda",
+        "division",
+        "do-rollcalls",
+        "eu-rcv",
+        "fr-chamber",
+        "fr-rollcalls",
+        "gt-rollcalls",
+        "hn-rollcalls",
+        "hr-rollcalls",
+        "hu-wapi",
+        "ie-rollcalls",
+        "igov",
+        "it-agenda",
+        "it-rollcalls",
+        "member-intel",
+        "mx-gaceta",
+        "mx-reservas",
+        "mx-senate",
+        "niassembly",
+        "nl-agenda",
+        "nl-chamber",
+        "nl-rollcalls",
+        "nl-sweep",
+        "pa-rollcalls",
+        "pe-congress-roster",
+        "pe-rollcalls",
+        "pga",
+        "pl-agenda",
+        "pl-chamber",
+        "pl-govdocs",
+        "pl-ministers",
+        "pl-petitions",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
+        "pt-govdocs",
+        "pt-rollcalls",
+        "sk-agenda",
+        "sk-rollcalls",
+        "sv-rollcalls",
+        "uncal",
         "us-division-brief",
         "us-record",
-        "us-senate-record"
+        "us-schedule",
+        "us-senate-record",
+        "uy-rollcalls"
       ],
-      "files": 33,
+      "files": 6886,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-10T01:39:21Z",
-      "sha256": "252b2e38735feaf13371051066e3ed50acc701b3851adf409aa39ba7dd1400c0"
+      "published_utc": "2026-12-10T22:58:02Z",
+      "sha256": "a786b65e4ad25a44aa4d7f995191b413a8213534c8caff6d8ee3064836bf037d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

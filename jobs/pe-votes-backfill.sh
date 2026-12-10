@@ -13,7 +13,10 @@
 #              newest first
 #     MINUTES  clock for the reading (default 200)
 #     WORKERS  Tesseract processes (default 4)
-#     REDO=1   read again the files with a vote that did not add up (after a
+#     ROSTER_MINUTES  clock for the 2016 Congress's roster (default 120): the
+#              register answers a proposal in ~25 s, so it fills over runs
+#     REDO=1   read again the files with a vote that did not add up, or with
+#              no vote read at all (the sideways 2022-23 scans) (after a
 #              reader fix); a vote that added up is never undone
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -29,6 +32,8 @@ MINUTES="${MINUTES:-200}"
 [[ "$MINUTES" =~ ^[0-9]+$ ]] || { echo "MINUTES must be a number, not '$MINUTES'"; exit 2; }
 WORKERS="${WORKERS:-4}"
 [[ "$WORKERS" =~ ^[1-4]$ ]] || { echo "WORKERS must be 1 to 4, not '$WORKERS'"; exit 2; }
+ROSTER_MINUTES="${ROSTER_MINUTES:-120}"
+[[ "$ROSTER_MINUTES" =~ ^[0-9]+$ ]] || { echo "ROSTER_MINUTES must be a number, not '$ROSTER_MINUTES'"; exit 2; }
 case "${REDO:-}" in "") redo= ;; 1) redo=--redo-untrusted ;; *) echo "REDO must be 1 or unset"; exit 2 ;; esac
 python3 tools/raw_state.py --pull || exit 1
 rc=0
@@ -37,6 +42,18 @@ python3 tools/pe_sicr_votes.py --period "$PERIOD" --workers "$WORKERS" \
   --budget-seconds $(( MINUTES * 60 )) $redo || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pe-sicr-votes: files remain, or votes flagged or names gapped; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
+# The period's members from the Congress's bill register (SPLey for 2021),
+# and every stored vote of the period that names one of them, linked
+# (tools/pe_congress_roster.py): unique matches only, the rest stay as printed.
+# 2016-2021 was two Congresses (2016 and 2020), each its own roster from the
+# 2016-2021 bill register; the 2016 one reads ~4,800 proposals, resumable.
+case "$PERIOD" in 2021) rosters="2021" ;; 2016) rosters="2020 2016" ;; *) rosters="" ;; esac
+for p in $rosters; do
+  r=0
+  python3 tools/pe_congress_roster.py --period "$p" --relink --budget-seconds $(( ROSTER_MINUTES * 60 )) || r=$?
+  if [ "$r" -eq 3 ]; then echo "  [gap] pe-congress-roster $p: proposals left to read, or printed names left unlinked (gaps table)"
+  elif [ "$r" -ne 0 ]; then rc=$r; fi
+done
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

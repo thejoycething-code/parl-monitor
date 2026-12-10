@@ -94,12 +94,29 @@ class ParseTests(unittest.TestCase):
 
 
 class FakeClient:
-    def __init__(self, page):
-        self.page, self.calls = page, []
+    def __init__(self, page, view="", ret=""):
+        self.page, self.view, self.ret, self.calls, self.headers = page, view, ret, [], []
+        self.last_set_cookies = []
 
     def get_text(self, url, feed, slug, **kw):
         self.calls.append(url)
+        self.headers.append(kw.get("headers"))
+        if "/ajax/file-content" in url:
+            return self.ret
+        if "section=all" in url:
+            self.last_set_cookies = [".AspNetCore.Antiforgery.x=abc; path=/; samesite=strict; httponly"]
+            return self.view
         return self.page
+
+
+# Abridged from the House's return viewer for 45-1/q-1587 (10 December 2026).
+VIEW = '<html><head><meta name="request-verification-token" content="TOKEN123" /></head></html>'
+RETURN = (
+    '{"key":"main","content":"<div class=\\"section-content\\" data-section-code=\\"cov\\">'
+    '<div class=\\"coverpage\\">Tabled on December 7, 2026 Sessional Paper 8555-451-1587</div></div>'
+    '<div class=\\"section-content\\" data-section-code=\\"GAC\\"><div class=\\"response\\">'
+    '<h3>Global Affairs Canada</h3><p>Reply by: the Minister of International Trade</p>'
+    '<p>The Government&#x27;s decision is informed by analyses.</p></div></div>"}\n')
 
 
 class ReaderTests(unittest.TestCase):
@@ -117,15 +134,42 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual([r["key"] for r in rows], ["45-1/q-800"])
 
     def test_fetch_and_process(self):
-        client = FakeClient(ANSWERED)
+        client = FakeClient(ANSWERED, VIEW, RETURN)
         r = ca.make_reader(client)
         a = r.fetch({"key": "45-1/q-800"})
-        self.assertEqual(client.calls, ["https://www.ourcommons.ca/written-questions/45-1/q-800"])
+        self.assertEqual(client.calls, [
+            "https://www.ourcommons.ca/written-questions/45-1/q-800",
+            "https://www.ourcommons.ca/written-questions/45-1/q-800/13978371?section=all",
+            "https://www.ourcommons.ca/written-questions/45-1/q-800/13978371/ajax/file-content?section=all"])
+        sent = client.headers[2]
+        self.assertEqual(sent["RequestVerificationToken"], "TOKEN123")
+        self.assertEqual(sent["Cookie"], ".AspNetCore.Antiforgery.x=abc")
+        self.assertIn("Global Affairs Canada", a.answer_text)
+        self.assertIn("The Government's decision is informed by analyses.", a.answer_text)
+        self.assertNotIn("Sessional Paper", a.answer_text)
         taxes, wl, mask = r.taxonomy()
         o = pq_answers.process(self.conn, r, {"key": "45-1/q-800", "date": "2026-01-27",
                                               "title": "With regard", "areas": "[2]"},
                                a, taxes, wl, mask)
         self.assertEqual((o.status, o.asker_linked), ("answered", 1))
+
+    def test_no_token_keeps_answer_without_text(self):
+        client = FakeClient(ANSWERED, "<html></html>", RETURN)
+        a = ca.make_reader(client).fetch({"key": "45-1/q-800"})
+        self.assertEqual((a.status, a.answer_text), ("answered", None))
+        self.assertEqual(len(client.calls), 2)
+
+    def test_unanswered_reads_no_return(self):
+        client = FakeClient(AWAITING, VIEW, RETURN)
+        ca.make_reader(client).fetch({"key": "45-1/q-800"})
+        self.assertEqual(len(client.calls), 1)
+
+    def test_return_text_real_reply(self):
+        path = os.path.join(ROOT, "tests", "fixtures", "ca-return-q-1475.ndjson")
+        with open(path, encoding="utf-8") as fh:
+            text = ca.return_text(fh.read())
+        self.assertTrue(text)
+        self.assertNotIn("Sessional Paper", text)
 
     def test_bad_key_is_unreadable(self):
         self.assertEqual(ca.make_reader(FakeClient("")).fetch({"key": "x"}).status, "unreadable")

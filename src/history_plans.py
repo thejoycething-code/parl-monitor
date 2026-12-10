@@ -420,9 +420,14 @@ VOTES = [
          "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "
          "ground, the roster of the year's term. Asked 23 October 2026: the API lists no "
          "meetings for 2012 or 2018 (answered 500 for 2019 that day): before the 9th term the "
-         "roll calls are only in the EP's minutes, not the API.",
-         periods=years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
-                       last=int(TODAY[:4]) - 1, per=600),
+         "roll calls are only in the EP's minutes, not the API. And the API's vote-results "
+         "carry no tallies or positions before 2024 (8 December 2026): the rcv- periods read "
+         "the 9th term's roll calls from the minutes' RCV annex XML (tools/eu_rcv.py, 10 "
+         "December 2026).",
+         periods=years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
+                       first=2019, last=2024, per=250, prefix="rcv-")
+         + years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
+                 last=int(TODAY[:4]) - 1, per=600),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "votes", "ready", "Congreso open data: votaciones day pages and vote files by legislature",
          "2012-01-11",
@@ -850,7 +855,11 @@ QUESTIONS = [
          periods=tuple(Period("leg-{0}".format(n), s0, e0,
                               ("tools/es_history.py", "--questions", "--legislature", str(n),
                                "--budget-seconds", B), est)
-                       for n, s0, e0, est in ((14, "2019-12-03", "2023-05-29", 3500),
+                       # The XV (10 December 2026): closed by the dissolution of
+                       # 6 October 2026; the weekly's --recent step read only its
+                       # newest pages, so the whole legislature is backfilled here.
+                       for n, s0, e0, est in ((15, "2023-08-17", "2026-10-06", 1800),
+                                              (14, "2019-12-03", "2023-05-29", 3500),
                                               (13, "2019-05-21", "2019-09-24", 300),
                                               (12, "2016-07-19", "2019-03-05", 3000),
                                               (11, "2016-01-13", "2016-05-03", 300),
@@ -1057,17 +1066,22 @@ SPEECHES.append(
                                                    "--budget-seconds", B], 670),
          hosts=("data.niassembly.gov.uk",)))
 SPEECHES.append(
-    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...)",
-         "2017-06-27",
+    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...; the 14th's /14/cri/ pages)",
+         "2012-06-26",
          "fr_chamber --only speeches --term L walks each session's sittings (60 a run, said when "
          "capped). Asked 23 October 2026: the 15th's comptes rendus are at the same address "
-         "(CRSANR5L15S2018O1N100), the 14th's are not (404), so the plan starts with the 15th; "
+         "(CRSANR5L15S2018O1N100), the 14th's are not (404): the 14th is read from its sitting pages "
+         "(www.assemblee-nationale.fr/14/cri/<session>/<page>.asp, src/fr_cri14.py, 10 December 2026); "
          "www.assemblee-nationale.fr's robots.txt disallows /opendata/, not /dyn/opendata/.",
          periods=tuple(Period("leg-{0}".format(leg), s0, e0,
                               ("tools/fr_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 1000)
                        for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
-                                           (15, "2017-06-27", "2022-06-21"))),
+                                           (15, "2017-06-27", "2022-06-21"),
+                                           # 10 December 2026: the 14th from its sitting
+                                           # pages, /14/cri/<session>/<page>.asp
+                                           # (src/fr_cri14.py), 2 s apart
+                                           (14, "2012-06-26", "2017-06-20"))),
          hosts=("www.assemblee-nationale.fr",)))
 SPEECHES.append(
     Plan("hr", "speeches", "ready", "Sabor transcripts (e-Doc fonogrami), walked down by id", "2003",
@@ -1091,7 +1105,7 @@ SPEECHES.append(
          periods=years("es_history.py", lambda y, s0, e0: ["--interventions", "--since", s0,
                                                            "--until", min(e0, TODAY),
                                                            "--budget-seconds", B],
-                       last=2023, per=1000),
+                       last=2026, per=1000),
          hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}))
 # Slovakia (23 October 2026: Chris, 'Try everything here now'). The NR SR's
 # debate record and its transcript library are both on www.nrsr.sk (/web/,

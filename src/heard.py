@@ -142,9 +142,10 @@ def _audio(source, wav, ffmpeg):
             raise OSError("yt-dlp fetched no sound for %s" % source["youtube"])
         url = got[0]
     ua = ["-user_agent", _ua()] if re.match(r"https?://", url) else []   # a local file takes no user agent
-    from src.http import ffmpeg_env       # intermediates a host leaves out (config/tls): BC's video archive
+    from src.http import ffmpeg_env       # intermediates a host leaves out (config/tls): BC's video archive;
+    #                                       and a routed host's in-country proxy (config/geo_routes.yaml): Ohio
     subprocess.run([ffmpeg, "-v", "error", "-y"] + ua + ["-i", url, "-vn", "-ac", "1", "-ar", "16000", wav],
-                   check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL, env=ffmpeg_env())
+                   check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL, env=ffmpeg_env(url=url))
 
 
 def _ua():

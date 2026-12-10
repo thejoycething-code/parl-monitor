@@ -217,6 +217,10 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   # Chamber's votaciones site, raw.githubusercontent.com; tools/ar_votaciones_ds.py,
   # 28 November 2026): each year once, after ArgentinaDatos, never doubling it.
   python3 tools/ar_votaciones_ds.py || echo "  [gap] ar-votaciones-ds recorded gaps or failed; the next weekly reads again"
+  # Actas the Chamber emails us (10 December 2026, tools/ar_hcdn_supplied.py):
+  # PDFs committed under data/ar/hcdn-supplied/<year>/ by the Gmail check; read
+  # once each, never a request to hcdn.gob.ar. A gap never costs the run.
+  python3 tools/ar_hcdn_supplied.py || echo "  [gap] ar-hcdn-supplied recorded gaps or failed; the next weekly reads again"
 fi
 # CONGRESS IN THE NEWS (19 November 2026, Chris: "News watch", tools/ar_news.py):
 # Parlamentario.com's RSS back to the newest stored headline, at most twelve

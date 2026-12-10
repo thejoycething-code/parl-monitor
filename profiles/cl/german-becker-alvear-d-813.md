@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (121)
 
 Recorded positions (121): “Afirmativo” 94, “En Contra” 27.
 By area (every vote): abortion: “Afirmativo” 18, “En Contra” 5; sex-based rights: “Afirmativo” 4, “En Contra” 3; parental rights and education: “Afirmativo” 14, “En Contra” 8; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 14, “En Contra” 7; marriage and family: “Afirmativo” 24, “En Contra” 10; prostitution and trafficking: “Afirmativo” 27, “En Contra” 1; organ donation: “Afirmativo” 4.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -23,7 +23,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 4°, incisos séptimo, octavo y noveno; 7 inciso final; 8; 9; 10; 12 que pasaría a ser 13; 13 que pasaría a ser 14; 15, qu… | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 22 que pasaría a ser 23 con la salvedad de su inciso cuarto. | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
-| 2 Aug 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 | abortion |
+| 2 Aug 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
 | 20 Jul 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
 | 2 May 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
@@ -32,8 +32,8 @@ The latest 20:
 | 12 Apr 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7606-07 Artículo único con indicación. | prostitution and trafficking |
 | 12 Apr 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7606-07 Texto propuesto. | prostitution and trafficking |
 | 28 Jan 2015 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9287-06 | sex-based rights |
-| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 | religious freedom |
-| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 Indicación de los diputados señores Saffirio, León, Arriagada, Torres y de la diputada señora Provoste para agregar en e… | religious freedom, tier 2 |
+| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 Indicación de los diputados señores Saffirio, León, Arriagada, Torres y de la diputada señora Provoste para agregar en e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 5 Nov 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9603-13 Indicación de las diputadas señoras Sepúlveda, Cicardini, Fernández y de los diputados señores Arriagada y Flores para i… | religious freedom |
 | 21 Oct 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9366-04 literal c) del numeral 4) del artículo 1° del proyecto, con la siguiente indicación renovada: Para reemplazar la letra c… | parental rights and education, tier 2 |
 | 1 Jul 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 4930-18 | abortion |

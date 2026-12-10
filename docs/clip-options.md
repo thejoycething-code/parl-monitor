@@ -875,6 +875,25 @@ broadcast's English captions, five-minute WebVTT segments on the session's clock
 terms forbid political, campaign or advocacy use and editing, so every clip carries that warning. Tested live:
 Anna Eskamani, House, 12 March 2026, cut at 720p with sound.
 
+## Ohio from The Ohio Channel, and Illinois, through the US route (10 December 2026)
+
+ohiochannel.org answers only from the United States, so it is read through the US in-country route
+(config/geo_routes.yaml, docs/geo-routes.md): src/http.py for the pages, `ffmpeg_env(url=...)` for every ffmpeg
+child (the cut in src/be_video.py, the hearer in src/heard.py). Its pages are a single-page app over a keyless
+public API: the House is series 26 and the Senate series 25, each floor session a programme named by its date
+("12-2-2026", continuations "12-2-2026 Part 2"), with a 720p MP4 on the same host and the Channel's own markers
+of the session, which name every member given the floor, in seconds from the start. So a speech is found by
+name with no hearing: from the member's marker to the next marker (src/oh_channel.py, file_clips.oh_floor, kind
+isilive). Other programmes in the series (a farewell event, the State of the State) are left out. The Channel
+bars use of its footage "for political purposes", so every clip carries that warning. Tested live through the
+route: Andrew Brenner, Senate, 18 November 2026, a 5-second cut at 720p with sound. Archive from January 2025
+at least (both chambers' sessions of the 136th General Assembly).
+
+Illinois has no online archive: ilga.gov, read through the same route, carries each chamber live only (a Vimeo
+live event that keeps no recordings), and the House Clerk sells recordings on DVD. The page says any use of the
+broadcast without the General Assembly's prior written consent is prohibited, so the attached-file reply
+carries that warning.
+
 ## The Michigan Senate in words (8 December 2026)
 
 The Senate's own Castus Cloud archive (cloud.castus.tv/vod/misenate) names each sitting "Senate Session yy-mm-dd",
@@ -883,7 +902,12 @@ captions: rolling three-line cues, unrolled to words, in which the President's r
 recognizes Senator Bellino") finds the speech (src/mi_video.py). The recordings themselves are refused here by the
 host's CloudFront (403 for the HLS and the MP4, in a browser too), so, as for South Carolina, the lane names the
 stretch and the page, and the file is attached (file_clips.mi_floor). Tested live: Dan Bellino, 25 June 2025,
-34:20 to 38:23. Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
+34:20 to 38:23. **Fetched since 10 December 2026:** the recordings' CloudFront answers 403 from the UK and a UK
+Tor exit and the MP4 itself from a US exit, with no challenge (a country rule), so the host
+(dlttx48mxf9m3.cloudfront.net) is in config/geo_routes.yaml and the lane cuts the stretch through the US route
+(request kind "mi-senate", src/mi_video.fetch_stretch; ffmpeg gets the proxy from ffmpeg_env(url=...)); a 5-second
+cut of the same session was made through it on the Air. Without GEO_PROXY_US the answer is in words, as before.
+Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
 laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
 video (403); South Dakota publishes floor audio only, and Alabama live streams only.
 
@@ -1013,7 +1037,8 @@ Probed with our user agent from the laptop and the Mini (both reach the internet
   after five seconds, so the Mini hears the audio rendition's own file (1080p_audio.mp4). A cut seeks, and reads
   the HLS whole.
 - **These refuse connections from our network:** Idaho (lso.legislature.idaho.gov), Illinois (ilga.gov),
-  Massachusetts (malegislature.gov), New Jersey (njleg), Ohio (Ohio Channel, ohiohouse.gov, ohiosenate.gov),
+  Massachusetts (malegislature.gov), New Jersey (njleg), Ohio (Ohio Channel, ohiohouse.gov, ohiosenate.gov;
+  Illinois and Ohio now through the US in-country route, 10 December 2026, above),
   Nebraska (nebraskalegislature.gov), Oregon (OLIS), Tennessee (wapp.capitol.tn.gov). DNS resolves; TCP times
   out. They look US-only. Reaching them from GitHub's US runners would be getting round a network block, so it
   is not done without Chris's say.

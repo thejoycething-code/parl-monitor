@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “Afirmativo” 106, “En Contra” 11, “Abstención” 6.
 By area (every vote): abortion: “Afirmativo” 35, “En Contra” 5, “Abstención” 2; sex-based rights: “Afirmativo” 9, “En Contra” 3; parental rights and education: “Afirmativo” 18, “En Contra” 2; free speech and civil liberties: “Afirmativo” 3, “En Contra” 1; religious freedom: “Afirmativo” 4; marriage and family: “Afirmativo” 15, “Abstención” 4; prostitution and trafficking: “Afirmativo” 24, “En Contra” 1; organ donation: “Afirmativo” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 11, against us 7 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -22,7 +22,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 4°, incisos séptimo, octavo y noveno; 7 inciso final; 8; 9; 10; 12 que pasaría a ser 13; 13 que pasaría a ser 14; 15, qu… | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 22 que pasaría a ser 23 con la salvedad de su inciso cuarto. | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
-| 2 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 | abortion |
+| 2 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 2 May 2017 | Abstención | not known (no militancia covers the day) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
 | 1 Dec 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 10763-13 | marriage and family |
 | 12 Apr 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7606-07 Artículo único con indicación. | prostitution and trafficking |
@@ -36,9 +36,9 @@ The latest 20:
 | 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 nuevo artículo 3° propuesto por la Comisión de Constitución, con la siguiente indicación renovada del diputado señor Col… | abortion |
 | 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 numeral 3) del artículo 2° del proyecto, en los términos propuestos por la Comisión de Salud | abortion |
 | 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 numerales 1) y 2) del artículo 2° | abortion |
-| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguiente numeral 4) nuev… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguiente numeral 4) nuev… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed adding that advertising ban to the bill (read by the free session judge) | abortion, tier 1 |
 | 17 Mar 2016 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 nuevo artículo 119 ter del Código Sanitario incorporado por el numeral 3) del artículo 1° del proyecto, con las modifica… | abortion |
-| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monckeberg, don Nicolás: para agr… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 17 Mar 2016 | En Contra | not known (no militancia covers the day) | Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monckeberg, don Nicolás: para agr… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed adding those penalties, leaving the bill unchanged (read by the free session judge) | abortion, tier 1 |
 
 103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

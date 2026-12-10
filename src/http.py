@@ -111,7 +111,16 @@ def tls_context():
     return ctx
 
 
-def ffmpeg_env(base=None):
+def ffmpeg_env(base=None, url=None):
+    """ffmpeg_env_tls, plus the host's in-country proxy when url is routed (src/geo_routes.py)."""
+    env = _ffmpeg_env_tls(base)
+    if url:
+        from src import geo_routes
+        env = geo_routes.child_env(url, base=env)
+    return env
+
+
+def _ffmpeg_env_tls(base=None):
     """The environment for an ffmpeg (or other OpenSSL) child: SSL_CERT_FILE names a bundle of the trusted roots
     plus the intermediates in config/tls, so a host that leaves its intermediate out of the handshake still
     verifies. 9 December 2026: vod.leg.bc.ca (British Columbia's video archive) omits Sectigo Public Server
@@ -953,6 +962,7 @@ class HttpClient:
         rng=None,
         opener=None,
         accept_gzip=False,
+        route_context=None,
     ):
         self.raw_dir = str(raw_dir)
         self.contact = contact
@@ -999,6 +1009,16 @@ class HttpClient:
             self._rng = rng
         self._opener = opener or urllib.request.build_opener(
             urllib.request.HTTPSHandler(context=tls_context()), _RedirectHandler(self))
+        # In-country routes (src/geo_routes.py, Chris 10 December 2026): a host
+        # behind a country-only block goes through that country's proxy when
+        # GEO_PROXY_<CC> is set. Injected openers (tests) are never rerouted,
+        # unless the caller passes route_context: the TLS context its own
+        # opener uses (10 December 2026: the Mexican collectors inject an
+        # opener for the Chamber's missing intermediates, so SITL and the
+        # Gaceta were still asked directly on the first routed Mini run).
+        self._geo = opener is None or route_context is not None
+        self._route_context = route_context
+        self._geo_openers = {}
         if opener is not None:
             _install_redirect_check(opener, self)
         # Redirect guards (13 October 2026): callables (hop_url, first_url)
@@ -1013,6 +1033,7 @@ class HttpClient:
         # rate limit off them (Open States, 9 October 2026). Sequential
         # callers only: a parallel caller would see another request's.
         self.last_headers = {}
+        self.last_set_cookies = []
 
         # Opt-in compression (X14, country decisions of 10 October 2026).
         # Off by default, so every existing feed sends exactly the headers it
@@ -1038,6 +1059,21 @@ class HttpClient:
         self._breaker_told = False
 
     # -- public API ---------------------------------------------------------
+
+    def _open(self, request, timeout):
+        """self._opener.open, through the host's in-country route if it has one."""
+        if self._geo:
+            from src import geo_routes
+            proxy = geo_routes.proxy_for(request.full_url)
+            if proxy:
+                op = self._geo_openers.get(proxy)
+                if op is None:
+                    op = urllib.request.build_opener(
+                        *geo_routes.handlers(proxy, context=self._route_context or tls_context()),
+                        _RedirectHandler(self))
+                    self._geo_openers[proxy] = op
+                return op.open(request, timeout=timeout)
+        return self._opener.open(request, timeout=timeout)
 
     def get_json(self, url, feed, slug, timeout=None, archive=True):
         """Fetch, archive, and parse a JSON response.
@@ -1199,7 +1235,7 @@ class HttpClient:
                      "Accept": "application/json", **(headers or {})})
         def send():
             try:
-                return self._opener.open(request, timeout=timeout).read()
+                return self._open(request, timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
             # A read that times out or a dropped connection is a failed
@@ -1252,7 +1288,7 @@ class HttpClient:
                      "Accept": "text/html;q=0.9, */*;q=0.8", **(headers or {})})
         def send():
             try:
-                return self._opener.open(request, timeout=timeout).read()
+                return self._open(request, timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
             except (urllib.error.HTTPError, urllib.error.URLError, socket.timeout,
@@ -1653,7 +1689,7 @@ class HttpClient:
         headers.update(extra_headers or {})
         request = urllib.request.Request(url, headers=headers)
         try:
-            response = self._opener.open(request, timeout=timeout)
+            response = self._open(request, timeout)
         except (ssl.SSLError, urllib.error.URLError) as exc:
             # urllib wraps the SSLError in a URLError, so the handshake
             # failure arrives as a URLError whose reason is the SSL one.
@@ -1663,6 +1699,11 @@ class HttpClient:
             return self._fetch_via_curl(url, timeout, exc)
         headers = getattr(response, "headers", None)
         self.last_headers = dict(headers.items()) if headers is not None else {}
+        # Every Set-Cookie of the last reply (10 December 2026): last_headers
+        # keeps one per name, and the House's written-question returns need
+        # the page's cookies sent back with its token (src/pq_answers_ca.py).
+        get_all = getattr(headers, "get_all", None)
+        self.last_set_cookies = list(get_all("Set-Cookie") or []) if get_all else []
         geturl = getattr(response, "geturl", None)
         if geturl is not None and self._guards_alive():
             try:

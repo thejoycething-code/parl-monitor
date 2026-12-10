@@ -1012,3 +1012,29 @@ votaciones-ar-datasets does (`dip-vot-<id>`), skipping a vote another route
 holds at the same time. The listing of 5 December holds 1,783 vote ids, 115 of
 them in the 3892-4030 gap (15 May 2019 to late 2020); each page has the title,
 date, result, majority, totals and every deputy's name, bloc, province and vote.
+
+## Diputados actas emailed by the Chamber (10 December 2026)
+
+The Chamber answered our access request (Trabajo Especial 584, ex 516) on 9
+December 2026 by emailing all 95 roll-call actas of 2019 as the PDFs
+votaciones.hcdn.gob.ar publishes, and offered the later years once we confirm.
+The actas no other route held (15: 20 Nov 2019 and 20 Dec 2019, Ley de
+Solidaridad Social) are committed under `data/ar/hcdn-supplied/2019/`.
+`tools/ar_hcdn_supplied.py` stores them (key `dip-acta-<file stem>`, source_url
+the Chamber's acta URL) when `jobs/ar-wayback-votes-backfill.sh` runs on the
+Mini. Nothing is fetched from any hcdn.gob.ar host (AR4).
+
+- A vote is held when another route stored the same acta number at a time
+  within 3 minutes, as printed or three hours out. A time window alone is too
+  coarse, because a long sitting votes every few minutes.
+- The actas print both surnames and every given name ('SAND GIORASI, Nancy
+  Aracely'), where the roster has one of each ('SAND, NANCY'). When the usual
+  matcher finds no one, `loose_match` takes the one roster name whose surname is
+  the printed surname or its first word and which shares a given name. Where two
+  names fit, the acta's province decides; otherwise the name is left out
+  (matcher 2, 10 December 2026; files read under matcher 1 are read again).
+  Each December 2019 vote then holds 255 of 256 seats, the other seat being
+  vacant.
+- Later years: drop each emailed batch into `data/ar/hcdn-supplied/<year>/`,
+  keeping only files no route holds, list every received file in
+  `received.txt`, and run the job again.

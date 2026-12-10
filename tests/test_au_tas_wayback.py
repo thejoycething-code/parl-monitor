@@ -78,6 +78,19 @@ class HansardAndListingTests(unittest.TestCase):
         lc = [v for v in votes if v["house"] == "LC"]
         self.assertTrue(lc and all("/lc/" in v["url"].lower() or v["name"].lower().startswith("vop") for v in lc))
 
+    def test_the_search_engines_hansard_pdfs_are_candidates(self):
+        todo = W.candidates(W.parse_cdx(raw("isys-pdf.txt").decode("utf-8")))
+        self.assertEqual(sorted((v["house"], v["date"]) for v in todo.values()),
+                         [("HA", "2017-04-13"), ("HA", "2017-05-02")])
+        self.assertTrue(all(v["kind"] == "hansard" for v in todo.values()))
+        self.assertEqual(len(todo["HA-ha tuesday 2 may 2017.pdf"]["captures"]), 2)
+
+    def test_a_hansard_pdf_reads_across_its_page_breaks(self):
+        divs = W.hansard_pdf_divisions(raw("ha-hansard-2017-05-02-excerpt.txt").decode("utf-8"))
+        self.assertEqual([tally(d) for d in divs], [(21, 21, 3, 3), (14, 14, 10, 10)])
+        self.assertEqual([d["result"] for d in divs], ["Clause 5 agreed to.", "Clause 6 agreed to."])
+        self.assertIn(("Mr Street", "aye", True), divs[0]["votes"])
+
     def test_a_day_already_read_is_not_stored_twice(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         au_states_store.ensure_schema(conn)

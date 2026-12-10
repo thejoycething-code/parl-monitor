@@ -162,7 +162,7 @@ class PdfAnnex(unittest.TestCase):
     """A PDF Anexo III (25 November 2026, mx-annex-probe): read when it is not
     the proposiciones, a gap when it is."""
 
-    def run_day(self, title):
+    def run_day(self, title, pdf=None):
         conn = sqlite3.connect(":memory:")
         cs.ensure_schema(conn, ("mx",))
         issue = ('<a class="Anexo" href="/PDF/66/2026/jul/20260722-III.pdf">Anexo III</a> '
@@ -170,11 +170,11 @@ class PdfAnnex(unittest.TestCase):
         run = cs.Run("mx", conn, mock.Mock(), "2026-11-25", "2026-11-25",
                      mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
                      log=lambda *a: None)
-        client = mock.Mock()
+        client = mock.Mock(get_bytes=mock.Mock(return_value=b"%PDF"))
         with mock.patch.object(g.mxa, "anexos",
-                               return_value=[("III", "/PDF/66/2026/jul/20260722-III.pdf", title)]):
+                               return_value=[("III", "/PDF/66/2026/jul/20260722-III.pdf", title)]), \
+                mock.patch.object(g, "pdf_text", return_value=pdf or ""):
             g.read_proposiciones(run, client, {"2026-07-22": ("U", issue)})
-        client.get_bytes.assert_not_called()
         return conn, run
 
     def test_other_contents_are_read_not_a_gap(self):
@@ -183,10 +183,87 @@ class PdfAnnex(unittest.TestCase):
         reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
         self.assertEqual(reads, [("prop/2026-07-22", "Anexo III is not proposiciones", 0)])
 
-    def test_pdf_proposiciones_stay_a_gap(self):
+    def test_pdf_proposiciones_unrecognised_stay_a_gap(self):
         conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados")
         self.assertEqual(run.gaps, 1)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_record_reads").fetchone()[0], 0)
+
+    def test_pdf_proposiciones_are_read(self):
+        # 10 December 2026: the PDF-only anexos read through pypdf.
+        conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados",
+                                 pdf=PdfAnexo.TEXT)
+        self.assertEqual(run.gaps, 0)
+        reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
+        self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF)", 2)])
+
+
+    def test_pdf_without_proposiciones_is_read(self):
+        conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados",
+                                 pdf=PdfAnexo.NONE)
+        self.assertEqual(run.gaps, 0)
+        reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
+        self.assertEqual(reads, [("prop/2026-07-22", "Anexo III (PDF): no proposiciones", 0)])
+
+
+class MissingGroupPage(unittest.TestCase):
+    """10 December 2026: a group page that will not download leaves the day
+    owed; 2023-09-19, marked read before this, is asked once more."""
+
+    def run_(self, conn):
+        return cs.Run("mx", conn, mock.Mock(), "2026-12-10", "2026-12-10",
+                      mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
+                      log=lambda *a: None)
+
+    def client(self, fail):
+        def get(url, feed, slug):
+            if fail and slug.endswith("III-3"):
+                raise g.FetchError(url, feed, slug, 3, "timeout")
+            return b"<html></html>"
+        return mock.Mock(get_bytes=mock.Mock(side_effect=get))
+
+    def read_day(self, conn, fail):
+        run = self.run_(conn)
+        issue = '<a href="/Gaceta/65/2023/sep/20230919-III.html">Anexo III</a> Proposiciones'
+        with mock.patch.object(g, "proposiciones_anexo",
+                               return_value=("III", "/Gaceta/65/2023/sep/20230919-III.html", "Proposiciones")), \
+                mock.patch.object(g, "sub_pages", return_value=[
+                    ("III-1", "/Gaceta/65/2023/sep/20230919-III-1.html", "a"),
+                    ("III-3", "/Gaceta/65/2023/sep/20230919-III-3.html", "b")]):
+            g.read_proposiciones(run, self.client(fail), {"2023-09-19": ("U", issue)})
+        return run
+
+    def test_missing_page_is_partial(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.read_day(conn, fail=True)
+        self.assertEqual(run.gaps, 1)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "partial"))
+        self.read_day(conn, fail=False)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+
+    def test_old_read_of_the_listed_day_is_read_again(self):
+        # 10 December 2026, run 48666646234: read_proposiciones skipped it too.
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        self.run_(conn).read("prop/2023-09-19", "questions", "2023-09-19", "Anexo III", 10, 0, 0)
+        self.read_day(conn, fail=False)
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+
+    def test_old_read_of_the_listed_day_is_asked_again(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.run_(conn)
+        run.read("prop/2023-09-19", "questions", "2023-09-19", "Anexo III", 10, 0, 0)
+        run.read("prop/2023-09-18", "questions", "2023-09-18", "Anexo III", 3, 0, 0)
+        asked = []
+        with mock.patch.object(g.mxa, "LOOKBACK_DAYS", 0), \
+                mock.patch.object(g, "read_proposiciones",
+                                  side_effect=lambda r, c, d: asked.extend(d)), \
+                mock.patch.object(g, "proposiciones_anexo", return_value=("III", "h", "t")):
+            g.read_backlog(run, mock.Mock(get_bytes=mock.Mock(return_value=b"<html></html>")),
+                           mock.Mock(exhausted=lambda: False), floor="2023-09-18")
+        self.assertIn("2023-09-19", asked)
+        self.assertNotIn("2023-09-18", asked)
 
 
 class Backlog(unittest.TestCase):
@@ -349,6 +426,67 @@ class Wiring(unittest.TestCase):
     def test_edition_has_the_week_ahead(self):
         from src.editions import mx as ed
         self.assertIsNotNone(ed.COUNTRY.week_ahead)
+
+
+class PdfAnexo(unittest.TestCase):
+    """The PDF-only proposiciones anexos (10 December 2026)."""
+
+    TEXT = ("Gaceta Parlamentaria\n"
+            "Con punto de acuerdo, por el que se exhorta a la Secretaría de Salud a garantizar "
+            "la atención materna,\na cargo de la diputada Ana López Pérez, del Grupo "
+            "Parlamentario de Morena.\n"
+            "La que suscribe somete a consideración la siguiente proposición sobre el aborto.\n"
+            "Proposición con punto de acuerdo, relativo a la infraestructura carretera, suscrita "
+            "por el diputado Luis Gómez, del Grupo Parlamentario del PAN.\n"
+            "El suscrito expone las carreteras.\n")
+
+    def test_split_at_each_heading_with_asker_and_party(self):
+        got = g.pdf_proposiciones(self.TEXT, "2023-07-21", "https://x/a.pdf")
+        self.assertEqual(len(got), 2)
+        self.assertEqual(got[0]["asker"], "Ana López Pérez")
+        self.assertEqual(got[0]["party"], "Morena")
+        self.assertIn("aborto", got[0]["text"])
+        self.assertNotIn("carreteras", got[0]["text"])
+        self.assertEqual(got[1]["party"], "PAN")
+
+    # From the real 2020-03-26 IV and 2018-10-15 I PDFs (pypdf text, trimmed).
+    CONTENTS = ("GacetaParlamentaria\n"
+                "Año XXIII Palacio Legislativo de San Lázaro, jueves 26 de marzo de 2020 Número 5487-IV\n"
+                "Jueves 26 de marzo\nCONTENIDO\nProposiciones\n"
+                "Con punto de acuerdo, a fin de exhortar al gobierno\nfederal a modificar el reglamento, "
+                "a cargo del diputado Alejandro Viedma\nVelázquez, del Grupo Parlamentario de Morena\n"
+                "Con punto de acuerdo, a fin de exhortar al gobierno\nfederal a adoptar medidas, "
+                "suscrita por los\ndiputados René Juárez Cisneros y Héctor Yunes\nLanda e integrantes "
+                "del Grupo Parlamentario del\nPRI\n"
+                "3\n11\nPase a la página 2\nAnexo IV\n"
+                "Gaceta Parlamentaria Jueves 26 de marzo de 2020\n"
+                "Con punto de acuerdo, para exhortar a la Profeco a\nvigilar los precios, a cargo de la\n"
+                "diputada Ana Laura Bernal Camarena, del Grupo\nParlamentario del PT\n"
+                "Efemérides\nCon motivo del 30 de marzo, a cargo de la diputada X, del Grupo\n"
+                "Parlamentario del PT\n"
+                "59\n65\n1 \n \nPROPOSICIÓN CON PUNTO DE ACUERDO PARA EXHORTAR\n"
+                "Con punto de acuerdo, para exhortar a la Secretaria de Hacienda, a cargo de Z, del "
+                "Grupo Parlamentario de Morena.\n")
+    NONE = ("GacetaParlamentaria\nLunes 15 de octubr e\nCONTENIDO\nAcuerdos\n"
+            "De la Junta de Coordinación Política, relativo al procedimien-\nto a seguir\n"
+            "Anexo I\nJunta de Coordinación Política\n")
+
+    def test_contents_list_is_read(self):
+        got = g.pdf_proposiciones(self.CONTENTS, "2020-03-26", "u")
+        self.assertEqual(len(got), 3)
+        self.assertEqual((got[0]["asker"], got[0]["party"]), ("Alejandro Viedma Velázquez", "Morena"))
+        self.assertEqual((got[1]["asker"], got[1]["party"]),
+                         ("René Juárez Cisneros y Héctor Yunes Landa", "PRI"))
+        self.assertEqual((got[2]["asker"], got[2]["party"]), ("Ana Laura Bernal Camarena", "PT"))
+        self.assertTrue(got[2]["text"].startswith("Con punto de acuerdo, para exhortar a la Profeco"))
+
+    def test_contents_without_proposiciones(self):
+        self.assertEqual(g.pdf_contents(self.NONE), (True, False, []))
+        self.assertEqual(g.pdf_proposiciones(self.NONE, "2018-10-15", "u"), [])
+
+    def test_no_heading_is_nothing(self):
+        self.assertEqual(g.pdf_proposiciones("Programa de trabajo de la comisión", "2023-07-21", "u"), [])
+        self.assertEqual(g.pdf_text(b"not a pdf"), "")
 
 
 if __name__ == "__main__":

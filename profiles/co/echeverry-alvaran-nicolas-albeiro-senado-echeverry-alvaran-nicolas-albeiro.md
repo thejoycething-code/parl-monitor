@@ -16,8 +16,8 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
-| 11 Dec 2024 | no | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
-| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 11 Dec 2024 | no | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No rejected the conciliation report on the bill allowing divorce by the sole will of either spouse (read by the free session judge) | marriage and family, tier 1 |
+| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against passing the bill allowing divorce by the sole will of either spouse in the Senate (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

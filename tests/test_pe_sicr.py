@@ -148,5 +148,123 @@ class ListTests(unittest.TestCase):
         self.assertTrue(got[0]["url"].endswith("/Apleno/6133/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf"))
 
 
+
+class MarkMisreadTests(unittest.TestCase):
+    """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
+
+    def test_misread_marks(self):
+        z = pe_sicr.zone_position
+        for text, want in (("SIT +++", "SI"), ("SI+2+", "SI"), ("Si HH", "SI"), ("SE ++", "SI"),
+                           ("i++", "SI"), ("+44", "SI"), ("Ny-===", "NO"), ("MO. --=", "NO"),
+                           ("NI =>", "NO"), ("us", "AUS"), ("AbDSst.", "ABST")):
+            self.assertEqual(z(text), want, text)
+
+    def test_still_unread(self):
+        z = pe_sicr.zone_position
+        for text in ("aer", "Qs", "2.", "SE", "+", "---", "NA"):
+            self.assertIsNone(z(text), text)
+
+    def test_lowercase_group_and_rule_ink(self):
+        words = [{"text": t, "x": x} for t, x in (("sP", 100), ("AZURIN", 300), ("LOAYZA,", 450),
+                                                  ("ALFREDO", 600), ("SI", 1060), ("+++", 1120))]
+        cell = pe_sicr.parse_cell(words, width=3400)
+        self.assertEqual((cell["bancada"], cell["name_raw"], cell["position"]),
+                         ("SP", "AZURIN LOAYZA, ALFREDO", "SI"))
+
+
+
+class SidewaysScanTests(unittest.TestCase):
+    """10 December 2026: 2022-2023 pages scanned on their side read as noise;
+    turned 270 degrees, the 21 December 2022 vote page reads and adds up."""
+
+    def test_the_turned_page_adds_up(self):
+        rec = page("vote-2022-12-21-p3")
+        self.assertEqual((rec["kind"], len(rec["cells"]), rec["date"]), ("vote", 130, "2022-12-21"))
+        self.assertTrue(pe_sicr.adds_up(rec))
+
+    def test_a_page_read_as_nothing_is_turned_and_read_again(self):
+        from unittest import mock
+        sv = tool
+        with open(os.path.join(FIX, "vote-2022-12-21-p3.tsv"), encoding="utf-8") as fh:
+            good = fh.read()
+        turned = []
+        with mock.patch.object(sv.ocr, "page_images", return_value=[(1, [("p.jpg", b"sideways")])]), \
+                mock.patch.object(sv.ocr, "rotated", side_effect=lambda d, n, deg: turned.append(deg) or b"T%d" % deg), \
+                mock.patch.object(sv.ocr, "image_tsv",
+                                  side_effect=lambda d, *a, **k: good if d == b"T270" else "level\tpage\n"):
+            got = sv.read_pdf(b"%PDF", workers=1)
+        self.assertEqual(turned, [270])
+        self.assertEqual(got[0][1]["kind"], "vote")
+
+    def test_redo_reads_a_file_that_gave_no_vote(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, divisions, read_at) VALUES "
+                     "('u0', 'congreso', 0, '2026-12-09'), ('u5', 'congreso', 5, '2026-12-09')")
+        self.assertTrue(tool.file_done(conn, "u0"))
+        self.assertFalse(tool.file_done(conn, "u0", redo_untrusted=True))
+        self.assertTrue(tool.file_done(conn, "u5", redo_untrusted=True))
+
+
+
+class InferOneTests(unittest.TestCase):
+    """10 December 2026: one unread cell proven from the printed totals."""
+
+    def vote(self, positions, **totals):
+        cells = [{"bancada": "FP", "name_raw": "SOCIO{0}, ANA".format(i), "position": p}
+                 for i, p in enumerate(positions)]
+        t = {code: 0 for code in pe_sicr.TOTALS}
+        t.update(totals)
+        return {"kind": "vote", "cells": cells, "totals": t, "unread": sum(1 for p in positions if not p)}
+
+    def test_one_covered_cell_one_short_column(self):
+        rec = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        self.assertFalse(pe_sicr.adds_up(rec))
+        self.assertEqual(pe_sicr.infer_one(rec), (7, "AUS"))
+
+    def test_anything_looser_stays_flagged(self):
+        two = self.vote(["SI"] * 5 + ["AUS"] + [None, None], SI=6, AUS=2)
+        lost = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=None, AUS=3)
+        two_cols = self.vote(["SI"] * 6 + ["AUS"] + [None], SI=5, NO=1, AUS=2)
+        short_cells = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=4)
+        noname = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        noname["cells"][7]["name_raw"] = "DE LA REGA"
+        for rec in (two, lost, two_cols, short_cells, noname):
+            self.assertIsNone(pe_sicr.infer_one(rec))
+
+    def test_stored_trusted_and_flagged(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        rec = self.vote(["SI"] * 5 + ["AUS"] * 2 + [None], SI=5, AUS=3)
+        rec.update(date="2025-04-16", time="12:01", record="1-2-3", subject="X")
+        key, ok = tool.store_vote(conn, rec, 6, "u", 2021, tool.rc.load_taxonomy(),
+                                  tool.rc.empty_watchlist(), [], "2026-12-10", {})
+        self.assertTrue(ok)
+        self.assertEqual(conn.execute("SELECT counts_match FROM pe_divisions").fetchone()[0], 1)
+        rows = conn.execute("SELECT name_raw, position, inferred FROM pe_votes WHERE inferred=1").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("SOCIO7, ANA", "AUS", 1)])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM pe_votes WHERE inferred IS NULL").fetchone()[0], 7)
+
+
+
+class UndatedVoteTests(unittest.TestCase):
+    """10 December 2026: a vote whose header went unread takes its file's date."""
+
+    def test_backfilled_from_the_file(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
+                     "VALUES ('u', 'congreso', '2024-10-17', 0, 1, '2026-12-09')")
+        conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, source_url, counts_match) "
+                     "VALUES ('k', 'congreso', NULL, 'u', 1)")
+        n = conn.execute(
+            "UPDATE pe_divisions SET date = (SELECT f.uploaded FROM pe_vote_files f WHERE f.url = "
+            "pe_divisions.source_url) WHERE date IS NULL AND source_url IN (SELECT url FROM pe_vote_files "
+            "WHERE uploaded IS NOT NULL)").rowcount
+        self.assertEqual(n, 1)
+        self.assertEqual(conn.execute("SELECT date FROM pe_divisions").fetchone()[0], "2024-10-17")
+        self.assertIn("rec[\"date\"] = f[\"date\"]", open(tool.__file__).read())
+
+
 if __name__ == "__main__":
     unittest.main()

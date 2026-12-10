@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (89)
 
 Recorded positions (89): “Afirmativo” 74, “En Contra” 15.
 By area (every vote): abortion: “Afirmativo” 13, “En Contra” 3; sex-based rights: “En Contra” 3, “Afirmativo” 2; parental rights and education: “Afirmativo” 13, “En Contra” 2; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 16, “En Contra” 5; marriage and family: “Afirmativo” 26, “En Contra” 5; prostitution and trafficking: “Afirmativo” 19, “En Contra” 2; organ donation: “Afirmativo” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -22,8 +22,8 @@ The latest 20:
 | 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
 | 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
 | 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
-| 14 May 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 | abortion |
-| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 | marriage and family |
+| 14 May 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al literal a) del numeral 2 del artículo 1°. | prostitution and trafficking |
 | 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida a los literales a) y b) del numeral 3 del artículo 1°. | prostitution and trafficking |
 | 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al numeral 2 del artículo 2°, salvo la referida al inciso segundo del artículo 6° bis del decreto… | prostitution and trafficking |

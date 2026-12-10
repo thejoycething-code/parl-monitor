@@ -134,6 +134,8 @@ def zone_position(text):
     AUS, 'tE' LE): a wrong one cannot pass the guard, which counts every
     category against its printed total."""
     t = re.sub(r"\s+", "", fold(text or "")).lstrip("\"'`.,:;")
+    if re.fullmatch(r"[iI]?[+4H]{2,3}\W*", t) and "+" in t:
+        return "SI"                                  # 'i++', '+44': the marks alone
     t = re.sub(r"^[\W_]+(?=\w)", "", t)          # '—5I+++': a rule's dash before the mark
     if not t:
         return None
@@ -146,6 +148,21 @@ def zone_position(text):
         return "ABST"
     if re.fullmatch(r"\*{2,3}", t):
         return "PRES"
+    # 10 December 2026, from the 2021-26 votes that did not add up: the
+    # mark's tail misread ('SIT+++', 'SI+2+', 'Si HH', 'SE++'), or the
+    # letters lost and only the marks left ('i++', '++4' SI; 'Ny-===',
+    # 'MO.--=', 'NI=>' NO), or the first letter lost ('us' AUS).
+    if re.fullmatch(r"[S5$][I1LT!|E]?T?[+4HI2*:\-5]*", u) and re.search(r"[+4H]", u[1:]) \
+            and len(re.findall(r"[+4H]", u)) >= 2 or u == "SIT":
+        return "SI"
+    if re.fullmatch(r"[NM][A-Z0-9();.:]{0,3}[-=~_<>]+\W*", u) and re.search(r"[-=]", u):
+        return "NO"
+    if re.fullmatch(r"N[O0]M{1,3}\W*", u):
+        return "NO"                                  # 'NO mm': the dashes read as m's
+    if re.fullmatch(r"U[S5]\W*", u):
+        return "AUS"
+    if re.fullmatch(r"AB.{0,3}ST\W*", u):
+        return "ABST"
     if re.fullmatch(r"[S5$][I1LT!|]?[+4H\W]*", u) and ("+" in u or "4" in u or re.fullmatch(r"[S5$][I1LT!|]\W*", u)):
         return "SI"
     if re.fullmatch(r"N[O0QGD][-=~_'\W]*", u) or re.fullmatch(r"M[O0][-=~_]+\W*", u):
@@ -174,7 +191,11 @@ def parse_cell(words, width=None):
         return None
     toks = [w["text"] for w in words]
     bancada = None
+    while len(words) > 2 and re.fullmatch(r"[\W_]{1,3}", toks[0]):
+        words, toks = words[1:], toks[1:]          # '|', '—': a rule's ink before the group
     first = toks[0].strip(".:;,'")
+    if len(first) <= 3 and first.isalpha() and first != first.upper():
+        first = first.upper()                      # 'sP', 'pp' (10 December 2026)
     if CODE.match(first) and len(words) > 1:
         bancada = first
     if width and bancada:
@@ -247,6 +268,10 @@ def parse_page(tsv):
                 if "," not in (p["name_raw"] or "") and not p["position"]:
                     continue        # the seal's ink beside the last rows; a member lost
                                     # here leaves the cells short of the totals
+                if not p["position"] and (not p["bancada"] or (p["name_raw"] or "").endswith(",")):
+                    continue        # the seal's words with a comma ('ARE DE LA REGA,'),
+                                    # 10 December 2026: no group and no mark; a member
+                                    # lost so leaves the cells short too, so not trusted
                 if p["position"] is None and p["name_raw"] and presiding_name and kind == "vote":
                     # The presiding member is printed with '***' (not voting), which
                     # the scan rarely keeps legible: known by the header's name.
@@ -361,6 +386,37 @@ def tally(rec):
             k = "SR" if c["position"] == "PRES" else c["position"]
             out[k] = out.get(k, 0) + 1
     return out
+
+
+def infer_one(rec):
+    """(index, position) of the one cell a vote leaves unread when the totals
+    prove it, else None (10 December 2026). Chris's rulings: a vote one name
+    short of the Clerk's count is trusted with that member's position flagged,
+    and "positions proven from attendance + totals are scored, flagged; merely
+    probable ones are not scored" (the Dominican actas, 19 November). Proven
+    here means all of: a vote, exactly one unread cell (a named member under
+    the seal, usually the last of the list), every printed total read, the
+    cells numbering their sum, and the read positions short of the totals by
+    exactly one in exactly one category and matching in every other. Two
+    unread cells, a lost total or any other difference: None."""
+    if rec.get("kind") != "vote" or not rec.get("cells") or not rec.get("totals"):
+        return None
+    unread = [i for i, c in enumerate(rec["cells"]) if not c["position"]]
+    if len(unread) != 1 or not rec["cells"][unread[0]].get("name_raw") \
+            or "," not in rec["cells"][unread[0]]["name_raw"]:
+        return None
+    printed = rec["totals"]
+    if any(printed.get(code) is None for code in TOTALS):
+        return None
+    if len(rec["cells"]) != sum(printed[code] for code in TOTALS):
+        return None
+    t = tally(rec)
+    if any(k not in TOTALS for k in t):
+        return None
+    short = [code for code in TOTALS if printed[code] - t.get(code, 0) != 0]
+    if len(short) != 1 or printed[short[0]] - t.get(short[0], 0) != 1:
+        return None
+    return unread[0], short[0]
 
 
 def adds_up(rec):

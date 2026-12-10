@@ -6,8 +6,10 @@
   * a recording: upload/get-captions -> a signed link to its English captions (the player's own Download
     Captions button). The captions roll, each cue repeating the lines before it, so they are unrolled to words
     first. The recordings themselves (upload/get -> outputs/<id>/Default/HLS/out.m3u8 or MP4/out_1080.mp4) are
-    refused here by the host's CloudFront (403, in a browser too, 8 December 2026), so file_clips.mi_floor
-    answers in words: the stretch found, and the file asked for;
+    refused outside the United States by the host's CloudFront (403 from the UK and a UK exit, the file from a
+    US exit: a country rule, 10 December 2026), so they are fetched through the US in-country route
+    (config/geo_routes.yaml, docs/geo-routes.md) when it is up; without it file_clips.mi_floor answers in
+    words: the stretch found, and the file asked for;
   * the speech: the President's recognition in the captions ("The President recognizes Senator Bellino"), the
     American handover src/es_youtube.turns_en reads by default.
 
@@ -23,6 +25,8 @@ USER = "61b3adc8124d7d000891ca5c"                    # the Michigan Senate's Cas
 SEARCH = "https://8o1rav21mb.execute-api.us-west-2.amazonaws.com/production/search-videos"
 PAGE = "https://cloud.castus.tv/vod/misenate/video/%s"
 API = "https://imd0mxanj2.execute-api.us-west-2.amazonaws.com"
+# The recordings' host (upload/get's payload), US-only: routed through GEO_PROXY_US.
+MEDIA = "https://dlttx48mxf9m3.cloudfront.net/outputs/%s/Default/MP4/out_1080.mp4"
 CHAMBERS = {"us-mi-sen": "Michigan Senate"}
 
 
@@ -60,6 +64,30 @@ def recordings(day, post=_post):
 def captions_url(vid, post=_post):
     got = (post(API + "/upload/get-captions", {"file": {"_id": vid}, "user": {"_id": USER}}) or {}).get("response") or {}
     return got.get("payload") if got.get("success") else None
+
+
+def media_url(vid, post=_post):
+    """The recording's MP4, as the player's own upload/get names it (MEDIA's shape when it gives none)."""
+    got = (post(API + "/upload/get", {"file": {"_id": vid}, "user": {"_id": USER}}) or {}).get("response") or {}
+    url = ((got.get("payload") or {}).get("data") if got.get("success") else None) or ""
+    return url if url.startswith("https://") else MEDIA % vid
+
+
+def routed(vid=None):
+    """True when the recordings' host has its US route up here (GEO_PROXY_US set)."""
+    from src import geo_routes
+    return bool(geo_routes.proxy_for(MEDIA % (vid or "x")))
+
+
+def fetch_stretch(vid, lo, hi, out_path, ffmpeg, post=_post):
+    """[lo, hi] seconds of the recording, through the US route (ffmpeg_env(url=...) gives ffmpeg the proxy)."""
+    from src import be_video
+    url = media_url(vid, post)
+    from src import geo_routes
+    if not geo_routes.proxy_for(url):
+        raise ValueError("the Michigan Senate's recordings answer only from the United States, and no US route "
+                         "is up here")
+    be_video.fetch_stretch(url, lo, hi, out_path, ffmpeg)
 
 
 def unrolled(vtt):

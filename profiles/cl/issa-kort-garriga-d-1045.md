@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (112)
 
 Recorded positions (112): “Afirmativo” 70, “En Contra” 38, “Abstención” 4.
 By area (every vote): abortion: “Afirmativo” 7, “En Contra” 5, “Abstención” 1; assisted dying: “Afirmativo” 6, “En Contra” 2; sex-based rights: “En Contra” 26, “Afirmativo” 12, “Abstención” 2; parental rights and education: “Afirmativo” 3, “En Contra” 2; free speech and civil liberties: “Afirmativo” 4, “En Contra” 2; religious freedom: “Afirmativo” 2, “En Contra” 1; marriage and family: “Afirmativo” 30, “Abstención” 1; prostitution and trafficking: “Afirmativo” 10, “En Contra” 6; organ donation: “Afirmativo” 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -33,12 +33,12 @@ The latest 20:
 | 9 Sep 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protecció… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death (read by the free session judge) | assisted dying, tier 1 |
 | 1 Sep 2021 | Abstención | not known (no militancia covers the day) | Boletín N° 14074-34 | abortion |
 | 17 Aug 2021 | Afirmativo | not known (no militancia covers the day) | Boletín N° 14159-11 Proposición de la Comisión Mixta recaída en el proyecto de ley, iniciado en moción, que “Establece un estándar especial… | abortion, tier 2 |
-| 17 Dec 2020 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 · **watched** | assisted dying |
-| 17 Dec 2020 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
-| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13757-07 Artículo único en los términos propuestos por la Comisión de Constitución, Legislación, Justicia y Reglamento en su pri… | assisted dying |
-| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13757-07 Artículo único en los términos propuestos por la Comisión de Constitución, Legislación, Justicia y Reglamento en su seg… | assisted dying |
+| 17 Dec 2020 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed passing the whole bill giving people with terminal and incurable illness the right to choose medical help to hasten death (read by the free session judge) | assisted dying |
+| 17 Dec 2020 | En Contra | not known (no militancia covers the day) | Boletín N° 7736-11 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed the whole bill giving people with terminal and incurable illness the right to choose medical help to hasten death (read by the free session judge) | assisted dying |
+| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13757-07 Artículo único en los términos propuestos por la Comisión de Constitución, Legislación, Justicia y Reglamento en su pri… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13757-07 Artículo único en los términos propuestos por la Comisión de Constitución, Legislación, Justicia y Reglamento en su seg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13853-13 Indicación de la Comisión de Hacienda, para agregar un nuevo artículo transitorio. | assisted dying |
-| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13853-13 | assisted dying |
+| 2 Dec 2020 | Afirmativo | not known (no militancia covers the day) | Boletín N° 13853-13 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 
 92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

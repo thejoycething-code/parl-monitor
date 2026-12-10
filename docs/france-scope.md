@@ -609,3 +609,35 @@ Chris, 23 October 2026: bring France to the UK's "Written questions and governme
 - **Who sits now**: `fr_members` (current = 1) joined by department name and number; about 67 seats' sitting deputy is not the 2024 winner (substitutes of ministers, by-elections), and the pages say so. By-elections are not in the Ministry's general-election results and are not shown.
 - **When**: each year is read once by the France weekly; after that the step only re-stamps `fr_seat_events` (Data health watches it; the results tables are EXEMPT). `jobs/deploy-tracker.sh` reads them `--if-empty`. A new general election needs its resources added to `src/fr_seat_results.py`.
 - **Nuances and blocs**: `src/fr_parties.py`. Nuances are the Ministry's for each election (FN and REM in 2017, NUP in 2022, UG and UXD in 2024), never relabelled; the seat page's chart groups them into six blocs, our grouping, not the Ministry's.
+
+## The 14th legislature's speeches, from its sitting pages (10 December 2026)
+
+The open-data comptes rendus (/dyn/opendata/CRSANR5L..) start with the 15th;
+the 14th's (2012-2017) answer 404. Every sitting of the 14th has its compte
+rendu intégral as a page, www.assemblee-nationale.fr/14/cri/<session>/<page>.asp,
+listed by its session's index (17 sessions, ordinary and extraordinary).
+`tools/fr_chamber.py --only speeches --term 14` reads them through
+`src/fr_cri14.py`, which handles both layouts (2012-2016 iso-8859-1, 2016-17
+XHTML). The rules are the later legislatures':
+
+- consecutive paragraphs by one speaker are one speech;
+- the chair's turns and stage directions are left out;
+- the debate is the level-1 point, or "Questions au Gouvernement: <question>";
+- a deputy's fiche number is their acteur id (PA<n>).
+
+Stored like any speech, with doc ids `CRI14-<session>-<page>`, the page as
+the url, and each sitting read once. The site's robots.txt Crawl-delay of
+30 s is honoured, so the roughly 1,800 sittings take several nightly runs of
+the history backfill (fr speeches, period leg-14). A live check read three
+sittings of 1-2 October 2012: 1,418 speeches, 2 on our ground.
+
+**Sittings where only the chair spoke (10 December 2026).** Five of the
+14th's sittings have no member's speech:
+- the opening of the 2013-14, 2014-15 and 2015-16 sessions;
+- the close of the July 2016 extraordinary session;
+- 6 December 2016, adjourned when a new government was named.
+
+The parser leaves the chair out, so they read as empty. They were recorded
+as gaps, which kept leg-14 from ever showing as done. Such a page is now read
+with no speech to keep. A page with neither a member's speech nor the chair
+is still a gap.

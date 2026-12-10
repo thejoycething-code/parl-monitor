@@ -1,0 +1,119 @@
+# In-country routes for geo-blocked parliament sites
+
+**Rule (Chris, 10 December 2026, project instructions):** a geographic
+(country-only) block on a public parliamentary site may be routed around with a
+VPN or proxy in that country. It does not extend to bot checks, CAPTCHAs, WAF
+challenges, logins or IP blocks aimed at us. Free routes first; Chris decides
+any spending.
+
+## How a host qualifies
+
+`tools/geo_probe.py` asks each host in `config/geo_probe_hosts.tsv` once from
+three places: our own connection (UK), a Tor exit in the UK (same country,
+different address), and a Tor exit in the host's own country. Verdicts:
+
+| verdict | meaning | action |
+|---|---|---|
+| geo | UK and UK exit refused; home exit got a real page, no challenge | route it |
+| ip-block | UK exit answered, our address did not | left alone |
+| challenge | a challenge page on any route | left alone |
+| open | answers us directly now | nothing needed |
+| down-everywhere | home exit failed too | recheck later; may need another in-country route |
+
+Only "geo" hosts go into `config/geo_routes.yaml` (a host covers its
+subdomains). Anything that shows a challenge through the route later is a
+refusal like any other: the fetcher records the gap and stops.
+
+## The route
+
+- `tools/geo_tor.sh` runs one Tor per country (`ExitNodes {cc}`,
+  `StrictNodes 1`, data in `~/pm-tor/<cc>`): SocksPort 9150+i, HTTPTunnelPort
+  9250+i, i = ar 0, us 1, mx 2, it 3, es 4, ca 5, au 6, ve 7, ni 8, gb 9.
+  Argentina's (9150/9250) is shared with the HCDN collector.
+- `tools/mini_run.sh` runs `geo_tor.sh ensure` before every job and exports
+  `GEO_PROXY_<CC>=127.0.0.1:<HTTPTunnelPort>` for each exit that is up.
+  `GEO_ROUTES=0` in `~/runner/settings` turns it off.
+- `src/http.py` sends a routed host's requests through that proxy with
+  CONNECT (TLS end to end, verified against the real host); same honest
+  User-Agent, throttle, retry and raw archive. Without the variable the host
+  is asked directly, as before. A client built with its own opener (the
+  Mexican collectors', for the Chamber's missing intermediates) is routed
+  only when it passes `route_context=` (its TLS context); without it the
+  first routed Mini run asked SITL directly (10 December 2026).
+- ffmpeg, curl and yt-dlp children: `ffmpeg_env(url=...)` adds the proxy as
+  `http_proxy`/`https_proxy` for a routed URL.
+- Tor is slow (a few seconds a request) and its exits change; keep requests
+  at the normal per-host pace. Where a country has no Tor exits, the
+  fallback is GitHub's US runners (US hosts only, minutes permitting) or a
+  paid in-country VPN, which needs Chris's go.
+
+## Probe results (10 December 2026, the Air)
+
+Routed (geo): Illinois (ilga.gov), the Ohio Channel, Ohio House, Ohio Senate,
+Michigan Legislature, www.senate.gov (Akamai "Access Denied" from both UK
+routes, the real page from a US exit: a country rule, not a challenge),
+gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), and on a recheck the same day cronica.diputados.gob.mx (the Crónica, read by tools/mx_chamber.py) and web.diputados.gob.mx (UK and UK exit time out, the Mexican exit gets the page; micrositios.diputados.gob.mx:4001 answers 403 from the UK and times out from Mexico, so it is not routed), the Durango Congress
+(Wordfence geo page), the Puebla state gazette, the Abruzzo regional council.
+
+Left alone (challenge or WAF on every route, including in-country): North
+Carolina (Cloudflare), the Mexican Senate (403 challenge; redirect loop from
+Mexico), ACT and NT (Cloudflare), Western Australia (Azure WAF from Australia
+too), aph.gov.au (WAF from the UK; the Australian exit failed on TLS).
+
+Open from the UK now (old notes out of date): Florida Senate, NY Open
+Legislation (key still needed), bases.cortesaragon.es, alumbria.it (refuses
+Tor exits), asambleanacional.gob.ve.
+
+Down from every route, a retry included: Idaho (US exit: Apache 403), Massachusetts,
+New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both), Georgia web
+services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
+and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
+exits themselves, so an in-country non-Tor connection might still answer:
+that would need a paid VPN (Chris's call).
+
+No Tor exits: Argentina, Venezuela, Nicaragua.
+
+Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
+verdicts above rest on the pages the sites served.
+
+## What uses the routes
+
+- **US weekly**: the Senate half runs on the Mini when senate.gov answers
+  through the US route; GitHub only when it does not. Michigan's check goes
+  through the route; New Jersey and Massachusetts still send the states half
+  to GitHub.
+- **Mexico weekly**: with the Chamber answering through the Mexican route, the
+  Mini queues `tools/mini_run.sh mx-collect` and does the work itself
+  (MX_ON_MINI=0 for the old GitHub dispatch).
+- **Clips**: Ohio's House and Senate from The Ohio Channel (src/oh_channel.py:
+  the API through src/http.py, the MP4 cut and any hearing through
+  `ffmpeg_env(url=...)`, in src/be_video.py and src/heard.py). Illinois
+  (ilga.gov) has no recordings online, live only: attached files.
+- **Regional agendas** (10 December 2026): Durango's Congress
+  (`src/regional_agendas/mx.py`, "dgo": the gaceta tables and each gaceta's
+  contents) and the Abruzzo council (`src/regional_agendas/it.py`, "abr":
+  the convened sittings and their convocations) are read through the
+  Mexican and Italian routes; neither showed a challenge. Abruzzo's bills
+  come from its bill app, iter.crabruzzo.it, which answers the UK directly
+  (tools/it_regions.py).
+- Everything through `src/http.py` (state readers, agendas, clips via
+  `ffmpeg_env(url=...)`) follows the routes with no change.
+
+## What the routes filled
+
+- **Mexico member photos** (10 December 2026): the Diputados photo route in
+  `src/member_photos.py` was held because only GitHub reached SITL. It now
+  reads each sitting deputy's curricula page through the Mexican route and
+  takes the photo it names (the number is not the dipt). The Mini's
+  member-photos run picks it up; nothing to install.
+- **Mexico registers stay a gap**: the declaraciones are on
+  www.diputados.gob.mx (a 79-byte stub through the Mexican exit, down on
+  every route) and senado.gob.mx (a challenge). Not routed.
+- **Michigan Senate recordings** (10 December 2026): the Castus archive's
+  CloudFront (dlttx48mxf9m3.cloudfront.net) answered 403 from the UK and a UK
+  exit and the MP4 (206, real bytes) from a US exit, no challenge: routed to
+  us, and file_clips.mi_floor now returns a request the lane fetches.
+- **Left alone on the same probe**: the New York Assembly's Granicus
+  (nystateassembly.granicus.com robots.txt: `User-agent: *` / `Disallow: /`,
+  so its media was not asked; its clips are barred for advocacy anyway),
+  insession.idaho.gov (times out from the UK, a UK exit and a US exit).

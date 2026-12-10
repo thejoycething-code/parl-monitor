@@ -26,10 +26,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (426)
+## Votes on our ground (427)
 
-Recorded positions (426): “ABSENT” 363, “NO” 31, “YES” 29, “ABSTAIN” 3.
-By area (every vote): abortion: “ABSENT” 16, “YES” 5, “NO” 4; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 108, “NO” 20, “YES” 6, “ABSTAIN” 2; free speech and civil liberties: “ABSENT” 122, “YES” 9, “NO” 4; religious freedom: “ABSENT” 7, “YES” 7, “NO” 1; marriage and family: “ABSENT” 117, “YES” 10, “NO” 3, “ABSTAIN” 1; surrogacy and embryology: “ABSENT” 5, “YES” 1; organ donation: “ABSENT” 1; watched only: “ABSENT” 7.
+Recorded positions (427): “ABSENT” 364, “NO” 31, “YES” 29, “ABSTAIN” 3.
+By area (every vote): abortion: “ABSENT” 16, “YES” 5, “NO” 4; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 108, “NO” 20, “YES” 6, “ABSTAIN” 2; free speech and civil liberties: “ABSENT” 122, “YES” 9, “NO” 4; religious freedom: “ABSENT” 8, “YES” 7, “NO” 1; marriage and family: “ABSENT” 117, “YES” 10, “NO” 3, “ABSTAIN” 1; surrogacy and embryology: “ABSENT” 5, “YES” 1; organ donation: “ABSENT” 1; watched only: “ABSENT” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 60, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -37,6 +37,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 4 Dec 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 2; on: Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr 3150, 3387 i 3387-A) -…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=71&NrGlosowania=22) · bill's areas | religious freedom, tier 1 |
 | 3 Dec 2026 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowyw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=29) · bill's areas | marriage and family, tier 2 |
 | 3 Dec 2026 | ABSENT | PiS (at the vote) | [wniosek mniejszości 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=28) · bill's areas | marriage and family, tier 2 |
 | 3 Dec 2026 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=70&NrGlosowania=27) · bill's areas | marriage and family, tier 2 |
@@ -56,9 +57,8 @@ The latest 20:
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawki nr 6 i 8; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=240) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
-| 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 2; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=237) | parental rights and education, tier 2 |
 
-406 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 2666 recorded vote(s) (2666 absent), 2025-12-04 to 2026-12-04.
+- **Plenary votes** (derived): cast a vote in 0 of 2678 recorded vote(s) (2678 absent), 2025-12-04 to 2026-12-04.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
