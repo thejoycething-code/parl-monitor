@@ -76,7 +76,7 @@ WRITTEN_QUESTION = "184"
 PAGE = 25
 ES_PACE_S = 3.0
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
-ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV"}
+ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI"}
 
 
 def iso(dmy):
