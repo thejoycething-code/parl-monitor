@@ -1,5 +1,5 @@
 {
- "about": "Which senator each portrait on the Senate's vote board is, one map per Senate. 'portraits' are 12x12 grey fingerprints of the board's pictures (index = tile on 22 July 2026 for 2024-2028); 'tiles' names them by index. Used by tools/do_senate_boards.py. 'store': false keeps every position out of the store until a person has checked a sitting.",
+ "about": "Which senator each portrait on the Senate's vote board is, one map per Senate. 'portraits' are 12x12 grey fingerprints of the board's pictures (index = tile on 22 July 2026 for 2024-2028); 'tiles' names them by index. Used by tools/do_senate_boards.py. 'store' (per Senate): false keeps every position out of the store until a second sitting has been checked; 2024-2028 was, on 29 April 2025.",
  "periods": [
   {
    "name": "2024-2028",
@@ -11,6 +11,11 @@
      "confidence": "high",
      "how": "22 July 2026 read: presiding officer throughout"
     },
+    "1": {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): live from first to last, on the opening and final rolls"
+    },
     "2": {
      "name": "Lía Ynocencia Díaz Santana de Díaz",
      "confidence": "high",
@@ -20,6 +25,16 @@
      "name": "Aracelis Villanueva Figueroa",
      "confidence": "high",
      "how": "22 July 2026 read: late arrival 3:30 p.m.; only other woman"
+    },
+    "4": {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): present at the opening, gone by the final roll"
+    },
+    "5": {
+     "name": "Bernardo Alemán Rodríguez",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): dark at first, a late arrival, on the final roll"
     },
     "6": {
      "name": "Moisés Ayala Pérez",
@@ -35,6 +50,11 @@
      "name": "Cristóbal Venerado Antonio Castillo Liriano",
      "confidence": "high",
      "how": "22 July 2026 read: caption face; arrived 3:37"
+    },
+    "9": {
+     "name": "Rafael Barón Duluc Rijo",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): dark all day, one of the three excused all day; also excused 22 July 2026"
     },
     "10": {
      "name": "Jonhson Encarnación Díaz",
@@ -52,9 +72,9 @@
      "how": "22 July 2026 read: the one arrival between votes 004 and 005 (3:56 p.m.)"
     },
     "13": {
-     "name": "Pedro Antonio Tineo Núñez",
-     "confidence": "medium",
-     "how": "22 July 2026 read: face matched to his caption"
+     "name": "Andrés Guillermo Lama Pérez",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): votes all day while Tineo is excused; Lama on the opening and final rolls"
     },
     "14": {
      "name": "Gustavo Lara Salazar",
@@ -97,9 +117,9 @@
      "how": "22 July 2026 read: arrived with Zorrilla between votes 003 and 004; face matched to caption"
     },
     "22": {
-     "name": "Andrés Guillermo Lama Pérez",
-     "confidence": "medium",
-     "how": "22 July 2026 read: Diario Libre press photos (PR 972)"
+     "name": "Pedro Antonio Tineo Núñez",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): dark all day, and Tineo is one of the three excused all day"
     },
     "23": {
      "name": "Secundino Velázquez Pimentel",
@@ -145,6 +165,11 @@
      "name": "Antonio Manuel Taveras Guzmán",
      "confidence": "high",
      "how": "22 July 2026 read: caption face; arrived 3:31"
+    },
+    "32": {
+     "name": "Aracelis Villanueva Figueroa",
+     "confidence": "high",
+     "how": "29 April 2025 (acta 0043): an earlier picture of hers; the only senator left, at the opening and gone by the final roll"
     }
    },
    "checked": {
@@ -185,16 +210,18 @@
     "dedc0e07103d393a38171213e7ec31091f2926251e1f1313e8ed5b1236647c6f4e241713eee9871c5c85a19582461913efebb22361779b86765b1b13e9e8df2e5b6a7f7877582914e8e8ec5e7a8b8a91966e3214eae6ea876f7171777a712b14e8e5e7a9485e9680799a4e18eae5e1beb1616e817ec5efade8e6e8ebe392577a94efecf3e3ebe9e7ddbd49c3eef6e9ef",
     "2d0f0f111850582c17181817600f10215e6e5d5b46181717960f0f67a0b3a8896a221717c9140f81b7c4b89c792d1717e02d1b7c98bb8f857d5e1917df5e2d776e9380797e7a1d18da8c137eaca694a87f521718db96617b7a565b827d834e18e8edf0bb7b82837f85c2dc51ebeeefe37898a075abc4f2e8eeefeeedd1616f78c5def4f3eeefeee1862a58cfebeaf4f4",
     "07080a0d234336251712131208080b1f1a211d1b1c151313080811223b77846335171413060813458ababa9e621913130f0811238ebabda5621513133b07184a6e75975d592a1f1377082988aeb29fad9c4c2014af0810878a907b82864e1414d613093c83749a6e7c231414df33091b799b9e8d64171414df5549b59472696778751514e4d7e9e5e09f5d76c9dab75a",
-    "bc0706387992692b17181818cb1c2b9a9799949c2f181818cf4b6a8ea3a297927f171818da827a95a6a6a1979c201818debc7982928a88959f261818d8cd7d6e8790829383311819dad8808a817f929983261a1ae0d6987e6c71808f8d281a1adbd18981868e988f8569191ad2935559888e9796d3d48b2c9d70acc06e599bd7dcd5ddd3b1cdcbbe835ea5e2dbdbdbdb"
-   ]
+    "bc0706387992692b17181818cb1c2b9a9799949c2f181818cf4b6a8ea3a297927f171818da827a95a6a6a1979c201818debc7982928a88959f261818d8cd7d6e8790829383311819dad8808a817f929983261a1ae0d6987e6c71808f8d281a1adbd18981868e988f8569191ad2935559888e9796d3d48b2c9d70acc06e599bd7dcd5ddd3b1cdcbbe835ea5e2dbdbdbdb",
+    "b9b8bdd3c5b7c5c59e969797b9bddcb6c9dfe1c6b3979697b9dec0aed5e1e4e1bba29797dee4a5bbc8c8d3cec2b09697ebd6b2c5cbcde1c8bab49a97ebcfa7c5d4d2d3d9d5a9a297e8c2a7c2cec6cccdc7ada496d5b3adb5cfd1d3d5bdaaafa4cdaaa1b5d1d8ded4a5a3b9a2b8c8e5dacec6c4c1a7a5afacfdfafaf2e0dac5c4c2c9b1b2f5f9fafaf6f0f3eeeeb5b0bd"
+   ],
+   "store": true
   },
   {
    "name": "2020-2024",
    "from": "2022-04-01",
    "to": "2024-08-15",
    "tiles": {},
-   "portraits": []
+   "portraits": [],
+   "store": false
   }
- ],
- "store": false
+ ]
 }

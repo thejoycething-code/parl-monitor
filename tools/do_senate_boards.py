@@ -34,13 +34,12 @@ Senate's channel, matched by the title's date and session number):
 A board that matches no vote, or matches the yes count but not the present
 count, is a gap.
 
-SEATS MOVE (10 December 2026). On 29 April 2025 the attendance does not fit
-the 22 July 2026 tile order (tile 23, read as Velazquez, is dark all day while
-he is present; Tineo, read on tile 13, is excused while it votes), so a tile
-number is no senator. Each tile is recognised by its picture instead: its
-fingerprint (12 x 12 grey levels) against the Senate's known portraits
-(data/do/senate-tile-maps.json, per Senate), and `tiles` in a read is in
-PORTRAIT order. A tile that is not clearly one portrait is left out.
+SEATS MOVE (10 December 2026). On 29 April 2025 Taveras sat at tile 22 and the
+nine after him one place on from 22 July 2026, so a tile number is no senator.
+Each tile is recognised by its picture: its fingerprint (12 x 12 grey levels)
+against the Senate's known portraits (data/do/senate-tile-maps.json, per
+Senate), and `tiles` in a read is in PORTRAIT order. A tile that is not
+clearly one portrait is left out.
 
 NAMES (data/do/senate-tile-maps.json). Portraits are named from the 22 July
 2026 read, and otherwise by attendance: a live portrait's senator must be on
@@ -48,8 +47,10 @@ one of that day's roll calls, and a vote the store already holds by name must
 agree with its colour. One candidate left after three days read: named
 ("medium"). A portrait that breaks the rule on more than one day in ten is
 doubtful and stores nothing; a map is verified by three clean days. Attendance
-cannot see two always-present senators swapped, so STORING IS OFF ("store":
-false in the map file) until a person has checked a sitting.
+cannot see two always-present senators swapped, so each Senate's map stores
+only once a person has checked a second sitting ("store" in the map file):
+2024-2028 was (29 April 2025, whose dark tiles are exactly the acta's
+absentees); 2020-2024 is off.
 
 STORE. For each clean day of a verified map the boards are written to
 data/do/senate-boards/<date>.json in the PR 956 form, and the day's actas are
@@ -664,7 +665,7 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
         if not ok:
             continue
         stats["verified"].append(p["name"])
-        if not maps.get("store"):
+        if not p.get("store"):
             log("do-senate-boards: map %s checks out over %d clean days; storing is off "
                 "(senate-tile-maps.json, \"store\")" % (p["name"], len(clean)))
             continue

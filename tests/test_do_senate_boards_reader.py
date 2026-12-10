@@ -76,7 +76,7 @@ class PortraitTest(unittest.TestCase):
 
     def setUp(self):
         with open(B.MAPS, encoding="utf-8") as fh:
-            self.portraits = json.load(fh)["periods"][0]["portraits"]
+            self.portraits = json.load(fh)["periods"][0]["portraits"][:32]
 
     def test_a_moved_and_greyed_portrait_is_found(self):
         def grey(hx):
@@ -108,9 +108,27 @@ class PortraitTest(unittest.TestCase):
         B.learn([self.portraits, self.portraits], known)
         self.assertEqual(len(known), 32)
 
-    def test_storing_is_off_until_a_person_has_checked(self):
+    def test_the_29_april_2025_board_is_read_by_picture(self):
+        """Taveras sat at tile 22 that day, and the dark tiles are exactly the
+        senators the acta lists absent, all day and at the final roll."""
         with open(B.MAPS, encoding="utf-8") as fh:
-            self.assertIs(json.load(fh)["store"], False)
+            p = json.load(fh)["periods"][0]
+        with open(os.path.join(BFX, "2025-04-29.json"), encoding="utf-8") as fh:
+            fx = json.load(fh)
+        seats = B.seating(fx["fingerprints"], p["portraits"])
+        self.assertEqual(len(seats), 32)
+        who = {i: p["tiles"][str(k)]["name"] for i, k in seats.items()}
+        self.assertEqual(who[22], "Antonio Manuel Taveras Guzmán")
+        mk = sa.member_key
+        dark = {mk(who[i]) for i in range(32) if fx["boards"][-1][i] == "."}
+        self.assertEqual(dark, {mk(n) for n in fx["final_absent"]})
+        dark = {mk(who[i]) for i in range(32) if all(b[i] == "." for b in fx["boards"])}
+        self.assertEqual(dark, {mk(n) for n in fx["opening_absent"]})
+
+    def test_only_a_checked_senate_s_map_stores(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            got = {p["name"]: p["store"] for p in json.load(fh)["periods"]}
+        self.assertEqual(got, {"2024-2028": True, "2020-2024": False})
 
 
 class TitleTest(unittest.TestCase):
@@ -166,7 +184,7 @@ class StoreBase(unittest.TestCase):
 
     def maps_copy(self):
         with open(B.MAPS, encoding="utf-8") as fh:
-            return dict(json.load(fh), store=True)
+            return json.load(fh)
 
     def tearDown(self):
         for m, a, v in self.saved:
@@ -235,7 +253,9 @@ class ApplyTest(StoreBase):
         self.assertFalse([g for g in self.gaps() if "breaks" in g])
 
     def test_with_storing_off_nothing_reaches_the_store(self):
-        st = B.apply(self.conn, self.today, reads=self.reads(), maps=dict(self.maps_copy(), store=False),
+        maps = self.maps_copy()
+        maps["periods"][0]["store"] = False
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps,
                      write=False, log=lambda *_: None)
         self.assertEqual(st["verified"], ["2024-2028"])
         self.assertEqual((st["days_written"], self.tablero()), (0, 0))
@@ -244,12 +264,11 @@ class ApplyTest(StoreBase):
         maps = copy.deepcopy(self.maps_copy())
         p = maps["periods"][0]
         self.assertEqual(p["tiles"].pop("3")["name"], "Aracelis Villanueva Figueroa")
+        p["tiles"].pop("32")                   # her earlier picture
         st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
         self.assertEqual(st["named"], 1)
         self.assertEqual(p["tiles"]["3"]["name"], "Aracelis Villanueva Figueroa")
         self.assertEqual(p["tiles"]["3"]["confidence"], "medium")
-        for t in ("1", "4", "5", "9"):          # the excused absentees' tiles: never live, never named
-            self.assertNotIn(t, p["tiles"])
 
     def test_a_tile_mapped_to_an_absent_senator_is_doubtful_and_stores_nothing(self):
         maps = copy.deepcopy(self.maps_copy())

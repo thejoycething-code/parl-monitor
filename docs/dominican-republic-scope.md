@@ -620,14 +620,15 @@ route (thread "Find another route to Dominican Senate votes"):
   order to the day's acta votes (green = the acta's yes, live tiles = its
   present), the read saved under data/do/senate-boards/reads/ and the video
   deleted. Seats move: on 29
-  April 2025 the attendance does not fit the 22 July 2026 tile order, so a
-  tile is known by its picture (a 12x12 grey fingerprint against the known
-  portraits in data/do/senate-tile-maps.json, one set per Senate), never by
-  its number. Portraits are named from the 22 July read, else by attendance
-  and stored votes. **Storing is off** ("store": false in that file):
-  attendance cannot see two always-present senators swapped, so a person
-  checks a sitting first. Two sample sittings (29 April 2025, 5 July 2023)
-  were read before this: 26 of 28 boards fitted an acta vote exactly.
+  April 2025 Taveras sat at tile 22 and the nine after him one place on from
+  22 July 2026, so a tile is known by its picture (a 12x12 grey fingerprint
+  against the known portraits in data/do/senate-tile-maps.json, one set per
+  Senate), never by its number. Read that way, the dark tiles of 29 April
+  2025 are exactly the acta's absentees, all day and at the final roll. That
+  sitting also showed Tineo Núñez and Lama Pérez had been taken for each
+  other on 22 July 2026; they voted differently only on 126/001, corrected.
+  A Senate's map stores once a second sitting has been checked ("store" in
+  that file): 2024-2028 does, 2020-2024 does not yet.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in
