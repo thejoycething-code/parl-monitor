@@ -2329,3 +2329,26 @@ PV-9-<date>-RCV` lists its expressions; the English XML is
 (about 2 MB). Each `RollCallVote.Result` has the description, and
 `Result.For/Against/Abstention Number=` with members by `PersId`, which is
 the API's person id. tools/eu_rcv.py reads it.
+
+## Canada gap probes from the MacBook Air (10 December 2026)
+
+Raw listings: scratch/probe-20261210-canada/ on branch claude/probe-ca-1210.
+
+- **PEI Hansard links from web archives.** The Wayback Machine's CDX index
+  holds 663 docs.assembly.pe.ca dms links (76 Hansards, 1996 to 6 November
+  2025, scattered days; 1 Journal, whose live link answers 500). Common
+  Crawl's index adds none new (its CDX server answered 50x on most crawls).
+  The live server still serves a Hansard by its archived objectId. The 67
+  days from 2010 not yet listed went into config/prov_pe_hansard.yaml.
+  Archived House Records pages carry no dms links: their results load from
+  wdf.princeedwardisland.ca/legislative-assembly/services/api (not queried;
+  held for Chris).
+- **Federal written-question returns.** The answered pages no longer link
+  the Library of Parliament catalogue; the House shows a return in its own
+  viewer, whose text call refuses requests without the page's anti-forgery
+  token. Not read (held for Chris).
+- **British Columbia.** LIMS lists the 44th Parliament (start 26 October
+  2026) with no session yet; 43-2 ended 22 September 2026.
+- **Quebec 44-1.** Procès-verbaux from 1 December 2026; recorded divisions
+  are headed "Votes électroniques" (vote n° 1 to 3 on 4 December, n° 4 on
+  8 December), already read by src/ingest/prov_qc.py.
