@@ -241,6 +241,14 @@ def parse_period_votes(page):
     return (clean(label.group(1)) if label else None), out
 
 
+# The LXV's totals pages open with the office's letterhead in the same span
+# class as the title (raw archive, 13 November 2026): all 689 LXV votes were
+# stored titled "SECRETARÍA GENERAL SECRETARÍA DE SERVICIOS PARLAMENTARIOS
+# Dirección General de Apoyo Parlamentario" and classified on those words.
+HEADER = re.compile(r"(SECRETAR[IÍ]A GENERAL|SECRETAR[IÍ]A DE SERVICIOS PARLAMENTARIOS|"
+                    r"Direcci[oó]n General de Apoyo Parlamentario)\b", re.I)
+
+
 def parse_estadistico(page):
     """A vote's totals: {title, date, groups: {group: [6 ints]}, total: [6 ints],
     lists: [(partidot, group)]}. The columns are a favor, en contra,
@@ -250,9 +258,11 @@ def parse_estadistico(page):
     body = re.split(r"GRUPO PARLAMENTARIO", page, maxsplit=1, flags=re.I)
     head = body[0]
     title = date = None
-    for text in re.findall(r'<span class="Estilo61en\w*[^"]*"[^>]*>(.*?)</span>', head, flags=re.S):
+    # The LXV prints its title in a <td class="Estilo61enex1">, not a span.
+    for text in re.findall(r'<(?:span|td)\b[^>]*class="Estilo61en\w*[^"]*"[^>]*>(.*?)</(?:span|td)>',
+                           head, flags=re.S | re.I):
         text = clean(text)
-        if not text:
+        if not text or HEADER.match(text):
             continue
         if len(text) < 30 and iso_date(text):
             date = date or iso_date(text)
@@ -984,6 +994,39 @@ def relink(conn, gaceta, legislature=LEGISLATURE):
 
 # --- offline -------------------------------------------------------------------
 
+RETITLE_PATH = os.path.join(ROOT, "config", "mx-lxv-titles.json")
+
+
+def retitle(conn, tax=None, log=print, watch_path=None, path=RETITLE_PATH):
+    """Votes stored with the totals page's letterhead as their title get the
+    title read again from the raw archive (config/mx-lxv-titles.json) and are
+    classified again on it. Offline; once done, nothing matches. Returns how
+    many votes were retitled."""
+    try:
+        with open(path, encoding="utf-8") as handle:
+            titles = json.load(handle).get("titles", {})
+    except (OSError, ValueError):
+        return 0
+    done = 0
+    for key, vt, title, tabla in conn.execute(
+            "SELECT division_key, votaciont, title, gaceta_tabla FROM mx_divisions").fetchall():
+        fix = titles.get(key)
+        if not fix or not title or not HEADER.match(title):
+            continue
+        ini = ini_keys_for(conn, tabla)
+        own = classify(tax, fix["title"])
+        areas = division_areas(conn, own, ini, vt, watch_path)
+        conn.execute("UPDATE mx_divisions SET title=?, own_areas=?, areas=?, matched_terms=?, tier=? "
+                     "WHERE division_key=?",
+                     (fix["title"], mx_store.dumps(own.issue_areas), mx_store.dumps(areas),
+                      mx_store.dumps(own.matched_terms), own.tier, key))
+        done += 1
+    conn.commit()
+    if done:
+        log("mx-rollcalls: {0} vote(s) retitled from the raw archive and classified again".format(done))
+    return done
+
+
 def reclassify(conn, tax=None, log=print, watch_path=None):
     """Re-derive iniciativa areas, then vote areas, offline (after taxonomy-es
     lands or watchlist-mx changes). Iniciativas first: votes inherit."""
@@ -1065,6 +1108,7 @@ def main(argv=None):
               .format(len(periods), votes[0][0], est["date"], est["total"], len(est["lists"])))
         return 0
     conn = db.init_db(db.connect(args.db))
+    retitle(conn, tax)
     if args.reclassify:
         reclassify(conn, tax)
         summary(conn)

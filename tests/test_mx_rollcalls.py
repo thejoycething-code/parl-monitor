@@ -249,6 +249,44 @@ class Classification(unittest.TestCase):
             self.assertTrue(spec["areas"] and spec["why"])
 
 
+class LxvTitles(unittest.TestCase):
+    """10 December 2026: the LXV's totals pages print the letterhead in the
+    title's class and the title in a <td>; all 689 LXV votes were stored with
+    the letterhead as title."""
+
+    PAGE = ('<td><span class="Estilo61encdx">SECRETAR\u00cdA GENERAL <BR> SECRETAR\u00cdA DE SERVICIOS '
+            'PARLAMENTARIOS <BR> <b><i>Direcci\u00f3n General de Apoyo Parlamentario</i></b></span></TD>'
+            '<td class="Estilo61enex1" align="center">&nbsp;</td>'
+            '<td colspan=7 class="Estilo61enex1" align="center">DECRETO POR EL QUE SE REFORMA LA LEY '
+            'GENERAL DE SALUD, EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO</td>'
+            '<td class="textoNegro titulos">GRUPO PARLAMENTARIO</td>')
+
+    def test_letterhead_is_not_the_title(self):
+        est = mxr.parse_estadistico(self.PAGE)
+        self.assertTrue(est["title"].startswith("DECRETO POR EL QUE SE REFORMA LA LEY GENERAL DE SALUD"))
+
+    def test_shipped_titles_cover_the_lxv(self):
+        with open(mxr.RETITLE_PATH, encoding="utf-8") as handle:
+            titles = json.load(handle)["titles"]
+        self.assertEqual(len(titles), 689)
+        self.assertFalse(any(mxr.HEADER.match(t["title"]) for t in titles.values()))
+
+    def test_retitle_fixes_and_classifies_once(self):
+        conn = store()
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, title, "
+                     "positions, first_seen, last_seen) VALUES ('dip-65-9','diputados',65,9,"
+                     "'SECRETAR\u00cdA GENERAL SECRETAR\u00cdA DE SERVICIOS PARLAMENTARIOS',3,'d','d')")
+        path = watch_file("")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump({"titles": {"dip-65-9": {"title": "EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO",
+                                               "date": "2022-01-01"}}}, fh)
+        self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 1)
+        title, areas = conn.execute("SELECT title, areas FROM mx_divisions").fetchone()
+        self.assertEqual(title, "EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO")
+        self.assertEqual(json.loads(areas), [1])
+        self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 0)
+
+
 class Store(unittest.TestCase):
     def test_db_declares_and_creates_the_tables(self):
         conn = store()
