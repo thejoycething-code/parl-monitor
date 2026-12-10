@@ -14,7 +14,9 @@ kinds of archived record are read:
     dated by their own head, divisions by src/au_states_votes.parse_tas_votes;
   * the daily Hansard Word files the Parliament's search engine served
     ("HA Wednesday 26 October 2016.docx"; mostly 2014 to 2018), divisions by
-    the tas-votes reader's own parse_tas.
+    the tas-votes reader's own parse_tas, and the few daily Hansard PDFs the
+    older search engine served under www.../ParliamentSearch/isysquery/
+    ("HA Thursday 13 April 2017.pdf"), read as the Votes PDFs are.
 
 The Wayback CDX index lists the captures (one query per path); each file is
 read once, from its latest capture that serves (older captures, under any
@@ -61,8 +63,10 @@ QUERIES = (
     ("www.parliament.tas.gov.au/lc/proceedings/", r".*/[Vv]otes/.*\.pdf"),
     ("www.parliament.tas.gov.au/__data/assets/pdf_file/", r".*/[Vv]([Oo][Pp])?[-0-9.]+\.pdf"),
     ("search.parliament.tas.gov.au/search/isysquery/", r".*/(HA|LC)%20[A-Za-z]+day%20.*\.docx"),
+    ("www.parliament.tas.gov.au/ParliamentSearch/isysquery/", r".*/doc/(HA|LC)%20[A-Za-z]+day%20.*\.pdf"),
 )
-HANSARD_NAME = re.compile(r"^(HA|LC) [A-Za-z]+day (\d{1,2} [A-Za-z]+ \d{4})\.docx$")
+HANSARD_NAME = re.compile(r"^(HA|LC) [A-Za-z]+day (\d{1,2} [A-Za-z]+ \d{4})\.(?:docx|pdf)$")
+PAGE_FOOT = re.compile(r"(?m)^[ \t]*\d{1,4}[ \t]{5,}\d{1,2} [A-Z][a-z]+ \d{4}[ \t]*\n")
 VOTES_NAME = re.compile(r"^v(op)?[-0-9.]+\.pdf$", re.I)
 HOUSES = {"HA": "House of Assembly", "LC": "Legislative Council"}
 
@@ -86,10 +90,8 @@ def candidates(rows):
         path = urllib.parse.urlsplit(url).path
         name = urllib.parse.unquote(path.rsplit("/", 1)[-1])
         low = path.lower()
-        if name.lower().endswith(".docx"):
-            m = HANSARD_NAME.match(name)
-            if not m:
-                continue
+        m = HANSARD_NAME.match(name)
+        if m:
             item = {"kind": "hansard", "house": m.group(1), "date": votes.iso_dmy_words(m.group(2))}
         elif name.lower().endswith(".pdf") and ("/votes/" in low or VOTES_NAME.match(name)):
             if "not available" in name.lower():
@@ -118,6 +120,29 @@ def pdf_text(raw):
     out = subprocess.run([exe, "-layout", "-enc", "UTF-8", "-", "-"], input=raw, capture_output=True,
                          timeout=120, check=True)
     return out.stdout.decode("utf-8", "replace")
+
+
+def hansard_pdf_divisions(text):
+    """Divisions from a daily Hansard PDF's layout text (the search engine's
+    PDF copies, 2017): the Votes and Proceedings layout ("The House divided",
+    AYES/NOES columns), so parse_tas_votes reads it once the page footers
+    ("63   2 May 2017") that split a column are gone; each result is the first
+    line after its division that reads as one ("Motion negatived.")."""
+    text = PAGE_FOOT.sub("", text.replace("\f", ""))
+    text = re.sub(r"\n(?:[ \t]*\n){2,}", "\n\n", text)
+    divs = votes.parse_tas_votes(text)
+    lines = text.splitlines()
+    heads = [i for i, line in enumerate(lines) if votes.TASV_HEAD.search(line)]
+    if len(heads) == len(divs):
+        for d, i in zip(divs, heads):
+            if d.get("result"):
+                continue
+            for line in lines[i + 1:i + 60]:
+                s = line.strip()
+                if s and votes.TAS_RESULT.match(s):
+                    d["result"] = s
+                    break
+    return divs
 
 
 def read_files(conn):
@@ -171,7 +196,9 @@ def fetch(client, item, tries=MAX_CAPTURES):
 
 def read_one(conn, client, tax, item, today):
     raw = fetch(client, item)
-    if item["kind"] == "hansard":
+    if item["kind"] == "hansard" and item["name"].lower().endswith(".pdf"):
+        divs, date = hansard_pdf_divisions(pdf_text(raw)), item["date"]
+    elif item["kind"] == "hansard":
         divs, date = votes.parse_tas(votes.docx_body(raw)), item["date"]
     else:
         text = pdf_text(raw)
