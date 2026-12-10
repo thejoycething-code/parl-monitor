@@ -7,8 +7,8 @@ councils with a usable source, into it_reg_acts (src/it_store.py).
     python3 tools/it_regions.py --reclassify         # offline, after a taxonomy change
     python3 tools/it_regions.py --dry-run            # one read per council, store nothing
 
-Scoped, live-probed, in docs/italy-regions-scope.md. Six councils are read;
-the other fourteen are listed there with the reason (geo-blocked or timing
+Scoped, live-probed, in docs/italy-regions-scope.md. Seven councils are read;
+the other thirteen are listed there with the reason (geo-blocked or timing
 out from the UK, a robots.txt that refuses every agent, an Akamai refusal,
 search forms only).
 
@@ -46,6 +46,15 @@ search forms only).
        dated (statoCorrente). The records carry proponents' contact details
        and tax codes: they are never stored or archived; the raw archive
        holds a slimmed copy (tos_slim) with names, group and role only.
+  abr  Abruzzo (10 December 2026). The council's "Progetti di legge" app,
+       iter.crabruzzo.it/crabiterfo (answers the UK; only the council's main
+       site needs the Italian route): its "Ricerca per Legislatura - Anno"
+       asked by GET for each half-year of the legislature (number, title,
+       proponents), 25 a page; the next page lives in the server's session,
+       so the run keeps cookies (nothing between runs). The detail page of
+       the newest ABR_DETAILS bills dates them and names the committee in
+       charge; an older bill keeps the date and committee stored when it
+       was new. No status: the detail lists committee steps only.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -75,18 +84,20 @@ from __future__ import annotations
 import argparse
 import datetime
 import html
+import http.cookiejar
 import json
 import os
 import re
 import sys
 import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, it_store, rotation  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, tls_context  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 
 FEED = "it-regions"
@@ -101,8 +112,9 @@ REGIONS = {
     "mar": "Marche",
     "laz": "Lazio",
     "tos": "Toscana",
+    "abr": "Abruzzo",
 }
-ORDER = ("lom", "laz", "cam", "tos", "mar", "tn")
+ORDER = ("lom", "laz", "cam", "tos", "mar", "abr", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -159,6 +171,20 @@ TOS_KINDS = {"PDL": "Proposta di legge", "PDLS": "Proposta di legge statutaria",
              "PDD": "Proposta di deliberazione"}
 TOS_PAGE = 100           # honoured (probed 28 October 2026)
 TOS_MAX_PAGES = 20
+
+
+# Abruzzo (10 December 2026): the council's bill app; the legislature's id
+# in the app's own list (12 = XII, from 27 March 2024) and its first half-year.
+ABR_ITER = "https://iter.crabruzzo.it/crabiterfo/"
+ABR_SEARCH = (ABR_ITER + "showRicerca.do?criterioRicercaLegislatura.idLegislatura={0}"
+              "&criterioRicercaLegislatura.anno={1}&criterioRicercaLegislatura.semestre={2}"
+              "&action%3AricercaPerLegislatura=Cerca")
+ABR_NEXT = ABR_ITER + "continuaRicerca.do?criterioRicerca.pageNumber={0}"
+ABR_DETAIL = ABR_ITER + "mostraDettaglio.do?idAtto={0}"
+ABR_LEGISLATURE, ABR_LEG_ID, ABR_FIRST = "XII", 12, (2024, 1)
+ABR_MAX_PAGES = 8
+ABR_DETAILS = 15
+ABR_JUMP = 20
 
 
 # --- small helpers -------------------------------------------------------------
@@ -360,6 +386,81 @@ def parse_marche(page, leg=MAR_LEGISLATURE):
     return out
 
 
+def abr_halves(today, first=ABR_FIRST):
+    """(year, half) from the legislature's first half-year to today's."""
+    t = datetime.date.fromisoformat(today)
+    y, h, out = first[0], first[1], []
+    while (y, h) <= (t.year, 1 if t.month <= 6 else 2):
+        out.append((y, h))
+        y, h = (y, 2) if h == 1 else (y + 1, 1)
+    return out
+
+
+def parse_abruzzo(page, year, leg=ABR_LEGISLATURE):
+    """Bills from one page of the Abruzzo bill app's results (number, title,
+    proponents); the search's year is the bill's ('Progetto di legge n.
+    173/2026', as the council's convocations cite it)."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>\s*<td>(.*?)</tr>", page or "", re.S):
+        cells = re.findall(r"(?:^|<td>)(.*?)</td>", row, re.S)
+        link = re.search(r'href="mostraDettaglio\.do\?idAtto=(\d+)"', row)
+        num = re.match(r"\s*(\d+)\s*$", text(cells[0])) if cells else None
+        if not link or not num or len(cells) < 3:
+            continue
+        n = num.group(1)
+        out.append({
+            "key": "abr/{0}/pdl-{1}".format(leg, n), "region": "abr", "kind": "PDL",
+            "legislature": leg, "number": n,
+            "label": "Progetto di legge n. {0}/{1}".format(n, year),
+            "title": text(cells[1])[:800], "presented": None, "status": None,
+            "status_date": None, "initiative": text(cells[2]) or None, "committee": None,
+            "law": None, "subject": None, "url": ABR_DETAIL.format(link.group(1))})
+    return out
+
+
+def abr_this_legislature(acts):
+    """The rows of the legislature's first half-year that are its own: the
+    app's search for that half-year also lists the previous legislature's
+    last bills of the same months (XI's 389 to 398, February 2024, next to
+    XII's 1 to 15). A new legislature numbers from 1, so the run of numbers
+    from the smallest is kept and everything after a jump of more than
+    ABR_JUMP is dropped."""
+    keep, last = [], None
+    for a in sorted(acts, key=lambda a: int(a["number"])):
+        n = int(a["number"])
+        if last is not None and n - last > ABR_JUMP:
+            break
+        keep.append(a)
+        last = n
+    return keep
+
+
+def abr_next_page(page):
+    """The number of the results' next page, or None."""
+    m = re.search(r'class="nextPage"><a[^>]*href="continuaRicerca\.do\?criterioRicerca\.pageNumber=(\d+)"',
+                  page or "")
+    return int(m.group(1)) if m else None
+
+
+def parse_abruzzo_detail(page):
+    """(presented, committee) from a bill's detail page: 'Progetto di Legge
+    numero: 144 del 09/07/26', and the committee 'Merito' in the assignment
+    table."""
+    t = page or ""
+    m = re.search(r"numero:\s*\d+\s+del\s+(\d\d)/(\d\d)/(\d{2,4})", text(t))
+    presented = None
+    if m:
+        y = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
+        presented = "{0}-{1}-{2}".format(y, m.group(2), m.group(1))
+    committee = None
+    for row in re.findall(r"<tr>(.*?)</tr>", t, re.S):
+        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if len(cells) >= 2 and cells[1] == "Merito":
+            committee = re.sub(r"^[IVXL]+\s*-\s*", "", cells[0]) or None
+            break
+    return presented, committee
+
+
 def laz_list_url(endpoint, leg_id, page=None):
     """A Lazio list (page given) or its /count (page None)."""
     q = [("legislaturaId.in", leg_id)]
@@ -532,10 +633,13 @@ def store_act(conn, a, res, today):
         "areas, matched_terms, tier, first_seen, last_seen) "
         "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
         "ON CONFLICT(act_key) DO UPDATE SET kind=excluded.kind, number=excluded.number, "
-        "label=excluded.label, title=excluded.title, presented=excluded.presented, "
+        "label=excluded.label, title=excluded.title, "
+        # A source that dates only its newest acts (Abruzzo's detail pages)
+        # leaves an older act's date and committee as stored.
+        "presented=COALESCE(excluded.presented, it_reg_acts.presented), "
         "status=excluded.status, status_date=excluded.status_date, "
         "status_seen=excluded.status_seen, initiative=excluded.initiative, "
-        "committee=excluded.committee, law=excluded.law, subject=excluded.subject, "
+        "committee=COALESCE(excluded.committee, it_reg_acts.committee), law=excluded.law, subject=excluded.subject, "
         "url=excluded.url, areas=excluded.areas, matched_terms=excluded.matched_terms, "
         "tier=excluded.tier, last_seen=excluded.last_seen",
         (a["key"], a["region"], a["kind"], a.get("legislature"), a.get("number"), a.get("label"),
@@ -662,8 +766,35 @@ def fetch_toscana(client, log=print, budget=None):
     return acts, 0
 
 
+def fetch_abruzzo(client, log=print, budget=None, today=None):
+    acts = []
+    for year, half in abr_halves(today or datetime.date.today().isoformat()):
+        url, slug = ABR_SEARCH.format(ABR_LEG_ID, year, half), "abruzzo-{0}-{1}".format(year, half)
+        got_half = []
+        for page in range(1, ABR_MAX_PAGES + 1):
+            if budget is not None and budget.exhausted():
+                log(budget.disclose("Abruzzo pages", len(acts)))
+                return acts, 1
+            got = client.get_text(url, FEED, "{0}-p{1}".format(slug, page),
+                                  headers={"Accept": "text/html"})
+            got_half += parse_abruzzo(got, year)
+            nxt = abr_next_page(got)
+            if not nxt or nxt <= page:
+                break
+            url = ABR_NEXT.format(nxt)
+        acts += abr_this_legislature(got_half) if (year, half) == ABR_FIRST else got_half
+    newest = sorted(acts, key=lambda a: -int(a["number"]))[:ABR_DETAILS]
+    for a in newest:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Abruzzo bill pages", newest.index(a)))
+            return acts, 1
+        a["presented"], a["committee"] = parse_abruzzo_detail(client.get_text(
+            a["url"], FEED, "abruzzo-pdl-{0}".format(a["number"]), headers={"Accept": "text/html"}))
+    return acts, 0
+
+
 FETCH = {"lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
-         "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana}
+         "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo}
 
 
 def reclassify(conn, tax, watch_path=None):
@@ -702,7 +833,12 @@ def main(argv=None):
     # robots.txt asked on THIS run, per host, before any request
     # (src/robots_guard). A refusal raises RobotsRefused, a FetchError, so
     # the council becomes a "not read" gap below and the run goes on.
-    client = GuardedClient(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
+    # Cookies kept for the run: Abruzzo's next page of results lives in the
+    # server's session (fetch_abruzzo). Nothing is stored between runs. No
+    # host read here is behind an in-country route.
+    opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=tls_context()),
+                                         urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    client = GuardedClient(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
     today = datetime.date.today().isoformat()
     regions = args.region or list(ORDER)
     if args.dry_run:

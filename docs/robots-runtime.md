@@ -941,6 +941,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it | www.consiglio.marche.it (/attivita/assemblea/sedute/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/it | www.consiglio.provincia.tn.it (/attivita/convocazioni/Pages/Convocazioni-per-data.aspx) | scraper | yes | allowed; /opendata/ and /normattiva/ disallowed, not used |
 | regional_agendas/it | www.consiglioregionale.calabria.it (/, /portale/Istituzione/Commissioni/VisualizzaOdG) | scraper | yes | allowed |
+| regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
 | regional_agendas/it | Lombardia, Puglia (robots.txt Disallow: /), Basilicata (/consiglio-api disallowed), Veneto (Akamai 403) | - | yes | blocked, never bypassed |
 | regional_agendas/ca | www.ola.org (/en/legislative-business/house-documents/..., /en/ajax/calendar-month/<date>) | scraper | yes | only /*? disallowed; path URLs only |
 | regional_agendas/ca | www.assnat.qc.ca (/fr/travaux-parlementaires/calendrier-travaux.html[?Date=]) | scraper | yes | allowed; /json/ and /scripts/ disallowed and not used (so the calendar JSON is not read) |
@@ -986,7 +987,8 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/mx | www.congresochihuahua.gob.mx (/sesiones.php, /ordenDia.php) | scraper | yes | names search engines and AI bots only; others allowed |
 | regional_agendas/mx | www.congresoqroo.gob.mx (/agenda/, /ordenesdia/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/mx | www.cbcs.gob.mx (/, the Orden del Día category) | scraper | yes | robots.txt 404 (no rules) |
-| regional_agendas/mx | Puebla (Cloudflare), San Luis Potosí (Sucuri), Durango (Wordfence geo block), Campeche (robots.txt Disallow: /) | - | - | blocked, never bypassed; CDMX's certificate names another host (robots.txt unreadable, nothing fetched) |
+| regional_agendas/mx | congresodurango.gob.mx (/gacetas-de-la-lxx-legislatura/, /comision-permanente/, /Archivos/LXX/GACETAS/*.pdf), through the Mexican in-country route | scraper + PDF | yes | CONTRALORIA paths only disallowed |
+| regional_agendas/mx | Puebla (Cloudflare), San Luis Potosí (Sucuri), Campeche (robots.txt Disallow: /) | - | - | blocked, never bypassed; CDMX's certificate names another host (robots.txt unreadable, nothing fetched) |
 | regional_agendas/pl | bip.mazovia.pl (/pl/bip/sejmik/sesje-sejmiku/, /komisje-sejmiku/planowane-posiedzenia.html) | scraper | yes | allowed |
 | regional_agendas/pl | bip.slaskie.pl (/sejmik_wojewodztwa/sesje_sejmiku/projekty_uchwal/) | scraper | yes | allowed; slow host, 3 s |
 | regional_agendas/pl | bip.malopolska.pl (/api/menu/437636/articles, /api/articles/<id>) | the BIP app's JSON | yes | allowed (only admin and listed article pages disallowed) |

@@ -85,6 +85,13 @@ verdicts above rest on the pages the sites served.
 - **Mexico weekly**: with the Chamber answering through the Mexican route, the
   Mini queues `tools/mini_run.sh mx-collect` and does the work itself
   (MX_ON_MINI=0 for the old GitHub dispatch).
+- **Regional agendas** (10 December 2026): Durango's Congress
+  (`src/regional_agendas/mx.py`, "dgo": the gaceta tables and each gaceta's
+  contents) and the Abruzzo council (`src/regional_agendas/it.py`, "abr":
+  the convened sittings and their convocations) are read through the
+  Mexican and Italian routes; neither showed a challenge. Abruzzo's bills
+  come from its bill app, iter.crabruzzo.it, which answers the UK directly
+  (tools/it_regions.py).
 - Everything through `src/http.py` (state readers, agendas, clips via
   `ffmpeg_env(url=...)`) follows the routes with no change.
 

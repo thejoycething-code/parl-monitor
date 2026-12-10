@@ -12,6 +12,9 @@ and Toscana's (toscana_*.json, Iter legis) are rows read on 28 October 2026:
 Lazio's as served (the repetitive proponent arrays emptied), Toscana's
 slimmed by tos_slim, except toscana_pdl_raw.json, one record as served with
 every contact value, tax code and staff account replaced by "[redacted]".
+Abruzzo's (abruzzo_*.html, iter.crabruzzo.it) are pages read on 10 December
+2026: the two pages of results for the second half of 2026 (the second cut
+to its first four rows) and one bill's detail page, trimmed to the content.
 No network.
 """
 
@@ -393,6 +396,64 @@ def store():
 
 
 @unittest.skipUnless(os.path.exists(TAX), "config/taxonomy-it.yaml is missing")
+class AbruzzoTests(unittest.TestCase):
+    def test_rows(self):
+        acts = R.parse_abruzzo(fixture("abruzzo_2026_2_p1.html"), 2026)
+        self.assertEqual(len(acts), 25)
+        a = acts[0]
+        self.assertEqual((a["key"], a["label"], a["initiative"]),
+                         ("abr/XII/pdl-144", "Progetto di legge n. 144/2026", "Taglieri"))
+        self.assertTrue(a["title"].startswith("Istituzione e valorizzazione dei percorsi formativi"))
+        self.assertEqual(a["url"], R.ABR_DETAIL.format(6106))
+        self.assertIsNone(a["status"])
+        self.assertEqual(by_key(acts)["abr/XII/pdl-151"]["initiative"], "Giunta Regionale")
+
+    def test_the_next_page(self):
+        self.assertEqual(R.abr_next_page(fixture("abruzzo_2026_2_p1.html")), 2)
+        self.assertIsNone(R.abr_next_page(fixture("abruzzo_2026_2_p2.html")))
+
+    def test_the_detail_dates_and_names_the_committee(self):
+        self.assertEqual(R.parse_abruzzo_detail(fixture("abruzzo_detail_6106.html")),
+                         ("2026-07-09", "Quinta Commissione"))
+
+    def test_the_half_years_of_the_legislature(self):
+        self.assertEqual(R.abr_halves("2024-05-01"), [(2024, 1)])
+        self.assertEqual(R.abr_halves("2025-07-01")[-2:], [(2025, 1), (2025, 2)])
+
+    def test_pages_then_the_newest_details(self):
+        pages = [(R.ABR_SEARCH.format(12, 2024, 1), fixture("abruzzo_2026_2_p1.html")),
+                 (R.ABR_NEXT.format(2), fixture("abruzzo_2026_2_p2.html"))]
+        listed = (R.parse_abruzzo(fixture("abruzzo_2026_2_p1.html"), 2024)
+                  + R.parse_abruzzo(fixture("abruzzo_2026_2_p2.html"), 2024))
+        pages += [(a["url"], fixture("abruzzo_detail_6106.html")) for a in listed]
+        client = FakeClient(pages)
+        acts, gaps = R.fetch_abruzzo(client, today="2024-05-01")
+        self.assertEqual((len(acts), gaps), (29, 0))
+        dated = [a for a in acts if a["presented"]]
+        self.assertEqual(len(dated), R.ABR_DETAILS)
+        newest = sorted((int(a["number"]) for a in acts), reverse=True)[:R.ABR_DETAILS]
+        self.assertEqual(sorted(int(a["number"]) for a in dated), sorted(newest))
+        self.assertEqual(sum(1 for u in client.urls if "mostraDettaglio" in u), R.ABR_DETAILS)
+
+    def test_the_previous_legislatures_rows_are_dropped(self):
+        # The first half-year's search also lists XI's last bills (live, 10
+        # December 2026: 1 to 13 and 15, then 389 to 398).
+        rows = [{"number": str(n)} for n in list(range(1, 14)) + [15] + list(range(389, 399))]
+        self.assertEqual([a["number"] for a in R.abr_this_legislature(rows)],
+                         [str(n) for n in list(range(1, 14)) + [15]])
+
+    def test_an_older_bill_keeps_its_stored_date(self):
+        tax, wl = filt.load_taxonomy(TAX, country="it"), R.empty_watchlist()
+        conn = store()
+        a = R.parse_abruzzo(fixture("abruzzo_2026_2_p1.html"), 2026)[0]
+        a["presented"], a["committee"] = "2026-07-09", "Quinta Commissione"
+        R.store_all(conn, [a], tax, wl, "2026-07-12")
+        a = dict(a, presented=None, committee=None)
+        self.assertEqual(R.store_all(conn, [a], tax, wl, "2026-12-10")[3], 0)
+        self.assertEqual(conn.execute("SELECT presented, committee FROM it_reg_acts").fetchone(),
+                         ("2026-07-09", "Quinta Commissione"))
+
+
 class StoreTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

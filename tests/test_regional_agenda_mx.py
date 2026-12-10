@@ -1,7 +1,10 @@
 """Mexico's state congresses' forward agendas (src/regional_agendas/mx.py).
 Fixtures are live replies of 16 October 2026, trimmed (Quintana Roo's
 attendance lists dropped); Yucatán's orden del día PDF is kept as the text
-pypdf extracts. No network."""
+pypdf extracts. Durango's (dgo_*) are replies of 10 December 2026 through
+the Mexican in-country route (config/geo_routes.yaml): the two gaceta tables
+trimmed to their first rows, and the first five pages of gacetas 258 and 262
+as the text pypdf extracts. No network."""
 import os
 import sys
 import unittest
@@ -150,6 +153,56 @@ class QuintanaRooBcsTest(unittest.TestCase):
         read = mx.read_bcs(FakeClient(pages), ra.Ctx("2026-10-15", "2026-12-10"))
         self.assertEqual(len(read.items), 14)
         self.assertEqual(read.items[0]["meeting_id"], "bcs-9407")
+
+
+class DurangoTest(unittest.TestCase):
+    def test_gaceta_tables(self):
+        rows = mx.parse_dgo_gacetas(fx("dgo_gacetas.html"))
+        self.assertEqual(len(rows), 11)
+        self.assertEqual(rows[0], ("262", "2026-12-09",
+                                   mx.DGO + "/Archivos/LXX/GACETAS/ORDINARIO/GACETA262.pdf"))
+        self.assertEqual(rows[4][:2], ("258", "2026-12-08"))
+        perm = mx.parse_dgo_gacetas(fx("dgo_permanente.html"))
+        self.assertEqual(perm[0][:2], ("45", "2026-08-31"))       # 'Lunes, 31 de Agosto, 2026'
+
+    def test_contenido(self):
+        pts = mx.parse_dgo_contenido(fx("dgo_gaceta258.txt"))
+        self.assertEqual(len(pts), 21)
+        self.assertTrue(mx.is_routine(pts[0][1]))                   # the correspondence
+        self.assertIn("NIÑAS, NIÑOS Y ADOLESCENTES", pts[2][1])
+        self.assertIn("PROTECCIÓN INTEGRAL", pts[2][1])             # 'PROTECCIÓ N' joined
+        self.assertTrue(pts[14][1].endswith("TEPEHUANES, DGO., PARA EL EJERCICIO FISCAL 2027."))
+        self.assertEqual(pts[-1][1], "CLAUSURA DE LA SESIÓN.")
+        self.assertFalse(any(p[1].startswith(("CONTENIDO", "ORDEN DEL D")) for p in pts))
+        pts = mx.parse_dgo_contenido(fx("dgo_gaceta262.txt"))
+        self.assertEqual(len(pts), 4)
+        self.assertIn("PUNTOS CONSTITUCIONALES", pts[1][1])
+
+    def test_read_dgo(self):
+        pages = {mx.DGO_LISTS[0][0]: fx("dgo_gacetas.html"), mx.DGO_LISTS[1][0]: fx("dgo_permanente.html")}
+        texts = {}
+        for num, dated, pdf in mx.parse_dgo_gacetas(fx("dgo_gacetas.html"))[:5]:
+            pages[pdf] = num.encode()
+            texts[num.encode()] = fx("dgo_gaceta{0}.txt".format(num)) if num in ("258", "262") else ""
+        with mock.patch.object(mx, "pdf_text", side_effect=lambda raw: texts[raw]):
+            read = mx.read_dgo(FakeClient(pages), ra.Ctx("2026-12-08", "2027-01-31"))
+        self.assertEqual(read.gaps, [])
+        self.assertEqual(read.units, [ra.window("2026-12-08", "2027-01-31")])
+        by_mid = {}
+        for i in read.items:
+            by_mid.setdefault(i["meeting_id"], []).append(i)
+        self.assertEqual(sorted(by_mid), ["dgo-g258", "dgo-g259", "dgo-g260", "dgo-g261", "dgo-g262"])
+        self.assertEqual(len(by_mid["dgo-g258"]), 21)
+        self.assertEqual(len(by_mid["dgo-g262"]), 4)
+        self.assertEqual([(i["business"], i["detail"]) for i in by_mid["dgo-g259"]],
+                         [("", "Gaceta No. 259")])                  # no CONTENIDO read: a booked sesión
+        self.assertTrue(all(i["body"] == "Pleno" for i in read.items))
+
+    def test_a_gaceta_that_fails_keeps_the_others(self):
+        pages = {mx.DGO_LISTS[0][0]: fx("dgo_gacetas.html"), mx.DGO_LISTS[1][0]: fx("dgo_permanente.html")}
+        read = mx.read_dgo(FakeClient(pages), ra.Ctx("2026-12-09", "2027-01-31"))
+        self.assertEqual(len(read.gaps), 4)
+        self.assertEqual(read.units, [ra.meeting("dgo-g{0}".format(n)) for n in (262, 261, 260, 259)])
 
 
 class FailureTest(unittest.TestCase):
