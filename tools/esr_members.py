@@ -61,14 +61,17 @@ BULLETIN = {
               "every_days": 28, "robots": False},
 }
 CHANGES = os.path.join(ROOT, "config", "esr-member-changes.yaml")
-# region -> (deputy position item, first day of the current legislature): Wikidata, the fallback
+# region -> (deputy position item, first day of the current legislature): Wikidata, the fallback.
+# Election days of the legislatures elected since 2023 (10 December 2026): Extremadura 21 December 2025,
+# Aragon 8 February 2026, Castilla y Leon 15 March 2026, Andalucia 17 May 2026; the old dates kept the
+# previous legislature's deputies as current.
 WIKIDATA = {
     "es-ib": ("Q28137076", "2023-05-28"), "es-pv": ("Q28778415", "2024-04-21"),
     "es-ga": ("Q43198218", "2024-02-18"), "es-nc": ("Q60226157", "2023-05-28"),
-    "es-ex": ("Q22999968", "2023-05-28"), "es-vc": ("Q21609684", "2023-05-28"),
-    "es-cl": ("Q22998960", "2022-02-13"), "es-ri": ("Q45901806", "2023-05-28"),
-    "es-an": ("Q20177806", "2022-06-19"), "es-as": ("Q63760146", "2023-05-28"),
-    "es-ar": ("Q42407451", "2023-05-28"),
+    "es-ex": ("Q22999968", "2025-12-21"), "es-vc": ("Q21609684", "2023-05-28"),
+    "es-cl": ("Q22998960", "2026-03-15"), "es-ri": ("Q45901806", "2023-05-28"),
+    "es-an": ("Q20177806", "2026-05-17"), "es-as": ("Q63760146", "2023-05-28"),
+    "es-ar": ("Q42407451", "2026-02-08"),
 }
 
 
