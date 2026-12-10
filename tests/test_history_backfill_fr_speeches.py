@@ -52,6 +52,12 @@ class FranceSpeechesTests(unittest.TestCase):
 class FourteenthTests(unittest.TestCase):
     """The 14th's sitting pages (10 December 2026), two real pages cropped."""
 
+    def test_a_sitting_where_only_the_chair_spoke(self):
+        raw = fixture("20170071.asp")                   # 6 December 2016: a new government
+        self.assertEqual(fr_cri14.parse(raw), ("2016-12-06", []))
+        self.assertTrue(fr_cri14.chair_only(raw))
+        self.assertFalse(fr_cri14.chair_only(b"<html><body>Erreur 404</body></html>"))
+
     def test_the_2012_layout(self):
         date, items = fr_cri14.parse(fixture("20130100-cropped.asp"))
         self.assertEqual(date, "2012-12-18")
