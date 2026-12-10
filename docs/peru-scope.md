@@ -573,3 +573,24 @@ archived; a file read is listed in `pe_vote_files` and skipped next time.
 cd ~ && PERIOD=2021 JOB_TIMEOUT=14400 nohup ~/runner/parl-monitor/tools/mini_run.sh \
   pe-votes-backfill >> ~/runner/logs/pe-votes-backfill.log 2>&1 &
 ```
+
+### The 2021-2026 Congress's members (10 December 2026, branch `pe-congress-roster`)
+
+The SICR records print names only, and the store held no member of the
+single-chamber Congress, so the first 2021-26 run linked none of its 1,296
+printed names. `tools/pe_congress_roster.py` takes the period's members from
+the Congress's own bill register: every author of a congressional proposal
+('NNNN/YYYY-CR') in SPLey for perParId 2021 (14,864 proposals, 140 members,
+replacements included). They are stored in pe_members (chamber 'congreso',
+period '2021-2026'). Then `--relink` links each stored vote's printed name to
+exactly one of them, or leaves it as printed (a gap). The rule:
+accent-folded surnames, the printed given names among the member's in order
+(the last possibly cut short or an initial), V/W and I/T read alike on both
+sides (Tesseract's two confusions here), and a stray leading bancada code
+dropped. Measured on the first run's 136,578 positions: 98.9% link, and every
+linked variant checked belongs to its member. SPLey holds 2021 onward only;
+2016-21 needs another official list before its votes can be linked.
+`jobs/pe-votes-backfill.sh` runs it after each 2021 read.
+
+SPLey now answers 400 to pages over 100 rows; `tools/pe_rollcalls.py` pages
+by 100 (it asked for 1,000).

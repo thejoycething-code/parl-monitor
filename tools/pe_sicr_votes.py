@@ -56,6 +56,7 @@ from src import db, ocr, pe_sicr, pe_store  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import pe_rollcalls as rc  # noqa: E402
+import pe_congress_roster as roster  # noqa: E402
 
 FEED = "pe-sicr-votes"
 CHAMBER = "congreso"
@@ -116,8 +117,13 @@ def read_pdf(raw, workers=4):
         return sorted(pool.map(one, pages), key=lambda x: x[0])
 
 
-def member_index(conn):
-    """Every stored member, either chamber: [(key, surname, given, bancada)]."""
+def member_index(conn, period=None):
+    """The period's Congress members (tools/pe_congress_roster.py) when it has a
+    roster; otherwise every stored member, either chamber. [(key, surname, given, bancada)]."""
+    if period in roster.PERIODS:
+        got = roster.roster_index(conn, period)
+        if got:
+            return got
     out = []
     for key, name, bancada in conn.execute("SELECT member_key, name, bancada FROM pe_members"):
         s, g = rc._surname_given(name or "")
@@ -161,7 +167,7 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
     if not trusted:
         return key, False
     for c in rec["cells"]:
-        mkey = rc.resolve_member(members, c["name_raw"])
+        mkey = roster.resolve(members, c["name_raw"])
         if not mkey:
             unmatched[c["name_raw"]] = unmatched.get(c["name_raw"], 0) + 1
         conn.execute("INSERT OR REPLACE INTO pe_votes (division_key, name_raw, member_key, bancada, "
@@ -180,7 +186,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
         db.record_gap(conn, FEED, "SICR lists no record for the {0} Congress".format(period), today)
         return {}, 1, True
     tax, wl = rc.load_taxonomy(), rc.empty_watchlist()
-    members = member_index(conn)
+    members = member_index(conn, period)
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]

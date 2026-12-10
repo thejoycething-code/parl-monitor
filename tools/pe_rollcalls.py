@@ -13,7 +13,7 @@ SOURCES, all open and keyless:
     and status ride in the post's class list as taxonomy slugs.
   * Proyectos de ley: the Sistema de Proyectos de Ley's own JSON API,
     `api.congreso.gob.pe/spley-portal-service/proyecto-ley/lista-con-filtro`
-    (POST, offset paging, 1,000 rows a page accepted). One list per chamber
+    (POST, offset paging, 100 rows a page: larger pages answer 400 since December 2026). One list per chamber
     code: S (Senado), D (Diputados), C (the Congress as a whole, and the
     whole of every period before 2026).
   * Votes: the plenary vote records are PDFs in each chamber's WordPress
@@ -67,7 +67,7 @@ BUDGET_S = 2400.0
 HIDDEN_AREAS = (11,)   # migration is collated, never campaigned
 
 SPLEY = "https://api.congreso.gob.pe/spley-portal-service/proyecto-ley/lista-con-filtro"
-PAGE_SIZE = 1000
+PAGE_SIZE = 100     # 10 December 2026: SPLey answers 400 to any page over 100 rows
 CHAMBER_CODES = {"S": "senado", "D": "diputados", "C": "congreso"}
 SITES = {"senado": ("https://senado.congreso.gob.pe", "senador"),
          "diputados": ("https://diputados.congreso.gob.pe", "diputado")}
