@@ -667,3 +667,23 @@ On the 16 April 2025 record, 8 of 36 votes are now trusted (2 before), 7 of
 them with one inferred position. ZETA CHUNGA is inferred AUS each time, which
 agrees with the attendance page. The other 28 have two to six covered cells
 and stay flagged.
+
+### 2006-2016: the older form (10 December 2026)
+
+The 2011-16 (262 files) and 2006-11 (38 files, November 2010 on) records read
+very well, but the reader stored nothing from them. Four differences:
+
+- The header is "VOTACION Fecha: ..." with no colon after the word.
+- The totals have a "Representación (Rep)" row, and no personal leave.
+- The totals leave the presiding member out; later forms count them in SinRes.
+  When every other member is read and adds up, and nobody reads as presiding,
+  the one mark left unread (often under the seal) is theirs, stored flagged.
+- Long names run past their column ('MARÍA SOL PRE', 'FREDDY FERNAN NO---').
+
+On nine sampled vote pages, none was read before and seven now add up.
+
+The rosters come from each Congress's own bill register, as for 2020. The
+2006-11 register prints no mark between surnames and given names, so a name is
+cut where the vote records print their comma; one they never print stays a gap.
+
+`ORDER=oldest` reads the oldest files first, for a redo's tail.
