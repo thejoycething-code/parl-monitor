@@ -17,6 +17,8 @@ routes:
   # Mexico
   - {host: gaceta.diputados.gob.mx, country: mx}  # Gaceta Parlamentaria (X9)
   - {host: sitl.diputados.gob.mx, country: mx}    # SITL votes
+  - {host: cronica.diputados.gob.mx, country: mx} # Crónica (speeches): geo, 10 Dec 2026 recheck
+  - {host: web.diputados.gob.mx, country: mx}     # Chamber site: geo, 10 Dec 2026 recheck
   - {host: congresodurango.gob.mx, country: mx}   # Wordfence geo block
   - {host: periodicooficial.puebla.gob.mx, country: mx}
   # Italy
