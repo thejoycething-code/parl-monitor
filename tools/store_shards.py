@@ -305,9 +305,18 @@ def touched_shards(layout, names):
     """The shards a change to tables `names` can alter, given shard_tables'
     layout: every shard holding one of them (a split table's every shard), a
     view or a table not in the layout by its name, and "runs" (every push
-    stamps its heartbeat there)."""
-    names = set(names)
+    stamps its heartbeat there). 'table#cc' is one country's rows of a split
+    table: that country's shard alone (src/store_delta.touched)."""
+    narrow = {n for n in names if "#" in n}
+    names = set(names) - narrow
     out = {TABLE_SHARDS["source_runs"]}
+    for n in narrow:
+        table, cc = n.split("#", 1)
+        shard = table_shard(table)
+        if shard != CORE:
+            out.add(shard)                  # not a split table: whole, by its name
+        else:
+            out.add(cc_shard(cc or None))
     listed = set()
     for shard, tables in layout.items():
         hit = tables & names
