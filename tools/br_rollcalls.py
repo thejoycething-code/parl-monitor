@@ -78,6 +78,7 @@ TAXONOMY_COUNTRY = "br"
 CAMARA_API = "https://dadosabertos.camara.leg.br/api/v2"
 CAMARA_BULK = "https://dadosabertos.camara.leg.br/arquivos/{0}/json/{0}-{1}.json"
 SENADO = "https://legis.senado.leg.br/dadosabertos"
+SENADO_FROM = 2010          # the first year of Senate votes the store keeps
 BUDGET_S = drain.DEFAULT_S
 # Migration is collated, never campaigned (src/partner.py HIDDEN_AREAS).
 HIDDEN_AREAS = (11,)
@@ -552,9 +553,10 @@ def pull_bill_details(conn, client, today, log=print, budget=None):
     return done, gaps
 
 
-def pull_senado_year(conn, client, today, year, log=print):
+def pull_senado_year(conn, client, today, year, log=print, held_only=False):
     """Every nominal Senate vote of one year, positions included, in one
-    call (the API refuses a window over a year). Returns (stored, gaps)."""
+    call (the API refuses a window over a year). `held_only` stores only the
+    votes already held, to correct their dates. Returns (stored, gaps)."""
     end = min(datetime.date(year, 12, 31), datetime.date.fromisoformat(today))
     url = "{0}/votacao?dataInicio={1}-01-01&dataFim={2}".format(SENADO, year, end.isoformat())
     try:
@@ -564,6 +566,10 @@ def pull_senado_year(conn, client, today, year, log=print):
         log("  [gap] senado votacao {0}: {1}".format(year, str(exc)[:80]))
         return 0, 1
     divisions = parse_senado_votacoes(rows if isinstance(rows, list) else [])
+    if held_only:
+        have = {r[0] for r in conn.execute(
+            "SELECT source_id FROM br_divisions WHERE chamber='senado'")}
+        divisions = [d for d in divisions if d["source_id"] in have]
     for d in divisions:
         if d["bill"]:
             store_bill(conn, d["bill"], today, log=log)
@@ -731,6 +737,11 @@ def main():
     ap.add_argument("--no-camara", action="store_true")
     ap.add_argument("--no-senado", action="store_true")
     ap.add_argument("--no-members", action="store_true")
+    ap.add_argument("--senado-years",
+                    help="the Senate only, these years again (2015,2016,2017): in October 2026 "
+                         "the API served 32 votes of 1998-99 under those years in place of most "
+                         "of their own, and a year once held is never re-read. A year before "
+                         "{0} only re-dates the votes already held".format(SENADO_FROM))
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored bills and divisions, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -756,6 +767,17 @@ def main():
         summary(conn)
         conn.close()
         return 0
+    if args.senado_years:
+        gaps = 0
+        for year in sorted(int(y) for y in args.senado_years.split(",")):
+            stored, g = pull_senado_year(conn, client, today, year, held_only=year < SENADO_FROM)
+            gaps += g
+            print("br-rollcalls: Senado {0}: {1} vote(s) {2}".format(
+                year, stored, "re-dated" if year < SENADO_FROM else "read"))
+        reclassify(conn, tax=tax)
+        summary(conn)
+        conn.close()
+        return 3 if gaps else 0
     years = years_to_read(conn, today, args.from_year)
     print("br-rollcalls: reading {0}".format(", ".join(str(y) for y in years)))
     gaps = run(conn, client, today, years, budget=drain.Budget(args.budget_seconds),
