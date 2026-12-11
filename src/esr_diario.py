@@ -24,7 +24,7 @@ import unicodedata
 
 _UP = "A-ZÁÉÍÓÚÑÜÇÀÈÒÏ"
 HEAD = re.compile(
-    r"^\s*(?:(?i:el|la)\s+)?(?i:señor|señora|sr\.?|sra\.?|don|doña|d\.|dña\.)\s+"
+    r"^\s*(?:(?i:el|la|o|a)\s+)?(?i:señor|señora|sr\.?|sra\.?|don|doña|d\.|dña\.)\s+"
     r"(?:(?i:diputad[oa]|procurador[a]?|parlamentari[oa])\s+)?"
     r"(?P<name>[" + _UP + r"][" + _UP + r"'’.\- ]*[" + _UP + r".](?:,[^:(\[\n]*)?)"
     r"\s*(?:\((?P<paren>[^)]*)\)|\[[^\]]*\])?\s*(?:\((?:[^)]*)\))?\s*(?::\s*(?P<rest>.*)|$)")
@@ -34,7 +34,7 @@ NOISE = re.compile(r"^\s*(?:cve:|Núm\.\s*\d|DIARIO DE SESIONES|Página \d|\d{1,
 # Catalan forms too (the Illes Balears, 11 December 2026): PRESIDENT, SECRETÀRIA, CONSELLER, GOVERN.
 CHAIR = re.compile(r"\b(PRESIDENT[AE]?|VICEPRESIDENT[AE]?|SECRETARI[AO]?)\b")
 CHAIR_OF_HOUSE = re.compile(r"\b(PARLAMENTO?|CORTES|ASAMBLEA|C[AÁ]MARA|JUNTA GENERAL)\b")
-GOVERNMENT = re.compile(r"\b(CONSEJER[AO]|CONSELLER[A]?|PRESIDENT[AE]? DEL GOVERN|PRESIDENT[AE] DE LA JUNTA|"
+GOVERNMENT = re.compile(r"\b(CONSEJER[AO]|CONSELLER[A]?|CONSELLEIR[AO]|PRESIDENT[AE] DA XUNTA|PRESIDENT[AE]? DEL GOVERN|PRESIDENT[AE] DE LA JUNTA|"
                         r"PRESIDENT[AE] DEL GOBIERNO|PRESIDENT[AE] DEL CONSEJO DE GOBIERNO|PRESIDENT[AE] DEL PRINCIPADO|"
                         r"PRESIDENT[AE] DE (?:LA )?(?:COMUNIDAD|REGI[OÓ]N|CANARIAS|CANTABRIA|ARAG[OÓ]N|"
                         r"EXTREMADURA|LA RIOJA|CASTILLA)|VICEPRESIDENT[AE] DEL GOBIERNO|MINISTR[AO])\b")
@@ -42,7 +42,9 @@ MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 
           "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12,
           # Catalan
           "gener": 1, "febrer": 2, "març": 3, "maig": 5, "juny": 6, "juliol": 7, "agost": 8, "setembre": 9,
-          "novembre": 11, "desembre": 12}
+          "novembre": 11, "desembre": 12,
+          # Galician (11 December 2026)
+          "xaneiro": 1, "febreiro": 2, "maio": 5, "xuño": 6, "xullo": 7, "outubro": 10, "decembro": 12}
 DATE = re.compile(r"\b(\d{1,2}) (?:de |d['’])(" + "|".join(MONTHS) + r") de (\d{4})\b", re.I)
 
 
