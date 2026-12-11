@@ -7,14 +7,13 @@ Spanish taxonomy first; only a question on our ground has its own page asked, wh
 asker or the date. So a full backfill costs the lists plus a handful of item pages.
 
     cb  Cantabria    the list by type carries number, date and "presentada por D. X, del Grupo Y"
-    an  Andalucía    decontrol.do, five a page: askers with groups, title, number, date (in progress)
+    an  Andalucía    portipo.do, the whole legislature by type on one page: askers, groups, title, date
     ri  La Rioja     the initiatives list by type (number, date, title); the asker from the item page
-    cn  Canarias     the year's JSON (number, date, title); the asker from tramites.py. Written
-                     questions only: PO/P and PO/C answer 404 and PO an empty list (11 December 2026)
+    cn  Canarias     the year's JSON (number, date, title) for written questions; oral ones (PO/P,
+                     PO/C) have no JSON, so the site's own search form, one reply for the whole
+                     legislature; the asker from tramites.py
     ar  Aragón       the Domino view (number, title); asker from the item, date from its BOCA page
-    ex  Extremadura  the list by type (title, number); asker and date from the item. Like Andalucía's,
-                     these lists hold only questions still in progress ("gtodos", the whole
-                     legislature, not yet read)
+    ex  Extremadura  the list by type (title, number); asker and date from the item; the "gvertodos" lists hold the whole legislature, answered ones too
 
     cl  Castilla y León  no list: one page per number (POP, PE, POC), read upwards from where the
                          last run stopped (a cursor row in esr_record_reads); five missing in a row end it
@@ -53,12 +52,23 @@ CB_HOST = "https://parlamento-cantabria.es"
 AN_BASE = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/"
            "tramitacionencurso/")
 AN_LIST = AN_BASE + "decontrol.do?indice={i}"
+# The whole legislature by type in one page (scoped 11 December 2026); `situacion` must be present.
+AN_ALL = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/"
+          "todaslasiniciativas/portipo.do?seleccion=publicadosen&legislatura={leg}&desdemes=null&desdeanyo=null"
+          "&hastames=null&hastaanyo=null&tipogeneral=3&tipoespecifico={t}&estado=&situacion="
+          "&accion=Ver+iniciativas&sinpaginacion=1")
+AN_LEG = 13
+AN_TYPES = {"PE": "written", "POP": "oral", "POC": "oral-committee"}
 RI_LIST = ("https://www.parlamento-larioja.org/actividad-parlamentaria/iniciativas?legislaturas=11"
            "&tipologia={t}&b_start:int={i}")
 RI_TYPES = {"PE": "written", "POP": "oral", "POPG": "oral-president", "POCO": "oral-committee"}
 CN_YEAR = "https://www.parcan.es/api/iniciativas/{y}/11/{t}?format=json"
 CN_ITEM = "https://www.parcan.es/iniciativas/tramites.py?id_iniciativa={id}"
-CN_TYPES = {"PE": "written", "PO/P": "oral", "PO/C": "oral-committee"}
+CN_TYPES = {"PE": "written"}
+CN_SEARCH = "https://www.parcan.es/iniciativas/index.py"
+CN_ORAL = {"PO/P": "oral", "PO/C": "oral-committee"}     # no JSON: the site's own search form, one reply each
+CN_MONTHS = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9,
+             "oct": 10, "nov": 11, "dic": 12}
 CN_FIRST_YEAR = 2023
 AR_HOST = "https://bases.cortesaragon.es"
 AR_VIEW = AR_HOST + "/bases/tramitacion.nsf/ALegislaturaW?OpenView&Start={e}.{s}&Count={n}&Expand={e}"
@@ -202,24 +212,21 @@ def parse_an_list(page):
     return out
 
 
-def andalucia(ctx, per_page=5):
-    for p in range(ctx.pages * 4):            # five a page: four times the pages of the others
+def andalucia(ctx, leg=AN_LEG):
+    """Every question of the legislature, one page per type (sinpaginacion=1: about 800 a page)."""
+    for t, kind in AN_TYPES.items():
         if ctx.budget.exhausted():
             ctx.left += 1
             return
         try:
-            rows = parse_an_list(ctx.client.get_text(AN_LIST.format(i=p * per_page), FEED,
-                                                     "an-q-{0}".format(p), fallback_encoding="latin-1"))
+            rows = parse_an_list(ctx.client.get_text(AN_ALL.format(leg=leg, t=t), FEED, "an-q-{0}-{1}".format(leg, t),
+                                                     timeout=300, fallback_encoding="latin-1"))
         except FetchError as e:
-            ctx.gap("an list page {0}: {1}".format(p, str(e)[:120]))
-            return
-        if not rows:
-            return
-        if p == ctx.pages * 4 - 1:
-            ctx.left += 1
+            ctx.gap("an {0} list: {1}".format(t, str(e)[:120]))
+            continue
         for r in rows:
-            if r["kind"] != "other" or "pregunta" in r["title"].lower():
-                consider(ctx, r)
+            r["kind"] = kind
+            consider(ctx, r)
 
 
 # --- La Rioja ----------------------------------------------------------------------------------------
@@ -314,6 +321,42 @@ def canarias(ctx, this_year=None):
                                "url": CN_ITEM.format(id=d["id_iniciativa"])}, detail)
 
 
+def parse_cn_search(page, kind):
+    out = []
+    for row in re.findall(r"(?s)<!-- RESULT ITEM START -->(.*?)<!-- RESULT ITEM END -->", page or ""):
+        m = re.search(r'id_iniciativa=([^"&]+)"[^>]*>([^<]+)</a>.*?<td class="text">(.*?)</td>', row, re.S)
+        if not m:
+            continue
+        cell = m.group(3)
+        d = re.search(r"Creada el (\d{1,2})/(\w{3})/(\d{4})", cell)
+        date = "{0}-{1:02d}-{2:02d}".format(d.group(3), CN_MONTHS.get(d.group(2).lower(), 0), int(d.group(1))) \
+            if d and d.group(2).lower() in CN_MONTHS else None
+        title = _text(re.sub(r'(?s)<em class="fecha_iniciativa">.*?</em>', "", cell))
+        out.append({"question_id": "cn:" + m.group(2).strip(), "kind": kind, "date": date, "title": title,
+                    "url": CN_ITEM.format(id=m.group(1))})
+    return out
+
+
+def canarias_oral(ctx, leg=11):
+    def detail(rec):
+        rec["asker"], rec["party"], date = parse_cn_item(ctx.client.get_text(
+            rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-")))
+        rec["date"] = rec.get("date") or date
+    for t, kind in CN_ORAL.items():
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            page = ctx.client.post_form(CN_SEARCH, {"LEGIS": str(leg), "TIPO": t, "EXTRACTO": "", "PROPONENTE": "",
+                                                    "SITUACION": "*", "rango": "", "BUSCAR": "Buscar"},
+                                        FEED, "cn-q-{0}".format(t.replace("/", "")), timeout=600, archive=True)
+        except FetchError as e:
+            ctx.gap("cn {0} search: {1}".format(t, str(e)[:120]))
+            continue
+        for r in parse_cn_search(page, kind):
+            consider(ctx, r, detail)
+
+
 # --- Aragón ------------------------------------------------------------------------------------------
 
 def parse_ar_view(page):
@@ -402,16 +445,22 @@ def parse_ex_item(page):
     return author, (group.title() if group else None), _dmy(m.group(1)) if m else None
 
 
+def ex_answered(page):
+    m = re.search(r"Respuesta de la Junta de Extremadura\s+Fecha:\s*(\d{2}-\d{2}-\d{4})", _text(page))
+    return _dmy(m.group(1)) if m else None
+
+
 def extremadura(ctx):
     def detail(rec):
-        rec["asker"], rec["party"], rec["date"] = parse_ex_item(ctx.client.get_text(
-            rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252"))
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252")
+        rec["asker"], rec["party"], rec["date"] = parse_ex_item(page)
+        rec["answered"] = ex_answered(page)
     for t, kind in EX_TYPES.items():
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
-            url = EX_HOST + "gverentramite-" + t + ("-{0}".format(1 + p * 20) if p else "")
+            url = EX_HOST + "gvertodos-" + t + ("-{0}".format(1 + p * 20) if p else "")
             try:
                 rows = parse_ex_list(ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p),
                                                          fallback_encoding="cp1252"), kind)
@@ -483,7 +532,7 @@ def castilla_leon(ctx, leg=CL_LEG, misses_end=5):
             cs.mark_read(ctx.conn, CC, cursor, "questions", ctx.today, None, last_found, 0, 0, ctx.today)
 
 
-READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "ar": aragon, "ex": extremadura, "cl": castilla_leon}
+READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon}
 
 
 def main(argv=None):

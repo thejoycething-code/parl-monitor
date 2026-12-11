@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hemiciclo legislatura="15" fecha_informe="10/12/26 10:26:36,985243000 +01:00">
+<escaños>
+<escaño>
+<número>1</número><nombre>PEDRO MANUEL</nombre><apellidos>ROLLÁN OJEDA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Madrid</circunscripción>
+</escaño>
+<escaño>
+<número>2</número><nombre>JAVIER IGNACIO</nombre><apellidos>MAROTO ARANZÁBAL</apellidos><partido_político>PP</partido_político><fecha_designación>10/09/26</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Castilla y León</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>7</número><nombre>EVA</nombre><apellidos>ORTIZ VILELLA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Alicante/Alacant</circunscripción>
+</escaño>
+<escaño>
+<número>8</número><nombre>MARÍA MAR</nombre><apellidos>BLANCO GARRIDO</apellidos><partido_político>PP</partido_político><fecha_designación>13/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad de Madrid</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>13</número><nombre>CONCEPCIÓN</nombre><apellidos>ANDREU RODRÍGUEZ</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>La Rioja</circunscripción>
+</escaño>
+<escaño>
+<número>38</número><nombre>ÁNGEL LUIS</nombre><apellidos>GONZÁLEZ MUÑOZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Málaga</circunscripción>
+</escaño>
+<escaño>
+<número>39</número><nombre>MARÍA JOSÉ</nombre><apellidos>GARCÍA-PELAYO JURADO</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Cádiz</circunscripción>
+</escaño>
+<escaño>
+<número>41</número><nombre>GERARDO</nombre><apellidos>CAMPS DEVESA</apellidos><partido_político>PP</partido_político><fecha_designación>27/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunitat Valenciana</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>42</número><nombre>MARÍA DEL ROCÍO</nombre><apellidos>DÍVAR CONDE</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Zaragoza</circunscripción>
+</escaño>
+<escaño>
+<número>43</número><nombre>JOSÉ ANTONIO</nombre><apellidos>MONAGO TERRAZA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Badajoz</circunscripción>
+</escaño>
+<escaño>
+<número>44</número><nombre>JOSÉ MANUEL</nombre><apellidos>BARREIRO FERNÁNDEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Lugo</circunscripción>
+</escaño>
+<escaño>
+<número>45</número><nombre>MARÍA</nombre><apellidos>SALOM COLL</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Mallorca</circunscripción>
+</escaño>
+<escaño>
+<número>46</número><nombre>FRANCISCO JAVIER</nombre><apellidos>ARENAS BOCANEGRA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/26</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Andalucía</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>47</número><nombre>ALICIA</nombre><apellidos>GARCÍA RODRÍGUEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Ávila</circunscripción>
+</escaño>
+<escaño>
+<número>48</número><nombre>ANTONIO</nombre><apellidos>SILVÁN RODRÍGUEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>León</circunscripción>
+</escaño>
+<escaño>
+<número>49</número><nombre>LUISA FERNANDA</nombre><apellidos>RUDI ÚBEDA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Zaragoza</circunscripción>
+</escaño>
+<escaño>
+<número>50</número><nombre>PÍO</nombre><apellidos>GARCÍA-ESCUDERO MÁRQUEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Madrid</circunscripción>
+</escaño>
+<escaño>
+<número>51</número><nombre>VICENTE</nombre><apellidos>TIRADO OCHOA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Toledo</circunscripción>
+</escaño>
+<escaño>
+<número>54</número><nombre>EDUARD</nombre><apellidos>PUJOL BONELL</apellidos><partido_político>JxCat</partido_político><fecha_designación>25/07/24</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Cataluña</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>56</número><nombre>NEREA</nombre><apellidos>AHEDO CEZA</apellidos><partido_político>EAJ-PNV</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Bizkaia</circunscripción>
+</escaño>
+<escaño>
+<número>58</número><nombre>JUAN</nombre><apellidos>ESPADAS CEJAS</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/26</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Andalucía</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>59</número><nombre>ALFONSO</nombre><apellidos>GIL INVERNÓN</apellidos><partido_político>PSE-EE(PSOE)</partido_político><fecha_designación>26/09/24</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma del País Vasco</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>60</número><nombre>MARÍA JESÚS</nombre><apellidos>MONTERO CUADRADO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/26</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Andalucía</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>62</número><nombre>CÉSAR ALEJANDRO</nombre><apellidos>MOGO ZARO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Lugo</circunscripción>
+</escaño>
+<escaño>
+<número>63</número><nombre>MARÍA</nombre><apellidos>FERNÁNDEZ ÁLVAREZ</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Asturias</circunscripción>
+</escaño>
+<escaño>
+<número>64</número><nombre>MARÍA AMPARO</nombre><apellidos>MARCO GUAL</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Castellón/Castelló</circunscripción>
+</escaño>
+<escaño>
+<número>65</número><nombre>INMACULADA</nombre><apellidos>SÁNCHEZ ROCA</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Murcia</circunscripción>
+</escaño>
+<escaño>
+<número>69</número><nombre>JAVIER</nombre><apellidos>ANTÓN CACHO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Soria</circunscripción>
+</escaño>
+<escaño>
+<número>73</número><nombre>JOSÉ MANUEL</nombre><apellidos>FRANCO PARDO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Madrid</circunscripción>
+</escaño>
+<escaño>
+<número>74</número><nombre>CARMEN</nombre><apellidos>TORRALBA VALIENTE</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Cuenca</circunscripción>
+</escaño>
+<escaño>
+<número>78</número><nombre>SARA</nombre><apellidos>BAILAC ARDANUY</apellidos><partido_político>ERC/ESQUERRA</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Lleida</circunscripción>
+</escaño>
+<escaño>
+<número>84</número><nombre>PEDRO MANUEL</nombre><apellidos>SANGINÉS GUTIÉRREZ</apellidos><partido_político>CCa</partido_político><fecha_designación>25/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Canarias</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>85</número><nombre>JAVIER</nombre><apellidos>CAMPOY MONREAL</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Huesca</circunscripción>
+</escaño>
+<escaño>
+<número>87</número><nombre>PILAR MILAGROS</nombre><apellidos>ROJO NOGUERA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Albacete</circunscripción>
+</escaño>
+<escaño>
+<número>88</número><nombre>FERNANDO</nombre><apellidos>MARTÍNEZ-MAÍLLO TORIBIO</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Zamora</circunscripción>
+</escaño>
+<escaño>
+<número>89</número><nombre>JUAN MANUEL</nombre><apellidos>ÁVILA GUTIÉRREZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Sevilla</circunscripción>
+</escaño>
+<escaño>
+<número>90</número><nombre>PALOMA</nombre><apellidos>MARTÍN MARTÍN</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Madrid</circunscripción>
+</escaño>
+<escaño>
+<número>91</número><nombre>ALEJO JOAQUÍN</nombre><apellidos>MIRANDA DE LARRA ARNAIZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Cuenca</circunscripción>
+</escaño>
+<escaño>
+<número>92</número><nombre>NIDIA MARÍA</nombre><apellidos>ARÉVALO GÓMEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Pontevedra</circunscripción>
+</escaño>
+<escaño>
+<número>93</número><nombre>ALFONSO CARLOS</nombre><apellidos>SERRANO SÁNCHEZ-CAPUCHINO</apellidos><partido_político>PP</partido_político><fecha_designación>13/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad de Madrid</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>94</número><nombre>ROSA MARÍA</nombre><apellidos>ROMERO SÁNCHEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Ciudad Real</circunscripción>
+</escaño>
+<escaño>
+<número>95</número><nombre>FRANCISCO MARTÍN</nombre><apellidos>BERNABÉ PÉREZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Murcia</circunscripción>
+</escaño>
+<escaño>
+<número>100</número><nombre>JOSÉ ÁNGEL</nombre><apellidos>ALONSO PÉREZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Valladolid</circunscripción>
+</escaño>
+<escaño>
+<número>102</número><nombre>JUAN JOSÉ</nombre><apellidos>MATARÍ SÁEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Almería</circunscripción>
+</escaño>
+<escaño>
+<número>104</número><nombre>CARLOS</nombre><apellidos>YÉCORA ROCA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>La Rioja</circunscripción>
+</escaño>
+<escaño>
+<número>107</número><nombre>JOSÉ MANUEL</nombre><apellidos>REY VARELA</apellidos><partido_político>PP</partido_político><fecha_designación>28/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Galicia</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>108</número><nombre>PALOMA INÉS</nombre><apellidos>SANZ JERÓNIMO</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Segovia</circunscripción>
+</escaño>
+<escaño>
+<número>115</número><nombre>ANA MARÍA</nombre><apellidos>BELTRÁN VILLALBA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Huesca</circunscripción>
+</escaño>
+<escaño>
+<número>125</número><nombre>ÁNGEL PELAYO</nombre><apellidos>GORDILLO MORENO</apellidos><partido_político>VOX</partido_político><fecha_designación>14/05/26</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Extremadura</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>126</número><nombre>MARÍA MAR</nombre><apellidos>CABALLERO MARTÍNEZ</apellidos><partido_político>UPN</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Navarra</circunscripción>
+</escaño>
+<escaño>
+<número>127</número><nombre>GORKA</nombre><apellidos>ELEJABARRIETA DÍAZ</apellidos><partido_político>EH Bildu</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Gipuzkoa</circunscripción>
+</escaño>
+<escaño>
+<número>130</número><nombre>MIGUEL</nombre><apellidos>GRACIA FERRER</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Huesca</circunscripción>
+</escaño>
+<escaño>
+<número>135</número><nombre>PALOMA</nombre><apellidos>HERNÁNDEZ CEREZO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Fuerteventura</circunscripción>
+</escaño>
+<escaño>
+<número>137</número><nombre>NURIA</nombre><apellidos>MEDINA SANTOS</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Navarra</circunscripción>
+</escaño>
+<escaño>
+<número>139</número><nombre>ROCÍO</nombre><apellidos>BRIONES MORALES</apellidos><partido_político>PSOE</partido_político><fecha_designación>27/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunitat Valenciana</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>140</número><nombre>RAMÓN</nombre><apellidos>MORALES QUESADA</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Gran Canaria</circunscripción>
+</escaño>
+<escaño>
+<número>164</número><nombre>JOSÉ MANUEL</nombre><apellidos>BALTAR BLANCO</apellidos><partido_político>PP</partido_político><fecha_designación>28/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma de Galicia</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>169</número><nombre>MARÍA JOSÉ</nombre><apellidos>PARDO PUMAR</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Pontevedra</circunscripción>
+</escaño>
+<escaño>
+<número>170</número><nombre>FRANCISCO JAVIER</nombre><apellidos>MÁRQUEZ SÁNCHEZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Jaén</circunscripción>
+</escaño>
+<escaño>
+<número>179</número><nombre>LUIS JAVIER</nombre><apellidos>SANTAMARÍA RUIZ</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Valencia/València</circunscripción>
+</escaño>
+<escaño>
+<número>220</número><nombre>ENRIC XAVIER</nombre><apellidos>MORERA CATALÀ</apellidos><partido_político>CCPV</partido_político><fecha_designación>27/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunitat Valenciana</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+<escaño>
+<número>221</número><nombre>FABIÁN</nombre><apellidos>CHINEA CORREA</apellidos><partido_político>ASG</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>La Gomera</circunscripción>
+</escaño>
+<escaño>
+<número>230</número><nombre>JOSÉ MARÍA</nombre><apellidos>OLEAGA ZALVIDEA</apellidos><partido_político>PSE-EE(PSOE)</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Bizkaia</circunscripción>
+</escaño>
+<escaño>
+<número>238</número><nombre>CONSOL</nombre><apellidos>CANTENYS ARBOLÍ</apellidos><partido_político>PSC</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Girona</circunscripción>
+</escaño>
+<escaño>
+<número>252</número><nombre>JULIÁN</nombre><apellidos>NIEVA DELGADO</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Ciudad Real</circunscripción>
+</escaño>
+<escaño>
+<número>257</número><nombre>SALVADOR</nombre><apellidos>VIDAL VARELA</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>León</circunscripción>
+</escaño>
+<escaño>
+<número>258</número><nombre>SECUNDINO</nombre><apellidos>CASO ROIZ</apellidos><partido_político>PSOE</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Cantabria</circunscripción>
+</escaño>
+<escaño>
+<número>261</número><nombre>MARÍA</nombre><apellidos>PATRICIO ZAFRA</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Guadalajara</circunscripción>
+</escaño>
+<escaño>
+<número>271</número><nombre>FERNANDO ADOLFO</nombre><apellidos>GUTIÉRREZ DÍAZ DE OTAZU</apellidos><partido_político>PP</partido_político><fecha_designación>23/07/23</fecha_designación><sexo>Hombre</sexo><legislatura>15</legislatura><procedencia>Electo</procedencia><comunidad_autónoma></comunidad_autónoma><circunscripción>Melilla</circunscripción>
+</escaño>
+<escaño>
+<número></número><nombre>BEATRIZ</nombre><apellidos>ARTOLAZABAL ALBENIZ</apellidos><partido_político>EAJ-PNV</partido_político><fecha_designación>01/10/26</fecha_designación><sexo>Mujer</sexo><legislatura>15</legislatura><procedencia>Designado</procedencia><comunidad_autónoma>Comunidad Autónoma del País Vasco</comunidad_autónoma><circunscripción></circunscripción>
+</escaño>
+</escaños>
+</hemiciclo>
+
