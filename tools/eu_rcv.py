@@ -25,7 +25,22 @@ inherit_from_text), eu_divisions plus eu_votes. vote_id
 'RCV-9-<date>-<Identifier>', sitting_id 'MTG-PL-<date>'. The outcome is left
 NULL: the annex gives tallies, not the Parliament's outcome, and an outcome
 is never derived from tallies (src/db.py eu_divisions). A sitting that
-already holds divisions (the API's, from 2024) is skipped.
+already holds the API's divisions (from 2024) is skipped; one read here
+before is read again and its rows updated.
+
+THREE SHAPES OF ANNEX (11 December 2026; the first pass stored 3 roll calls
+and no position for 2020).
+  * To spring 2021 the English XML names members <Member.Name> by MepId, with
+    no PersId. MepId is one member's for the whole term: config/eu-mep-ids.json
+    holds 812 MepId -> PersId pairs, read from annexes that print both (no
+    clash). An id not in it is learned from the sitting's French XML, which
+    prints both; one still unknown is a gap, never a guess by name.
+  * Labels of that time are a reference and an amendment ('RC-B9-0193/2019 -
+    Am 1'), and later ones drop the title after a text's first vote. The
+    title is then asked of the API's documents, once a text, and goes in
+    front. The Commission's proposals (C9-) have no record there (404): their
+    votes stay unmatched, counted in the log.
+  * Some sittings have no English XML: French, else any other, is read.
 
 RAW ARCHIVE. The annex records are archived; the XML (about 2 MB a sitting,
 500 MB for the term, every byte re-fetchable from the same URL) is not, as
@@ -60,6 +75,11 @@ RECORD = HOST + ("api/v2/plenary-session-documents/PV-{term}-{date}-RCV"
                  "?format=application%2Fld%2Bjson")
 TERM = 9
 TERM_START, TERM_END = "2019-07-02", "2024-07-15"
+DOCUMENT = HOST + "api/v2/documents/{0}?format=application%2Fld%2Bjson"
+MEP_IDS = os.path.join(ROOT, "config", "eu-mep-ids.json")
+# A label that opens with its document's reference has no title.
+REFERENCE = re.compile(r"^(RC-)?([ABC])(\d+)-(\d{4})/(\d{4})\b")
+STAMP = re.compile(r"\s*\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2}(?:\.\d+)?\s*$")
 POSITIONS = (("Result.For", "favor"), ("Result.Against", "against"),
              ("Result.Abstention", "abstention"))
 
@@ -72,42 +92,112 @@ def _text(el):
     return " ".join("".join(el.itertext()).split()) if el is not None else ""
 
 
-def english_xml(record):
-    """The English XML's URL from the annex's record, or None."""
+def xml_urls(record):
+    """{language: XML url} from the annex's record."""
+    out = {}
     for work in record.get("data") or []:
         for expr in work.get("is_realized_by") or []:
-            if not str(expr.get("id", "")).endswith("/en"):
-                continue
+            lang = str(expr.get("id", "")).rsplit("/", 1)[-1]
             for man in expr.get("is_embodied_by") or []:
                 path = man.get("is_exemplified_by") or ""
                 if path.endswith(".xml"):
-                    return HOST + path.lstrip("/")
+                    out.setdefault(lang, HOST + path.lstrip("/"))
+    return out
+
+
+def best_xml(record):
+    """The XML to read: English, else French, else any; None if there is none."""
+    urls = xml_urls(record)
+    for lang in ["en", "fr"] + sorted(urls):
+        if lang in urls:
+            return urls[lang]
     return None
 
 
-def parse_rcv(raw):
-    """[{identifier, time, label, counts{pos: n}, members{pos: [person ids]}}]."""
+def load_mep_ids(path=MEP_IDS):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def learn_mep_ids(raw, ids):
+    """Add the MepId -> PersId pairs an annex prints."""
+    for m in ET.fromstring(raw).iter():
+        if m.get("MepId") and m.get("PersId"):
+            ids.setdefault(m.get("MepId"), m.get("PersId"))
+
+
+def document_id(label):
+    """'RC-B9-0193/2019 - Am 1' -> 'RC-9-2019-0193'; None if the label does
+    not open with a reference (it has a title)."""
+    m = REFERENCE.match(label)
+    if not m:
+        return None
+    rc, letter, term, number, year = m.groups()
+    return "{0}-{1}-{2}-{3}".format("RC" if rc else letter, term, year, number)
+
+
+class Titles:
+    """English titles of the texts voted on, each asked once."""
+
+    def __init__(self, client):
+        self.client, self.cache, self.untitled = client, {}, 0
+
+    def get(self, doc):
+        if doc not in self.cache:
+            title = None
+            try:
+                reply = self.client.get_json(DOCUMENT.format(doc), FEED, "doc-" + doc, archive=False)
+                for r in (reply or {}).get("data") or []:
+                    title = title or (r.get("title_dcterms") or {}).get("en")
+            except FetchError as exc:
+                if "404" not in str(getattr(exc, "cause", exc)):
+                    raise
+            self.cache[doc] = " ".join(title.split()) if title else None
+        return self.cache[doc]
+
+    def label(self, label):
+        doc = document_id(label)
+        if not doc:
+            return label
+        title = self.get(doc)
+        if not title:
+            self.untitled += 1
+            return label
+        return "{0} - {1}".format(title, label)
+
+
+def parse_rcv(raw, ids=None):
+    """[{identifier, time, label, counts{pos: n}, members{pos: [person ids]},
+    unknown: {MepIds with no person id}}]. ids: MepId -> PersId."""
+    ids = ids or {}
     root = ET.fromstring(raw)
     out = []
     for res in root.iter():
         if _local(res.tag) != "RollCallVote.Result":
             continue
-        label, counts, members = "", {}, {}
+        label, counts, members, unknown = "", {}, {}, set()
         for part in res:
             name = _local(part.tag)
             if name == "RollCallVote.Description.Text":
-                label = _text(part)
+                label = STAMP.sub("", _text(part))
             for tag, pos in POSITIONS:
                 if name == tag:
                     try:
                         counts[pos] = int(part.get("Number"))
                     except (TypeError, ValueError):
                         counts[pos] = None
-                    members[pos] = [m.get("PersId") for m in part.iter()
-                                    if _local(m.tag) == "PoliticalGroup.Member.Name"
-                                    and m.get("PersId")]
+                    members[pos] = []
+                    for m in part.iter():
+                        if _local(m.tag) not in ("PoliticalGroup.Member.Name", "Member.Name"):
+                            continue
+                        person = m.get("PersId") or ids.get(m.get("MepId"))
+                        if person:
+                            members[pos].append(person)
+                        else:
+                            unknown.add(m.get("MepId") or _text(m))
         out.append({"identifier": res.get("Identifier"), "time": res.get("Date"),
-                    "label": label, "counts": counts, "members": members})
+                    "label": label, "counts": counts, "members": members,
+                    "unknown": unknown})
     return out
 
 
@@ -152,24 +242,32 @@ def pull(conn, client, sittings, today, tax=None, wl=None, budget=None, log=prin
     """Returns (sittings read, roll calls seen, stored, positions, gaps, finished)."""
     tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = wl if wl is not None else filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    ids, titles = load_mep_ids(), Titles(client)
     read = seen = stored = positions = gaps = 0
     for n, date in enumerate(sittings):
         if budget is not None and budget.exhausted():
             log("  " + budget.disclose("sittings ({0} still due, rest next run)".format(
                 len(sittings) - n), n))
             return read, seen, stored, positions, gaps, False
-        if conn.execute("SELECT 1 FROM eu_divisions WHERE sitting_id=? LIMIT 1",
+        if conn.execute("SELECT 1 FROM eu_divisions WHERE sitting_id=? "
+                        "AND vote_id NOT LIKE 'RCV-%' LIMIT 1",
                         ("MTG-PL-" + date,)).fetchone():
             continue
         failure = None
         try:
             record = client.get_json(RECORD.format(term=TERM, date=date), FEED,
                                      "rcv-record-" + date)
-            url = english_xml(record)
+            url = best_xml(record)
             if not url:
-                raise ValueError("no English XML in the annex record")
+                raise ValueError("no XML in the annex record")
             raw = client.get_bytes(url, FEED, "rcv-" + date, archive=False)
-            votes = parse_rcv(raw)
+            votes = parse_rcv(raw, ids)
+            french = xml_urls(record).get("fr")
+            if any(v["unknown"] for v in votes) and french and french != url:
+                learn_mep_ids(client.get_bytes(french, FEED, "rcv-fr-" + date, archive=False), ids)
+                votes = parse_rcv(raw, ids)
+            for v in votes:
+                v["label"] = titles.label(v["label"])
         except FetchError as exc:
             if "404" in str(getattr(exc, "cause", exc)):
                 continue                      # no roll call that day
@@ -187,7 +285,7 @@ def pull(conn, client, sittings, today, tax=None, wl=None, budget=None, log=prin
                 return read, seen, stored, positions, gaps, False
             continue
         read += 1
-        mine = 0
+        mine, unknown = 0, set()
         for v in votes:
             seen += 1
             cls = classify(conn, tax, wl, v["label"], date)
@@ -196,8 +294,19 @@ def pull(conn, client, sittings, today, tax=None, wl=None, budget=None, log=prin
             positions += store(conn, date, v, cls, today)
             stored += 1
             mine += 1
+            unknown |= v["unknown"]
+        if unknown:
+            gaps += 1
+            detail = "RCV {0}: {1} member id(s) with no person id: {2}".format(
+                date, len(unknown), ", ".join(sorted(map(str, unknown)))[:120])
+            conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                         (today, FEED, detail))
+            log("  [gap] " + detail)
         conn.commit()
         log("  {0}: {1} roll call(s), {2} on our ground".format(date, len(votes), mine))
+    if titles.untitled:
+        log("  {0} roll call(s) on a text whose title the API does not hold (a C9- proposal, "
+            "usually): matched on the reference alone".format(titles.untitled))
     return read, seen, stored, positions, gaps, True
 
 

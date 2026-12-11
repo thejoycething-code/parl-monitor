@@ -102,8 +102,15 @@ def year_sittings(client, year, today):
     """[(sitting id, date)] of every plenary meeting in `year`, to today."""
     reply = client.get_json(MEETINGS.format(year), "eu-rollcalls",
                             "meetings-{0}".format(year), archive=False)
-    out = [(m["activity_id"], m["activity_date"]) for m in reply.get("data") or []
-           if m.get("activity_date") and m["activity_date"] <= today]
+    # 2019's meetings carry the date as 'eli-dl:activity_date': {'@value':
+    # '2019-01-14T00:00:00+01:00'} and no 'activity_date' (11 December 2026:
+    # the year read as 0 sittings).
+    out = []
+    for m in reply.get("data") or []:
+        d = m.get("activity_date") or m.get("eli-dl:activity_date") or ""
+        d = str(d.get("@value") or "" if isinstance(d, dict) else d)[:10]
+        if d and d <= today:
+            out.append((m["activity_id"], d))
     return sorted(out, key=lambda x: x[1])
 
 
