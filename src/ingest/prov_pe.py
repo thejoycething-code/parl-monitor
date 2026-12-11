@@ -614,6 +614,47 @@ def read_day(ctx, day, wl, newest):
     return len(divisions), gaps
 
 
+def mark_leftovers(conn):
+    """Divisions an earlier read split in two at a page break, and the re-read
+    no longer makes, marked untrusted: [(division_key, the full vote's key)].
+
+    Until 11 December 2026 a Journal's list of names ended at the page, so one
+    division was stored as two; read whole, the day has fewer, and the old
+    second half stays behind under its own number. No row is deleted. A row is
+    a leftover when its number is past what the day's last read found, and a
+    division that read did find, from the same Journal, holds every name it
+    does on the same side, with the same printed total (or none) a side. Not
+    the names alone: two real votes of one day often divide the same way
+    (2 May 2018, 18 to 7 twice)."""
+    out = []
+    rows = conn.execute(
+        "SELECT d.division_key, d.legislature, d.session, d.date, CAST(d.seq AS INTEGER), d.yeas, d.nays, "
+        "d.source_url, s.divisions, d.tally_note FROM prov_divisions d JOIN prov_sittings s ON s.sitting_key = "
+        "d.prov || '-' || d.legislature || '-' || d.session || '-' || d.date "
+        "WHERE d.prov=? AND d.kind='recorded' ORDER BY d.date, CAST(d.seq AS INTEGER)", (PROV,)).fetchall()
+
+    def names(key):
+        return {(p, " ".join(l.split())) for p, l in conn.execute(
+            "SELECT position, raw_label FROM prov_votes WHERE division_key=?", (key,))}
+    for key, leg, sess, date, seq, yeas, nays, url, count, note in rows:
+        if seq <= (count or 0) or "journal" not in (url or ""):
+            continue
+        mine = names(key)
+        for full in reversed(rows):
+            if (full[1:4] != (leg, sess, date) or full[4] > full[8] or full[7] != url
+                    or yeas not in (0, full[5]) or nays not in (0, full[6])):
+                continue
+            if mine and mine <= names(full[0]):
+                want = ("duplicate: leftover of a page-split Journal list; the full vote is stored as "
+                        "{0}".format(full[0]))
+                if note != want:
+                    conn.execute("UPDATE prov_divisions SET positions_ok=0, tally_note=? WHERE division_key=?",
+                                 (want, key))
+                    out.append((key, full[0]))
+                break
+    return out
+
+
 # -- the Orders of the Day: bills and their stages ------------------------------
 
 _OP_SESSION = re.compile(r"(\d{2})/(\d)\s*\[(\d{4})\]")
@@ -727,5 +768,11 @@ def collect(ctx, session=None, roster=True, bills=True):
         divs += n
         gaps += g
     stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
+    left = mark_leftovers(ctx.conn)
+    if left:
+        ctx.log("  pe: leftover halves of page-split divisions marked untrusted: {0}".format(
+            ", ".join("{0} (full vote {1})".format(*x) for x in left)))
+        stats["leftovers_marked"] = len(left)
+    ctx.conn.commit()
     stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
     return stats
