@@ -90,6 +90,14 @@ BULLETIN = {
               "prefix": "docm:2023-5411", "parse": esm.parse_docm_elected, "floor": 30,          # 33 seats
               "every_days": 28, "robots": False},
 }
+# region -> (CDX query url, substring the capture's url must hold, parser, floor): the parliament's own list as
+# the Wayback Machine last saved it, where the parliament refuses us (11 December 2026: the Balearic
+# Parlament doesn't answer; its list by group, 59 of 59 in the 8 June 2026 capture). Newest capture wins.
+WAYBACK = {
+    "es-ib": ("https://web.archive.org/cdx/search/cdx?" + urlencode([
+        ("url", "parlamentib.es/Representants/Diputats.aspx"), ("matchType", "prefix"),
+        ("filter", "statuscode:200"), ("fl", "timestamp,original")]), "criteria=2", esm.parse_balears, 50),
+}
 CHANGES = os.path.join(ROOT, "config", "esr-member-changes.yaml")
 # region -> (deputy position item, first day of the current legislature): Wikidata, the fallback.
 # Election days of the legislatures elected since 2023 (10 December 2026): Extremadura 21 December 2025,
@@ -108,7 +116,24 @@ WIKIDATA = {
 def read(client, region, plain=None):
     """(rows, source, url, floor) for one region. `plain` is the unguarded client for a bulletin read under
     a robots.txt override (BULLETIN[...]["robots"] False)."""
-    if region in OWN_JSON:
+    if region in WAYBACK:
+        cdx, want, parse, floor = WAYBACK[region]
+        via = plain or client
+        try:
+            caps = [ln.split() for ln in via.get_text(cdx, FEED, region + "-wayback-cdx", timeout=180).splitlines()]
+            caps = sorted(c for c in caps if len(c) >= 2 and want in c[1])
+            if not caps:
+                raise ValueError("no Wayback capture holds " + want)
+            ts, original = caps[-1][:2]
+            url = "https://web.archive.org/web/%sid_/%s" % (ts, original)
+            rows = parse(via.get_text(url, FEED, region + "-wayback"))
+        except (FetchError, ValueError):
+            if region not in WIKIDATA:
+                raise
+            rows = []
+        if len(rows) >= floor or region not in WIKIDATA:
+            return rows, "own", url, floor
+
         url, parse, floor = OWN_JSON[region]
         try:
             return parse(client.get_json(url, FEED, region + "-api")), "own", url, floor
@@ -203,7 +228,8 @@ def main(argv=None):
                if not args.only or r in args.only.split(",")]
     client = make_client(args.raw_dir)
     plain = make_plain_client(args.raw_dir) if any(BULLETIN[r].get("robots", True) is False
-                                                   for r in regions if r in BULLETIN) else None
+                                                   for r in regions if r in BULLETIN) or any(
+        r in WAYBACK for r in regions) else None
     today = datetime.date.today().isoformat()
     conn = None if args.dry_run else es_regions_store.ensure_schema(db.connect(args.db))
     gaps = 0

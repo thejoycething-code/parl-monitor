@@ -4,6 +4,7 @@ parsers, the short party names, the confident match, and the clip requests that 
 import datetime
 import sqlite3
 import unittest
+import unittest.mock
 
 from src import es_regions_store, esr_members as esm
 from src import file_clips as fc
@@ -365,3 +366,49 @@ class WikiRosters(unittest.TestCase):
         rows, source, _url, _floor = tem.read(c, "es-as")
         self.assertEqual(source, "wikidata")
         self.assertEqual(c.asked, ["es-as-eswiki", "es-as-wikidata"])
+
+
+class BalearsWayback(unittest.TestCase):
+    """11 December 2026: the Balearic Parlament's list by group, from its newest Wayback capture."""
+
+    PAGE = ("<ul><li><h2>GRUP PARLAMENTARI POPULAR</h2></li><li><a href=\"javascript: showDiputado('600','Sra.',"
+            "'Teresa','SUÁREZ I GENOVARD')\">x</a></li><li><h2>GRUP PARLAMENTARI VOX</h2></li><li><a href=\""
+            "javascript: showDiputado('532','Sra.','Patricia','DE LAS HERAS FERNÁNDEZ')\">x</a></li>"
+            "<li><h2>GRUP PARLAMENTARI MIXT</h2></li><li><a href=\"javascript: showDiputado('9','Sr.','Josep',"
+            "'CASTELLS BARÓ')\">x</a></li></ul>")
+
+    def test_groups_and_names(self):
+        rows = esm.parse_balears(self.PAGE)
+        self.assertEqual([(r["name"], r["party"]) for r in rows],
+                         [("Teresa Suárez i Genovard", "PP"), ("Patricia de las Heras Fernández", "VOX"),
+                          ("Josep Castells Baró", None)])
+        self.assertEqual(rows[0]["key"], "parlamentib:600")
+
+    def test_the_fixture_has_all_59(self):
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "es_regions_wiki", "ib-diputats.html")
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            self.assertEqual(len(esm.parse_balears(fh.read())), 59)
+
+    def test_newest_criteria_2_capture_is_read(self):
+        import tools.esr_members as tem
+        page = self.PAGE
+
+        class Client:
+            def __init__(self):
+                self.urls = []
+
+            def get_text(self, url, feed, slug, timeout=None):
+                self.urls.append(url)
+                if "cdx" in url:
+                    return ("20260101000000 https://parlamentib.es/Representants/Diputats.aspx?criteria=2\n"
+                            "20260712154234 https://parlamentib.es/Representants/Diputats.aspx?criteria=0\n"
+                            "20260608080634 https://parlamentib.es/Representants/Diputats.aspx?criteria=2\n")
+                return page * 20
+
+        c = Client()
+        with unittest.mock.patch.dict(tem.WAYBACK, {"es-ib": tem.WAYBACK["es-ib"][:3] + (1,)}):
+            rows, source, url, _ = tem.read(c, "es-ib", c)
+        self.assertEqual(source, "own")
+        self.assertIn("20260608080634id_/", url)
+        self.assertEqual(len(rows), 3)
