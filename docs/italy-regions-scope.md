@@ -8,8 +8,8 @@ from the council's bill app, which answers the UK, and its forward agenda
 through the Italian in-country route (docs/geo-routes.md), so seven
 councils are read. Later the same day: Sardegna too (section "Sardegna"
 below), whose real site answers the UK; and on 11 December Piemonte's bills
-(section "Piemonte"), so nine, and Puglia, Basilicata and Friuli Venezia
-Giulia (sections below), so twelve.
+(section "Piemonte"), so nine, and Puglia, Basilicata, Friuli Venezia
+Giulia and Emilia-Romagna (sections below), so thirteen.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -65,7 +65,7 @@ and then by source quality.
 | 3 | **Campania** | 5.6 | cr.campania.it/leggi-progetti/proposte (Drupal view, newest first, 10 a page); RSS is news only | HTML | allows | yes | **BUILT** (no status in the list) |
 | 4 | Sicilia (ARS) | 4.8 | dati.ars.sicilia.it "Disegni di Legge" search | HTML form | the search backend `/icaro/` is **disallowed** | yes | Blocked by robots.txt. The Aula sitting pages on www.ars.sicilia.it are allowed (an agenda, later) |
 | 5 | Veneto | 4.85 | consiglioveneto.it | | robots.txt itself refused | **403 Access Denied** (Akamai), laptop and Mini | Blocked: a bot refusal is never worked around |
-| 6 | Emilia-Romagna | 4.45 | assemblea.emr.it (Plone/Volto); Demetra laws DB | HTML/JS | disallows `/search` and `/@@search` | yes | Not built: the acts database was not found without the disallowed search; worth a look at the site's REST API with the council's agreement |
+| 6 | **Emilia-Romagna** | 4.45 | demetra.regione.emilia-romagna.it/al/, the council's database: bills and resolutions twenty a page | HTML | none served (a web page) | yes | **BUILT** 11 December 2026 |
 | 7 | **Piemonte** | 4.25 | arianna.cr.piemonte.it, the council's database of laws and bills (linked from cr.piemonte.it): bills of the legislature by year, 50 a page | HTML | Arianna disallows `/allegati/`, `/dwd/` and a few style files; the bill lists are allowed | yes, with connections well apart (11 December 2026); www.cr.piemonte.it mostly does not answer | **BUILT 11 December 2026**, bills only (below) |
 | 8 | **Puglia** | 3.9 | giac.consiglio.puglia.it, the council's acts system: bills and motions fifteen a page, convocations | HTML | not obeyed since 7 December 2026 | yes | **BUILT** 11 December 2026 |
 | 9 | **Toscana** | 3.65 | iterlegis.consiglio.regione.toscana.it ("Iter legis", linked from the council's "Leggi atti documenti"), public JSON API | JSON API | iterlegis disallows only account, audits, logs, users, management and api-docs paths; the council site has none (404) | yes | **BUILT 28 October 2026** (below). High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025, legislature XI, before this reader's window) |
@@ -401,6 +401,26 @@ store and on the 958 acts of the 12 October regional archive:
 - Live reads of 11 December 2026 (laptop, nothing stored): 123 bills and
   245 motions, the counts the council prints, newest of 10 December; one
   committee sitting ahead.
+
+## Emilia-Romagna (built 11 December 2026)
+
+- **Source**: Demetra, `demetra.regione.emilia-romagna.it/al/`, the
+  council's database of acts, which answers the UK. Its "oggetti
+  assembleari" search is the current one: the separate bill and "atti di
+  indirizzo" searches ran a month behind it on 11 December.
+- **Bills and resolutions**: the search narrowed to the five types read,
+  twenty a page, in one browser-like session (the next page is asked for
+  by "next", so the session cookie goes back with each request). Each row
+  has the full title, signatories, date, committee and whether it is open,
+  or closed with a "positive" or "negative" outcome. A Giunta bill prints no date:
+  the day it was entered is used. Numbers are the council's running
+  "oggetto" numbers. The read checks its count against the one printed.
+- **Not read**: orders of the day (277, nearly all on a bill), questions,
+  and the law a bill became (on the act's own page only).
+- Live read of 11 December 2026 (laptop, nothing stored): 551 acts (75
+  bills, 476 resolutions), newest of 9 December, 29 on our ground. Bill
+  2663 on assisted suicide was passed on 23 July 2026 and is regional law
+  10 of 28 July.
 
 1. **Order for the next councils.** Feasible with more work: Lazio and
    Toscana (HTML, find the list), Calabria (search form), the Aula

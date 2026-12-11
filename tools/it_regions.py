@@ -93,6 +93,11 @@ search forms only).
        (dated, titles cut at some 100 characters). The eight newest bills
        are opened for their date, committee and own address.
 
+  emr  Emilia-Romagna (11 December 2026). Demetra, the council's database
+       (demetra.regione.emilia-romagna.it/al/): its search of "oggetti",
+       twenty a page, narrowed to bills and resolutions. Each row has the
+       number, type, full title, date, signatories and stage.
+
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
 and Campania's categories), and config/watchlist-it.yaml's `regional`
@@ -156,8 +161,9 @@ REGIONS = {
     "pug": "Puglia",
     "bas": "Basilicata",
     "fvg": "Friuli Venezia Giulia",
+    "emr": "Emilia-Romagna",
 }
-ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "fvg", "bas", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -313,6 +319,24 @@ FVG_OUTCOMES = {"A": "Presentata, in attesa di esame", "B": "Approvata",
                 "C": "Conclusa: non approvata", "D": "Ritirata"}
 FVG_DETAILS = 8          # newest bills opened for their date, committee and address
 FVG_INTERVAL = 1.0
+
+
+# Emilia-Romagna (11 December 2026). Types of "oggetto": a bill of members, of
+# the Giunta, of the people, one for the national Parliament, a resolution.
+# Orders of the day hang on a bill and are left.
+EMR_LEGISLATURE = "XII"
+EMR_HOST = "demetra.regione.emilia-romagna.it"
+EMR_BASE = "https://" + EMR_HOST + "/al/"
+EMR_START = EMR_BASE + "form/?urn=er:assemblealegislativa:areaoggetti"
+EMR_TYPES = (12, 13, 14, 10, 24)
+EMR_QUERY = " OR ".join('microtipo:"{0}"'.format(n) for n in EMR_TYPES)
+EMR_FIRST = EMR_BASE + "hit-page?" + urllib.parse.urlencode({
+    "id_wgt": "query_iter", "fsel": "(" + EMR_QUERY + ")",
+    "fqry": "metaleg:12 AND (" + EMR_QUERY + ")", "src": 1, "src_f": 1})
+EMR_NEXT = EMR_BASE + "hit-page?id_wgt=query_iter&hlist=next&src=1&src_f=1"
+EMR_ACT = EMR_BASE + "articolo?urn=er:assemblealegislativa:iter:{0}-12"
+EMR_PAGE = 20
+EMR_INTERVAL = 1.0
 
 
 # --- small helpers -------------------------------------------------------------
@@ -1398,7 +1422,103 @@ def fetch_friuli(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Emilia-Romagna ----------------------------------------------------------
+
+def emr_found(page):
+    m = re.search(r"ha prodotto <b>(\d+)</b>", page or "")
+    return int(m.group(1)) if m else 0
+
+
+def emr_stage(marks):
+    """The act's stage from the two marks the list draws (committee, Aula)."""
+    said = " | ".join(marks)
+    if said.startswith("Chiuso"):
+        how = re.search(r"con esito (\w+)", said)
+        return "Concluso" + (" con esito " + how.group(1) if how else "")
+    if "discusso in aula" in said.replace("non discusso in aula", ""):
+        return "In discussione in Assemblea"
+    if "discusso in commissione" in said.replace("non discusso in commissione", ""):
+        return "In esame in Commissione"
+    return "Presentato" if said else None
+
+
+def parse_emr(page):
+    acts = []
+    for block in (page or "").split('<div class="tabledivhitlement"')[1:]:
+        head = re.search(r"<h3>\s*Oggetto num\. (\d+) - (.*?)</h3>", block, re.S)
+        kind = re.search(r"Tipo Oggetto: ([^<]+)<", block)
+        if not head or not kind:
+            continue
+        n, kind = head.group(1), text(kind.group(1))
+        said, _, who = head.group(2).partition("A firma de")
+        said = text(said)
+        day = re.search(r"\(\s*(\d\d) (\d\d) (\d\d)\s*\)\s*\.?$", said)
+        who = text(who.partition(":")[2])
+        bill = kind.startswith("Progetto")
+        title = said[:day.start()].strip() if day else said
+        if bill:
+            # 'Progetto di legge d'iniziativa Giunta recante: "Title". (Delibera di Giunta n. ...)'
+            quoted = re.search(r'recante:?\s*["“](.+)["”]', title)
+            title = quoted.group(1) if quoted else title
+        state = emr_stage(list(dict.fromkeys(re.findall(r'title="((?:Aperto|Chiuso)[^"]*)"', block))))
+        prefix = "ris" if not bill else "pdl"
+        # The Giunta's bills carry no date: the day the bill was entered.
+        entered = re.search(r"Iscrizione(?: e assegnazione alla Commissione Referente: ([IVX]+))?[^<]*"
+                            r"\bdel (\d\d/\d\d/\d{4})", block)
+        acts.append({
+            "key": "emr/{0}/{1}-{2}".format(EMR_LEGISLATURE, prefix, n), "region": "emr",
+            "kind": ("RIS" if not bill else "PLN" if "camere" in kind.lower() else
+                     "DDL" if "Giunta" in kind else "PDL"),
+            "legislature": EMR_LEGISLATURE, "number": n,
+            "label": "{0} n. {1}".format("Progetto di legge" if bill else "Risoluzione", n), "title": title,
+            "presented": ("20{2}-{1}-{0}".format(*day.groups()) if day else
+                          iso(entered.group(2)) if entered else None),
+            "status": state, "status_date": None,
+            "initiative": ("Giunta regionale" if "Giunta" in kind and bill else who or
+                           ("Iniziativa popolare" if "popolare" in kind else None)),
+            "committee": "Commissione " + entered.group(1) if entered and entered.group(1) else None, "law": None, "subject": None, "url": EMR_ACT.format(n)})
+    return acts
+
+
+def fetch_emilia(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(EMR_HOST, EMR_INTERVAL)
+    jar = {}
+
+    def get(url, slug):
+        """The search remembers where it is by session, like a browser's."""
+        headers = {"Accept": "text/html"}
+        if jar:
+            headers["Cookie"] = "; ".join(k + "=" + v for k, v in jar.items())
+        page = client.get_text(url, FEED, slug, headers=headers)
+        for line in getattr(client, "last_set_cookies", None) or []:
+            name, _, value = line.split(";", 1)[0].partition("=")
+            jar[name.strip()] = value
+        return page
+    get(EMR_BASE + "home", "emilia-home")
+    get(EMR_START, "emilia-oggetti")
+    page = get(EMR_FIRST, "emilia-p01")
+    total, acts = emr_found(page), {a["key"]: a for a in parse_emr(page)}
+    # More than these types hold: the narrowing was not applied.
+    if not acts or total > 2500:
+        raise ValueError("Emilia-Romagna: {0} acts on the first page of {1}".format(len(acts), total))
+    for n in range(2, -(-total // EMR_PAGE) + 1):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Emilia-Romagna acts", len(acts)))
+            return list(acts.values()), 1
+        page = get(EMR_NEXT, "emilia-p{0:02d}".format(n))
+        new = [a for a in parse_emr(page) if a["key"] not in acts]
+        if not new or emr_found(page) != total:
+            break
+        acts.update((a["key"], a) for a in new)
+    if len(acts) < total:
+        log("  [gap] Emilia-Romagna: {0} of {1} acts given".format(len(acts), total))
+        return list(acts.values()), 1
+    return list(acts.values()), 0
+
+
+FETCH = {"emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

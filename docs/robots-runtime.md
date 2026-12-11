@@ -947,6 +947,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
 | regional_agendas/it, it_regions | giac.consiglio.puglia.it (/web/progetti-legge, /web/mozioni, /web/timeline/N, /web/odg, /web/comm/odg) | scraper | yes | robots.txt not obeyed since 7 Dec 2026 (it is the project's switch, config/robots.yaml) |
 | regional_agendas/it, it_regions | atticonsiglio.consiglio.basilicata.it (/AD_Elenco_Atti_Segreteria_Commissioni) | ASP.NET form | yes | robots.txt not obeyed since 7 Dec 2026; www.consiglio.basilicata.it's /consiglio-api is not read |
+| it_regions | demetra.regione.emilia-romagna.it (/al/form/, /al/hit-page) | scraper | yes | robots.txt answers a web page, so no rules |
 | regional_agendas/it, it_regions | www.consiglio.regione.fvg.it (/pagineinterne/Portale/IterLeggi/*, /pagineinterne/Portale/Attivita/*, /consreg/documenti/agenda/*.pdf) | ASP.NET form + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
 | regional_agendas/it | www.consiglio.regione.lombardia.it (the agenda page, its meeting search, /wps/wcm/connect/*.pdf) | JSON + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
 | regional_agendas/it | Veneto (Akamai 403) | - | yes | blocked, never bypassed |

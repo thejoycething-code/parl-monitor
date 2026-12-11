@@ -152,7 +152,7 @@ def items(conn, since, until, wl):
 
 REGIONS = (("lom", "Lombardia"), ("laz", "Lazio"), ("cam", "Campania"), ("tos", "Toscana"),
            ("pie", "Piemonte"), ("pug", "Puglia"), ("sar", "Sardegna"), ("mar", "Marche"), ("abr", "Abruzzo"),
-           ("fvg", "Friuli Venezia Giulia"), ("bas", "Basilicata"), ("tn", "Provincia autonoma di Trento"))
+           ("emr", "Emilia-Romagna"), ("fvg", "Friuli Venezia Giulia"), ("bas", "Basilicata"), ("tn", "Provincia autonoma di Trento"))
 REGION_NAMES = dict(REGIONS)
 REGIONS_DOC = ce.REPO + "docs/italy-regions-scope.md"
 
@@ -273,8 +273,8 @@ COUNTRY = ce.Country(
               "in comm.'). A bill lapses with the 19th legislature (by October 2027).",
               "Regional councils (IT3): bills and motions of Lombardia (dati.lombardia.it), "
               "Lazio and Toscana (their councils' JSON APIs), Campania, Piemonte (bills only), "
-              "Puglia, Sardegna, Marche, Abruzzo, Friuli Venezia Giulia, Basilicata and the Provincia autonoma di Trento (its open-data "
-              "XML) are read; the other eight councils are not, each for a reason in "
+              "Puglia, Sardegna, Marche, Abruzzo, Emilia-Romagna, Friuli Venezia Giulia, Basilicata and the Provincia autonoma di Trento (its open-data "
+              "XML) are read; the other seven councils are not, each for a reason in "
               "docs/italy-regions-scope.md. No council publishes member positions in a form "
               "we read.",
               "The week ahead is the Camera's Assembly calendar only: the Senate's calendar "

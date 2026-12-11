@@ -25,6 +25,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -568,6 +569,56 @@ class BasilicataTests(unittest.TestCase):
                             ("Un altro titolo ...", "Un altro titolo ...")):
             R.store_all(conn, [dict(act, title=title)], tax, R.empty_watchlist(), "2026-12-11")
             self.assertEqual(conn.execute("SELECT title FROM it_reg_acts").fetchone()[0], kept)
+
+
+class EmiliaTests(unittest.TestCase):
+    class Client(FakeClient):
+        last_set_cookies = ["demetra=abc; path=/; HttpOnly"]
+
+        def get_text(self, url, feed, slug, **kw):
+            self.sent = getattr(self, "sent", []) + [(kw.get("headers") or {}).get("Cookie")]
+            return super().get_text(url, feed, slug)
+
+    def client(self, second=None):
+        return self.Client([(R.EMR_BASE + "home", ""), (R.EMR_START, ""), (R.EMR_FIRST, fixture("emilia_p1.html")),
+                            (R.EMR_NEXT, fixture("emilia_p2.html") if second is None else second)])
+
+    def fetch(self, client):
+        with mock.patch.object(R, "EMR_PAGE", 3):
+            acts, gaps = R.fetch_emilia(client, log=lambda m: None)
+        return by_key(acts), gaps
+
+    def test_bills_and_resolutions(self):
+        from src import country_home as ch
+        client = self.client()
+        acts, gaps = self.fetch(client)
+        self.assertEqual(gaps, 0)
+        self.assertEqual(client.sent, [None, "demetra=abc", "demetra=abc", "demetra=abc"])
+        self.assertEqual(sorted(acts), ["emr/XII/pdl-138", "emr/XII/pdl-1406",
+                                        "emr/XII/pdl-2663", "emr/XII/pdl-3743", "emr/XII/ris-3838"])
+        a = acts["emr/XII/pdl-3743"]
+        self.assertEqual((a["kind"], a["title"], a["presented"], a["initiative"], a["committee"], a["status"]),
+                         ("DDL", "Sostegno alla natalità e alla genitorialità", "2026-11-25", "Giunta regionale",
+                          "Commissione V", "In esame in Commissione"))
+        a = acts["emr/XII/pdl-2663"]
+        self.assertTrue(a["title"].endswith("in materia di suicidio medicalmente assistito"))
+        self.assertEqual((a["presented"], a["status"]), ("2026-06-05", "Concluso con esito positivo"))
+        self.assertTrue(ch._CLOSED.search(a["status"]))
+        a = acts["emr/XII/ris-3838"]
+        self.assertEqual((a["kind"], a["presented"], a["initiative"], a["status"]),
+                         ("RIS", "2026-12-09", "Pulitanò, Marcello, Arletti", "Presentato"))
+        self.assertEqual(acts["emr/XII/pdl-1406"]["kind"], "PLN")
+        self.assertEqual(acts["emr/XII/pdl-138"]["status"], "In discussione in Assemblea")
+
+    def test_a_lost_session_is_a_gap(self):
+        acts, gaps = self.fetch(self.client(second=fixture("emilia_p1.html")))
+        self.assertEqual((len(acts), gaps), (3, 1))
+
+    def test_an_unnarrowed_search_is_an_error(self):
+        client = self.client()
+        client.pages[2] = (R.EMR_FIRST, fixture("emilia_p1.html").replace("<b>5<", "<b>103095<"))
+        with self.assertRaises(ValueError):
+            R.fetch_emilia(client)
 
 
 class FriuliTests(unittest.TestCase):
