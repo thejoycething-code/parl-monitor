@@ -141,13 +141,14 @@
  },
  "mx-que-adiciona-el-articulo-4o-de-la-constitucion-p-66-8024": {
   "changelog": [
-   "2026-12-11 tools/country_briefs.py drafted every cell"
+   "2026-12-11 tools/country_briefs.py drafted every cell",
+   "2026-12-11 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "29d24c7d2edf1e261848d2b2e7976cf04cf33ad7e3752fac780d93456356c375",
+  "content": "89f7a93b6041ca375741ba6f29ddff8ca89e8d7080c76819c12fad23642a804c",
   "generated": "2026-12-11",
   "key": "66/8024",
   "ready": false,
-  "sha": "ff7c3f3b998b03e2a0b3f88aaaf360df3593c5a444041dc3a3e4c35f63a51277",
+  "sha": "e4dbdb4f476418a485045643ed82175fb757041ae55de27a9589c63b2f9b9c4f",
   "title": "Que adiciona el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de prohibición del matrimonio infantil y la cohabitación forzada."
  },
  "mx-que-adiciona-el-articulo-4o-de-la-constitucion-p-66-p-20261020-ii-2-html-iniciativa4": {
@@ -189,13 +190,14 @@
  },
  "mx-que-adiciona-los-articulos-101-bis-5-y-101-bis-6-66-8331": {
   "changelog": [
-   "2026-12-11 tools/country_briefs.py drafted every cell"
+   "2026-12-11 tools/country_briefs.py drafted every cell",
+   "2026-12-11 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c9ea99a55cab39911f44325312db8e04f4b1f2638c1f144d70455e460aaa4dc5",
+  "content": "9e40c8e4bfcfe33a7374ca5722bc5e18f02d698b75fafd4dd9baef0db4af6387",
   "generated": "2026-12-11",
   "key": "66/8331",
   "ready": false,
-  "sha": "2385bac4d4071fbbb6cb6d5887208ab16a1b0308db9e796d2eef1fbf37621d77",
+  "sha": "124095b8baf9b7e04ad8911b80239ad0e55c4932c436d33c17d3459e876e254c",
   "title": "Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral de niñas, niños y adolescentes en el entorno digital, prevención de riesgos derivados del diseño de plataformas digitales y regulación de la publicidad basada en perfilado."
  },
  "mx-que-adiciona-los-articulos-101-bis-5-y-101-bis-6-66-p-20261118-ii-2-html-iniciativa5": {
@@ -520,13 +522,14 @@
  "mx-que-reforma-la-fraccion-vii-del-articulo-47-y-ad-66-8570": {
   "changelog": [
    "2026-12-05 tools/country_briefs.py drafted every cell",
-   "2026-12-10 tools/country_briefs.py refreshed by the builder"
+   "2026-12-10 tools/country_briefs.py refreshed by the builder",
+   "2026-12-11 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "115420cffd0b281af267bbeabd2474a6b8978594e3b06f0cb461862f40d90d0d",
+  "content": "c507f47c449d32676b83de60bbad6b609532fe173e6a934d40f6401a5683ea08",
   "generated": "2026-12-05",
   "key": "66/8570",
   "ready": false,
-  "sha": "bce398ad1252eb5e89d53a31372c89b14e96656b2f84726740baaad48bcc3027",
+  "sha": "3c55bc10c2e9fe649eeb4215480099f23546f41e1da2497a880c70fa72663640",
   "title": "Que reforma la fracción VII del artículo 47 y adiciona los artículos 101 Bis 4 y 101 Bis 5 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de prevención del reclutamiento delictivo en entornos digitales."
  },
  "mx-que-reforma-los-articulos-85-y-89-de-la-ley-gene-66-p-20261027-ii-1-html-iniciativa3": {
@@ -662,13 +665,14 @@
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8407": {
   "changelog": [
-   "2026-12-11 tools/country_briefs.py drafted every cell"
+   "2026-12-11 tools/country_briefs.py drafted every cell",
+   "2026-12-11 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "576220f59f982b04dadb119516e63de45359a7f5a934d4c3755b323de10937bf",
+  "content": "35146f2337fe57edfc6f185ce7135fafa84f89d0d40901784109e04a378156f0",
   "generated": "2026-12-11",
   "key": "66/8407",
   "ready": false,
-  "sha": "0ffdfcefbc1f21cb14a0409b48e63d2ed7e60d2afc329732ab0a79737a951ac2",
+  "sha": "fcaef83a2284d0bd48be1d23ea1eeb0831e889db1ef23eae4f7f57484cdd5e46",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral y seguridad en el entorno digital."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596": {
@@ -697,13 +701,14 @@
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8637": {
   "changelog": [
-   "2026-12-11 tools/country_briefs.py drafted every cell"
+   "2026-12-11 tools/country_briefs.py drafted every cell",
+   "2026-12-11 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9153b7659404c7b200386cc0e37ff814071e364eaa4f713121dfca8c88fbcb48",
+  "content": "79a4d2ea4cc086650668a1886867e76073883c90a08a9c8ca1e95288d59cf9bf",
   "generated": "2026-12-11",
   "key": "66/8637",
   "ready": false,
-  "sha": "a539cb64f9b84d8959321ac42760eb10354cf6da69b9b7889feed50cc49fe4f7",
+  "sha": "b27bc2a9ee1e5a3665f65326e76ace9a64fdb37c74a5e3e7b04151b9494042a0",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de infancias seguras en el entorno digital."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8650": {
