@@ -93,14 +93,16 @@ PARTY = r"(?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimien
 NAME = r"(?:(?<=[.:] )|(?<= - ))[A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?"     # the LXIV dashes each reserva
 UNBULLETED = re.compile(r"(" + NAME + r"), " + PARTY + r"(.{0,4000}?)(?=" + NAME + r", (?:de |del )(?:Morena|"
                         r"Partido|Movimiento Ciudadano)|[Ll]a Presidencia, de conformidad|$)")
-NOMINAL = re.compile(r"En votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
+NOMINAL = re.compile(r"[Ee]n votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
 UNANIMOUS = re.compile(r"unanimidad (?:y mayoría calificada )?de (\S+(?: \S+){0,5}?) votos")
 COUNT = re.compile(r"(\d+|[a-zé]+(?: [a-zé]+){0,5}?) (?:votos? )?"
                    r"(?:a favor|en pro|en contra|(?:en |de )?abs?t?enci\w*)")
 NEAR = 3                                # SITL's tally and the acta's may differ by a late vote or two
 # The LXIV's actas say "... en lo general y en lo particular los artículos no
-# reservados" where the LXVI's say "lo no reservado" (10 December 2026).
-NO_RESERVADO = re.compile(r"(?=En votación nominal,? por [^.]{3,220}?,? se aprueba,? en lo general y en lo "
+# reservados" where the LXVI's say "lo no reservado" (10 December 2026). The
+# LXV's say "se aprueban" too, and the LXIV's often open the vote mid-sentence
+# ("Sin más oradores registrados en votación nominal, ...") (11 December 2026).
+NO_RESERVADO = re.compile(r"(?=[Ee]n votación nominal,? por [^.]{3,220}?,? se aprueban?,? en lo general y en lo "
                           r"particular,? (?:lo no reservado|los artículos no reservados))")
 SESSION = re.compile(r"Cámara de Diputados del Congreso de la Unión,? celebrada el (?:lunes|martes|miércoles|"
                      r"jueves|viernes|sábado|domingo) (\d{1,2}|primero) de ([a-z]+) de (\d{4})")
@@ -290,9 +292,12 @@ def run(conn, client, today, tax, budget=None, log=print):
         if budget and time.monotonic() - started > budget:
             log("  mx-reservas: budget spent; {0} vote day(s) wait for next run".format(len(by_date)))
             break
+        # Only the day's reserved-articles votes: a "lo no reservado" vote or
+        # another law's vote with the same tally (both unanimous, 481-0) made
+        # the match ambiguous and left the reservas a gap (11 December 2026).
         divs = [dict(zip(("division_key", "favor", "contra"), r)) for r in conn.execute(
             "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND "
-            "legislature=? AND date=?", (leg_of(date), date))]
+            "legislature=? AND date=? AND title LIKE ?", (leg_of(date), date, RESERVED))]
         blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):
