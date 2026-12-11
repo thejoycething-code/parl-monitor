@@ -883,7 +883,7 @@ def store_act(conn, a, res, today):
         "presented=COALESCE(excluded.presented, it_reg_acts.presented), "
         "status=excluded.status, status_date=excluded.status_date, "
         "status_seen=excluded.status_seen, initiative=excluded.initiative, "
-        "committee=COALESCE(excluded.committee, it_reg_acts.committee), law=excluded.law, subject=excluded.subject, "
+        "committee=COALESCE(excluded.committee, it_reg_acts.committee), law=COALESCE(excluded.law, it_reg_acts.law), subject=excluded.subject, "
         "url=excluded.url, areas=excluded.areas, matched_terms=excluded.matched_terms, "
         "tier=excluded.tier, last_seen=excluded.last_seen",
         (a["key"], a["region"], a["kind"], a.get("legislature"), a.get("number"), a.get("label"),
@@ -1480,6 +1480,15 @@ def parse_emr(page):
     return acts
 
 
+EMR_LAWS = 12            # newest adopted bills whose own page is read for the law they became
+
+
+def emr_law(page):
+    """('l.r. 10/2026', '2026-07-28') when the act's own page says it became a regional law."""
+    m = re.search(r">\s*Legge regionale:\s*n\.\s*(\d+) del (\d\d/\d\d/\d{4})", page or "")
+    return ("l.r. {0}/{1}".format(m.group(1), m.group(2)[-4:]), iso(m.group(2))) if m else (None, None)
+
+
 def fetch_emilia(client, log=print, budget=None):
     throttle = getattr(client, "set_host_throttle", None)
     if throttle:
@@ -1515,6 +1524,13 @@ def fetch_emilia(client, log=print, budget=None):
     if len(acts) < total:
         log("  [gap] Emilia-Romagna: {0} of {1} acts given".format(len(acts), total))
         return list(acts.values()), 1
+    adopted = sorted((a for a in acts.values() if "/pdl-" in a["key"] and "positivo" in (a["status"] or "")),
+                     key=lambda a: -int(a["number"]))[:EMR_LAWS]
+    for i, a in enumerate(adopted):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Emilia-Romagna laws", i))
+            return list(acts.values()), 1
+        a["law"], a["status_date"] = emr_law(get(a["url"], "emilia-pdl-{0}".format(a["number"])))
     return list(acts.values()), 0
 
 
