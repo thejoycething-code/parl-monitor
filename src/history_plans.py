@@ -1061,7 +1061,16 @@ SPEECHES.append(
                                "--since", s0, "--until", e0, "--budget-seconds", B), 450)
                        for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
-                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
+                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19")))
+         # 11 December 2026: the Diário's text answers a browser check; the open data's
+         # Intervencoes file gives each speech's speaker and the Assembleia's line on it.
+         + tuple(Period("summaries-" + leg, s0, e0,
+                        ("tools/pt_chamber.py", "--only", "interventions", "--term", leg,
+                         "--since", s0, "--until", e0, "--budget-seconds", B), 3,
+                        hosts=("www.parlamento.pt",))
+                 for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                                     ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
+                                     ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("debates.parlamento.pt",)))
 SPEECHES.append(
     Plan("be", "speeches", "ready", "La Chambre plenary records (CRIV), a legislature at a time",
