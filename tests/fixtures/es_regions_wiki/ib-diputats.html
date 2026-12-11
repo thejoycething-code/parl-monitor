@@ -1,0 +1,2628 @@
+
+
+<!DOCTYPE html>
+<!--MOD(12/06/2024) Agafam el lang del ViewState per tal que s'actualitzi quan l'usuari final canvia l'idioma-->
+<!--<html xml:lang="ca" lang="ca">-->
+<html lang="ca"> 
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PRN7K8LW');</script>
+    <!-- End Google Tag Manager -->
+    <title>
+	Parlament de les Illes Balears - Els diputats
+</title><link rel="shortcut icon" href="../favicon.svg" type="image/x-icon" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <!--Add meta to responsive movile mode -->
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <!--Feim que el contingut de la pàgina es renderitzi amb la versió de l'IE del client i no amb una emulació d'una versió anterior. Modo documento: IE7, 8, 9-->
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+
+    <!-- BOOTSTRAP 4 -->
+    
+    <!-- BOOTSTRAP 4 NAVBAR required stylesheet -->
+    
+
+	
+
+    <!-- Full d'estils propi del PIB -->
+    
+
+    <!--[if IE 9]><link rel="stylesheet" href="../Styles/eq_ie9.css" /><![endif]-->
+        <!--MOD(13/01/2014):És necessari posar-ho dins un placeHolder perquè sinó dóna un error el tag del servidor-->
+    <script src="/bundles/sitemasterjs?v=RVh67cOxTigpsZg6JsjeWgkHfzODpb-SB-2r1IAq0cU1"></script>
+<script src="/bundles/hlsjs?v=AIl2BqYf8SbCM44wEQujD1doKW4kyulhFwtNsg1ug4E1"></script>
+<link href="/Content/css?v=KjTa1pvTS-IMVf478mq65H2kXW7lRBk2OPW-rtSQWKk1" rel="stylesheet"/>
+<link href="/Content/BS5_css?v=ENJjfw5xiMHSBRTGtREcOn-2VXSQabgxZZHmj_7nXpc1" rel="stylesheet"/>
+
+
+        <!-- JQUERY -->
+	    
+        <!-- POPPER.JS (dependència del bootstrap) -->
+         
+        <!-- BOOTSTRAP 4 -->
+           
+        <!-- BOOTSTRAP 4 NAVBAR required script-->
+        
+
+	    
+
+
+        <script type="text/javascript">
+            var item;
+            function OnItemClick(s, e) {
+                alert(MenuPIB.name);
+                item = e.item;
+
+                alert("OnItemClick" + e.item.name);
+                var literal;
+                literal = document.getElementById("PagePath");
+            }
+
+        </script>
+    
+
+
+    <!--MOD(22/01/2014) Hem mogut el codi Javascript abaix de tot, perquè sinó ens donava un error a segons quines pàgines la utilització de tags de servidor < % =
+    Havíem provat de substituir = per # però després el que passava era que no s'executaven les funcions Javascript
+    A més, així també aconseguim que funcioni bé el canvi d'idioma a pàgines que no són la Home-->
+
+    
+        
+    
+
+    <script type="text/javascript">
+        function SubmitOnEnter(searchBox, event) {
+            var keyCode;
+            if (window.event) {
+                keyCode= window.event.keyCode;
+            }
+            else if(event) {
+                keyCode = event.which;
+            }
+            else {
+                return true;
+            }
+            if (keyCode == 13) {
+                // This is for Enter Key
+                SiteSearch();
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+
+        // (JMT, 13/12/2018) Funció javascript que retorna la URL base de la nostra aplicació
+        function getRootWebSitePath()
+        {
+            var _location = document.location.toString();
+            var applicationNameIndex = _location.indexOf('/', _location.indexOf('://') + 3);
+            var applicationName = _location.substring(0, applicationNameIndex) + '/';
+            //alert('applicationName:' + applicationName);
+            var webFolderIndex = _location.indexOf('/', _location.indexOf(applicationName) + applicationName.length);
+            var webFolderFullPath = _location.substring(0, webFolderIndex);
+            //alert('webFolderFullPath:' + webFolderFullPath);
+
+            // (JMT, 18/12/2018) En el cas del site 'https://www.parlamentib.es', retornam només l'applicationName (sense la carpeta)
+            if (webFolderFullPath.toString().startsWith('https://www.parlamentib.es')) return applicationName;
+
+            // (JMT, 13/12/2018) Petit 'apanyo' per evitar errors quan feim debug en localhost
+            if (webFolderFullPath.toString().startsWith('http://localhost')) return window.location.protocol + "//" + window.location.host;
+
+            return webFolderFullPath;
+        }
+
+        function SiteSearch() {
+            //document.location.href = "/Search/SearchResults.aspx?q=" + EncodeText($("#q").val);   // Here we should use url encode for the user input
+
+            //document.location.href = "/Search/SearchResults.aspx?q=" + EncodeText(document.getElementById('q').value);   // Here we should use url encode for the user input
+            document.location.href = getRootWebSitePath() + "/Search/SearchResults.aspx?q=" + EncodeText(document.getElementById('q').value);   // Here we should use url encode for the user input
+        }
+
+        function EncodeText(value) {
+            var returnValue = "";
+            var x = 0;
+            var regex=/(^[a-zA-Z0-0_.]*)/
+            while (x < value.toString().length) {
+                var match = regex.exec(value.substr(x));
+                if (match != null && match.length > 1 && match[1] != '') {
+                    returnValue += match[1];
+                    x += match[1].length;
+                }
+                else {
+                    if (value[x] == ' ') {
+                        returnValue += '+';
+                    }
+                    else {
+                        var charCode = value.charCodeAt(x);
+                        var haxValue = charCode.toString(16);
+                        returnValue += "%" + (haxValue.lenght < 2 ? '0' : '') + haxValue.toUpperCase();
+                    }
+                    x++;
+                }
+            }
+            return returnValue;
+        }
+    </script>
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PRN7K8LW"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <form method="post" action="./Diputats.aspx?criteria=2" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="9E1A0E45" />
+        
+            <div id="pagina"></div>
+        
+
+    <div id="cajaCabecera" class="container">
+
+    <!-- (JMT, 10/1/2019) Implementació del menú amb BootStrap 4 basat en el SiteMap emprant asp:repeaters -->
+    <!--role:"navigation" és per facilitar l'accessiblitat
+        fixed-top si volem que tot el navbar es quedi fixe adalt, ocupa tot l'ample per defecte
+    -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark pb-0" role="navigation">
+             
+            <div class="col-12">
+
+                <div class="container-fluid">
+
+                    <div class="row">
+
+                        <div id="capcalera_ini" class="navbar-header row col-12">
+
+                            <div id="navbar-logo-home_ini" class="navbar-brand col-md-3">                      
+                                <a href='/' title="Anar a la pàgina dinici">
+                                    <img src='/img/plantilla/cabecera/logo.png' alt="Logo Parlament"/>
+                                </a>
+                            </div>
+                            <div id="cercador_ini" class="idiomas float-end col-md-7 ms-auto text-right">
+                            <!--NOU(5/9/2025,EJP) Mostram idioma a la part superior (acord MesaPIB)-->
+                                <ul>
+		                                <!-- Opción con el idioma actual -->
+                                        <li class="ca"><strong><span>CATALÀ</span></strong></li><li class="es"><a class="es" href="javascript: __doPostBack('ChangeLanguageEvent', 'es-ES')"><span>CASTELLANO</span></a></li>
+	                            </ul>
+                            <!--<div></div>
+                            <div id="cercador_ini" class="float-end col-md-5 ms-auto text-right">     -->
+                                <input class="cercador_input col-md-offset-5 col-md-5 float-end" type="text" value="Google Recerca personalitzada ..." id="q" name="q" onblur="if(this.value == '') this.value=this.defaultValue;"
+                                    onfocus="if(this.value == this.defaultValue) this.value = '';"
+                                    onkeypress="return SubmitOnEnter(this, event);" aria-label="Google Recerca personalitzada ..." />
+
+                            </div>
+                            
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+
+                        </div>
+
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav ms-auto">
+
+                                
+                                        <!--MOD(4/11/2024, ejanakieff) Tractam el cas en què el primer nivell del menú enllaci directament. Cas Seu Electrònica-->
+                                        <div>
+
+                                        <!-- Primer nivell (principal) -->
+                                        <div class="dropdown lvl0 menuItem">
+											<a class="ddt" href="#" type="button" id="El Parlament" data-name="El Parlament" data-bs-toggle="dropdown" data-bs-hover="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+												El Parlament
+											</a>
+                                            
+                                            
+
+													<ul class="dropdown-menu menuSubitem" aria-labelledby="">
+
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Sessio_Constitutiva" data-name="Sessió constitutiva"> 
+																Sessió constitutiva
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Presidencia" data-name="Presidència"> 
+																Presidència
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Seu" data-name="Seu" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Seu
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/La_Seu" data-name="Com arribar-hi"> 
+																			Com arribar-hi
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://www.parlamentib.es/PageHandler/publicacions_divulgatives" data-name="Història"> 
+																			Història
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Patrimoni" data-name="Patrimoni"> 
+																			Patrimoni
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Videos_Divulgatius" data-name="Vídeos divulgatius"> 
+																			Vídeos divulgatius
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Els grups parlamentaris" data-name="Els grups parlamentaris" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Els grups parlamentaris
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/GrupParlamentaris.aspx" data-name="Contactar amb els grups"> 
+																			Contactar amb els grups
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/comunicacio/11/HemicicleParlamentariperdiputatsagost2023.pdf" data-name="L'hemicicle parlamentari (versió PDF)"> 
+																			L'hemicicle parlamentari (versió PDF)
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/comunicacio/11/HemicicleParlamentariperdiputatsagost2023_reduit.pdf" data-name="L'Hemicicle parlamentari (versio PDF - preview)"> 
+																			L'Hemicicle parlamentari (versio PDF - preview)
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/HemicicleInteractiu.aspx" data-name="L'hemicicle parlamentari (versió interactiva)"> 
+																			L'hemicicle parlamentari (versió interactiva)
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Intergrups_Parlamentaris" data-name="Intergrups parlamentaris"> 
+																Intergrups parlamentaris
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Òrgans" data-name="Òrgans" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Òrgans
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Ple.aspx" data-name="Ple"> 
+																			Ple
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Comissions.aspx" data-name="Comissions"> 
+																			Comissions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Mesa.aspx" data-name="Mesa"> 
+																			Mesa
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/JuntaPortaveus.aspx" data-name="Junta Portaveus"> 
+																			Junta Portaveus
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Diputacio.aspx" data-name="Diputació Permanent"> 
+																			Diputació Permanent
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/ServeisPIB" data-name="Serveis del Parlament"> 
+																			Serveis del Parlament
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Diputats i diputades" data-name="Diputats i diputades" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Diputats i diputades
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Diputats.aspx?criteria=0" data-name="Ordenats alfabèticament"> 
+																			Ordenats alfabèticament
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Diputats.aspx?criteria=1" data-name="Agrupats per comissions"> 
+																			Agrupats per comissions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Diputats.aspx?criteria=2" data-name="Agrupats per grups parlamentaris"> 
+																			Agrupats per grups parlamentaris
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Representants/Diputats.aspx?criteria=3" data-name="Agrupats per Illes"> 
+																			Agrupats per Illes
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Legislatures" data-name="Legislatures"> 
+																Legislatures
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Funcions" data-name="Funcions" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Funcions
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Que_Es" data-name="Què és"> 
+																			Què és
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Que_Fa" data-name="Què fa"> 
+																			Què fa
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Normativa institucional" data-name="Normativa institucional" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Normativa institucional
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Estatut_Autonomia" data-name="Estatut d'Autonomia"> 
+																			Estatut d'Autonomia
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Legis_Estat_Autonomia" data-name="Legislació estatal i autonòmica"> 
+																			Legislació estatal i autonòmica
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/recursosweb/docs/llei_electoral_caib.pdf" data-name="Llei electoral de la comunitat autònoma"> 
+																			Llei electoral de la comunitat autònoma
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/ILP" data-name="Iniciativa Legislativa Popular"> 
+																			Iniciativa Legislativa Popular
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Reglament_PIB" data-name="Reglament del Parlament"> 
+																			Reglament del Parlament
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Resolucions_Presidencia" data-name="Resolucions de Presidència"> 
+																			Resolucions de Presidència
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/recursosweb/docs/estatut_personal_pib.pdf" data-name="Estatut personal"> 
+																			Estatut personal
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/RRHH/10/Normativa/I Pla Igualtat.pdf" data-name="I Pla d'Igualtat"> 
+																			I Pla d'Igualtat
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Arxiu" data-name="Arxiu" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Arxiu
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Arxiu" data-name="Informació general"> 
+																			Informació general
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Normativa_Arxiu" data-name="Normativa"> 
+																			Normativa
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Arxiu_Document_Mes" data-name="Document del mes"> 
+																			Document del mes
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/XXIII_Reunio_SPP-ICA" data-name="XXIII Reunió SPP-ICA"> 
+																			XXIII Reunió SPP-ICA
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+                                                    </ul>
+                                                
+
+                                        </div>                                   
+                                    </div>
+                                    
+                            
+                                        <!--MOD(4/11/2024, ejanakieff) Tractam el cas en què el primer nivell del menú enllaci directament. Cas Seu Electrònica-->
+                                        <div>
+
+                                        <!-- Primer nivell (principal) -->
+                                        <div class="dropdown lvl0 menuItem">
+											<a class="ddt" href="#" type="button" id="Activitat" data-name="Activitat" data-bs-toggle="dropdown" data-bs-hover="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+												Activitat
+											</a>
+                                            
+                                            
+
+													<ul class="dropdown-menu menuSubitem" aria-labelledby="">
+
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Agenda/Agenda.aspx" data-name="Agenda institucional"> 
+																Agenda institucional
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Actividad/Actividad.aspx" data-name="Agenda parlamentària"> 
+																Agenda parlamentària
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/webdocs/NoticiesPIB.aspx" data-name="Notícies"> 
+																Notícies
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Tramitació parlamentària" data-name="Tramitació parlamentària" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Tramitació parlamentària
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Activitat_Parlamentaria?redir=1" data-name="Principals iniciatives parlamentàries"> 
+																			Principals iniciatives parlamentàries
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Actividad/Iniciatives.aspx" data-name="Iniciatives en tramitació"> 
+																			Iniciatives en tramitació
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Actividad/InterpelPreguntesPle.aspx" data-name="Interpel·lacions i preguntes al Ple"> 
+																			Interpel·lacions i preguntes al Ple
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/preguntes_iniciativa_ciutadana?link=1" data-name="Preguntes d'iniciativa ciutadana"> 
+																			Preguntes d'iniciativa ciutadana
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Actividad/Assistencies.aspx" data-name="Assistències a sessions"> 
+																			Assistències a sessions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/webgtp/statics/exptran.htm" data-name="Consulta d'iniciatives"> 
+																			Consulta d'iniciatives
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/webgtp/statics/regentn.htm" data-name="Registre d'entrada"> 
+																			Registre d'entrada
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/webgtp/statics/regsaln.htm" data-name="Registre de sortida"> 
+																			Registre de sortida
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/webgtp/statics/estadist.htm" data-name="Estadístiques"> 
+																			Estadístiques
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Lleis i decrets" data-name="Lleis i decrets" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Lleis i decrets
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Lleis/LleisPIB.aspx?tipus=LLEI" data-name="Lleis"> 
+																			Lleis
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Lleis/LleisPIB.aspx?tipus=DLEX" data-name="Decrets llei"> 
+																			Decrets llei
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Lleis/LleisPIB.aspx?tipus=DELE" data-name="Decrets legislatius"> 
+																			Decrets legislatius
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Publicacions/DiarisSessions.aspx" data-name="Diaris sessions"> 
+																Diaris sessions
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Publicacions/Detalle.aspx?criteria=1" data-name="Butlletins oficials"> 
+																Butlletins oficials
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Publicacions/Detalle.aspx?criteria=4" data-name="Altres publicacions"> 
+																Altres publicacions
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Publicacions/DeclaracionsInst.aspx" data-name="Declaracions institucionals"> 
+																Declaracions institucionals
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Subscripcions_RSS" data-name="Subscripcions (RSS)"> 
+																Subscripcions (RSS)
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Biblioteca i documentació" data-name="Biblioteca i documentació" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Biblioteca i documentació
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Biblioteca" data-name="Informació general"> 
+																			Informació general
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://absys.parlamentib.es" data-name="Catàleg de la biblioteca"> 
+																			Catàleg de la biblioteca
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Actualitat_Biblioteca" data-name="Actualitat"> 
+																			Actualitat
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Pub_Periodiques_Biblioteca" data-name="Publicacions periòdiques"> 
+																			Publicacions periòdiques
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Dossiers_Tematics_Biblioteca" data-name="Dossiers temàtics"> 
+																			Dossiers temàtics
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/Biblioteca/DossierDocumental/dossier_documental.htm" data-name="Dossiers legislatius"> 
+																			Dossiers legislatius
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="https://www.youtube.com/channel/UCpLm25L3R1VVOQDFiSCCmDA" data-name="Videoteca"> 
+																Videoteca
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/ParlaMedia/Albums.aspx" data-name="Àlbums fotogràfics"> 
+																Àlbums fotogràfics
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+                                                    </ul>
+                                                
+
+                                        </div>                                   
+                                    </div>
+                                    
+                            
+                                        <!--MOD(4/11/2024, ejanakieff) Tractam el cas en què el primer nivell del menú enllaci directament. Cas Seu Electrònica-->
+                                        <div>
+
+                                        <!-- Primer nivell (principal) -->
+                                        <div class="dropdown lvl0 menuItem">
+											<a class="ddt" href="#" type="button" id="Transparència" data-name="Transparència" data-bs-toggle="dropdown" data-bs-hover="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+												Transparència
+											</a>
+                                            
+                                            
+
+													<ul class="dropdown-menu menuSubitem" aria-labelledby="">
+
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="https://rtcpa.parlamentib.es/declaraciones" data-name="Presentació Declaracions Càrrecs Públics"> 
+																Presentació Declaracions Càrrecs Públics
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="https://rtcpa.parlamentib.es/declaraciones/transparencia" data-name="Portal de Transparència dels Càrrecs Públics"> 
+																Portal de Transparència dels Càrrecs Públics
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Transparència dels diputats" data-name="Transparència dels diputats" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Transparència dels diputats
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Acord_Transparencia" data-name="Acord Mesa en matèria de transparència"> 
+																			Acord Mesa en matèria de transparència
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Retribucions" data-name="Retribucions"> 
+																			Retribucions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Altres_Indemnitzacions" data-name="Altres indemnitzacions"> 
+																			Altres indemnitzacions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Despeses_Viatges" data-name="Despeses de viatges"> 
+																			Despeses de viatges
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Despeses_Institucionals" data-name="Despeses institucionals o conjuntes"> 
+																			Despeses institucionals o conjuntes
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Assistencia_Sessions" data-name="Assistències a Ple i Comissions"> 
+																			Assistències a Ple i Comissions
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Funcionament del Parlament" data-name="Funcionament del Parlament" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Funcionament del Parlament
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://juntaelectoral.parlamentib.es/Default.aspx?idArea=3" data-name="Resultats electorals"> 
+																			Resultats electorals
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Organs_Parlamentaris" data-name="Òrgans parlamentaris"> 
+																			Òrgans parlamentaris
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Activitat_Parlamentaria" data-name="Activitat parlamentària"> 
+																			Activitat parlamentària
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/repositori/publicacions/9/bopibs/bopib-09-129.pdf?#page=62" data-name="Programació de les línies d'actuació del Parlament"> 
+																			Programació de les línies d'actuació del Parlament
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Relació amb els ciutadans" data-name="Relació amb els ciutadans" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Relació amb els ciutadans
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/sitemap.aspx" data-name="Portal web"> 
+																			Portal web
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Info_Ciutada" data-name="Informació al ciutadà"> 
+																			Informació al ciutadà
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Dret_Acces_Info_Publica" data-name="Dret d'accés a la informació pública"> 
+																			Dret d'accés a la informació pública
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Informació econòmica" data-name="Informació econòmica" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Informació econòmica
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Info_Compt_Pressup" data-name="Informació comptable i pressupostària"> 
+																			Informació comptable i pressupostària
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Info_Patrimoni" data-name="Patrimoni"> 
+																			Patrimoni
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Convenis_Subvencions" data-name="Convenis i subvencions"> 
+																			Convenis i subvencions
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Despeses_Diputats" data-name="Despeses dels diputats"> 
+																			Despeses dels diputats
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Despeses_Personal" data-name="Despeses de personal"> 
+																			Despeses de personal
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Comptabilitat_GGPP" data-name="Comptes dels grups parlamentaris"> 
+																			Comptes dels grups parlamentaris
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Contractació" data-name="Contractació" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Contractació
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Contractes" data-name="Acords de la Mesa relatius a contractació"> 
+																			Acords de la Mesa relatius a contractació
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Contractes_Menors" data-name="Contractes menors"> 
+																			Contractes menors
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Contractes_No_Menors" data-name="Contractes no menors"> 
+																			Contractes no menors
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Planif_Organitzacio" data-name="Planificació i organització"> 
+																Planificació i organització
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Programes_Electorals" data-name="Programes electorals"> 
+																Programes electorals
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Declaracions dels diputats" data-name="Declaracions dels diputats" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Declaracions dels diputats
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/RecursosWeb/DOCS/F_IncompatibilitatsDiputats.pdf" data-name="Formulari d'incompatibilitats"> 
+																			Formulari d'incompatibilitats
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/RecursosWeb/DOCS/F_BensIActivitatsDiputats.pdf" data-name="Formulari de béns i activitats"> 
+																			Formulari de béns i activitats
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/RecursosWeb/DOCS/F_BensIActivitatsDiputats_Annex1.pdf" data-name="- Annex I"> 
+																			- Annex I
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/RecursosWeb/DOCS/F_BensIActivitatsDiputats_Annex2.pdf" data-name="- Annex II"> 
+																			- Annex II
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Protecció de dades personals" data-name="Protecció de dades personals" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Protecció de dades personals
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/repositori/PUBLICACIONS/10/bopibs/bopib-10-113.pdf#page=29" data-name="Registre d'activitats de tractament del Parlament"> 
+																			Registre d'activitats de tractament del Parlament
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/RRHH/11/Dadespersonals/proteccio_dades.pdf" data-name="Informació sobre Protecció de Dades Personals"> 
+																			Informació sobre Protecció de Dades Personals
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Canal de denúncies" data-name="Canal de denúncies" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Canal de denúncies
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://parlamentib.complylaw-canaletico.es/public/8cd7d091c336eb56275e9de4e64d55c7/formulario" data-name="Plataforma"> 
+																			Plataforma
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://web.parlamentib.es/RecursosWeb/DOCS/CanalDenuncies_Normativa.pdf" data-name="Normativa i procediment"> 
+																			Normativa i procediment
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Tribunal_Recursos_Contractuals" data-name="Tribunal de Recursos Contractuals"> 
+																Tribunal de Recursos Contractuals
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+                                                    </ul>
+                                                
+
+                                        </div>                                   
+                                    </div>
+                                    
+                            
+                                        <!--MOD(4/11/2024, ejanakieff) Tractam el cas en què el primer nivell del menú enllaci directament. Cas Seu Electrònica-->
+                                        <div>
+
+                                        <!-- Primer nivell (principal) -->
+                                        <div class="dropdown lvl0 menuItem">
+											<a class="ddt" href="#" type="button" id="Atenció al ciutadà" data-name="Atenció al ciutadà" data-bs-toggle="dropdown" data-bs-hover="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+												Atenció al ciutadà
+											</a>
+                                            
+                                            
+
+													<ul class="dropdown-menu menuSubitem" aria-labelledby="">
+
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/preguntes_iniciativa_ciutadana?link=2" data-name="Preguntes d'iniciativa ciutadana"> 
+																Preguntes d'iniciativa ciutadana
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Com_Peticions" data-name="Comissió de peticions"> 
+																Comissió de peticions
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/publicacions_divulgatives" data-name="Guia de la Seu del Parlament"> 
+																Guia de la Seu del Parlament
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Àrea educativa" data-name="Àrea educativa" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Àrea educativa
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/Concursos_Escolars" data-name="Concursos"> 
+																			Concursos
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/material_didactic" data-name="Material didàctic"> 
+																			Material didàctic
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="https://contingutsweb.parlamentib.es/comunicacio/9/comicparlament.pdf" data-name="Còmic del Parlament"> 
+																			Còmic del Parlament
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Divulgacio/Lexico.aspx" data-name="Lèxic parlamentari"> 
+																			Lèxic parlamentari
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    <div>
+
+                                                        <!-- Segon nivell amb submenú -->
+														<li class="dropdown dropstart dropdown-item firstLevelNode">
+															<a class="dropdown-toggle dropstart menuSubitem" href="#" type="button" id="Parlament obert" data-name="Parlament obert" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+																Parlament obert
+															</a>
+
+															
+
+																	<ul class="dropdown-menu dropdown-menu-left submenu" aria-labelledby="">
+																	    
+                                                                
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Divulgacio/ComAsistir.aspx" data-name="Com assistir a una sessió"> 
+																			Com assistir a una sessió
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/PageHandler/com_visitar" data-name="Visites al Parlament"> 
+																			Visites al Parlament
+																		</a>
+																	</li>
+
+																
+
+																	<!-- Tercer nivell -->
+																	<li class="secondLevelNode">
+																		<a class="dropdown-item menuSubitem" href="/Divulgacio/Visites.aspx" data-name="Agenda de visites"> 
+																			Agenda de visites
+																		</a>
+																	</li>
+
+																
+																	</ul>
+																
+                                                        </li>
+                                                    </div>
+
+                                                    
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Solicituds" data-name="Enregistraments i ús d'espais"> 
+																Enregistraments i ús d'espais
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Publicacions/PublicacionsOficials.aspx" data-name="Publicacions oficials"> 
+																Publicacions oficials
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="https://contrataciondelestado.es/wps/portal/!ut/p/b0/04_Sj9CPykssy0xPLMnMz0vMAfIjU1JTC3Iy87KtClKL0jJznPPzSooSSxLzSlL1w_Wj9KMyU5wK9COLgw3DDEt8_TL9sgO9jUJc0yLcK7UdbW31C3JzHQEaj7wA/" data-name="Perfil del contractant"> 
+																Perfil del contractant
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="https://www.plataformadecontractacio.caib.es/LicitacionesOrganoContratacion.jsp?idOrganoContratacion=1000700&idi=ca" data-name="Perfil del contractant fins juliol 2017"> 
+																Perfil del contractant fins juliol 2017
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Conv_Personal" data-name="Convocatòries de personal"> 
+																Convocatòries de personal
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Altres_Parlaments" data-name="Altres parlaments"> 
+																Altres parlaments
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Altres_Institucions" data-name="Altres institucions de les Illes Balears"> 
+																Altres institucions de les Illes Balears
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Twitter_PIB" data-name="El Parlament a Twitter"> 
+																El Parlament a Twitter
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/PageHandler/Dades_Contacte_PIB" data-name="Telèfons i adreces"> 
+																Telèfons i adreces
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+
+                                                    
+
+                                                    <div>
+
+                                                        <!-- Segon nivell sense submenú -->
+														<li class="firstLevelNode">
+															<a class="dropdown-item menuSubitem" href="/Divulgacio/correuCiutada.aspx" data-name="Contacta amb el Parlament"> 
+																Contacta amb el Parlament
+															</a>
+														</li>
+                                                    </div>
+
+                                                    
+                                                
+                                                    </ul>
+                                                
+
+                                        </div>                                   
+                                    </div>
+                                    
+                            
+                                        <!--MOD(4/11/2024, ejanakieff) Tractam el cas en què el primer nivell del menú enllaci directament. Cas Seu Electrònica-->
+                                        
+                                    <div>
+                                        <!-- Primernivell sense submenú -->
+                                        <div class="dropdown lvl0 menuItem">
+                                            <a class="ddt" style="cursor:pointer;" href="https://seu.parlamentib.es" type="button" target="_blank" id="Seu electrònica" data-name="Seu electrònica">
+												Seu electrònica
+											</a>
+                                        </div>
+                                    </div>
+                            
+
+                            </div>
+
+                        </div>
+
+                        
+
+                    </div>
+            
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!--Indicador de donde nos encontramos en la página -->
+        <div id="indexMenu" class="container-fluid col-md-12">
+            <p class="PagePath"></p>
+        </div>
+
+        <div id="cabecera">
+            <div>
+                <!--<p class="PagePath"></p>   -->
+            </div>
+
+            
+				
+
+
+            
+
+
+
+        </div>
+
+    </div>  <!-- /cajaCabecera -->    
+        
+
+        <div id="contenidoPrincipal" class="container">
+            
+
+    
+
+    
+
+    <div id="ctl00_MainContent_resultadosDiputatsPanelPerGrup">
+	
+         <div class="moduloIntroduccion sinSombra">
+		    <div class="slot">
+			    <h2>Diputats</h2>
+			    <p>
+			    Agrupats per grups parlamentaris
+			    </p>
+		    </div>
+	    </div>
+        <div class="content">
+            <div class="slot styledContent">
+                <ul>
+                    <li><h2>DIPUTATS/DES NO ADSCRITS/TES</h2></li><li><a href="javascript: showDiputado('522','Sr.','Agustín Nicolás','BUADES I RUL·LÁN')">Sr. Agustín Nicolás <strong>BUADES I RUL·LÁN</strong> </a></li><li><a href="javascript: showDiputado('523','Sr.','Francisco José','CARDONA I VIDAL')">Sr. Francisco José <strong>CARDONA I VIDAL</strong> </a></li><li><a href="javascript: showDiputado('494','Sra.','Idoia','RIBAS I MARINO')">Sra. Idoia <strong>RIBAS I MARINO</strong> </a></li><li><h2>GRUP PARLAMENTARI POPULAR</h2></li><li><a href="javascript: showDiputado('564','Sr.','Pedro M.','ÁLVAREZ I GELABERT')">Sr. Pedro M. <strong>ÁLVAREZ I GELABERT</strong> </a></li><li><a href="javascript: showDiputado('513','Sra.','Isabel María','BORRÁS I ROSSELLÓ')">Sra. Isabel María <strong>BORRÁS I ROSSELLÓ</strong> </a></li><li><a href="javascript: showDiputado('475','Sra.','María Salomé','CABRERA I ROSELLÓ')">Sra. María Salomé <strong>CABRERA I ROSELLÓ</strong> </a></li><li><a href="javascript: showDiputado('562','Sra.','Carmen','CAÑELLAS I MARTÍN')">Sra. Carmen <strong>CAÑELLAS I MARTÍN</strong> </a></li><li><a href="javascript: showDiputado('555','Sra.','Lourdes','CARDONA I RIBAS')">Sra. Lourdes <strong>CARDONA I RIBAS</strong> </a></li><li><a href="javascript: showDiputado('477','Sr.','Antonio','COSTA I COSTA')">Sr. Antonio <strong>COSTA I COSTA</strong> </a></li><li><a href="javascript: showDiputado('526','Sra.','Ana Isabel','CURTO I ALEMANY')">Sra. Ana Isabel <strong>CURTO I ALEMANY</strong> </a></li><li><a href="javascript: showDiputado('342','Sra.','Margalida','DURÁN I CLADERA')">Sra. Margalida <strong>DURÁN I CLADERA</strong> </a></li><li><a href="javascript: showDiputado('601','Sra.','Maria de Lluc','FORNAS I MUNAR')">Sra. Maria de Lluc <strong>FORNAS I MUNAR</strong> </a></li><li><a href="javascript: showDiputado('528','Sra.','Cristina','GIL I MEMBRADO')">Sra. Cristina <strong>GIL I MEMBRADO</strong> </a></li><li><a href="javascript: showDiputado('535','Sr.','Jordi','LÓPEZ I RAVANALS')">Sr. Jordi <strong>LÓPEZ I RAVANALS</strong> </a></li><li><a href="javascript: showDiputado('536','Sr.','Antonio','MARÍ I MARÍ')">Sr. Antonio <strong>MARÍ I MARÍ</strong> </a></li><li><a href="javascript: showDiputado('480','Sr.','Vicente','MARÍ I TORRES')">Sr. Vicente <strong>MARÍ I TORRES</strong> </a></li><li><a href="javascript: showDiputado('538','Sr.','Sebastià','MESQUIDA I PALLICER')">Sr. Sebastià <strong>MESQUIDA I PALLICER</strong> </a></li><li><a href="javascript: showDiputado('559','Sr.','Rafael','NADAL I BARCELÓ')">Sr. Rafael <strong>NADAL I BARCELÓ</strong> </a></li><li><a href="javascript: showDiputado('539','Sra.','Sandra','PALAU I BONED')">Sra. Sandra <strong>PALAU I BONED</strong> </a></li><li><a href="javascript: showDiputado('540','Sra.','Marta','PEREIRA I SANTÍN')">Sra. Marta <strong>PEREIRA I SANTÍN</strong> </a></li><li><a href="javascript: showDiputado('542','Sra.','Margalida','POCOVÍ I SAMPOL')">Sra. Margalida <strong>POCOVÍ I SAMPOL</strong> </a></li><li><a href="javascript: showDiputado('338','Sra.','Margalida','PROHENS I RIGO')">Sra. Margalida <strong>PROHENS I RIGO</strong> </a></li><li><a href="javascript: showDiputado('192','Sr.','Mauricio','ROVIRA I DE ALÓS')">Sr. Mauricio <strong>ROVIRA I DE ALÓS</strong> </a></li><li><a href="javascript: showDiputado('547','Sr.','Alejandro','SÁENZ DE SAN PEDRO I GARCÍA')">Sr. Alejandro <strong>SÁENZ DE SAN PEDRO I GARCÍA</strong> </a></li><li><a href="javascript: showDiputado('474','Sr.','Sebastià','SAGRERAS I BALLESTER')">Sr. Sebastià <strong>SAGRERAS I BALLESTER</strong> </a></li><li><a href="javascript: showDiputado('55','Sra.','Misericordia','SUGRAÑES I BARENYS')">Sra. Misericordia <strong>SUGRAÑES I BARENYS</strong> </a></li><li><a href="javascript: showDiputado('548','Sra.','Maite','TORRENT I PALLICER')">Sra. Maite <strong>TORRENT I PALLICER</strong> </a></li><li><a href="javascript: showDiputado('551','Sr.','Jacobo María','VARELA DE LIMIA I CHORDÁ')">Sr. Jacobo María <strong>VARELA DE LIMIA I CHORDÁ</strong> </a></li><li><h2>GRUP PARLAMENTARI SOCIALISTA</h2></li><li><a href="javascript: showDiputado('509','Sr.','Carles','BONA I CASAS')">Sr. Carles <strong>BONA I CASAS</strong> </a></li><li><a href="javascript: showDiputado('469','Sra.','Maria Pilar','CARBONERO I SÁNCHEZ')">Sra. Maria Pilar <strong>CARBONERO I SÁNCHEZ</strong> </a></li><li><a href="javascript: showDiputado('74','Sra.','Pilar','COSTA I SERRA')">Sra. Pilar <strong>COSTA I SERRA</strong> </a></li><li><a href="javascript: showDiputado('503','Sr.','Ares','FERNÁNDEZ I LOMBARDO')">Sr. Ares <strong>FERNÁNDEZ I LOMBARDO</strong> </a></li><li><a href="javascript: showDiputado('472','Sra.','Irantzu','FERNÁNDEZ I PRIETO')">Sra. Irantzu <strong>FERNÁNDEZ I PRIETO</strong> </a></li><li><a href="javascript: showDiputado('527','Sra.','Amanda','FERNÁNDEZ I RUBÍ')">Sra. Amanda <strong>FERNÁNDEZ I RUBÍ</strong> </a></li><li><a href="javascript: showDiputado('407','Sra.','Mercedes','GARRIDO I RODRÍGUEZ')">Sra. Mercedes <strong>GARRIDO I RODRÍGUEZ</strong> </a></li><li><a href="javascript: showDiputado('433','Sra.','Patricia','GÓMEZ I PICARD')">Sra. Patricia <strong>GÓMEZ I PICARD</strong> </a></li><li><a href="javascript: showDiputado('531','Sr.','Marco Antonio','GUERRERO I MORENO')">Sr. Marco Antonio <strong>GUERRERO I MORENO</strong> </a></li><li><a href="javascript: showDiputado('533','Sr.','Omar','LAMIN I ABEIDI')">Sr. Omar <strong>LAMIN I ABEIDI</strong> </a></li><li><a href="javascript: showDiputado('604','Sra.','Verónica','LLUFRIU I VIDAL')">Sra. Verónica <strong>LLUFRIU I VIDAL</strong> </a></li><li><a href="javascript: showDiputado('537','Sra.','Carol','MARQUÈS I PORTELLA')">Sra. Carol <strong>MARQUÈS I PORTELLA</strong> </a></li><li><a href="javascript: showDiputado('434','Sr.','Iago','NEGUERUELA I VÁZQUEZ')">Sr. Iago <strong>NEGUERUELA I VÁZQUEZ</strong> </a></li><li><a href="javascript: showDiputado('541','Sr.','Àlex','PITALUGA I IVORRA')">Sr. Àlex <strong>PITALUGA I IVORRA</strong> </a></li><li><a href="javascript: showDiputado('309','Sr.','Marc','PONS I PONS')">Sr. Marc <strong>PONS I PONS</strong> </a></li><li><a href="javascript: showDiputado('543','Sr.','Llorenç','POU I GARCIAS')">Sr. Llorenç <strong>POU I GARCIAS</strong> </a></li><li><a href="javascript: showDiputado('545','Sra.','Malena','RIUDAVETS I SUÁREZ')">Sra. Malena <strong>RIUDAVETS I SUÁREZ</strong> </a></li><li><a href="javascript: showDiputado('600','Sra.','Teresa','SUÁREZ I GENOVARD')">Sra. Teresa <strong>SUÁREZ I GENOVARD</strong> </a></li><li><h2>GRUP PARLAMENTARI VOX</h2></li><li><a href="javascript: showDiputado('554','Sra.','Manuela','CAÑADAS PINILLA')">Sra. Manuela <strong>CAÑADAS PINILLA</strong> </a></li><li><a href="javascript: showDiputado('532','Sra.','Patricia','DE LAS HERAS FERNÁNDEZ')">Sra. Patricia <strong>DE LAS HERAS FERNÁNDEZ</strong> </a></li><li><a href="javascript: showDiputado('534','Sr.','Gabriel','LE SENNE PRESEDO')">Sr. Gabriel <strong>LE SENNE PRESEDO</strong> </a></li><li><a href="javascript: showDiputado('495','Sr.','Sergio','RODRÍGUEZ FARRÉ')">Sr. Sergio <strong>RODRÍGUEZ FARRÉ</strong> </a></li><li><a href="javascript: showDiputado('553','Sra.','María José','VERDÚ TORRES')">Sra. María José <strong>VERDÚ TORRES</strong> </a></li><li><h2>GRUP PARLAMENTARI MÉS PER MALLORCA</h2></li><li><a href="javascript: showDiputado('520','Sr.','Lluís Enric','APESTEGUIA I RIPOLL')">Sr. Lluís Enric <strong>APESTEGUIA I RIPOLL</strong> </a></li><li><a href="javascript: showDiputado('524','Sra.','Marta','CARRIÓ I PALOU')">Sra. Marta <strong>CARRIÓ I PALOU</strong> </a></li><li><a href="javascript: showDiputado('544','Sra.','Maria','RAMON I SALAS')">Sra. Maria <strong>RAMON I SALAS</strong> </a></li><li><a href="javascript: showDiputado('546','Sr.','Ferran','ROSA I GASPAR')">Sr. Ferran <strong>ROSA I GASPAR</strong> </a></li><li><h2>GRUP PARLAMENTARI MIXT</h2></li><li><a href="javascript: showDiputado('418','Sr.','Josep','CASTELLS I BARÓ')">Sr. Josep <strong>CASTELLS I BARÓ</strong> </a></li><li><a href="javascript: showDiputado('525','Sr.','Llorenç','CÓRDOBA I MARÍ')">Sr. Llorenç <strong>CÓRDOBA I MARÍ</strong> </a></li><li><a href="javascript: showDiputado('605','Sr.','José María','GARCÍA I GARCÍA')">Sr. José María <strong>GARCÍA I GARCÍA</strong> </a></li><li><a href="javascript: showDiputado('530','Sra.','Joana','GOMILA I LLUCH')">Sra. Joana <strong>GOMILA I LLUCH</strong> </a></li>
+                </ul>
+            </div>
+        </div>
+    
+</div>
+
+    
+
+    
+
+    <!-- Bloc HTML per compartir aquesta notícia a les xarxes socials (FaceBook, Twitter i Google+) -->       
+    <div id="ctl00_MainContent_Panel1">
+	
+        <div class="moduloIntroduccion sinSombra">
+		    <div class="slot">
+                <div id="compartir"><a href="http://www.facebook.com/share.php?s=100&p[url]=https%3a%2f%2fparlamentib.es%2fRepresentants%2fDiputats.aspx%3fcriteria%3d2&amp;p[title]=Parlament+de+les+Illes+Balears+-+Diputats&amp;p[summary]=" target="_blank"><img src="https://parlamentib.es//img/galeria/facebook.png" border="0" width="30" height="30" alt="Compartir FaceBook" title="Compartir FaceBook" /></a><a href="http://twitter.com/?status=Diputats+%23ParlamentIB%20https%3a%2f%2fparlamentib.es%2fRepresentants%2fDiputats.aspx%3fcriteria%3d2" target="_blank"><img src="https://parlamentib.es//img/galeria/twitter.png" border="0" width="30" height="30" alt="Compartir Twitter" title="Compartir Twitter" /></a><a href="https://plus.google.com/share?url='https%3a%2f%2fparlamentib.es%2fRepresentants%2fDiputats.aspx%3fcriteria%3d2'" target="_blank"><img src="https://parlamentib.es//img/galeria/google_plus.png" border="0" width="30" height="30" alt="Compartir Google+" title="Compartir Google+" /></a>
+            </div>
+        </div>
+    
+</div>
+
+
+		</div>
+
+        <div id="pie" class="container">
+            <div id="contactoMultimedia" class="ccf">
+
+                
+                <div class="moduleContainer ccf slot">
+		            <div class="container">
+                       <div class="row"> 
+                          
+                          <div class="col-md-7">
+                              <div id="enviarCorreo">
+		                            <h2>Correu del ciutadà</h2>
+		                            <p>Contactau amb el Parlament, no oblideu que els camps assenyalats amb un signe (<span class="marcaObligatorio">*</span>) i en vermell són obligatoris.</p>
+		                            <!-- Mensaje de error -->
+		                            <div id="errorMsgPanel" class="errormsg" style="display: none;">
+		                            </div>
+		                            <!-- /mensaje de error -->
+                                    <div id="enviaCorreo">
+			                           
+                                            
+                                            <fieldset class="tipus">
+                                                <legend class="tipus"><span class="tipusTitle">Tipus de missatge </span></legend>
+								                <input type="radio" name="msgType" id="rMsgType1" value="1" checked="checked" />
+								                <label for="rMsgType1">Suggeriment/Petició</label>
+								                <input type="radio" name="msgType" id="rMsgType2" value="2" />
+								                <label for="rMsgType2">Queixa</label>
+								                <input type="radio" name="msgType" id="rMsgType3" value="3" />
+								                <label for="rMsgType3">Comentari</label>
+                                            </fieldset>
+							                
+                                        
+                                            <div id="ctl00_nombrePanel" class="field nombre ">
+	
+					                            <div class="inner">
+						                            <p><label for="nombre">NOM I COGNOMS<span class="marcaObligatorio">*</span></label></p>
+                                                    <input type="text" id="nombre" name="nombre" size="25" />
+					                            </div>
+				                            
+</div>
+				                            <div class="fieldRow">
+                                                <div id="ctl00_dniPanel" class="field dni ">
+	
+						                            <div class="inner">
+							                            <p><label for="dni">DNI<span class="marcaObligatorio">*</span></label></p>
+                                                        <input type="text" id="dni" name="dni" size="25" />
+						                            </div>
+					                            
+</div>
+                                                <div id="ctl00_emailPanel" class="field email ">
+	
+						                            <div class="inner">
+							                            <p><label for="email">Email<span class="marcaObligatorio">*</span></label></p>
+                                                        <input type="text" id="email" name="email" size="25" style="width: 177px;" />
+						                            </div>
+					                            
+</div>
+				                            </div>
+                                            <div id="ctl00_contenidoPanel" class="field mensaje ">
+	
+					                            <div class="inner">
+						                            <p><label for="contenido">MISSATGE<span class="marcaObligatorio">*</span></label></p>
+                                                    <textarea name="contenido" id="contenido" style="color: rgb(255, 255, 255); "></textarea>
+					                            </div>
+				                            
+</div>
+                                            <!--
+				                            <div class="checkboxContainer">
+                                                <input type="checkbox" name="checkbox" id="rCheckbox" />
+	                                            <label for="rCheckbox">He llegit i accepto les <a href="#">condicions d'ús</a> <span class="marcaObligatorio">*</span></label>
+				                            </div>
+                                            -->
+				                            <p class="descCaptcha">Per evitar el correu brossa generat per robots maliciosos, per favor, escriviu el resultat de la suma al camp de resultats abans de pitjar el botó d'enviar.</p>
+				                            <p class="captcha">
+                                                El resultat de 
+                                                <label for="captcha"><span class="captchaQuestion">1 + 6</span> és</label> 
+                                                <input type="text" id="captcha" name="captcha" class="captchaBox" />
+				                            </p>
+                                            <p class="captcha">El termini de resposta serà de dos dies hàbils a partir de l'enviament.</p>
+                                            <!--NOU(EVA,30/05/2024)-->
+				                            <div class="checkboxContainer">
+                                                <input type="checkbox" name="checkbox" id="rCheckbox" />
+	                                            <label for="rCheckbox">He llegit i accept la </label>
+                                                <a href="https://www.parlamentib.es/pageHandler/POLITICA_PRIVACITAT" style="text-decoration: underline;">Política de Privacitat de dades</a><span class="marcaObligatorio">*</span>
+                                                <!--<span class="marcaObligatorio">*</span>-->
+				                           </div>
+				                            <div class="buttonContainer">
+                                                <input type="button" class="send" id="buttonSubmit" value="Enviar" />
+					                            <button class="reset" type="reset" onclick="javascript:document.getElementById('contenido').text = ''; document.getElementById('successEmailPanel').style.display = 'none'; document.getElementById('errorMsgPanel').style.display = 'none';">Esborrar</button>
+					                            <!--Mensaje de "Cargando", con animación-->
+					                            <div id="loadingPanel" class="loading" style="display: none;">
+                                                    <img id="ctl00_loadingImage" src="../img/contactoMultimedia/loader.gif" alt="Carregant" />
+						                            <span>Carregant...</span>
+					                            </div>
+					                            <!--Mensaje de OK -->
+					                            <div id="successEmailPanel" class="loadedContainer" style="display: none;">
+						                            <span>&nbsp;</span>
+						                            <div id="successPanel" class="loaded">
+							                            El seu missatge s'ha enviat correctament. Moltes Gràcies.
+						                            </div>
+					                            </div>
+				                            </div>
+			                           
+                                    </div>
+	                            </div>
+                          </div>
+
+                          
+                          <div class="col-md-5">
+                              
+
+                                <div id="ctl00_multimediaPle">
+	
+                                    <div id="multimedia">
+	                                    <h3>Multimèdia</h3>
+                                        <p>
+                                            <!--MOD(2021/12/15,EJP)Ara també es retransmeten en directe les comissions, no només el PLE.
+                                                En lloc de "El ple en directe" mostram el nom de l'òrgan (comissió o ple) el qual s'està emetent en videcte-->
+                                            <!--<strong>El ple en directe.</strong> -->
+                                            <strong>PLE DEL PARLAMENT en directe.</strong>
+                                            <br />
+                                            Vegeu la sessió en directe
+                                        </p>
+                                        <div>
+                                            <a href="https://www.youtube.com/channel/UCpLm25L3R1VVOQDFiSCCmDA" target="_blank">
+                                                <img src="/img/contactoMultimedia/youtube.png" style="width:100px" alt="Canal YouTube del Parlament" />
+                                            </a>
+                                        </div>
+
+                                        <!-- STREAMING HLS VIDEO PLE -->
+                                        <script src='//cdn.jsdelivr.net/npm/hls.js@latest'></script><div class="embed - responsive embed - responsive - 16by9"><video id='video' style='width:320px; height:240px;' controls></video></div><script>var video = document.getElementById('video');if (video.canPlayType('application/vnd.apple.mpegURL')) {let newSource = document.createElement('source');newSource.src = 'http://teledifusion.tv/parlamentib/parlamentib1live/playlist.m3u8';newSource.type = 'application/vnd.apple.mpegURL';video.appendChild(newSource);} else {if (Hls.isSupported()) {var hls = new Hls();hls.loadSource('http://teledifusion.tv/parlamentib/parlamentib1live/playlist.m3u8');hls.attachMedia(video);hls.on(Hls.Events.MANIFEST_PARSED, function () { });}}</script>
+
+                                        <div style="padding-top:10px;padding-bottom:10px;">
+                                            <!--<a style="text-decoration:none; color:White;" href="/VisorsVideo/SelectorVideo.aspx">-->
+                                            <!--<a style="text-decoration:none; color:White;" href="/VisorsVideo/SessioEnDirecte.aspx">-->
+                                            <a style="text-decoration:none; color:White;" href="https://www.youtube.com/channel/UCpLm25L3R1VVOQDFiSCCmDA">
+                                                Problemes de visualització?
+                                            </a>
+                                            &nbsp;&nbsp;&nbsp;
+                                            <!--<a style="text-decoration:none; color:White;" href="/VisorsVideo/SelectorVideo.aspx">-->
+                                            <!--<a style="text-decoration:none; color:White;" href="/VisorsVideo/SessioEnDirecte.aspx">-->
+                                            <a style="text-decoration:none; color:White;" href="https://www.youtube.com/channel/UCpLm25L3R1VVOQDFiSCCmDA">
+                                                Vegeu el Ple en pantalla completa
+                                            </a>
+                                        </div>
+                                    </div>
+                                
+</div>
+                          </div>
+                       </div> 
+                    </div>
+               </div>
+
+                
+                <!--NOU(EJP,21/05/2019) Per accessiblitat, estructuram la home-->
+                <h2 class="hideAccessible">Enllaços d'interès</h2>
+                <div id="enlacesInteres">
+	                <div class="slot destacados">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6">
+                                    <div class="row">
+                                        <div class="col-12 col-lg-6">
+                                            <a href="/PageHandler/Biblioteca"><img src="/img/footer/Biblioteca_PIB.jpg" class="img-fluid" alt="Enllaç Biblioteca" lang="ca"/></a>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+                                            <h3><a href="/PageHandler/Biblioteca">Biblioteca del Parlament de les Illes Balears</a></h3>
+                                            <p>Des d’aquí podeu accedir a la cerca de llibres i altres publicacions en el catàleg de la biblioteca i a una sèrie de dossiers relacionats amb l’activitat parlamentària.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="row">
+                                        <div class="col-12 col-lg-6">
+                                            <a href="https://juntaelectoral.parlamentib.es/"><img src="/img/footer/Banderes_PIB.jpg" class="img-fluid" alt="Enllaç Junta Electoral" lang="ca"/></a>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+				                            <h3><a href="https://juntaelectoral.parlamentib.es/">Junta Electoral de les Illes Balears</a></h3>
+                                            <p style="padding-right:20px">La Junta Electoral de les Illes Balears posa a la vostra disposició informació corresponent a les eleccions al Parlament de les Illes Balears i als consells insulars.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6">
+                                    <div class="row">
+                                        <div class="col-12 col-lg-6">
+			                                <a href="/PageHandler/com_visitar"><img src="/img/footer/com_visitar.jpg" class="img-fluid" alt="Accés Parlament Obert" lang="ca"/></a>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+			                                <h3><a href="/PageHandler/com_visitar">Parlament Obert</a></h3>
+		                                    <ul class="listPO">
+			                                    <li class=""><a href='/PageHandler/com_visitar'>Com visitar el Parlament</a></li>
+			                                    <li class=""><a href='/PageHandler/Concursos_Escolars'>Concursos escolars</a></li>
+			                                    <li class=""><a href='/Divulgacio/Visites.aspx'>Agenda de visites</a></li>
+			                                    <li class=""><a href='/Divulgacio/ComAsistir.aspx'>Com assistir a una sessió</a></li>
+			                                    <li class=""><a href='/Divulgacio/EnllacosInteres.aspx'>Enllaços d'interès</a></li>
+			                                    <li class=""><a href='/Divulgacio/Lexico.aspx'>Lèxic parlamentari</a></li>
+		                                    </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div class="row">
+                                        <div class="col-12 col-lg-6">
+			                                <img src="/img/footer/CGCI_banderes.jpg" class="img-fluid" alt="Foto banderes" lang="ca"/>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+			                                <h3><a href="#">Comissió General de Consells Insulars<br>(Parlament - Consells Insulars)</a></h3>
+		                                    <ul class="listPO">
+			                                    <li class=""><a href="https://contingutsweb.parlamentib.es/ASTP/11/Comissio_General_CCII/Membres_Comissio_General_CCII.pdf" target="_blank">Composició</a></li>
+			                                    <li class=""><a href="https://web.parlamentib.es/repositori/PUBLICACIONS/9/bopibs/bopib-09-154.pdf#page=45" target="_blank">Reglament</a></li>
+		                                    </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+		                <!--<div class="otros">
+			                <h3>Enllaços d'interès</h3>
+			                <ul>
+				                <li><a href='/ParlamentsAutonoms.aspx'>Parlaments autònoms</a></li>
+				                <li><a href='/InstitucionsGovern.aspx'>Institucions de govern</a></li>
+				                <li><a href="http://www.assemblee-nationale.fr/juniors/mondial/index.htm">El Parlament des infants</a></li>
+			                </ul>
+
+			                <h3>Participació ciutadana</h3>
+			                <ul>
+                                <li><a href='/Lexico.aspx'>Lèxic parlamentari</a></li>
+				                <li><a href='/ComAsistir.aspx'>Com assistir a una sessió</a></li>
+				                <li><a href='/ConeixerParlament.aspx'>Conèixer el Parlament</a></li>
+				                <li><a href='/ComVisitar.aspx'>Com visitar el PIB</a></li>
+                            </ul>
+		                </div>-->
+
+	                </div>
+                </div>
+
+                
+                <!--NOU(EJP,21/05/2019) Per accessiblitat, estructuram la home-->
+                <h2 class="hideAccessible">Peu de pàgina</h2>
+                <div id="piePagina">
+	                <div class="slot">
+		                <div class="parlament mx-1">
+                            <div class="float-start text-wrap">
+			                    <!--<span class="textParlament">Parlament de les Illes Balears</span>-->
+			                    
+                            </div> 
+			                <div class="idiomas float-end">
+                                <p>Idioma:</p>
+                                <br /><br />
+                                <ul>
+		                             <!-- Opción con el idioma actual -->
+                                     <li class="ca"><strong><span>CATALÀ</span></strong></li><li class="es"><a class="es" href="javascript: __doPostBack('ChangeLanguageEvent', 'es-ES')"><span>CASTELLANO</span></a></li>
+	                            </ul>
+                                <br />
+                                <ul>
+                                    <span id="ctl00_lhitcounter"><font color="White">Nre. de visites : 160876615</font></span>
+                                </ul>
+                                <br />
+                                <p><a href="/SiteMap.aspx">Mapa Web</a>
+                                    &nbsp; 
+                                    <a href="/PageHandler/Politica_Privacitat">Política de privacitat</a>
+                                    &nbsp; 
+                                    <a href="/PageHandler/Avis_Legal">Avís legal</a>
+                                </p>
+			                </div>
+                            
+	                    </div>
+                        <div class="dadesContacte">
+                             <p style="color:#999999;font-size:11px;">Carrer Conqueridor, 11. 07001 Palma,  Tel. 971 228 281  Fax 971 718 201</p>
+                        </div>
+                        
+                    </div>
+
+                <!--MOD(22/01/2014) Mogut aquí per evitar error d´'ús de tags de servidor < % =-->
+                <script type = "text/javascript">
+                //<![CDATA[
+                    $(document).ready(function () {
+                        $('#buttonSubmit').click(enviaCorreo);
+
+                        var theForm = $('#aspnetForm #pagina');
+
+                        // Si no hay fields para callBack __doCallBack, añadir los fields
+                        if($('#__EVENTTARGET').length == 0) {
+                            $('<input>').attr({
+                                type: 'hidden',
+                                id: '__EVENTTARGET',
+                                name: '__EVENTTARGET'
+                            }).appendTo(theForm);
+                        }
+
+                        if($('#__EVENTARGUMENT').length == 0) {
+                            $('<input>').attr({
+                                type: 'hidden',
+                                id: '__EVENTARGUMENT',
+                                name: '__EVENTARGUMENT'
+                            }).appendTo(theForm);
+                        }
+                                                
+                        // (JMT, 6/2/2019) la funció startsWith no està suportada a l'IE11
+                        // Si aquest és el cas, definim aquest polyfill
+                        if (!String.prototype.startsWith) {
+                          String.prototype.startsWith = function(searchString, position) {
+                            position = position || 0;
+                            return this.indexOf(searchString, position) === position;
+                          };
+                        }
+                        
+                    });
+
+                    //function __doPostBack(eventTarget, eventArgument) {
+
+                    //    var theForm = $('#aspnetForm');
+
+                    //    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+                    //        $('#__EVENTTARGET').val(eventTarget);
+                    //        $('#__EVENTARGUMENT').val(eventArgument);
+                    //        theForm.submit();
+                    //    }
+                    //}
+
+
+                    function showErrorMsg(msg) {
+                        $('#errorMsgPanel').show();
+                        $('#errorMsgPanel').html(msg);
+                        $('#successEmailPanel').hide();
+                    }
+
+                    function validaDatosFormulario() {
+
+                        var formularioCorrecto = true;
+
+                        var mensajeErrorCondicionesUso = "S'han de llegir i acceptar les condicions d'ús";
+                        var mensajeErrorPoliticaPrivacitat = "S'ha de llegir i acceptar la Política de Privacitat";
+                        var mensajeErrorTipo = "S'ha de seleccionar un tipus de missatge";
+                        var mensajeNombreVacio = "El nom no pot estar buit";
+                        var mensajeDNIVacio = "El DNI no pot estar buit";
+                        var mensajeEmailVacio = "El Email no pot estar buit";
+                        var mensajeFormatoEmail = "El format del Email no és correcte";
+                        var mensajeFormatoDNI = "El format del DNI no és correcte";
+                        var mensajeContenidoVacio = "El contingut del missatge no pot estar buit";
+                        var mensajeSumaVacia = "La suma no es pot deixar buida";
+
+                        //NOU(30/05/2024) Cal acceptar la política de privacitat
+                        if (formularioCorrecto && !document.getElementById('rCheckbox').checked) {
+                            showErrorMsg(mensajeErrorPoliticaPrivacitat);
+                           formularioCorrecto = false;
+                        }
+
+                        // Se ha de haber seleccionado un tipo de mensaje
+                        if (formularioCorrecto && !IsSelectedRadioGroup(document.getElementById('aspnetForm').msgType)) {
+                            showErrorMsg(mensajeErrorTipo);
+                            formularioCorrecto = false;
+                        }
+
+                        // El nombre no puede estar vacío
+                        if (formularioCorrecto && IsEmpty(document.getElementById('nombre'))) {
+                            showErrorMsg(mensajeNombreVacio);
+                            formularioCorrecto = false;
+                        }
+
+                        // El dni no puede estar vacío
+                        if (formularioCorrecto && IsEmpty(document.getElementById('dni'))) {
+                            showErrorMsg(mensajeDNIVacio);
+                            formularioCorrecto = false;
+                        }
+
+                        // Comprobar formato DNI
+                        if (formularioCorrecto && !IsDNI(document.getElementById('dni'))) {
+                            showErrorMsg(mensajeFormatoDNI);
+                            formularioCorrecto = false;
+                        }
+
+                        // El email no puede estar vacío
+                        if (formularioCorrecto && IsEmpty(document.getElementById('email'))) {
+                            showErrorMsg(mensajeEmailVacio);
+                            formularioCorrecto = false;
+                        }
+
+                        // Comprobar formato email
+                        if (formularioCorrecto && !IsEmail(document.getElementById('email'))) {
+                            showErrorMsg(mensajeFormatoEmail);
+                            formularioCorrecto = false;
+                        }
+
+                        // El contenido del mensaje no puede estar vacío
+                        if (formularioCorrecto && IsEmpty(document.getElementById('contenido'))) {
+                            showErrorMsg(mensajeContenidoVacio);
+                            formularioCorrecto = false;
+                        }
+
+                        // El captcha no puede estar vacío
+                        if (formularioCorrecto && IsEmpty(document.getElementById('captcha'))) {
+                            showErrorMsg(mensajeSumaVacia);
+                            formularioCorrecto = false;
+                        }
+
+                        return formularioCorrecto;
+                    }
+
+                    function enviaCorreo() {
+
+                        // Mostar imagen de espera
+                        $('#loadingPanel').show();
+
+                        // Si los datos son correctos, enviar
+                        if (validaDatosFormulario()) {
+
+                            var primerNumero = 1;
+                            var segundoNumero = 6;
+
+                            // Preparar los datos para enviárselos al controlador
+                            //MOD(18/03/2013)Enviam el contingut amb caràcters escape, sinó es poden produir errors si l'usuari final introdueix caràcters especials (\,',&...)
+                            //Després a MailController.aspx.cs decodificam el contingut
+                            var jsonData = "{'nombre':'" + document.getElementById('nombre').value +
+                                            "', 'dni':'" + document.getElementById('dni').value +
+                                            "', 'email':'" + document.getElementById('email').value +
+                                            "', 'contenido':'" + escape(document.getElementById('contenido').value) +
+                                            "', 'primerNumero':'" + primerNumero +
+                                            "', 'segundoNumero':'" + segundoNumero +
+                                            "', 'captcha':'" + document.getElementById('captcha').value +
+                                            "', 'tipoMensaje':'" + getRadioButtonSelectedValue(document.getElementById('aspnetForm').msgType) + "'}";
+                            //alert(jsonData);
+
+                            // Enviar datos por ajax para enviar el correo
+                            $.ajax({
+                                type: "POST",
+                                url: '/MailController.aspx/EnviaCorreo',
+                                data: jsonData,
+                                contentType: "application/json; charset=utf-8",
+                                dataType: "json",
+                                success: function (response) {
+                                    var resultado = (typeof response.d) == 'string' ?
+                                                        eval('(' + response.d + ')') :
+                                                        response.d;
+                                    if (resultado[0].resultado) {
+                                        $('#successEmailPanel').show();
+                                        $('#successPanel').html(resultado[0].mensaje);
+                                        $('#errorMsgPanel').hide();
+
+                                    } else {
+                                        showErrorMsg(resultado[0].mensaje);
+                                    }
+                                },
+                                error: function (xhr, ajaxOptions, thrownError) {
+                                    showErrorMsg('Se ha producido un error');
+                                }
+                            });
+                        }
+
+                        // Independientemente del resultado ocultar la imagen de espera
+                        $('#loadingPanel').hide();
+                    }
+                //]]>
+                </script>
+		    </div>
+        </div>
+    </div>
+    </form>
+
+    <!--MOD(12/02/2024,EJP)Hem mogut codi del google analytics al head-->
+   
+    <!-- Video JS -->
+    <link href="https://unpkg.com/video.js/dist/video-js.css" rel="stylesheet"/>
+    <script src="https://unpkg.com/video.js/dist/video.js"></script>
+    <!-- VIDEO JS FLASH -->
+    <script src="https://unpkg.com/videojs-flash/dist/videojs-flash.js"></script>
+    <!-- Video JS CONTRIB HLS -->
+    
+
+    <script>
+
+        // Check type of browser
+        var isIE = /*@cc_on!@*/false || !!document.documentMode;
+
+        // If IE11 use tech flash for streaming HLS
+        if(isIE){
+          // Check if video streamings hls exists
+          if ( $('#video-streaming').length ){
+            var player = videojs('video-streaming', {techOrder: ['flash', 'html5']});
+            player.play();
+          }
+
+        }else {
+          // Check if video streamings hls exists
+          if ( $('#video-streaming').length ){
+            var player = videojs('video-streaming', {techOrder: ['html5', 'flash']});
+            player.play();
+          }
+        }
+
+    </script>
+
+    <!-- (JMT, 14/5/2019) Afegim aquest procediment per assegurar la seva existència (teòricament en genera automàticament associat al tag 'form', però sembla que no el troba) -->
+    <script type="text/javascript">
+        function __doPostBack(eventTarget, eventArgument) {
+
+            var theForm = $('#aspnetForm');
+
+            if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+                $('#__EVENTTARGET').val(eventTarget);
+                $('#__EVENTARGUMENT').val(eventArgument);
+                theForm.submit();
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -481,6 +481,34 @@ def parse_wiki_navarra(wikitext):
     return _parse_party_lists(_section(wikitext, "Diputados electos"), "eswiki:", "#")
 
 
+_IB_ITEM = re.compile(r"<h2>([^<]+)</h2>|showDiputado\('(\d+)','[^']*','([^']*)','([^']*)'\)")
+
+
+def _title_surnames(caps):
+    """'SUÁREZ I GENOVARD' -> 'Suárez i Genovard'; 'DE LAS HERAS' -> 'de las Heras'."""
+    out = []
+    for w in caps.split():
+        lw = w.lower()
+        out.append(lw if lw in _PARTICLES else "-".join(p[:1].upper() + p[1:] for p in lw.split("-")))
+    return " ".join(out)
+
+
+def parse_balears(page):
+    """The Parlament de les Illes Balears's deputies by group (Representants/Diputats.aspx?criteria=2, read
+    from the Wayback Machine): each <h2> names the group of the showDiputado(...) links after it."""
+    rows, seen, grupo = [], set(), None
+    for m in _IB_ITEM.finditer(_html.unescape(page or "")):
+        if m.group(1):
+            grupo = " ".join(m.group(1).split())
+            continue
+        if grupo is None or m.group(2) in seen:
+            continue
+        seen.add(m.group(2))
+        name = "%s %s" % (" ".join(m.group(3).split()), _title_surnames(m.group(4)))
+        rows.append({"key": "parlamentib:" + m.group(2), "name": name, "grupo": grupo.title(), "party": short_party(grupo)})
+    return rows
+
+
 def wikidata_query(position, since):
     """Current holders of a regional deputy position (no end, started since `since`, or in a term that did)."""
     return ("SELECT ?p ?pLabel ?gLabel ?ptyLabel WHERE {\n"
