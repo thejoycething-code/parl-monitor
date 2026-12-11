@@ -28,9 +28,11 @@ from __future__ import annotations
 import argparse
 import datetime
 import html as htmlmod
+import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -97,6 +99,16 @@ AS_LEG = 12
 AS_SEARCH = (AS_HOST + "/appAst/SConsIniciat?LB_RLEGIS={leg}&EF_TIPEXP=&EF_NUMEXP=&EF_FECCRE=&EF_FECCRE2="
              "&EF_ORGPRO=&EF_RNOMBR=&EF_EXTRAC=PREGUNTA&CB_ORDER=EXP_FECCRE&RB_ASC=%2FDESC&RB_CONEC=AND"
              "&PB_CONSULTAR=Buscar")
+# Catalonia (scoped 11 December 2026): siap-cerca, an Oracle APEX page; the search page then one POST to
+# wwv_flow.ajax returns the report. The expedient filter is a substring: "314-" etc., rows checked.
+CT_LEG = 15
+CT_SEARCH = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/cerca-expedients?clear=10,RR"
+             "&p10_legislatura=15&p10_num_expedient={num}&p10_ordenacio=DATA_OBERTURA_DESC&p10_cerca_executada=S")
+CT_AJAX = "https://www.parlament.cat/ext/wwv_flow.ajax"
+CT_ITEM = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/expedient?p15_num_expedient={num}"
+           "&p15_branch=10&clear=15")
+CT_KINDS = {"314-": "written", "310-": "oral", "311-": "oral-committee"}
+CT_LIMIT = 200
 
 MONTHS = esr_diario.MONTHS
 
@@ -668,8 +680,100 @@ def asturias(ctx, leg=AS_LEG):
             ctx.left += 1
 
 
+# --- Catalonia ---------------------------------------------------------------------------------------
+
+def parse_ct_rows(reply, prefix):
+    """The siap-cerca report's rows whose expedient starts with `prefix` ('314-'): number, date, title and
+    the proponents ('Name (GP X), Name (GP X)': the first is the asker)."""
+    out = []
+    for row in re.findall(r"(?s)<tr>(.*?)</tr>", reply or ""):
+        def cell(h):
+            m = re.search(r'(?s)headers="%s"[^>]*>(.*?)</td>' % h, row)
+            return _text(m.group(1)) if m else ""
+        num = cell("NUM_EXPEDIENT")
+        if not num.startswith(prefix):
+            continue
+        props = cell("PROPONENTS_BREU")
+        first = re.match(r"\s*([^,(]+?)\s*\(([^)]+)\)", props)
+        out.append({"question_id": "ct:" + num, "kind": CT_KINDS[prefix], "date": _dmy(cell("DATA_OBERTURA")),
+                    "title": cell("TITOL_TRAMITACIO"),
+                    "asker": first.group(1).strip() if first else (props or None),
+                    "party": first.group(2).strip() if first else None,
+                    "url": CT_ITEM.format(num=urllib.parse.quote(num, safe=""))})
+    return out
+
+
+def _ct_input(page, ident):
+    m = re.search(r'<input[^>]*id="%s"[^>]*>' % re.escape(ident), page or "")
+    v = re.search(r'value="([^"]*)"', m.group()) if m else None
+    return htmlmod.unescape(v.group(1)) if v else ""
+
+
+def ct_request(page, prefix, offset, limit):
+    """(url, fields) of the one wwv_flow.ajax POST that returns the search's report (Oracle APEX), built
+    from the search page's own tokens, as the page's script would send it."""
+    ms = re.findall(r'"?([\w-]*)"?,"(UkVH[^"]+)",\{"pageItems":"([^"]+)"', page or "")
+    if not ms:
+        raise ValueError("no report region on the search page")
+    ms = [m for m in ms if "result" in m[0]] or ms
+    ident = json.loads('"%s"' % ms[0][1])
+    items = [x[1:] for x in ms[0][2].split(",")]
+    rid = re.search(r"report_(\d{10,})", page)
+    cks = dict((a, htmlmod.unescape(b)) for a, b in re.findall(r'data-for="([^"]+)" value="([^"]+)"', page))
+    vals = {"P10_CERCA_EXECUTADA": "S", "P10_NUM_EXPEDIENT": prefix, "P10_LEGISLATURA": str(CT_LEG),
+            "P10_PAGE_OFFSET": str(offset), "P10_ORDENACIO": "DATA_OBERTURA_DESC", "P10_PAGE_LIMIT": str(limit)}
+    lst = []
+    for n in items:
+        d = {"n": n, "v": vals.get(n, _ct_input(page, n) if n in cks else "")}
+        if n in cks:
+            d["ck"] = cks[n]
+        lst.append(d)
+    pj = {"pageItems": {"itemsToSubmit": lst, "protected": _ct_input(page, "pPageItemsProtected"),
+                        "rowVersion": "", "formRegionChecksums": []}, "salt": _ct_input(page, "pSalt")}
+    fields = {"p_flow_id": "300", "p_flow_step_id": "10", "p_instance": _ct_input(page, "pInstance"),
+              "p_debug": "", "p_request": "PLUGIN=" + ident, "p_widget_action": "reset",
+              "x01": rid.group(1) if rid else "", "p_json": json.dumps(pj)}
+    return CT_AJAX + "?p_context=" + urllib.parse.quote(_ct_input(page, "pContext"), safe=""), fields
+
+
+def catalonia(ctx):
+    """parlament.cat's siap-cerca, newest first: for each type, a fresh search page and one POST per page
+    of CT_LIMIT rows. The site times out often: one retry after 8 s."""
+    for prefix in CT_KINDS:
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            slug = "ct-q-{0}{1}".format(prefix.strip("-"), p)
+            reply = None
+            for attempt in range(2):
+                try:
+                    page = ctx.client.get_text(CT_SEARCH.format(num=prefix), FEED, slug + "-form")
+                    url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT)
+                    cookies = cookie_header(getattr(ctx.client, "last_set_cookies", None))
+                    reply = ctx.client.post_form(url, fields, FEED, slug, timeout=120, archive=True,
+                                                 headers={"Cookie": cookies} if cookies else None)
+                    break
+                except (FetchError, ValueError) as e:
+                    if attempt:
+                        ctx.gap("ct list {0} page {1}: {2}".format(prefix, p, str(e)[:120]))
+                    else:
+                        time.sleep(8)
+            if reply is None:
+                break
+            rows = parse_ct_rows(reply, prefix)
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r)
+            if p == ctx.pages - 1 and len(rows) >= CT_LIMIT // 2:
+                ctx.left += 1
+            if len(rows) < CT_LIMIT // 2:
+                break
+
+
 READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia}
 
 
 def main(argv=None):

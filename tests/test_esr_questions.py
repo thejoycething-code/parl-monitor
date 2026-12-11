@@ -125,6 +125,23 @@ class CastillaLaManchaAsturias(unittest.TestCase):
                          ("Javier González Vegas", "Grupo Parlamentario Convocatoria por Asturies", "2026-11-17"))
 
 
+class Catalonia(unittest.TestCase):
+    def test_rows_of_the_type_only_first_proponent_asks(self):
+        rows = q.parse_ct_rows(text("ct-list-314.html", where=FIX3), "314-")
+        self.assertEqual(len(rows), 100)
+        r = rows[1]
+        self.assertEqual((r["question_id"], r["date"], r["asker"], r["party"], r["kind"]),
+                         ("ct:314-10441/15", "2026-12-03", "Juli Fernàndez Olivares", "GP ERC", "written"))
+        self.assertFalse(q.parse_ct_rows(text("ct-list-314.html", where=FIX3), "311-"))
+
+    def test_the_ajax_request_from_the_search_page(self):
+        url, fields = q.ct_request(text("ct-search-page.html", where=FIX3), "310-", 200, 200)
+        self.assertTrue(url.startswith(q.CT_AJAX + "?p_context="))
+        self.assertTrue(fields["p_request"].startswith("PLUGIN="))
+        self.assertIn('"P10_PAGE_OFFSET", "v": "200"', fields["p_json"])
+        self.assertIn('"P10_NUM_EXPEDIENT", "v": "310-"', fields["p_json"])
+
+
 class CastillaLeon(unittest.TestCase):
     def test_items(self):
         title, body, asker, party, date = q.parse_cl_item(text("cl-q-item.html"), "POP", 1)
