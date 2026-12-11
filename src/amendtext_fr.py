@@ -48,10 +48,9 @@ words). The rest of the dispositif and expose are body: a social-security
 amendment citing "l'article L. 2212-1 du code de la sante publique" in a list
 of exemptions is not an abortion amendment.
 
-Known unreadable shapes, said so up front: the Senat's scrutins (chamber
-'senat') are not read here (see tools/fr_senat.py; the Senat's ameli
-amendment data has no per-scrutin identifier in our store), and article votes
-("l'article 5 de ...") are the bill's own text, not an amendment.
+The Senat's scrutins (chamber 'senat') are read from the Senat's own pages:
+src/amendtext_fr_senat.py. Article votes ("l'article 5 de ...") are the
+bill's own text, not an amendment.
 """
 
 from __future__ import annotations
@@ -65,7 +64,7 @@ import struct
 import time
 import zlib
 
-from src import amendtext, filter as filt
+from src import amendtext, amendtext_fr_senat as senat, filter as filt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEGISLATURE = 17
@@ -439,9 +438,15 @@ class FranceReader(amendtext.Reader):
                     r["dossier_refs"] = sorted(index.get(name) or []) if name else []
                     if name and not r["dossier_refs"]:
                         r["dossier_refs"] = sorted(loose.get(word_set(name)) or [])
+        rows += [dict(zip(("key", "date", "title", "areas", "dossier_ref"), r)) for r in conn.execute(
+            "SELECT division_key, date, title, areas, dossier_ref FROM fr_divisions "
+            "WHERE chamber='senat' AND title LIKE '%amendement%' ORDER BY date DESC, number DESC")
+            if senat.refs_of(r[2])]
         return rows
 
     def refs(self, row):
+        if str(row.get("key") or "").startswith("senat-"):
+            return senat.refs_of(row.get("title"))
         return refs_of(row.get("title"))
 
     def _zip_of(self, leg):
@@ -457,6 +462,8 @@ class FranceReader(amendtext.Reader):
         return self._past[leg]
 
     def fetch(self, row, refs):
+        if str(row.get("key") or "").startswith("senat-"):
+            return senat.fetch(self.client, row, refs, _opening)
         m = re.match(r"an-(\d+)-", str(row.get("key") or ""))
         leg = int(m.group(1)) if m else LEGISLATURE
         try:
