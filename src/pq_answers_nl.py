@@ -213,7 +213,10 @@ def answer_only(body, question_text):
             n = _norm(s)
             if len(n) >= QUESTION_MIN and q and n[:QUESTION_MATCH] in q:
                 continue
-            asks = re.sub(r"(?:\s*\[?\d{1,3}\]?)+$", "", s.rstrip()).endswith("?")
+            # Footnote markers off the end. By rstrip: the pattern this used to
+            # be took exponential time on a long run of digits (2021Z10449
+            # hung every run, and the 840 older questions behind it).
+            asks = s.rstrip(" \t\r\n\xa0[]0123456789").endswith("?")
             if asks and (not q or (len(n) >= 8 and n in q)):
                 continue
             if not BARE.match(s):
