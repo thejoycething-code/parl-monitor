@@ -6184,7 +6184,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1743601338,
+      "bytes": 1780937566,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6212,6 +6212,7 @@
         "es-senado-speakers",
         "esr-chamber",
         "esr-members",
+        "esr-questions",
         "eu-rcv",
         "fr-chamber",
         "fr-pq-answers",
@@ -6248,11 +6249,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 26977,
-      "parts": 27,
+      "files": 31896,
+      "parts": 28,
       "published_by": "local",
-      "published_utc": "2026-12-11T12:35:21Z",
-      "sha256": "a9502a6d50041536bb5cecd0b456c7bd1104621ec16765241e09b1c0c2fd2a0c"
+      "published_utc": "2026-12-11T12:39:54Z",
+      "sha256": "df7293f18e72091e8b504a70991f06e6502fe7db250bdace9f14e92b78628f79"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
