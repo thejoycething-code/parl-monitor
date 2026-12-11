@@ -65,9 +65,19 @@ OWN = {
 OWN_JSON = {
     "es-cn": ("https://www.parcan.es/api/diputados/por_legislatura/11/?format=json", esm.parse_canarias_api, 60),
 }
-# region -> (article, floor): the Spanish Wikipedia's legislature article, "Pleno" table
+# region -> (article, floor[, parser, wiki language]): the Spanish Wikipedia's legislature article, "Pleno"
+# table by default. 11 December 2026 (thread "Bring Spain and its regions up to date"): the regions Wikidata
+# left thin (Asturias 2, Galicia 3, Pais Vasco 8, Navarra 32); a short or missing article falls back to
+# Wikidata. Galicia and Navarra list the elected (2024, 2023): config/esr-member-changes.yaml corrects.
 WIKI = {
     "es-md": ("XIII Legislatura de la Asamblea de Madrid", 120),   # 135 seats
+    "es-as": ("XII Legislatura de la Junta General del Principado de Asturias", 38,
+              esm.parse_wiki_asturias, "es"),                    # 45 seats
+    "es-ga": ("Lista de deputados da XII Lexislatura do Parlamento de Galicia", 65,
+              esm.parse_wiki_galicia, "gl"),                     # 75 seats
+    "es-pv": ("Anexo:Parlamentarios de la XIII legislatura del País Vasco", 65,
+              esm.parse_wiki_pais_vasco, "es"),                  # 75 seats
+    "es-nc": ("Elecciones al Parlamento de Navarra de 2023", 45, esm.parse_wiki_navarra, "es"),  # 50 seats
 }
 # region -> the Junta Electoral's list of the elected, as the region's bulletin printed it: url, key prefix, the
 # parser, floor; `every_days` reads it at most that often; `robots` False fetches it though robots.txt disallows it
@@ -128,12 +138,22 @@ def read(client, region, plain=None):
             return rows, "own", urls[0], floor
         # the own list failed or came up short: the region's fallback below
     if region in WIKI:
-        article, floor = WIKI[region]
-        url = WIKI_API + "?" + urlencode([("action", "parse"), ("page", article), ("prop", "wikitext|revid"),
+        article, floor, parse, lang = (tuple(WIKI[region]) + (None, "es"))[:4]
+        api = WIKI_API.replace("//es.", "//%s." % lang)
+        url = api + "?" + urlencode([("action", "parse"), ("page", article), ("prop", "wikitext|revid"),
                                           ("format", "json"), ("formatversion", "2"), ("maxlag", "5")])
-        p = (client.get_json(url, FEED, region + "-eswiki") or {}).get("parse") or {}
-        page = "https://es.wikipedia.org/wiki/" + quote(article.replace(" ", "_"))
-        return esm.parse_wiki_pleno(p.get("wikitext") or ""), "eswiki", page, floor
+        page = "https://%s.wikipedia.org/wiki/" % lang + quote(article.replace(" ", "_"))
+        try:
+            p = (client.get_json(url, FEED, region + "-%swiki" % lang) or {}).get("parse") or {}
+        except FetchError:
+            if region not in WIKIDATA:
+                raise
+            p = {}
+        text = p.get("wikitext") or ""
+        rows = parse(text) if parse else esm.parse_wiki_pleno(text)
+        # a thin region's article missing or short: Wikidata, as before (11 December 2026)
+        if len(rows) >= floor or region not in WIKIDATA:
+            return rows, "eswiki", page, floor
     if region in BULLETIN:
         b = BULLETIN[region]
         via = client if b.get("robots", True) else plain
@@ -167,7 +187,7 @@ def make_plain_client(raw_dir=None):
 
 def make_client(raw_dir=None):
     client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
-    for host in ("es.wikipedia.org", "query.wikidata.org"):
+    for host in ("es.wikipedia.org", "gl.wikipedia.org", "query.wikidata.org"):
         client.set_host_throttle(host, 2.0)
     return client
 
@@ -214,7 +234,7 @@ def main(argv=None):
             continue
         print("esr-members %s: %d deputies from %s, %d with a party" % (region, len(rows), source, with_party))
         if conn is not None:
-            esm.store(conn, region, rows, source, url, today, exclusive=(source == "own"))
+            esm.store(conn, region, rows, source, url, today, exclusive=(source in ("own", "eswiki")))
             conn.execute("INSERT INTO esr_reads (source, last_seen, items, status) VALUES (?,?,?,?) "
                          "ON CONFLICT(source) DO UPDATE SET last_seen=excluded.last_seen, items=excluded.items, "
                          "status=excluded.status", ("members-" + region, today, len(rows), "ok"))

@@ -1,0 +1,5 @@
+as -> es: XII Legislatura de la Junta General del Principado de Asturias
+ga -> gl: Lista de deputados da XII Lexislatura do Parlamento de Galicia
+pv -> es: Anexo:Parlamentarios de la XIII legislatura del País Vasco
+ib -> ca: Llista de diputats del Parlament de les Illes Balears (XI Legislatura)
+nc -> es: Elecciones al Parlamento de Navarra de 2023

@@ -62,6 +62,15 @@ SHORT = (
     ("nacionalista canario", "CC"),
     ("coalicion canaria", "CC"),
     ("partido nacionalista vasco", "PNV"),
+    ("ea nv", "PNV"),
+    ("sv es", "PSE-EE"),
+    ("psdeg", "PSOE"),
+    ("democracia ourensana", "DO"),
+    ("foro asturias", "Foro"),
+    ("foro", "Foro"),
+    ("cn zn", "Contigo-Zurekin"),
+    ("gbai", "Geroa Bai"),
+    ("psn", "PSN"),
     ("eaj pnv", "PNV"),
     ("bildu", "EH Bildu"),
     ("bloque nacionalista galego", "BNG"),
@@ -80,6 +89,9 @@ SHORT = (
     ("vox", "VOX"),
     ("podemos", "Podemos"),
     ("sumar", "Sumar"),
+    ("izquierda unida", "IU"),
+    ("convocatoria por asturies", "IU"),
+    ("convocatoria por asturias", "IU"),
     ("socialistes", "PSC"),
     ("partit dels socialistes", "PSC"),
     ("socialista de euskadi", "PSE-EE"),
@@ -329,6 +341,144 @@ def parse_wiki_pleno(wikitext, heading="Pleno"):
         rows.append({"key": "eswiki:" + article.replace(" ", "_"), "name": name, "grupo": grupo,
                      "party": short_party(party) or short_party(grupo)})
     return rows
+
+
+_SORTNAME = re.compile(r"\{\{\s*Sortname\s*\|([^|}]*)\|([^|}]*)[^}]*\}\}", re.I)
+
+
+_FILE_LINK = re.compile(r"\[\[(?:Archivo|File|Imagen|Ficheiro|Fitxer):[^\]]*\]\]", re.I)
+
+
+def _wiki_rows(table):
+    """A wikitable's data rows, each a list of its cells (style prefixes dropped)."""
+    out = []
+    for raw in table.split("\n|-")[1:]:
+        lines = [ln for ln in raw.split("\n") if ln.startswith("|") and not ln.startswith(("|}", "|+"))]
+        cells = []
+        for ln in lines:
+            for c in ln[1:].split("||"):
+                c = re.sub(r'^\s*(?:(?:bgcolor|align|style|scope|colspan|rowspan|width)\s*=\s*"?[^|"]*"?\s*)+\|', "", c)
+                cells.append(c.strip())
+        if cells:
+            out.append(cells)
+    return out
+
+
+def _wiki_person(cell):
+    """(name, article or None) of a member cell: a link, a {{Sortname}} or plain text."""
+    m = _SORTNAME.search(cell or "")
+    if m:
+        return " ".join(("%s %s" % (m.group(1), m.group(2))).split()), None
+    name, article = _link_text(cell)
+    name = re.sub(r"<[^>]+>", "", name).strip()
+    return name, article
+
+
+def _wiki_key(prefix, name, article):
+    return prefix + (article or fold(name)).replace(" ", "_")
+
+
+def _section(wikitext, heading):
+    m = re.search(r"^==+\s*%s\s*==+\s*$" % heading, wikitext or "", re.M)
+    if not m:
+        return ""
+    body = wikitext[m.end():]
+    end = re.search(r"^==[^=]", body, re.M)
+    return body[:end.start()] if end else body
+
+
+def parse_wiki_asturias(wikitext):
+    """"XII Legislatura de la Junta General del Principado de Asturias", "== Diputados ==": name |
+    circunscripcion | colour | party | group | took seat | left | notes. A row with a leaving date is gone."""
+    body = _section(wikitext, "Diputados")
+    t0 = body.find("{|")
+    rows, seen = [], set()
+    if t0 < 0:
+        return rows
+    for cells in _wiki_rows(body[t0:body.find("\n|}", t0)]):
+        if len(cells) < 6:
+            continue
+        name, article = _wiki_person(cells[0])
+        if not name or not re.search(r"[a-zá-ú]", name):
+            continue
+        if len(cells) > 6 and "{{" in cells[6]:          # Abandonó has a date
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        party, target = _link_text(_FILE_LINK.sub("", cells[3]))
+        grupo, _ = _link_text(cells[4])
+        rows.append({"key": key, "name": name, "grupo": grupo or None,
+                     "party": short_party(party) or short_party(target) or short_party(grupo)})
+    return rows
+
+
+def parse_wiki_pais_vasco(wikitext):
+    """"Anexo:Parlamentarios de la XIII legislatura del Pais Vasco": the table captioned "activos/as";
+    name ("Surname, Forename") | colour | group | colour | party | circunscripcion | alta | notes."""
+    i = (wikitext or "").find("activos/as")
+    if i < 0:
+        return []
+    t0 = wikitext.rfind("{|", 0, i)
+    t1 = wikitext.find("\n|}", i)
+    rows, seen = [], set()
+    for cells in _wiki_rows(wikitext[t0:t1]):
+        cells = [c for c in cells if c]
+        if len(cells) < 3:
+            continue
+        name, article = _wiki_person(cells[0])
+        name = given_first(name)
+        if not name or not article:
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        grupo, _ = _link_text(cells[1])
+        party, target = _link_text(_FILE_LINK.sub("", cells[2]))
+        rows.append({"key": key, "name": name, "grupo": grupo or None,
+                     "party": short_party(party) or short_party(target) or short_party(grupo)})
+    return rows
+
+
+_PARTY_LABEL = re.compile(r"'''\[\[([^\]|]+)(?:\|([^\]]*))?\]\]'''")
+
+
+def _parse_party_lists(body, prefix, bullet):
+    """Party rows whose label is '''[[...|PARTY]]''' followed by bulleted names (an election's elected)."""
+    rows, seen, party = [], set(), None
+    for ln in body.split("\n"):
+        s = ln.lstrip()
+        if s.startswith("|<small>"):
+            s = s[len("|<small>"):]
+        if not s.startswith(bullet):
+            m = _PARTY_LABEL.search(ln)
+            if m:
+                party = (m.group(2) or m.group(1)).strip()
+            continue
+        if not party:
+            continue
+        name, article = _wiki_person(s[1:].replace("'''", ""))
+        if not name:
+            continue
+        key = _wiki_key(prefix, name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append({"key": key, "name": name, "grupo": party, "party": short_party(party) or party})
+    return rows
+
+
+def parse_wiki_galicia(wikitext):
+    """Galician Wikipedia "Lista de deputados da XII Lexislatura do Parlamento de Galicia": the elected of
+    2024 by party and province (no later replacements; config/esr-member-changes.yaml corrects)."""
+    return _parse_party_lists(_section(wikitext, "Deputados elixidos"), "glwiki:", "*")
+
+
+def parse_wiki_navarra(wikitext):
+    """"Elecciones al Parlamento de Navarra de 2023", "== Diputados electos ==": the elected by list."""
+    return _parse_party_lists(_section(wikitext, "Diputados electos"), "eswiki:", "#")
 
 
 def wikidata_query(position, since):

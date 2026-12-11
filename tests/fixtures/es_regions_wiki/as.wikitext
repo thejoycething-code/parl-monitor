@@ -1,0 +1,735 @@
+{{Ficha de congreso
+| nombre = {{versalita|xii}} legislatura de la Junta General
+| tipo_lider1 = [[Junta General del Principado de Asturias#Presidente de la Junta General|Presidente de la Junta General]]
+| país = {{Bandera2|Asturias}}
+| imagen = Oviedo - Junta General del Principado de Asturias 4.jpg
+| tamaño_imagen = 250px
+| pie_imagen = Sede de la Junta General del Principado
+| creación = 
+| término = 
+| inicio_sesiones = 26 de junio de 2023
+| sesiones = 
+| tipo_cámara = [[Unicameralidad|Unicameral]]
+| eleccion1 = 26 de junio de 2023
+| lider1 = [[Juan Cofiño González]]
+| tipo_lider2 = [[Presidente de Asturias|Presidente del Principado]]
+| lider2 = [[Imagen:Logo_FSA-PSOE.svg|20px]] [[Adrián Barbón]] (FSA-PSOE)
+| eleccion2 = 19 de julio de 2023
+| miembros = 45 diputados
+| estructura1 = Composición de la XII Legislatura de la Junta General del Principado de Asturias.svg
+| estructura1_res = 250px
+| grupos_politicos1 = [[Consejo de Gobierno del Principado de Asturias|Gobierno]] (22) {{leyenda|#FF0000|color2=white|texto2=19|[[FSA-PSOE]]}} {{leyenda|#008B93|color2=white|texto2=3|[[Convocatoria por Asturias|CxAst]]}}
+{{efn|group="nota"|{{Color box|{{Color político|Izquierda Unida (España)}}}} [[Izquierda Unida de Asturias|Izquierda Xunida]] (2)<br>{{Color box|{{Color político|Sumar}}}} [[Movimiento Sumar]] (1)}}
+
+Apoyo externo (1) {{leyenda|#9370DB|coor2=white|texto2=1|[[Podemos Asturies]]}} 
+[[Oposición (política)|Oposición]] (22) {{leyenda|#1E4B8F|color2=white|texto2=17|[[Partido Popular de Asturias|PP de Asturias]]}}{{leyenda|#63be21|color2=black|texto2=4|[[Vox Asturias (partido político)|Vox]]}}{{leyenda|#0082CA|color2=white|texto2=1|[[Foro Asturias|Foro]]}}
+| anterior = [[XI Legislatura de la Junta General del Principado de Asturias|{{versalita|xi}} legislatura]]
+| siguiente = [[XIII Legislatura de la Junta General del Principado de Asturias|{{versalita|xiii}} legislatura]]
+}}
+La '''XII Legislatura de la [[Junta General del Principado de Asturias]],''' comenzó el 26 de junio de 2023 y finalizará en 2027, salvo disolución previa por parte del [[Presidente del Principado de Asturias|presidente del Principado]]. Sus miembros fueron elegidos en las [[Elecciones a la Junta General del Principado de Asturias de 2023|elecciones autonómicas del 28 de mayo de 2023]]. Sucedió a la [[XI Legislatura de la Junta General del Principado de Asturias|XI Legislatura]] y es paralela al [[Segundo Gobierno Barbón|segundo gobierno de Adrián Barbón]]. 
+
+== Elección ==
+{{AP|Elecciones a la Junta General del Principado de Asturias de 2023}}
+Los 45 diputados de la XII legislatura fueron elegidos en las [[Elecciones a la Junta General del Principado de Asturias de 2023|elecciones autonómicas del 28 de mayo de 2023]], que se celebraron simultáneamente en [[Elecciones autonómicas de España de 2023|12 comunidades autónomas]] y en las 2 ciudades autónomas. Coincidieron también con las [[Elecciones municipales de España de 2023|elecciones municipales]].
+
+La formación más votada sería el [[Partido Socialista Obrero Español|PSOE]], partido liderado por el presidente del Principado [[Adrián Barbón]]. Dicha formación conseguiría 19 escaños.<ref name=":0">{{Cita web|url=https://www.europapress.es/asturias/noticia-resultados-elecciones-autonomicas-asturias-2023-directo-hoy-20230528193948.html|título=Resultados elecciones autonómicas Asturias 2023, quién ha ganado|fechaacceso=2023-06-11|apellido=Press|nombre=Europa|fecha=2023-05-28|sitioweb=www.europapress.es}}</ref> La siguiente fue el [[Partido Popular de Asturias|Partido Poplar]] con 17 diputados, seguidos de [[Vox (partido político)|Vox]] con 4, la coalición electoral [[Convocatoria por Asturias]] con 3 diputados y [[Podemos Asturies|Podemos]] y [[Foro Asturias]] con 1 diputado cada una.<ref name=":0" />
+
+== Sesión constitutiva y elección del Presidente de la Junta General ==
+El nuevo parlamento se reunió por primera vez el 26 de junio de 2023, resultando elegido por mayoría absoluta [[Juan Cofiño González|Juan Cofiño]] (PSOE) como [[Junta General del Principado de Asturias|Presidente de la Junta General]], tras alcanzar la mayoría absoluta al recibir los apoyos de su grupo parlamentario, [[Convocatoria por Asturias]] y [[Foro Asturias]].<ref>{{Cita web|url=https://www.cope.es/emisoras/asturias/noticias/juan-cofino-nuevo-presidente-junta-general-del-principado-20230626_2783026|título=Juan Cofiño, nuevo presidente de la Junta General del Principado|fechaacceso=2023-06-26|apellido=EFE|fecha=2023-06-26|sitioweb=COPE|idioma=es}}</ref>
+
+{| class="wikitable" style="font-size:90%; text-align:right;"
+! colspan="5" |Presidente
+|-
+! colspan="3" valign="bottom" |Candidato
+! colspan="2" |Votos
+|-
+| align="left" |[[Juan Cofiño González|Juan Cofiño]]
+| style="background:{{Color político|PSOE}};" |
+| align="left" |[[Federación Socialista Asturiana|FSA-PSOE]]
+|23
+|<small>[[Federación Socialista Asturiana|FSA-PSOE]] (19), [[Convocatoria por Asturias|CxAST]] (3), [[Foro Asturias|Foro]] (1)</small>
+|-
+| align="left" |José Manuel Felgueres
+| style="background:{{Color político|PP}};" |
+| align="left" |[[Partido Popular|PP]]
+|17
+|<small>[[Partido Popular de Asturias|PP de Asturias]] (17)</small>
+|-
+| align="left" |Gonzalo Centeno
+| style="background:{{Color político|Vox}};" |
+| align="left" |[[Vox (partido político)|Vox]]
+|4
+|<small>[[Vox (partido político)|Vox]] (4)</small>
+|-
+| colspan="3" align="left" |En blanco
+|1
+|<small>[[Podemos Asturies]] (1)</small>
+|- style="font-weight:bold"
+| colspan="3" align="left" |Total
+| colspan="2" |45
+|}
+== Elección del presidente del Principado ==
+=== Proceso de elección ===
+La elección del [[presidente del Principado de Asturias]] está regulada por la ley autonómica 6/1984,<ref>{{Cita web|url=https://www.boe.es/buscar/doc.php?id=BOE-A-1984-19762|título=BOE.es - Documento BOE-A-1984-19762|fechaacceso=30 de marzo de 2020|sitioweb=www.boe.es}}</ref> que sigue el llamado «modelo de pura elección». Se produce tras la constitución de la [[Junta General del Principado de Asturias|Junta General del Principado]] o con el cese del anterior presidente. Serán candidatos a Presidente todos aquellos diputados que hayan sido propuestos por un mínimo de cinco de ellos. En consecuencia, puede haber más de un candidato.
+
+Todos los candidatos expondrán su programa de gobierno en la misma sesión y, tras ella, se celebrará la primera votación, conjunta para todos ellos. Si algún candidato obtuviera mayoría absoluta en esta votación, resultaría elegido. En caso contrario, se realizaría una nueva votación, transcurridas 48 horas, con únicamente los dos candidatos más votados. En este caso, resultaría elegido el candidato con mayor número de votos ([[Mayoría simple (pluralidad)|mayoría simple]]). En caso de empate, se repetiría la votación cada 48 horas como mínimo. En todos los casos, los diputados votan públicamente y por llamamiento, contestando con el nombre de un candidato o con la expresión «me abstengo». Si pasados dos meses desde la constitución de la Junta General, no ha sido elegido ningún candidato, ésta quedará disuelta procediéndose a convocar nuevas elecciones.
+
+=== Sesión de investidura ===
+La sesión de investidura discurrió los días 18 y 19 de julio. El 19 de julio se votó al [[presidente del Principado de Asturias]], siendo el único candidato el presidente en funciones [[Adrián Barbón]].<ref>{{Cita web|url=https://www.jgpa.es/noticias/-/publicador/el-pleno-del-debate-de-investidura-del-presidente-del-principado-comenzara-el-18-de-julio/7SqemTTgHffE?p_p_auth=0w2XDHes|título=El pleno del debate de investidura del presidente del Principado comenzará el 18 de julio - Junta General del Principado de Asturias|fechaacceso=2023-07-08|sitioweb=www.jgpa.es}}</ref> Recibió los votos a favor de su partido (FSA-PSOE), [[Convocatoria por Asturias]] y [[Podemos Asturies|Podemos]].<ref>{{Cita web|url=https://www.eldiario.es/asturias/socialista-adrian-barbon-reelegido-presidente-asturias-mayoria-absoluta-gracias-iu_1_10390151.html|título=El socialista Adrián Barbón, reelegido presidente de Asturias por mayoría absoluta gracias a IU y Podemos|fechaacceso=2023-07-19|apellido=Peri|nombre=Bárbara A.|fecha=2023-07-19|sitioweb=elDiario.es|idioma=es}}</ref> Dio vía libre la formación de su [[Segundo Gobierno Barbón|segundo gobierno]].
+{| class="wikitable" style="text-align:center; font-size:100%;"
+! style="width:100px;" |Fecha
+! style="width:200px;" |Candidato
+! style="width:35px;" |[[Archivo:Logo_FSA-PSOE.svg|alt=|30x30px]]
+! style="width:35px;" |[[Archivo:Logo PP Asturias 2022.svg|alt=|30x30px]]
+! style="width:35px;" |[[Archivo:VOX_logo.svg|30x30px]]
+! style="width:35px;" |[[Archivo:Convocatoria por Asturias.jpg|alt=|29x29px]]
+! style="width:35px;" |[[Archivo:Podemos Asturias 2023.svg|alt=|36x36px]]
+! style="width:35px;" |[[Archivo:Foro Asturias icono 2021.svg|33x33px]]
+! style="width:60px;" |Total
+|-
+| rowspan="2" |'''19 de julio de 2023'''
+<small>Mayoría requerida:</small> <small>Absoluta (23/45)</small>
+| align="center" |[[Adrián Barbón]] ([[FSA-PSOE]])
+| style="background:#A9F5BC" | 19
+| -
+| -
+| style="background:#A9F5BC" | 3
+| style="background:#A9F5BC" |1
+| -
+|{{Ficha de partido político/escaños|23|45|hex=green}}
+|-
+| align="center" |Abstención
+| -
+| style="background:#FFFF99" | 17
+| style="background:#FFFF99" | 4
+| -
+| style="background:#" | -
+| style="background:#FFFF99" |1
+|{{Ficha de partido político/escaños|22|45|hex=yellow}}
+|-
+|}
+
+== Senadores designados ==
+El [[Senado de España]] está conformado por un total de 265 senadores, de los cuales tan sólo 208 son elegidos por sufragio directo en las elecciones generales. Los 57 restantes son designados por los parlamentos autonómicos. [[Asturias]] cuenta con 4 senadores de elección directa y 2 de designación autonómica, que son nombrados por la [[Junta General del Principado de Asturias]] para servir el período de duración de la legislatura autonómica.
+
+Por norma general, los senadores designados se corresponden a una distribución proporcional teniendo en cuenta el número de escaños de cada grupo parlamentario, sin embargo, los pactos entre partidos pueden implicar que los senadores correspondan a grupos parlamentarios más minoritarios.
+
+La Mesa de la Junta General es la que asigna a cada grupo el número de senadores que le corresponde aplicando el [[Metodo D'Hondt|método D'Hôndt]] al número de escaños. Sin embargo, los grupos pueden proponer a cualquier candidato, sin que necesariamente este forme parte del mismo. Finalmente, los candidatos son sometidos a votación en el Pleno de la Junta General, aunque realmente se trata de un mero trámite, ya que no se puede votar en contra de ninguno de los candidatos, tan sólo a favor o en blanco.<ref>[https://www.boe.es/buscar/pdf/1983/BOPA-a-1983-90020-consolidado.pdf Ley 4/1983, de 4 de agosto, reguladora del procedimiento de designación de Senadores por el Principado de Asturias.]</ref>
+
+<ref>{{Cita publicación|url=https://www.jgpa.es/documents/11156/104641/Relaci%C3%B3n+general+de+Parlamentarios.pdf/eaa674bd-e5a7-437e-8cb9-e459925305c1|título=Histórico de parlamentarios|apellidos=|nombre=|fecha=|publicación=Junta General del Principado de Asturias|fechaacceso=|doi=|pmid=}}</ref>
+{| class="wikitable"
+|+{{Renglóndoble|Senadores designados por la Junta General del Principado de Asturias|(XII Legislatura)}}
+! colspan="2" |Nombre
+! colspan="2" |{{Abreviatura|GP|Grupo Parlamentario}} Junta General
+! colspan="2" |{{Abreviatura|GP|Grupo Parlamentario}} Senado
+!Votos a favor<ref>{{Cita web|url=https://www.lavanguardia.com/local/asturias/20230914/9226051/junta-general-designa-enrique-fernandez-psoe-jose-manuel-rodriguez-pp-senadores-asturias.html|título=La Junta General designa a Enrique Fernández (PSOE) y a José Manuel Rodríguez (PP) senadores por Asturias|fechaacceso=2023-09-18|fecha=2023-09-14|sitioweb=La Vanguardia|idioma=es}}</ref>
+|-
+|[[Archivo:EnriqueFernandez1.jpg|centro|131x131px]]
+|Enrique Fernández
+| width="1" bgcolor="{{color político|PSOE}}" |
+|[[Federación Socialista Asturiana|Socialista]]
+| width="1" bgcolor="{{color político|PSOE}}" |
+|[[Partido Socialista Obrero Español|Socialista]]
+|{{Ficha de partido político/escaños|19|45}}
+|-
+|[[Archivo:Portrait_placeholder_(2.3).svg|centro|131x131px]]
+|José Manuel Rodríguez
+| width="1" bgcolor="{{color político|PP}}" |
+|[[Partido Popular de Asturias|Popular]]
+| width="1" bgcolor="{{color político|PP}}" |
+|[[Partido Popular|Popular]]
+|{{Ficha de partido político/escaños|17|45}}
+|}
+
+== Diputados ==
+{| class="wikitable sortable plainrowheaders" style="font-size:85%; text-align:left;"
+! colspan="8" |Diputados de la XII Legislatura de la Junta General del Principado de Asturias<ref>{{Cita web|url=https://www.lavozdeasturias.es/noticia/asturias/2023/05/29/45-nuevos-diputados-junta-general/00031685315495925439399.htm|título=Estos son los 45 nuevos diputados de la Junta General|fechaacceso=2023-06-27|fecha=2023-05-28|sitioweb=La Voz de Asturias|idioma=es}}</ref><ref>{{Cita web|url=https://www.jgpa.es/diputados-y-diputadas?p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_2113237475_diputadoId=0&p_r_p_2113237475_legislaturaId=12&p_r_p_2113237475_grupoParlamentarioId=0&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_redirect=/diputados-y-diputadas?p_p_auth=dZstnS39&p_p_id=jgpaportlet_WAR_jgpaportlet_INSTANCE_lXmK6N4kmAwf&p_p_lifecycle=0&p_r_p_2113237475_texto=Introducir+t%25C3%25A9rmino&p_r_p_2113237475_legislaturaId=12&p_r_p_2113237475_grupoParlamentarioId=&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_keywords=&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_advancedSearch=false&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_andOperator=true&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_resetCur=false&_jgpaportlet_WAR_jgpaportlet_INSTANCE_JoGQRoxbw79k_delta=75|título=Diputados y diputadas - Junta General del Principado de Asturias|fechaacceso=2023-07-14|sitioweb=www.jgpa.es}}</ref>
+|-
+! scope="col" |Nombre
+! scope="col" |Circunscripción
+! colspan="2" scope="col" |Partido
+! scope="col" |{{Abreviatura|GP|Grupo parlamentario}}
+! scope="col" |Asumió
+! scope="col" |Abandonó
+! scope="col" width="200" |Notas
+|-
+|{{Sortname|Adrián|Barbón}}
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|[[Presidente del Principado de Asturias|Presidente del Principado]]
+|-
+|[[Concepción Saavedra]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|{{Dts|9|08|2023|format=dmy}}
+|Sustituida por Ricardo Fernández
+|-
+|[[Juan Cofiño González]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|Presidente de la Junta General
+|-
+|José Ramón García
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Celia Fernández]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|Vicepresidenta primera de la Junta
+|-
+|Enrique Fernández
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Mónica Ronderos]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Luis Ramón Fernández Huerga]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Ana Puerto|Ana Isabel Puerto]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[René Suárez]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Noelia Macías]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Ana Isabel González Cachero]]
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|Ricardo Fernández
+|Central
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+|{{Dts|14|08|2023|format=dmy}}
+|
+|Sustituye a Concepción Saavedra 
+|-
+|[[Marcelino Marcos Líndez]]
+|Occidente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Alba Álvarez Núñez]]
+|Occidente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|Lidia Fernández
+|Occidente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Gimena Llamedo|Gimena Llamedo González]]
+|Oriente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Ángel Ricardo Morales Fuentecilla]]
+|Oriente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[María Esther Freile Fernández]]
+|Oriente
+| style="background:#FF0000;" |
+|[[Federación Socialista Asturiana|FSA-PSOE]]
+|Socialista
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Diego Canga Fano]] 
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|{{Dts|14|10|2023|format=dmy}}
+|Sustituido por Pedro de Rueda
+|-
+|[[Pilar Fernández Pardo]] 
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|Segunda secretaria de la Junta
+|-
+|[[Beatriz Polledo|Beatriz Polledo Enríquez]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Pablo González Menéndez]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[José Cuevas-Mons]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|Vicepresidente segundo de la Junta
+|-
+|[[Gloria García Fernández]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Andrés David Ruiz Riestra]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Susana Fernández Arias]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[José Luis Costillas Gutiérrez]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Sandra Camino Rodríguez]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Manuel Cifuentes Corujo]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Rafael Alonso Alonso]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Álvaro Queipo|Álvaro Queipo Somoano]]
+|Occidente
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Salvador Méndez Méndez]]
+|Occidente
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Cristina Vega Morán]]
+|Occidente
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Pedro de Rueda]]
+|Central
+| style="background:#1e4b8f;" |
+| [[Partido Popular de Asturias|PP]]
+| Popular
+|24 de octubre de 2023
+|
+|Sustituye a [[Diego Canga]]
+|-
+|[[Carolina López Fernández]]
+|Central
+| style="background:#63BE21;" |
+| [[Vox Asturias|Vox]]
+| Vox
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Javier Jové Sandoval]]
+|Central
+| style="background:#63BE21;" |
+| [[Vox Asturias|Vox]]
+| Vox
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Sara Álvarez Rouco|Sara Concepción Álvarez Rouco]]
+|Central
+| style="background:#63BE21;" |
+| [[Vox Asturias|Vox]]
+| Vox
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Gonzalo Centeno Martín]]
+|Central
+| style="background:#63BE21;" |
+| [[Vox Asturias|Vox]]
+| Vox
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Ovidio Zapico|Ovidio Zapico González]]
+|Central
+| style="background:#008B93;" |
+| [[Convocatoria por Asturias|CxA]]<ref name=":1">{{Color box|{{Color político|Izquierda Unida (España)}}}} [[Izquierda Unida de Asturias|Izquierda Xunida]]</ref>
+| CxAst
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Delia Campomanes Isidoro]]
+|Central
+| style="background:#008B93;" |
+| [[Convocatoria por Asturias|CxA]]<ref name=":1" />
+| CxAst
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|Primera secretaria de la Junta
+|-
+|[[Xabel Vegas]]
+|Central
+| style="background:#008B93;" |
+| [[Convocatoria por Asturias|CxA]]<ref>{{Color box|{{Color político|Sumar}}}} [[Movimiento Sumar]] <small>(anteriormente [[Más País]])</small></ref>
+| CxAst
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Adrián Pumares]]
+|Central
+| style="background:#0082CA;" |
+| [[Foro Asturias|FORO]]
+| Mixto
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|[[Covadonga Tomé]]
+|Central
+| style="background:#9370DB;" |
+| [[Podemos Asturies|Podemos]]
+| Mixto
+| align="center" |{{Dts|26|06|2023|format=dmy}}
+|
+|
+|-
+|}
+
+==== Grupos parlamentarios ====
+<center>
+{| class="wikitable"
+|+[[Archivo:Composición de la XII Legislatura de la Junta General del Principado de Asturias.svg|200x200px]]
+! colspan=2 | Grupo parlamentario<ref>{{Cita web|url=https://www.jgpa.es/grupos-parlamentarios|título=Grupos parlamentarios - Junta General del Principado de Asturias|fechaacceso=2023-07-14|sitioweb=www.jgpa.es}}</ref>
+!Escaños
+|-
+| bgcolor="#FF0000"|
+| [[Federación Socialista Asturiana|Socialista]]
+| align="center"|'''19'''
+|-
+| bgcolor="#1e4b8"|
+| [[Partido Popular de Asturias|Popular]]
+| align="center"|'''17'''
+|-
+| bgcolor="#63be21" |
+|[[Vox (partido político)|Vox]]
+| align="center" |'''4'''
+|-
+| bgcolor="#008B93" |
+| [[Convocatoria por Asturias]]
+| align="center" |'''3'''
+|-
+| bgcolor={{Color político|Podemos}} |
+| rowspan=2 | Mixto {{refn|group="nota"|El grupo parlamentario mixto se constituyó con los diputados Adrián Pumares y Covadonga Tomé,<ref>[https://agoranet.jgpa.es/documentos/Boletines/PDF/12B-005.pdf Boletín oficial de la Junta General del Principado de Asturias, n.º 5, XII legislatura, del 5 de julio de 2023, página 2]</ref> elegidos en las listas de [[Foro Asturias]] y [[Podemos Asturies]], respectivamente}}
+| rowspan=2 align="center" |'''2'''
+|-
+| bgcolor="#0082CA" |
+|-
+! colspan="5" |<small>Fuente: Junta General del Principado de Asturias</small>
+|}
+</center>
+
+==== La Junta de Portavoces ====
+<center>
+{| class="wikitable"
+|+ align="center"|[[Archivo:Escudo de Asturias (oficial).svg|centro|sinmarco|40px]]Junta de Portavoces de la Junta General del Principado de Asturias (XII legislatura)
+! colspan="2" |Cargo
+!Titular
+!Lista
+|-
+|colspan=2|'''Presidente'''
+|[[Juan Cofiño González|Juan Cofiño]]
+|[[Archivo:Logo FSA-PSOE.svg|20px]] [[Federación Socialista Asturiana|FSA-PSOE]]
+|-
+|colspan=2|'''Vicepresidenta primera'''
+|[[Celia Fernández]]
+|[[Archivo:Logo FSA-PSOE.svg|20px]] [[Federación Socialista Asturiana|FSA-PSOE]]
+|-
+|colspan=2|'''Vicepresidente segundo'''
+|[[José Agustín Cuevas-Mons]]
+|[[Archivo:Logo PP Asturias 2022.svg|20x20px]] [[Partido Popular de Asturias|PP de Asturias]]
+|-
+|colspan=2|'''Secretario primero'''
+|[[Delia Campomanes]] 
+|[[Archivo:IU500PNG.png|20px]] [[Izquierda Unida de Asturias|IU]]
+|-
+|colspan=2|'''Secretario segundo'''
+|[[Pilar Fernández Pardo]]
+|[[Archivo:Logo PP Asturias 2022.svg|20x20px]] [[Partido Popular de Asturias|PP de Asturias]]
+|-
+! colspan="4" |'''Portavoces titulares'''
+|-
+| bgcolor="#FF0000" | 
+|Portavoz del '''GP Socialista'''
+|[[María Dolores Carcedo García]]
+|[[Archivo:Logo FSA-PSOE.svg|20px]] [[Federación Socialista Asturiana|FSA-PSOE]]
+|-
+| bgcolor="#1e4b8" | 
+|Portavoz del '''GP Popular'''
+|[[Álvaro Queipo]]
+|[[Archivo:Logo PP Asturias 2022.svg|20x20px]][[Partido Popular de Asturias|PP de Asturias]]
+|-
+| bgcolor="#63be21" | 
+|Portavoz del '''GP Vox'''
+|[[Carolina López Fernández]] 
+|[[Archivo:VOX logo.svg|20px]] [[Vox (partido político)|VOX]]
+|-
+| bgcolor="#008B93" |
+|Portavoz del '''GP CxAst'''
+|[[Ovidio Zapico]]
+|[[Archivo:IU500PNG.png|20px]] [[Izquierda Unida de Asturias|IU]]
+|-
+| rowspan="2" bgcolor="#10000" |
+| rowspan="2" |Portavoz del '''GP Mixto'''
+|[[Covadonga Tomé]]
+|[[Archivo:Podemos Asturias 2023.svg|20x20px]] [[Podemos Asturies|Podemos]]
+|-
+|[[Adrián Pumares|Adrián Pumares Suárez]]
+|[[Archivo:Foro Asturias icono 2021.svg|20px]] [[Foro Asturias]]
+|-
+! colspan="4" |<small>Fuente: Junta General del Principado de Asturias</small>
+|}
+</center>
+
+
+==== Las Comisiones ====
+<center>
+{| class="wikitable" style="font-size: 90%;" width=850
+| colspan="4" bgcolor="#F2F2F2" align="center" | [[Archivo:Escudo de Asturias (oficial).svg|40px|center]] '''Comisiones de la Junta General del Principado de Asturias'''
+|-
+|- bgcolor="EFEFEF"
+! Comisión
+! Presidencia
+! colspan=2 |Grupo
+|-
+|Ciencia, Empresas, Formación y Empleo
+| Alba Álvarez Núñez
+| bgcolor="#FF0000" |
+|
+|-
+|Control de Radiotelevisión del Principado de Asturias, SAU
+| Noelia Macías Mariano
+| bgcolor="#FF0000" |
+|
+|-
+|Derechos Sociales y Bienestar
+| [[Pilar Fernández Pardo]]
+| bgcolor="#1e4b8f" |
+|
+|-
+|Educación
+| José Luis Costillas Gutiérrez
+| bgcolor="#1e4b8f" |
+|
+|-
+|Fomento, Cooperación Local y Prevención de Incendios
+| Beatriz Polledo Enríquez
+| bgcolor="#1e4b8f" |
+|
+|-
+|Hacienda y Fondos Europeos
+| Sandra María Camino Rodríguez
+| bgcolor="#1e4b8f" |
+|
+|-
+|Medio Rural y Política Agraria
+| Mónica Ronderos García
+| bgcolor="#FF0000" |
+|
+|-
+|Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos
+| Delia Campomanes Isidoro
+| bgcolor="#008B93" |
+|
+|-
+|Peticiones y Derechos Fundamentales
+| [[Adrián Pumares Suárez]]
+| bgcolor="#0082CA" |
+|
+|-
+|Presidencia, Reto Demográfico, Igualdad y Turismo, y de Vicepresidencia
+| Luis Ramón Fernández Huerga
+| bgcolor="#FF0000" |
+|
+|-
+|Reglamento
+| [[Juan Manuel Cofiño González]]
+| bgcolor="#FF0000" |
+|
+|-
+|Salud
+| Ricardo Fernández Rodríguez
+| bgcolor="#FF0000" |
+|
+|-
+|Transición Ecológica, Industria y Desarrollo Económico
+| Jacinto Braña Santos
+| bgcolor="#FF0000" |
+|
+|-
+|}
+</center>
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:XII Legislatura de la Junta General del Principado de Asturias]]
