@@ -61,6 +61,26 @@ class NameTests(unittest.TestCase):
                                     "Allende B., Isabel"))
 
 
+class RelinkTests(unittest.TestCase):
+    def test_a_printed_name_goes_to_its_senator_unless_the_vote_holds_them(self):
+        conn = cl_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        clr.store_member(conn, {"member_key": "S-?aravena a., carmen gloria",
+                                "name": "Aravena A., Carmen Gloria"}, "senado", "2026-01-01")
+        clr.store_member(conn, {"member_key": "S-?nadie n., pedro", "name": "Nadie N., Pedro"},
+                         "senado", "2026-01-01")
+        for key, keys in (("senado-1", ["S-?aravena a., carmen gloria", "S-?nadie n., pedro"]),
+                          ("senado-2", ["S-?aravena a., carmen gloria", "S-1219"])):
+            conn.execute("INSERT INTO cl_divisions (division_key, chamber, date) "
+                         "VALUES (?, 'senado', '2025-05-06')", (key,))
+            for k in keys:
+                conn.execute("INSERT INTO cl_votes (division_key, member_key, position) "
+                             "VALUES (?,?,'Si')", (key, k))
+        self.assertEqual(w.relink(conn, [MANDATE], {}), (1, 1, ["Nadie N., Pedro"]))
+        self.assertEqual(sorted(conn.execute("SELECT division_key, member_key FROM cl_votes")), [
+            ("senado-1", "S-1219"), ("senado-1", "S-?nadie n., pedro"),
+            ("senado-2", "S-1219"), ("senado-2", "S-?aravena a., carmen gloria")])
+
+
 class StoreTests(unittest.TestCase):
     def setUp(self):
         self.conn = cl_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
