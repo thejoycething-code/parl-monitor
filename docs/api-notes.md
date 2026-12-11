@@ -2358,3 +2358,13 @@ Raw listings: scratch/probe-20261210-canada/ on branch claude/probe-ca-1210.
   section=all` with a `RequestVerificationToken` header, answer the return's
   HTML as newline-delimited JSON (src/pq_answers_ca.py). PEI's wdf search
   answers a Radware CAPTCHA (probe 10 December, Air): not used.
+
+Update, 11 December 2026, the annex's older shapes. `/meetings?year=2019`
+dates its sittings as `eli-dl:activity_date: {"@value": ...}`, with no
+`activity_date`. To spring 2021 the English XML names members
+`<Member.Name MepId=...>` with no PersId; the French one prints both, and a
+MepId is one member's throughout the term (812 pairs, no clash:
+config/eu-mep-ids.json). Labels of that time are a reference only
+("RC-B9-0193/2019 - Am 1"): the English title is at
+`api/v2/documents/RC-9-2019-0193` (`title_dcterms`). C9- proposals answer 404
+there. 2020-10-07, 2021-05-21 and 2022-10-03 have no English XML.
