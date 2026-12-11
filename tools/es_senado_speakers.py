@@ -216,6 +216,7 @@ def run(conn, client, tax, today, budget, max_sittings, legislatures=LEGISLATURE
                 else:
                     conn.execute("INSERT OR REPLACE INTO es_hist_reads (kind, read_key, items, ours, read_on) "
                                  "VALUES (?,?,?,?,?)", (KIND, key, 0, 0, today))
+                    conn.commit()
                 continue
             found.add(num)
             sitting = {"legislature": str(leg), "number": str(num), "date": iso,

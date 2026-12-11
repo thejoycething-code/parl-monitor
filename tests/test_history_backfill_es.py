@@ -30,6 +30,20 @@ def q(n, title):
             "fecha_presentado": "14/12/2011", "resultado_tram": "Tramitado"}
 
 
+class Flaky:
+    """post_form that fails on the calls numbered in `fail` (from 0), else replies an empty day."""
+    def __init__(self, fail):
+        self.fail, self.n, self.calls = set(fail), 0, []
+
+    def post_form(self, url, fields, feed, slug, *a, **k):
+        self.calls.append(slug)
+        i, self.n = self.n, self.n + 1
+        if i in self.fail:
+            from src.http import FetchError
+            raise FetchError(url, feed, slug, 3, "HTTP Error 503: Service Unavailable")
+        return json.dumps({"intervenciones_encontradas": "0", "lista_intervenciones": {}})
+
+
 class SpainTests(unittest.TestCase):
     def setUp(self):
         self.conn = db.init_db(sqlite3.connect(":memory:"))
@@ -39,6 +53,29 @@ class SpainTests(unittest.TestCase):
 
     def search(self, client):
         return es.Search(client, sleep=self.sleeps.append, clock=lambda: self.t[0])
+
+    def test_interventions_retry_a_page_then_go_on_past_a_failed_day(self):
+        # Mon 13 to Fri 17 January 2025, newest first. Friday's page fails once and is asked again;
+        # Thursday's fails all three times: a gap, left unread, and Wednesday is still read.
+        client = Flaky({0, 2, 3, 4})
+        waits = []
+        n, kept, gaps, done = es.interventions(self.conn, self.search(client), self.tax, "2025-01-13",
+                                               "2025-01-17", "2026-12-11", 3600, log=lambda *a: None,
+                                               sleep=waits.append)
+        self.assertEqual((n, gaps, done), (4, 1, False))
+        self.assertEqual(waits, [20, 20, 60])
+        self.assertFalse(es.is_read(self.conn, "interventions", "2025-01-16"))
+        self.assertTrue(es.is_read(self.conn, "interventions", "2025-01-15"))
+
+    def test_interventions_stop_after_three_failed_days(self):
+        client = Flaky(range(100))
+        n, kept, gaps, done = es.interventions(self.conn, self.search(client), self.tax, "2025-01-06",
+                                               "2025-01-17", "2026-12-11", 3600, log=lambda *a: None,
+                                               sleep=lambda s: None)
+        self.assertEqual((n, gaps, done), (0, 3, False))
+        self.assertEqual(len(client.calls), 9)
+        self.assertTrue(es.describe(es.FetchError("https://x/" + "y" * 300, "f", "s", 3, "HTTP Error 503"))
+                        .startswith("HTTP Error 503"))
 
     def test_questions_paged_kept_paced_and_resumed(self):
         page1 = {"iniciativas_encontradas": "27",

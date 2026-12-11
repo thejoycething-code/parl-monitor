@@ -261,6 +261,7 @@ def run(conn, client, tax, today, budget, max_files, legislatures=LEGISLATURES, 
                                               timeout=180))
         except FetchError as e:
             gap(conn, today, "Senado Wayback index, legislature {0}: {1}".format(leg, str(e)[:120]))
+            conn.commit()
             log("  [gap] Wayback index for the Senado's legislature {0}: {1}".format(leg, str(e)[:120]))
     todo = candidates(rows)
     done = read_keys(conn)
@@ -276,11 +277,13 @@ def run(conn, client, tax, today, budget, max_files, legislatures=LEGISLATURES, 
             divs = parse_votes(fetch(client, item))
         except FetchError as e:
             gap(conn, today, "Senado Wayback {0}: {1}".format(key, str(e)[:120]))
+            conn.commit()
             stats["gaps"] += 1
             continue
         except ET.ParseError as e:
             gap(conn, today, "Senado Wayback {0}: not XML ({1})".format(key, str(e)[:80]))
             note(conn, key, 0, 0, today)
+            conn.commit()
             stats["gaps"] += 1
             continue
         ours = 0
