@@ -162,6 +162,29 @@ class Reader(unittest.TestCase):
         self.assertIn("id_/https://web.parlamentib.es/repositori/PUBLICACIONS/", items[0][1])
         self.assertEqual(ch.asturias.__defaults__[0], 12)
 
+    def test_wayback_only_regions(self):
+        rows = [("20240101000000", "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf"),
+                ("20250101000000", "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf"),
+                ("20250101000000", "https://www.asambleamadrid.es/static/doc/XIII-BOAM-1.pdf")]
+        self.assertEqual(ch.wayback_items(rows, ch.WAYBACK_ONLY["md"][2], "md"),
+                         [("md:XIII-DS-12", "https://web.archive.org/web/20250101000000id_/"
+                                            "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf")])
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, timeout=None):
+                asked.append(url)
+                return "20250101000000 https://www.parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11005.pdf\n"
+
+            def get_bytes(self, url, feed, slug):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404")
+        c = ch.Ctx(self.conn, Client(), ch.taxonomies(), "2026-12-11", drain.Budget(600), 5, log=lambda *a: None)
+        ch.READERS["nc"](c)
+        self.assertIn("web.archive.org/cdx", asked[0])
+        self.assertNotIn("parlamentodenavarra.es/sites", asked[0].split("?")[0])
+        ch.READERS["md"](c)
+        self.assertIn("original%3A.%2AXIII-DS", asked[1])
+
     def test_castilla_la_mancha_stops_after_three_missing(self):
         class Client:
             asked = []
