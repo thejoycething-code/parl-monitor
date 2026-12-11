@@ -47,11 +47,19 @@ FINAL_PRESENT = re.compile(r"\n\s*\d+\.1\s+Senadores\s+presentes\s*\((\d+)\)")
 # clerical slip ('(21)' over twenty names that, with the absent, make 32).
 ABSENT = re.compile(r"\n\s*\d+\.[23]\s+Senadores\s+ausentes\s+(?:con|sin)\s+excusa[^(\n]*\((\d+)\)")
 SEATS = 32
-PARSER_VERSION = 2       # 2 (25 November 2026): absent lists, the 32-seat check
+PARSER_VERSION = 3       # 2 (25 November 2026): absent lists, the 32-seat check; 3 (11 December): vote headings
 SECTION_END = re.compile(r"\n\s*\d+\.(?:\d+)?\s+[A-ZÁÉÍÓÚ]")
+# The actas punctuate the heading every way: 'electrónica.004', 'electrónica
+# .005', '018 Sometida', '016.Sometida', '24.'; and a count can touch the quote
+# before it ('Dajabón”.28 votos'). The motion never runs past the next vote's
+# heading (or it would take that vote's counts), and the result is only looked
+# at, never consumed, so a vote that follows at once is still found. An
+# annulled vote ('Anulada. Sometida ...', '00 votos a favor, 00 presentes')
+# is no vote.
 VOTE = re.compile(
-    r"Votaci[óo]n\s+(?:electr[óo]nica\s+)?(\d{3})\.\s+(Sometid[ao](?!\s+a\s+votaci[óo]n\s+de\s+mano).*?)\s(\d+)\s+votos?\s+a\s+favor,\s+(\d+)\s+"
-    r"senadores?\s+presentes\s+para\s+esta\s+votaci[óo]n\.\s*([^.]{0,300})", re.S)
+    r"Votaci[óo]n\s+(?:electr[óo]nica\s*\.?\s*)?(\d{2,3})(?:\.\s*|\s+)([Ss]ometid[ao](?!\s+a\s+votaci[óo]n\s+de\s+mano)"
+    r"(?:(?!Votaci[óo]n\s+electr[óo]nica\s*\.?\s*(?:anulada\s+)?\d{2,3}).)*?)(?<![\d.,])\.?(\d+)\s+votos?\s+a\s+favor,?\s*(?:y\s+)?(\d+)\.?\s+"
+    r"[Ss]enadores?\s+presentes\s+para\s+esta\s+votaci[óo]n\.\s*(?=([^.]{0,300}))", re.S)
 # The result is the sentence after the counts ('Aprobada en segunda
 # discusión'); 2022 boxes end 'La información detallada de esta votación
 # electrónica está adjunta', not 'Votación adjunta al acta'.
@@ -110,10 +118,16 @@ def parse(text):
     opening_absent = _absent(body[:late_at.start()] if late_at else body[:4000])
     final_absent = _absent(body[fin[-1]:]) if fin else []
     flat = re.sub(r"\s+", " ", t)
+    # a page heading the footer pattern left in the middle of a sentence
+    flat = re.sub(r"SENADO REP[ÚU]BLICA DOMINICANA Acta n[úu]m\. \d+, del \w+ \d+ de \w+ de \d{4},? p[áa]g\.(?: n[úu]m\.)? ?\d+ "
+                  r"de \d+ ?", "", flat)
+    flat = re.sub(r"(\d+) votos (\d+) a favor, senadores", r"\1 votos a favor, \2 senadores", flat)   # acta 0129, 2022
     votes = []
     for v in VOTE.finditer(flat):
+        if int(v.group(4)) == 0 or re.match(r"(?:Votaci[óo]n\s+)?anulada", v.group(5), re.I):
+            continue
         ini = INICIATIVA.search(v.group(2))
-        votes.append({"n": v.group(1), "motion": v.group(2).strip(), "iniciativa": ini.group(1) if ini else None,
+        votes.append({"n": v.group(1).zfill(3), "motion": v.group(2).strip(), "iniciativa": ini.group(1) if ini else None,
                       "yes": int(v.group(3)), "present": int(v.group(4)), "result": v.group(5).strip()})
     return {"acta": acta, "date": date, "opening": opening, "opening_count": n_open,
             "late": late, "late_count": n_late, "final": final, "final_count": n_final, "votes": votes,

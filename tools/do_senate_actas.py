@@ -565,13 +565,15 @@ def run(conn, client, today, budget_s, log=print, notify=None):
     dissent = load_dissent()
     apply_config_rows(conn, today, dissent, log=log)
     apply_boards(conn, today, dissent, log=log)
-    # Read already: everything except an incomplete acta parsed by an older
-    # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
+    # Read already: everything parsed by the present parser. An acta parsed by
+    # an older one (src/do_senate_actas.PARSER_VERSION) is read again: parser 3
+    # (11 December 2026) finds votes the older ones missed, in complete actas
+    # as well as incomplete ones.
     seen, known = set(), {}
     for uuid, complete, parsed, lm, ck in conn.execute(
             "SELECT item_uuid, complete, parsed, last_modified, pdf_checksum FROM do_senate_actas").fetchall():
         old = (json.loads(parsed or "{}").get("parser") or 1) < sa.PARSER_VERSION
-        if complete or not old:
+        if not old:
             seen.add(uuid)
         known[uuid] = (lm, ck)
     todo, changed = [], []

@@ -627,8 +627,19 @@ route (thread "Find another route to Dominican Senate votes"):
   2025 are exactly the acta's absentees, all day and at the final roll. That
   sitting also showed Tineo Núñez and Lama Pérez had been taken for each
   other on 22 July 2026; they voted differently only on 126/001, corrected.
-  A Senate's map stores once a second sitting has been checked ("store" in
-  that file): 2024-2028 does, 2020-2024 does not yet.
+  A Senate's map stores once a second sitting has been checked: 2024-2028
+  (29 April 2025) and 2020-2024 (5 July 2023, 11 December 2026) both do. The
+  2020-24 names are in data/do/senate-portrait-names.json, from the Senate's
+  own captioned portraits in the Wayback Machine: 29 tiles are the same
+  picture, three by attendance or elimination, and the dark tiles of 5 July
+  2023 are exactly the acta's absentees. The Senate redrew its board on 19
+  August 2026; the reader knows both designs, and re-reads the sittings an
+  older reader saw no board in.
+- **Acta parser 3** (11 December 2026): the vote headings are punctuated every
+  way ('electrónica.004', '018 Sometida'), and a vote could take the next
+  one's counts. Over 93 actas with holes in their numbering it finds 47 more
+  votes, corrects 8 totals and drops annulled votes; every acta parsed by an
+  older parser is read again once.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in

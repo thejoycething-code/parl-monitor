@@ -92,6 +92,58 @@ class ClerkSlipTest(unittest.TestCase):
         self.assertEqual(a["parser"], sa.PARSER_VERSION)
 
 
+class VoteHeadingTest(unittest.TestCase):
+    """The ways the actas print a vote box (11 December 2026): each of these
+    was missed, or was given the counts of the vote after it."""
+
+    def votes(self, text):
+        return [(v["n"], v["yes"], v["present"]) for v in sa.parse(text)["votes"]]
+
+    def box(self, head, counts="22 votos a favor, 23 senadores presentes para esta votación."):
+        return "%s la Iniciativa núm. 00001-2023, Ley tal. %s Aprobada. Votación adjunta al acta.\n" % (head, counts)
+
+    def test_headings(self):
+        for head in ("Votación electrónica 004. Sometida a votación", "Votación electrónica.004 Sometida a votación",
+                     "Votación electrónica .004 Sometida a votación", "Votación electrónica 004 Sometida a votación",
+                     "Votación electrónica 004.Sometida a votación", "Votación electrónica 004. sometida a votación",
+                     "Votación electrónica 004 Votación 004. Sometida a votación electrónica"):
+            self.assertEqual(self.votes(self.box(head)), [("004", 22, 23)], head)
+        self.assertEqual(self.votes(self.box("Votación electrónica 24. Sometida a votación")), [("024", 22, 23)])
+
+    def test_counts(self):
+        head = "Votación electrónica 004. Sometida a votación"
+        for counts in ("”.22 votos a favor, 23 senadores presentes para esta votación.",
+                       "22 votos a favor 23 senadores presentes para esta votación.",
+                       "22 votos a favor y 23 senadores presentes para esta votación.",
+                       "22 votos a favor, 23. Senadores presentes para esta votación.",
+                       "22 votos 23 a favor, senadores presentes para esta votación.",
+                       "22 votos a favor, 23 senadores presentes para SENADO REPÚBLICA DOMINICANA Acta núm. 0109, del "
+                       "miércoles 29 de abril de 2026, pág. núm. 86 de 135 esta votación."):
+            self.assertEqual(self.votes(self.box(head, counts)), [("004", 22, 23)], counts)
+
+    def test_a_vote_never_takes_the_next_one_s_counts(self):
+        text = self.box("Votación electrónica 019. Sometida a votación", "Votación anulada.") + \
+            self.box("Votación electrónica 020. Sometida a votación", "16 votos a favor, 21 senadores presentes "
+                     "para esta votación.")
+        self.assertEqual(self.votes(text), [("020", 16, 21)])
+
+    def test_a_vote_that_follows_at_once_is_found(self):
+        text = "Votación electrónica 001. Sometida a votación el acta. 9 votos a favor, 9 senadores presentes para " \
+            "esta votación. Votación electrónica 002. Sometida a votación el orden. 8 votos a favor, 9 senadores " \
+            "presentes para esta votación. Aprobado."
+        self.assertEqual(self.votes(text), [("001", 9, 9), ("002", 8, 9)])
+
+    def test_annulled_votes_are_left_out(self):
+        for head, counts in (
+                ("Votación electrónica anulada 003. Sometida a votación",
+                 "00 votos a favor, 00 senadores presentes para esta votación. Anulada."),
+                ("Votación electrónica 003. Sometida a votación",
+                 "00 votos a favor, 00 senadores presentes para esta votación. Votación anulada."),
+                ("Votación electrónica 014. Anulada. Sometida a votación",
+                 "18 votos a favor, 18 senadores presentes para esta votación.")):
+            self.assertEqual(self.votes(self.box(head, counts)), [], head)
+
+
 class ResolveTest(unittest.TestCase):
     def test_proven_when_present_is_everyone_in_the_chamber(self):
         r = {v["n"]: v for v in sa.resolve(acta("2026-07-22-0127"))}

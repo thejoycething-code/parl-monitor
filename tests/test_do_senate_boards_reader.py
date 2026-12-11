@@ -24,13 +24,13 @@ FIX = os.path.join(ROOT, "tests", "fixtures", "do", "senate")
 BFX = os.path.join(FIX, "boards")
 
 
-def frame(name):
+def frame(name, layout=0):
     """A 480x270 frame holding the fixture's bar strips (black elsewhere)."""
     with gzip.open(os.path.join(BFX, name + ".strips.gz")) as fh:
         strips = fh.read()
     raw = bytearray(B.W * B.H * 3)
     row = B.W * 3
-    for k, y in enumerate(B.YS):
+    for k, y in enumerate(B.LAYOUTS[layout]["ys"]):
         y0 = round(y * B.W / B.REF_W) - 2
         raw[y0 * row:(y0 + 5) * row] = strips[k * 5 * row:(k + 1) * 5 * row]
     return bytes(raw)
@@ -58,6 +58,13 @@ class FrameTest(unittest.TestCase):
         self.assertTrue(B.is_grid(B.tiles(frame("0127-002-mid-vote"))))
         self.assertIn("Y", B.tiles(frame("0127-002-mid-vote")))
         self.assertFalse(B.is_grid(B.tiles(frame("not-a-board"))))
+
+    def test_the_design_of_august_2026_is_read_too(self):
+        raw = frame("0130-new-design", layout=1)
+        self.assertFalse(B.is_grid(B.tiles(raw)))
+        self.assertEqual(B.board_of(raw), ("GYGG..YGGGYY..GGGYGGGGR.G.G.GYGY", 1))
+        self.assertEqual(B.board_of(frame("0127-002"))[1], 0)
+        self.assertEqual(B.board_of(frame("not-a-board"))[1], 0)
 
     def test_the_board_as_it_closed_is_the_last_grid_frame_of_a_run(self):
         mid, done, other = frame("0127-002-mid-vote"), frame("0127-002"), frame("not-a-board")
@@ -124,6 +131,34 @@ class PortraitTest(unittest.TestCase):
         self.assertEqual(dark, {mk(n) for n in fx["final_absent"]})
         dark = {mk(who[i]) for i in range(32) if all(b[i] == "." for b in fx["boards"])}
         self.assertEqual(dark, {mk(n) for n in fx["opening_absent"]})
+
+    def test_the_5_july_2023_board_is_read_by_picture(self):
+        with open(os.path.join(BFX, "2023-07-05.json"), encoding="utf-8") as fh:
+            fx = json.load(fh)
+        maps = B.load_maps()
+        B.add_names(maps)
+        self.assertEqual(B.add_names(maps), 0)             # adding twice changes nothing
+        p = B.period_of(maps, "2023-07-05")
+        self.assertIs(p["store"], True)
+        seats = B.seating(fx["fingerprints"], p["portraits"])
+        self.assertEqual(len(seats), 32)
+        who = {i: p["tiles"][str(k)]["name"] for i, k in seats.items()}
+        self.assertEqual(len(set(who.values())), 32)
+        for key, dark in (("final_absent", lambda i: fx["boards"][-1][i] == "."),
+                          ("opening_absent", lambda i: all(b[i] == "." for b in fx["boards"]))):
+            self.assertEqual({sa.member_key(who[i]) for i in range(32) if dark(i)},
+                             {sa.member_key(n) for n in fx[key]})
+
+    def test_the_names_land_on_portraits_a_run_has_already_learned(self):
+        maps = B.load_maps()
+        with open(B.REFS, encoding="utf-8") as fh:
+            refs = json.load(fh)["periods"]["2020-2024"]["portraits"]
+        maps["periods"][1]["portraits"] = [refs[9]["fp"], refs[4]["fp"]]
+        B.add_names(maps)
+        p = maps["periods"][1]
+        self.assertEqual(p["tiles"]["0"]["name"], refs[9]["name"])
+        self.assertEqual(p["tiles"]["1"]["name"], refs[4]["name"])
+        self.assertEqual(len(p["portraits"]), 32)
 
     def test_only_a_checked_senate_s_map_stores(self):
         with open(B.MAPS, encoding="utf-8") as fh:
@@ -239,6 +274,35 @@ class AmbiguousMatchTest(unittest.TestCase):
     def test_a_spare_board_is_not_chosen_between(self):
         got = B.match([(1, self.ALL), (2, "." * 8 + "G" * 24)], self.votes((24, 24)))
         self.assertTrue(all(f == 1 for _, f in got.values()))
+
+
+class RunTest(StoreBase):
+    def test_a_sitting_an_older_reader_saw_no_board_in_is_read_again(self):
+        saved, B.MAPS = B.MAPS, os.path.join(self.tmp, "maps.json")
+        with open(saved, encoding="utf-8") as src, open(B.MAPS, "w", encoding="utf-8") as dst:
+            dst.write(src.read())
+        os.makedirs(B.READS, exist_ok=True)
+        read = os.path.join(B.READS, "2026-07-22.json")
+        with open(read, "w", encoding="utf-8") as fh:
+            json.dump({"date": "2026-07-22", "videos": ["v"], "boards": []}, fh)
+
+        class Budget:
+            def exhausted(self):
+                return False
+        path = os.path.join(self.tmp, "v.mp4")
+
+        def go():
+            return B.run(self.conn, self.today, Budget(), 5, log=lambda *_: None,
+                         lister=lambda: [("v", "Sesión No. 0126, Miércoles 22 de julio del 2026")],
+                         download_=lambda vid: path, read_video_=lambda p: [])
+        try:
+            self.assertEqual(go()["read"], 1)
+            with open(read, encoding="utf-8") as fh:
+                self.assertEqual(json.load(fh)["reader"], B.READER)
+            self.assertEqual(go()["read"], 0)
+        finally:
+            B.MAPS = saved
+        self.assertTrue(any("no board found" in g for g in self.gaps()))
 
 
 class ApplyTest(StoreBase):
