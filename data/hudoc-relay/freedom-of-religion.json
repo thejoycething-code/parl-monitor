@@ -1,9 +1,21 @@
 {
- "fetched_on": "2026-12-10",
+ "fetched_on": "2026-12-11",
  "reply": {
   "message": null,
-  "resultcount": 2,
+  "resultcount": 3,
   "results": [
+   {
+    "columns": {
+     "appno": "5610/21",
+     "conclusion": "Inadmissible",
+     "docname": "CHIRIL\u0102 v. ROMANIA",
+     "doctype": "HEDEC",
+     "itemid": "001-254153",
+     "kpdate": "2026-11-19T00:00:00",
+     "rank": "11.887802",
+     "respondent": "ROU"
+    }
+   },
    {
     "columns": {
      "appno": "14444/20",
@@ -12,7 +24,7 @@
      "doctype": "HEDEC",
      "itemid": "001-254070",
      "kpdate": "2026-11-10T00:00:00",
-     "rank": "6.548577",
+     "rank": "6.572271",
      "respondent": "TUR"
     }
    },
@@ -24,12 +36,12 @@
      "doctype": "HEJUD",
      "itemid": "001-252514",
      "kpdate": "2026-10-01T00:00:00",
-     "rank": "12.994824",
+     "rank": "12.997788",
      "respondent": "ARM"
     }
    }
   ]
  },
- "start": "2026-09-11",
+ "start": "2026-09-12",
  "term": "freedom of religion"
 }

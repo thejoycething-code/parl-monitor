@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-10",
+ "fetched_on": "2026-12-11",
  "reply": {
   "message": null,
   "resultcount": 5,
@@ -12,7 +12,7 @@
      "doctype": "PR",
      "itemid": "003-8680204-12381813",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "17.237143",
+     "rank": "17.282839",
      "respondent": null
     }
    },
@@ -24,7 +24,7 @@
      "doctype": "HEJUD",
      "itemid": "001-253222",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "14.941623",
+     "rank": "15.009523",
      "respondent": "HUN"
     }
    },
@@ -36,20 +36,8 @@
      "doctype": "PR",
      "itemid": "003-8676117-12375063",
      "kpdate": "2026-10-28T00:00:00",
-     "rank": "16.195427",
+     "rank": "16.245853",
      "respondent": null
-    }
-   },
-   {
-    "columns": {
-     "appno": "33037/22",
-     "conclusion": "Information given by the government concerning measures taken to prevent new violations. Payment of the sums provided for in the judgment",
-     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
-     "doctype": "HERES54",
-     "itemid": "001-252833",
-     "kpdate": "2026-09-16T00:00:00",
-     "rank": "19.849154",
-     "respondent": "CZE"
     }
    },
    {
@@ -60,12 +48,24 @@
      "doctype": "HERES54",
      "itemid": "001-252880",
      "kpdate": "2026-09-16T00:00:00",
-     "rank": "19.116674",
+     "rank": "19.151146",
      "respondent": "HUN"
+    }
+   },
+   {
+    "columns": {
+     "appno": "33037/22",
+     "conclusion": "Information given by the government concerning measures taken to prevent new violations. Payment of the sums provided for in the judgment",
+     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
+     "doctype": "HERES54",
+     "itemid": "001-252833",
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.878313",
+     "respondent": "CZE"
     }
    }
   ]
  },
- "start": "2026-09-11",
+ "start": "2026-09-12",
  "term": "gender reassignment"
 }
