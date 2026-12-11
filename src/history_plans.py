@@ -312,9 +312,11 @@ VOTES = [
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",
          "Every vote and position; the member register holds every member since 2009. "
-         "Periods 6-8 were read in full by the weekly's build.",
+         "Periods 6 and 7 (2021 to 2025) were missed until 11 December 2026: the store held no "
+         "vote between them and the weekly's period 8.",
          periods=terms("ec_rollcalls.py", "--period",
-                       [(5, "2017-05-14", "2021-05-13", 3000), (4, "2013-05-14", "2017-05-13", 3000),
+                       [(7, "2023-11-17", "2025-05-13", 1000), (6, "2021-05-14", "2023-05-17", 1500),
+                        (5, "2017-05-14", "2021-05-13", 3000), (4, "2013-05-14", "2017-05-13", 3000),
                         (2, "2009-07-31", "2013-05-13", 3000)], extra=("--full",)),
          hosts=("datos.asambleanacional.gob.ec",)),
     Plan("gt", "votes", "ready", "Congreso de Guatemala: sessions and roll calls from a date",
