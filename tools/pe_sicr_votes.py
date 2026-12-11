@@ -52,7 +52,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, ocr, pe_sicr, pe_store  # noqa: E402
+from src import db, ocr, pe_nominal, pe_sicr, pe_store  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import pe_rollcalls as rc  # noqa: E402
@@ -62,6 +62,7 @@ FEED = "pe-sicr-votes"
 CHAMBER = "congreso"
 LANG = "spa"
 ROTATIONS = (270, 90)   # a page read as nothing is tried turned, 270 first (the 2022 scans)
+PASSES = ((0, 6), (4900, 6), (3300, 4))   # (min_width, psm) of the readings after the first
 MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
 BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
 LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
@@ -107,6 +108,33 @@ def file_done(conn, url, redo_untrusted=False):
     return True
 
 
+def read_page(data, name):
+    """One page image's record, or None. A vote that does not add up is read
+    again at other sizes and the readings put together (pe_sicr.combine): the
+    same guard decides (11 December 2026)."""
+    tsv = ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or ""
+    rec = pe_sicr.parse_page(tsv)
+    if rec is None:
+        return pe_nominal.parse(data, name) if pe_nominal.is_nominal(tsv) else None
+    if rec["kind"] != "vote" or pe_sicr.adds_up(rec):
+        return rec
+    reads, seen = [rec], {tsv}
+    for width, psm in PASSES:
+        tsv = ocr.image_tsv(data, name, LANG, psm=psm, min_width=width) or ""
+        again = None if tsv in seen else pe_sicr.parse_page(tsv)
+        seen.add(tsv)
+        if again is None or again["kind"] != "vote":
+            continue
+        reads.append(again)
+        for got in (again, pe_sicr.combine(reads)):
+            if pe_sicr.adds_up(got):
+                return got
+    for got in [pe_sicr.combine(reads)] + reads:
+        if pe_sicr.infer_one(got):
+            return got
+    return rec
+
+
 def read_pdf(raw, workers=4):
     """[(page, record dict or None)] for one scan, pages OCR'd in parallel."""
     pages = ocr.page_images(raw, max_pages=200)
@@ -116,14 +144,13 @@ def read_pdf(raw, workers=4):
         if not imgs:
             return n, None
         name, data = max(imgs, key=lambda x: len(x[1]))
-        rec = pe_sicr.parse_page(ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or "")
+        rec = read_page(data, name)
         if rec is None:
             # A page scanned on its side (2022-2023): turned and read again.
             for deg in ROTATIONS:
                 turned = ocr.rotated(data, name, deg)
                 if turned:
-                    rec = pe_sicr.parse_page(ocr.image_tsv(turned, "turned.png", LANG,
-                                                           min_width=MIN_WIDTH) or "")
+                    rec = read_page(turned, "turned.png")
                 if rec is not None:
                     break
         return n, rec
@@ -158,6 +185,34 @@ def division_key(rec, page):
                                           (rec.get("time") or "0000").replace(":", ""), page)
 
 
+COLUMN_OF = {"yes": "SI", "no": "NO", "abstain": "ABST", "no_answer": "SR", "absent": "AUS"}
+MOST = 140      # no Congress of 2006-2026 counted more members
+
+
+def settled_totals(rec):
+    """A trusted record's totals, the one misread ('882' for 88) as its cells
+    count it; one a single member out is left as printed."""
+    n = pe_sicr.tally(rec)
+    return {k: (n.get(k, 0) if v is not None and abs(v - n.get(k, 0)) > 1 else v)
+            for k, v in rec["totals"].items()}
+
+
+def mend_totals(conn):
+    """Impossible totals stored for trusted votes before 11 December 2026, as
+    their members' positions count them. How many."""
+    mended = 0
+    for col, code in COLUMN_OF.items():
+        for (key,) in conn.execute(
+                "SELECT division_key FROM pe_divisions WHERE counts_match=1 AND source_url LIKE ? "
+                "AND {0} > ?".format(col), (BASE + "%", MOST)).fetchall():
+            n = conn.execute("SELECT COUNT(DISTINCT COALESCE(member_key, name_raw)) FROM pe_votes "
+                             "WHERE division_key=? AND (position=? OR (?='SR' AND position='PRES'))",
+                             (key, code, code)).fetchone()[0]
+            conn.execute("UPDATE pe_divisions SET {0}=? WHERE division_key=?".format(col), (n, key))
+            mended += 1
+    return mended
+
+
 def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched):
     """Store one vote record; (key, trusted)."""
     key = division_key(rec, page)
@@ -174,6 +229,8 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
     held = conn.execute("SELECT counts_match FROM pe_divisions WHERE division_key=?", (key,)).fetchone()
     if held and held[0] and not trusted:
         return key, True        # a re-read never undoes a record that added up before
+    if trusted:
+        t = rec["totals"] = settled_totals(rec)
     refs = rc.resolve_bills(conn, CHAMBER, rec.get("subject"), period=period)
     own, areas = rc.classify_division(tax, wl, rec, rc._bill_areas(conn, refs))
     on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t else None
@@ -195,6 +252,12 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
          pe_store.dumps(own.matched_terms), own.tier, today, today))
     if not trusted:
         return key, False
+    if held and held[0] and conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1",
+                                         (key,)).fetchone():
+        # Its positions are in: a re-read that spells a name another way ('sP
+        # AZURÍN LOAYZA') would add that member a second time, as 1,015 votes
+        # re-read on 10 December 2026 did.
+        return key, True
     if callable(members):
         members = members(rec.get("date"))
     for c in rec["cells"]:
@@ -227,6 +290,9 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
         "WHERE uploaded IS NOT NULL)").rowcount
     if dated:
         log("  {0} vote(s) with an unread header dated from their file".format(dated))
+    mended = mend_totals(conn)
+    if mended:
+        log("  {0} impossible total(s) set to what the members' positions count".format(mended))
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]

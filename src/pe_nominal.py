@@ -1,0 +1,353 @@
+"""Peru's nominal vote sheets of the virtual sessions, April 2020 to February
+2021 (tools/pe_sicr_votes.py; 11 December 2026).
+
+THE SHEETS. While the Congress sat by video its electronic board was not
+used: the Relatoría typed each vote as a ruled table ('SESIÓN VIRTUAL DEL
+PLENO ... VOTACIÓN NOMINAL'), two halves of N.º, group, CONGRESISTA
+(surnames only), SI, NO, ABST. (May 2020: A FAVOR, EN CONTRA, ABSTENCIONES),
+a tick in one of the three, or AUS, LO, LE, LP written across all three; the
+totals in the column heads and in 'RESULTADO DE LA VOTACIÓN' below (SI, NO,
+ABSTENCIONES, AUSENTES, LICENCIAS), and the hour under it. The member in the
+chair has no mark. Signed scans with no text layer, some on their side.
+
+READING. Tesseract cannot read ruled tables with ticks, so the rules are
+found in the pixels (numpy): the cells' edges are known exactly, a tick is
+the one of a row's three cells with ink in it, and a row whose three cells
+are one (no rule between them) holds a word. The names, groups, words and
+totals are read by Tesseract from the columns with the rules taken out.
+
+THE GUARD is src/pe_sicr.py's: the record is a parse_page record, and its
+positions count only when every total printed agrees. LICENCIAS is one total
+for the three kinds of leave. A sheet whose marks do not add up keeps its
+totals only.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import shutil
+import struct
+import subprocess
+import tempfile
+
+from src import ocr, pe_sicr
+
+DARK = 170              # a pixel darker than this is ink
+MONTHS = {m: i for i, m in enumerate(
+    ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "setiembre",
+     "octubre", "noviembre", "diciembre"), 1)}
+MONTHS["septiembre"] = 9
+LEAVES = ("LO", "LE", "LP")
+
+
+def is_nominal(tsv):
+    """True when a page's text names the nominal form's vote."""
+    _, lines = pe_sicr.read_tsv(tsv or "")
+    head = pe_sicr.fold("\n".join(pe_sicr.line_text(ws) for ws in lines[:8])).upper()
+    return bool(re.search(r"VOTACI.N\s+NOMINAL", head))
+
+
+# --- pixels --------------------------------------------------------------------------
+
+def pixels(data, name="page.jpg"):
+    """The image as a 2-D array of grey values, through macOS sips (the Mini's
+    venv has numpy and no Pillow); None without either."""
+    try:
+        import numpy as np
+    except ImportError:
+        return None
+    sips = shutil.which("sips") or ("/usr/bin/sips" if os.path.exists("/usr/bin/sips") else None)
+    if not sips:
+        return None
+    suffix = os.path.splitext(name or "")[1] or ".jpg"
+    with tempfile.TemporaryDirectory(dir=os.path.realpath(tempfile.gettempdir())) as d:
+        src, out = os.path.join(d, "in" + suffix), os.path.join(d, "out.bmp")
+        with open(src, "wb") as fh:
+            fh.write(data)
+        try:
+            subprocess.run([sips, "-s", "format", "bmp", src, "--out", out], capture_output=True,
+                           timeout=120)
+            with open(out, "rb") as fh:
+                raw = fh.read()
+        except (OSError, subprocess.SubprocessError):
+            return None
+    return bmp_grey(np, raw)
+
+
+def bmp_grey(np, raw):
+    if raw[:2] != b"BM":
+        return None
+    start, size = struct.unpack("<I", raw[10:14])[0], struct.unpack("<I", raw[14:18])[0]
+    w, h = struct.unpack("<ii", raw[18:26])
+    bpp = struct.unpack("<H", raw[28:30])[0]
+    stride = (w * bpp + 31) // 32 * 4
+    rows = np.frombuffer(raw, np.uint8, stride * abs(h), start).reshape(abs(h), stride)
+    if bpp in (24, 32):
+        px = rows[:, :w * bpp // 8].reshape(abs(h), w, bpp // 8)[:, :, :3].mean(axis=2)
+    elif bpp in (1, 8):
+        n = (start - 14 - size) // 4
+        pal = np.frombuffer(raw, np.uint8, n * 4, 14 + size).reshape(n, 4)[:, :3].mean(axis=1)
+        idx = np.unpackbits(rows, axis=1)[:, :w] if bpp == 1 else rows[:, :w]
+        px = pal[idx]
+    else:
+        return None
+    return px[::-1] if h > 0 else px
+
+
+def pgm(np, dark):
+    """The ink as a PGM, for Tesseract."""
+    return b"P5\n%d %d\n255\n" % (dark.shape[1], dark.shape[0]) + \
+        np.where(dark, 0, 255).astype(np.uint8).tobytes()
+
+
+def long_runs(np, dark, n):
+    """The ink in horizontal runs of n pixels or more."""
+    d = np.concatenate([np.zeros((dark.shape[0], 1), np.int8), dark.astype(np.int8),
+                        np.zeros((dark.shape[0], 1), np.int8)], axis=1)
+    diff = np.diff(d, axis=1)
+    out = np.zeros((dark.shape[0], dark.shape[1] + 1), np.int32)
+    ys, a = np.nonzero(diff == 1)
+    _, b = np.nonzero(diff == -1)
+    keep = b - a >= n
+    np.add.at(out, (ys[keep], a[keep]), 1)
+    np.add.at(out, (ys[keep], b[keep]), -1)
+    return out.cumsum(axis=1)[:, :-1] > 0
+
+
+def widened(np, dark, n, axis):
+    out = dark.copy()
+    for k in range(1, n + 1):
+        out |= np.roll(dark, k, axis) | np.roll(dark, -k, axis)
+    return out
+
+
+def groups(np, flags, join):
+    """[(first, last)] of the runs of True, runs within `join` made one."""
+    out = []
+    for i in np.nonzero(flags)[0]:
+        if out and i - out[-1][1] <= join:
+            out[-1][1] = int(i)
+        else:
+            out.append([int(i), int(i)])
+    return [tuple(g) for g in out]
+
+
+def grid(np, dark):
+    """(the 13 vertical rules' x, [(top, bottom)] rows of the left half, of the
+    right half, top of the table), or None."""
+    h, w = dark.shape
+    u = w / 2480.0
+    up = widened(np, dark, max(2, int(3 * u)), 1).T       # columns as rows
+    tall = long_runs(np, up, int(0.4 * h))
+    ys = np.nonzero(tall.any(axis=0))[0]
+    if not len(ys):
+        return None
+    top, bottom = int(ys[0]), int(ys[-1])
+    rules = long_runs(np, up[:, top:bottom], int(0.05 * h)).any(axis=1)
+    xs = [(a + b) // 2 for a, b in groups(np, rules, int(10 * u))]
+    if len(xs) != 13:
+        return None
+    halves = []
+    for k in (2, 8):
+        pad = int(14 * u)
+        strip = widened(np, dark[top:bottom + int(8 * u), xs[k] + pad:xs[k + 1] - pad],
+                        max(1, int(2 * u)), 0)
+        marks = [(a + b) // 2 for a, b in groups(np, strip.mean(axis=1) > 0.8, int(14 * u))]
+        if len(marks) < 20:
+            return None
+        gaps = sorted(b - a for a, b in zip(marks, marks[1:]))
+        mid = gaps[len(gaps) // 2]
+        first = max((i + 1 for i, (a, b) in enumerate(zip(marks, marks[1:])) if b - a > 1.5 * mid),
+                    default=0)
+        rows, prev = [], None
+        for y in marks[first:]:
+            if prev is not None and y - prev > 0.6 * mid:
+                rows.append((top + prev, top + y))
+            prev = y
+        halves.append(rows)
+    return xs, halves[0], halves[1], top
+
+
+def erased(np, dark):
+    """The ink less the rules."""
+    h, w = dark.shape
+    u = w / 2480.0
+    flat = long_runs(np, dark, int(110 * u))
+    tall = long_runs(np, dark.T, int(46 * u)).T
+    gone = widened(np, flat, max(1, int(2 * u)), 0) | widened(np, tall, max(1, int(2 * u)), 1)
+    return dark & ~gone
+
+
+# --- the sheet -----------------------------------------------------------------------
+
+def _words(np, ink, psm=6):
+    """Tesseract's words, boxes in the crop's own pixels."""
+    k = 1
+    while ink.shape[1] * k < 700:
+        k += 1
+    big = np.repeat(np.repeat(ink, k, 0), k, 1) if k > 1 else ink
+    _, lines = pe_sicr.read_tsv(ocr.image_tsv(pgm(np, big), "crop.pgm", "spa", psm=psm) or "")
+    return [[dict(w, x=w["x"] / k, y=w["y"] / k) for w in ws] for ws in lines]
+
+
+def _column(np, ink, rows, x0, x1):
+    """The text of each row's cell between x0 and x1, the column read whole."""
+    if not rows:
+        return []
+    top, bottom = rows[0][0], rows[-1][1]
+    out = [[] for _ in rows]
+    for ws in _words(np, ink[top:bottom, x0:x1]):
+        for w in ws:
+            y = top + w["y"] + w.get("h", 0) / 2.0
+            for i, (a, b) in enumerate(rows):
+                if a <= y < b:
+                    out[i].append(w)
+                    break
+    return [" ".join(w["text"] for w in sorted(ws, key=lambda w: w["x"])) for ws in out]
+
+
+def leave_of(text):
+    t = re.sub(r"[^A-Z0]", "", pe_sicr.fold(text or "").upper()).replace("0", "O")
+    if t in ("AUS", "AUSENTE") or re.match(r"^A[UV]S?$|^.US$|^AU.$", t):
+        return "AUS"
+    if t in ("LO", "LE", "LP", "SUS"):
+        return t
+    return None
+
+
+def clean_name(text):
+    t = re.sub(r"[^A-Za-zÁÉÍÓÚÑÜáéíóúñü' -]", " ", text or "")
+    return " ".join(w for w in t.split() if len(w) > 1 or w == "Y").strip(" -").upper()
+
+
+def parse(data, name="page.jpg"):
+    """A nominal sheet's record as pe_sicr.parse_page gives one, or None."""
+    try:
+        import numpy as np
+    except ImportError:
+        return None
+    grey = pixels(data, name)
+    if grey is None:
+        return None
+    dark = grey < DARK
+    if dark.shape[1] < 1900:                    # 200 dpi: as 400, for the rules and Tesseract
+        dark = np.repeat(np.repeat(dark, 2, 0), 2, 1)
+    got = grid(np, dark)
+    if got is None:
+        return None
+    xs, left, right, top = got
+    u = dark.shape[1] / 2480.0
+    ink = erased(np, dark)
+    cells, pad = [], int(9 * u)
+    for rows, k in ((left, 0), (right, 6)):
+        names = _column(np, ink, rows, xs[k + 2] + int(3 * u), xs[k + 3] - pad)
+        bloc = _column(np, ink, rows, xs[k + 1] + pad, xs[k + 2] - pad)
+        words = None
+        for i, (a, b) in enumerate(rows):
+            y0, y1 = a + int(7 * u), b - int(5 * u)
+            rule = dark[y0:y1, xs[k + 4] - pad:xs[k + 4] + pad]
+            pos = None
+            if widened(np, rule, 2, 1).max(axis=1).mean() < 0.7 or \
+                    widened(np, rule, 2, 1).mean(axis=0).max() < 0.7:
+                if words is None:
+                    words = _column(np, ink, rows, xs[k + 3] + pad, xs[k + 6] - pad)
+                pos = leave_of(words[i])
+                if pos is None:                 # the one word by itself
+                    crop = ink[y0 - int(3 * u):y1, xs[k + 3] + pad:xs[k + 6] - pad]
+                    pos = leave_of(" ".join(w["text"] for ws in _words(np, crop, 7) for w in ws))
+                blank = False
+            else:
+                got = [int(ink[y0:y1, xs[k + j] + pad:xs[k + j + 1] - pad].sum()) for j in (3, 4, 5)]
+                best = max(got)
+                blank = best < 18 * u * u
+                if not blank and sorted(got)[1] < 0.5 * best:
+                    pos = ("SI", "NO", "ABST")[got.index(best)]
+            cells.append({"bancada": clean_name(bloc[i]).replace(" ", "") or None,
+                          "name_raw": clean_name(names[i]) or None, "position": pos, "blank": blank})
+    heads = [" ".join(w["text"] for ws in _words(np, ink[rows[0][0] - int(50 * u):rows[0][0] - int(3 * u),
+                                                         xs[k + 3] + pad:xs[k + 6] - pad]) for w in ws)
+             for rows, k in ((left, 0), (right, 6)) if rows]
+    foot = max(left[-1][1], right[-1][1]) if left and right else dark.shape[0] // 2
+    return record(cells, _words(np, ink[:top + int(0.05 * dark.shape[0])]),
+                  _words(np, ink[foot:, :xs[3]], 4), heads)
+
+
+def record(cells, head, foot, heads=()):
+    """The parse_page record from the cells and the words above and below."""
+    up = [pe_sicr.line_text(ws) for ws in head]
+    top = pe_sicr.fold("\n".join(up))
+    m = re.search(r"(\d{1,2})\s+de\s+([a-z]+)\s+de[l]?\s+(20\d\d)", top, re.I)
+    date = None
+    if m and m.group(2).lower() in MONTHS:
+        date = "{0}-{1:02d}-{2:02d}".format(m.group(3), MONTHS[m.group(2).lower()], int(m.group(1)))
+    pres = re.search(r"President[ea]\s*:\s*([^\n]+)", "\n".join(up))
+    subject, on = [], False
+    for t in up:
+        if re.match(r"\W*ASUNTO", pe_sicr.fold(t).upper()):
+            on, t = True, re.sub(r"^\W*ASUNTO\W*", "", t, flags=re.I)
+        elif on and re.search(r"GRUPO|CONGRESISTA|ABST|PARLAMENTARIO", pe_sicr.fold(t).upper()):
+            break
+        if on:
+            subject.append(t)
+    totals = {}
+    for ws in foot:
+        t = pe_sicr.fold(pe_sicr.line_text(ws)).upper()
+        hit = re.match(r"\W*(SI|A FAVOR|NO|EN CONTRA|ABSTENCIONES|AUSENTES|LICENCIAS)\W+([0-9OIL|]{1,3})\b", t)
+        if hit:
+            code = {"A FAVOR": "SI", "EN CONTRA": "NO", "ABSTENCIONES": "ABST", "AUSENTES": "AUS",
+                    "LICENCIAS": "LIC"}.get(hit.group(1), hit.group(1))
+            totals.setdefault(code, int(re.sub(r"[IL|]", "1", hit.group(2).upper().replace("O", "0"))))
+    # The three votes' totals stand in both halves' heads too: each is what most
+    # of the three readings say, the foot's where they all differ.
+    reads = [[int(x) for x in re.findall(r"\d{1,3}", h)] for h in heads]
+    reads = [x for x in reads if len(x) == 3]
+    for j, code in enumerate(("SI", "NO", "ABST")):
+        said = [x[j] for x in reads] + ([totals[code]] if code in totals else [])
+        top_two = [v for v in said if said.count(v) > 1]
+        if top_two:
+            totals[code] = top_two[0]
+        elif said and code not in totals:
+            totals[code] = said[0]
+    tail = "\n".join(pe_sicr.line_text(ws) for ws in foot)
+    hour = re.search(r"(\d{1,2})[:.](\d{2})\s*h", tail)
+    return settle({"kind": "vote", "date": date, "record": None,
+                   "time": "{0:02d}:{1}".format(int(hour.group(1)), hour.group(2)) if hour else None,
+                   "presiding": pres.group(1).strip() if pres else None,
+                   "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
+                   "cells": cells, "unread": 0, "totals": totals, "apart": False, "nominal": True})
+
+
+def settle(rec):
+    """The marks and totals in pe_sicr's terms. The member in the chair has no
+    mark (PRES, counted in SR); the President of the Congress, when another
+    chairs, may have none either, and is left out: the sheet says nothing of
+    them."""
+    cells = rec["cells"]
+    chair = pe_sicr.fold(rec["presiding"] or "").upper().split()
+    blank = [c for c in cells if c.pop("blank", False)]
+    def seated(c):
+        words = [w for w in pe_sicr.fold(c["name_raw"] or "").upper().split() if len(w) > 3]
+        return bool(words) and all(any(w == x or x.endswith(w) and len(x) - len(w) < 3 for x in chair)
+                                   for w in words)
+    who = [c for c in blank if seated(c)]
+    if len(blank) == 1 and not who and not chair:
+        who = blank
+    if len(who) == 1 and len(blank) <= 2:
+        who[0]["position"] = "PRES"
+        rec["cells"] = cells = [c for c in cells if c is who[0] or not any(c is b for b in blank)]
+    rec["unread"] = sum(1 for c in cells if not c["position"] or not c["name_raw"])
+    t = rec["totals"]
+    lic = t.pop("LIC", None)
+    if t:
+        n = pe_sicr.tally(rec)
+        taken = {k: n.get(k, 0) for k in LEAVES}
+        for code in pe_sicr.TOTALS:
+            t.setdefault(code, None if code in ("SI", "NO", "ABST", "AUS") else 0)
+        t["SR"] = n.get("SR", 0)
+        t.update(taken)
+        if lic is None:
+            t["LO"] = None              # a lost total: only one may be
+        elif sum(taken.values()) != lic:
+            rec["unread"] += 1          # never trusted
+    return rec

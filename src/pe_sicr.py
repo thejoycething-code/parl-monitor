@@ -469,6 +469,37 @@ def infer_one(rec):
     return unread[0], short[0]
 
 
+def combine(recs):
+    """Several readings of one vote page as one record (11 December 2026): the
+    fullest reading's cells, each with the position most readings gave that
+    name, and each total as most readings gave it; the fullest reading's own
+    where they tie. Only ever a candidate: adds_up and infer_one decide."""
+    base = max(recs, key=lambda r: (len(r["cells"]), -r["unread"]))
+
+    def most(values, own):
+        values = [v for v in values if v is not None]
+        if not values:
+            return own
+        n = max(values.count(v) for v in values)
+        return own if own is not None and values.count(own) == n else \
+            next(v for v in values if values.count(v) == n)
+    said = {}
+    for r in recs:
+        for c in r["cells"]:
+            if c.get("name_raw") and c.get("position"):
+                said.setdefault(fold(c["name_raw"]).upper(), []).append(c["position"])
+    cells = [dict(c, position=most(said.get(fold(c.get("name_raw") or "").upper(), []), c["position"]))
+             for c in base["cells"]]
+    codes = [k for r in recs for k in r["totals"]]
+    totals = {k: most([r["totals"].get(k) for r in recs], base["totals"].get(k))
+              for k in dict.fromkeys(codes)}
+    return dict(base, cells=cells, totals=totals,
+                record=base["record"] or next((r["record"] for r in recs if r["record"]), None),
+                date=base["date"] or next((r["date"] for r in recs if r["date"]), None),
+                time=base["time"] or next((r["time"] for r in recs if r["time"]), None),
+                unread=sum(1 for c in cells if not c["position"] or not c["name_raw"]))
+
+
 def adds_up(rec):
     """True when every cell was read and each category's count equals the
     printed total. A total that cannot be read passes only when no cell has
@@ -493,6 +524,12 @@ def _matches(rec):
         # One total misread ('16' for a 93) is checked by the member count
         # instead, like a lost one; a second disagreement is never trusted.
         if len(wrong) > 1 or unknown:
+            return False
+        # The count is the Congress's size (130 since July 2011, 120 before),
+        # or the total is one out: 11 December 2026, for until then a column
+        # of cells lost from the biggest total passed.
+        if len(rec["cells"]) not in (129, 130, 131, 119, 120) and \
+                abs(t.get(wrong[0], 0) - printed[wrong[0]]) > 1:
             return False
         printed = dict(printed, **{wrong[0]: None})
         unknown = wrong

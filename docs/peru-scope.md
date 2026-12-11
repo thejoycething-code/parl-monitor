@@ -531,6 +531,15 @@ Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of
 - **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
 - **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).
 
+## The virtual sessions' votes, 2020-21, and three fixes to the SICR reader (11 December 2026)
+
+From April 2020 to February 2021 the plenary sat by video and its votes are typed, ruled sheets ('VOTACIÓN NOMINAL', surnames only, a tick under SI, NO or ABST.), which the reader of the board's printouts read as nothing: about 100 files, 0 votes. `src/pe_nominal.py` finds the table's rules in the pixels, takes each row's tick from its cells, and reads names and totals with Tesseract; the guard is the same (every total must agree). The two sittings tried first read 14 of 14 votes. The member in the chair has no mark (stored as PRES); a President of the Congress with no mark while another chairs is left out.
+
+- CCITT scans at 200 dpi (much of 2021) were never enlarged: pypdf's TIFF lacks a tag macOS needs (`src/ocr._whole_tiff`).
+- A vote that does not add up is read at other sizes and the readings put together (`pe_sicr.combine`); the totals still decide.
+- One misread total passed whatever the count of cells; it now needs the Congress's full count, or to be one member out. The total is then stored as the cells count it, and impossible ones already stored are mended (`mend_totals`).
+- A re-read of a vote that already added up added a member again when it spelt the name another way: 1,015 votes of 2021-26 hold 3,080 such second rows, never with a different position. It no longer does; the rows stand, since vote records are never deleted without Chris's word.
+
 ## Speeches, 2006 to July 2017 (10 December 2026, branch `pe-diario`)
 
 `tools/pe_chamber.py` (shared chamber layer, tables `pe_speeches`, `pe_record_reads`) reads the Diario de los Debates on www2.congreso.gob.pe: one list of 882 sittings (plenary and Comisión Permanente), each page its whole transcript in HTML. A contribution opens "El señor MULDER BEDOYA (GPCP).—"; the chair and the relator are never stored, and a paragraph opening on a dash is the record's own note. A speaker is joined to the roster of the Congress sitting that day when one member alone bears those surnames. The Diario heads no debates, so a speech is classified on its own words. Chris ruled on 7 December that robots.txt may be ignored; the host answers plainly, with no bot check. By hand only: `HB_COUNTRY=pe HB_KIND=speeches` with jobs/history-backfill.sh. After July 2017 no transcript is published there: a gap. The section below is how it stood before.

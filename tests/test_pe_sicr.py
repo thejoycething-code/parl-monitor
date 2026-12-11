@@ -126,6 +126,30 @@ class StoreTests(unittest.TestCase):
         self.assertFalse(tool.file_done(self.conn, "https://x/y.pdf", redo_untrusted=True))
         self.assertTrue(tool.file_done(self.conn, "https://x/y.pdf"))
 
+    def test_a_reread_never_adds_a_member_twice(self):
+        key, _, _ = self.store("vote-2019-05-02-p3")
+        self.conn.execute("UPDATE pe_votes SET name_raw='sP ' || name_raw")
+        self.store("vote-2019-05-02-p3")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_votes").fetchone()[0], 130)
+
+    def test_a_misread_total_is_stored_as_the_cells_count_it(self):
+        import pe_rollcalls as rc
+        rec = page("vote-2019-05-02-p3")
+        rec["totals"] = dict({c: 0 for c in pe_sicr.TOTALS}, **pe_sicr.tally(rec))
+        rec["totals"]["SI"] = 993
+        tool.store_vote(self.conn, rec, 3, "https://x/y.pdf", 2016, rc.load_taxonomy(),
+                        rc.empty_watchlist(), tool.member_index(self.conn), "2026-12-11", {})
+        self.assertEqual(self.conn.execute("SELECT yes FROM pe_divisions").fetchone()[0], 93)
+        self.conn.execute("UPDATE pe_divisions SET yes=993, source_url=?", (tool.BASE + "x.pdf",))
+        self.assertEqual(tool.mend_totals(self.conn), 1)
+        self.assertEqual(self.conn.execute("SELECT yes FROM pe_divisions").fetchone()[0], 93)
+
+    def test_a_column_of_lost_cells_is_not_one_misread_total(self):
+        rec = page("vote-2019-05-02-p3")
+        lost = [c for c in rec["cells"] if c["position"] == "SI"][:20]
+        rec["cells"] = [c for c in rec["cells"] if not any(c is x for x in lost)]
+        self.assertFalse(pe_sicr.adds_up(rec))
+
     def test_untrusted_vote_keeps_totals_and_no_positions(self):
         key, ok, _ = self.store("vote-2023-10-19-p3")
         self.assertFalse(ok)
