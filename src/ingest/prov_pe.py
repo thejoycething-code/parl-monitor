@@ -356,6 +356,35 @@ def stored_cover(conn, legislature, date):
         for r in rows]}
 
 
+FORMER = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                      "config", "prov_pe_former.yaml")
+
+
+def load_former(path=FORMER):
+    """Hand-listed members (config/prov_pe_former.yaml) who left before any
+    stored cover named them."""
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        return (yaml.safe_load(fh) or {}).get("members") or []
+
+
+def with_former(cover, legislature, date, former=None):
+    """The stored cover with each hand-listed member sitting on `date` in
+    place of the stored holder of the same riding."""
+    sitting = [f for f in (former if former is not None else load_former())
+               if int(f["legislature"]) == legislature and str(f["from"]) <= date < str(f["to"])]
+    if not sitting:
+        return cover
+    ridings = {pn.fold(f["riding"]) for f in sitting}
+    keys = {f["key"] for f in sitting}
+    members = [m for m in cover["members"]
+               if pn.fold(m.get("riding") or "") not in ridings and m["key"] not in keys]
+    members += [{"key": f["key"], "name": f["name"], "given": f["given"], "surname": f["surname"],
+                 "riding": f["riding"], "party": f["party"], "role": ""} for f in sitting]
+    return {"speaker": cover["speaker"], "members": members}
+
+
 def store_cover(ctx, cover, legislature, current, date):
     """The day's members with the cover's party, under the keys holding
     their seats, dated to the covers they were seen on
@@ -438,6 +467,12 @@ def read_day(ctx, day, wl, newest):
                     date=day["date"])
     else:
         cover = stored_cover(ctx.conn, leg, day["date"])
+        before = {m["key"] for m in cover["members"]}
+        cover = with_former(cover, leg, day["date"])
+        for m in cover["members"]:
+            if m["key"] not in before:
+                ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"],
+                                 given=m["given"], riding=m["riding"], party=m["party"])
     party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
     resolver = SurnameResolver(cover)
     gaps = 0
