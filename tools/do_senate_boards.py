@@ -416,21 +416,32 @@ def match(boards, votes):
     score a little (so where two votes in a row carry the same yes count, the
     board stays in step with its own vote rather than sliding onto the
     other), and a board or a vote passed over alone scores nothing. Returns
-    {board index: (vote index, fit)} for fits of 1 or 2."""
+    {board index: (vote index, fit)} for fits of 1 or 2; a pairing that is not
+    the only best one is given a fit of 1, so it is never stored."""
     nb, nv = len(boards), len(votes)
-    best = [[0.0] * (nv + 1) for _ in range(nb + 1)]
+    fit = [[fits(boards[i][1], votes[j]) for j in range(nv)] for i in range(nb)]
+    score = [[(f * 10 + 1 if f else 0.1) for f in row] for row in fit]
+    after = [[0.0] * (nv + 1) for _ in range(nb + 1)]    # best score from here to the end
     for i in range(nb - 1, -1, -1):
         for j in range(nv - 1, -1, -1):
-            f = fits(boards[i][1], votes[j])
-            best[i][j] = max(best[i + 1][j], best[i][j + 1], (f * 10 + 1 if f else 0.1) + best[i + 1][j + 1])
+            after[i][j] = max(after[i + 1][j], after[i][j + 1], score[i][j] + after[i + 1][j + 1])
+    before = [[0.0] * (nv + 1) for _ in range(nb + 1)]   # best score up to here
+    for i in range(nb):
+        for j in range(nv):
+            before[i + 1][j + 1] = max(before[i][j + 1], before[i + 1][j], score[i][j] + before[i][j])
+    total = after[0][0]
+    # every pair that some best alignment uses: a board or a vote in two of
+    # them could be either, so it is not told apart and drops to a fit of 1
+    pairs = [(i, j) for i in range(nb) for j in range(nv)
+             if fit[i][j] and abs(before[i][j] + score[i][j] + after[i + 1][j + 1] - total) < 1e-9]
     out, i, j = {}, 0, 0
     while i < nb and j < nv:
-        f = fits(boards[i][1], votes[j])
-        if abs(best[i][j] - ((f * 10 + 1 if f else 0.1) + best[i + 1][j + 1])) < 1e-9:
-            if f:
-                out[i] = (j, f)
+        if abs(after[i][j] - (score[i][j] + after[i + 1][j + 1])) < 1e-9:
+            if fit[i][j]:
+                sure = sum(1 for a, b in pairs if a == i or b == j) == 1
+                out[i] = (j, fit[i][j] if sure else 1)
             i, j = i + 1, j + 1
-        elif abs(best[i][j] - best[i + 1][j]) < 1e-9:
+        elif abs(after[i][j] - after[i + 1][j]) < 1e-9:
             i += 1
         else:
             j += 1
@@ -715,8 +726,12 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
             j, f = pairs[i]
             b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
             if f == 1:
-                gap(conn, today, "vote board %s acta %s vote %s: %d live tiles, the acta %s present" % (
-                    date, votes[j][0], votes[j][1], sum(c in LIVE for c in tl), votes[j][3]))
+                if fits(tl, votes[j]) == 2:
+                    gap(conn, today, "vote board %s acta %s vote %s: votes in a row share these totals and the "
+                        "boards do not pair off, not stored" % (date, votes[j][0], votes[j][1]))
+                else:
+                    gap(conn, today, "vote board %s acta %s vote %s: %d live tiles, the acta %s present" % (
+                        date, votes[j][0], votes[j][1], sum(c in LIVE for c in tl), votes[j][3]))
         out.append(b)
     loose = [b for b in out if not b.get("vote")]
     if loose:

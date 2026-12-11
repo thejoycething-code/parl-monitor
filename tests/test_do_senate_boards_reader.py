@@ -218,6 +218,29 @@ class MatchTest(StoreBase):
         self.assertEqual(len(want), 28)
 
 
+class AmbiguousMatchTest(unittest.TestCase):
+    """Votes in a row with the same totals are never guessed between."""
+
+    ALL = "G" * 24 + "." * 8
+
+    def votes(self, *totals):
+        return [("1", "%03d" % (n + 1), y, p) for n, (y, p) in enumerate(totals)]
+
+    def test_as_many_boards_as_votes_stay_in_step(self):
+        got = B.match([(1, self.ALL), (2, self.ALL)], self.votes((24, 24), (24, 24)))
+        self.assertEqual(got, {0: (0, 2), 1: (1, 2)})
+
+    def test_a_missing_board_leaves_its_neighbours_unstored(self):
+        other = "R" * 3 + "G" * 21 + "." * 8
+        got = B.match([(1, self.ALL), (2, other)], self.votes((24, 24), (24, 24), (21, 24)))
+        self.assertEqual(got[0][1], 1)
+        self.assertEqual(got[1], (2, 2))
+
+    def test_a_spare_board_is_not_chosen_between(self):
+        got = B.match([(1, self.ALL), (2, "." * 8 + "G" * 24)], self.votes((24, 24)))
+        self.assertTrue(all(f == 1 for _, f in got.values()))
+
+
 class ApplyTest(StoreBase):
     DATES = ("2026-07-22", "2026-07-29", "2026-08-05")
 
