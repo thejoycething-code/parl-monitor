@@ -246,7 +246,7 @@ def frames(path, start=None, length=None, fps=None, keyframes=False):
     if keyframes:
         times = [float(x) for x in subprocess.run(
             [_ffprobe(), "-v", "error", "-skip_frame", "nokey", "-select_streams", "v:0", "-show_entries",
-             "frame=pts_time", "-of", "csv=p=0", path], capture_output=True, text=True,
+             "frame=pts_time", "-of", "csv=p=0", path], stdin=subprocess.DEVNULL, capture_output=True, text=True,
             check=True).stdout.split() if x.strip() not in ("", "N/A")]
         cmd += ["-skip_frame", "nokey", "-i", path, "-fps_mode", "passthrough"]
     else:
