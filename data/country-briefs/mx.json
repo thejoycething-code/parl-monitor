@@ -161,6 +161,17 @@
   "sha": "f4283627c78727cb51ad54a55bc9dd86fb924b088ea390831722ca7b702d6118",
   "title": "Que adiciona el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de prohibición del matrimonio infantil y la cohabitación forzada."
  },
+ "mx-que-adiciona-el-articulo-91-de-la-ley-del-seguro-66-8486": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6edc3d0b8b19113a54dadd9018494d748a267350ae8fa72f6b81579faec9c758",
+  "generated": "2026-12-11",
+  "key": "66/8486",
+  "ready": false,
+  "sha": "59f0e9b170e057aa1b8f308b4ca2b29b3327c28776ff8d9f932be18821aa5fd3",
+  "title": "Que adiciona el artículo 91 de la Ley del Seguro Social, para garantizar a las personas trans el acceso a tratamientos hormonales, atención médica especializada e intervenciones médico-quirúrgicas bajo los principios de igualdad, no discriminación y libre desarrollo de la personalidad."
+ },
  "mx-que-adiciona-el-articulo-91-de-la-ley-del-seguro-66-p-20260922-ii-5-html-iniciativa11": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
@@ -249,6 +260,17 @@
   "sha": "1f76b6dc6b5d4a7cfcd9bf9a7b5444ae1e98add9a8400abe57544c3105fb09d9",
   "title": "Que adiciona un párrafo al artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos; en materia del derecho a una muerte digna y eutanasia."
  },
+ "mx-que-adiciona-un-parrafo-al-articulo-4o-de-la-con-66-8618": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d27bd890fd06b0c6b995ca747e6b149b73ea9be49c5c76e7a309da2bc9124f0a",
+  "generated": "2026-12-11",
+  "key": "66/8618",
+  "ready": false,
+  "sha": "84a84bf85849c8d6e34c2911a81f0a0cd599c7cb9de026142f6e0d1099691035",
+  "title": "Que adiciona un párrafo al artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia del derecho humano a una muerte digna, autodeterminación al final de la vida y eutanasia médicamente regulada."
+ },
  "mx-que-adiciona-un-parrafo-al-articulo-4o-de-la-con-66-p-20260923-ii-1-html-iniciativa4": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
@@ -313,6 +335,17 @@
   "ready": false,
   "sha": "cda7acbdde8d09d40d70c219cb3cce05163450b91bcb5d1504ad952eb394e88c",
   "title": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, suscrita por los diputados Gilberto Daniel Castillo García, Arturo Olivares Cerda y Fernando Mendoza Arce, del Grupo Parlamentario de Morena."
+ },
+ "mx-que-reforma-diversas-disposiciones-de-la-constit-66-8537": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "69c2eafdab5d8a41d6e07fd186a90b9cdec9fdffd159f317d0b9eb968d563339",
+  "generated": "2026-12-11",
+  "key": "66/8537",
+  "ready": false,
+  "sha": "107207726f0e4eb21cfa9fef25f72b975aac621f063dd1c501352f7de0e8e7dc",
+  "title": "Que reforma diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de libertad de expresión."
  },
  "mx-que-reforma-diversas-disposiciones-de-la-constit-66-p-20260914-ii-2-html-iniciativa2": {
   "changelog": [
@@ -388,6 +421,17 @@
   "ready": false,
   "sha": "374a4474b1070bc5fb9314aead44767d70caa87b54a47180df3b8eaf2d114455",
   "title": "Que reforma el artículo 149 Ter del Código Penal Federal, en materia de orientación sexual, expresión de género e identidad de género."
+ },
+ "mx-que-reforma-el-articulo-1o-de-la-constitucion-po-66-8240": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ad2dbb952127b6eb4d407d65209d0e89663714973575e73f8f66889490b6304b",
+  "generated": "2026-12-11",
+  "key": "66/8240",
+  "ready": false,
+  "sha": "74b1a7ce2e8db93916d53c7c724033ed30a5e25c69d58b4f54bd52d83cc9aff3",
+  "title": "Que reforma el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de no discriminación por orientación sexual, identidad de género, expresión de género y características sexuales."
  },
  "mx-que-reforma-el-articulo-1o-de-la-constitucion-po-66-p-20260914-ii-6-html-iniciativa9": {
   "changelog": [
