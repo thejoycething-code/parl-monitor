@@ -130,6 +130,7 @@ _ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 _INSTRUCTS = re.compile(r"(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]", re.I)
+SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
 
 
@@ -155,13 +156,17 @@ def item_number(line, expect):
     return None
 
 
-def items(text, start=None):
+def items(text, start=None, scan=False):
     """{n: item text} of a report's numbered list: an item opens with "n)" at
     a line's start, n the next number, when the previous item has closed
     (its mover or recommendation line, an "Uwaga:" note, or the list's
     start); its text runs to that closing line. Numbers inside the quoted
     wording ("5) numer telefonu ...") are never taken for an item, because
-    the item before has not closed. Stops at the signature."""
+    the item before has not closed. Stops at the signature.
+
+    scan: the text is OCR's. An item must open as a change to the text does,
+    and one whose number was misread is left out, the list going on at the
+    next (up to SKIP on), rather than ending there."""
     lines = [x for l in (text or "").replace("\r", "").split("\n") for x in unrun(l)]
     i0 = 0
     if start is not None:
@@ -173,7 +178,7 @@ def items(text, start=None):
         if pos is None:
             return {}
         i0 = pos + 1
-    out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, False
+    out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
         if not s or s.startswith("=====PAGE"):
@@ -181,6 +186,13 @@ def items(text, start=None):
         if _SECTION_END.match(s):
             break
         m = item_number(s, expect) if closed else None
+        if scan and closed and not m and cur is not None:
+            for n in range(expect + 1, expect + 1 + SKIP):
+                m = item_number(s, n)
+                if m and _INSTRUCTS.match(s[m.end():]):
+                    expect = n
+                    break
+                m = None
         if m:
             ocr = ocr or not m.group(1).isdigit()
         if m and (not ocr or _INSTRUCTS.match(s[m.end():])):
@@ -239,6 +251,10 @@ def senate_items(paras):
     return out
 
 
+class Scanned(ValueError):
+    """A print whose PDF is pictures of its pages."""
+
+
 class PolandReader(amendtext.Reader):
     cc, table, key_col = "pl", "pl_divisions", "division_key"
     version = "1"
@@ -250,6 +266,7 @@ class PolandReader(amendtext.Reader):
         self._items = {}
         self._titles = {}
         self._past = {}
+        self._ocr = set()
 
     def taxonomy(self):
         if self._tax is None:
@@ -289,6 +306,11 @@ class PolandReader(amendtext.Reader):
                    and not p.endswith("-A")]
         if kind == "poprawka":
             extra = [p for p in prints if p.endswith("-A")]
+            if len(extra) > 1:
+                # A government bill's own -A is its autopoprawka; the poprawki
+                # are the additional report, the -A of the committee's report
+                # (druki 2865, 2865-A, 3119 i 3119-A: 3119-A).
+                extra = [p for p in extra if p[:-2] in reports] or extra
             if len(extra) == 1:
                 return extra[0], "list"
             if len(extra) > 1:
@@ -329,7 +351,7 @@ class PolandReader(amendtext.Reader):
         pages = text.split("=====PAGE")
         body = sum(len(p.strip()) for p in pages)
         if body < MIN_TEXT_PER_PAGE * max(1, len(pages)) // 3:
-            raise ValueError("scanned, no text layer ({0} characters in {1} pages)".format(body, len(pages)))
+            raise Scanned("scanned, no text layer ({0} characters in {1} pages)".format(body, len(pages)))
         return text
 
     def fetch(self, row, refs):
@@ -362,7 +384,8 @@ class PolandReader(amendtext.Reader):
         label_kind = {"senat": "Senate poprawka", "poprawka": "poprawka", "mniejszosc": "wniosek mniejszości"}[kind]
         texts = [amendtext.entry("{0} {1} (druk {2})".format(label_kind, n, src_print), kind, "{0}#{1}".format(src_print, n),
                                  url, found[n], found[n], purpose_chars=PURPOSE_CHARS) for n in nums]
-        return amendtext.Lookup("ok", refs=refs + [src_print], texts=texts)
+        return amendtext.Lookup("ok", refs=refs + [src_print] + (
+            ["ocr:tesseract"] if (term, num) in self._ocr else []), texts=texts)
 
     def _read(self, term, num, how):
         """({n: item}, the print they are in, its URL) for one print; raises
@@ -388,7 +411,23 @@ class PolandReader(amendtext.Reader):
             url, raw = self._attachment(term, num, rec, ".pdf")
             if raw is None:
                 raise ValueError("print {0} has no PDF".format(num))
-            found = items(self._pdf_text(raw), _MINORITY_START if how == "minority" else _POPR_START)
+            start = _MINORITY_START if how == "minority" else _POPR_START
+            try:
+                found = items(self._pdf_text(raw), start)
+            except Scanned as exc:
+                # A typed report that was scanned: OCR (Tesseract, the Mini's),
+                # and only items that open as a change to a text does.
+                # Rendered whole: a page's own images (stamp, letters) read one by
+                # one come out of order.
+                from src import ocr
+                if not ocr.available("pol"):
+                    raise ValueError("{0}; {1}".format(exc, ocr.why_not("pol")))
+                pages = ocr.rendered_pdf_text(raw, "pol")
+                if not pages:
+                    raise ValueError("{0}; OCR read nothing".format(exc))
+                text = "\n".join(t for _, t in pages).replace("\u2014", "\u2013")
+                found = items(text, start, scan=True)
+                self._ocr.add((term, num))
             src_print = num
         return found, src_print, url
 
