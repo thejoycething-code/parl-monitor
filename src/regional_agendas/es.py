@@ -9,7 +9,7 @@ calendar of the period (a booked date with no order of the day yet is one
 'to be announced' item). Region codes are tools/es_regions.py's
 (src/es_regions_store.PARLIAMENTS), so the renderer can join the two.
 
-Read (eight), all HTML or CSV, robots.txt read first, honest user agent:
+Read (nine), all HTML or CSV, robots.txt read first, honest user agent:
 
   an  Parlamento de Andalucía: the weekly agenda (agendasemanal.do?id=N,
       every sitting with its numbered initiatives, '13-26/PNLC-000012') and
@@ -46,13 +46,16 @@ Read (eight), all HTML or CSV, robots.txt read first, honest user agent:
       plenary and control days programmed for the period), and the page of
       each sitting that has an order of the day, with its expedientes
       ('13/09/02/02/00014').
+  ib  Parlament de les Illes Balears (11 December 2026): parlamentib.es
+      answers nobody, but the Parlament books every sitting on its own
+      YouTube channel, with the order of the day as the description. The
+      channel's public feed has the fifteen latest. Catalan, as ct.
 
 Not read (each says why on every run): Madrid (Sucuri firewall), Galicia
 (Akamai 403), Navarra (Cloudflare challenge), Asturias (a "Voight-Kampff"
 browser test since October 2026), Castilla-La Mancha (the agenda is an
 iframe of /web2/paginas/calendario.php, which robots.txt disallows), Murcia
-and Extremadura (robots.txt disallows everything), Illes Balears (no
-answer), La Rioja (the plenary calendar is an
+and Extremadura (robots.txt disallows everything), La Rioja (the plenary calendar is an
 encrypted PDF, the iCal export answers 500 and session pages carry the
 attendance, not an order of the day).
 
@@ -72,6 +75,7 @@ import html as _html
 import io
 import re
 import urllib.parse
+from xml.etree import ElementTree
 
 from src import regional_agenda as ra
 from src.http import FetchError
@@ -937,6 +941,68 @@ def read_cb(client, ctx):
                          source="weekly agenda with orders of the day", gaps=gaps)
 
 
+# --- Illes Balears --------------------------------------------------------------------
+
+IB_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCpLm25L3R1VVOQDFiSCCmDA"
+_IB_TITLE = re.compile(r"^((?:PLE|COM|PON|DIPUTACI)\S*.*?),?\s+(?:de dia )?(\d{1,2})/(\d{1,2})/(\d{4})"
+                       r"(?:,? a les (\d{1,2})[:;.](\d\d))?")
+
+
+def ib_points(said):
+    """[business] of an order of the day as the channel prints it: a plenary's
+    in roman numerals, a committee's lettered or numbered under a heading."""
+    t = re.sub(r"^.*?\bOD\s*:\s*", "", ra.one_line(said))
+    if re.match(r"I\. ", t):
+        return [p.strip() for p in re.split(r"(?:^|\s)[IVX]+\. (?=[A-ZÀ-Ý])", t) if p.strip()]
+    parts = re.split(r"(?:^|\s)(?:[a-z]\)|\d{1,2}\.) (?=RGE|De |Del )", t)
+    heading = parts[0].strip(" .:")
+    if len(parts) == 1:
+        return [t] if t else []
+    return [(heading + ": " if heading else "") + p.strip() for p in parts[1:]]
+
+
+def parse_ib(feed):
+    """[{dated, time, body, points, url}] of the channel's sittings; press
+    conferences and ceremonies are left out."""
+    root, out = ElementTree.fromstring(feed.encode("utf-8")), []
+    atom, media = "{http://www.w3.org/2005/Atom}", "{http://search.yahoo.com/mrss/}"
+    for e in root.iter(atom + "entry"):
+        m = _IB_TITLE.match(ra.one_line(e.findtext(atom + "title")))
+        link = e.find(atom + "link")
+        if not m:
+            continue
+        name, d, mo, y, hh, mm = m.groups()
+        name = re.sub(r"\s+de dia$", "", name)
+        out.append({"dated": "{0}-{1:02d}-{2:02d}".format(y, int(mo), int(d)),
+                    "time": "{0}:{1}".format(int(hh), mm) if hh else None,
+                    "body": "Pleno" if name.startswith("PLE") else name[:1] + name[1:].lower(),
+                    "points": ib_points(next((x.text for x in e.iter(media + "description")), "")),
+                    "url": link.get("href") if link is not None else IB_FEED})
+    return out
+
+
+def read_ib(client, ctx):
+    page = fetch(client, IB_FEED, "ib-canal")
+    try:
+        sittings = parse_ib(page)
+    except ElementTree.ParseError:
+        sittings = []
+    if not sittings:
+        raise ValueError("Illes Balears: no sitting in the channel's feed")
+    items = []
+    for s in sittings:
+        if not ctx.in_window(s["dated"]):
+            continue
+        for n, business in enumerate(s["points"] or [""], 1):
+            ref = re.search(r"RGE núm\. \d+/\d\d", business)
+            items.append(ra.item(s["dated"], business, s["body"], s["time"], n if business else None,
+                                 mid(s["dated"], s["body"]), None, ref.group(0) if ref else None, s["url"]))
+    # Fifteen entries: a sitting absent from them is not a sitting called off.
+    return ra.RegionRead(items, [ra.meeting(m) for m in sorted({i["meeting_id"] for i in items})],
+                         source="the Parlament's own YouTube channel (sittings booked, with their orders of the day)",
+                         note="{0} sitting(s) ahead".format(len({i["meeting_id"] for i in items})))
+
+
 # --- País Vasco ------------------------------------------------------------------------
 
 PV = "https://www.legebiltzarra.eus"
@@ -1053,10 +1119,7 @@ REGIONS = {
     "mc": ra.region("Murcia", status="blocked",
                     note="asambleamurcia.es robots.txt: 'Disallow: /' for every agent"),
     "ar": ra.region("Aragón", reader=read_ar),
-    "ib": ra.region("Illes Balears", status="no-route",
-                    note="parlamentib.es does not answer from the UK or through the Spanish route "
-                         "(connect timeout, October and 10 December 2026); the Govern's open-data "
-                         "catalogue holds nothing of the Parlament's"),
+    "ib": ra.region("Illes Balears", reader=read_ib, langs=[CATALAN]),
     "ex": ra.region("Extremadura", status="blocked",
                     note="asambleaex.es robots.txt: 'Disallow: /' for every agent (Crawl-delay 60)"),
     "as": ra.region("Asturias", status="blocked",

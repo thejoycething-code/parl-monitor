@@ -905,6 +905,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/es | www.cortsvalencianes.es (/es/actividad/actualidad/agenda) | scraper | yes | Drupal default; agenda paths allowed |
 | regional_agendas/es | www.ccyl.es (/Agenda/Semana, /Agenda/Evento, /Actividad/PlenosPrevistos) | scraper | yes | disallows /*agenda.do*, /*agenda.html*, /*.rss$; these paths allowed |
 | regional_agendas/es, es_regions | www.legebiltzarra.eus (/agenda/..., /portal/es/transparencia/open-data), through the Spanish in-country route | scraper + XML | yes | `Disallow: /` but for five named crawlers (10 Dec 2026); read under the 7 December switch |
+| regional_agendas/es | www.youtube.com (/feeds/videos.xml, the Parlament de les Illes Balears' own channel) | Atom feed | yes | robots.txt disallows the feed path; not obeyed since 7 Dec 2026 (the feed is published for readers) |
 | regional_agendas/es | www.parcan.es (/actividad/calendario/, /reuniones/futuras.py, /reuniones/asuntos.py) | scraper | yes | Crawl-delay 3 honoured; /api/, /api2/ disallowed (never read) |
 | regional_agendas/es | www.cortesaragon.es (/Semana-actual.2237.0.html, /Proxima-semana.2335.0.html, /Acto-programado.2319.0.html, /fileadmin/_DMZMedia/comunicacion/web/varios/calendario.csv) | scraper + CSV | yes | /*?id=* disallowed (index.php?id= never used; realurl paths instead) |
 | regional_agendas/es | parlamento-cantabria.es (/agenda-semana) | scraper | yes | Drupal default; allowed |
