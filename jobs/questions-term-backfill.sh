@@ -12,6 +12,10 @@
 #     QTB_COUNTRIES="nl pl"   the countries (default both)
 #     QTB_MINUTES=N           minutes for each country's answers (default 90);
 #                             keep JOB_TIMEOUT above the sum with room to publish
+#     QTB_ANSWERS_ONLY=1      read no question list, only the answers, for any
+#                             country with a reader (tools/pq_answers.py --list).
+#                             11 December 2026: the weeklies' five minutes had
+#                             left 3,867 of Spain's unread, 471 of the EU's
 #
 # For each country: tools/<cc>_chamber.py --only questions, with no --since,
 # so src/chamber_store's one-off backfill reads back to the term's start
@@ -38,7 +42,9 @@ rc=0
 minutes="${QTB_MINUTES:-90}"
 for cc in ${QTB_COUNTRIES:-nl pl}; do
   r=0
-  python3 "tools/${cc}_chamber.py" --only questions --budget-seconds 1800 || r=$?
+  if [ "${QTB_ANSWERS_ONLY:-0}" != 1 ]; then
+    python3 "tools/${cc}_chamber.py" --only questions --budget-seconds 1800 || r=$?
+  fi
   [ "$r" -ne 0 ] && rc=3
   r=0
   python3 tools/pq_answers.py --cc "$cc" --budget-seconds "$((minutes * 60))" || r=$?
