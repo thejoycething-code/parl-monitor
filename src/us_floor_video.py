@@ -334,14 +334,33 @@ def ri_shows(page, cc, day):
     return sorted(out, key=lambda r: int(r[0]))
 
 
+def mark_thanks(words, i):
+    """Massachusetts and New Jersey (heard 11 December 2026): the chair says little more than the name, and the
+    member thanks the chair. "Mr. Cusack of Braintree. Thank you, Madam Speaker", "Senator Johnson. Thank you,
+    Senate President", "Senator Stack, why do you rise? Thank you, ...": the name is looked for in the sentence
+    before the thanks only. "The chair recognizes Ms. Gregoire of Marlboro" too. A member's closing thanks, which
+    follow no name, end the turn."""
+    w = lambda k: re.sub(r"[^a-z']", "", words[k][1].lower()) if 0 <= k < len(words) else ""
+    if w(i).startswith("recogni") and (w(i - 1) == "chair" or w(i - 1) in ("are", "you're")):
+        return (3, 0) if w(i).endswith("ed") else (0, 5)
+    if not (w(i) == "thank" and w(i + 1) == "you" and w(i + 2) in ("mr", "madam", "senate")
+            and w(i + 3) in ("speaker", "president")):
+        return None
+    b = 1
+    while b < 8 and i - b - 1 >= 0 and not (words[i - b - 1][1][-1:] in ".?!" and
+                                            w(i - b - 1) not in ("mr", "ms", "mrs", "rep", "sen")):
+        b += 1
+    return (b, 0)
+
+
 def marker(cc):
     """The chair's handover to look for in a heard session: Connecticut's bare "Senator Cohen." and Rhode
     Island's "Representative Knight, please." as well."""
     from src import es_youtube as yt
     if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
         return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
-    if cc in MA_FLOOR or cc in NJ_FLOOR:       # so too the one thanked just before "the chair recognizes ..."
-        return lambda ws, k: (3, 10) if yt.mark_recognised(ws, k) else None
+    if cc in MA_FLOOR or cc in NJ_FLOOR:
+        return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
 
 
