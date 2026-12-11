@@ -16,7 +16,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PAN (first 1 September 2013, last 28 November 2013).
+- Recorded at votes in the store: PAN (first 17 July 2013, last 28 November 2013).
 
 ## Votes on our ground (1)
 

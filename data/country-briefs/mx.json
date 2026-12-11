@@ -93,6 +93,17 @@
   "sha": "1518b0505504ccff1a020f2b727f35ee849b8f2ff77b0b5d9d38a26c6ee594d7",
   "title": "Que adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección frente a la violencia y los contenidos perjudiciales en entornos digitales, así como de obligaciones de prevención, detección, retiro y no amplificación algorítmica por parte de las plataformas digitales."
  },
+ "mx-que-adiciona-diversas-disposiciones-de-la-ley-ge-66-8704": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5f732e6c64d3f6088349c1dd46c47311ec48014b8c6b81ccb1abc0f5c8c308cd",
+  "generated": "2026-12-11",
+  "key": "66/8704",
+  "ready": false,
+  "sha": "31db9330ad202d213ecdb9c3bfdbb2be73ae018a92fd4e86a07af707c809523a",
+  "title": "Que adiciona diversas disposiciones de la Ley General de Población y de la Ley General de Salud, en materia de registro y consulta de la voluntad de donación de órganos, tejidos y células con fines de trasplante a través de la clave única de registro de población."
+ },
  "mx-que-adiciona-diversas-disposiciones-de-la-ley-ge-66-p-20261028-ii-6-html-iniciativa2": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell",
@@ -128,6 +139,17 @@
   "sha": "87b3b18c74a6e05fbb5c5ad135326805e3300cc70745d78e9a27fbf745d7f62e",
   "title": "Que adiciona el artículo 47 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección a la infancia contra la explotación comercial y trabajo infantil en entorno digital y redes sociales."
  },
+ "mx-que-adiciona-el-articulo-4o-de-la-constitucion-p-66-8024": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "29d24c7d2edf1e261848d2b2e7976cf04cf33ad7e3752fac780d93456356c375",
+  "generated": "2026-12-11",
+  "key": "66/8024",
+  "ready": false,
+  "sha": "ff7c3f3b998b03e2a0b3f88aaaf360df3593c5a444041dc3a3e4c35f63a51277",
+  "title": "Que adiciona el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de prohibición del matrimonio infantil y la cohabitación forzada."
+ },
  "mx-que-adiciona-el-articulo-4o-de-la-constitucion-p-66-p-20261020-ii-2-html-iniciativa4": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell"
@@ -153,6 +175,17 @@
   "ready": false,
   "sha": "ad68ab341eb16c438b1716a3c8bbfc6c908c9c7b5d06fc5e6f8e3b9223ca9dba",
   "title": "Que adiciona el artículo 91 de la Ley del Seguro Social, para garantizar a las personas trans el acceso a tratamientos hormonales, atención médica especializada e intervenciones médico-quirúrgicas bajo los principios de igualdad, no discriminación y libre desarrollo de la personalidad."
+ },
+ "mx-que-adiciona-los-articulos-101-bis-5-y-101-bis-6-66-8331": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c9ea99a55cab39911f44325312db8e04f4b1f2638c1f144d70455e460aaa4dc5",
+  "generated": "2026-12-11",
+  "key": "66/8331",
+  "ready": false,
+  "sha": "2385bac4d4071fbbb6cb6d5887208ab16a1b0308db9e796d2eef1fbf37621d77",
+  "title": "Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral de niñas, niños y adolescentes en el entorno digital, prevención de riesgos derivados del diseño de plataformas digitales y regulación de la publicidad basada en perfilado."
  },
  "mx-que-adiciona-los-articulos-101-bis-5-y-101-bis-6-66-p-20261118-ii-2-html-iniciativa5": {
   "changelog": [
@@ -334,6 +367,17 @@
   "sha": "41b3cb89cf5460b554815b83eaecdbdc12e0c0ca36eb071c9d2023b0a8be2812",
   "title": "Que reforma diversas disposiciones del Código Penal Federal y de la Ley General de Salud, en materia del derecho a la muerte digna."
  },
+ "mx-que-reforma-el-articulo-149-ter-del-codigo-penal-66-8073": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1786fec4e6102ebd3d8a9b00cc62c82784a0b9cfaad6cb80234a36aaf0386969",
+  "generated": "2026-12-11",
+  "key": "66/8073",
+  "ready": false,
+  "sha": "7948cc505322af0c6e73ad71118b21eee97cfc750c1877273172bac89ce77c26",
+  "title": "Que reforma el artículo 149 Ter del Código Penal Federal, en materia de orientación sexual, expresión de género e identidad de género."
+ },
  "mx-que-reforma-el-articulo-149-ter-del-codigo-penal-66-p-20261020-ii-6-html-iniciativa5": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell"
@@ -371,6 +415,17 @@
   "ready": false,
   "sha": "035ae54f3086509a45a9d33b19b5f629ff5b14ed72b91deb97ff31b4191df8c3",
   "title": "Que reforma el artículo 312 del Código Penal Federal, en materia del derecho a una muerte digna y eutanasia."
+ },
+ "mx-que-reforma-el-articulo-35-de-la-de-la-ley-gener-66-8754": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b04647cf87eb491b95cd12a224bd645fde14d9b96e136a3f7c2c94e4957840cc",
+  "generated": "2026-12-11",
+  "key": "66/8754",
+  "ready": false,
+  "sha": "d28c8b7634708ce7d8bfb66871c6b4a33e9fb58902aa9a12752df2b8e7be82a1",
+  "title": "Que reforma el artículo 35 de la de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de orientación sexual, expresión de género e identidad de género."
  },
  "mx-que-reforma-el-articulo-35-de-la-de-la-ley-gener-66-p-20261201-ii-6-html-iniciativa3": {
   "changelog": [
@@ -538,6 +593,17 @@
   "sha": "3a8e701594afe5d5dcfe4ee9f93b48c2dccdaf4a2b8b98c65d40ff094accaf65",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Educación, en materia de educación en el hogar y de portabilidad de la trayectoria educativa."
  },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8104": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c51b3c17aabff41bf5f8e08228bae7ee25ce8bfbaef9df74345091a562f1f1c3",
+  "generated": "2026-12-11",
+  "key": "66/8104",
+  "ready": false,
+  "sha": "22b022e05bb6322c773d981a380a55c973ae1c77f7f1fcfba7ce70b103acd347",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos, en materia de esclavitud, servidumbre y trabajo forzado."
+ },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8142": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell",
@@ -549,6 +615,17 @@
   "ready": false,
   "sha": "ba717af58a8de60a4ef767fee96c18f7a9b11636022eca73d378c55b3b8d7a26",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, de la Ley Federal contra la Delincuencia Organizada, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y del Código Penal Federal."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8407": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "576220f59f982b04dadb119516e63de45359a7f5a934d4c3755b323de10937bf",
+  "generated": "2026-12-11",
+  "key": "66/8407",
+  "ready": false,
+  "sha": "0ffdfcefbc1f21cb14a0409b48e63d2ed7e60d2afc329732ab0a79737a951ac2",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral y seguridad en el entorno digital."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596": {
   "changelog": [
@@ -573,6 +650,17 @@
   "ready": false,
   "sha": "f1a12b4ce2f6f654cb9afa6b1f53925dbd5c537c4e6498fd8aca85d1f66ac731",
   "title": "Que reforma y adiciona diversas disposiciones del Código Penal Federal y de la Ley General de Cultura y Derechos Culturales, en materia de despenalización de la apología del delito y protección de la libertad de expresión artística."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8637": {
+  "changelog": [
+   "2026-12-11 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9153b7659404c7b200386cc0e37ff814071e364eaa4f713121dfca8c88fbcb48",
+  "generated": "2026-12-11",
+  "key": "66/8637",
+  "ready": false,
+  "sha": "a539cb64f9b84d8959321ac42760eb10354cf6da69b9b7889feed50cc49fe4f7",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de infancias seguras en el entorno digital."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8650": {
   "changelog": [

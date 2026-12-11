@@ -2,7 +2,7 @@
 
 Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
-- **Party:** MORENA; latest seen in the member list
+- **Party:** MC; latest seen in the member list
 - **Source id:** `62/n:martinez-martinez-juan-luis`
 
 ## Length of service

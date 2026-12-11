@@ -19,7 +19,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 27 September 2012, last 10 December 2013); PRD (first 11 December 2013, last 30 April 2015).
+- Recorded at votes in the store: PT (first 27 September 2012, last 10 December 2013); PRD (first 21 August 2013, last 30 April 2015).
 
 ## Votes on our ground (17)
 

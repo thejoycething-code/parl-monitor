@@ -6179,19 +6179,25 @@
       "sha256": "6e3806588dbf565d9e801a7b65809cb2b9fbce104f087ebd8ece1abdebe57df1"
     },
     "2026-12-11": {
-      "bytes": 1295554,
+      "bytes": 24376733,
       "feeds": [
+        "mx-agenda",
+        "mx-chamber",
         "mx-gaceta",
+        "mx-govdocs",
+        "mx-regional-agenda",
+        "mx-reservas",
         "mx-rollcalls",
+        "mx-states",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 257,
-      "parts": 3,
+      "files": 972,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-11T01:40:49Z",
-      "sha256": "cb8b0fedb3578fee1f7efae7896b7b815f24504cbbb36b92b8bbe4776979c1a9"
+      "published_utc": "2026-12-11T01:43:19Z",
+      "sha256": "829faecccb1b88beb0d3ae8b43c0cb0ed37990ba937df4f59577c3e2659d84d0"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

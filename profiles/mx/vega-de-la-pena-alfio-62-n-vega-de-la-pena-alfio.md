@@ -15,7 +15,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRI (first 6 February 2013, last 30 April 2013).
+- Recorded at votes in the store: PRI (first 6 February 2013, last 17 July 2013).
 
 ## Votes on our ground (3)
 
