@@ -42,7 +42,19 @@ class SenadoSpeakers(unittest.TestCase):
         self.assertEqual((valero["group"], valero["chair"]), ("GPP", False))
         self.assertTrue(valero["video"].endswith(".mp4?audioindex=0"))
 
-    def test_run_reads_each_sitting_once(self):
+    def test_plan_days(self):
+        days = s.plan_days(s.parse_sessions(raw("sen-14-sessions-xv.xml")), 15)
+        listed = [(n, d) for n, d, _, maybe in days if not maybe]
+        self.assertIn((60, "2025-10-07"), listed)
+        self.assertIn((61, "2025-10-21"), listed)
+        self.assertIn((60, "2025-10-08", days[[x[:2] for x in days].index((60, "2025-10-08"))][2], True), days)
+        self.assertTrue([d for n, d, _, maybe in days if n == 68 and maybe])
+        self.assertEqual(s.detail_url(15, 61, "2025-10-21"), s.HOST + "/web/ficopendataservlet?tipoFich=11&legis=15"
+                         "&org=S000040&numSes=061&numConv=01&fecha=21102025")
+        self.assertEqual(s.reply_date(raw("sen-11-session-060.xml")), "2025-10-07")
+        self.assertIsNone(s.reply_date(b"<sesion/>"))
+
+    def test_run_checks_the_day_and_reads_each_once(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         es_store.ensure_schema(conn)
 
@@ -53,19 +65,16 @@ class SenadoSpeakers(unittest.TestCase):
                 Client.asked.append(url)
                 if "tipoFich=14" in url:
                     return raw("sen-14-sessions-xv.xml") if "legis=15" in url else b"<listaSesionesPlenarias/>"
-                return raw("sen-11-session-060.xml")
-        stats = s.run(conn, Client(), rc.load_taxonomy(), "2026-12-11", drain.Budget(600), 2, log=lambda *a: None)
-        self.assertEqual(stats["sittings"], 2)
-        self.assertEqual(stats["left"], 58)
+                return raw("sen-11-session-060.xml")       # answers 7 October 2025 whatever is asked
+        stats = s.run(conn, Client(), rc.load_taxonomy(), "2026-12-11", drain.Budget(600), 5000, log=lambda *a: None)
         rows = conn.execute("SELECT intervention_key, speaker, role FROM es_hist_interventions").fetchall()
         self.assertTrue(rows)
-        self.assertTrue(all(k.startswith("senado/15/") for k, _, _ in rows))
+        self.assertTrue(all(k.startswith("senado/15/2025-10-07/") for k, _, _ in rows))
         self.assertNotIn("PRESIDENTE DEL SENADO", [r for _, _, r in rows])
+        self.assertGreater(stats["gaps"], 0)       # the listed first days that answered for another day
         Client.asked = []
-        again = s.run(conn, Client(), rc.load_taxonomy(), "2026-12-11", drain.Budget(600), 1, log=lambda *a: None)
-        self.assertEqual(again["sittings"], 1)
-        self.assertEqual(again["left"], 57)
-
+        s.run(conn, Client(), rc.load_taxonomy(), "2026-12-11", drain.Budget(600), 5000, log=lambda *a: None)
+        self.assertNotIn(s.detail_url(15, 60, "2025-10-07"), Client.asked)
 
 if __name__ == "__main__":
     unittest.main()
