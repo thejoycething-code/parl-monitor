@@ -986,7 +986,7 @@ same shape as the judges above:
    APFS clones) and the repo files it wrote (`.files/`, under `data/` and its
    `# mini_run: commit` folders). Nothing is committed or published from a
    lane, and `db_state.py --push` refuses to publish a store with capture on.
-2. **Save**, under the writers' lock, clock `COLLECT_SAVE_TIMEOUT` (2700 s):
+2. **Save**, under the writers' lock, clock `COLLECT_SAVE_TIMEOUT` (5400 s):
    the latest store is pulled and `tools/collect_save.sh` runs in place of
    the job: it merges every finished stage into that store (one transaction
    per stage), puts the raw and repo files in place, publishes the raw
