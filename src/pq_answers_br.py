@@ -107,6 +107,7 @@ _HYPHEN = re.compile(r"([a-zà-ÿ])-\n([a-zà-ÿ])")
 # the stored text is then cut), see _pdf.
 BIG_PDF = 5 * 1000 * 1000
 MIN_TEXT = 1000
+MIN_SCAN = 80               # fewer characters than this in the whole PDF: pictures of pages, read by OCR
 
 
 def pdf_text(data):
@@ -240,6 +241,12 @@ class BrazilReader(pq_answers.Reader):
         n = len((text or "").strip())
         if len(data) <= BIG_PDF or n < MIN_TEXT or before + n >= pq_answers.TEXT_CHARS:
             self.client.archive(data, FEED, slug)
+        if n < MIN_SCAN:
+            from src import ocr
+            scanned = ocr.scan_text(data, "por")
+            if len(scanned) > n:
+                self.by_ocr = True
+                return scanned
         return text
 
     def fetch(self, row):
@@ -249,6 +256,7 @@ class BrazilReader(pq_answers.Reader):
         if not pid or not km:
             return pq_answers.unreadable("no Câmara id for {0}".format(key), [key])
         refs = [key, "camara:{0}".format(pid)]
+        self.by_ocr = False
         rec = self._json("/proposicoes/{0}".format(pid), "ric-{0}".format(pid)) or {}
         if (rec.get("siglaTipo"), str(rec.get("numero")), str(rec.get("ano"))) != (
                 "RIC", km.group(1), km.group(2)):
@@ -310,6 +318,8 @@ class BrazilReader(pq_answers.Reader):
                 return pq_answers.unreadable("the reply's PDF gave no text ({0})".format(url), refs)
             urls.append(url)
             texts.append(text)
+            if self.by_ocr and "ocr:tesseract" not in refs:
+                refs.append("ocr:tesseract")
             by = by or signed_by(text)
         return pq_answers.Answer(
             "answered", answer_text="\n\n".join(texts) or None,
