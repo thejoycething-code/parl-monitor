@@ -59,17 +59,31 @@ class Calls(unittest.TestCase):
         self.assertTrue(fits)
         self.assertTrue(all("St. Louis" in r["places"] for r in fits))
 
+    def test_wisconsin(self):       # heard: the Senate of 17 March 2026, the Assembly of 19 February
+        sen = ("This is for you Senator from the 19th. Last session it was charged. " + REST + "Thank you. Senator from the "
+               "32nd. Well, thank you, Madam President. " + REST + "My thanks to the Senator from the 2nd, "
+               "Representative Mursau. " + REST + "Senator from the 26th. Thank you. I was not planning to speak. " + REST)
+        ro = up.members("us-wi-sen", "2026-03-17")
+        one = {r["seat"]: r["name"] for r in ro}
+        for seat, n in (("32", 1), ("26", 1), ("19", 0), ("2", 0)):
+            self.assertEqual((n, 0), tuple(map(len, got("us-wi-sen", sen, one[seat], "2026-03-17"))), seat)
+        asm = ("Representative from the 52nd. Thank you, Mr. Speaker. " + REST + "I give credit to the representative from "
+               "the 53rd for calling partisan caucus. " + REST)
+        one = {r["seat"]: r["name"] for r in up.members("us-wi-house", "2026-02-19")}
+        for seat, n in (("52", 1), ("53", 0)):
+            self.assertEqual((n, 0), tuple(map(len, got("us-wi-asm", asm, one[seat], "2026-02-19"))), seat)
+
     def test_idaho(self):
         for name, sure, maybe in (("Dustin Manwaring", 1, 0), ("Barbara Ehardt", 1, 0), ("Marco Erickson", 0, 0),
                                   ("Steve Berch", 1, 0), ("Jason Monks", 0, 1)):
             self.assertEqual((sure, maybe), tuple(map(len, got("us-id-house", ID, name, "2026-03-31"))), name)
 
     def test_the_roster_of_the_day(self):
-        for cc, n in (("us-mo-house", 163), ("us-wv-sen", 34), ("us-id-house", 70)):
+        for cc, n in (("us-mo-house", 163), ("us-wv-sen", 34), ("us-id-house", 70), ("us-wi-sen", 33), ("us-wi-asm", 99)):
             for day in ("2026-02-10", "2026-04-15"):
                 rows = up.members(cc, day)
                 self.assertTrue(n * 0.95 <= len(rows) <= n, (cc, day, len(rows)))
-                if cc != "us-id-house":
+                if cc in ("us-mo-house", "us-wv-sen"):
                     self.assertEqual([], [r["name"] for r in rows if not r["places"]])
 
 

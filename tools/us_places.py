@@ -23,6 +23,7 @@ from src import es_video as ev                                                  
 
 OUT = os.path.join(ROOT, "config", "us_places.json")
 CHAMBERS = {"us-mo-house": ("mo", "lower"), "us-wv-sen": ("wv", "upper"),
+            "us-wi-sen": ("wi", "upper"), "us-wi-asm": ("wi", "lower"),
             "us-id-house": ("id", "lower"), "us-id-sen": ("id", "upper")}
 MO_MEMBER = "https://house.mo.gov/MemberDetails.aspx?year=%d&code=R&district=%03d"
 WV_ROSTER = "https://www.wvlegislature.gov/Senate1/roster.cfm"

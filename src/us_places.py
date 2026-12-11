@@ -2,6 +2,7 @@
 
   * Missouri's House: "Further discussion. Lady from Jackson, for what purpose do you rise?"
   * West Virginia's Senate: "Senator from Lewis. Thank you, Mr. President."; "Junior senator from the 15th."
+  * Wisconsin's two houses: "Senator from the 32nd. Well, thank you, Madam President."; "Representative from the 61st."
   * Idaho's House: "Good lady from 18. Thank you, Mr. Speaker."; "Gentleman 22. Mr. Speaker, ..."
 
 config/us_places.json (tools/us_places.py) says who answers to each place on a day. A call that fits one member is
@@ -18,7 +19,8 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLACES = os.path.join(ROOT, "config", "us_places.json")
-HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house"}
+HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house", "us-wi-sen", "us-wi-asm", "us-wi-house"}
+ROSTER = {"us-wi-house": "us-wi-asm"}       # the Assembly, asked for as "the House"
 LONGEST, OPEN_END, OPENS = 1800, 600, 14
 
 ORDINALS = {w: i + 1 for i, w in enumerate(
@@ -38,7 +40,7 @@ def _t(words, k):
 def members(cc, day, path=PLACES):
     """Everyone sitting on the day."""
     with open(path, encoding="utf-8") as fh:
-        rows = json.load(fh).get(cc) or []
+        rows = json.load(fh).get(ROSTER.get(cc, cc)) or []
     day = day.isoformat() if hasattr(day, "isoformat") else day
     return [r for r in rows if r["from"] <= day and (not r["until"] or r["until"] > day)]
 
@@ -82,6 +84,10 @@ def calls(words, cc):
             rank = _t(words, i - 1) if _t(words, i - 1) in ("junior", "senior") else ""
             if _opens(words, k + 1, 6):
                 out.append((i, k + 1, {"rank": rank, "seat": _number(_t(words, k)), "place": _place(words, k)[-1]}))
+        elif cc.startswith("us-wi-") and w == ("senator" if cc == "us-wi-sen" else "representative"):
+            opens = _opens(words, k + 1, 6) or (_t(words, k + 1), _t(words, k + 2)) == ("thank", "you")
+            if _number(_t(words, k)) and opens:
+                out.append((i, k + 1, {"seat": _number(_t(words, k))}))
         elif cc == "us-mo-house" and title:
             near = {_t(words, j) for j in range(i - 3, i)}
             asked = {_t(words, j) for j in range(k + 1, k + 9)}
@@ -101,7 +107,7 @@ def _places_of(row):
 
 def who(cc, call, roster):
     """The members a call fits."""
-    if cc == "us-id-house":
+    if cc == "us-id-house" or cc.startswith("us-wi-"):
         got = [r for r in roster if re.sub(r"\D", "", r["seat"]) == call["seat"]]
     elif cc == "us-wv-sen":
         got = [r for r in roster if r["seat"] == call["seat"]] if call["seat"] else \

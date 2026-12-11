@@ -96,7 +96,7 @@ NJ_FLOOR = {"us-nj-sen": "S", "us-nj-asm": "A", "us-nj-house": "A"}
 OR_CLIENT = "4879615486"
 OR_SEARCH = "https://api.v3.invintus.com/v2/Search/general"
 OR_FLOOR = {"us-or-house": "House Chamber", "us-or-sen": "Senate Chamber"}
-THANKED_FLOOR = {"us-co-house", "us-co-sen", "us-nm-house", "us-nm-sen"}     # "Senator Pope. Thank you, Mr. President"
+THANKED_FLOOR = {"us-co-house", "us-co-sen", "us-nm-sen"}     # "Senator Pope. Thank you, Mr. President"
 NE = "https://video.legislature.ne.gov/api"
 HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
           "us-or-house": "Oregon House of Representatives", "us-or-sen": "Oregon Senate",
@@ -364,7 +364,7 @@ def ri_shows(page, cc, day):
 
 
 def mark_thanks(words, i):
-    """Massachusetts, New Jersey, Oregon, Colorado and New Mexico (heard 11 December 2026): the chair says little more than the name, and the
+    """Massachusetts, New Jersey, Oregon, Colorado and New Mexico's Senate (heard 11 December 2026): the chair says little more than the name, and the
     member thanks the chair. "Mr. Cusack of Braintree. Thank you, Madam Speaker", "Senator Johnson. Thank you,
     Senate President", "Senator Stack, why do you rise? Thank you, ...": the name is looked for in the sentence
     before the thanks only. "The chair recognizes Ms. Gregoire of Marlboro" too. A member's closing thanks, which
@@ -385,12 +385,31 @@ def mark_thanks(words, i):
     return (b, 0)
 
 
+def mark_from(words, i):
+    """New Mexico's House (heard 11 December 2026): "Let's go next, the gentleman from Bernalillo, Representative
+    De La Cruz. Are you ready on item number 22?" A bill's passing, or a call by county alone, ends the turn."""
+    w = lambda k: re.sub(r"[^a-z]", "", words[k][1].lower()) if 0 <= k < len(words) else ""
+    called = lambda k: w(k + 1) == "from" and (w(k).startswith("gentle") or w(k) in ("lady", "general", "men", "man"))
+    if w(i) == "representative" and any(called(k) for k in range(i - 8, i - 1)):
+        return (0, 4)
+    if called(i) and not any(w(k) == "representative" for k in range(i + 2, i + 9)) and any(
+            w(k) == "ready" for k in range(i + 2, i + 8)):
+        return (0, 0)
+    if w(i) == "passed" and w(i + 1) == "this" and w(i + 2) == "house":
+        return (0, 0)
+    return None
+
+
 def marker(cc):
     """The chair's handover to look for in a heard session: Connecticut's bare "Senator Cohen." and Rhode
     Island's "Representative Knight, please." as well."""
     from src import es_youtube as yt
     if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
         return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
+    if cc == "us-nm-house":
+        return mark_from
+    if cc == "us-pa-house":     # "recognizes the maker of the bill, the gentlelady from Delaware County, Representative O'Mara"
+        return lambda ws, k: (8, 14) if yt.mark_recognised(ws, k) else None
     if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR or cc in THANKED_FLOOR:
         return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
