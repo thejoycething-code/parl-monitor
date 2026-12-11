@@ -45,6 +45,7 @@ import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.ingest import prov_pe_journal as pj
+from src.ingest import prov_pe_spoken as spoken
 from src.votes_set_aside import LEFTOVER
 from src.http import FetchError
 from src.prov_fetch import Unreadable, pdf_text
@@ -472,6 +473,74 @@ def with_former(cover, legislature, date, former=None):
     return {"speaker": cover["speaker"], "members": members}
 
 
+ROSTERS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                       "config", "prov_pe_rosters.yaml")
+
+
+def load_rosters(path=ROSTERS):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        return (yaml.safe_load(fh) or {}).get("members") or []
+
+
+def with_roster(cover, legislature, date, roster=None):
+    """The stored cover with the hand-listed General Assembly's members
+    (config/prov_pe_rosters.yaml) sitting on `date` whose seat the cover
+    does not fill: the 63rd, 64th and 66th Assemblies' Hansards print no
+    members table and their divisions name members by riding."""
+    held = {pn.fold(m.get("riding") or "") for m in cover["members"]}
+    keys = {m["key"] for m in cover["members"]}
+    add = [{"key": r["key"], "name": r["name"], "given": r["given"], "surname": r["surname"],
+            "riding": r["riding"], "party": r["party"], "role": ""}
+           for r in (roster if roster is not None else load_rosters())
+           if int(r["legislature"]) == legislature and str(r.get("from") or "") <= date < str(r.get("to") or "9")
+           and pn.fold(r["riding"]) not in held and r["key"] not in keys]
+    return {"speaker": cover["speaker"], "members": cover["members"] + add} if add else cover
+
+
+def session_texts(ctx, legislature, session, date, text):
+    """The text of every listed Hansard of the same session (fetched once a
+    run), for prov_pe_spoken.learn_offices: who answers to which office."""
+    cache = getattr(ctx, "_pe_session_texts", None)
+    if cache is None:
+        cache = ctx._pe_session_texts = {}
+    if (legislature, session) not in cache:
+        texts = []
+        lo = (datetime.date.fromisoformat(date) - datetime.timedelta(days=400)).isoformat()
+        hi = (datetime.date.fromisoformat(date) + datetime.timedelta(days=400)).isoformat()
+        for d in listed_days(lo, hi):
+            if d["date"] == date:
+                continue
+            try:
+                got = fetch_day(ctx, d)
+            except Unreadable:
+                continue
+            if got and (got[2], got[3]) == (legislature, session):
+                texts.append(got[0])
+        cache[(legislature, session)] = texts
+    return cache[(legislature, session)] + [text]
+
+
+def spoken_division(raw, resolver):
+    """(votes, ok, note) for a roll call read by office and riding."""
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+        for k, (label, (key, how)) in enumerate(zip(labels, resolver.resolve_all(labels)), 1):
+            votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
+                          "how": how, "party_at_vote": None})
+    # one member named on both sides is never trusted
+    sides = {}
+    for v in votes:
+        if v["member_key"]:
+            sides.setdefault(v["member_key"], set()).add(v["position"])
+    for v in votes:
+        if v["member_key"] and len(sides[v["member_key"]]) > 1:
+            v["member_key"], v["how"] = None, "unknown: named on both sides"
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"], "Abstain": None}, votes)
+    return votes, ok, (note if not ok else ROLL_NOTE + "; members named by office and riding")
+
+
 def store_cover(ctx, cover, legislature, current, date):
     """The day's members with the cover's party, under the keys holding
     their seats, dated to the covers they were seen on
@@ -574,7 +643,7 @@ def read_day(ctx, day, wl, newest):
     else:
         cover = stored_cover(ctx.conn, leg, day["date"])
         before = {m["key"] for m in cover["members"]}
-        cover = with_former(cover, leg, day["date"])
+        cover = with_roster(with_former(cover, leg, day["date"]), leg, day["date"])
         for m in cover["members"]:
             if m["key"] not in before:
                 ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"],
@@ -586,10 +655,20 @@ def read_day(ctx, day, wl, newest):
     if day.get("journal_only") and not journal:
         return 0, 1
     divisions = journal["divisions"] if journal else parse_votes(text)
+    said = None
+    if not journal and not divisions:
+        # 2010-14 and 2020-22: the Clerk names members by office and riding
+        # (src/ingest/prov_pe_spoken.py).
+        divisions = spoken.parse(text)
+        if divisions:
+            said = spoken.SpokenResolver(cover["members"], session_texts(ctx, leg, sess, day["date"], text),
+                                         day["date"])
     for d in divisions:
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
         if journal:
             votes, ok, note = journal_division(d, journal)
+        elif said:
+            votes, ok, note = spoken_division(d, said)
         else:
             votes, ok, note = resolve_division(d, resolver)
         for v in votes:
