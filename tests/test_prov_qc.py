@@ -1269,6 +1269,40 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(prov_collect.module_for("qc").PROV, "qc")
 
 
+class CommaNamesTests(unittest.TestCase):
+    """The 44th legislature's annexes print "Surname, Given (PARTY)", wrapped
+    anywhere (4 and 8 December 2026): four votes read with no name."""
+
+    ROWS = [["ANNEXE"], ["Sur la motion de M. Beauchemin (Brome-Missisquoi) proposant que l’Assemblée"],
+            ["(Vote n° 1)"], ["POUR – 6"],
+            ["Archambault, Marcos", "Girard -Duchaine,", "Savard-Tremblay, Simon-"],
+            ["(PCQ)", "Alexandre (PQ)", "Pierre (PQ)"],
+            ["Bujold, Audrey (PQ)", "Caron, Linda (PLQ)", "Lapointe, Guy Jr (PQ)"],
+            ["ABSTENTIONS – 1"], ["Bujold, Pier-Luc (PQ)"]]
+
+    def annex(self):
+        frags = []
+        for i, row in enumerate(self.ROWS):
+            for k, t in enumerate(row):
+                x = 101.8 * k
+                frags.append((x, 600.0 - 9 * i, x + 60.0, t))
+        return qc.parse_annex([frags])[1]
+
+    def test_every_name_is_read(self):
+        got = self.annex()
+        self.assertEqual(got["counts"], {"Yea": 6, "Abstain": 1})
+        self.assertEqual(sorted(qc.split_label(l)[0] for l in got["labels"]["Yea"]),
+                         ["Archambault, Marcos", "Bujold, Audrey", "Caron, Linda", "Girard -Duchaine, Alexandre",
+                          "Lapointe, Guy Jr", "Savard-Tremblay, Simon-Pierre"])
+        self.assertEqual(got["labels"]["Abstain"], ["Bujold, Pier-Luc (PQ)"])
+
+    def test_two_members_of_one_surname_are_told_apart(self):
+        members = {"a": {"surname": "Bujold", "given": "Audrey"}, "p": {"surname": "Bujold", "given": "Pier-Luc"}}
+        r = qc.pn.Resolver(members, [{"member_key": k, "legislature": 44} for k in members])
+        self.assertEqual(r.resolve(qc.given_first("Bujold, Pier-Luc"), "2026-12-04", 44)[0], "p")
+        self.assertEqual(qc.given_first("Roy (Verchères)"), "Roy (Verchères)")
+
+
 if __name__ == "__main__":
     unittest.main()
 
