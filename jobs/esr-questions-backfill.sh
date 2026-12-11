@@ -23,7 +23,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Spain regional questions backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/esr_questions.py --pages 1500 --max-items 600 --budget-seconds 10800 ${ESRQ_ONLY:+--only "$ESRQ_ONLY"}
+python3 tools/esr_questions.py --pages 1500 --max-items 3000 --budget-seconds 10800 ${ESRQ_ONLY:+--only "$ESRQ_ONLY"}
 case $? in
   0) ;;
   3) echo "  [gap] some question lists or items were not read or are left (lines above); run it again. Not a failure." ;;
