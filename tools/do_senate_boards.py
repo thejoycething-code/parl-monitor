@@ -202,6 +202,50 @@ def seating(prints, portraits):
     return {i: k for i, k in got.items() if claimed.count(k) == 1}
 
 
+def slid(hx, dx):
+    """A fingerprint slid `dx` cells sideways: [(cell, grey)] where it still
+    covers the tile."""
+    v, out = bytes.fromhex(hx), []
+    for c in range(FP_N):
+        x = c + dx
+        if not 0 <= x <= FP_N - 1:
+            continue
+        a = int(x)
+        f, b = x - a, min(a + 1, FP_N - 1)
+        out += [(r * FP_N + c, v[r * FP_N + a] * (1 - f) + v[r * FP_N + b] * f) for r in range(FP_N)]
+    return out
+
+
+def drift_seating(prints, portraits):
+    """seating() for a broadcast that drew the board a little narrower or
+    wider than usual (21 October 2025: every row's pictures slide further out
+    of place towards the right, and 22 of 32 were taken for new ones). One
+    drift must explain the WHOLE board, 32 tiles clearly 32 different
+    portraits, or nothing is identified."""
+    def corr(a, b):
+        ma, mb = sum(a) / len(a), sum(b) / len(b)
+        na = sum((q - ma) ** 2 for q in a) ** 0.5 or 1.0
+        nb = sum((q - mb) ** 2 for q in b) ** 0.5 or 1.0
+        return sum((x - ma) * (y - mb) for x, y in zip(a, b)) / (na * nb)
+    best = ({}, 0)
+    for step in range(-8, 9):
+        if not step:
+            continue
+        columns = [[slid(q, c * step / 50) for q in portraits] for c in range(8)]
+        for fp in prints:
+            got, total = {}, 0
+            for i in range(32):
+                v = bytes.fromhex(fp[i])
+                sc = sorted(((corr([v[k] for k, _ in q], [g for _, g in q]), k)
+                             for k, q in enumerate(columns[i % 8])), reverse=True)
+                if sc[0][0] < FP_SAME or (len(sc) > 1 and sc[0][0] - sc[1][0] < FP_MARGIN / 2):
+                    break       # half the margin: all 32 must also differ
+                got[i], total = sc[0][1], total + sc[0][0]
+            if len(set(got.values())) == 32 and total > best[1]:
+                best = (got, total)
+    return best[0]
+
+
 def learn(prints, portraits):
     """Append to `portraits` the pictures of one sitting that are like none
     known and the same on two boards (so never the interpreter's box)."""
@@ -793,8 +837,14 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
     prints = [b[2] for b in boards if len(b) > 2]
     seats = None
     if prints and portraits is not None:
-        learn(prints, portraits)
         seats = seating(prints, portraits)
+        # a board drawn narrower or wider: the known pictures, not new ones
+        drifted = drift_seating(prints, portraits) if len(seats) < 32 and len(portraits) >= 32 else {}
+        if drifted:
+            seats = drifted
+        else:
+            learn(prints, portraits)
+            seats = seating(prints, portraits)
         if len(seats) < 32:
             gap(conn, today, "vote board %s: %d of 32 tiles not identified by portrait" % (date, 32 - len(seats)))
     out = []

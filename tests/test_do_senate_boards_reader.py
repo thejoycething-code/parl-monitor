@@ -163,7 +163,8 @@ class PortraitTest(unittest.TestCase):
     def test_only_a_checked_senate_s_map_stores(self):
         with open(B.MAPS, encoding="utf-8") as fh:
             got = {p["name"]: p["store"] for p in json.load(fh)["periods"]}
-        self.assertEqual(got, {"2024-2028": True, "2020-2024": False})
+        # 2020-24 since its names were checked (senate-portrait-names.json), 11 December 2026
+        self.assertEqual(got, {"2024-2028": True, "2020-2024": True})
 
 
 class TitleTest(unittest.TestCase):
@@ -303,6 +304,27 @@ class RunTest(StoreBase):
         finally:
             B.MAPS = saved
         self.assertTrue(any("no board found" in g for g in self.gaps()))
+
+
+class DriftTest(unittest.TestCase):
+    """21 October 2025: the board drawn narrower, its pictures sliding out of
+    place to the right; every senator in their usual seat."""
+
+    def setUp(self):
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "do", "senate",
+                            "2025-10-21-drift.json")
+        with open(path, encoding="utf-8") as fh:
+            self.day = json.load(fh)
+
+    def test_a_narrower_board_is_every_senator_in_their_seat(self):
+        d = self.day
+        self.assertLess(len(B.seating([d["tiles"]], d["portraits"])), 32)
+        got = B.drift_seating([d["tiles"]], d["portraits"])
+        self.assertEqual([got.get(i) for i in range(32)], d["seats"])
+
+    def test_one_unknown_picture_and_nothing_is_identified(self):
+        d = self.day
+        self.assertEqual(B.drift_seating([d["tiles"]], [q for k, q in enumerate(d["portraits"]) if k != 14]), {})
 
 
 class BotCheckTest(StoreBase):
