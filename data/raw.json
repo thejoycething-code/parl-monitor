@@ -6179,7 +6179,7 @@
       "sha256": "22b33600871f229ff3ee9858e7f2518e8f93184dff8b617b50470eae7861b45e"
     },
     "2026-12-11": {
-      "bytes": 30441983,
+      "bytes": 52925491,
       "feeds": [
         "at-ris",
         "au-agenda",
@@ -6193,7 +6193,10 @@
         "au-seat-results",
         "au-secleg",
         "au-states",
+        "es-pq-answers",
+        "es-senado",
         "esr-members",
+        "ie-amendment-text",
         "mx-agenda",
         "mx-chamber",
         "mx-gaceta",
@@ -6203,16 +6206,17 @@
         "mx-rollcalls",
         "mx-states",
         "nl-eerstekamer",
+        "pe-pq-answers",
         "prov-sk",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1348,
-      "parts": 9,
+      "files": 1561,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-11T02:55:19Z",
-      "sha256": "f38030076be11c923395295dc7f7b3bd512e22c876f112ac798b35168398adba"
+      "published_utc": "2026-12-11T03:47:59Z",
+      "sha256": "bd15ab76dbb2929031099ac22b502c74381a3104e24c4d51a98b93eedeacc463"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
