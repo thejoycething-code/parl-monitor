@@ -488,3 +488,64 @@ class CommonCrawl(unittest.TestCase):
     def test_listed_crawl_files(self):
         self.assertEqual(sum(1 for d in pe.load_index() if "cc" in d), 13)
         self.assertEqual(len(pe.journal_only_days("2016-11-01", "2016-12-31")), 12)
+
+
+class SpokenRollCalls(unittest.TestCase):
+    """2010-14 and 2020-22: the Clerk names members by office and riding."""
+
+    def text(self):
+        with open(os.path.join(ROOT, "tests", "fixtures", "pe", "hansard-2020-06-30-rollcall.txt"), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_both_sides_read_with_the_interrupted_list(self):
+        from src.ingest import prov_pe_spoken as sp
+        (d,) = sp.parse(self.text())
+        self.assertEqual((d["nays"], d["yeas"], d["result"]), (12, 14, "carried"))
+        self.assertEqual(d["nay_labels"][0], "Member from Montague-Kilmuir")
+        self.assertIn("Minister of Agriculture and Land and Justice and Public Safety", d["nay_labels"])
+        self.assertIn("Member from Charlottetown-Winsloe", d["yea_labels"])      # after "Clerk: –"
+        self.assertEqual(d["yea_labels"][-1], "Member from Tyne Valley-Sherbrooke")
+
+    def test_labels(self):
+        from src.ingest import prov_pe_spoken as sp
+        self.assertEqual(sp.labels("The hon. Member from Charlottetown-Winsloe, the Member from Montague-Kilmuir; "
+                                   "and the hon. Minister of Agriculture and Land and the Minister of Justice and "
+                                   "Public Safety."),
+                         ["Member from Charlottetown-Winsloe", "Member from Montague-Kilmuir",
+                          "Minister of Agriculture and Land and the Minister of Justice and Public Safety"])
+        self.assertEqual(sp.labels("the hon. Member from Summerside-South Drive. For the members attending "
+                                   "virtually, I'm just going to ask you"), ["Member from Summerside-South Drive"])
+
+    def test_offices_learned_only_when_answered_consistently(self):
+        from src.ingest import prov_pe_spoken as sp
+        day = ("Speaker: The hon. Minister of Finance.\n\nMs. Compton: Thank you.\n\n"
+               "Speaker: The hon. Minister of Finance.\n\nMs. Compton: Yes.\n\n"
+               "Speaker: The hon. Minister of Health and Wellness.\n\nMr. Aylward: Acting.\n\n"
+               "Speaker: The hon. Minister of Fisheries and Communities speaking to the bill.\n\nMr. Fox: x\n")
+        self.assertEqual(sp.learn_offices([day]), {"ministeroffinance": "Compton"})
+
+    def test_resolution_by_riding_office_and_roles(self):
+        from src.ingest import prov_pe_spoken as sp
+        members = [{"key": "cory-deagle", "surname": "Deagle", "name": "Cory Deagle", "riding": "Montague-Kilmuir"},
+                   {"key": "darlene-compton", "surname": "Compton", "name": "Darlene Compton",
+                    "riding": "Belfast-Murray River"},
+                   {"key": "dennis-king", "surname": "King", "name": "Dennis King", "riding": "Brackley-Hunter River"}]
+        day = "Speaker: The hon. Minister of Finance.\n\nMs. Compton: a\n\nSpeaker: The hon. Minister of Finance.\n\nMs. Compton: b\n"
+        r = sp.SpokenResolver(members, [day], "2020-06-30")
+        got = r.resolve_all(["Member from Montague- Kilmuir".replace("- ", "-"), "Minister of Finance and Deputy Premier",
+                             "Premier", "Minister of Health and Wellness"])
+        self.assertEqual([k for k, _ in got], ["cory-deagle", "darlene-compton", "dennis-king", None])
+        dup = r.resolve_all(["Member from Belfast-Murray River", "Minister of Finance"])
+        self.assertEqual([k for k, _ in dup], [None, None])
+
+    def test_roster_fills_seats_the_cover_lacks(self):
+        cover = {"speaker": None, "members": [{"key": "sonny-gallant", "riding": "Evangeline-Miscouche",
+                                               "name": "Sonny Gallant", "given": "Sonny", "surname": "Gallant",
+                                               "party": "Liberal", "role": ""}]}
+        got = pe.with_roster(cover, 66, "2021-11-16")
+        ridings = {m["riding"]: m["key"] for m in got["members"]}
+        self.assertEqual(ridings["Charlottetown-Winsloe"], "zack-bell")
+        self.assertEqual(ridings["Evangeline-Miscouche"], "sonny-gallant")
+        self.assertEqual(len(got["members"]), 27)
+        self.assertEqual(pe.with_roster(cover, 66, "2020-06-30")["members"][0]["key"], "sonny-gallant")
+        self.assertIn("robert-mitchell", {m["key"] for m in pe.with_roster(cover, 66, "2020-06-30")["members"]})
