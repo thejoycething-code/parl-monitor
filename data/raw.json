@@ -6184,7 +6184,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1710796904,
+      "bytes": 1741884449,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6214,6 +6214,7 @@
         "esr-members",
         "eu-rcv",
         "fr-chamber",
+        "fr-pq-answers",
         "fr-senat",
         "fr-senat-amendment-text",
         "hu-felicitas",
@@ -6246,11 +6247,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 25257,
-      "parts": 25,
+      "files": 26828,
+      "parts": 26,
       "published_by": "local",
-      "published_utc": "2026-12-11T12:22:35Z",
-      "sha256": "c21c1fd6d657d0287ec6ff7c082e3b36002334598c0b7774e8ecc748c0e3943f"
+      "published_utc": "2026-12-11T12:30:07Z",
+      "sha256": "aaec3143843f57f5bf7d8daff363c9ae89ff5c8016addaf04a6726838a4d204b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
