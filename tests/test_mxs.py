@@ -393,6 +393,18 @@ class GazetteTests(unittest.TestCase):
         again = mxs_dgo_gazette.parse_edition(noisy, "/periodicos/x")
         self.assertEqual(again[0]["presented"], "2026-10-08")
 
+    def test_dgo_gazette_since_december_2026(self):
+        eds = mxs_dgo_gazette.editions(fixture("dgo_home_2026-12.html"))
+        self.assertEqual(eds[1][0], "/periodicos/includes/detalle?uid="
+                                    "7b7bdf92-3919-4078-aef6-bc17655e2514")
+        self.assertEqual([e[1:] for e in eds[:2]], [("2026-12-10", "No. 99"),
+                                                    ("2026-12-06", "No. 98")])
+        items = mxs_dgo_gazette.parse_edition(fixture("dgo_periodico_2026-12.html"), eds[1][0])
+        self.assertEqual([it["source_id"] for it in items],
+                         ["po/decreto/532", "po/decreto/533", "po/decreto/534"])
+        self.assertEqual(items[0]["presented"], "2026-12-06")
+        self.assertTrue(items[0]["title"].startswith("DECRETO 532 QUE CONTIENE REFORMA"))
+
     def test_dgo_gazette_collect_skips_editions_before_the_window(self):
         conn = store()
         base = mxs_dgo_gazette.BASE
@@ -401,8 +413,13 @@ class GazetteTests(unittest.TestCase):
             base + "/periodicos/4cae90a7-173d-4f8e-8652-720c874819ce": fixture("dgo_periodico.html"),
             base + "/periodicos/88a22e57-3dcf-43d6-b7f8-089326fe38a7": "<html></html>",
         })
+        conn.execute("INSERT INTO mxs_items (item_key, state, source_id, url) VALUES "
+                     "('dgo/po/x', 'dgo', 'po/x', ?)", (base + "/periodicos/4cae90a7",))
         items = mxs_dgo_gazette.collect(ctx_for(conn, client, "dgo"), "2026-10-07")
         self.assertEqual(len(items), 2)
+        # the old site's links answer 404 since December 2026
+        self.assertEqual([tuple(r) for r in conn.execute("SELECT url FROM mxs_items")],
+                         [(base + mxs_dgo_gazette.DETAIL + "4cae90a7",)])
         self.assertFalse([u for u, _h in client.asked if "89c70b7c" in u])   # 6 October
 
     def test_qro_gazette_index(self):
