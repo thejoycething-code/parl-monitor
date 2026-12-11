@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1880026820,
+      "bytes": 2166407539,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6251,6 +6251,7 @@
         "ie-schedule",
         "ie-seat-history",
         "it-probe",
+        "it-stenografici",
         "legislation-gov-uk",
         "member-intel",
         "mx-agenda",
@@ -6282,11 +6283,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 37075,
-      "parts": 10,
+      "files": 38605,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-11T15:16:44Z",
-      "sha256": "85fab7945ca00581826d7780fce1a1a334e1c353bb9ece99b915be8595e0ac34"
+      "published_utc": "2026-12-11T15:22:05Z",
+      "sha256": "0aa3150a5ff4a21c3f8e072e199e2b27e42ed5edaa73b4cb0ab8dd9bd39fbe55"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
