@@ -151,6 +151,16 @@ class NoKeyTests(Base):
         self.assertEqual(sorted(self.rows("SELECT line FROM log_lines")),
                          [("changed",), ("dup",), ("mine",), ("theirs",)])
 
+    def test_the_same_row_from_both_sides_of_a_whole_row_unique_table_is_one(self):
+        for conn in (self.mine, self.theirs):
+            conn.execute("DELETE FROM log_lines WHERE line='dup'")
+            conn.execute("CREATE UNIQUE INDEX log_once ON log_lines (at, line)")
+            conn.execute("INSERT INTO log_lines VALUES ('d9', 'both')")
+        self.mine.execute("INSERT INTO log_lines VALUES ('d9', 'mine')")
+        self.merge()
+        self.assertEqual(sorted(self.rows("SELECT line FROM log_lines WHERE at='d9'")),
+                         [("both",), ("mine",)])
+
     def test_a_row_the_job_added_then_removed_leaves_nothing(self):
         self.mine.execute("INSERT INTO log_lines VALUES ('d3', 'brief')")
         self.mine.execute("DELETE FROM log_lines WHERE at='d3'")
