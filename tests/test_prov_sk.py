@@ -383,6 +383,41 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(ctx.gaps, [])
 
 
+class LayoutTests(unittest.TestCase):
+    """28 March 2024: pypdf's default text prints the top of page 3, sixteen
+    of the 41 Nays, after the Speaker's signature."""
+
+    def setUp(self):
+        self.resolver = sk.resolver_for(conn_from_cover("sk_cover_231020.txt", "2024-03-28", 29))
+        self.vocab = sk._vocab(self.resolver.base)
+
+    def parse(self, text):
+        return sk.parse_minutes(sk.blocks_from_pdf(text, self.vocab))
+
+    def tallies(self, ds):
+        return [sk.resolve_division(d, self.resolver, "2024-03-28", 29)[1] for d in ds]
+
+    def test_the_layout_text_reads_the_nays_the_default_loses(self):
+        plain = self.parse(fx("sk_minutes_240328_plain.txt"))
+        layout = self.parse(sk.unwrap_layout(fx("sk_minutes_240328_layout.txt")))
+        self.assertTrue(sk.names_short(plain[0]))
+        self.assertEqual(self.tallies(plain[0]), [False, True])
+        self.assertEqual(self.tallies(layout[0]), [True, True])
+        self.assertIs(sk.better_parse(plain, layout, self.tallies), layout)
+        nays = layout[0][0]["nay_labels"]
+        for label in ("Ross (Regina Rochdale)", "Ross (Prince Albert Northcote)", "Harrison (Meadow Lake)",
+                      "Harrison (Cannington)", "Domotor"):
+            self.assertIn(label, nays)
+
+    def test_the_first_parse_stands_unless_the_layout_is_better(self):
+        one, two = [[{"n": 1}, {"n": 2}]], [[{"n": 3}, {"n": 4}]]
+        ok = lambda good: lambda ds: [d["n"] in good for d in ds]  # noqa: E731
+        self.assertIs(sk.better_parse(one, two, ok({1, 4})), one)      # one gained, one lost
+        self.assertIs(sk.better_parse(one, two, ok({1, 3})), one)      # no more than before
+        self.assertIs(sk.better_parse(one, two, ok({1, 3, 4})), two)
+        self.assertIs(sk.better_parse(one, [[{"n": 3}]], ok({3})), one)
+
+
 class LabelAliasTests(unittest.TestCase):
     """Saskatchewan reads the reviewed label aliases (config/prov_record.yaml)
     like every other province. Until 9 October 2026 it did not, so the
