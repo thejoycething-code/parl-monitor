@@ -38,6 +38,21 @@ class Poland(unittest.TestCase):
         self.assertEqual((out.status, seen), ("ok", [(9, "2732", "senat")]))
         self.assertIn("druk 2732", out.refs)
 
+    def test_a_one_read_as_a_letter_and_a_page_run_into_one_line(self):
+        ocr = ("Wysoki Sejm raczy następujące poprawki :\nl) wart. l w pkt 12:\n\"4. W planie:\nl) strefy;\n"
+               "2) gminne.\";\n-KPKO\n-odrzucić\n2) w art. 2 skreślić ust. 1;\n-KPKO\n-odrzucić\n")
+        got = pl.items(ocr, pl._POPR_START)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertIn("gminne", got[1])
+        self.assertEqual(got[2], "w art. 2 skreślić ust. 1;")
+        self.assertEqual(sorted(pl.items(ocr.replace("2) w art. 2 skreślić", "2) zawiera umowę"),
+                                         pl._POPR_START)), [1])          # out of place: never an item
+        run = ("Druk nr 1022-A  " + "słowo " * 80 + " wnosi:  Wysoki Sejm raczy wniosek i następujące poprawki:   "
+               "odrzucić projekt ustawy;  – KP PiS – odrzucić 1) w art. 3 skreślić ust. 6 i 7;  – KP Konfederacja – "
+               "odrzucić 2) w art. 3 w ust. 8 skreślić pkt 1;  – KP Konfederacja – odrzucić ")
+        self.assertEqual(pl.items(run, pl._POPR_START),
+                         {1: "w art. 3 skreślić ust. 6 i 7;", 2: "w art. 3 w ust. 8 skreślić pkt 1;"})
+
 
 if __name__ == "__main__":
     unittest.main()
