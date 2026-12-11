@@ -11,7 +11,7 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
 : "${COLLECT_STAGE:?COLLECT_STAGE (the staging folder) is required}"
-rm -f "$COLLECT_STAGE/.conflict" "$COLLECT_STAGE/.published"
+rm -f "$COLLECT_STAGE/.conflict" "$COLLECT_STAGE/.published" "$COLLECT_STAGE/.raw-folders"
 rc=0
 python3 tools/collect_stage.py save || rc=$?
 if [ "$rc" = 4 ]; then
@@ -23,7 +23,17 @@ fi
 wf=$(cat "$COLLECT_STAGE/.workflow" 2>/dev/null)
 [ -n "$wf" ] && export GITHUB_WORKFLOW="$wf"
 prc=0
-python3 tools/raw_state.py --push || prc=1
+# Only the folders this save wrote into, as the deploy does (11 December
+# 2026): looking at every folder, a save of two raw files spent 15 minutes
+# under the lock sending a month of old ones, 439 MB each, whole.
+raw_folders=$(cat "$COLLECT_STAGE/.raw-folders" 2>/dev/null)
+if [ -n "$raw_folders" ]; then
+  python3 tools/raw_state.py --push --only "$raw_folders" || prc=1
+elif [ -f "$COLLECT_STAGE/.raw-folders" ]; then
+  echo "save: no raw files; the raw archive is as published"
+else
+  python3 tools/raw_state.py --push || prc=1
+fi
 # Only the shards holding the tables the merge wrote are exported
 # (tools/db_state.py SAVE_TABLES; 14 November 2026). A no-store job (no store
 # here: mini_run sets it aside) merged nothing, so there is no store to publish.
