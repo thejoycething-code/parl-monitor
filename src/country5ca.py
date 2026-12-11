@@ -339,7 +339,10 @@ SPECS = {
         "FROM it_divisions d LEFT JOIN it_bills b USING (bill_key)",
         "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, v.grp AS party, "
         "v.position FROM it_votes v LEFT JOIN it_members m USING (member_key) WHERE v.division_key=?",
-        "SELECT member_key AS member_id, name, grp AS party, chamber, 1 AS sitting FROM it_members",
+        # Deputies of 2008 to 2018 (tools/it_stenografici.py, 11 December 2026)
+        # carry their mandate's last day as last_seen: never sitting.
+        "SELECT member_key AS member_id, name, grp AS party, chamber, CASE WHEN member_key LIKE 'CD:%' "
+        "AND last_seen < date('now', '-400 days') THEN 0 ELSE 1 END AS sitting FROM it_members",
         ("aye",), ("no",), ("abstain",), refs=_it_refs,
         hint=lambda r: "final" if r["is_final"] else None, labels=("Favorevole", "Contrario"),
         watchlist=_edition_watchlist("it"), chambers={"camera": "Camera", "senato": "Senato"}),

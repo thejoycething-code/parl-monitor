@@ -2834,6 +2834,8 @@ TABLES = (
     "it_seat_results",
     "it_seat_lists",
     "it_seat_events",
+    # The Camera's sitting records read (tools/it_stenografici.py, 11 December 2026).
+    "it_steno_sittings",
     # Swiss Federal Assembly (tools/ch_rollcalls.py), created by
     # src/ch_store.ensure_schema -- declared from day one.
     "ch_members",
