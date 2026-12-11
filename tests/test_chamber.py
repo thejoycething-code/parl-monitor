@@ -453,6 +453,36 @@ class PortugalTests(unittest.TestCase):
         self.assertEqual(pt_chamber.parse(dict(rec, Tipo="Requerimento"))["kind"], "request")
 
 
+    def test_the_assembleias_summaries_are_kept_and_marked(self):
+        import pt_chamber
+        rec = {"Id": "335869", "DataReuniaoPlenaria": "2023-02-16",
+               "Deputados": {"GP": "PS", "idCadastro": "1594", "nome": "Ana Exemplo"},
+               "MembrosGoverno": {"nome": None}, "ActividadesRelacionadas": [],
+               "Sumario": "Declaração política", "Resumo":
+               "Refere-se ao incumprimento da lei da interrupção voluntária da gravidez " * 6,
+               "Publicacao": [{"URLDiario": "https://debates.parlamento.pt/x"}]}
+        motion = dict(rec, Id="2", Resumo="Apreciação da Moção de Censura n.º 1")
+        many = dict(rec, Id="3", Resumo=None, Sumario="A; B; C; Interrupção voluntária da gravidez")
+        late = dict(rec, Id="4", DataReuniaoPlenaria="2025-02-16")
+        conn = store()
+        run = cs.Run("pt", conn, None, TODAY, "2022-03-29", drain.Budget(600),
+                     cs.load_taxonomies("pt"), log=lambda *_: None)
+        run.term, run.until = "XV", "2024-03-25"
+        with mock.patch.object(pt_chamber.pt, "fetch_dataset",
+                               lambda *a: [rec, motion, many, late]):
+            pt_chamber.interventions(run)
+        rows = conn.execute("SELECT * FROM pt_speeches").fetchall()
+        self.assertEqual([r["speech_id"] for r in rows], ["int:335869"])
+        self.assertEqual((rows[0]["speaker"], rows[0]["party"], rows[0]["person_id"]),
+                         ("Ana Exemplo", "PS", "1594"))
+        self.assertTrue(rows[0]["excerpt"].startswith(pt_chamber.SUMMARY_MARK))
+        for line in rows[0]["text"].splitlines():
+            self.assertTrue(line.startswith(pt_chamber.SUMMARY_MARK))
+        cs.reclassify(conn, "pt", cs.load_taxonomies("pt"), log=lambda *_: None)
+        self.assertTrue(conn.execute("SELECT excerpt FROM pt_speeches").fetchone()[0]
+                        .startswith(pt_chamber.SUMMARY_MARK))
+
+
 class BelgiumTests(unittest.TestCase):
 
     def test_record_speakers_parties_and_items(self):
