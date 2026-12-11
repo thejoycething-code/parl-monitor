@@ -47,6 +47,19 @@ class OnTheRunner(unittest.TestCase):
                 ur.read(tmp)
 
 
+    def test_a_slow_page_is_asked_twice(self):
+        answers = [OSError("The read operation timed out"), "late"]
+
+        def get(url):
+            got = answers.pop(0)
+            if isinstance(got, Exception):
+                raise got
+            return got
+        with tempfile.TemporaryDirectory() as tmp:
+            ur.run([LIST], "", tmp, listed=LISTED, get=get, pause=0)
+            self.assertEqual({LIST: "late"}, ur.read(tmp))
+
+
 class OnTheMini(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

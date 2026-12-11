@@ -89,8 +89,15 @@ def run(urls, follow, out, listed=None, get=None, pause=1.0):
             continue
         if index:
             time.sleep(pause)
+        read_ = get or (lambda u: _get(u, listed))
         try:
-            text = (get or (lambda u: _get(u, listed)))(url)
+            try:
+                text = read_(url)
+            except OSError as e:          # a slow answer is asked for once more; a refusal never is
+                if not (isinstance(e, TimeoutError) or "timed out" in str(e)):
+                    raise
+                time.sleep(pause)
+                text = read_(url)
         except (OSError, ValueError) as e:
             index[url] = {"error": str(e)[:200] or type(e).__name__}
             if getattr(e, "code", None) in (401, 403, 429) or "challenge" in str(e):
