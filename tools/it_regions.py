@@ -73,6 +73,12 @@ search forms only).
        apart, and a page that never answers leaves the older bills for the
        next run. Motions live only in the council's script-driven document
        search, which did not answer.
+  pug  Puglia (11 December 2026). GIAC, the council's public acts system
+       (giac.consiglio.puglia.it): bills and motions, fifteen a page, one
+       walk per stage ("In itinere", "Esaminabile", "Concluso": the filter
+       is the only place a list says it). A long title is cut short in the
+       list. Only an act's own page is dated, so the fifteen newest bills'
+       pages are read; an older act is stored without a date.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -134,8 +140,9 @@ REGIONS = {
     "abr": "Abruzzo",
     "sar": "Sardegna",
     "pie": "Piemonte",
+    "pug": "Puglia",
 }
-ORDER = ("lom", "laz", "cam", "pie", "tos", "sar", "mar", "abr", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -229,6 +236,18 @@ SAR_KINDS = {1253: ("PDL", "Proposta di legge"),
              1266: ("RIS", "Risoluzione")}
 SAR_PAGE = 100           # WordPress's most
 SAR_MAX_PAGES = 12
+
+
+# Puglia (11 December 2026): GIAC, the council's acts system, opening on the
+# legislature in progress. Each list is read once per "stato", the only place
+# it shows one.
+PUG_LEGISLATURE = "XII"
+PUG_HOST = "https://giac.consiglio.puglia.it"
+PUG_LISTS = (("progetti-legge", "pdl", (1, 2, 3)), ("mozioni", "moz", (1, 2, 3)))
+PUG_STATES = {1: "In itinere", 2: "Esaminabile", 3: "Concluso"}
+PUG_MAX_PAGES = 30
+PUG_DETAILS = 15         # newest bills whose own page is read for their date
+PUG_INTERVAL = 1.5
 
 
 # --- small helpers -------------------------------------------------------------
@@ -1012,7 +1031,78 @@ def fetch_piemonte(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Puglia ------------------------------------------------------------------
+
+def pug_url(path, state, page):
+    return "{0}/web/{1}?stato={2}&page={3}".format(PUG_HOST, path, state, page)
+
+
+def pug_pages(page):
+    """How many pages the list runs to."""
+    return max([int(n) for n in re.findall(r"[?&](?:amp;)?page=(\d+)", page or "")] + [1])
+
+
+def parse_puglia(page, prefix, state):
+    acts = []
+    for card in re.findall(r"<!--start card-->(.*?)<!--end card-->", page or "", re.S):
+        card = re.sub(r"<!--.*?-->", "", card, flags=re.S)
+        n = re.search(r"font-size: 1\.2rem;\">\s*(\d+)", card)
+        title = re.search(r'<h5 class="card-title">(.*?)</h5>', card, re.S)
+        url = re.search(r'href="([^"]*/web/timeline/\d+)"', card)
+        label = re.search(r'class="text-left"\s*>(.*?)</div>', card, re.S)
+        who = re.search(r"Proponenti:</span>(.*?)</p>", card, re.S)
+        lead = re.search(r'<span class="card-text">(comm-\w+)</span>\s*<span class="badge[^>]*>Capofila', card)
+        if not (n and title and url):
+            continue
+        n, label = n.group(1), text(label.group(1)) if label else None
+        kind = {"Disegno di Legge": "DDL", "Mozione": "MOZ"}.get(label, "PDL" if prefix == "pdl" else "MOZ")
+        acts.append({
+            "key": "pug/{0}/{1}-{2}".format(PUG_LEGISLATURE, prefix, n), "region": "pug", "kind": kind,
+            "legislature": PUG_LEGISLATURE, "number": n,
+            "label": "{0} n. {1}".format(label or "Progetto di legge", n),
+            "title": text(title.group(1)), "presented": None,
+            "status": PUG_STATES[state], "status_date": None,
+            "initiative": (text(who.group(1)) or None) if who else None,
+            "committee": "Commissione " + roman(int(lead.group(1)[5:])) if lead and lead.group(1)[5:].isdigit() else None,
+            "law": None, "subject": None, "url": url.group(1)})
+    return acts
+
+
+def parse_puglia_detail(page):
+    """The day the act reached the council."""
+    m = re.search(r"Data di arrivo</th>\s*<td>\s*(\d\d/\d\d/\d{4})", page or "")
+    return iso(m.group(1)) if m else None
+
+
+def fetch_puglia(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle("giac.consiglio.puglia.it", PUG_INTERVAL)
+    acts = []
+    for path, prefix, states in PUG_LISTS:
+        for state in states:
+            page = last = 1
+            while page <= min(last, PUG_MAX_PAGES):
+                if budget is not None and budget.exhausted():
+                    log(budget.disclose("Puglia pages", len(acts)))
+                    return acts, 1
+                got = client.get_text(pug_url(path, state, page), FEED,
+                                      "puglia-{0}-{1}-p{2}".format(prefix, state, page),
+                                      headers={"Accept": "text/html"})
+                last = max(last, pug_pages(got))
+                acts += parse_puglia(got, prefix, state)
+                page += 1
+    newest = sorted((a for a in acts if "/pdl-" in a["key"]), key=lambda a: -int(a["number"]))[:PUG_DETAILS]
+    for i, a in enumerate(newest):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Puglia bill pages", i))
+            return acts, 1
+        a["presented"] = parse_puglia_detail(client.get_text(
+            a["url"], FEED, "puglia-pdl-{0}".format(a["number"]), headers={"Accept": "text/html"}))
+    return acts, 0
+
+
+FETCH = {"pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

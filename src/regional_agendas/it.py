@@ -72,7 +72,8 @@ THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.ars.sicilia.it": 1.5, "www.assemblea.emr.it": 1.5,
              "www.consiglio.regione.toscana.it": 1.5, "www.consiglio.marche.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
-             "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5}
+             "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5,
+             "giac.consiglio.puglia.it": 1.5}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -1030,6 +1031,89 @@ def read_sar(client, ctx):
                          note="{0} sitting(s) convened".format(len(read)), gaps=gaps)
 
 
+# --- Puglia -----------------------------------------------------------------------------------
+# GIAC (11 December 2026): the convocations of the Assembly and of every
+# committee, newest first, then a page per sitting with the acts down for it.
+# A hearing's subject is only in the convocation's PDF: it is listed as a
+# hearing. A postponed sitting ("Rinvio: Si") is left out.
+
+PUG = "https://giac.consiglio.puglia.it/web/"
+PUG_LISTS = (("odg", "Consiglio regionale"), ("comm/odg", None))
+PUG_MAX_PAGES = 4
+
+
+def parse_pug_list(page):
+    """[(date, type, committee or None, sitting id, postponed)]."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", re.S):
+        link = re.search(r"/web/(?:comm/)?odg/view/(\d+)", row)
+        cells = [ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", c)))
+                 for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if not link or len(cells) < 5 or not ra.find_date(cells[0]):
+            continue
+        who = cells[2] if len(cells) > 5 else None
+        out.append((ra.find_date(cells[0]), cells[1], who, link.group(1),
+                    cells[-2].lower().startswith("s")))
+    return out
+
+
+def parse_pug_sitting(page):
+    """(time, the committee's full name or None, [(act, kind, subject, url)])."""
+    def field(name):
+        m = re.search(r"<th[^>]*>\s*" + name + r"\s*</th>\s*<td[^>]*>(.*?)</td>", page or "", re.S)
+        return ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))) if m else ""
+    tm = re.search(r"(\d{1,2})[:.](\d\d)", field("Ora seduta"))
+    acts = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", (page or "").partition("Atti iscritti")[2], re.S):
+        act = re.search(r'href="([^"]*/web/timeline/\d+)"[^>]*>\s*(\d+)\s*<', row)
+        cells = [ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", c)))
+                 for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+        if len(cells) < 4 or cells[0] == "#" or not cells[2]:
+            continue
+        acts.append((act.group(2) if act else None, cells[1], cells[2],
+                     act.group(1) if act else None))
+    return "{0}:{1}".format(*tm.groups()) if tm else None, field("Commissione") or None, acts
+
+
+def read_pug(client, ctx):
+    items, gaps, read = [], [], []
+    for path, body in PUG_LISTS:
+        rows = []
+        for n in range(1, PUG_MAX_PAGES + 1):
+            try:
+                got = parse_pug_list(_text(client, PUG + path + ("?page={0}".format(n) if n > 1 else ""),
+                                           "pug-{0}-p{1}".format(path.replace("/", "-"), n)))
+            except FetchError as e:
+                gaps.append("Puglia {0} list not read: {1}".format(path, str(e)[:120]))
+                break
+            if not got and n == 1:
+                gaps.append("Puglia {0} list: no sitting on the page".format(path))
+            rows += got
+            if not got or got[-1][0] < ctx.today:
+                break
+        for date, what, who, sid, postponed in rows:
+            if postponed or not ctx.in_window(date):
+                continue
+            where, mid = body or who, "pug-{0}-{1}".format(path.replace("/", "-"), sid)
+            url = PUG + path + "/doc/" + sid
+            try:
+                time, full, acts = parse_pug_sitting(_text(client, url, mid))
+            except FetchError as e:
+                gaps.append("Puglia sitting {0} ({1}) not read: {2}".format(sid, date, str(e)[:120]))
+                continue
+            read.append(mid)
+            where = full or where
+            if not acts:
+                items.append(ra.item(date, "", where, time, 1, mid, what, None, url))
+            for n, (act, kind, subject, href) in enumerate(acts, 1):
+                items.append(ra.item(date, subject, where, time, n, mid, None,
+                                     "{0} n. {1}".format(kind, act) if act else None, href or url))
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(m) for m in read],
+                         source="giac.consiglio.puglia.it convocazioni (Assembly, committees)",
+                         note="{0} sitting(s) convened".format(len(read)), gaps=gaps)
+
+
 REGIONS = {
     "lom": ra.region("Lombardia", status="blocked",
                      note="consiglio.regione.lombardia.it robots.txt: 'User-agent: *' "
@@ -1048,8 +1132,7 @@ REGIONS = {
                           "host leaves most connections unanswered (it served five requests on "
                           "10 December 2026, then almost none) and drops the Italian route's. "
                           "Its bills are read from arianna.cr.piemonte.it (tools/it_regions.py)"),
-    "pug": ra.region("Puglia", status="blocked",
-                     note="consiglio.puglia.it robots.txt: 'User-agent: *' 'Disallow: /'"),
+    "pug": ra.region("Puglia", reader=read_pug),
     "tos": ra.region("Toscana", reader=read_tos),
     "cal": ra.region("Calabria", reader=read_cal),
     "sar": ra.region("Sardegna", reader=read_sar),

@@ -278,9 +278,34 @@ class CollectTest(unittest.TestCase):
         gaps = [r[0] for r in conn.execute("SELECT detail FROM gaps WHERE feed='it-regional-agenda'")]
         self.assertTrue(any("Toscana" in g and "stored rows kept" in g for g in gaps))
 
+    def test_puglia(self):
+        base = it.PUG
+        pages = {base + "odg": fx("pug_odg.html"), base + "comm/odg": fx("pug_comm.html"),
+                 base + "comm/odg?page=2": "", base + "comm/odg/doc/1488": fx("pug_doc_1488.html"),
+                 base + "comm/odg/doc/1489": fx("pug_doc_1488.html").partition("Atti iscritti")[0]}
+        r = it.read_pug(FakeClient(pages), ra.Ctx("2026-12-11", "2027-02-05"))
+        self.assertEqual(r.gaps, [])
+        self.assertEqual(r.units, [ra.window("2026-12-11", "2027-02-05")])
+        first = [i for i in r.items if i["meeting_id"] == "pug-comm-odg-1488"]
+        self.assertEqual((len(first), first[0]["item_time"], first[0]["dated"]), (4, "15:00", "2026-12-14"))
+        self.assertTrue(first[0]["body"].startswith("Commissione I - Programmazione"))
+        self.assertTrue(first[2]["business"].startswith("Disegno di legge n. 188"))
+        self.assertEqual((first[2]["reference"], first[2]["url"]),
+                         ("DDL n. 316", "https://giac.consiglio.puglia.it/web/timeline/2846"))
+        # no act down for it (a hearing): the sitting alone
+        bare = [i for i in r.items if i["meeting_id"] == "pug-comm-odg-1489"]
+        self.assertEqual([(i["business"], i["detail"]) for i in bare], [("", "Esame provv.")])
+
+    def test_puglia_sitting_unread_or_postponed(self):
+        page = fx("pug_comm.html").replace('<td class="pl-2">No</td>\n<td style', '<td class="pl-2">Si</td>\n<td style', 1)
+        base = it.PUG
+        r = it.read_pug(FakeClient({base + "odg": fx("pug_odg.html"), base + "comm/odg": page,
+                                    base + "comm/odg?page=2": ""}), ra.Ctx("2026-12-11", "2027-02-05"))
+        self.assertEqual((r.items, len(r.gaps), r.units), ([], 1, []))
+
     def test_every_region_declared(self):
         self.assertEqual(len(it.REGIONS), 22)
-        for code in ("lom", "ven", "pug", "bas"):
+        for code in ("lom", "ven", "bas"):
             self.assertEqual(it.REGIONS[code].status, "blocked")
         self.assertIsNotNone(it.REGIONS["sar"].reader)
 

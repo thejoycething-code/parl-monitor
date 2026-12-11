@@ -20,6 +20,7 @@ No network.
 
 import json
 import os
+import re
 import sqlite3
 import sys
 import tempfile
@@ -492,6 +493,37 @@ class PiemonteTests(unittest.TestCase):
             R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)]))
         acts, gaps = R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)] + [(u, page) for u in pages]))
         self.assertEqual((len(acts), gaps), (36, 0))
+
+
+class PugliaTests(unittest.TestCase):
+    def test_a_bill_list(self):
+        page = fixture("puglia_pdl.html")
+        self.assertEqual(R.pug_pages(page), 22)
+        acts = by_key(R.parse_puglia(page, "pdl", 1))
+        self.assertEqual(sorted(acts), ["pug/XII/pdl-317", "pug/XII/pdl-318", "pug/XII/pdl-319"])
+        a = acts["pug/XII/pdl-319"]
+        self.assertEqual((a["kind"], a["label"], a["status"], a["initiative"], a["committee"], a["url"]),
+                         ("PDL", "Proposta di Legge n. 319", "In itinere", "Lanotte", "Commissione III",
+                          "https://giac.consiglio.puglia.it/web/timeline/2851"))
+        self.assertTrue(a["title"].startswith("Puglia DonnaTech"))
+        self.assertEqual((acts["pug/XII/pdl-317"]["kind"], acts["pug/XII/pdl-317"]["initiative"]),
+                         ("DDL", "Giunta regionale"))
+
+    def test_a_concluded_motion(self):
+        from src import country_home as ch
+        a = R.parse_puglia(fixture("puglia_moz.html"), "moz", 3)[0]
+        self.assertEqual((a["key"], a["kind"], a["initiative"]), ("pug/XII/moz-109", "MOZ", "Scatigna"))
+        self.assertTrue(ch._CLOSED.search(a["status"]))
+
+    def test_every_stage_is_walked_and_the_newest_bills_dated(self):
+        bills = re.sub(r"page=\d+", "page=1", fixture("puglia_pdl.html"))
+        detail = fixture("puglia_detail.html")
+        pages = [(R.pug_url(path, st, 1), bills if (prefix, st) == ("pdl", 1) else "")
+                 for path, prefix, states in R.PUG_LISTS for st in states]
+        pages += [(a["url"], detail) for a in R.parse_puglia(bills, "pdl", 1)]
+        acts, gaps = R.fetch_puglia(FakeClient(pages))
+        self.assertEqual((len(acts), gaps), (3, 0))
+        self.assertEqual({a["presented"] for a in acts}, {"2026-11-11"})
 
 
 class SardegnaTests(unittest.TestCase):

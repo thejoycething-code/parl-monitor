@@ -8,7 +8,7 @@ from the council's bill app, which answers the UK, and its forward agenda
 through the Italian in-country route (docs/geo-routes.md), so seven
 councils are read. Later the same day: Sardegna too (section "Sardegna"
 below), whose real site answers the UK; and on 11 December Piemonte's bills
-(section "Piemonte"), so nine.
+(section "Piemonte"), so nine, and Puglia (section "Puglia"), so ten.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -66,7 +66,7 @@ and then by source quality.
 | 5 | Veneto | 4.85 | consiglioveneto.it | | robots.txt itself refused | **403 Access Denied** (Akamai), laptop and Mini | Blocked: a bot refusal is never worked around |
 | 6 | Emilia-Romagna | 4.45 | assemblea.emr.it (Plone/Volto); Demetra laws DB | HTML/JS | disallows `/search` and `/@@search` | yes | Not built: the acts database was not found without the disallowed search; worth a look at the site's REST API with the council's agreement |
 | 7 | **Piemonte** | 4.25 | arianna.cr.piemonte.it, the council's database of laws and bills (linked from cr.piemonte.it): bills of the legislature by year, 50 a page | HTML | Arianna disallows `/allegati/`, `/dwd/` and a few style files; the bill lists are allowed | yes, with connections well apart (11 December 2026); www.cr.piemonte.it mostly does not answer | **BUILT 11 December 2026**, bills only (below) |
-| 8 | Puglia | 3.9 | consiglio.puglia.it | | **`User-agent: *` / `Disallow: /`** | yes | Blocked by robots.txt |
+| 8 | **Puglia** | 3.9 | giac.consiglio.puglia.it, the council's acts system: bills and motions fifteen a page, convocations | HTML | not obeyed since 7 December 2026 | yes | **BUILT** 11 December 2026 |
 | 9 | **Toscana** | 3.65 | iterlegis.consiglio.regione.toscana.it ("Iter legis", linked from the council's "Leggi atti documenti"), public JSON API | JSON API | iterlegis disallows only account, audits, logs, users, management and api-docs paths; the council site has none (404) | yes | **BUILT 28 October 2026** (below). High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025, legislature XI, before this reader's window) |
 | 10 | Calabria | 1.84 | consiglioregionale.calabria.it/portale/BancheDati/PL (bill search forms), OpenData CSVs (members, organs) | HTML forms, CSV | allows these paths | yes | Not built: forms; feasible later (members CSV now) |
 | 11 | **Sardegna** | 1.57 | www.consregsardegna.it (consiglio.regione.sardegna.it is an old name with a certificate for another host): WordPress, its public REST API `/wp-json/wp/v2/posts` by category | JSON API | disallows only `/wp-admin/` | yes (10 December 2026) | **BUILT 10 December 2026** (below) |
@@ -333,6 +333,29 @@ store and on the 958 acts of the 12 October regional archive:
 
 ## Waiting on Chris
 
+## Puglia (built 11 December 2026)
+
+- **Source**: GIAC, `giac.consiglio.puglia.it`, the council's own acts
+  system (linked from www.consiglio.puglia.it, whose `Disallow: /` is what
+  left it unread until the robots.txt switch of 7 December). Server-rendered
+  HTML; a blank `www.consiglio.puglia.it` request answers, the bare host
+  times out, GIAC answers at once.
+- **Bills and motions**: `/web/progetti-legge` and `/web/mozioni`, fifteen
+  acts a page. No list says an act's stage, but each takes `?stato=` (1 In
+  itinere, 2 Esaminabile, 3 Concluso), so each is walked three times. A
+  "Concluso" act does not say how it ended; only its own page
+  (`/web/timeline/N`) does. Those pages also hold the date, so the newest
+  fifteen bills' are read; older acts are stored undated. Long titles are
+  cut at about 200 characters in the list.
+- **Agenda**: `/web/odg` (Assembly) and `/web/comm/odg` (committees), then
+  `/doc/N` of each sitting still to come: time, place and every act down
+  for it. A hearing's subject is only in the PDF, so it is listed as a
+  hearing. Puglia publishes no separate "ordini del giorno" acts (that list
+  is empty).
+- Live reads of 11 December 2026 (laptop, nothing stored): 319 bills and 123
+  motions, newest of 10 December; 7 committee sittings on 14 December, 22
+  items (all the 2027 budget).
+
 1. **Order for the next councils.** Feasible with more work: Lazio and
    Toscana (HTML, find the list), Calabria and FVG (search forms), the Aula
    agendas of Sicilia, Marche and Calabria (a regional week ahead). Each is a
@@ -373,6 +396,7 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | cal | Calabria | home page links to each committee's next sitting, `/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=...&DataSeduta=...` | HTML | the next committee sittings | allowed | 4 sittings, 12 items, 2 on our ground |
 | abr | Abruzzo (10 December 2026, through the Italian in-country route) | `www.consiglio.regione.abruzzo.it/agenda-sedute-consiliari` ('Calendario sedute', the convened Council sittings) and each one's 'Ordine del giorno' PDF under `/sites/default/files/seduta_consiliare/documenti/` | HTML + PDF (pypdf) | as convened (16 December on 10 December) | `Crawl-delay: 10` honoured (THROTTLES 10 s) | 1 sitting, 7 items (four acts, an election, the Vigilanza report, one resolution) |
 | sar | Sardegna (10 December 2026) | `www.consregsardegna.it/xvii-legislatura/lavori/assemblea/convocazioni/` (every convocation of the legislature, newest first) and `/xvii-legislatura/lavori/commissioni/convocazioni/` with the weekly pages it lists (`/convocazione/xvii-legislatura-convocazione-settimanale-14-19-dicembre-2026/`, one panel per committee) | HTML (WordPress) | as convened (to 17 December on 10 December) | allowed (only `/wp-admin/` disallowed) | 7 sittings, 17 items |
+| pug | Puglia (11 December 2026) | `giac.consiglio.puglia.it/web/odg` and `/web/comm/odg`, then each sitting's `/doc/N` | HTML | as convened (14 December on 11 December) | not obeyed | 7 sittings, 22 items |
 
 Not read, with what was tried:
 
@@ -382,7 +406,6 @@ Not read, with what was tried:
   'seduta', 'ordine del giorno') has acts, amendments, members and laws but
   no sittings or agenda.
 - **ven Veneto: blocked.** Akamai 403 to every request, robots.txt included.
-- **pug Puglia: blocked.** robots.txt `User-agent: *` `Disallow: /`.
 - **bas Basilicata: blocked.** JavaScript shell over `/consiglio-api`, which
   robots.txt disallows.
 - **pie, vda, lig: no route** (pie: see "Piemonte" above). No answer from the UK (timeouts or
