@@ -98,6 +98,12 @@ search forms only).
        twenty a page, narrowed to bills and resolutions. Each row has the
        number, type, full title, date, signatories and stage.
 
+  vda  Valle d'Aosta (11 December 2026). The council's acts database at
+       wdd.consiglio.vda.it, which answers the UK although
+       www.consiglio.vda.it does not: every bill, motion and resolution of
+       the legislature, dated, with its stage. The eight newest bills are
+       opened for their own address and, once law, their number.
+
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
 and Campania's categories), and config/watchlist-it.yaml's `regional`
@@ -125,6 +131,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import hashlib
 import html
 import http.cookiejar
 import json
@@ -162,8 +169,9 @@ REGIONS = {
     "bas": "Basilicata",
     "fvg": "Friuli Venezia Giulia",
     "emr": "Emilia-Romagna",
+    "vda": "Valle d'Aosta",
 }
-ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "vda", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -337,6 +345,19 @@ EMR_NEXT = EMR_BASE + "hit-page?id_wgt=query_iter&hlist=next&src=1&src_f=1"
 EMR_ACT = EMR_BASE + "articolo?urn=er:assemblealegislativa:iter:{0}-12"
 EMR_PAGE = 20
 EMR_INTERVAL = 1.0
+
+
+# Valle d'Aosta (11 December 2026): an XPages form whose state is in the address
+# (c: AN bills, AP political acts; s:T all; t: the type).
+VDA_LEGISLATURE = "XVII"
+VDA_HOST = "wdd.consiglio.vda.it"
+VDA_SITE = "https://" + VDA_HOST
+VDA_LIST = VDA_SITE + "/consiglio/ilaweb20.nsf/Atti.xsp/v:P/l:" + VDA_LEGISLATURE + "/c:{0}/s:T"
+VDA_LISTS = ("AN", "AP/t:MZ", "AP/t:RS")
+VDA_ALL = "view:_id1:_id74"                 # the list's "Mostra tutti"
+VDA_ROW = "view:_id1:table1:actionlink1"    # a row's title
+VDA_DETAILS = 8
+VDA_INTERVAL = 1.0
 
 
 # --- small helpers -------------------------------------------------------------
@@ -1534,7 +1555,130 @@ def fetch_emilia(client, log=print, budget=None):
     return list(acts.values()), 0
 
 
-FETCH = {"emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Valle d'Aosta -----------------------------------------------------------
+
+def vda_form(page, press, row=None):
+    """(address, fields) of the page's form with one of its links pressed."""
+    action = re.search(r'<form[^>]*action="([^"]*)"', page or "")
+    out = {}
+    for tag in re.findall(r"<input[^>]*>", page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name:
+            out[html.unescape(name.group(1))] = html.unescape(value.group(1)) if value else ""
+    for name, options in re.findall(r'<select[^>]*name="([^"]*)"[^>]*>(.*?)</select>', page or "", re.S):
+        tags = re.findall(r"<option[^>]*>", options)
+        pick = [t for t in tags if " selected" in t] or tags
+        value = re.search(r'value="([^"]*)"', pick[0]) if pick else None
+        out[name] = html.unescape(value.group(1)) if value else ""
+    out.update({"bs:whoami:id": press, "$$xspsubmitid": press})
+    if row is not None:
+        out.update({"view:_id1:table1:item": row, "view:_id1:table1:whoiam": press})
+    return VDA_SITE + html.unescape(action.group(1)) if action else None, out
+
+
+def vda_found(page):
+    m = re.search(r"Trovati (\d+) atti", page or "")
+    return int(m.group(1)) if m else 0
+
+
+def vda_state(said):
+    """The council's own word for a stage; a rejection in the word the rest
+    of the monitor reads as an end."""
+    said = said.strip()
+    said = said[:1].upper() + said[1:].lower()
+    said = re.sub(r"^Approvazione con", "Approvato con", said)
+    return "Respinto" if said == "Reiezione" else said.replace("all'odg", "all'ordine del giorno") or None
+
+
+def parse_vda(page, where):
+    """[(row, act)] of a list."""
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", re.S):
+        link = re.search(r'id="' + VDA_ROW + r'"[^>]*data="(\d+)"[^>]*>(.*?)</a>', tr, re.S)
+        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        kind = re.search(r'table1:label2"[^>]*>([^<]+)<', tr)
+        short = re.search(r'table1:label6"[^>]*>([^<]+)<', tr)
+        day = re.search(r"\d\d/\d\d/\d{4}", cells[1]) if len(cells) > 4 else None
+        if not link or not kind or not day:
+            continue
+        title, kind, day = text(link.group(2)), text(kind.group(1)), iso(day.group(0))
+        prefix = {"Mozione": "moz", "Risoluzione": "ris"}.get(kind) or (
+            re.sub(r"\W", "", short.group(1)).lower() if short else "atto")
+        n = re.search(r"N\. (\S+)", cells[1])
+        # A motion's number is on its own page only: told apart by day and subject.
+        mark = n.group(1) if n else day.replace("-", "") + "-" + hashlib.sha1(
+            re.sub(r"\W+", " ", title).lower().strip().encode("utf-8")).hexdigest()[:6]
+        debated = re.search(r"(\d{1,2}) (\w+) (\d{4})", cells[3])
+        out.append((link.group(1), {
+            "key": "vda/{0}/{1}-{2}".format(VDA_LEGISLATURE, prefix, mark), "region": "vda",
+            "kind": {"moz": "MOZ", "ris": "RIS", "dl": "DDL", "dlst": "DDL", "ps": "PLN"}.get(prefix, "PDL"),
+            "legislature": VDA_LEGISLATURE, "number": mark if n else None,
+            "label": kind + (" n. " + mark if n else " del {2}/{1}/{0}".format(*day.split("-"))),
+            "title": title, "presented": day, "status": vda_state(cells[5]) if len(cells) > 5 else None,
+            "status_date": iso_named(*debated.groups()) if debated else None,
+            "initiative": cells[4] or None, "committee": None, "law": None, "subject": None,
+            "url": where, "url_is_list": True}))
+    return out
+
+
+def parse_vda_act(page):
+    """(label as '22/XVII', own address, law) of an opened act."""
+    body = text(page)
+    n = re.search(r"Numero: (\d+)/" + VDA_LEGISLATURE, body)
+    url = re.search(r'href="(' + re.escape(VDA_SITE) + r'/[^"]*/Atto\.xsp/pub/[^"?]*)\?lang=it"', page or "")
+    law = re.search(r"Legge regionale: \d+ \w+ (\d{4}) , n\. (\d+)", body)
+    return (n.group(1) if n else None, url.group(1) + "?lang=it" if url else None,
+            "l.r. {1}/{0}".format(*law.groups()) if law else None)
+
+
+def fetch_valledaosta(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(VDA_HOST, VDA_INTERVAL)
+    jar = {}
+
+    def keep(page):
+        for line in getattr(client, "last_set_cookies", None) or []:
+            name, _, value = line.split(";", 1)[0].partition("=")
+            jar[name.strip()] = value
+        return page
+
+    def press(page, what, slug, row=None):
+        url, fields = vda_form(page, what, row)
+        if not url:
+            raise ValueError("Valle d'Aosta: no form on the page")
+        cookie = {"Cookie": "; ".join(k + "=" + v for k, v in jar.items())} if jar else None
+        return keep(client.post_form(url, fields, FEED, slug, archive=True, headers=cookie))
+    acts = []
+    for path in VDA_LISTS:
+        where, slug = VDA_LIST.format(path.partition("/")[0]), "aosta-" + path[-2:].lower()
+        if "/t:" in path:
+            where = where.replace("/s:T", "/" + path.partition("/")[2] + "/s:T")
+        jar.clear()
+        page = keep(client.get_text(where, FEED, slug, headers={"Accept": "text/html"}))
+        total = vda_found(page)
+        if total > len(parse_vda(page, where)):
+            page = press(page, VDA_ALL, slug + "-tutti")
+        rows = parse_vda(page, where)
+        if not rows or len(rows) != total:
+            raise ValueError("Valle d'Aosta {0}: {1} of {2} acts".format(path, len(rows), total))
+        acts += [a for _, a in rows]
+        if path == "AN":
+            for row, a in rows[:VDA_DETAILS]:
+                if budget is not None and budget.exhausted():
+                    break
+                n, url, law = parse_vda_act(press(page, VDA_ROW, a["key"].replace("/", "-"), row))
+                if n == a["number"]:
+                    a["law"] = law
+                    if url:
+                        a.update(url=url, url_is_list=False)
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Valle d'Aosta acts", len(acts)))
+            return acts, 1
+    return acts, 0
+
+
+FETCH = {"vda": fetch_valledaosta, "emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

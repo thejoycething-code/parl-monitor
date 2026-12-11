@@ -9,7 +9,7 @@ through the Italian in-country route (docs/geo-routes.md), so seven
 councils are read. Later the same day: Sardegna too (section "Sardegna"
 below), whose real site answers the UK; and on 11 December Piemonte's bills
 (section "Piemonte"), so nine, and Puglia, Basilicata, Friuli Venezia
-Giulia and Emilia-Romagna (sections below), so thirteen.
+Giulia, Emilia-Romagna and Valle d'Aosta (sections below), so fourteen.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -81,7 +81,7 @@ and then by source quality.
 | 17 | Umbria | 0.85 | alumbria.it | | | timed out, laptop and Mini | Unreachable |
 | 18 | **Basilicata** | 0.53 | atticonsiglio.consiglio.basilicata.it, the council's acts database: bills, motions, convocations | ASP.NET form | not obeyed since 7 December 2026 | yes | **BUILT** 11 December 2026 |
 | 19 | Molise | 0.29 | consiglio.regione.molise.it | | | self-signed certificate | Not read: TLS verification is never switched off |
-| 20 | Valle d'Aosta | 0.12 | consiglio.vda.it | | | timed out, laptop, Mini and the Italian route (10 December 2026) | Unreachable. regione.vda.it answers, but it is the government's site and publishes the Bollettino (laws made), not bills; dati.gov.it holds nothing of the council's |
+| 20 | Valle d'Aosta | 0.12 | `wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/`, the acts database on another host | XPages form (HTML) | not obeyed since 7 December 2026 | yes | BUILT 11 December 2026, see the section below. consiglio.vda.it itself still times out everywhere |
 
 Votes: none of the four built sources carries a roll call. Lombardia links
 each Aula vote's PDF verbale (`link_testo_votazione_aula`, e.g.
@@ -402,6 +402,32 @@ store and on the 958 acts of the 12 October regional archive:
   245 motions, the counts the council prints, newest of 10 December; one
   committee sitting ahead.
 
+## Valle d'Aosta (built 11 December 2026)
+
+- **Source**: `wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/`, the
+  council's own acts database ("Iter leggi ed atti"). `consiglio.vda.it`
+  times out from the UK and through the Italian exits; this host answers
+  both, without a check of any kind. Found through Common Crawl's index
+  of the domain.
+- **Acts**: `Atti.xsp` takes its filter in the address (legislature XVII,
+  kind, all stages). "Mostra tutti" is pressed once per list to have every
+  row, in one browser-like session. Each row has the whole title, proposer,
+  date, last sitting and stage. The read checks its count against "Trovati
+  N atti". The eight newest bills are opened for their own address and, once
+  law, the law's number.
+- **A motion's number** is only on its own page, so motions are keyed on
+  their day and subject (`moz-20261016-8a0298`); should the council reword
+  a subject, the motion would appear twice.
+- **Agenda**: `Convocazioni.xsp`, a month at a time, and each meeting's
+  order of the day. A sitting of several days prints one order of the day:
+  it is listed on the first, the later days bare. Committees are not read.
+- **Not read**: questions and interpellations (about 650 this
+  legislature), orders of the day, sittings' votes.
+- Live read of 11 December 2026 (laptop, nothing stored): 105 acts (36
+  bills, 56 motions, 13 resolutions), newest of 27 November; 1 on our
+  ground, the 2025 resolution on affective education, rejected. Agenda:
+  the Council of 14 to 17 December.
+
 ## Emilia-Romagna (built 11 December 2026)
 
 - **Source**: Demetra, `demetra.regione.emilia-romagna.it/al/`, the
@@ -430,7 +456,7 @@ store and on the 958 acts of the 12 October regional archive:
 2. **The blocked** (Veneto's Akamai refusal; Molise's certificate; Puglia,
    Basilicata and Lombardia's agenda, once on this list for robots.txt, are
    read since 11 December) and **the unreachable four**
-   (Piemonte's main site, Umbria, Valle d'Aosta: no answer from UK
+   (Piemonte's main site, Umbria: no answer from UK
    addresses): ask the councils' open-data offices, or accept the gap. A
    runner on an Italian address would probably reach the unreachable five;
    that is a new service, so only on your say-so. (10 December 2026: the
@@ -468,11 +494,12 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | bas | Basilicata (11 December 2026) | `atticonsiglio.consiglio.basilicata.it/AD_Elenco_Atti_Segreteria_Commissioni?uff=segreteria&tipo=CON&leg=XII`, each convocation to come opened | ASP.NET form | as convened | not obeyed | 0 sittings (1 when read as of 25 November) |
 | fvg | Friuli Venezia Giulia (11 December 2026) | `consiglio.regione.fvg.it/pagineinterne/Portale/Attivita/AgendaConsiglio.aspx` (a year's Assembly sittings) and `CalendarioAltriOrgani.aspx` (committees), with each order of the day's PDF | form + PDF | as convened (15 December on 11 December) | not obeyed | 1 sitting, 2 items (8 and 25 as read for 3 December) |
 | lom | Lombardia (11 December 2026) | `www.consiglio.regione.lombardia.it/wps/portal/crl/home/attivita/lavori-dell-assemblea/agenda`, then the meeting search that page's calendar asks (its address is in the page, signed by the portal, so built afresh each run); the order of the day's PDF where there is one | JSON + PDF (pypdf) | as convened (17 December on 11 December) | not obeyed | 2 meetings ahead, neither with an order of the day yet; the week of 7 December gave 9. Some listed PDFs answer 404: the meeting is kept without items |
+| vda | Valle d'Aosta (11 December 2026) | `wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/Convocazioni.xsp/l:XVII/t:c/m:YYYYMM`, then each meeting's page | HTML | as convened (17 December on 11 December) | not obeyed | 4 sitting days, 6 points |
 
 Not read, with what was tried:
 
 - **ven Veneto: blocked.** Akamai 403 to every request, robots.txt included.
-- **pie, vda, lig: no route** (pie: see "Piemonte" above). No answer from the UK (timeouts or
+- **pie, lig: no route** (pie: see "Piemonte" above). No answer from the UK (timeouts or
   refused connections on 16 October, as on 12 October). Abruzzo, in this
   list until 10 December 2026, is read through the Italian route (table
   above); its committees publish no dated agenda (the 'Calendario dei

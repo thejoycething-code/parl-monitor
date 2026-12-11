@@ -696,6 +696,60 @@ class FriuliTests(unittest.TestCase):
         self.assertEqual(tuple(row), (R.FVG_ACT.format(2085), "2026-12-03", "Commissione III"))
 
 
+class ValleDAostaTests(unittest.TestCase):
+    class Client(FakeClient):
+        last_set_cookies = ["SessionID=xyz; Path=/"]
+
+        def post_form(self, url, fields, feed, slug, headers=None, **kw):
+            self.posts = getattr(self, "posts", []) + [(url, fields, headers)]
+            if fields["$$xspsubmitid"] == R.VDA_ROW:
+                return fixture("aosta_act.html")
+            return fixture("aosta_an.html")
+
+    def client(self, first=None):
+        where = R.VDA_SITE + "/consiglio/ilaweb20.nsf/Atti.xsp/v:P/l:XVII/c:"
+        return self.Client([(where + "AN/s:T", first or fixture("aosta_an.html")),
+                            (where + "AP/t:MZ/s:T", fixture("aosta_mz.html")),
+                            (where + "AP/t:RS/s:T", fixture("aosta_rs.html"))])
+
+    def test_bills_motions_and_resolutions(self):
+        from src import country_home as ch
+        client = self.client()
+        acts, gaps = R.fetch_valledaosta(client)
+        self.assertEqual((gaps, len(acts)), (0, 6))
+        acts = by_key(acts)
+        law = acts["vda/XVII/dl-22"]            # opened: its own address and law
+        self.assertEqual((law["kind"], law["label"], law["presented"], law["status"], law["law"], law["url_is_list"]),
+                         ("DDL", "Disegno di legge n. 22", "2026-07-16", "Approvato", "l.r. 15/2026", False))
+        self.assertTrue(law["url"].endswith("/Atto.xsp/pub/XVII/2026/21083?lang=it"))
+        # the page that came back was another bill's: not borrowed
+        bill = acts["vda/XVII/pl-28"]
+        self.assertEqual((bill["kind"], bill["law"], bill["url_is_list"], bill["status"], bill["status_date"]),
+                         ("PDL", None, True, "Approvato con reiezione ordini del giorno", "2026-11-26"))
+        self.assertEqual(acts["vda/XVII/pl-21"]["status"], "Respinto")
+        for a in (law, bill, acts["vda/XVII/pl-21"]):
+            self.assertTrue(ch._CLOSED.search(a["status"]))
+        kinds = sorted(a["kind"] for a in acts.values())
+        self.assertEqual(kinds, ["DDL", "MOZ", "MOZ", "PDL", "PDL", "RIS"])
+        m = [a for a in acts.values() if "obesit" in a["title"]][0]
+        self.assertRegex(m["key"], r"^vda/XVII/moz-20261016-[0-9a-f]{6}$")
+        self.assertEqual((m["label"], m["number"]), ("Mozione del 16/10/2026", None))
+        url, fields, headers = client.posts[0]
+        self.assertTrue(url.startswith(R.VDA_SITE))
+        self.assertEqual((fields["$$viewid"], headers), ("!abc!", {"Cookie": "SessionID=xyz"}))
+
+    def test_a_page_of_the_list_asks_for_all_of_it(self):
+        short = fixture("aosta_an.html")
+        short = short[:short.rindex("<tr>")] + "</table>"
+        client = self.client(short)
+        self.assertEqual(len(R.fetch_valledaosta(client)[0]), 6)
+        self.assertEqual(client.posts[0][1]["$$xspsubmitid"], R.VDA_ALL)
+
+    def test_a_short_list_is_an_error_not_a_reading(self):
+        with self.assertRaises(ValueError):
+            R.fetch_valledaosta(self.client(fixture("aosta_an.html").replace("Trovati 3", "Trovati 36")))
+
+
 class SardegnaTests(unittest.TestCase):
     def acts(self):
         return by_key(R.parse_sardegna(json.loads(fixture("sardegna_posts.json"))))
