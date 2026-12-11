@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,12 +23,13 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (2): “A favor” 2.
 By area (every vote): sex-based rights: “A favor” 1; marriage and family: “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 Mar 2014 | A favor | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… | marriage and family, tier 2 |
+| 19 Mar 2014 | A favor | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Mar 2014 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma el artículo 11 de la Ley General de Acceso de las Mujeres a una V… | sex-based rights, tier 2 |
 
 ## Notes

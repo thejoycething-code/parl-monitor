@@ -6089,7 +6089,7 @@
       "sha256": "a78f4641e7309bd4e1124efde7aef4c5485132e8480cae7c25ade324c9479a7e"
     },
     "2026-12-10": {
-      "bytes": 570138688,
+      "bytes": 575417832,
       "feeds": [
         "ar-agenda",
         "ar-hcdn-supplied",
@@ -6131,9 +6131,15 @@
         "it-agenda",
         "it-rollcalls",
         "member-intel",
+        "mx-agenda",
+        "mx-chamber",
         "mx-gaceta",
+        "mx-govdocs",
+        "mx-regional-agenda",
         "mx-reservas",
+        "mx-rollcalls",
         "mx-senate",
+        "mx-states",
         "niassembly",
         "nl-agenda",
         "nl-chamber",
@@ -6166,11 +6172,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 7715,
-      "parts": 28,
+      "files": 7963,
+      "parts": 29,
       "published_by": "local",
-      "published_utc": "2026-12-10T23:56:10Z",
-      "sha256": "f849542606f25b17fef621e8354740c924a71d03c33685c25aa3d43990480e16"
+      "published_utc": "2026-12-11T00:04:35Z",
+      "sha256": "6e3806588dbf565d9e801a7b65809cb2b9fbce104f087ebd8ece1abdebe57df1"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

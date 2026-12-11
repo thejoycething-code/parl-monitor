@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 9 November 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 18 November 2026).
 
 ## Votes on our ground (1)
 

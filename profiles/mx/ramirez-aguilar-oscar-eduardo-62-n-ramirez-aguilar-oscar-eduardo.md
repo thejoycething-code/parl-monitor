@@ -28,7 +28,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Apr 2015 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones de la Ley General de Acceso de… | sex-based rights, tier 2 |
-| 20 Mar 2013 | A favor | PVEM (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Mar 2013 | A favor | PVEM (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: a Yes vote approved the human rights committee's decree adding a second paragraph to article 62 of the General Law on trafficking in persons, in general and in detail (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Mar 2013 | Ausente | PVEM (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma diversas disposiciones de las Leyes para la Protección de los Derec… | sex-based rights, tier 2 |
 | 12 Mar 2013 | Ausente | PVEM (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona diversas disposiciones a la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
 

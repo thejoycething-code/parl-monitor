@@ -12,6 +12,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## 5CA placement
 
 - free speech and civil liberties (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-26; weak (automatic verdict, not signed off)).
+- sex-based rights (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-03-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
@@ -23,7 +24,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 Recorded positions (18): “A favor” 14, “Ausente” 2, “En contra” 2.
 By area (every vote): sex-based rights: “A favor” 13, “Ausente” 2; free speech and civil liberties: “En contra” 2, “A favor” 1; prostitution and trafficking: “A favor” 2; organ donation: “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -45,7 +46,7 @@ Every vote:
 | 15 Feb 2018 | A favor | MORENA (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforma el artículo 13 de la Ley General de Acceso de las Mujer… | sex-based rights, prostitution and trafficking, tier 2 |
 | 27 Apr 2016 | A favor | MORENA (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
 | 27 Apr 2016 | A favor | MORENA (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones a la Ley General para la Igual… | sex-based rights, tier 2 |
-| 10 Mar 2016 | A favor | MORENA (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 10 Mar 2016 | A favor | MORENA (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, tier 2 |
 | 8 Mar 2016 | A favor | MORENA (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Cultura y Cinematografía, con proyecto de decreto por el que se reforman y adicionan d… | sex-based rights, tier 2 |
 
 ## Notes

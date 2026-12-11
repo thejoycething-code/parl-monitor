@@ -105,6 +105,17 @@
   "sha": "7200ec77c278d9b0235a16f6e4c68e97e76d90d4b32b1a0486016d640658f114",
   "title": "Que adiciona diversas disposiciones de la Ley General de Población y de la Ley General de Salud, en materia de registro y consulta de la voluntad de donación de órganos, tejidos y células con fines de trasplante a través de la clave única de registro de población."
  },
+ "mx-que-adiciona-el-articulo-17-de-la-ley-general-pa-od-b181bd80d7778d": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d94f704001440dfaf89895779f440f967bfffb97ec63c8fcfb6bfbdd8d56845f",
+  "generated": "2026-12-10",
+  "key": "od-b181bd80d7778d",
+  "ready": false,
+  "sha": "25b915866863a8bf5fcde5adef9c836ebc72a710941011c75a08b781941f5c2d",
+  "title": "Que adiciona el artículo 17 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para sancionar el consumo intencional de la explotación sexual en línea, a cargo de la Dip. Diana Karina Barreras Samaniego, del Grupo Parlamentario del Partido del Trabajo."
+ },
  "mx-que-adiciona-el-articulo-47-de-la-ley-general-de-66-7485": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
@@ -153,6 +164,17 @@
   "ready": false,
   "sha": "340cccf59d6fa8a860a11a0f44bd39c620db34ce8d1782aa50f2c7e09f7d80d1",
   "title": "Que adiciona los artículos 101 Bis 5 y 101 Bis 6 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de protección integral de niñas, niños y adolescentes en el entorno digital, prevención de riesgos derivados del diseño de plataformas digitales y regulación de la publicidad basada en perfilado."
+ },
+ "mx-que-adiciona-tres-parrafos-al-articulo-4-y-una-f-od-14018efa548a89": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "fdd3e70b6a20bc22b097d3d9f1e004a3f6dca1890121f13060046c9906ca0261",
+  "generated": "2026-12-10",
+  "key": "od-14018efa548a89",
+  "ready": false,
+  "sha": "82a30524ccb7369400807f579a20894a6241fda385bc6c709760034e53170b97",
+  "title": "Que adiciona tres párrafos al artículo 4º y una fracción XXIX-AA al artículo 73, ambos de la Constitución Política de los Estados Unidos Mexicanos, con el objeto de reconocer el derecho a la muerte digna mediante la prestación de ayuda médica para morir, a cargo del Dip. Sergio Mayer Bretón, del Grupo Parlamentario de Morena."
  },
  "mx-que-adiciona-tres-parrafos-al-articulo-4o-y-una-66-p-20261109-ii-1-html-iniciativa1": {
   "changelog": [
@@ -247,6 +269,17 @@
   "ready": false,
   "sha": "f5c57385cf8cb4792fe73555130f1c24cb277648c11238668267a05ff2e68a24",
   "title": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud, en materia del derecho a una muerte digna y eutanasia."
+ },
+ "mx-que-reforma-adiciona-y-deroga-diversas-disposici-od-c27fc4021fb586": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "bf9ec55f7a57030390f9b258928d634b4481334daee4153a3937fcc34591819c",
+  "generated": "2026-12-10",
+  "key": "od-c27fc4021fb586",
+  "ready": false,
+  "sha": "cda7acbdde8d09d40d70c219cb3cce05163450b91bcb5d1504ad952eb394e88c",
+  "title": "Que reforma, adiciona y deroga diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, suscrita por los diputados Gilberto Daniel Castillo García, Arturo Olivares Cerda y Fernando Mendoza Arce, del Grupo Parlamentario de Morena."
  },
  "mx-que-reforma-diversas-disposiciones-de-la-constit-66-p-20260914-ii-2-html-iniciativa2": {
   "changelog": [
@@ -350,6 +383,17 @@
   "sha": "97a8f0fcbbdaa64f16b75b6eee4ccf0d1e92d09fb315f2e99347999622a176a4",
   "title": "Que reforma el artículo 35 de la de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de orientación sexual, expresión de género e identidad de género."
  },
+ "mx-que-reforma-el-articulo-4-de-la-constitucion-pol-od-7c2d72272d0fbf": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6e98be84190412ae30d1fd9b6ecda54575b611addcafba0085d4946b08dbd26d",
+  "generated": "2026-12-10",
+  "key": "od-7c2d72272d0fbf",
+  "ready": false,
+  "sha": "8d4aced2742befaea10b13c7d9850482c9b22e4b72727a0630387c366fa98c24",
+  "title": "Que reforma el artículo 4° de la Constitución Política de los Estados Unidos Mexicanos, en materia de prohibición del matrimonio infantil, a cargo de la Dip. Delhi Miroslava Shember Domínguez, del Grupo Parlamentario de Morena."
+ },
  "mx-que-reforma-el-articulo-46-de-la-ley-general-de-66-7437": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell",
@@ -376,13 +420,14 @@
  },
  "mx-que-reforma-la-fraccion-vii-del-articulo-47-y-ad-66-8570": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "53765eaacf199dd558d22271ff45327167b656970a16d512bb2a065a34a81798",
+  "content": "115420cffd0b281af267bbeabd2474a6b8978594e3b06f0cb461862f40d90d0d",
   "generated": "2026-12-05",
   "key": "66/8570",
   "ready": false,
-  "sha": "74f9cc424660246be338785b65b69d128ec58c1aab7fe4700a0f0019a06355dd",
+  "sha": "bce398ad1252eb5e89d53a31372c89b14e96656b2f84726740baaad48bcc3027",
   "title": "Que reforma la fracción VII del artículo 47 y adiciona los artículos 101 Bis 4 y 101 Bis 5 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de prevención del reclutamiento delictivo en entornos digitales."
  },
  "mx-que-reforma-los-articulos-85-y-89-de-la-ley-gene-66-p-20261027-ii-1-html-iniciativa3": {
@@ -507,35 +552,38 @@
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ed1b04f5095f5a075f37b3999b9f8b83ed122d2ce452385a9c5f7c57673ac4c1",
+  "content": "95bab1caf4810a158d1cb9621a78be5af8b4606d79cdee1214ae02969d681ab5",
   "generated": "2026-12-05",
   "key": "66/8596",
   "ready": false,
-  "sha": "494b8bca9e4fff4b40d3accec16be0ef11e71dd7342e87a3f9da4420035469ea",
+  "sha": "88efea0f30cafc46af4e5ce10a8744e0919441a2654a96345791770d9d8ef389",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo y de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, en materia de licencias laborales por interrupción del embarazo y por tratamientos de reproducción humana asistida."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8600": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f6f54c841abaa664794b4a1abf90f4f6bf50f77960e5fd9ea20510724c91596d",
+  "content": "57f600c56179ae77f2071d017f938ccdfa7a5cac06edc82c3609e58b600e9266",
   "generated": "2026-12-05",
   "key": "66/8600",
   "ready": false,
-  "sha": "a653b5321334c2ff9eac20859c87838bc268dc8d92d4e53d51138e51e7e8ca19",
+  "sha": "f1a12b4ce2f6f654cb9afa6b1f53925dbd5c537c4e6498fd8aca85d1f66ac731",
   "title": "Que reforma y adiciona diversas disposiciones del Código Penal Federal y de la Ley General de Cultura y Derechos Culturales, en materia de despenalización de la apología del delito y protección de la libertad de expresión artística."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8650": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e1fd88247899e4e8e19cd800a792e9ad6e20d6d631a4195c93a0287fb5e29d0a",
+  "content": "5a8df0aa01724f71f790bb370e1ac2d0adb9578b763b283b0be9000e2ede905e",
   "generated": "2026-12-05",
   "key": "66/8650",
   "ready": false,
-  "sha": "3d6b5e0715d7448ee4238e20e8623c610220601c6f9ba8ae70160c11b41d7b5c",
+  "sha": "0e707d10364b7023fde8f9a17e8a6a81076c8b052b5fbcfe249f926835f6601d",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo, de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, y del Código Penal Federal, en materia de prohibición de ofertas laborales falsas o engañosas en plataformas digitales."
  },
  "mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-p-20260922-ii-1-2-pdf-page-69": {
@@ -666,16 +714,61 @@
   "sha": "106bbb6bf2bc4191d8f516829d93ed4df5e835c9f8554b58b483add2d2507a70",
   "title": "Que reforma y adiciona diversas disposiciones de la Ley de Asistencia Social, en materia de reconocimiento, protección y atención integral de la diversidad familiar."
  },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-od-5e6648d2c77e68": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c7beb7e4ebed9ccb273e897e4c786c5454559842562e0f1742b6ffa12ff56a7a",
+  "generated": "2026-12-10",
+  "key": "od-5e6648d2c77e68",
+  "ready": false,
+  "sha": "5accda6c0d9eb85f9d46e6ac79afa66a3fa223ab9176e210927830175b4df36a",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes, en materia de inclusión lingüística y accesibilidad cultural en los entornos digitales, a cargo de la Dip. Magaly Armenta Oliveros, del Grupo Parlamentario de Morena."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-od-6dd5d7ce1b7565": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2c31dee8b3d340d4b28ef44e64442300737b6d86eb2b8c5ce10de730f8363dd0",
+  "generated": "2026-12-10",
+  "key": "od-6dd5d7ce1b7565",
+  "ready": false,
+  "sha": "a884265c4f28fc67d40eeafcf614ff081fc54cf91e0a043aa4b4f27dba5394c6",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley General de Salud y del Código Penal Federal, en materia de muerte digna, eutanasia voluntaria y prestación médica de ayuda para morir, a cargo del Dip. Carlos Hernández Mirón, del Grupo Parlamentario de Morena."
+ },
+ "mx-que-reforma-y-adiciona-diversas-disposiciones-de-od-a9ffdaec9bfaa8": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "00b7e9acff8ca91ec74795f167dcd1a256935dd03a0800bd6e7ebc0e782ce16c",
+  "generated": "2026-12-10",
+  "key": "od-a9ffdaec9bfaa8",
+  "ready": false,
+  "sha": "3464bd8dac5aef1be9f45294f33c5621892467372062632246e67ed101f32405",
+  "title": "Que reforma y adiciona diversas disposiciones de la Ley en Materia de Telecomunicaciones y Radiodifusión, en materia de prevención de efectos inhibitorios sobre la libertad de expresión, a cargo de la Dip. Laura Irais Ballesteros Mancilla, del Grupo Parlamentario de Movimiento Ciudadano."
+ },
  "mx-que-reforma-y-deroga-diversas-disposiciones-de-l-66-p-20261202-ii-4-1-pdf-page-2": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-10 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3192a8aed6cd9762243cd430db591be87cc4fdd29ba5c92e749d5eb89a3b5a24",
+  "content": "58dff18cefcb79049904d3f571bd4404fa22820c82b792c1291bc4e6c4217543",
   "generated": "2026-12-05",
   "key": "66/p/20261202-II-4-1.pdf#page=2",
   "ready": false,
-  "sha": "5b1243b4fff9b2989e3a73ac6fa623afb2d780bd465a3d761ce57c6bc4489198",
+  "sha": "4f7c357175ae260c163299aaefda5dcb4ae19f40cea86aba838aaf72f28ddb1e",
   "title": "Que reforma y deroga diversas disposiciones de la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de prohibición de la gestación subrogada."
+ },
+ "mx-que-reforma-y-deroga-diversas-disposiciones-de-l-od-1cceaf51aa0d96": {
+  "changelog": [
+   "2026-12-10 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "27911e7da295b0d925c6ec5a3ff9b8c3f812ff51c49bc4cc52aadcc698412e25",
+  "generated": "2026-12-10",
+  "key": "od-1cceaf51aa0d96",
+  "ready": false,
+  "sha": "9a1d6dc3b36d9eceed036ece9ccb9c44cd7b98dfbd04b1dfe81872525253e2fb",
+  "title": "Que reforma y deroga diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, en materia de prohibición de la gestación subrogada, suscrita por las y los diputados del Grupo Parlamentario del Partido del Trabajo."
  },
  "mx-que-reforma-y-deroga-diversas-disposiciones-del-66-7467": {
   "changelog": [

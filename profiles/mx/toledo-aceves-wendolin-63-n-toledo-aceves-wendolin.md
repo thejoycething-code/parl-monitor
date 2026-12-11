@@ -11,7 +11,9 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-28; weak (automatic verdict, not signed off)).
+- sex-based rights (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-03-10; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (18): “A favor” 10, “Ausente” 8.
 By area (every vote): abortion: “A favor” 2; sex-based rights: “Ausente” 8, “A favor” 7; marriage and family: “A favor” 1; prostitution and trafficking: “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -42,7 +45,7 @@ Every vote:
 | 13 Oct 2016 | A favor | PVEM (at the vote) | De las Comisiones Unidas de Asuntos Indígenas, y de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposicio… | sex-based rights, tier 2 |
 | 27 Apr 2016 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
 | 27 Apr 2016 | Ausente | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones a la Ley General para la Igual… | sex-based rights, tier 2 |
-| 10 Mar 2016 | A favor | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 10 Mar 2016 | A favor | PVEM (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, tier 2 |
 | 8 Mar 2016 | A favor | PVEM (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Cultura y Cinematografía, con proyecto de decreto por el que se reforman y adicionan d… | sex-based rights, tier 2 |
 | 14 Dec 2015 | A favor | PVEM (at the vote) | De la Comisión de Derechos de la Niñez, con proyecto de decreto por el que se declara el 19 de noviembre de cada año, Día Nacional contra e… | prostitution and trafficking, tier 2 |
 

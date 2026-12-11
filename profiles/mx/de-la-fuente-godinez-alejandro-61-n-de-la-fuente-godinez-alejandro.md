@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-04-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,20 +23,21 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (10): “A favor” 5, “Ausente” 4, “Abstención” 1.
 By area (every vote): sex-based rights: “Ausente” 2, “A favor” 1, “Abstención” 1; free speech and civil liberties: “A favor” 1, “Ausente” 1; prostitution and trafficking: “A favor” 4, “Ausente” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 Apr 2012 | A favor | PRD (at the vote) | De la Comisión de Justicia, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones del Código Penal Federal, de… | sex-based rights, prostitution and trafficking, tier 2 |
-| 27 Apr 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 27 Apr 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 28 Mar 2012 | Abstención | PRD (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36, con lo que se recorre el orden de… | sex-based rights, tier 2 |
-| 15 Mar 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 15 Mar 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Mar 2012 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… | prostitution and trafficking, tier 1 |
 | 25 Oct 2011 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones del Códi… | sex-based rights, prostitution and trafficking, tier 2 |
-| 25 Oct 2011 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 25 Oct 2011 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… · their vote meant: backed the decree repealing the final paragraph of article 6 of the law on preventing and punishing human trafficking, in general and in detail (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 25 Oct 2011 | Ausente | PRD (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma los artículos 28 y 29 de la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
-| 25 Oct 2011 | A favor | PRD (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… · their vote meant: to approve the text “De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2011 | A favor | PRD (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… · their vote meant: backed the constitutional decree adding a second paragraph to article 73 on freedom of expression, in general and in detail, with the change the assembly accepted (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 7 Feb 2011 | Ausente | PRD (at the vote) | De la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, con proyecto de decreto que reforma, adiciona y deroga diversas disposic… | free speech and civil liberties, tier 2 |
 
 ## Notes

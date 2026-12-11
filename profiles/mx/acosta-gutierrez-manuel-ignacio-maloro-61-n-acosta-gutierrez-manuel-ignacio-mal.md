@@ -11,7 +11,10 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-04-13; weak (automatic verdict, not signed off)).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-28; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,20 +25,21 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (13): “Ausente” 8, “A favor” 5.
 By area (every vote): sex-based rights: “Ausente” 4, “A favor” 1; free speech and civil liberties: “Ausente” 2; religious freedom: “A favor” 1; prostitution and trafficking: “Ausente” 3, “A favor” 2; organ donation: “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones del Códi… | sex-based rights, prostitution and trafficking, tier 2 |
-| 25 Oct 2011 | A favor | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 25 Oct 2011 | A favor | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… · their vote meant: backed the decree repealing the final paragraph of article 6 of the law on preventing and punishing human trafficking, in general and in detail (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma los artículos 28 y 29 de la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… | free speech and civil liberties, tier 1 |
-| 29 Sep 2011 | A favor | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sancion… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 29 Sep 2011 | A favor | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sancion… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: backed the decree reforming and adding to various provisions of the law on preventing and punishing human trafficking, in general and in detail (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 20 Sep 2011 | A favor | PRI (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de las Leyes Generales de Acceso… | sex-based rights, tier 2 |
 | 8 Sep 2011 | Ausente | PRI (at the vote) | De la Comisión de Justicia, con proyecto de decreto que reforma el artículo 203 del Código Penal Federal, en materia de delitos sexuales co… | prostitution and trafficking, tier 2 |
 | 29 Apr 2011 | A favor | PRI (at the vote) | De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide la Ley de Migració… · their vote meant: voting to approve the committee report recommending the new Migration Law and changes to several related laws (read by the free session judge) | religious freedom, tier 1 |
-| 28 Apr 2011 | A favor | PRI (at the vote) | De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de do… · their vote meant: to approve the text “De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 28 Apr 2011 | A favor | PRI (at the vote) | De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de do… · their vote meant: a vote in favour approved the decree amending the General Health Law on organ donation, both in general and in detail (read by the free session judge) | organ donation, tier 1 |
 | 26 Apr 2011 | Ausente | PRI (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36 y el 46 Bis a la Ley General de Acc… | sex-based rights, tier 2 |
 | 15 Mar 2011 | Ausente | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trat… | prostitution and trafficking, tier 1 |
 | 7 Feb 2011 | Ausente | PRI (at the vote) | De la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, con proyecto de decreto que reforma, adiciona y deroga diversas disposic… | free speech and civil liberties, tier 2 |

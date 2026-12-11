@@ -1,0 +1,60 @@
+# Fernández Hernández Shamir
+
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
+
+- **Party:** MORENA; latest seen in the member list
+- **Constituency or region:** Coahuila, Dtto. 6
+- **Source id:** `65/67`
+
+## Length of service
+
+- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+
+## 5CA placement
+
+- assisted dying (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-03; weak (automatic verdict, not signed off)).
+- marriage and family (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-08; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PRI (first 7 September 2021, last 27 April 2022); MORENA (first 2 September 2022, last 13 December 2023).
+
+## Votes on our ground (56)
+
+Recorded positions (56): “A favor” 46, “Ausente” 10.
+By area (every vote): abortion: “Ausente” 2; assisted dying: “A favor” 2; sex-based rights: “A favor” 39, “Ausente” 6; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; religious freedom: “Ausente” 2; marriage and family: “Ausente” 2, “A favor” 1; prostitution and trafficking: “A favor” 7, “Ausente” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 12 Dec 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DEL TRABAJO Y DE LA LEY FEDERAL DE LOS TRABAJADORES AL… | marriage and family, tier 2 |
+| 6 Dec 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA… | sex-based rights, tier 2 |
+| 6 Dec 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 6 Dec 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 29 Nov 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 29 Nov 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN LO GENERAL Y EN LO… | sex-based rights, tier 2 |
+| 28 Nov 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 50 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN LO GEN… | sex-based rights, tier 2 |
+| 23 Nov 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT… · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 31 Oct 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE OBJECIÓN DE CONCIENCIA (EN LO P… | abortion, religious freedom, tier 1 |
+| 31 Oct 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE OBJECIÓN DE CONCIENCIA (EN LO G… | abortion, religious freedom, tier 1 |
+| 25 Oct 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT… | prostitution and trafficking, tier 1 |
+| 25 Oct 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT… | sex-based rights, prostitution and trafficking, tier 1 |
+| 11 Oct 2023 | Ausente | MORENA (at the vote) | DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN X AL ARTÍCULO 56 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN L… | sex-based rights, tier 2 |
+| 10 Oct 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 10 Oct 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XIV DEL ARTÍCULO 45 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN… | sex-based rights, tier 2 |
+| 12 Sep 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE IMPRESCRIPTIBILIDAD DEL EJERCICIO… | prostitution and trafficking, tier 2 |
+| 12 Sep 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN VII DEL ARTÍCULO 34 QUÁTER Y UNA FRACCIÓN VIII AL ARTÍCULO 46 TER DE LA LEY GENERAL DE ACCESO DE… | sex-based rights, tier 2 |
+| 18 Apr 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 18 Apr 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA,… | sex-based rights, tier 2 |
+| 13 Apr 2023 | A favor | MORENA (at the vote) | DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 140 BIS DE LA LEY DEL SEGURO SOCIAL, 37 BIS DE LA LEY DEL INSTITUTO DE SEGURIDAD Y SERVICIOS S… | assisted dying, tier 2 |
+
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The party the vote table names at each vote (SITL for deputies, Gobernación's SIL for senators). A Senate vote marked * has one senator's vote unknown (SIL's list one short of its tally; the names listed trusted). Initiatives name their presenter in a sentence, not linked to a member: authorship is not shown.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -22,7 +22,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 9 November 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 18 November 2026).
 
 ## Votes on our ground (16)
 
@@ -44,7 +44,7 @@ Every vote:
 | 17 Feb 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 64 QUÁTER Y 64 QUINTUS DE LA LEY GENERAL DE RESPONSABILIDADES ADMINISTRATIVAS, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=225) | prostitution and trafficking, tier 2 |
 | 17 Feb 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE DELITO DE ACOSO SEXUAL Y DE ACECH…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=221) | prostitution and trafficking, tier 2 |
 | 2 Dec 2025 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE L…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=200) | sex-based rights, tier 1 |
-| 2 Dec 2025 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE L…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=199) | sex-based rights, tier 1 |
+| 2 Dec 2025 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE L…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=199) · their vote meant: voting yes meant approving the decree amending several laws on gender equality, women's access to a life free of violence, health, education and social development (read by the free session judge) | sex-based rights, tier 1 |
 | 26 Nov 2025 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VII AL ARTÍCULO 6 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA (EN…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=193) | sex-based rights, tier 2 |
 | 11 Nov 2025 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN LA FRACCIÓN VII AL ARTÍCULO 9 Y LA FRACCIÓN VII AL ARTÍCULO 32 DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=182) | sex-based rights, tier 2 |
 | 11 Dec 2024 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY FEDERAL DEL TRABAJO Y DE LA LEY FEDERAL DE LOS TRABAJADORES AL…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=58) | sex-based rights, tier 2 |

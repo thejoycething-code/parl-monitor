@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-03-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,14 +23,15 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (3): “A favor” 2, “Ausente” 1.
 By area (every vote): sex-based rights: “Ausente” 1; prostitution and trafficking: “A favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 28 Mar 2012 | Ausente | PAN (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36, con lo que se recorre el orden de… | sex-based rights, tier 2 |
-| 15 Mar 2012 | A favor | PAN (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 15 Mar 2012 | A favor | PAN (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 15 Mar 2012 | A favor | PAN (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 15 Mar 2012 | A favor | PAN (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

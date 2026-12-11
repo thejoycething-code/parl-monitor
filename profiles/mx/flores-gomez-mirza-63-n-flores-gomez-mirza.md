@@ -22,6 +22,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (31): “A favor” 26, “Ausente” 4, “Abstención” 1.
 By area (every vote): abortion: “Ausente” 2; sex-based rights: “A favor” 23, “Abstención” 1, “Ausente” 1; free speech and civil liberties: “A favor” 1; religious freedom: “A favor” 1; marriage and family: “Ausente” 2; prostitution and trafficking: “A favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -29,7 +29,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Nov 2018 | A favor | MORENA (at the vote) | DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL INSTITUTO DE SEGURIDAD Y SER… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 28 Nov 2018 | A favor | MORENA (at the vote) | DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL INSTITUTO DE SEGURIDAD Y SER… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the decree extending social security benefits to same-sex spouses and cohabiting partners, in general and in its articles (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 
