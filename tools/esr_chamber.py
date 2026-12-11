@@ -62,6 +62,9 @@ CN_API = "https://www.parcan.es/api/pub/{leg}/ds/texto/?format=json"
 CN_LEG = 11
 AN_BASE = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/recursosdeinformacion/diariosdesesiones/"
 AN_LIST = AN_BASE + "plenos.do"
+# the list's own pdf.do links sit at the portal's root, not under AN_BASE (11 December 2026: AN_BASE gave the
+# site's error page for every Diario)
+AN_PDF = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id="
 AR_LIST = "https://www.cortesaragon.es/Diario-de-Sesiones.2244.0.html?&no_cache=1"
 CM_BASE = "https://www.cortesclm.es/web2/paginas/"
 CM_LEG = 11
@@ -191,7 +194,7 @@ def parse_an_list(page):
     for m in re.finditer(r"pdf\.do\?tipodoc=diario&(?:amp;)?id=(\d+)", page or ""):
         if m.group(1) not in seen:
             seen.add(m.group(1))
-            out.append(("an:diario-" + m.group(1), AN_BASE + "pdf.do?tipodoc=diario&id=" + m.group(1)))
+            out.append(("an:diario-" + m.group(1), AN_PDF + m.group(1)))
     return out
 
 
@@ -276,6 +279,13 @@ def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3):
                 continue
             ctx.gap("{0} {1}: {2}".format(region, doc_id, str(e)[:120]))
             continue
+        if not raw.lstrip()[:5].startswith(b"%PDF"):
+            # past the last Diario Castilla-La Mancha answers 200 with its home page (11 December 2026):
+            # a reply that isn't a PDF is a missing number, not a gap
+            misses += 1
+            if misses >= misses_end:
+                return
+            continue
         misses, fetched = 0, fetched + 1
         lines = _pdf_lines(raw)
         if not lines:
@@ -333,6 +343,13 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
                     return
                 continue
             ctx.gap("ri {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        if not raw.lstrip()[:5].startswith(b"%PDF"):
+            # past the last Diario Castilla-La Mancha answers 200 with its home page (11 December 2026):
+            # a reply that isn't a PDF is a missing number, not a gap
+            misses += 1
+            if misses >= misses_end:
+                return
             continue
         misses, fetched = 0, fetched + 1
         lines = _pdf_lines(raw)
