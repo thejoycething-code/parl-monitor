@@ -98,6 +98,18 @@ class NearTests(unittest.TestCase):
         self.assertIsNone(roster.resolve_near(self.M + [("k/b", "Cavero Alma", "Alejandro Enrique", None)],
                                               "CAWVERO ALWA, ALEJANDRO ENRIQUE"))   # two it could be
 
+    def test_a_question_takes_its_askers_key(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES "
+                     "('k/luque', 'congreso', 'Luque Ibarra, Ruth', '2021-2026')")
+        conn.execute("INSERT INTO pe_questions (question_key, chamber, askers, asker_keys) VALUES "
+                     "('congreso/PI 1/2024', 'congreso', '[\"Luque Ibarra, Ruth\"]', '[null]'), "
+                     "('congreso/PI 2/2024', 'congreso', '[\"Nadie, Nadie\"]', '[null]')")
+        self.assertEqual(roster.relink_questions(conn), (1, {"Nadie, Nadie"}))
+        self.assertEqual([tuple(r) for r in conn.execute("SELECT asker_keys FROM pe_questions ORDER BY 1")],
+                         [('["k/luque"]',), ("[null]",)])
+
     def test_never_a_second_row_for_the_same_member(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES "
