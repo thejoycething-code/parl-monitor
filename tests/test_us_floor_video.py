@@ -384,6 +384,9 @@ class MassachusettsNebraska(unittest.TestCase):
             uv.or_sitting("us-or-sen", day, lambda b: '{"errors": {"hasError": true, "message": "no"}}')
         self.assertEqual("https://m-download.invintus.com/4879615486/ab12_audio.mp3",
                          uv.hear_url("https://m-download.invintus.com/4879615486/ab12.mp4"))
+        for client in (uv.WI_CLIENT, "6361162879"):      # Wisconsin's and Arizona's archives keep the sound too
+            self.assertEqual("https://m-download.invintus.com/%s/ab12_audio.mp3" % client,
+                             uv.hear_url("https://m-download.invintus.com/%s/ab12.mp4" % client))
         ws = said("Thank you, Representative Wise. Further courtesies, Representative Scharf. Thank you, Mr. Speaker. "
                   + "I rise today to recognize it. " * 20)
         self.assertEqual(1, len(yt.turns_en(ws, "Anna Scharf", marker=uv.marker("us-or-house"))))

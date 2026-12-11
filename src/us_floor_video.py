@@ -402,8 +402,8 @@ def hear_url(url):
     m = re.match(r"(%svod/\d+-v2/)vod\.m3u8$" % re.escape(RI_HOME), url)
     if m:
         return m.group(1) + "1080p_audio.mp4"
-    m = re.match(r"(https://m-download\.invintus\.com/%s/\w+)\.mp4$" % OR_CLIENT, url)
-    if m:                               # Oregon's archive has each session's sound too
+    m = re.match(r"(https://m-download\.invintus\.com/\d+/\w+)\.mp4$", url)
+    if m:                               # Invintus keeps each session's sound too (Oregon, Wisconsin, Arizona)
         return m.group(1) + "_audio.mp3"
     if url.startswith(NJ_MEDIA):        # the smallest picture: only the sound is wanted
         return url.replace(".mp4/playlist.m3u8", "_360p.mp4/playlist.m3u8")
