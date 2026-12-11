@@ -624,7 +624,11 @@ def _apply_all(conn, summary, log):
                              "WHERE {1} LIMIT 1)".format(
                                  q(name), " AND ".join("{0} IS ?".format(q(c)) for c in cols)),
                              row)
-            _insert(conn, name, cols, up, "")
+            # A row both sides added, whole-row unique here (gaps, 11 December
+            # 2026: two French runs of one day logged the same gap, and the
+            # merge refused 911 amendment texts over it), is one row.
+            same = any(set(k) == set(cols) for k in unique_keys(conn, name))
+            _insert(conn, name, cols, up, "OR IGNORE" if same else "")
         summary["tables"] += 1
         summary["rows"] += _count(conn, up)
         summary["deletes"] += _count(conn, de) if mode != "rebuilt" else 0
