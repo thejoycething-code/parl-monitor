@@ -79,6 +79,10 @@ Spanish exit, some of which are dropped mid-handshake, so an occasional gap. Sar
 www.consregsardegna.it, answers the UK (consiglio.regione.sardegna.it is an old name). Piemonte's
 bills, arianna.cr.piemonte.it, answer the UK when requests are spaced.
 
+Puglia (giac.consiglio.puglia.it), Basilicata (atticonsiglio.consiglio.basilicata.it, https only), Friuli Venezia
+Giulia, Emilia-Romagna (demetra.regione.emilia-romagna.it) and Lombardia's council answer the UK directly and are
+now read: they had been left for robots.txt or their forms, not for a country block.
+
 No Tor exits: Argentina, Venezuela, Nicaragua.
 
 Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
