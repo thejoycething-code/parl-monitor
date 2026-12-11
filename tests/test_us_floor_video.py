@@ -2,6 +2,7 @@
 (src/us_floor_video.py, src/file_clips.us_heard_floor), on replies read 7 December 2026."""
 
 import datetime
+import json
 import os
 import unittest
 
@@ -327,6 +328,35 @@ class MassachusettsNebraska(unittest.TestCase):
                 self.assertEqual(1, len(yt.turns_en(ws, name, marker=mark)), name)
             for name in no:
                 self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
+
+    def test_oregon(self):
+        from src import es_youtube as yt
+        rows = [{"title": t, "startDateTime": "2026-02-18 " + h, "status": st, "videoDownload": "https://m/%s.mp4" % n}
+                for n, (t, h, st) in enumerate((("House Chamber Convenes 02/18/2026 1:00 PM", "13:00:00", "published"),
+                                                ("House Chamber Convenes 02/18/2026 10:00 AM", "10:00:00", "published"),
+                                                ("House Chamber Convenes 02/18/2026 4:00 PM", "16:00:00", "upcoming"),
+                                                ("House Committee On Rules 02/18/2026", "08:00:00", "published")))]
+        asked = []
+
+        def search(body):
+            asked.append(json.loads(body))
+            return json.dumps({"errors": {"hasError": False}, "data": rows})
+        day = datetime.date(2026, 2, 18)
+        self.assertEqual(["https://m/1.mp4", "https://m/0.mp4"], [u for u, _s, _t in uv.or_sitting("us-or-house", day, search)])
+        self.assertEqual([], uv.or_sitting("us-or-sen", day, search))
+        self.assertEqual("2026-02-18 00:00:00", asked[0]["startDateTime"])
+        with self.assertRaises(OSError):
+            uv.or_sitting("us-or-sen", day, lambda b: '{"errors": {"hasError": true, "message": "no"}}')
+        self.assertEqual("https://m-download.invintus.com/4879615486/ab12_audio.mp3",
+                         uv.hear_url("https://m-download.invintus.com/4879615486/ab12.mp4"))
+        ws = said("Thank you, Representative Wise. Further courtesies, Representative Scharf. Thank you, Mr. Speaker. "
+                  + "I rise today to recognize it. " * 20)
+        self.assertEqual(1, len(yt.turns_en(ws, "Anna Scharf", marker=uv.marker("us-or-house"))))
+        self.assertEqual([], yt.turns_en(ws, "Gina Wise", marker=uv.marker("us-or-house")))
+        ws = said("Additional courtesies recognized. Senator Weber. Good morning and thank you, Mr. President. "
+                  + "February is a month. " * 20)
+        self.assertEqual(1, len(yt.turns_en(ws, "Suzanne Weber", marker=uv.marker("us-or-sen"))))
+        self.assertEqual("us-or-sen", fc.named_country("clip Jo Smith in the Oregon Senate on 18 February"))
 
     def test_new_jersey(self):
         asked = []

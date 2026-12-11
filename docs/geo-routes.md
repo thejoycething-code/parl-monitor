@@ -101,8 +101,8 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
 - **Idaho**: tried and left (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
   (insession.idaho.gov) to GitHub, but an hour's sitting took 13 minutes to read there, and the House's chair
   calls members by seat ("Good Lady from 18"), so a speech can't be found by name.
-- **Oregon**: the list is on Invintus, which wants its player's key. The safety check refused using it;
-  Chris approved that key for Washington (TVW) only. Left until he says.
+- **Oregon**: wired without the relay. Chris approved the Invintus player's key on 11 December 2026, as for
+  Washington; the Legislature's event list and recordings there answer the UK (`src/us_floor_video.py`).
 - **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as
   for the New York Assembly. Left.
 

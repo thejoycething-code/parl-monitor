@@ -3832,7 +3832,10 @@ us-or-sen:
   name: Oregon Senate
   status: manual
   route: attached-file
-  host: as House
+  # Chris, 11 Dec 2026, decision card: player key as for Washington
+  fetch: us-floor-video
+  host: the Legislature's own Invintus archive (event list and MP4s, client 4879615486), heard on the Mini on
+    request and found where the member thanks the chair (src/us_floor_video.py)
   credit: 'Source: Oregon Senate'
   post_credit: 'Video: Oregon Senate'
   logo: true
@@ -3842,7 +3845,10 @@ us-or-house:
   name: Oregon House
   status: manual
   route: attached-file
-  host: oregonlegislature.gov / OLIS video (unverified)
+  # Chris, 11 Dec 2026, decision card: player key as for Washington
+  fetch: us-floor-video
+  host: the Legislature's own Invintus archive (event list and MP4s, client 4879615486), heard on the Mini on
+    request and found where the member thanks the chair (src/us_floor_video.py)
   credit: 'Source: Oregon House'
   post_credit: 'Video: Oregon House'
   logo: true

@@ -39,6 +39,9 @@ Measured 7 December 2026 (tests/fixtures/us_floor_video/).
     with start and length; Nebraska's archive has its own API. Nebraska asks that its video not be used for
     political purposes: the clip carries that warning. New Jersey's recordings (Wowza) refuse the UK too: their
     sound and their cut are made on the runner.
+  * Oregon (11 December 2026): the Legislature's own Invintus event list ("House Chamber Convenes ..."), asked with
+    the key its player carries (Chris, 11 December 2026: use it for Oregon as for Washington). It and the MP4s
+    answer the UK; each session's MP3 is what the Mini hears.
 """
 
 from __future__ import annotations
@@ -90,8 +93,12 @@ MA_FLOOR = {"us-ma-house": "House", "us-ma-sen": "Senate"}
 NJ = "https://www.njleg.state.nj.us"
 NJ_MEDIA = "https://5b73e41adb3b9.streamlock.net/archive/_definst_/"
 NJ_FLOOR = {"us-nj-sen": "S", "us-nj-asm": "A", "us-nj-house": "A"}
+OR_CLIENT = "4879615486"
+OR_SEARCH = "https://api.v3.invintus.com/v2/Search/general"
+OR_FLOOR = {"us-or-house": "House Chamber", "us-or-sen": "Senate Chamber"}
 NE = "https://video.legislature.ne.gov/api"
 HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
+          "us-or-house": "Oregon House of Representatives", "us-or-sen": "Oregon Senate",
           "us-ne": "Nebraska Legislature", "us-nj-sen": "New Jersey Senate",
           "us-nj-asm": "New Jersey General Assembly", "us-nj-house": "New Jersey General Assembly",
           "us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
@@ -258,6 +265,26 @@ def wi_sitting(cc, day, get, event=_wi_event):
     return out
 
 
+# --- Oregon (Invintus) ------------------------------------------------------------------------------------------
+
+def _or_search(body):
+    from src import tvw_video as tv
+    return tv._get(OR_SEARCH, body, tv.headers())
+
+
+def or_sitting(cc, day, search=_or_search):
+    """The Legislature's own event list, asked as its page's Invintus listing asks."""
+    d = day.isoformat()
+    doc = json.loads(search(json.dumps({"clientID": OR_CLIENT, "resultMax": 50, "resultPage": 1, "terms": "*",
+                                        "startDateTime": d + " 00:00:00", "stopDateTime": d + " 23:59:59"}).encode()))
+    if (doc.get("errors") or {}).get("hasError"):
+        raise OSError("Invintus: %s" % ((doc["errors"].get("message") or "")[:120]))
+    rows = [e for e in doc.get("data") or [] if (e.get("title") or "").startswith(OR_FLOOR[cc])
+            and (e.get("startDateTime") or "").startswith(d) and e.get("status") == "published"
+            and (e.get("videoDownload") or "").startswith("https://")]
+    return [(e["videoDownload"], None, e["title"]) for e in sorted(rows, key=lambda e: e["startDateTime"])]
+
+
 # --- Connecticut (CT-N) ----------------------------------------------------------------------------------------
 
 def ct_guess(day):
@@ -335,7 +362,7 @@ def ri_shows(page, cc, day):
 
 
 def mark_thanks(words, i):
-    """Massachusetts and New Jersey (heard 11 December 2026): the chair says little more than the name, and the
+    """Massachusetts, New Jersey and Oregon (heard 11 December 2026): the chair says little more than the name, and the
     member thanks the chair. "Mr. Cusack of Braintree. Thank you, Madam Speaker", "Senator Johnson. Thank you,
     Senate President", "Senator Stack, why do you rise? Thank you, ...": the name is looked for in the sentence
     before the thanks only. "The chair recognizes Ms. Gregoire of Marlboro" too. A member's closing thanks, which
@@ -346,7 +373,9 @@ def mark_thanks(words, i):
     if not (w(i) == "thank" and w(i + 1) == "you" and w(i + 2) in ("mr", "madam", "senate")
             and w(i + 3) in ("speaker", "president")):
         return None
-    b = 1
+    b = 1                               # "Senator Weber. Good morning and thank you, Mr. President"
+    while b <= 4 and w(i - b) in ("well", "good", "morning", "afternoon", "evening", "and"):
+        b += 1
     while b < 8 and i - b - 1 >= 0 and not (words[i - b - 1][1][-1:] in ".?!" and
                                             w(i - b - 1) not in ("mr", "ms", "mrs", "rep", "sen")):
         b += 1
@@ -359,7 +388,7 @@ def marker(cc):
     from src import es_youtube as yt
     if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
         return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
-    if cc in MA_FLOOR or cc in NJ_FLOOR:
+    if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR:
         return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
 
@@ -371,6 +400,9 @@ def hear_url(url):
     m = re.match(r"(%svod/\d+-v2/)vod\.m3u8$" % re.escape(RI_HOME), url)
     if m:
         return m.group(1) + "1080p_audio.mp4"
+    m = re.match(r"(https://m-download\.invintus\.com/%s/\w+)\.mp4$" % OR_CLIENT, url)
+    if m:                               # Oregon's archive has each session's sound too
+        return m.group(1) + "_audio.mp3"
     if url.startswith(NJ_MEDIA):        # the smallest picture: only the sound is wanted
         return url.replace(".mp4/playlist.m3u8", "_360p.mp4/playlist.m3u8")
     return url
@@ -484,6 +516,8 @@ def sitting(cc, day, get=_get):
         return az_sitting(cc, day, get)
     if cc in WI_FLOOR:
         return wi_sitting(cc, day, get)
+    if cc in OR_FLOOR:
+        return or_sitting(cc, day)
     if cc in CT_FLOOR:
         return ct_sitting(cc, day, get)
     if cc in RI_FLOOR:
