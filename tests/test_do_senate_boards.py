@@ -30,8 +30,9 @@ class BoardFileTest(unittest.TestCase):
         self.assertNotIn("sen/2026-07-22/127/003", boards)
 
     def test_each_board_fits_its_acta_box(self):
-        """The board's yes count is the acta's on every loaded vote, and no
-        listed name is missing from the day's roll calls."""
+        """The board's yes count is the acta's on every vote of 22 July 2026
+        (the sitting whose actas are fixtures), and no listed name is missing
+        from the day's roll calls."""
         boxes = {}
         for stem, num in (("2026-07-22-0126", "126"), ("2026-07-22-0127", "127")):
             a = acta(stem)
@@ -39,6 +40,8 @@ class BoardFileTest(unittest.TestCase):
             for v in a["votes"]:
                 boxes[tool.division_key("2026-07-22", num, v["n"])] = (v["yes"], rolled)
         for key, b in tool.load_boards().items():
+            if not key.startswith("sen/2026-07-22/"):
+                continue            # the Mini adds sittings every run
             yes, rolled = boxes[key]
             self.assertEqual(b["board_yes"], yes, key)
             for p in b["positions"]:

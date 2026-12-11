@@ -42,7 +42,7 @@
   {
    "t": 325.9,
    "board": "GGGG..G.GGG..GGGGYGGG.G..G..G.GG",
-   "tiles": "GGGG..G.GGG..GGGGYGGG...G..G.GGG.......................",
+   "tiles": "GGGG..G.GGG..GGGGYGGG...G..G.GGG.",
    "acta": "81",
    "vote": "001",
    "fit": 2
@@ -50,7 +50,7 @@
   {
    "t": 604.0,
    "board": "GGGG..G.GGG..GGGGGGGG.G.GGG.G.G.",
-   "tiles": "GGGG..G.GGG..GGGGGGGG..GGG.G.G.G.......................",
+   "tiles": "GGGG..G.GGG..GGGGGGGG..GGG.G.G.G.",
    "acta": "81",
    "vote": "002",
    "fit": 1
@@ -58,7 +58,7 @@
   {
    "t": 738.9,
    "board": "GGGG..GGGGY...GGGGGGG.G.GGG.G.G.",
-   "tiles": "GGGG..GGGGY...GGGGGGG..GGG.G.G.G.......................",
+   "tiles": "GGGG..GGGGY...GGGGGGG..GGG.G.G.G.",
    "acta": "81",
    "vote": "003",
    "fit": 2
@@ -66,12 +66,12 @@
   {
    "t": 1592.6,
    "board": "GGGG..GGGGY.G..GGGGGG.G.YGG.G.G.",
-   "tiles": "GGGG..GGGGY.G..GGGGGG..YGG.G.G.G......................."
+   "tiles": "GGGG..GGGGY.G..GGGGGG..YGG.G.G.G."
   },
   {
    "t": 1944.1,
    "board": "GGGG..GGGG..G..GG.G.G.G.GGG.G.G.",
-   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.......................",
+   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.",
    "acta": "81",
    "vote": "005",
    "fit": 2
@@ -79,7 +79,7 @@
   {
    "t": 2012.1,
    "board": "GGGG..GGGG..G..GG.G.G.G.GGG.G.G.",
-   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.......................",
+   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.",
    "acta": "81",
    "vote": "006",
    "fit": 2
@@ -87,7 +87,7 @@
   {
    "t": 2063.6,
    "board": "GGGG..GGGG..G..GG.G.G.G.GGG.G.G.",
-   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.......................",
+   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.",
    "acta": "81",
    "vote": "007",
    "fit": 2
@@ -95,7 +95,7 @@
   {
    "t": 2126.1,
    "board": "GGGG..GGGG..G..GG.G.G.G.GGG.G.G.",
-   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.......................",
+   "tiles": "GGGG..GGGG..G..GG.G.G..GGG.G.G.G.",
    "acta": "81",
    "vote": "008",
    "fit": 2
@@ -103,7 +103,7 @@
   {
    "t": 22204.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "009",
    "fit": 2
@@ -111,7 +111,7 @@
   {
    "t": 22264.4,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "010",
    "fit": 2
@@ -119,7 +119,7 @@
   {
    "t": 22300.4,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "011",
    "fit": 2
@@ -127,7 +127,7 @@
   {
    "t": 22333.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "012",
    "fit": 2
@@ -135,7 +135,7 @@
   {
    "t": 22362.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "013",
    "fit": 2
@@ -143,7 +143,7 @@
   {
    "t": 22414.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "014",
    "fit": 2
@@ -151,7 +151,7 @@
   {
    "t": 22453.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "015",
    "fit": 2
@@ -159,7 +159,7 @@
   {
    "t": 22496.9,
    "board": "GGGG.GG.GGG.GGGG.GG.....G.GGG..G",
-   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G........................",
+   "tiles": "GGGG.GG.GGG.GGGG.GG....G.GGG..G..",
    "acta": "81",
    "vote": "016",
    "fit": 2
