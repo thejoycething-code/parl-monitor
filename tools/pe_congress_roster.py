@@ -47,6 +47,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import functools
+import json
 import html
 import time
 import os
@@ -351,6 +352,40 @@ def relink(conn, period):
     return linked, left
 
 
+def relink_questions(conn, period=2021):
+    """The askers of the Congress's information requests (tools/pe_questions.py,
+    'congreso/PI ...': the 2021-2026 Congress's, stored on 9 December 2026, a
+    day before its roster). Returns (askers linked, names left)."""
+    if period != 2021:
+        return 0, set()
+    members = roster_index(conn, period)
+    linked, left, known = 0, set(), {}
+    for key, askers, keys in conn.execute(
+            "SELECT question_key, askers, asker_keys FROM pe_questions WHERE chamber='congreso' "
+            "AND asker_keys LIKE '%null%'").fetchall():
+        names, keys = json.loads(askers or "[]"), json.loads(keys or "[]")
+        if len(names) != len(keys):
+            continue
+        new = list(keys)
+        for i, name in enumerate(names):
+            if new[i] is not None:
+                continue
+            if name not in known:
+                known[name] = resolve(members, name) or resolve_near(members, name) or next(
+                    (k for a, k in ALIASES[period].items() if _key(name).startswith(a)
+                     and any(m[0] == k for m in members)), None)
+            new[i] = known[name]
+            if new[i]:
+                linked += 1
+            else:
+                left.add(name)
+        if new != keys:
+            conn.execute("UPDATE pe_questions SET asker_keys=? WHERE question_key=?",
+                         (json.dumps(new), key))
+    conn.commit()
+    return linked, left
+
+
 def pull_register(conn, client, period, today, budget_s=None, log=print):
     """The 2016 or 2020 Congress from the 2016-2021 register; (stored, gaps, finished)."""
     if period in FORMS:
@@ -479,6 +514,11 @@ def main(argv=None):
         linked, left = relink(conn, args.period)
         print("pe-congress-roster {0}: {1} vote(s) linked; {2} printed name(s) still unlinked".format(
             args.period, linked, len(left)))
+        n, unnamed = relink_questions(conn, args.period)
+        if n or unnamed:
+            print("pe-congress-roster {0}: {1} question asker(s) linked; {2} name(s) matched to "
+                  "none{3}".format(args.period, n, len(unnamed),
+                                   ": " + "; ".join(sorted(unnamed)[:20]) if unnamed else ""))
         if left:
             db.record_gap(conn, FEED, "{0} Congress: {1} printed name(s) match no member or more than one, "
                           "kept as printed: {2}".format(args.period, len(left),
