@@ -20,6 +20,7 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
                        recognised by the roster (esr_members) and the chair's and government's offices
     md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
                        copies only (WAYBACK_ONLY), thin (68 and 9 files)
+    vc                 the Corts Valencianes time out to us: the 5 Diaris of the XI the archive holds
 
 Each transcript is cut into speaker turns (src/esr_diario.py); a turn of the chair is never stored. A turn
 is classified on its own words, passage by passage (src/chamber_store.classify_speech, the Spanish list),
@@ -529,6 +530,10 @@ WAYBACK_ONLY = {
     "md": ("asambleamadrid.es", "domain", r"/(XIII-DS-\d{1,4})\.pdf$", r".*XIII-DS-[0-9]+\.pdf"),  # 68 of the XIII
     "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/", "prefix",
            r"/(Plen11\d{3,4})\.pdf$", None),                                       # 9 plenary files of the 11th
+    # 11 December 2026: the Corts Valencianes time out to us; the archive holds 5 Diaris of the XI (020, 460,
+    # 510, 720, 780), in Valencian or Spanish (one kept per number). obtenerPdfDSC (committees) is left out.
+    "vc": ("www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?", "prefix",
+           r"f_clave_dscv=XI(?:%20|\+|\s)+0*(\d{1,4})(?:&|$)", None),
 }
 
 
@@ -632,6 +637,7 @@ def catalonia(ctx):
 
 READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
            "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc"),
+           "vc": lambda ctx: wayback_only(ctx, "vc"),
            "ct": catalonia}
 
 

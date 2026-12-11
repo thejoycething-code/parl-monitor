@@ -218,6 +218,14 @@ class Reader(unittest.TestCase):
         self.assertEqual(len(Client.asked), 3)
         self.assertEqual(c.gaps, 0)
 
+    def test_valencia_wayback_one_per_number(self):
+        u = "https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv={0}%20%20000460&idioma={1}"
+        rows = [("20250101000000", u.format("XI", "ca_VA")), ("20250201000000", u.format("XI", "es_ES")),
+                ("20250301000000", u.format("X", "es_ES"))]
+        got = ch.wayback_items(rows, ch.WAYBACK_ONLY["vc"][2], "vc")
+        self.assertEqual([d for d, _ in got], ["vc:460"])
+        self.assertIn("20250201000000id_/", got[0][1])
+
     def test_a_home_page_instead_of_a_pdf_is_missing(self):
         class Client:
             asked = []
