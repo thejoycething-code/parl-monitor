@@ -54,7 +54,7 @@ a senator Openpolis names who matches no Senate key is 'SO:<Openpolis ID>'.
 
 THE REGIONAL COUNCILS (IT3, 12 October 2026). `it_reg_acts` holds the bills
 and motions of the councils with a usable source (tools/it_regions.py,
-docs/italy-regions-scope.md): Lombardia, Lazio, Campania, Toscana, Sardegna, Piemonte, Marche, Abruzzo and the Provincia
+docs/italy-regions-scope.md): Lombardia, Lazio, Campania, Toscana, Sardegna, Piemonte, Puglia, Marche, Abruzzo, Emilia-Romagna, Friuli Venezia Giulia, Basilicata and the Provincia
 autonoma di Trento. A council's own numbering is kept in the key, so a
 regional act never collides with a national reading. Where the source dates a
 status (Lombardia's committee and Aula votes) `status_date` is that date;

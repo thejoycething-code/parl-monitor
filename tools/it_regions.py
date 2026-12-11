@@ -73,6 +73,30 @@ search forms only).
        apart, and a page that never answers leaves the older bills for the
        next run. Motions live only in the council's script-driven document
        search, which did not answer.
+  pug  Puglia (11 December 2026). GIAC, the council's public acts system
+       (giac.consiglio.puglia.it): bills and motions, fifteen a page, one
+       walk per stage ("In itinere", "Esaminabile", "Concluso": the filter
+       is the only place a list says it). A long title is cut short in the
+       list. Only an act's own page is dated, so the fifteen newest bills'
+       pages are read; an older act is stored without a date.
+  bas  Basilicata (11 December 2026). The council's acts database
+       (atticonsiglio.consiglio.basilicata.it), one ASP.NET form: pressing a
+       type's link with "Tutti" results lists every bill or motion of the
+       legislature, with number, day received, title and stage. The list
+       cuts a title at some 100 characters, so the ten newest of each type
+       are opened for the whole one, which store_all then keeps. An act has
+       no address of its own: the link is the database's.
+  fvg  Friuli Venezia Giulia (11 December 2026). The council's search forms
+       (www.consiglio.regione.fvg.it/pagineinterne/Portale/): one search
+       lists every bill of the legislature with its whole title, one per
+       stage says which are where, and one per outcome lists the motions
+       (dated, titles cut at some 100 characters). The eight newest bills
+       are opened for their date, committee and own address.
+
+  emr  Emilia-Romagna (11 December 2026). Demetra, the council's database
+       (demetra.regione.emilia-romagna.it/al/): its search of "oggetti",
+       twenty a page, narrowed to bills and resolutions. Each row has the
+       number, type, full title, date, signatories and stage.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -134,8 +158,12 @@ REGIONS = {
     "abr": "Abruzzo",
     "sar": "Sardegna",
     "pie": "Piemonte",
+    "pug": "Puglia",
+    "bas": "Basilicata",
+    "fvg": "Friuli Venezia Giulia",
+    "emr": "Emilia-Romagna",
 }
-ORDER = ("lom", "laz", "cam", "pie", "tos", "sar", "mar", "abr", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -229,6 +257,86 @@ SAR_KINDS = {1253: ("PDL", "Proposta di legge"),
              1266: ("RIS", "Risoluzione")}
 SAR_PAGE = 100           # WordPress's most
 SAR_MAX_PAGES = 12
+
+
+# Puglia (11 December 2026): GIAC, the council's acts system, opening on the
+# legislature in progress. Each list is read once per "stato", the only place
+# it shows one.
+PUG_LEGISLATURE = "XII"
+PUG_HOST = "https://giac.consiglio.puglia.it"
+PUG_LISTS = (("progetti-legge", "pdl", (1, 2, 3)), ("mozioni", "moz", (1, 2, 3)))
+PUG_STATES = {1: "In itinere", 2: "Esaminabile", 3: "Concluso"}
+PUG_MAX_PAGES = 30
+PUG_DETAILS = 15         # newest bills whose own page is read for their date
+PUG_INTERVAL = 1.5
+
+
+# Basilicata (11 December 2026): the council's acts database, one ASP.NET
+# form. button -> (the key's kind, kind, label).
+BAS_LEGISLATURE, BAS_YEARS = "XII", "2024 - 2029"
+BAS_HOST = "atticonsiglio.consiglio.basilicata.it"
+BAS_URL = "https://" + BAS_HOST + "/AD_Elenco_Atti_Segreteria_Commissioni"
+BAS_FIELD = "ctl00$MainContent$"
+BAS_TYPES = (("PdL - PROPOSTA DI LEGGE", "pdl", "PDL", "Proposta di legge"),
+             ("DdL - DISEGNO DI LEGGE", "ddl", "DDL", "Disegno di legge"),
+             ("MO - MOZIONE", "moz", "MOZ", "Mozione"))
+# The council's own words for where an act is (C.C.P.: a standing committee).
+BAS_STATES = {"TRASMESSO A C.C.P.": "Trasmesso alla commissione",
+              "IN ATTESA TRASMISSIONE C.C.P.": "In attesa di trasmissione alla commissione",
+              "IN ATTESA IMMISSIONE O.D.G.": "In attesa di iscrizione all'ordine del giorno",
+              "TRASMESSO/A": "Trasmesso",
+              "FINE ATTO": "Concluso (fine atto)"}
+BAS_DETAILS = 10         # newest acts of each type opened for their full title
+BAS_INTERVAL = 1.5
+
+
+# Friuli Venezia Giulia (11 December 2026): the council's two search forms.
+# A bill's stage is only what the search can be asked for, so each stage is
+# asked for; one no stage claims is kept without one.
+FVG_LEGISLATURE = "XIII"
+FVG_HOST = "www.consiglio.regione.fvg.it"
+FVG_BASE = "https://" + FVG_HOST + "/pagineinterne/Portale/"
+FVG_BILLS = FVG_BASE + "IterLeggi/IterLeggiRicerca.aspx"
+FVG_LIST = FVG_BASE + "IterLeggi/IterLeggiLista.aspx"
+FVG_ACT = FVG_BASE + "IterLeggi/IterLeggiDettaglio.aspx?Leg=6&ID={0}"
+FVG_MOTIONS = FVG_BASE + "Attivita/AttiIndirizzoRicerca.aspx"
+FVG_FIELD = "ctl00$ContentPlaceHolder1$"
+# The search's own stages; "concluso" only where the bill's road is over,
+# which is how the rest of the monitor reads it.
+FVG_STAGES = {31: "presentato, in attesa di assegnazione", 1: "assegnato alla Commissione",
+              32: "in esame in Comitato ristretto", 9: "in esame in Commissione",
+              3: "esaminato in Commissione, in attesa della relazione",
+              43: "esaminato in Commissione, da iscrivere all'ordine del giorno",
+              8: "depositata la relazione della Commissione",
+              39: "iscritto all'ordine del giorno dell'Assemblea", 10: "in esame in Assemblea",
+              26: "rinviato in Commissione", 16: "legge approvata, da promulgare",
+              17: "legge approvata, in attesa di promulgazione",
+              42: "progetto nazionale approvato, trasmesso alle Camere",
+              2: "Concluso: assorbito in altro testo", 29: "Concluso: ritirato",
+              36: "Concluso: respinto", 18: "Concluso: legge promulgata e pubblicata",
+              24: "Concluso: progetto nazionale presentato alle Camere"}
+FVG_OUTCOMES = {"A": "Presentata, in attesa di esame", "B": "Approvata",
+                "C": "Conclusa: non approvata", "D": "Ritirata"}
+FVG_DETAILS = 8          # newest bills opened for their date, committee and address
+FVG_INTERVAL = 1.0
+
+
+# Emilia-Romagna (11 December 2026). Types of "oggetto": a bill of members, of
+# the Giunta, of the people, one for the national Parliament, a resolution.
+# Orders of the day hang on a bill and are left.
+EMR_LEGISLATURE = "XII"
+EMR_HOST = "demetra.regione.emilia-romagna.it"
+EMR_BASE = "https://" + EMR_HOST + "/al/"
+EMR_START = EMR_BASE + "form/?urn=er:assemblealegislativa:areaoggetti"
+EMR_TYPES = (12, 13, 14, 10, 24)
+EMR_QUERY = " OR ".join('microtipo:"{0}"'.format(n) for n in EMR_TYPES)
+EMR_FIRST = EMR_BASE + "hit-page?" + urllib.parse.urlencode({
+    "id_wgt": "query_iter", "fsel": "(" + EMR_QUERY + ")",
+    "fqry": "metaleg:12 AND (" + EMR_QUERY + ")", "src": 1, "src_f": 1})
+EMR_NEXT = EMR_BASE + "hit-page?id_wgt=query_iter&hlist=next&src=1&src_f=1"
+EMR_ACT = EMR_BASE + "articolo?urn=er:assemblealegislativa:iter:{0}-12"
+EMR_PAGE = 20
+EMR_INTERVAL = 1.0
 
 
 # --- small helpers -------------------------------------------------------------
@@ -787,10 +895,26 @@ def store_act(conn, a, res, today):
     return state
 
 
+def keep_what_was_opened(conn, a):
+    """What an earlier run read from the act's own page stays when today's
+    is only the list: its own address, and the whole of a title the list
+    cuts short ('... a tempo ...')."""
+    if a.get("url_is_list"):
+        old = conn.execute("SELECT url FROM it_reg_acts WHERE act_key=?", (a["key"],)).fetchone()
+        a["url"] = (old and old[0]) or a["url"]
+    t = re.sub(r"\s*\.\.\.$", "", a.get("title") or "")
+    if t == (a.get("title") or ""):
+        return
+    old = conn.execute("SELECT title FROM it_reg_acts WHERE act_key=?", (a["key"],)).fetchone()
+    if old and old[0] and len(old[0]) > len(t) and old[0].lstrip('“"').startswith(t.lstrip('“"')):
+        a["title"] = old[0]
+
+
 def store_all(conn, acts, tax, wl, today):
     """(read, on our ground, new, moved)."""
     n = ours = new = moved = 0
     for a in acts:
+        keep_what_was_opened(conn, a)
         res = classify(tax, wl, a)
         state = store_act(conn, a, res, today)
         n += 1
@@ -1012,7 +1136,389 @@ def fetch_piemonte(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Puglia ------------------------------------------------------------------
+
+def pug_url(path, state, page):
+    return "{0}/web/{1}?stato={2}&page={3}".format(PUG_HOST, path, state, page)
+
+
+def pug_pages(page):
+    """How many pages the list runs to."""
+    return max([int(n) for n in re.findall(r"[?&](?:amp;)?page=(\d+)", page or "")] + [1])
+
+
+def parse_puglia(page, prefix, state):
+    acts = []
+    for card in re.findall(r"<!--start card-->(.*?)<!--end card-->", page or "", re.S):
+        card = re.sub(r"<!--.*?-->", "", card, flags=re.S)
+        n = re.search(r"font-size: 1\.2rem;\">\s*(\d+)", card)
+        title = re.search(r'<h5 class="card-title">(.*?)</h5>', card, re.S)
+        url = re.search(r'href="([^"]*/web/timeline/\d+)"', card)
+        label = re.search(r'class="text-left"\s*>(.*?)</div>', card, re.S)
+        who = re.search(r"Proponenti:</span>(.*?)</p>", card, re.S)
+        lead = re.search(r'<span class="card-text">(comm-\w+)</span>\s*<span class="badge[^>]*>Capofila', card)
+        if not (n and title and url):
+            continue
+        n, label = n.group(1), text(label.group(1)) if label else None
+        kind = {"Disegno di Legge": "DDL", "Mozione": "MOZ"}.get(label, "PDL" if prefix == "pdl" else "MOZ")
+        acts.append({
+            "key": "pug/{0}/{1}-{2}".format(PUG_LEGISLATURE, prefix, n), "region": "pug", "kind": kind,
+            "legislature": PUG_LEGISLATURE, "number": n,
+            "label": "{0} n. {1}".format(label or "Progetto di legge", n),
+            "title": text(title.group(1)), "presented": None,
+            "status": PUG_STATES[state], "status_date": None,
+            "initiative": (text(who.group(1)) or None) if who else None,
+            "committee": "Commissione " + roman(int(lead.group(1)[5:])) if lead and lead.group(1)[5:].isdigit() else None,
+            "law": None, "subject": None, "url": url.group(1)})
+    return acts
+
+
+def parse_puglia_detail(page):
+    """The day the act reached the council."""
+    m = re.search(r"Data di arrivo</th>\s*<td>\s*(\d\d/\d\d/\d{4})", page or "")
+    return iso(m.group(1)) if m else None
+
+
+def fetch_puglia(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle("giac.consiglio.puglia.it", PUG_INTERVAL)
+    acts = []
+    for path, prefix, states in PUG_LISTS:
+        for state in states:
+            page = last = 1
+            while page <= min(last, PUG_MAX_PAGES):
+                if budget is not None and budget.exhausted():
+                    log(budget.disclose("Puglia pages", len(acts)))
+                    return acts, 1
+                got = client.get_text(pug_url(path, state, page), FEED,
+                                      "puglia-{0}-{1}-p{2}".format(prefix, state, page),
+                                      headers={"Accept": "text/html"})
+                last = max(last, pug_pages(got))
+                acts += parse_puglia(got, prefix, state)
+                page += 1
+    newest = sorted((a for a in acts if "/pdl-" in a["key"]), key=lambda a: -int(a["number"]))[:PUG_DETAILS]
+    for i, a in enumerate(newest):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Puglia bill pages", i))
+            return acts, 1
+        a["presented"] = parse_puglia_detail(client.get_text(
+            a["url"], FEED, "puglia-pdl-{0}".format(a["number"]), headers={"Accept": "text/html"}))
+    return acts, 0
+
+
+# --- Basilicata --------------------------------------------------------------
+
+def bas_form(page, target, argument=""):
+    """The page's own form, filled as it stands, with one of its links pressed."""
+    out = {}
+    for tag in re.findall(r'<input type="hidden"[^>]*>', page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name:
+            out[html.unescape(name.group(1))] = html.unescape(value.group(1)) if value else ""
+    out.update({BAS_FIELD + "DDLRisultati": "Tutti", BAS_FIELD + "DDLLegislatura": BAS_YEARS,
+                BAS_FIELD + "DDLStato": "", BAS_FIELD + "TxtRicerca": "",
+                "__EVENTTARGET": BAS_FIELD + target, "__EVENTARGUMENT": argument})
+    return out
+
+
+def bas_button(page, label):
+    """(the link's id, how many acts it says it holds) or (None, 0)."""
+    m = re.search(r'id="MainContent_(LnkTipoAtto\d+)"[^>]*>\s*' + re.escape(label) + r"\s*\[(\d+)\]",
+                  page or "")
+    return (m.group(1), int(m.group(2))) if m else (None, 0)
+
+
+def parse_basilicata(page):
+    """[(row, number, received, title, stage)] of the results table."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", (page or "").partition("indice_elenco")[2], re.S):
+        pick = re.search(r"Select\$(\d+)", row)
+        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if pick and len(cells) >= 8 and cells[3]:
+            out.append((pick.group(1), cells[3], iso(cells[5]), cells[6], cells[7]))
+    return out
+
+
+def bas_title(s):
+    """The heading without 'P.D.L.:' before it and its wrapping quotes."""
+    s = re.sub(r"^(?:P\.D\.L\.|D\.D\.L\.|MOZIONE|Mozione)\s*[:.]*\s*", "", s or "").strip()
+    s = re.sub(r"^avente ad oggetto\s*:\s*", "", s, flags=re.I)
+    m = re.match(r'^[“"]([^“”"]*)[”"][\s.]*$', s)
+    return (m.group(1) if m else s).strip()
+
+
+def parse_basilicata_detail(page):
+    """{field: text} of an opened act ('Oggetto', 'Proponente', 'LRN'...)."""
+    return {m.group(1): text(m.group(2)) for m in
+            re.finditer(r'id="MainContent_LblDettaglio(\w+)"[^>]*>(.*?)</span>', page or "", re.S)}
+
+
+def fetch_basilicata(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(BAS_HOST, BAS_INTERVAL)
+    start = client.get_text(BAS_URL, FEED, "basilicata-index", headers={"Accept": "text/html"})
+    acts = []
+    for label, prefix, kind, name in BAS_TYPES:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Basilicata lists", len(acts)))
+            return acts, 1
+        button, said = bas_button(start, label)
+        if not button:
+            raise ValueError("Basilicata: no '{0}' in the form".format(label))
+        page = client.post_form(BAS_URL, bas_form(start, button), FEED,
+                                "basilicata-" + prefix, archive=True) if said else ""
+        rows = parse_basilicata(page)
+        if len(rows) != said:
+            raise ValueError("Basilicata: {0} of {1} {2}".format(len(rows), said, label))
+        got = {}
+        for pick, n, received, title, stage in rows:
+            key = "bas/{0}/{1}-{2}".format(BAS_LEGISLATURE, prefix, n.lower().replace("/", "-"))
+            # A number used twice stays two acts.
+            key = key if key not in got else "{0}-{1}".format(key, received)
+            got[key] = (pick, {
+                "key": key, "region": "bas", "kind": kind, "legislature": BAS_LEGISLATURE,
+                "number": n, "label": "{0} n. {1}".format(name, n), "title": bas_title(title),
+                "presented": received, "status": BAS_STATES.get(stage, stage.capitalize() or None),
+                "status_date": None, "initiative": "Giunta regionale" if kind == "DDL" else None,
+                "committee": None, "law": None, "subject": None, "url": BAS_URL})
+        acts += [a for _, a in got.values()]
+        newest = sorted(got.values(), key=lambda pa: pa[1]["presented"] or "", reverse=True)[:BAS_DETAILS]
+        for pick, a in newest:
+            if budget is not None and budget.exhausted():
+                log(budget.disclose("Basilicata acts opened", len(acts)))
+                return acts, 1
+            d = parse_basilicata_detail(client.post_form(
+                BAS_URL, bas_form(page, "GVElenco", "Select$" + pick), FEED,
+                a["key"].replace("/", "-"), archive=True))
+            if d.get("AttoNumero") != a["number"]:
+                continue
+            a["title"] = bas_title(d.get("Oggetto")) or a["title"]
+            a["initiative"] = "; ".join(x.strip() for x in (d.get("Proponente") or "").split(";")
+                                        if x.strip()) or a["initiative"]
+            a["committee"] = ", ".join("Commissione " + roman(i) for i in range(1, 6)
+                                       if d.get("Commissione%d" % i) == "SI") or None
+    return acts, 0
+
+
+# --- Friuli Venezia Giulia ----------------------------------------------------
+
+def fvg_form(page, press=None, target="", **chosen):
+    """An ASP.NET form as it stands, with one button or link pressed and
+    the fields named in `chosen` set."""
+    out = {}
+    for tag in re.findall(r"<input[^>]*>", page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name and re.search(r'type="(?:hidden|text|date)"', tag):
+            out[html.unescape(name.group(1))] = html.unescape(value.group(1)) if value else ""
+    for name, options in re.findall(r'<select(?![^>]*multiple)[^>]*name="([^"]*)"[^>]*>(.*?)</select>',
+                                    page or "", re.S):
+        pick = (re.search(r'selected="selected"[^>]*value="([^"]*)"', options) or
+                re.search(r'value="([^"]*)"', options))
+        out[html.unescape(name)] = html.unescape(pick.group(1)) if pick else ""
+    out.update({FVG_FIELD + k: v for k, v in chosen.items()})
+    out.update({"__EVENTTARGET": target, "__EVENTARGUMENT": ""})
+    if press:
+        out[FVG_FIELD + press] = "Ricerca"
+    return out
+
+
+def fvg_found(page):
+    """How many acts the search says it found."""
+    m = re.search(r"Sono stati trovati (\d+)", page or "")
+    return int(m.group(1)) if m else 0
+
+
+def parse_fvg(page):
+    """[(link, key, act)] of a list of bills."""
+    out = []
+    for m in re.finditer(r'ctrl(\d+)\$LkBlinkDettaglio[^>]*>(.*?)</a>.*?LblNumero_\d+">(?:N°)?\s*([^<]+)</span>'
+                         r'.*?LblTipoProgetto_\d+">([^<]+)</span>', page or "", re.S):
+        row, title, n, kind = m.group(1), text(m.group(2)), text(m.group(3)), text(m.group(4))
+        # Bills for the national Parliament run on numbers of their own.
+        prefix = "pln" if "nazionale" in kind else "pdl"
+        law = re.search(r"anno=(\d{4})\D+?legge=(\d+)", page[m.end():].partition("</tr>")[0])
+        out.append(("{0}LVlistaRisultati$ctrl{1}$LkBlinkDettaglio".format(FVG_FIELD, row), {
+            "key": "fvg/{0}/{1}-{2}".format(FVG_LEGISLATURE, prefix, n), "region": "fvg",
+            "kind": {"pln": "PLN"}.get(prefix, "DDL" if kind.startswith("Disegno") else "PDL"),
+            "legislature": FVG_LEGISLATURE, "number": n, "label": "{0} n. {1}".format(kind, n),
+            "title": title, "presented": None, "status": None, "status_date": None,
+            "initiative": "Giunta regionale" if kind.startswith("Disegno") else None,
+            "committee": None, "law": "l.r. {0}/{1}".format(law.group(2), law.group(1)) if law else None, "subject": None, "url": FVG_BILLS, "url_is_list": True}))
+    return out
+
+
+def parse_fvg_detail(page):
+    """(number, presented, by, committee, address) of an opened bill."""
+    body = text(page)
+    who = re.search(r"PRESENTAT\w+ IL (\d\d/\d\d/\d{4})(?: DA (.*?))?\s+(?:\d+\S*\.pdf|ASSEGNAZIONE|NOTE|Vedi inoltre)", body)
+    n = re.search(r'tipoenumero">[^<]*<b>\s*([\w-]+)\s*</b>', page or "")
+    com = re.search(r"ASSEGNAZIONE ALLA COMMISSIONE ([IVX]+)", body)
+    i = re.search(r"IterLeggiDettaglio\.aspx\?(?:Leg=6&(?:amp;)?ID=(\d+)|ID=(\d+)&(?:amp;)?Leg=6)", page or "")
+    return (n.group(1) if n else None, iso(who.group(1)) if who else None,
+            (who.group(2) or None) if who else None, "Commissione " + com.group(1) if com else None,
+            FVG_ACT.format(i.group(1) or i.group(2)) if i else None)
+
+
+def parse_fvg_motions(page, outcome):
+    acts = []
+    for m in re.finditer(r"Data presentazione\s*(?:<[^>]*>\s*)*(\d\d/\d\d/\d{4}).*?"
+                         r'attiIndirizzoDettaglio_\d+"[^>]*>\s*(\d+) - (.*?)</a>', page or "", re.S):
+        n = m.group(2)
+        acts.append({"key": "fvg/{0}/moz-{1}".format(FVG_LEGISLATURE, n), "region": "fvg", "kind": "MOZ",
+                     "legislature": FVG_LEGISLATURE, "number": n, "label": "Mozione n. " + n,
+                     "title": text(m.group(3)), "presented": iso(m.group(1)), "status": outcome,
+                     "status_date": None, "initiative": None, "committee": None, "law": None,
+                     "subject": None, "url": FVG_MOTIONS})
+    return acts
+
+
+def fetch_friuli(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(FVG_HOST, FVG_INTERVAL)
+
+    def spent(what, n):
+        if budget is None or not budget.exhausted():
+            return False
+        log(budget.disclose("Friuli Venezia Giulia " + what, n))
+        return True
+    start = client.get_text(FVG_BILLS, FEED, "friuli-ricerca", headers={"Accept": "text/html"})
+    page = client.post_form(FVG_BILLS, fvg_form(start, "btnIterCerca"), FEED, "friuli-pdl", archive=True)
+    rows = parse_fvg(page)
+    if not rows or len(rows) != fvg_found(page):
+        raise ValueError("Friuli Venezia Giulia: {0} of {1} bills".format(len(rows), fvg_found(page)))
+    bills = {a["key"]: a for _, a in rows}
+    for code, stage in FVG_STAGES.items():
+        if spent("stages", code):
+            return [], 1          # stages half read would call the rest moved
+        got = client.post_form(FVG_BILLS, fvg_form(start, "btnIterCerca", LB_stato_iter=str(code)),
+                               FEED, "friuli-stato-{0}".format(code), archive=True)
+        for _, a in parse_fvg(got):
+            if a["key"] in bills:
+                bills[a["key"]]["status"] = stage[0].upper() + stage[1:]
+    acts = list(bills.values())
+    if spent("motions", len(acts)):
+        return acts, 1
+    start = client.get_text(FVG_MOTIONS, FEED, "friuli-mozioni", headers={"Accept": "text/html"})
+    for code, outcome in FVG_OUTCOMES.items():
+        if spent("motions", len(acts)):
+            return acts, 1
+        acts += parse_fvg_motions(client.post_form(
+            FVG_MOTIONS, fvg_form(start, "btnAtti", DD_tipoatto="1", DD_stato_atto=code), FEED,
+            "friuli-mozioni-" + code.lower(), archive=True), outcome)
+    newest = sorted(rows, key=lambda ra: -int(re.match(r"\d*", ra[1]["number"]).group(0) or 0))[:FVG_DETAILS]
+    for i, (link, a) in enumerate(newest):
+        if spent("bills opened", i):
+            return acts, 1
+        n, day, who, committee, url = parse_fvg_detail(client.post_form(
+            FVG_LIST, fvg_form(page, target=link), FEED, a["key"].replace("/", "-"), archive=True))
+        if n != a["number"]:
+            continue
+        a.update(presented=day, committee=committee, initiative=who or a["initiative"])
+        if url:
+            a.update(url=url, url_is_list=False)
+    return acts, 0
+
+
+# --- Emilia-Romagna ----------------------------------------------------------
+
+def emr_found(page):
+    m = re.search(r"ha prodotto <b>(\d+)</b>", page or "")
+    return int(m.group(1)) if m else 0
+
+
+def emr_stage(marks):
+    """The act's stage from the two marks the list draws (committee, Aula)."""
+    said = " | ".join(marks)
+    if said.startswith("Chiuso"):
+        how = re.search(r"con esito (\w+)", said)
+        return "Concluso" + (" con esito " + how.group(1) if how else "")
+    if "discusso in aula" in said.replace("non discusso in aula", ""):
+        return "In discussione in Assemblea"
+    if "discusso in commissione" in said.replace("non discusso in commissione", ""):
+        return "In esame in Commissione"
+    return "Presentato" if said else None
+
+
+def parse_emr(page):
+    acts = []
+    for block in (page or "").split('<div class="tabledivhitlement"')[1:]:
+        head = re.search(r"<h3>\s*Oggetto num\. (\d+) - (.*?)</h3>", block, re.S)
+        kind = re.search(r"Tipo Oggetto: ([^<]+)<", block)
+        if not head or not kind:
+            continue
+        n, kind = head.group(1), text(kind.group(1))
+        said, _, who = head.group(2).partition("A firma de")
+        said = text(said)
+        day = re.search(r"\(\s*(\d\d) (\d\d) (\d\d)\s*\)\s*\.?$", said)
+        who = text(who.partition(":")[2])
+        bill = kind.startswith("Progetto")
+        title = said[:day.start()].strip() if day else said
+        if bill:
+            # 'Progetto di legge d'iniziativa Giunta recante: "Title". (Delibera di Giunta n. ...)'
+            quoted = re.search(r'recante:?\s*["“](.+)["”]', title)
+            title = quoted.group(1) if quoted else title
+        state = emr_stage(list(dict.fromkeys(re.findall(r'title="((?:Aperto|Chiuso)[^"]*)"', block))))
+        prefix = "ris" if not bill else "pdl"
+        # The Giunta's bills carry no date: the day the bill was entered.
+        entered = re.search(r"Iscrizione(?: e assegnazione alla Commissione Referente: ([IVX]+))?[^<]*"
+                            r"\bdel (\d\d/\d\d/\d{4})", block)
+        acts.append({
+            "key": "emr/{0}/{1}-{2}".format(EMR_LEGISLATURE, prefix, n), "region": "emr",
+            "kind": ("RIS" if not bill else "PLN" if "camere" in kind.lower() else
+                     "DDL" if "Giunta" in kind else "PDL"),
+            "legislature": EMR_LEGISLATURE, "number": n,
+            "label": "{0} n. {1}".format("Progetto di legge" if bill else "Risoluzione", n), "title": title,
+            "presented": ("20{2}-{1}-{0}".format(*day.groups()) if day else
+                          iso(entered.group(2)) if entered else None),
+            "status": state, "status_date": None,
+            "initiative": ("Giunta regionale" if "Giunta" in kind and bill else who or
+                           ("Iniziativa popolare" if "popolare" in kind else None)),
+            "committee": "Commissione " + entered.group(1) if entered and entered.group(1) else None, "law": None, "subject": None, "url": EMR_ACT.format(n)})
+    return acts
+
+
+def fetch_emilia(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(EMR_HOST, EMR_INTERVAL)
+    jar = {}
+
+    def get(url, slug):
+        """The search remembers where it is by session, like a browser's."""
+        headers = {"Accept": "text/html"}
+        if jar:
+            headers["Cookie"] = "; ".join(k + "=" + v for k, v in jar.items())
+        page = client.get_text(url, FEED, slug, headers=headers)
+        for line in getattr(client, "last_set_cookies", None) or []:
+            name, _, value = line.split(";", 1)[0].partition("=")
+            jar[name.strip()] = value
+        return page
+    get(EMR_BASE + "home", "emilia-home")
+    get(EMR_START, "emilia-oggetti")
+    page = get(EMR_FIRST, "emilia-p01")
+    total, acts = emr_found(page), {a["key"]: a for a in parse_emr(page)}
+    # More than these types hold: the narrowing was not applied.
+    if not acts or total > 2500:
+        raise ValueError("Emilia-Romagna: {0} acts on the first page of {1}".format(len(acts), total))
+    for n in range(2, -(-total // EMR_PAGE) + 1):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Emilia-Romagna acts", len(acts)))
+            return list(acts.values()), 1
+        page = get(EMR_NEXT, "emilia-p{0:02d}".format(n))
+        new = [a for a in parse_emr(page) if a["key"] not in acts]
+        if not new or emr_found(page) != total:
+            break
+        acts.update((a["key"], a) for a in new)
+    if len(acts) < total:
+        log("  [gap] Emilia-Romagna: {0} of {1} acts given".format(len(acts), total))
+        return list(acts.values()), 1
+    return list(acts.values()), 0
+
+
+FETCH = {"emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

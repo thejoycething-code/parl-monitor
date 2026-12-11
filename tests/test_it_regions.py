@@ -20,10 +20,12 @@ No network.
 
 import json
 import os
+import re
 import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -492,6 +494,192 @@ class PiemonteTests(unittest.TestCase):
             R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)]))
         acts, gaps = R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)] + [(u, page) for u in pages]))
         self.assertEqual((len(acts), gaps), (36, 0))
+
+
+class PugliaTests(unittest.TestCase):
+    def test_a_bill_list(self):
+        page = fixture("puglia_pdl.html")
+        self.assertEqual(R.pug_pages(page), 22)
+        acts = by_key(R.parse_puglia(page, "pdl", 1))
+        self.assertEqual(sorted(acts), ["pug/XII/pdl-317", "pug/XII/pdl-318", "pug/XII/pdl-319"])
+        a = acts["pug/XII/pdl-319"]
+        self.assertEqual((a["kind"], a["label"], a["status"], a["initiative"], a["committee"], a["url"]),
+                         ("PDL", "Proposta di Legge n. 319", "In itinere", "Lanotte", "Commissione III",
+                          "https://giac.consiglio.puglia.it/web/timeline/2851"))
+        self.assertTrue(a["title"].startswith("Puglia DonnaTech"))
+        self.assertEqual((acts["pug/XII/pdl-317"]["kind"], acts["pug/XII/pdl-317"]["initiative"]),
+                         ("DDL", "Giunta regionale"))
+
+    def test_a_concluded_motion(self):
+        from src import country_home as ch
+        a = R.parse_puglia(fixture("puglia_moz.html"), "moz", 3)[0]
+        self.assertEqual((a["key"], a["kind"], a["initiative"]), ("pug/XII/moz-109", "MOZ", "Scatigna"))
+        self.assertTrue(ch._CLOSED.search(a["status"]))
+
+    def test_every_stage_is_walked_and_the_newest_bills_dated(self):
+        bills = re.sub(r"page=\d+", "page=1", fixture("puglia_pdl.html"))
+        detail = fixture("puglia_detail.html")
+        pages = [(R.pug_url(path, st, 1), bills if (prefix, st) == ("pdl", 1) else "")
+                 for path, prefix, states in R.PUG_LISTS for st in states]
+        pages += [(a["url"], detail) for a in R.parse_puglia(bills, "pdl", 1)]
+        acts, gaps = R.fetch_puglia(FakeClient(pages))
+        self.assertEqual((len(acts), gaps), (3, 0))
+        self.assertEqual({a["presented"] for a in acts}, {"2026-11-11"})
+
+
+class BasilicataTests(unittest.TestCase):
+    class Client(FakeClient):
+        def post_form(self, url, fields, feed, slug, **kw):
+            self.posts = getattr(self, "posts", []) + [(fields["__EVENTTARGET"], fields["__EVENTARGUMENT"])]
+            return fixture("basilicata_detail.html" if "GVElenco" in fields["__EVENTTARGET"]
+                           else "basilicata_pdl.html")
+
+    def test_the_bills_and_their_whole_titles(self):
+        client = self.Client([(R.BAS_URL, fixture("basilicata_index.html"))])
+        acts, gaps = R.fetch_basilicata(client)
+        self.assertEqual(gaps, 0)
+        self.assertEqual(client.posts[0], ("ctl00$MainContent$LnkTipoAtto12", ""))
+        acts = by_key(acts)
+        self.assertEqual(sorted(acts), ["bas/XII/pdl-%d" % n for n in (181, 182, 183)])
+        a = acts["bas/XII/pdl-182"]
+        self.assertEqual(a["title"], "Nuovo sistema della mobilità della Basilicata per l’accessibilità, "
+                                     "la sostenibilità e la coesione territoriale")
+        self.assertEqual((a["label"], a["presented"], a["status"], a["committee"]),
+                         ("Proposta di legge n. 182", "2026-12-02", "Trasmesso alla commissione",
+                          "Commissione II, Commissione III"))
+        self.assertTrue(a["initiative"].startswith("CIFARELLI R.; LACORAZZA P."))
+        # the opened page is another act's: its words are not borrowed
+        self.assertTrue(acts["bas/XII/pdl-183"]["title"].startswith("Istituzione del Servizio di Psicologo"))
+
+    def test_a_short_list_is_an_error_not_a_reading(self):
+        index = fixture("basilicata_index.html").replace("[3]", "[182]")
+        with self.assertRaises(ValueError):
+            R.fetch_basilicata(self.Client([(R.BAS_URL, index)]))
+
+    def test_an_ended_act_is_closed(self):
+        from src import country_home as ch
+        self.assertTrue(ch._CLOSED.search(R.BAS_STATES["FINE ATTO"]))
+
+    def test_a_cut_title_never_replaces_the_whole_one(self):
+        conn = db.init_db(db.connect(":memory:"))
+        tax = R.filt.load_taxonomy(R.TAXONOMY_IT, country="it")
+        act = dict(R.parse_puglia(fixture("puglia_pdl.html"), "pdl", 1)[0], title="Nuovo sistema della mobilità")
+        for title, kept in (("Nuovo sistema della mobilità", "Nuovo sistema della mobilità"),
+                            ("“Nuovo sistema della mob ...", "Nuovo sistema della mobilità"),
+                            ("Un altro titolo ...", "Un altro titolo ...")):
+            R.store_all(conn, [dict(act, title=title)], tax, R.empty_watchlist(), "2026-12-11")
+            self.assertEqual(conn.execute("SELECT title FROM it_reg_acts").fetchone()[0], kept)
+
+
+class EmiliaTests(unittest.TestCase):
+    class Client(FakeClient):
+        last_set_cookies = ["demetra=abc; path=/; HttpOnly"]
+
+        def get_text(self, url, feed, slug, **kw):
+            self.sent = getattr(self, "sent", []) + [(kw.get("headers") or {}).get("Cookie")]
+            return super().get_text(url, feed, slug)
+
+    def client(self, second=None):
+        return self.Client([(R.EMR_BASE + "home", ""), (R.EMR_START, ""), (R.EMR_FIRST, fixture("emilia_p1.html")),
+                            (R.EMR_NEXT, fixture("emilia_p2.html") if second is None else second)])
+
+    def fetch(self, client):
+        with mock.patch.object(R, "EMR_PAGE", 3):
+            acts, gaps = R.fetch_emilia(client, log=lambda m: None)
+        return by_key(acts), gaps
+
+    def test_bills_and_resolutions(self):
+        from src import country_home as ch
+        client = self.client()
+        acts, gaps = self.fetch(client)
+        self.assertEqual(gaps, 0)
+        self.assertEqual(client.sent, [None, "demetra=abc", "demetra=abc", "demetra=abc"])
+        self.assertEqual(sorted(acts), ["emr/XII/pdl-138", "emr/XII/pdl-1406",
+                                        "emr/XII/pdl-2663", "emr/XII/pdl-3743", "emr/XII/ris-3838"])
+        a = acts["emr/XII/pdl-3743"]
+        self.assertEqual((a["kind"], a["title"], a["presented"], a["initiative"], a["committee"], a["status"]),
+                         ("DDL", "Sostegno alla natalità e alla genitorialità", "2026-11-25", "Giunta regionale",
+                          "Commissione V", "In esame in Commissione"))
+        a = acts["emr/XII/pdl-2663"]
+        self.assertTrue(a["title"].endswith("in materia di suicidio medicalmente assistito"))
+        self.assertEqual((a["presented"], a["status"]), ("2026-06-05", "Concluso con esito positivo"))
+        self.assertTrue(ch._CLOSED.search(a["status"]))
+        a = acts["emr/XII/ris-3838"]
+        self.assertEqual((a["kind"], a["presented"], a["initiative"], a["status"]),
+                         ("RIS", "2026-12-09", "Pulitanò, Marcello, Arletti", "Presentato"))
+        self.assertEqual(acts["emr/XII/pdl-1406"]["kind"], "PLN")
+        self.assertEqual(acts["emr/XII/pdl-138"]["status"], "In discussione in Assemblea")
+
+    def test_a_lost_session_is_a_gap(self):
+        acts, gaps = self.fetch(self.client(second=fixture("emilia_p1.html")))
+        self.assertEqual((len(acts), gaps), (3, 1))
+
+    def test_an_unnarrowed_search_is_an_error(self):
+        client = self.client()
+        client.pages[2] = (R.EMR_FIRST, fixture("emilia_p1.html").replace("<b>5<", "<b>103095<"))
+        with self.assertRaises(ValueError):
+            R.fetch_emilia(client)
+
+
+class FriuliTests(unittest.TestCase):
+    class Client(FakeClient):
+        def post_form(self, url, fields, feed, slug, **kw):
+            self.posts = getattr(self, "posts", []) + [fields]
+            stage = fields.get(R.FVG_FIELD + "LB_stato_iter") or "0"
+            if url == R.FVG_MOTIONS:
+                return fixture("friuli_moz.html") if fields[R.FVG_FIELD + "DD_stato_atto"] == "C" else ""
+            if url == R.FVG_LIST:
+                return fixture("friuli_detail.html")
+            return {"0": fixture("friuli_pdl.html"), "18": fixture("friuli_stato18.html")}.get(stage, "")
+
+    def client(self):
+        return self.Client([(R.FVG_BILLS, fixture("friuli_ricerca.html")), (R.FVG_MOTIONS, "")])
+
+    def test_bills_stages_and_motions(self):
+        from src import country_home as ch
+        client = self.client()
+        acts, gaps = R.fetch_friuli(client)
+        self.assertEqual(gaps, 0)
+        self.assertEqual((client.posts[0]["__VIEWSTATE"], client.posts[0][R.FVG_FIELD + "btnIterCerca"]),
+                         ("abc=", "Ricerca"))
+        acts = by_key(acts)
+        self.assertEqual(sorted(acts), ["fvg/XIII/moz-101", "fvg/XIII/moz-6", "fvg/XIII/pdl-108", "fvg/XIII/pdl-7",
+                                        "fvg/XIII/pdl-82", "fvg/XIII/pln-13", "fvg/XIII/pln-7"])
+        a = acts["fvg/XIII/pdl-82"]
+        self.assertEqual(a["status"], "Concluso: legge promulgata e pubblicata")
+        self.assertEqual(a["law"], "l.r. 13/2026")
+        self.assertTrue(ch._CLOSED.search(a["status"]))
+        self.assertIn("suicidio medicalmente assistito", acts["fvg/XIII/pdl-7"]["title"])
+        self.assertIsNone(acts["fvg/XIII/pdl-7"]["law"])      # the law is the row's own
+        m = acts["fvg/XIII/moz-6"]
+        self.assertEqual((m["kind"], m["label"], m["status"]), ("MOZ", "Mozione n. 6", "Conclusa: non approvata"))
+        self.assertTrue(m["title"].startswith("Fine vita"))
+        self.assertTrue(m["presented"])
+
+    def test_the_newest_are_opened(self):
+        a = by_key(R.fetch_friuli(self.client())[0])
+        n = a["fvg/XIII/pdl-108"]
+        self.assertEqual((n["presented"], n["committee"], n["initiative"], n["url"], n["url_is_list"]),
+                         ("2026-12-03", "Commissione III", "Giunta regionale", R.FVG_ACT.format(2085), False))
+        # the page that came back was another bill's: not borrowed
+        self.assertIsNone(a["fvg/XIII/pdl-82"]["presented"])
+
+    def test_a_short_list_is_an_error_not_a_reading(self):
+        client = self.client()
+        real = client.post_form
+        client.post_form = lambda *a, **k: real(*a, **k).replace("trovati 5", "trovati 123")
+        with self.assertRaises(ValueError):
+            R.fetch_friuli(client)
+
+    def test_an_opened_address_is_kept(self):
+        conn = db.init_db(db.connect(":memory:"))
+        tax = R.filt.load_taxonomy(R.TAXONOMY_IT, country="it")
+        act = by_key(R.fetch_friuli(self.client())[0])["fvg/XIII/pdl-108"]
+        R.store_all(conn, [dict(act)], tax, R.empty_watchlist(), "2026-12-11")
+        R.store_all(conn, [dict(act, url=R.FVG_BILLS, url_is_list=True, presented=None, committee=None)],
+                    tax, R.empty_watchlist(), "2026-12-12")
+        row = conn.execute("SELECT url, presented, committee FROM it_reg_acts").fetchone()
+        self.assertEqual(tuple(row), (R.FVG_ACT.format(2085), "2026-12-03", "Commissione III"))
 
 
 class SardegnaTests(unittest.TestCase):
