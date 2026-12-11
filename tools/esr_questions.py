@@ -108,7 +108,9 @@ CT_AJAX = "https://www.parlament.cat/ext/wwv_flow.ajax"
 CT_ITEM = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/expedient?p15_num_expedient={num}"
            "&p15_branch=10&clear=15")
 CT_KINDS = {"314-": "written", "310-": "oral", "311-": "oral-committee"}
-CT_LIMIT = 200
+CT_LIMIT = 50          # 200 a page timed out (11 December 2026); 50 answers in seconds
+CT_WAITS = (8, 20, 40)  # seconds before each further try at one page
+CT_MISSES = 3          # pages of a type missed in a row before the type is left
 
 MONTHS = esr_diario.MONTHS
 
@@ -129,6 +131,7 @@ class Ctx:
         self.budget, self.pages, self.max_items, self.dry_run, self.log = budget, pages, max_items, dry_run, log
         self.listed = self.kept = self.items = self.gaps = self.left = 0
         self._fetched = {}
+        self.sleep = time.sleep
 
     def gap(self, detail):
         self.gaps += 1
@@ -651,34 +654,70 @@ def parse_as_item(page):
     return asker, party, "{0}-{1}-{2}".format(d.group(3), d.group(2), d.group(1)) if d else None
 
 
+AS_RENEWALS = 3       # fresh sessions for one page before it is a gap
+
+
+def as_error(page):
+    """agoranet's own error page (200 OK): what an expired session answers to any request."""
+    return bool(re.search(r"JGPA\s*-\s*Error", page or ""))
+
+
 def asturias(ctx, leg=AS_LEG):
-    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie)."""
+    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie).
+    The session ends after about a quarter of an hour (11 December 2026: page 163 of 461 was its error
+    page, read as the end of the list): an error page opens a new one, repeats the search and asks again."""
+    cookie = {}
+
+    def get(url, slug):
+        return ctx.client.get_text(url, FEED, slug, fallback_encoding="latin-1", headers=dict(cookie) or None)
+
+    def open_session():
+        # a slug of its own each time: a session served from today's archive is a dead one
+        cookie.clear()
+        get(AS_HOST + "/appAst/SInicial?HC=0", "as-q-session-{0}".format(int(time.time())))
+        got = cookie_header(getattr(ctx.client, "last_set_cookies", None))
+        if got:
+            cookie["Cookie"] = got
+        return get(AS_SEARCH.format(leg=leg), "as-q-0")
+
+    def ask(url, slug):
+        page = get(url, slug)
+        for _ in range(AS_RENEWALS):
+            if not as_error(page):
+                return page
+            open_session()
+            page = get(url, slug)
+        if as_error(page):
+            raise FetchError(url, FEED, slug, AS_RENEWALS, "agoranet's error page, in a new session too")
+        return page
+
+    def detail(rec):
+        page = ask(rec["url"], rec["question_id"].replace(":", "-").replace("/", "-"))
+        rec["asker"], rec["party"], rec["date"] = parse_as_item(page)
+
     try:
-        ctx.client.get_text(AS_HOST + "/appAst/SInicial?HC=0", FEED, "as-q-session", fallback_encoding="latin-1")
-        cookie = {"Cookie": cookie_header(getattr(ctx.client, "last_set_cookies", None))}
+        first = open_session()
     except FetchError as e:
         ctx.gap("as: no session ({0})".format(str(e)[:120]))
         return
-
-    def detail(rec):
-        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"),
-                                   fallback_encoding="latin-1", headers=cookie)
-        rec["asker"], rec["party"], rec["date"] = parse_as_item(page)
     for p in range(ctx.pages):
         if ctx.budget.exhausted():
             ctx.left += 1
             return
-        url = AS_SEARCH.format(leg=leg) if p == 0 else AS_HOST + "/appAst/SConsIniciat?M={0}".format(p * 20)
         try:
-            rows = parse_as_list(ctx.client.get_text(url, FEED, "as-q-{0}".format(p), fallback_encoding="latin-1",
-                                                     headers=cookie))
+            page = first if p == 0 else ask(AS_HOST + "/appAst/SConsIniciat?M={0}".format(p * 20),
+                                            "as-q-{0}".format(p))
         except FetchError as e:
             ctx.gap("as list page {0}: {1}".format(p, str(e)[:120]))
             return
-        if not rows:
+        if as_error(page):
+            ctx.gap("as list page {0}: agoranet's error page".format(p))
             return
-        for r in rows:
+        for r in parse_as_list(page):
             consider(ctx, r, detail)
+        m = re.search(r"(\d+) resultados - Mostrando del \d+ al (\d+)", page or "")
+        if not m or int(m.group(2)) >= int(m.group(1)):
+            return                                    # the last page
         if p == ctx.pages - 1:
             ctx.left += 1
 
@@ -739,31 +778,46 @@ def ct_request(page, prefix, offset, limit):
     return CT_AJAX + "?p_context=" + urllib.parse.quote(_ct_input(page, "pContext"), safe=""), fields
 
 
+def ct_page(ctx, prefix, p):
+    """One page's reply: a fresh search page (its tokens and cookie), then the POST."""
+    slug = "ct-q-{0}{1}".format(prefix.strip("-"), p)
+    for wait in CT_WAITS + (None,):
+        try:
+            # a slug of its own each time: a form served from today's archive has dead tokens
+            page = ctx.client.get_text(CT_SEARCH.format(num=prefix), FEED,
+                                       "{0}-form-{1}".format(slug, int(time.time())))
+            url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT)
+            cookies = cookie_header(getattr(ctx.client, "last_set_cookies", None))
+            reply = ctx.client.post_form(url, fields, FEED, slug, timeout=120, archive=True,
+                                         headers={"Cookie": cookies} if cookies else None)
+            if re.match(r"\s*<!doctype html", reply or "", re.I):
+                raise ValueError("the search page came back, not the report")
+            return reply
+        except (FetchError, ValueError) as e:
+            if wait is None:
+                raise
+            ctx.sleep(wait)
+
+
 def catalonia(ctx):
     """parlament.cat's siap-cerca, newest first: for each type, a fresh search page and one POST per page
-    of CT_LIMIT rows. The site times out often: one retry after 8 s."""
+    of CT_LIMIT rows. The site times out often: CT_WAITS, and a page missed is a gap, not the end."""
     for prefix in CT_KINDS:
+        misses = 0
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
-            slug = "ct-q-{0}{1}".format(prefix.strip("-"), p)
-            reply = None
-            for attempt in range(2):
-                try:
-                    page = ctx.client.get_text(CT_SEARCH.format(num=prefix), FEED, slug + "-form")
-                    url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT)
-                    cookies = cookie_header(getattr(ctx.client, "last_set_cookies", None))
-                    reply = ctx.client.post_form(url, fields, FEED, slug, timeout=120, archive=True,
-                                                 headers={"Cookie": cookies} if cookies else None)
+            try:
+                reply = ct_page(ctx, prefix, p)
+            except (FetchError, ValueError) as e:
+                ctx.gap("ct list {0} page {1}: {2}".format(prefix, p, str(e)[-120:]))
+                misses += 1
+                if misses >= CT_MISSES:
+                    ctx.left += 1
                     break
-                except (FetchError, ValueError) as e:
-                    if attempt:
-                        ctx.gap("ct list {0} page {1}: {2}".format(prefix, p, str(e)[:120]))
-                    else:
-                        time.sleep(8)
-            if reply is None:
-                break
+                continue
+            misses = 0
             rows = parse_ct_rows(reply, prefix)
             if not rows:
                 break
