@@ -1889,3 +1889,11 @@ postcodes.io bare, and only counts per seat are kept (seats under 5 written as 0
 
 **Guard.** A total that moves more than 20% in a week, or falls under 100,000,
 keeps last week's map and DMs Chris. `--force` accepts a real move once.
+
+## A lane's raw archive: recent days cloned, older days linked (11 December 2026)
+
+A collect lane clones the writers' last two day folders and the undated ones
+(member-photos), and links each older day to the writers' own copy, which a
+job only reads. Cloning all 1.27 million files took 20 to 50 minutes a run.
+`MINI_RAW_LINKS=0` clones them all, as before. Nothing is removed from the
+archive: RAW_KEEP_DAYS and the published copy are unchanged.

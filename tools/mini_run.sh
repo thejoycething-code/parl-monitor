@@ -559,7 +559,8 @@ if [ -n "${LOCK_SUFFIX:-}" ] && [ ! -d "$CLONE/.git" ]; then
     git clone -q "$(git -C "$RUNNER/parl-monitor" remote get-url origin)" "$CLONE" \
       || fail "git clone into $CLONE"
   fi
-  if [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/raw" ]; then
+  # (A collect lane's archive is set up below, on every run.)
+  if [ "${COLLECT_PHASE:-}" != collect ] && [ -n "${WRITERS_CLONE:-}" ] && [ -d "$WRITERS_CLONE/data/raw" ]; then
     mkdir -p "$CLONE/data"
     cp -cR "$WRITERS_CLONE/data/raw" "$CLONE/data/" 2>/dev/null \
       && echo "  raw archive started as a clone of the writers' copy" \
@@ -606,9 +607,48 @@ fi
 # lane's raw (12 GB) outgrew the writers' (8.7 GB, pruned to 30 days), and a
 # store copy (2.7 GB) sat in each idle lane. An APFS clone costs only the
 # files the job writes; the pull then fetches only shards published since.
+#
+# THE OLDER DAYS ARE LINKS (11 December 2026). The archive reached 1.27
+# million files and cloning them took 20 to 50 minutes a run; and a lane,
+# holding no record of what the Mini trimmed (RAW_KEEP_DAYS), downloaded some
+# 80 old folders back each time. A job writes today's folder (src/http.py) and only reads the older ones, so a
+# lane clones the last two days and the undated folders (member-photos), and
+# links each older day to the writers' own. tools/raw_state.py leaves a
+# linked folder alone (never pulled into, never pushed), collect_stage.py
+# does not look inside one, and rm -rf takes the link, not what it names.
+# MINI_RAW_LINKS=0: clone them all, as before.
+lane_raw() {   # writers' data/raw, lane's data/raw
+  local f name yesterday linked=0 cloned=0
+  yesterday=$(date -u -v-1d +%Y-%m-%d 2>/dev/null || date -u -d yesterday +%Y-%m-%d) || return 1
+  mkdir -p "$2" || return 1
+  for f in "$1"/*; do
+    [ -e "$f" ] || continue
+    name=${f##*/}
+    case "$name" in
+      [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9])
+        if [[ "$name" < "$yesterday" ]] && [ "${MINI_RAW_LINKS:-1}" != 0 ]; then
+          ln -s "$(cd "$f" && pwd -P)" "$2/$name" || return 1
+          linked=$((linked + 1)); continue
+        fi ;;
+    esac
+    # A file the writers' job replaces mid-copy fails it: once more, then the
+    # pull fetches that folder alone.
+    if cp -cR "$f" "$2/" 2>/dev/null || cp -cR "$f" "$2/" 2>/dev/null; then
+      cloned=$((cloned + 1))
+    else
+      rm -rf "$2/$name"; echo "  data/raw/$name: not cloned here; the pull fetches it"
+    fi
+  done
+  echo "  data/raw: $cloned recent or undated folder(s) cloned from the writers' copy, $linked older day(s) linked to it"
+}
 if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${WRITERS_CLONE:-}" ]; then
   mkdir -p "$CLONE/data"
-  for d in raw .shard-cache; do
+  rm -rf "$CLONE/data/raw"
+  if [ -d "$WRITERS_CLONE/data/raw" ]; then
+    lane_raw "$WRITERS_CLONE/data/raw" "$CLONE/data/raw" \
+      || { rm -rf "$CLONE/data/raw"; echo "  data/raw: no APFS clone here; the pull fetches it"; }
+  fi
+  for d in .shard-cache; do
     rm -rf "$CLONE/data/$d"
     [ -d "$WRITERS_CLONE/data/$d" ] || continue
     cp -cR "$WRITERS_CLONE/data/$d" "$CLONE/data/" 2>/dev/null \
