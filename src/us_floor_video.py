@@ -111,6 +111,7 @@ HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": 
           "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
+          "us-id-house": "Idaho House of Representatives",
           "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
           "us-me-house": "Maine House of Representatives",
           "us-me-sen": "Maine Senate",
@@ -506,6 +507,36 @@ def nj_sitting(cc, day, get):
     return [(u, None, "Session") for _at, u in sorted(out.values())]
 
 
+# --- Idaho: the list and the recordings (one MP4 a day) through GitHub; heard an hour at a time ------------------
+
+ID = "https://lso.legislature.idaho.gov/MediaArchive/ShowCommitteeOrMedia.do?year=%d&category=House%%20Chambers"
+BY_HOUR = {"us-id-house"}       # an hour's sound takes a GitHub runner 13 minutes
+
+
+def id_sitting(day, get):
+    url = ID % day.year
+    page = _relayed([url], "", get)(url)
+    out = []
+    for row in re.findall(r"(?s)<tr>.*?</tr>", page):
+        m = re.search(r'<td>\s*(\w+ \d{1,2}, \d{4})\s*</td>', row)
+        if m and datetime.datetime.strptime(m.group(1), "%B %d, %Y").date() == day:
+            for u in re.findall(r'href="(https://insession\.idaho\.gov/[^"]+\.mp4)"', row):
+                if u not in out:
+                    out.append(u)
+    return [(u, None, "Session") for u in out]
+
+
+def hour_asked(text):
+    """Which hour of a sitting to hear, from 1: "hour 2", "the third hour"."""
+    m = re.search(r"\bhour (\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th) hour\b|\b(first|second|third|fourth|fifth) hour\b",
+                  text or "", re.I)
+    if not m:
+        return 1
+    word = (m.group(3) or "").lower()
+    n = ("first", "second", "third", "fourth", "fifth").index(word) + 1 if word else int(m.group(1) or m.group(2))
+    return max(1, n)
+
+
 # --- both ------------------------------------------------------------------------------------------------------
 
 def sitting(cc, day, get=_get):
@@ -530,6 +561,8 @@ def sitting(cc, day, get=_get):
         return ne_sitting(day, get)
     if cc in NJ_FLOOR:
         return nj_sitting(cc, day, get)
+    if cc == "us-id-house":
+        return id_sitting(day, get)
     raise KeyError(cc)
 
 

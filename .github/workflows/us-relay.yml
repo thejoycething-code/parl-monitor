@@ -8,7 +8,8 @@ name: US relay
 # asked, with the project's own User-Agent; a refusal or a challenge is left
 # as it is. One short run per request: under a minute for pages. New Jersey's
 # recordings answer only US addresses too, so its sound (a few minutes) and
-# its cut are made here; it sits about ten days a year.
+# its cut are made here; it sits about ten days a year. Idaho's House the same,
+# an hour of a sitting at a time (about 13 minutes).
 
 run-name: "US relay ${{ inputs.token }}"
 
@@ -47,7 +48,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
         with:

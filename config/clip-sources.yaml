@@ -3224,7 +3224,12 @@ us-id-house:
   name: Idaho House
   status: manual
   route: attached-file
-  host: Idaho in Session (Idaho Public Television) idahoptv.org/shows/idahoinsession
+  fetch: us-floor-video
+  advocacy: banned
+  advocacy_quote: 'for "personal, educational or research purposes only" and not "commercial or political purposes"'
+  host: the Legislature's Media Archive (lso.legislature.idaho.gov, insession.idaho.gov), US only and read through
+    GitHub (src/us_relay.py), an hour of a sitting at a time; heard on the Mini on request and found by the seat
+    the chair calls (src/us_floor_video.py, src/us_places.py)
   credit: 'Source: Idaho House'
   post_credit: 'Video: Idaho House'
   logo: true

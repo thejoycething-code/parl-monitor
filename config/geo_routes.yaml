@@ -37,3 +37,5 @@ github:
   - {host: video.legislature.ne.gov, via: github}   # Nebraska: the recordings (CloudFront) answer the UK
   - {host: www.njleg.state.nj.us, via: github}      # New Jersey's session lists
   - {host: 5b73e41adb3b9.streamlock.net, via: github, media: true}  # and its recordings: they refuse the UK
+  - {host: lso.legislature.idaho.gov, via: github}  # Idaho's list of the House's recordings
+  - {host: insession.idaho.gov, via: github, media: true}  # and the recordings
