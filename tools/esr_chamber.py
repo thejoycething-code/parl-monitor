@@ -15,6 +15,8 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
                        document host (www.jgpa.es shows a browser check, which is never answered)
     ib  Illes Balears  the parliament does not answer; the Wayback Machine's copies of
                        repositori/PUBLICACIONS/11/ple/PL-11-NNN.pdf (Catalan forms read by src/esr_diario.py)
+    md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
+                       copies only (WAYBACK_ONLY), thin (68 and 9 files)
 
 Each transcript is cut into speaker turns (src/esr_diario.py); a turn of the chair is never stored. A turn
 is classified on its own words, passage by passage (src/chamber_store.classify_speech, the Spanish list),
@@ -497,7 +499,43 @@ def balears(ctx, leg=IB_LEG):
     read_pdfs(ctx, "ib", ib_items(rows))
 
 
-READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears}
+# Parliaments that refuse us (a browser check, which is never answered) but whose Diarios the Wayback
+# Machine holds (counted 11 December 2026): (CDX url, matchType, file-name pattern, CDX original filter).
+WAYBACK_ONLY = {
+    "md": ("asambleamadrid.es", "domain", r"/(XIII-DS-\d{1,4})\.pdf$", r".*XIII-DS-[0-9]+\.pdf"),  # 68 of the XIII
+    "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/", "prefix",
+           r"/(Plen11\d{3,4})\.pdf$", None),                                       # 9 plenary files of the 11th
+}
+
+
+def wayback_items(rows, pattern, region):
+    best = {}
+    for ts, url in rows:
+        m = re.search(pattern, url, re.I)
+        if not m:
+            continue
+        key = m.group(1)
+        if key not in best or ts > best[key][0]:
+            best[key] = (ts, url)
+    return [("{0}:{1}".format(region, k), RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+
+
+def wayback_only(ctx, region):
+    url, match, pattern, original = WAYBACK_ONLY[region]
+    q = [("url", url), ("matchType", match), ("filter", "statuscode:200"), ("fl", "timestamp,original")]
+    if original:
+        q.append(("filter", "original:" + original))
+    try:
+        rows = parse_cdx(ctx.client.get_text(CDX + "?" + urllib.parse.urlencode(q), FEED,
+                                             "{0}-wayback-cdx".format(region), timeout=180))
+    except FetchError as e:
+        ctx.gap("{0}: Wayback index: {1}".format(region, str(e)[:120]))
+        return
+    read_pdfs(ctx, region, wayback_items(rows, pattern, region))
+
+
+READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
+           "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc")}
 
 
 def make_client(raw_dir=None):
