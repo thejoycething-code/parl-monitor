@@ -2373,7 +2373,8 @@ there. 2020-10-07, 2021-05-21 and 2022-10-03 have no English XML.
 
 Chris's decision: where the same vote, or the same member in one vote, is
 stored twice, the repeat moves whole to a side table (`ch_canton_divisions_set_aside`,
-`pe_votes_set_aside`, `cl_votes_set_aside`: every column, then why, when and
+`pe_votes_set_aside`, `cl_votes_set_aside`; for Prince Edward Island
+`prov_divisions_set_aside`, with its votes and bills in their own: every column, then why, when and
 which row stayed). Counts and scores read the live table, so they see it once;
 `RESTORE=1` puts the rows back. `src/votes_set_aside.py` says what counts as a
 duplicate, and a pair whose positions differ is never touched.

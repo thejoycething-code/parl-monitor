@@ -89,7 +89,8 @@ class SchemaTests(unittest.TestCase):
                                     "AND name LIKE 'prov|_%' ESCAPE '|'"):
             cols = {c[1] for c in conn.execute("PRAGMA table_info({0})".format(name))}
             self.assertNotIn("last_read", cols, name)
-            if "last_seen" in cols:
+            # A side table of set-aside rows keeps its rows' own dates.
+            if "last_seen" in cols and not name.endswith("_set_aside"):
                 sighted.add(name)
         self.assertEqual(sighted, {"prov_members", "prov_divisions", "prov_bills"})
 

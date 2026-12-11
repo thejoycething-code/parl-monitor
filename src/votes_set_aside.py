@@ -20,6 +20,11 @@ Only these, and nothing else:
       senators stand under two ids. Same vote, same person, same position: the
       first id stays.
 
+  ca  Canada. Until 11 December 2026 a page break in a Prince Edward Island
+      Journal split one division into two; the re-read makes it whole and
+      src/ingest/prov_pe.mark_leftovers marks the old second half. It moves
+      with its members' votes and its bills (CHILDREN), from the note alone.
+
 A pair whose positions differ is never touched. `APPROVED` is the most rows
 Chris has agreed to for each: a run that finds more moves none.
 """
@@ -28,7 +33,7 @@ import difflib
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 412}
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -56,8 +61,35 @@ SCHEMA = {
         kept         TEXT,               -- the member_key of the row that stayed
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
+    "ca": """CREATE TABLE IF NOT EXISTS prov_divisions_set_aside (
+        division_key TEXT PRIMARY KEY, prov TEXT NOT NULL, legislature INTEGER, session INTEGER,
+        date TEXT, seq TEXT, kind TEXT NOT NULL, question TEXT, vote_on TEXT, bill_key TEXT,
+        stage TEXT, result TEXT, yeas INTEGER, nays INTEGER, abstentions INTEGER,
+        source_url TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, excerpt TEXT,
+        positions_ok INTEGER, tally_note TEXT, first_seen TEXT, last_seen TEXT,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT                -- the division_key of the row that stayed
+    )""",
 }
-TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "cl_votes_set_aside")
+# country: {table: (create its side table, its columns)} -- rows that hang off
+# a moved row by its key and go with it, each a whole row in its own side table.
+CHILDREN = {
+    "ca": {
+        "prov_votes": ("""CREATE TABLE IF NOT EXISTS prov_votes_set_aside (
+            division_key TEXT NOT NULL, position TEXT NOT NULL, ordinal INTEGER NOT NULL,
+            raw_label TEXT NOT NULL, member_key TEXT, how TEXT, party_at_vote TEXT,
+            PRIMARY KEY (division_key, position, ordinal)
+        ) WITHOUT ROWID""", ("division_key", "position", "ordinal", "raw_label", "member_key", "how",
+                             "party_at_vote")),
+        "prov_division_bills": ("""CREATE TABLE IF NOT EXISTS prov_division_bills_set_aside (
+            division_key TEXT NOT NULL, bill_key TEXT NOT NULL, is_primary INTEGER NOT NULL DEFAULT 0,
+            PRIMARY KEY (division_key, bill_key)
+        )""", ("division_key", "bill_key", "is_primary")),
+    },
+}
+TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "cl_votes_set_aside",
+          "prov_divisions_set_aside", "prov_votes_set_aside", "prov_division_bills_set_aside")
 
 # country: (table, key columns, every column)
 SPEC = {
@@ -69,6 +101,11 @@ SPEC = {
            ("division_key", "name_raw", "member_key", "bancada", "position", "inferred")),
     "cl": ("cl_votes", ("division_key", "member_key"),
            ("division_key", "member_key", "position", "party")),
+    "ca": ("prov_divisions", ("division_key",),
+           ("division_key", "prov", "legislature", "session", "date", "seq", "kind", "question",
+            "vote_on", "bill_key", "stage", "result", "yeas", "nays", "abstentions",
+            "source_url", "areas", "matched_terms", "tier", "excerpt", "positions_ok",
+            "tally_note", "first_seen", "last_seen")),
 }
 
 
@@ -84,6 +121,8 @@ def fold(text):
 
 def ensure_schema(conn, cc):
     conn.execute(SCHEMA[cc])
+    for ddl, _cols in CHILDREN.get(cc, {}).values():
+        conn.execute(ddl)
 
 
 # --- what is a duplicate ------------------------------------------------------
@@ -185,7 +224,20 @@ def find_cl(conn):
     return out
 
 
-FIND = {"be": find_be, "pe": find_pe, "cl": find_cl}
+LEFTOVER = "duplicate: leftover of a page-split Journal list; the full vote is stored as "
+
+
+def find_ca(conn):
+    """The rows src/ingest/prov_pe.mark_leftovers marked, whose full vote is
+    in the store."""
+    return [((key,), "the old half of a division a page break split", note[len(LEFTOVER):])
+            for key, note in conn.execute(
+                "SELECT division_key, tally_note FROM prov_divisions WHERE prov='pe' AND positions_ok=0 "
+                "AND substr(tally_note, 1, ?) = ? ORDER BY division_key", (len(LEFTOVER), LEFTOVER))
+            if conn.execute("SELECT 1 FROM prov_divisions WHERE division_key=?", (note[len(LEFTOVER):],)).fetchone()]
+
+
+FIND = {"be": find_be, "pe": find_pe, "cl": find_cl, "ca": find_ca}
 
 
 # --- the move and the way back ------------------------------------------------
@@ -204,6 +256,19 @@ def _columns(conn, cc):
 
 def _where(keys):
     return " AND ".join(k + "=?" for k in keys)
+
+
+def _move_children(conn, cc, key, side="{0}", aside="{0}_set_aside"):
+    """The rows under a moved key, whole, from `side` to `aside`."""
+    for table, (_ddl, cols) in CHILDREN.get(cc, {}).items():
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+        if not have <= set(cols):
+            raise Unknown("{0}: {1}".format(table, ", ".join(sorted(have - set(cols)))))
+        src, dst = side.format(table), aside.format(table)
+        n = conn.execute("INSERT INTO {0} ({1}) SELECT {1} FROM {2} WHERE division_key=?".format(
+            dst, ", ".join(cols), src), key).rowcount
+        if conn.execute("DELETE FROM {0} WHERE division_key=?".format(src), key).rowcount != n:
+            raise RuntimeError("{0}: rows under {1} did not all move".format(src, key))
 
 
 def move(conn, cc, today, cap=None, dry_run=False):
@@ -227,6 +292,7 @@ def move(conn, cc, today, cap=None, dry_run=False):
                 "INSERT INTO {0} ({1}, reason, set_aside_on, kept) SELECT {1}, ?, ?, ? FROM {2} "
                 "WHERE {3}".format(side, ", ".join(cols), table, _where(keys)),
                 (reason, today, kept) + key)
+            _move_children(conn, cc, key)
             conn.execute("DELETE FROM {0} WHERE {1}".format(table, _where(keys)), key)
         after, now = _count(conn, table), _count(conn, side)
         if before - after != len(found) or now - aside != len(found):
@@ -253,6 +319,7 @@ def restore(conn, cc):
             continue
         conn.execute("INSERT INTO {0} ({1}) SELECT {1} FROM {2} WHERE {3}".format(
             table, ", ".join(cols), side, _where(keys)), key)
+        _move_children(conn, cc, key, "{0}_set_aside", "{0}")
         conn.execute("DELETE FROM {0} WHERE {1}".format(side, _where(keys)), key)
         back += 1
     conn.commit()
