@@ -930,6 +930,9 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
         for folder in whole + filtered:
             meta = side[folder]
             path = os.path.join(RAW, folder)
+            if os.path.islink(path):
+                kept += 1       # a collect lane's link to the writers' copy (tools/mini_run.sh)
+                continue
             if keep_days is not None and is_pruned(partial.get(folder), meta["sha256"], path):
                 kept += 1                               # trimmed here on purpose: stays so
                 continue
@@ -1124,7 +1127,8 @@ def push(log=print, only=None):
         # tools/collect_stage.py stages the files; the save phase publishes them.
         log("raw archive publish deferred: collect phase; the save phase publishes it")
         return 0
-    folders = local_folders()
+    # Never a collect lane's link to the writers' copy (tools/mini_run.sh).
+    folders = [f for f in local_folders() if not os.path.islink(os.path.join(RAW, f))]
     if only is not None:
         # The deploy names the folders its build wrote into (20 November
         # 2026): the rest may differ from the published copies in ways this
