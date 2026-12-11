@@ -186,6 +186,26 @@ class BelgiumTests(unittest.TestCase):
 
 
 class AustriaTests(unittest.TestCase):
+    def test_a_scanned_motion_is_read_by_ocr_and_says_so(self):
+        from unittest import mock
+        from src import ocr, prov_fetch
+        class Client:
+            def get_json(self, *a, **k):
+                return {"content": {"description": "Entschließungsantrag betreffend X", "documents": [
+                    {"documents": [{"type": "PDF", "link": "/d.pdf"}]}]}}
+            def get_bytes(self, *a, **k):
+                return b"%PDF-1"
+        words = "Der Nationalrat wolle beschließen: Die Bundesregierung wird aufgefordert. " + "Wort " * 60
+        row = {"key": "k", "text": "", "ityp": "UEA", "item_key": "XXV/UEA/321"}
+        with mock.patch.object(prov_fetch, "pdf_text", return_value="=====PAGE 1"):
+            with mock.patch.object(ocr, "scan_text", return_value=words):
+                r = at.AustriaReader(Client())
+                got = r.fetch(row, r.refs(row))
+            self.assertEqual((got.status, got.refs), ("ok", ["XXV/UEA/321", "ocr:tesseract"]))
+            with mock.patch.object(ocr, "scan_text", return_value=""):
+                r = at.AustriaReader(Client())
+                self.assertIn("scanned", r.fetch(row, r.refs(row)).reason)
+
     UEA = ("BEGRÜNDUNG Täglich hören wir ... Abtreibung ... \n Die unterfertigten Abgeordneten stellen daher folgenden "
            "ENTSCHL/ESSUNGSANTRAG Der Nationalrat wolle beschließen : \n„Die Bundesregierung wird aufgefordert , "
            "das Maßnahmenpaket umzusetzen.\"\n128/UEA XXVIII. GP - Entschließungsantrag (gescanntes Original)2 von 2 "

@@ -427,3 +427,10 @@ def pdf_text(pdf_bytes, lang="spa", run=subprocess.run, max_pages=MAX_PAGES):
         text = "\n".join(image_text(data, name, lang, run=run) or "" for name, data in imgs)
         out.append((n, text))
     return out
+
+
+def scan_text(pdf_bytes, lang):
+    """A scanned PDF's text, its pages rendered whole and in order; "" when
+    OCR reads nothing or is not installed here (why_not says which)."""
+    pages = rendered_pdf_text(pdf_bytes, lang) or []
+    return "\n".join(t.strip() for _, t in pages if (t or "").strip())

@@ -282,6 +282,27 @@ class StoreTests(unittest.TestCase):
         self.assertIn("roster for the day", self.ctx.gaps[0])
         self.assertFalse(sp.day_done(self.conn, self.DAY["key"]))
 
+    def test_a_day_dominated_by_two_witnesses_is_not_a_gap(self):
+        """Nunavut 1 June 2011: two retailers' officials answered most of the
+        Committee's questions; every member resolved."""
+        turns = []
+        for i in range(30):
+            turns.append(turn("Mr. McMullen" if i % 2 else "Mr. Morrison", "Answer {0}.".format(i)))
+        names = ["Aglukkaq", "Barnes", "Curley", "Duncan", "Elliott", "Ford", "Gordon", "Hansen"]
+        for n in names:
+            member(self.conn, "mb", n.lower(), "Pat", n, n + " Riding", leg=42)
+        self.conn.commit()
+        turns += [turn("Ms. Fontaine", "Question."), turn("Mr. Martin", "Question.")]
+        turns += [turn("Mr. " + n, "Question.") for n in names]
+        t = self.store(turns)
+        self.assertLess(t["resolved"], sp.MIN_RESOLVED_SHARE * t["members"])
+        self.assertEqual(t["status"], "ok")
+
+    def test_many_unresolved_labels_stay_a_gap_even_if_some_resolve(self):
+        turns = [turn("Mr. A{0}".format(i), "x") for i in range(sp.MIN_SPEAKERS)]
+        turns += [turn("Ms. Fontaine", "y")] * 3
+        self.assertEqual(self.store(turns)["status"], "gap")
+
     def test_a_day_with_no_turns_is_unreadable_never_an_empty_day(self):
         t = self.store([])
         self.assertEqual(t["status"], "unreadable")

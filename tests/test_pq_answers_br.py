@@ -249,3 +249,14 @@ class BigPdfArchiveTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             br.BrazilReader(client)._pdf("https://x/y", "ric-resp-1-1")
         self.assertEqual(client.archived, ["ric-resp-1-1"])                    # not a PDF: kept
+
+    def test_a_scan_is_read_by_ocr_and_still_archived(self):
+        from unittest import mock
+        from src import ocr
+        big = b"%PDF" + b"0" * (br.BIG_PDF + 1)
+        with mock.patch.object(ocr, "scan_text", return_value="OFÍCIO Nº 7 " * 20) as seen:
+            got, kept = self.run_pdf(big, "  ")
+            self.assertIn("OFÍCIO", got)
+            self.assertEqual(kept, ["ric-resp-1-1"])            # OCR is not the document: kept whole
+            self.run_pdf(big, "palavra " * 20)                   # it has words of its own: not a scan
+        self.assertEqual(seen.call_count, 1)

@@ -78,8 +78,19 @@ class Calls(unittest.TestCase):
                                   ("Steve Berch", 1, 0), ("Jason Monks", 0, 1)):
             self.assertEqual((sure, maybe), tuple(map(len, got("us-id-house", ID, name, "2026-03-31"))), name)
 
+    def test_idaho_senate(self):           # heard 11 December 2026 (the Senate of 27 March)
+        t = ("Is there further debate? Mr. President, Senator Lenny to debate the bill, you have the floor. " + REST +
+             "It was mentioned by the Senator from 25. Is there further debate? Hearing none. Senator Anthony, you're "
+             "recognized to close the debate. Thank you, Mr. President. " + REST + "The Secretary will call the roll. Adams, "
+             "aye. Nichols. 60 seconds. 60 seconds to explain your vote, Senator Nichols. Thank you, Mr. President. " + REST +
+             "With that, Mr. President, this Senator votes aye. Mr. President. Senator Den Hartog. Mr. President, I ask "
+             "unanimous consent. " + REST + "Thank you, Senator Cook. Mr. President, I agree with him. " + REST)
+        for name, n in (("Brian Lenney", 1), ("Kelly Anthon", 1), ("Tammy Nichols", 1), ("Lori Den Hartog", 1),
+                        ("Kevin Cook", 0), ("Josh Kohl", 0)):
+            self.assertEqual((n, 0), tuple(map(len, got("us-id-sen", t, name, "2026-03-27"))), name)
+
     def test_the_roster_of_the_day(self):
-        for cc, n in (("us-mo-house", 163), ("us-wv-sen", 34), ("us-id-house", 70), ("us-wi-sen", 33), ("us-wi-asm", 99)):
+        for cc, n in (("us-mo-house", 163), ("us-wv-sen", 34), ("us-id-house", 70), ("us-id-sen", 35), ("us-wi-sen", 33), ("us-wi-asm", 99)):
             for day in ("2026-02-10", "2026-04-15"):
                 rows = up.members(cc, day)
                 self.assertTrue(n * 0.95 <= len(rows) <= n, (cc, day, len(rows)))
