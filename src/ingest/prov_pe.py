@@ -35,6 +35,8 @@ one). Two other places answer our honest User-Agent with no challenge:
 from __future__ import annotations
 
 import datetime
+import gzip
+import hashlib
 import os
 import re
 from urllib.parse import quote
@@ -43,6 +45,7 @@ import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.ingest import prov_pe_journal as pj
+from src.http import FetchError
 from src.prov_fetch import Unreadable, pdf_text
 
 PROV = "pe"
@@ -92,6 +95,81 @@ ARCHIVED = re.compile(r"^https://web\.archive\.org/web/\d{14}id_/https?://"
                       r"|docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&\S+)$")
 
 
+# Common Crawl (11 December 2026; Chris OK'd its index for gap filling, 5
+# December) kept 32 old-site files that Wayback lacks: 13 Hansards (2013-16)
+# and 19 Journals (autumn 2016). They are read from the crawl's own WARC file
+# by byte range: the entry names the Assembly's original link (url), the WARC
+# (warc), its offset and length, and the PDF's sha256. The record must be
+# that url's 200 response and its body must hash to the listed sha256.
+OLD_SITE = re.compile(r"^https?://www\.assembly\.pe\.ca/sittings/\d{4}[a-z]+/(?:hansard|journal)/[^/?#]+\.pdf$")
+CC_WARC = re.compile(r"^https://data\.commoncrawl\.org/crawl-data/CC-MAIN-\d{4}-\d{2}/segments/[\d.]+/warc/"
+                     r"[A-Za-z0-9.-]+\.warc\.gz$")
+
+
+def _crawled(row):
+    """The Common Crawl fields of an index row, checked, or None."""
+    if not row.get("warc"):
+        return None
+    url, warc = str(row.get("url") or ""), str(row["warc"])
+    if not (OLD_SITE.match(url) and CC_WARC.match(warc)
+            and re.match(r"^[0-9a-f]{64}$", str(row.get("sha256") or ""))):
+        raise ValueError("config/prov_pe_hansard.yaml: not a Common Crawl entry of an Assembly file: {0!r}".format(url))
+    return {"warc": warc, "offset": int(row["offset"]), "length": int(row["length"]), "sha256": str(row["sha256"])}
+
+
+def warc_body(record, url):
+    """The HTTP body of one gzipped WARC response record for `url`."""
+    data = gzip.decompress(record)
+    head, _, rest = data.partition(b"\r\n\r\n")
+    fields = {}
+    for line in head.split(b"\r\n")[1:]:
+        k, _, v = line.partition(b":")
+        fields[k.strip().lower()] = v.strip().decode("latin-1")
+    if fields.get(b"warc-type") != "response" or fields.get(b"warc-target-uri") != url:
+        raise Unreadable("Common Crawl record is not the response for {0}".format(url))
+    block = rest[:int(fields.get(b"content-length") or len(rest))]
+    http_head, _, body = block.partition(b"\r\n\r\n")
+    status = http_head.split(b"\r\n", 1)[0].split()
+    if len(status) < 2 or status[1] != b"200":
+        raise Unreadable("Common Crawl kept a {0} for {1}".format(status[1:2], url))
+    if re.search(rb"(?im)^transfer-encoding:\s*chunked", http_head):
+        out, pos = b"", 0
+        while True:
+            size_line, _, after = body[pos:].partition(b"\r\n")
+            size = int(size_line.split(b";")[0] or b"0", 16)
+            if size == 0:
+                break
+            start = pos + len(size_line) + 2
+            out += body[start:start + size]
+            pos = start + size + 2
+        body = out
+    return body
+
+
+def get_pdf(ctx, entry, slug):
+    """A listed file's bytes: fetched by its link, or for a Common Crawl entry
+    the WARC record by byte range, checked and archived under `slug`."""
+    cc = entry.get("cc")
+    if not cc:
+        return ctx.bytes(entry["url"], slug, archive=True)
+    end = cc["offset"] + cc["length"] - 1
+    try:
+        record = ctx.client._ranged(cc["warc"], ctx.raw_feed, slug, "bytes={0}-{1}".format(cc["offset"], end))
+    except FetchError as exc:
+        ctx.gap("{0} (Common Crawl): {1}".format(entry["url"], exc.cause))
+        return None
+    try:
+        body = warc_body(record, entry["url"])
+    except (Unreadable, OSError, ValueError) as exc:
+        ctx.gap("{0} (Common Crawl): {1}".format(entry["url"], exc))
+        return None
+    if hashlib.sha256(body).hexdigest() != cc["sha256"]:
+        ctx.gap("{0} (Common Crawl): body does not match the listed sha256".format(entry["url"]))
+        return None
+    ctx.client.archive(body, ctx.raw_feed, slug)
+    return body
+
+
 def load_index(path=INDEX, key="hansard"):
     """[{date, url}] from config/prov_pe_hansard.yaml, oldest first. Each url
     must be a docs.assembly.pe.ca download link with its objectId, or the
@@ -105,11 +183,17 @@ def load_index(path=INDEX, key="hansard"):
     out = []
     for row in data.get(key) or []:
         url, date = str(row.get("url") or ""), str(row.get("date") or "")
-        if not (re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url)
+        cc = _crawled(row)
+        if not (cc or re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url)
                 or ARCHIVED.match(url)):
             raise ValueError("config/prov_pe_hansard.yaml: not a dms or archived link: {0!r}".format(url))
         datetime.date.fromisoformat(date)
-        out.append({"date": date, "url": url})
+        entry = {"date": date, "url": url}
+        if cc:
+            entry["cc"] = cc
+        if row.get("session"):
+            entry["session"] = parse_session(row["session"])
+        out.append(entry)
     return sorted(out, key=lambda r: r["date"])
 
 
@@ -299,7 +383,7 @@ def resolve_division(raw, resolver):
 
 
 def fetch_day(ctx, day):
-    raw = ctx.bytes(day["url"], "hansard-pe-{0}".format(day["date"]), archive=True)
+    raw = get_pdf(ctx, day, "hansard-pe-{0}".format(day["date"]))
     if raw is None:
         return None
     text = pdf_text(raw)
@@ -407,7 +491,7 @@ def journal_day(ctx, day, legislature, index=None):
     jd = (index if index is not None else journals_by_date()).get(day["date"])
     if not jd:
         return None
-    raw = ctx.bytes(jd["url"], "journal-pe-{0}".format(day["date"]), archive=True)
+    raw = get_pdf(ctx, jd, "journal-pe-{0}".format(day["date"]))
     if raw is None:
         return None
     try:
@@ -453,15 +537,34 @@ def journal_division(raw, journal):
                        "names and printed totals from the Journal")
 
 
+def journal_only_days(since, until, path=INDEX):
+    """Journals listed for a day with no listed Hansard (autumn 2016, from
+    Common Crawl): read for their divisions alone. Each names its General
+    Assembly and session (`session: 65-2`), which a Journal does not print."""
+    hansard = {d["date"] for d in load_index(path)}
+    out = []
+    for j in load_index(path, "journals"):
+        if since <= j["date"] <= until and j["date"] not in hansard:
+            if not j.get("session"):
+                raise ValueError("config/prov_pe_hansard.yaml: Journal {0} has no Hansard and no session".format(j["date"]))
+            out.append(dict(j, journal_only=True))
+    return out
+
+
 def read_day(ctx, day, wl, newest):
-    try:
-        got = fetch_day(ctx, day)
-    except Unreadable as exc:
-        ctx.gap("pe {0}: {1}".format(day["url"], exc))
-        return 0, 1
+    if day.get("journal_only"):
+        text, cover, (leg, sess) = "", {"speaker": None, "members": []}, day["session"]
+        got = True
+    else:
+        try:
+            got = fetch_day(ctx, day)
+        except Unreadable as exc:
+            ctx.gap("pe {0}: {1}".format(day["url"], exc))
+            return 0, 1
     if got is None:
         return 0, 1
-    text, cover, leg, sess = got
+    if not day.get("journal_only"):
+        text, cover, leg, sess = got
     if cover["members"]:
         store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)),
                     date=day["date"])
@@ -477,6 +580,8 @@ def read_day(ctx, day, wl, newest):
     resolver = SurnameResolver(cover)
     gaps = 0
     journal = journal_day(ctx, day, leg)
+    if day.get("journal_only") and not journal:
+        return 0, 1
     divisions = journal["divisions"] if journal else parse_votes(text)
     for d in divisions:
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
@@ -593,7 +698,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     until = ctx.until or datetime.date.today().isoformat()
     since = ctx.since or (datetime.date.fromisoformat(until)
                           - datetime.timedelta(days=DEFAULT_WINDOW_DAYS)).isoformat()
-    days = listed_days(since, until)
+    days = listed_days(since, until) + journal_only_days(since, until)
     stats = {"days_listed": len(days)}
     if ctx.dry_run:
         return stats

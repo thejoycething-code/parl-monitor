@@ -328,3 +328,88 @@ class FormerMembers(unittest.TestCase):
         cover = pe.with_former(self.cover(), 67, "2025-11-13")
         self.assertEqual(cover, self.cover())
         self.assertEqual(pe.with_former(self.cover(), 66, "2024-04-10"), self.cover())
+
+
+class CommonCrawl(unittest.TestCase):
+    """Old-site files read from Common Crawl WARC records by byte range."""
+
+    URL = "http://www.assembly.pe.ca/sittings/2016fall/journal/2016-11-17-journal.pdf"
+    WARC = ("https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-05/segments/1516084891485.97/warc/"
+            "CC-MAIN-20180122153557-20180122173557-00718.warc.gz")
+
+    def record(self, body, url=None, status=b"200 OK", chunked=False):
+        import gzip
+        payload = body
+        if chunked:
+            payload = b"%x\r\n" % 4 + body[:4] + b"\r\n" + b"%x\r\n" % (len(body) - 4) + body[4:] + b"\r\n0\r\n\r\n"
+        http = (b"HTTP/1.1 " + status + b"\r\nContent-Type: application/pdf\r\n"
+                + (b"Transfer-Encoding: chunked\r\n" if chunked else b"") + b"\r\n" + payload)
+        warc = (b"WARC/1.0\r\nWARC-Type: response\r\nWARC-Target-URI: " + (url or self.URL).encode()
+                + b"\r\nContent-Length: " + str(len(http)).encode() + b"\r\n\r\n" + http + b"\r\n\r\n")
+        return gzip.compress(warc)
+
+    def test_body_of_the_response_record(self):
+        self.assertEqual(pe.warc_body(self.record(b"%PDF-1.4 x"), self.URL), b"%PDF-1.4 x")
+        self.assertEqual(pe.warc_body(self.record(b"%PDF-1.4 x", chunked=True), self.URL), b"%PDF-1.4 x")
+
+    def test_wrong_url_or_status_is_unreadable(self):
+        from src.prov_fetch import Unreadable
+        with self.assertRaises(Unreadable):
+            pe.warc_body(self.record(b"%PDF", url="http://www.assembly.pe.ca/other.pdf"), self.URL)
+        with self.assertRaises(Unreadable):
+            pe.warc_body(self.record(b"gone", status=b"404 Not Found"), self.URL)
+
+    def test_get_pdf_checks_the_hash_and_archives(self):
+        import hashlib
+        body = b"%PDF-1.4 journal"
+        rec = self.record(body)
+        test = self
+
+        class Client:
+            archived = []
+
+            def _ranged(self, url, feed, slug, spec, timeout=None):
+                test.assertEqual((url, spec), (test.WARC, "bytes=100-{0}".format(100 + len(rec) - 1)))
+                return rec
+
+            def archive(self, raw, feed, slug):
+                self.archived.append(slug)
+
+        class Ctx:
+            client, raw_feed, gaps = Client(), "prov-pe", []
+
+            def gap(self, msg):
+                self.gaps.append(msg)
+
+        entry = {"url": self.URL, "cc": {"warc": self.WARC, "offset": 100, "length": len(rec),
+                                         "sha256": hashlib.sha256(body).hexdigest()}}
+        ctx = Ctx()
+        self.assertEqual(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"), body)
+        self.assertEqual(ctx.client.archived, ["journal-pe-2016-11-17"])
+        entry["cc"]["sha256"] = "0" * 64
+        self.assertIsNone(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"))
+        self.assertIn("sha256", ctx.gaps[-1])
+
+    def write(self, text):
+        import tempfile
+        fh = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False)
+        fh.write(text)
+        fh.close()
+        self.addCleanup(os.unlink, fh.name)
+        return fh.name
+
+    def test_index_accepts_only_crawl_entries_of_assembly_files(self):
+        sha = "a" * 64
+        good = self.write('journals:\n  - {{date: 2016-11-17, url: "{0}", warc: "{1}", offset: 1, length: 2, '
+                          'sha256: {2}, session: "65-2"}}\n'.format(self.URL, self.WARC, sha))
+        j = pe.load_index(good, "journals")[0]
+        self.assertEqual((j["cc"]["offset"], j["session"]), (1, (65, 2)))
+        self.assertEqual([d["date"] for d in pe.journal_only_days("2016-01-01", "2016-12-31", good)], ["2016-11-17"])
+        bad = self.write('hansard:\n  - {{date: 2016-11-17, url: "{0}", warc: "https://example.org/x.warc.gz", '
+                         'offset: 1, length: 2, sha256: {1}}}\n'.format(self.URL, sha))
+        with self.assertRaises(ValueError):
+            pe.load_index(bad)
+
+    def test_listed_crawl_files(self):
+        self.assertEqual(sum(1 for d in pe.load_index() if "cc" in d), 13)
+        self.assertEqual(len(pe.journal_only_days("2016-11-01", "2016-12-31")), 12)
