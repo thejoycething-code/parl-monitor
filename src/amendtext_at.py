@@ -104,6 +104,7 @@ class AustriaReader(amendtext.Reader):
         self._tax = None
         self._cites = {}
         self._items = {}
+        self._ocr = set()       # items read by OCR: a scan with no text layer
 
     def taxonomy(self):
         if self._tax is None:
@@ -159,7 +160,11 @@ class AustriaReader(amendtext.Reader):
                     from src.prov_fetch import pdf_text
                     text = pdf_text(raw)
                     if len(text.replace("=====PAGE", "").strip()) < 200:
-                        raise ValueError("scanned, no text layer")
+                        from src import ocr
+                        text = ocr.scan_text(raw, "deu")
+                        if len(text) < 200:
+                            raise ValueError("scanned, no text layer")
+                        self._ocr.add(key)
                 else:
                     text = html_text(raw)
                 self._items[key] = (content.get("description") or content.get("title") or "", url, text,
@@ -181,7 +186,7 @@ class AustriaReader(amendtext.Reader):
         else:
             op = operative(text)
         purpose = "\n".join(x for x in (heading, op) if x)
-        return amendtext.Lookup("ok", refs=list(refs), texts=[amendtext.entry(
+        return amendtext.Lookup("ok", refs=list(refs) + (["ocr:tesseract"] if refs[0] in self._ocr else []), texts=[amendtext.entry(
             "{0} {1}".format(ityp, refs[0]), ityp, refs[0], url, purpose, text, purpose_chars=PURPOSE_CHARS)])
 
     def apply(self, conn, row, result):
