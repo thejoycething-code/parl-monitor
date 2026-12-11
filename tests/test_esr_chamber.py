@@ -71,6 +71,16 @@ class Reader(unittest.TestCase):
         return ch.Ctx(self.conn, client, ch.taxonomies(), "2026-12-11", drain.Budget(600), max_docs,
                       log=lambda *a: None)
 
+    def test_catalan_transcripts_read_before_the_catalan_list_are_read_again(self):
+        from src import chamber_store as cs
+        c = self.ctx(None)
+        cs.mark_read(self.conn, ch.CC, "ct:1", "speeches", "2026-01-01", None, 1, 0, 10, "2026-12-10")
+        cs.mark_read(self.conn, ch.CC, "cn:1", "speeches", "2026-01-01", None, 1, 0, 10, "2026-12-10")
+        self.assertFalse(c.done("ct:1"))
+        self.assertTrue(c.done("cn:1"))
+        ch.store_doc(c, "ct", "ct:1", "2026-01-01", "u", ["El senyor X: res."])
+        self.assertTrue(c.done("ct:1"))
+
     def test_canarias_stores_on_our_ground_only_and_never_twice(self):
         doc = json.loads(text("cn-transcripts.json"))[0]
         doc["parrafos"].append({"orden": 9, "n_linea": 9999, "texto": "La señora GONZÁLEZ PÉREZ: Pedimos "

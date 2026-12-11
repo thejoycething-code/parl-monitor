@@ -224,3 +224,12 @@ class Reader(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CatalanWording(unittest.TestCase):
+    def test_catalan_regions_also_read_the_catalan_list(self):
+        from src import chamber_store as cs
+        taxes = esr_chamber.taxonomies()
+        title = "Pregunta al Govern a respondre per escrit sobre l'avortament als hospitals públics"
+        self.assertFalse(cs.classify_question(esr_chamber.taxes_for(taxes, "md"), title, None).areas)
+        self.assertTrue(cs.classify_question(esr_chamber.taxes_for(taxes, "ct"), title, None).areas)

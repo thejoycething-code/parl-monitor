@@ -95,6 +95,23 @@ def taxonomies():
     return [filt.load_taxonomy(TAXONOMY_ES, country="es")]
 
 
+# Regions whose transcripts and questions are in Catalan or Valencian (11 December 2026): their text is also
+# classified with config/taxonomy-ca.yaml (Chris's approved list of 12 October 2026, as tools/es_regions.py
+# uses it), since the Spanish list misses "avortament", "gestació subrogada" and the like.
+CATALAN_REGIONS = ("ct", "ib", "vc")
+CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used the Catalan list
+TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
+_CA = []
+
+
+def taxes_for(taxes, region):
+    if region not in CATALAN_REGIONS:
+        return taxes
+    if not _CA:
+        _CA.append(filt.load_taxonomy(TAXONOMY_CA, country="es") if os.path.exists(TAXONOMY_CA) else None)
+    return list(taxes) + ([_CA[0]] if _CA[0] else [])
+
+
 class Ctx:
     def __init__(self, conn, client, taxes, today, budget, max_docs, dry_run=False, log=print):
         self.conn, self.client, self.taxes, self.today = conn, client, taxes, today
@@ -109,22 +126,29 @@ class Ctx:
                               (self.today, FEED, detail[:300]))
 
     def done(self, doc_id):
-        return self.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=? AND status='read'",
-                                 (doc_id,)).fetchone() is not None
+        row = self.conn.execute("SELECT version FROM esr_record_reads WHERE doc_id=? AND status='read'",
+                                (doc_id,)).fetchone()
+        if row is None:
+            return False
+        # a Catalan-language transcript read before the Catalan list joined is read once more
+        return doc_id.split(":", 1)[0] not in CATALAN_REGIONS or row[0] == CA_VERSION
 
 
 def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
     turns = esr_diario.turns(lines) if turns is None else turns
     kept, title_cache = 0, {}
+    taxes = taxes_for(ctx.taxes, region)
+    if region in CATALAN_REGIONS and version is None:
+        version = CA_VERSION
     chars = sum(len(t["text"]) for t in turns)
     for n, t in enumerate(turns, 1):
         if t["role"] == "chair":
             continue
         debate = t["debate"]
         if debate not in title_cache:
-            title_cache[debate] = cs.classify_title(ctx.taxes, debate or "")
-        match = cs.classify_speech(ctx.taxes, t["text"], title_cache[debate])
+            title_cache[debate] = cs.classify_title(taxes, debate or "")
+        match = cs.classify_speech(taxes, t["text"], title_cache[debate])
         if not match.areas:
             continue
         kept += 1
