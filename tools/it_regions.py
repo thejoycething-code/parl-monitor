@@ -7,8 +7,8 @@ councils with a usable source, into it_reg_acts (src/it_store.py).
     python3 tools/it_regions.py --reclassify         # offline, after a taxonomy change
     python3 tools/it_regions.py --dry-run            # one read per council, store nothing
 
-Scoped, live-probed, in docs/italy-regions-scope.md. Seven councils are read;
-the other thirteen are listed there with the reason (geo-blocked or timing
+Scoped, live-probed, in docs/italy-regions-scope.md. Eight councils are read;
+the other twelve are listed there with the reason (geo-blocked or timing
 out from the UK, a robots.txt that refuses every agent, an Akamai refusal,
 search forms only).
 
@@ -55,6 +55,24 @@ search forms only).
        the newest ABR_DETAILS bills dates them and names the committee in
        charge; an older bill keeps the date and committee stored when it
        was new. No status: the detail lists committee steps only.
+  sar  Sardegna (10 December 2026). www.consregsardegna.it is WordPress; its
+       public REST API (/wp-json/, allowed by robots.txt) gives the acts of
+       the XVII legislature by category, 100 a page: bills (regional,
+       statutory, to Parliament, popular), motions, the orders of the day
+       the council approved and committee resolutions. 'presented' is the
+       day the council published the act. A bill's page carries its 'iter'
+       (assigned, approved, the law it became), a motion's its outcome in
+       the chamber, each dated. Some 2024
+       posts carry an injected third-party script: it is stripped and never
+       run.
+  pie  Piemonte (11 December 2026). Arianna, the council's public database
+       (arianna.cr.piemonte.it): the bills of the XII legislature by year,
+       fifty a page, with the number, date, title, present stage and the law
+       a bill became; seven requests. The stage carries no date. Its network
+       drops connections made close together, so requests are eight seconds
+       apart, and a page that never answers leaves the older bills for the
+       next run. Motions live only in the council's script-driven document
+       search, which did not answer.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -97,6 +115,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, it_store, rotation  # noqa: E402
+from src.regional_agenda import iso as iso_named  # noqa: E402
 from src.http import FetchError, HttpClient, tls_context  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 
@@ -113,8 +132,10 @@ REGIONS = {
     "laz": "Lazio",
     "tos": "Toscana",
     "abr": "Abruzzo",
+    "sar": "Sardegna",
+    "pie": "Piemonte",
 }
-ORDER = ("lom", "laz", "cam", "tos", "mar", "abr", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "tos", "sar", "mar", "abr", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -123,6 +144,15 @@ LOM_KINDS = {"Pdl": "Progetto di legge", "Plp": "Proposta di legge al Parlamento
              "Pda": "Proposta di atto amministrativo",
              "Inp": "Atto di iniziativa popolare"}
 LOM_LIMIT = 5000
+
+# --- Piemonte ----------------------------------------------------------------
+PIE_LEGISLATURE, PIE_LEG = "XII", 12
+PIE_HOST = "https://arianna.cr.piemonte.it"
+PIE_INDEX = PIE_HOST + "/iterlegfo/indiceCronoProgetti.do?numLegislatura={0}".format(PIE_LEG)
+PIE_ITER = PIE_HOST + "/iterlegfo/datiiter.do?numProgettoDiLegge={0}&numLegislatura=" + str(PIE_LEG)
+PIE_MAX_PAGES = 15
+PIE_TIMEOUT = 25.0      # its network drops connections; a dropped one never answers
+PIE_INTERVAL = 8.0
 
 # --- Trento ------------------------------------------------------------------
 TN_BASE = "https://www.consiglio.provincia.tn.it/open_data/{0}_opendata.xml"
@@ -185,6 +215,20 @@ ABR_LEGISLATURE, ABR_LEG_ID, ABR_FIRST = "XII", 12, (2024, 1)
 ABR_MAX_PAGES = 8
 ABR_DETAILS = 15
 ABR_JUMP = 20
+
+# Sardegna (10 December 2026): the WordPress categories of the XVII
+# legislature (/wp-json/wp/v2/categories) -> (kind, label).
+SAR_LEGISLATURE = "XVII"
+SAR_API = "https://www.consregsardegna.it/wp-json/wp/v2/posts"
+SAR_KINDS = {1253: ("PDL", "Proposta di legge"),
+             1254: ("PDLS", "Proposta di legge statutaria"),
+             1255: ("PLIP", "Proposta di legge di iniziativa popolare"),
+             1256: ("PLN", "Proposta di legge nazionale"),
+             1271: ("MOZ", "Mozione"),
+             1267: ("ODG", "Ordine del giorno"),
+             1266: ("RIS", "Risoluzione")}
+SAR_PAGE = 100           # WordPress's most
+SAR_MAX_PAGES = 12
 
 
 # --- small helpers -------------------------------------------------------------
@@ -459,6 +503,98 @@ def parse_abruzzo_detail(page):
             committee = re.sub(r"^[IVXL]+\s*-\s*", "", cells[0]) or None
             break
     return presented, committee
+
+
+def sar_url(page):
+    return "{0}?categories={1}&per_page={2}&page={3}&_fields={4}".format(
+        SAR_API, ",".join(str(c) for c in SAR_KINDS), SAR_PAGE, page,
+        "id,date,link,title,excerpt,categories,content")
+
+
+_SAR_SURNAME = r"(?:[A-ZÀÈÉÌÒÙ][A-ZÀÈÉÌÒÙ'’]+(?: [A-ZÀÈÉÌÒÙ'’]{2,})*(?: [A-Z][a-zàèéìòù]+)?(?: \(promotore\))?)"
+_SAR_HEAD = re.compile(r"^(?:MOZIONE |COMITATO PROMOTORE )?({0}(?:\s*[–-]\s*{0})*)\s*(?:[–,-]\s*|\s)(\S.{{20,}})$".format(
+    _SAR_SURNAME))
+_SAR_DAY = r"(\d{1,2})[°º]?\s*(?:/\s*(\d{1,2})\s*/|\s([a-z]+)\s)\s*(\d{4})"
+
+
+def _sar_day(m, at):
+    """ISO of a _SAR_DAY match whose groups start at `at`."""
+    return iso_named(m.group(at), m.group(at + 1) or m.group(at + 2), m.group(at + 3))
+
+
+def sar_status(body, kind):
+    """(status, its date, committee, law) of an act's page."""
+    t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", body or "", flags=re.S | re.I)
+    t = text(re.sub(r"</(?:p|li|h\d|div)>", " . ", t))
+    committee = law = None
+    if kind == "MOZ":                                   # 'Mozione n. 132 ( Approvata in Aula il 01/12/2026)'
+        m = re.search(r"Mozione n\. \d+[ .]*\(([^)]{5,200})\)", t)
+        hits = re.findall(r"((?:Approvat|Respint|Discuss|Ritirat|Decadut)[ao])(?: in Aula)? (?:il |l.)" + _SAR_DAY,
+                          m.group(1), re.I) if m else []
+        if not hits:
+            return (None, None, None, None)
+        hit = next((h for h in hits if h[0].lower().startswith(("approvata", "respinta"))), hits[0])
+        return (hit[0].capitalize() + " in Aula", iso_named(hit[1], hit[2] or hit[3], hit[4]), None, None)
+    m = re.search(r"assegnat[ao] alla (.{3,160}?)\s(?:il |l.)?" + _SAR_DAY, t, re.I)
+    found = None
+    if m:
+        committee = re.sub(r"\s+permanente\b", "", m.group(1)).strip()
+        committee = re.sub(r"\s+ed? alla\s+", " e ", committee)
+        found = ("Assegnata alla " + committee, _sar_day(m, 2))
+    if kind == "ODG":
+        m = re.search(r"approvato dal Consiglio regionale nella seduta[^.]{0,40}? del(?:l.)?\s*" + _SAR_DAY, t, re.I)
+        return ("Approvato dal Consiglio regionale" if m else None, _sar_day(m, 1) if m else None, None, None)
+    if kind == "RIS":
+        m = re.search(r"(Approvata dalla .{3,80}?)\s(?:il |l.)" + _SAR_DAY, t, re.I)
+        return (m.group(1), _sar_day(m, 2), None, None) if m else (None, None, None, None)
+    m = re.search(r"Approvat[ao] in Aula (?:il |l.)" + _SAR_DAY, t, re.I)
+    if m:
+        found = ("Approvata in Aula", _sar_day(m, 1))
+    m = re.search(r"Diventat[ao] legge regionale\s*" + _SAR_DAY + r"(?:[,.]?\s*n\.\s*(\d+))?", t, re.I)
+    if m:
+        if m.group(5):
+            law = "l.r. {0}/{1}".format(m.group(5), m.group(4))
+        found = ("Approvata: diventata legge regionale" + (" n. {0}/{1}".format(m.group(5), m.group(4)) if law else ""),
+                 _sar_day(m, 1))
+    return (found[0] if found else None, found[1] if found else None, committee, law)
+
+
+def parse_sardegna(rows):
+    """Acts from one page of Sardegna's posts."""
+    out = []
+    for r in rows:
+        cat = next((c for c in r.get("categories") or [] if c in SAR_KINDS), None)
+        head = text((r.get("title") or {}).get("rendered"))
+        num = re.search(r"\bn\.?\s*(\d+)", head, re.I)
+        if cat is None or not num:
+            continue
+        kind, label = SAR_KINDS[cat]
+        if head.upper().startswith("DISEGNO DI LEGGE"):
+            kind, label = "DDL", "Disegno di legge"
+        n = num.group(1)
+        part = re.search(r"\bparte\s+([IVX]+)\b", head)  # 'DISEGNO DI LEGGE N. 208 - parte II'
+        body = (r.get("content") or {}).get("rendered")
+        summary = text((r.get("excerpt") or {}).get("rendered"))
+        m = _SAR_HEAD.match(summary)
+        names = [x.strip() for x in re.split(r"\s*[–]\s*|\s*-\s*", m.group(1))] if m else []
+        title = m.group(2) if m else re.sub(r"^N\. \d+ – ", "", summary)
+        if cat == 1255 and not m and " – " in title:
+            by, title = title.split(" – ", 1)
+            names = [by]
+        names = ["Giunta regionale" if x == "GIUNTA REGIONALE" else x for x in names]
+        status, dated, committee, law = sar_status(body, kind) if body else (None, None, None, None)
+        if summary.strip(" .").upper() == "RITIRATA":
+            status = "Ritirata"
+        # A DDL and a PDL share one run of numbers, so one key prefix.
+        prefix = {"DDL": "pdl"}.get(kind, kind.lower())
+        out.append({
+            "key": "sar/{0}/{1}-{2}{3}".format(SAR_LEGISLATURE, prefix, n, "-" + part.group(1).lower() if part else ""),
+            "region": "sar", "kind": kind, "legislature": SAR_LEGISLATURE, "number": n,
+            "label": "{0} n. {1}{2}".format(label, n, ", parte " + part.group(1) if part else ""),
+            "title": (title[:1].upper() + title[1:])[:800], "presented": iso(r.get("date")),
+            "status": status, "status_date": dated, "initiative": first_and_others(names),
+            "committee": committee, "law": law, "subject": None, "url": r.get("link")})
+    return out
 
 
 def laz_list_url(endpoint, leg_id, page=None):
@@ -793,8 +929,92 @@ def fetch_abruzzo(client, log=print, budget=None, today=None):
     return acts, 0
 
 
-FETCH = {"lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
-         "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo}
+def fetch_sardegna(client, log=print, budget=None):
+    acts = []
+    for page in range(1, SAR_MAX_PAGES + 1):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Sardegna pages", page))
+            return acts, 1
+        try:
+            rows = client.get_json(sar_url(page), FEED, "sardegna-p{0}".format(page))
+        except FetchError as e:
+            # WordPress answers 400 to the page after the last one.
+            if page > 1 and "400" in str(e.cause):
+                break
+            raise
+        acts += parse_sardegna(rows or [])
+        if len(rows or []) < SAR_PAGE:
+            break
+    return acts, 0
+
+
+# --- Piemonte ----------------------------------------------------------------
+
+def pie_pages(index):
+    """The list pages the index links, one for each fifty bills of a year,
+    newest year and highest numbers first."""
+    seen = {}
+    for href in re.findall(r'href="(elencoProgetti\.do\?[^"]+)"', index or ""):
+        q = dict(urllib.parse.parse_qsl(html.unescape(href).partition("?")[2]))
+        if q.get("numLegislatura") == str(PIE_LEG) and q.get("anno") and q.get("progettoIniziale"):
+            seen[(int(q["anno"]), int(q["progettoIniziale"]))] = (
+                PIE_HOST + "/iterlegfo/elencoProgetti.do?" + urllib.parse.urlencode(
+                    [(k, q[k]) for k in ("numLegislatura", "progettoIniziale", "progettoFinale",
+                                         "anno", "pagina") if k in q]))
+    return [seen[k] for k in sorted(seen, reverse=True)]
+
+
+def parse_piemonte(page):
+    acts = []
+    for row in re.findall(r"<tr>\s*<td class=\"atto\">(.*?)</tr>", page or "", re.S):
+        cells = re.split(r"</td>\s*<td[^>]*>", row)
+        head = text(cells[0])
+        m = re.match(r"(Progetto|Disegno) di Legge n\. ?(\d+) del (\d\d)/(\d\d)/(\d{4})\s*(.*)$", head)
+        title = text(cells[1]) if len(cells) > 1 else ""
+        if not m or not title:
+            continue
+        kind, n = ("DDL" if m.group(1) == "Disegno" else "PDL"), m.group(2)
+        law = re.search(r"diventata L\.R\. (\d+)/(\d{4})", m.group(6))
+        status = ("Approvata: diventata legge regionale n. {0}/{1}".format(*law.groups()) if law
+                  else m.group(6).strip() or None)
+        acts.append({
+            # The two kinds share one run of numbers, as the site's own ids do.
+            "key": "pie/{0}/pdl-{1}".format(PIE_LEGISLATURE, n), "region": "pie", "kind": kind,
+            "legislature": PIE_LEGISLATURE, "number": n,
+            "label": "{0} di legge n. {1}".format("Disegno" if kind == "DDL" else "Progetto", n),
+            "title": title, "presented": "{0}-{1}-{2}".format(m.group(5), m.group(4), m.group(3)),
+            "status": status, "status_date": None,
+            "initiative": "Giunta regionale" if kind == "DDL" else None, "committee": None,
+            "law": "l.r. {0}/{1}".format(*law.groups()) if law else None, "subject": None,
+            "url": PIE_ITER.format(n)})
+    return acts
+
+
+def fetch_piemonte(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle("arianna.cr.piemonte.it", PIE_INTERVAL)
+    pages = pie_pages(client.get_text(PIE_INDEX, FEED, "piemonte-index", timeout=PIE_TIMEOUT))
+    acts = []
+    for i, url in enumerate(pages[:PIE_MAX_PAGES]):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Piemonte pages", i))
+            return acts, 1
+        try:
+            page = client.get_text(url, FEED, "piemonte-p{0}".format(i + 1), timeout=PIE_TIMEOUT)
+        except FetchError:
+            # A dropped connection costs the older pages, never the newest
+            # ones already in hand.
+            if not acts:
+                raise
+            return acts, 1
+        acts += parse_piemonte(page)
+    return acts, 0
+
+
+FETCH = {"pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+         "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
+         "sar": fetch_sardegna}
 
 
 def reclassify(conn, tax, watch_path=None):
@@ -882,7 +1102,7 @@ def main(argv=None):
             gaps += 1
             continue
         if g:
-            _gap(conn, today, "{0}: read in part (time budget)".format(REGIONS[region]))
+            _gap(conn, today, "{0}: read in part (time budget, or a page that did not answer)".format(REGIONS[region]))
         gaps += g
         if not acts:
             _gap(conn, today, "{0}: the source answered with no acts".format(REGIONS[region]))

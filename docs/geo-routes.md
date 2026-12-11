@@ -70,9 +70,14 @@ Tor exits), asambleanacional.gob.ve.
 
 Down from the UK and every Tor exit, a retry included: Idaho (US exit: Apache 403), Massachusetts,
 New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both; next section for these), Georgia web
-services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
-and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
+services, Valle d'Aosta (consiglio.vda.it), the Balearic parliament
+(parlamentib.es), Piemonte's www.cr.piemonte.it (answers rarely), www.diputados.gob.mx (79-byte stub). Most refuse Tor
 exits themselves. They stay gaps: no paid routes or VPNs for now.
+
+Found on 10 to 11 December 2026: the Basque parliament (legebiltzarra.eus) answers through a
+Spanish exit, some of which are dropped mid-handshake, so an occasional gap. Sardegna's own site,
+www.consregsardegna.it, answers the UK (consiglio.regione.sardegna.it is an old name). Piemonte's
+bills, arianna.cr.piemonte.it, answer the UK when requests are spaced.
 
 No Tor exits: Argentina, Venezuela, Nicaragua.
 

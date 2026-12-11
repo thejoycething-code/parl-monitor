@@ -3,7 +3,8 @@ trimmed live captures of 16 October 2026, an end-to-end collect with
 FakeClient, and a dead host. Abruzzo's (abr_*) are replies of 10 December
 2026 through the Italian in-country route (config/geo_routes.yaml): the
 'Calendario sedute' view and the convocation PDF as the text pypdf
-extracts. No network; no pypdf needed."""
+extracts. Sardegna's (sar_*) are panels of its convocation pages of 10
+December 2026. No network; no pypdf needed."""
 import json
 import os
 import sys
@@ -147,6 +148,96 @@ class AbruzzoTest(unittest.TestCase):
         self.assertEqual((read.items, read.units, len(read.gaps)), ([], [], 1))
 
 
+class SardegnaTest(unittest.TestCase):
+    def ctx(self, today="2026-12-01"):
+        return ra.Ctx(today, "2027-02-04")
+
+    def sittings(self, name, today="2026-12-01"):
+        out = {}
+        for i in it.parse_sar_week(fx(name), it.SAR + "/convocazione/x-2026/", self.ctx(today)):
+            out.setdefault((i["body"], i["dated"], i["item_time"]), []).append(i)
+        return out
+
+    def test_the_assembly(self):
+        items = it.parse_sar_aula(fx("sar_aula.html"), self.ctx("2026-11-20"))
+        first = [i for i in items if i["dated"] == "2026-11-24"]
+        self.assertEqual(len(first), 13)
+        self.assertEqual((first[0]["item_time"], first[1]["reference"]), ("10:00", "MOZIONE N. 127"))
+        self.assertEqual(first[1]["url"], "https://www.consregsardegna.it/xviilegislatura/mozioni/127/")
+        last = [i for i in items if i["dated"] == "2026-12-01"]
+        self.assertEqual([i["business"] for i in last], ["Prosecuzione dell'ordine del giorno"])
+        self.assertEqual(last[0]["meeting_id"], "sar-consiglio-regionale-2026-12-01-1130")
+
+    def test_an_order_of_business_reprinted_replaces_the_first(self):
+        # 23 July 2026, 'A integrazione e modifica dell'ordine del giorno
+        # ... già convocata ... per martedì 28 luglio': the whole list again
+        items = [i for i in it.parse_sar_aula(fx("sar_aula.html"), self.ctx("2026-07-20"))
+                 if i["dated"] == "2026-07-28"]
+        self.assertEqual(len(items), 5)
+        self.assertEqual({i["item_time"] for i in items}, {"15:30"})
+
+    def test_a_postponed_sitting_moves(self):
+        # 'già prevista per giovedì 22 gennaio 2026 ... è posticipata ... a'
+        items = it.parse_sar_aula(fx("sar_aula.html"), ra.Ctx("2026-01-20", "2026-02-01"))
+        self.assertEqual([i["dated"] for i in items if i["item_time"] == "10:00" and
+                          i["dated"] == "2026-01-22"], [])
+        self.assertEqual(len(items), 1)
+
+    def test_a_committee_week(self):
+        s = self.sittings("sar_settimana_1212.html")
+        # III: 9 December, put off to the 10th at 10, then to 14:30, same order of business
+        self.assertEqual([k for k in s if k[0] == "III Commissione"],
+                         [("III Commissione", "2026-12-10", "14:30")])
+        self.assertTrue(s[("III Commissione", "2026-12-10", "14:30")][0]["business"]
+                        .startswith("Disegno di legge n. 241/P"))
+        # V: a sitting, its afternoon, and a later notice adding a point
+        self.assertEqual(len(s[("V Commissione", "2026-12-10", "11:00")]), 5)
+        self.assertEqual(len(s[("V Commissione", "2026-12-10", "15:30")]), 4)
+
+    def test_a_cancelled_committee_sitting_goes_and_joint_ones_stay(self):
+        s = self.sittings("sar_settimana_1205.html")
+        # I: 3 December 10:30 'rinviata a data da destinarsi'; 12:30 stands
+        self.assertEqual([k for k in s if k[0] == "I Commissione"],
+                         [("I Commissione", "2026-12-03", "12:30")])
+        got = s[("II Commissione", "2026-12-03", "10:30")]
+        self.assertEqual((got[0]["reference"], len(got)), ("P.L. 223", 2))
+        self.assertIn("educazione affettiva", got[0]["business"])
+        # VI: 'Ad integrazione della precedente convocazione': a sitting of its own
+        self.assertEqual([i["reference"] for i in s[("VI Commissione", "2026-12-03", "12:30")]],
+                         ["P.L. 246"])
+
+    def test_a_postponement_with_a_misprinted_date(self):
+        # 25 November 2026: 'convocata per giovedì 265 novembre 2026, sono rinviati ...'
+        page = ('<div class="sow-accordion-panel "><div class="sow-accordion-title x">IV Commissione</div>'
+                '<div class="siteorigin-widget-tinymce textwidget"><p>I lavori della Quarta Commissione, '
+                'convocata per giovedì 265 novembre 2026, sono rinviati a data da destinarsi.</p><p>...</p>'
+                '<p>La Quarta Commissione è convocata <strong>giovedì 26 novembre 2026, alle ore 15:30</strong>, '
+                'con il seguente ordine del giorno:</p><ol><li>Audizione</li></ol></div></div>')
+        self.assertEqual(it.parse_sar_week(page, "x-2026/", self.ctx("2026-11-20")), [])
+
+    def test_the_weeks_still_ahead(self):
+        weeks = it.parse_sar_weeks(fx("sar_commissioni.html"), "2026-12-05")
+        self.assertEqual([d for _, d in weeks], ["2026-12-19", "2026-12-12", "2026-12-05"])
+
+    def test_read_sar(self):
+        weeks = it.parse_sar_weeks(fx("sar_commissioni.html"), "2026-12-10")
+        pages = {it.SAR_AULA: fx("sar_aula.html"), it.SAR_COMM: fx("sar_commissioni.html"),
+                 weeks[0][0]: fx("sar_settimana_1219.html"), weeks[1][0]: fx("sar_settimana_1212.html")}
+        read = it.read_sar(FakeClient(pages), self.ctx("2026-12-10"))
+        self.assertEqual(read.gaps, [])
+        self.assertEqual(read.units, [ra.window("2026-12-10", "2027-02-04")])
+        self.assertEqual({i["dated"] for i in read.items}, {"2026-12-10", "2026-12-17"})
+        # a week that fails is a gap, and nothing unread is pruned
+        del pages[weeks[1][0]]
+        read = it.read_sar(FakeClient(pages), self.ctx("2026-12-10"))
+        self.assertEqual(len(read.gaps), 1)
+        self.assertNotIn(ra.window("2026-12-10", "2027-02-04"), read.units)
+
+    def test_a_page_without_panels_is_a_gap(self):
+        pages = {it.SAR_AULA: "<html></html>", it.SAR_COMM: fx("sar_commissioni.html")}
+        self.assertTrue(it.read_sar(FakeClient(pages), self.ctx("2027-01-04")).gaps)
+
+
 class CollectTest(unittest.TestCase):
     def test_collect_end_to_end_and_dead_host(self):
         pages = {
@@ -191,6 +282,7 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(len(it.REGIONS), 22)
         for code in ("lom", "ven", "pug", "bas"):
             self.assertEqual(it.REGIONS[code].status, "blocked")
+        self.assertIsNotNone(it.REGIONS["sar"].reader)
 
 
 if __name__ == "__main__":

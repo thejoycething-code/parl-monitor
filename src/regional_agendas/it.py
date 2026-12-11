@@ -43,6 +43,14 @@ Routes read (each probed live on 16 October 2026, robots.txt asked):
          Rules). robots.txt asks a crawl delay of 10 s. Committees publish
          no forward agenda there (the 'Calendario dei lavori' is the weekly
          pattern of slots, not dates).
+    sar  Sardegna (10 December 2026): www.consregsardegna.it, which answers
+         the UK (consiglio.regione.sardegna.it is an old name whose
+         certificate does not match). 'Convocazioni' of the Assembly (every
+         convocation of the legislature, newest first, with its order of
+         business) and the committees' weekly convocations ('Convocazione
+         settimanale 14-19 dicembre 2026', one panel per committee, newest
+         notice first). A notice that moves, cancels or adds to a sitting
+         is applied to the one it names.
 
 Every other council is declared with what was tried (status no-route or
 blocked). Classification: taxonomy-it for it; Bolzano would need German.
@@ -64,7 +72,7 @@ THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.ars.sicilia.it": 1.5, "www.assemblea.emr.it": 1.5,
              "www.consiglio.regione.toscana.it": 1.5, "www.consiglio.marche.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
-             "www.consiglio.regione.abruzzo.it": 10.0}
+             "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -806,6 +814,222 @@ def read_abr(client, ctx):
                          note=note, gaps=gaps)
 
 
+# --- Sardegna ----------------------------------------------------------------------------------
+
+SAR = "https://www.consregsardegna.it"
+SAR_AULA = SAR + "/xvii-legislatura/lavori/assemblea/convocazioni/"
+SAR_COMM = SAR + "/xvii-legislatura/lavori/commissioni/convocazioni/"
+SAR_MAX_WEEKS = 4
+_SAR_WHEN = re.compile(r"(?:luned|marted|mercoled|gioved|venerd|sabato|domenica)\S*\s+"
+                       r"(\d{1,2})\s*°?\s+([a-z]+)(?:\s+(\d{4}))?", re.I)
+_SAR_TIME = re.compile(r"\bore\s+(\d{1,2})(?:[:.,](\d\d))?", re.I)
+_SAR_MOVED = re.compile(r"\b(?:rinviat|posticipat|anticipat|differit|spostat)", re.I)
+_SAR_OFF = re.compile(r"data da destinarsi|\b(?:annullat|sconvocat|revocat)", re.I)
+_SAR_MORE = re.compile(r"\b(?:integra|modifica)", re.I)
+_SAR_REF = re.compile(r"^((?:mozione|interpellanza|interrogazione|risoluzione|disegno di legge|"
+                      r"proposta di legge(?: nazionale)?|testo unificato|documento|doc\.?|"
+                      r"p\.?l\.?(?: ?stat\.?| ?/?naz\.?)?|pp\.ll\.|d\.?l\.?|p(?=/))"
+                      r"\s*(?:n\.)?\s*/?\s*\d+[\w/-]*)", re.I)
+
+
+def _sar_panels(page):
+    """[(title, html)] of the page's accordion panels (SiteOrigin widgets)."""
+    t = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", page or "", flags=re.S)
+    out = []
+    for block in re.split(r'class="sow-accordion-panel\s', t)[1:]:
+        title = re.search(r'class="sow-accordion-title\b[^>]*>(.*?)</div>', block, re.S)
+        if title:
+            out.append((ra.one_line(ra.clean(title.group(1))), "\n".join(re.findall(
+                r'class="siteorigin-widget-tinymce textwidget">(.*?)</div>', block, re.S))))
+    return out
+
+
+def _sar_whens(text, year):
+    """[(date, time)] a notice names by weekday ('giovedì 17 dicembre 2026
+    alle ore 15:30'); a protocol's date carries no weekday, so it is not
+    one. A time with no date of its own ('nel pomeriggio, alle ore 15:30')
+    gives (None, time)."""
+    marks = [(m.start(), "d", ra.iso(m.group(1), m.group(2), m.group(3) or year))
+             for m in _SAR_WHEN.finditer(text)]
+    marks += [(m.start(), "t", "{0:02d}:{1}".format(int(m.group(1)), m.group(2) or "00"))
+              for m in _SAR_TIME.finditer(text)]
+    out = []
+    for _, kind, value in sorted(marks):
+        if kind == "d" and value:
+            out.append([value, None])
+        elif kind == "t" and out and out[-1][1] is None:
+            out[-1][1] = value
+        elif kind == "t":
+            out.append([None, value])
+    return [tuple(x) for x in out]
+
+
+def _sar_tokens(fragment):
+    """[('p' or 'li', text, href)] of a notice, in order."""
+    out = []
+    for tag, inner in re.findall(r"<(p|li)\b[^>]*>(.*?)(?=<(?:p|li|ol|ul)\b|</(?:p|li)>)",
+                                 fragment or "", re.S):
+        text = ra.one_line(ra.clean(inner))
+        href = re.search(r'href="(https://www\.consregsardegna\.it/[^"]+)"', inner)
+        if text and not text.startswith("Stampa questa convocazione"):
+            out.append((tag, text, _html.unescape(href.group(1)) if href else None))
+    return out
+
+
+def _sar_drop(sittings, when):
+    """Remove the sitting a notice cancels or moves; its points."""
+    date, time = when
+    hits = [k for k in sittings if k[0] == date and (time is None or k[1] == time)] or \
+        [k for k in sittings if k[0] == date]
+    points = [p for k in hits for p in sittings[k]]
+    for k in hits:
+        del sittings[k]
+    return points
+
+
+def sar_sittings(notices, year):
+    """{(date, time): [(text, href)]} from notices, OLDEST first, each a
+    token list: what stands once every later notice is applied."""
+    out = {}
+    for tokens in notices:
+        cur, fresh, stop = None, True, False
+        for tag, text, href in tokens:
+            if tag == "p" and re.match(r"^\W*(?:\(|\.\.\.)", text):
+                continue                                # '(Prot. n. ...)', the '...' rule
+            whens = _sar_whens(text, year) if tag == "p" else []
+            about = tag == "p" and re.search(
+                r"convocat|prosegu|rinviat|posticipat|anticipat|annullat|sconvocat|revocat|"
+                r"ordine del giorno|o\.d\.g", text, re.I)
+            if not about:
+                if cur is not None and not stop:
+                    if fresh:
+                        out[cur], fresh = [], False
+                    out[cur].append((text, href))
+                continue
+            if _SAR_OFF.search(text):
+                if whens:
+                    _sar_drop(out, whens[0])
+                else:                                   # a date misprinted: 'giovedì 265 novembre'
+                    out.clear()
+                cur, stop = None, True
+                continue
+            stop = False
+            if _SAR_MOVED.search(text) and len(whens) > 1:
+                old, new = whens[0], whens[-1]
+                points = _sar_drop(out, old)
+                cur, fresh = (new[0] or old[0], new[1]), True
+                out[cur] = points
+                continue
+            if not whens:
+                continue                                # 'al termine della seduta congiunta'
+            dated = [w for w in whens if w[0]]
+            # 'già convocata mercoledì 7 ottobre, proseguiranno mercoledì 14'
+            date, time = dated[-1] if len(dated) > 1 and "prosegu" in text.lower() else whens[0]
+            if date is None:
+                if cur is None:
+                    continue
+                date = cur[0]
+            cur, fresh = (date, time), True
+            if _SAR_MORE.search(text):
+                if cur not in out and re.search(r"già\s+convocat", text, re.I):
+                    cur = next((k for k in out if k[0] == date), cur)
+                # the Assembly reprints the whole order of business; a
+                # committee's 'così integrato' lists only what is added
+                fresh = "Consiglio regionale" in text or cur not in out
+            out.setdefault(cur, [])
+            if not out[cur] and "ordine del giorno" in text.lower():
+                tail = re.search(r"con la (prosecuzione dell.ordine del giorno)", text, re.I)
+                if tail:
+                    out[cur] = [(tail.group(1).capitalize(), None)]
+    return out
+
+
+def _sar_items(sittings, body, url, ctx):
+    items = []
+    for (date, time), points in sorted(sittings.items(), key=lambda kv: (kv[0][0], kv[0][1] or "")):
+        if not ctx.in_window(date):
+            continue
+        mid = "sar-{0}-{1}-{2}".format(ra.slug(body, 40), date, (time or "").replace(":", ""))
+        if not points:
+            items.append(ra.item(date, "", body, time, 1, mid, url=url))
+        for n, (text, href) in enumerate(points, 1):
+            ref = _SAR_REF.match(text)
+            items.append(ra.item(date, text.rstrip(" ;."), body, time, n, mid, None,
+                                 ref.group(1) if ref else None, href or url))
+    return items
+
+
+def parse_sar_aula(page, ctx):
+    """Items of the Assembly's convened sittings."""
+    notices, year = [], ctx.today[:4]
+    for _, body in reversed(_sar_panels(page)):         # the page is newest first
+        notices.append(_sar_tokens(body))
+    return _sar_items(sar_sittings(notices, year), "Consiglio regionale", SAR_AULA, ctx)
+
+
+def parse_sar_weeks(page, today):
+    """[(url, last day)] of the committees' weekly pages not yet over."""
+    out = []
+    for href, label in re.findall(r'<a href="([^"]+/convocazione/[^"]+)"[^>]*>([^<]*settimanale[^<]*)</a>',
+                                  page or ""):
+        last = ra.find_date(re.split(r"[-–]", _html.unescape(label))[-1])
+        url = _html.unescape(href)
+        if last and last >= today and url.startswith(SAR) and url not in [u for u, _ in out]:
+            out.append((url, last))
+    return out
+
+
+def parse_sar_week(page, url, ctx):
+    """Items of one weekly page: a panel per committee, whose notices run
+    newest first, divided by a '...' paragraph."""
+    items = []
+    year = re.findall(r"\d{4}", url)[-1]
+    for title, body in _sar_panels(page):
+        if "ommission" not in title and "iunta" not in title:
+            continue
+        notices, cur = [], []
+        for token in _sar_tokens(body):
+            if token[0] == "p" and token[1] == "...":
+                notices.append(cur)
+                cur = []
+            else:
+                cur.append(token)
+        notices.append(cur)
+        items += _sar_items(sar_sittings(reversed(notices), year), title, url, ctx)
+    return items
+
+
+def read_sar(client, ctx):
+    items, gaps = [], []
+    try:
+        page = _text(client, SAR_AULA, "sar-aula")
+        if not _sar_panels(page):
+            gaps.append("Sardegna Assembly convocations: no panel on the page")
+        items += parse_sar_aula(page, ctx)
+    except FetchError as e:
+        gaps.append("Sardegna Assembly convocations not read: {0}".format(str(e)[:120]))
+    weeks = []
+    try:
+        page = _text(client, SAR_COMM, "sar-commissioni")
+        weeks = parse_sar_weeks(page, ctx.today)[:SAR_MAX_WEEKS]
+        if "settimanale" not in page:
+            gaps.append("Sardegna committee convocations: no week listed on the page")
+    except FetchError as e:
+        if gaps:
+            raise                                       # neither page: the region was not read
+        gaps.append("Sardegna committee convocations not read: {0}".format(str(e)[:120]))
+    for url, last in weeks:
+        try:
+            items += parse_sar_week(_text(client, url, "sar-settimana-" + last), url, ctx)
+        except FetchError as e:
+            gaps.append("Sardegna committees' week to {0} not read: {1}".format(last, str(e)[:120]))
+    read = sorted({i["meeting_id"] for i in items})
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(m) for m in read],
+                         source="consregsardegna.it convocazioni (Assembly, committees' weekly)",
+                         note="{0} sitting(s) convened".format(len(read)), gaps=gaps)
+
+
 REGIONS = {
     "lom": ra.region("Lombardia", status="blocked",
                      note="consiglio.regione.lombardia.it robots.txt: 'User-agent: *' "
@@ -820,18 +1044,15 @@ REGIONS = {
                           "robots.txt included (16 October 2026); never bypassed"),
     "emr": ra.region("Emilia-Romagna", reader=read_emr),
     "pie": ra.region("Piemonte", status="no-route",
-                     note="cr.piemonte.it did not answer from the UK (timeout, 16 October "
-                          "2026, as on 12 October; robots.txt timed out three times again on 23 "
-                          "October)"),
+                     note="www.cr.piemonte.it/cms/prossime-sedute lists the sittings, but the "
+                          "host leaves most connections unanswered (it served five requests on "
+                          "10 December 2026, then almost none) and drops the Italian route's. "
+                          "Its bills are read from arianna.cr.piemonte.it (tools/it_regions.py)"),
     "pug": ra.region("Puglia", status="blocked",
                      note="consiglio.puglia.it robots.txt: 'User-agent: *' 'Disallow: /'"),
     "tos": ra.region("Toscana", reader=read_tos),
     "cal": ra.region("Calabria", reader=read_cal),
-    # Re-probed 23 October 2026 (Chris, 'source the data where we are short'):
-    # the host answers now, and refuses us.
-    "sar": ra.region("Sardegna", status="blocked",
-                     note="consiglio.regione.sardegna.it answers 403 to its home page (robots.txt a "
-                          "404; 23 October 2026; it timed out on 16 October); never bypassed"),
+    "sar": ra.region("Sardegna", reader=read_sar),
     "lig": ra.region("Liguria", status="no-route",
                      note="consiglio.liguria.it did not answer (connection failed, 16 October "
                           "2026); the council's pages inside regione.liguria.it carry news, "
@@ -868,6 +1089,7 @@ REGIONS = {
                      note="consiglio.regione.molise.it answers HTTP 500 (16 October 2026; a "
                           "self-signed certificate on 12 October)"),
     "vda": ra.region("Valle d'Aosta", status="no-route",
-                     note="consiglio.vda.it timed out from the UK (16 October 2026; robots.txt "
-                          "again on 23 October)"),
+                     note="consiglio.vda.it times out from the UK and through the Italian route "
+                          "(10 December 2026, as in October); no other official source carries "
+                          "the council's agenda"),
 }

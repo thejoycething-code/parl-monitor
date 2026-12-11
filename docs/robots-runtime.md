@@ -904,6 +904,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/es | www.parlament.cat (/web/actualitat/agenda/, /web/actualitat/ordre-dia/, /web/composicio/ple-parlament/calendari-anual/) | scraper | yes | allows /web; /apl, /ext, /pls disallowed (never read) |
 | regional_agendas/es | www.cortsvalencianes.es (/es/actividad/actualidad/agenda) | scraper | yes | Drupal default; agenda paths allowed |
 | regional_agendas/es | www.ccyl.es (/Agenda/Semana, /Agenda/Evento, /Actividad/PlenosPrevistos) | scraper | yes | disallows /*agenda.do*, /*agenda.html*, /*.rss$; these paths allowed |
+| regional_agendas/es, es_regions | www.legebiltzarra.eus (/agenda/..., /portal/es/transparencia/open-data), through the Spanish in-country route | scraper + XML | yes | `Disallow: /` but for five named crawlers (10 Dec 2026); read under the 7 December switch |
 | regional_agendas/es | www.parcan.es (/actividad/calendario/, /reuniones/futuras.py, /reuniones/asuntos.py) | scraper | yes | Crawl-delay 3 honoured; /api/, /api2/ disallowed (never read) |
 | regional_agendas/es | www.cortesaragon.es (/Semana-actual.2237.0.html, /Proxima-semana.2335.0.html, /Acto-programado.2319.0.html, /fileadmin/_DMZMedia/comunicacion/web/varios/calendario.csv) | scraper + CSV | yes | /*?id=* disallowed (index.php?id= never used; realurl paths instead) |
 | regional_agendas/es | parlamento-cantabria.es (/agenda-semana) | scraper | yes | Drupal default; allowed |
@@ -941,6 +942,8 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it | www.consiglio.marche.it (/attivita/assemblea/sedute/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/it | www.consiglio.provincia.tn.it (/attivita/convocazioni/Pages/Convocazioni-per-data.aspx) | scraper | yes | allowed; /opendata/ and /normattiva/ disallowed, not used |
 | regional_agendas/it | www.consiglioregionale.calabria.it (/, /portale/Istituzione/Commissioni/VisualizzaOdG) | scraper | yes | allowed |
+| it_regions | arianna.cr.piemonte.it (/iterlegfo/indiceCronoProgetti.do, /iterlegfo/elencoProgetti.do) | scraper | yes | allowed (/allegati/ and /dwd/ disallowed, not read) |
+| regional_agendas/it, it_regions | www.consregsardegna.it (/xvii-legislatura/lavori/.../convocazioni/, /convocazione/..., /wp-json/wp/v2/posts) | scraper + JSON API | yes | only /wp-admin/ disallowed (10 Dec 2026) |
 | regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
 | regional_agendas/it | Lombardia, Puglia (robots.txt Disallow: /), Basilicata (/consiglio-api disallowed), Veneto (Akamai 403) | - | yes | blocked, never bypassed |
 | regional_agendas/ca | www.ola.org (/en/legislative-business/house-documents/..., /en/ajax/calendar-month/<date>) | scraper | yes | only /*? disallowed; path URLs only |
