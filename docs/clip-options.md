@@ -1106,7 +1106,7 @@ and requested logins. Some with no online archive do have them".
 ## US chambers that call members by place (11 December 2026)
 
 Missouri's House ("Lady from Jackson, for what purpose do you rise?"), West Virginia's Senate ("Junior senator from
-the 15th") and Idaho's House ("Gentleman 22") never say the name. `src/us_places.py` matches the place to the roster
+the 15th"), Wisconsin's two houses ("Senator from the 32nd": one member each) and Idaho's House ("Gentleman 22") never say the name. `src/us_places.py` matches the place to the roster
 of the day (`config/us_places.json`). A call only one member fits is theirs. One several fit is never guessed: the
 reply lists those turns' times. The times can then be sent back ("clip Keri Ingle in the Missouri House on 15 April
 from 1:02:10 to 1:05:00"), as in every chamber of src/us_floor_video.py, and are cut without hearing the session.
