@@ -235,12 +235,13 @@ VOTES = [
                        ),
          hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
-         "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), dati.camera.it SPARQL (16th, 17th)",
+         "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
          "2008-04-29",
          "Each legislature twice: the Senate (--no-camera), paced at 5 s and closed at its first "
          "refusal, then the Camera (--no-senate). Openpolis lists the 18th's Camera votes and "
-         "none of the 17th's (asked 23 October 2026), so the 16th and 17th read dati.camera.it "
-         "(IT_CAMERA_SOURCE=camera), which answered 502 that day: the first run says.",
+         "none of the 17th's or 16th's, and dati.camera.it answers 503 (11 December 2026), so "
+         "those two are read from the sitting records' vote annexes "
+         "(tools/it_stenografici.py).",
          periods=tuple(
              p for leg, s, e in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
                                  (16, "2008-04-29", "2013-03-14"))
@@ -250,9 +251,12 @@ VOTES = [
                          "--positions-chamber", "senato", "--budget-seconds", B), 1500),
                  Period("camera-{0}".format(leg), s, e,
                         ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-senate",
-                         "--positions-chamber", "camera", "--budget-seconds", B), 8000,
-                        env=None if leg == 18 else {"IT_CAMERA_SOURCE": "camera"}))),
-         hosts=("dati.senato.it", "dati.camera.it", "service.opdm.openpolis.io"),
+                         "--positions-chamber", "camera", "--budget-seconds", B), 8000)
+                 if leg == 18 else
+                 Period("camera-{0}".format(leg), s, e,
+                        ("tools/it_stenografici.py", "--legislature", str(leg),
+                         "--budget-seconds", B), 5000))),
+         hosts=("dati.senato.it", "service.opdm.openpolis.io", "documenti.camera.it"),
          refusals_to_close=1),
     Plan("sk", "votes", "ready",
          "NR SR open data (/opendata/ only): votes, prints and members by term; members' "

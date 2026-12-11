@@ -2389,3 +2389,18 @@ Where the repeats came from: Bern's export gives each vote a new
 `abstimmung_uid` each time it is made (nine weeklies stored it nine times);
 Peru's re-read of 10 December added members again under another reading of the
 name; Chile's weekly sometimes read a senators' list without the 2026 intake.
+
+## Italy: the Camera's sitting records, and their terms (11 December 2026)
+
+PDFs, open, no key; robots.txt does not exclude them; the host's bare root
+answers 403 (not one of our addresses). Legislature 17:
+`documenti.camera.it/leg17/resoconti/assemblea/html/sedNNNN/stenografico.pdf`;
+16: `documenti.camera.it/_dati/leg16/lavori/stenografici/sedNNN/SINTERO.pdf`.
+A number past the legislature's last sitting answers 404.
+
+Terms: dati.camera.it's datasets are CC BY-SA 4.0. The Camera's general
+"Avviso legale" (comunicazione.camera.it/policy/avvisolegale) allows
+reproducing the site's content for non-commercial public information, naming
+the source (CC BY-NC-ND 4.0; derived works need written consent). Neither
+names documenti.camera.it. We store the facts of each vote with a link to the
+record, and do not republish the PDFs.

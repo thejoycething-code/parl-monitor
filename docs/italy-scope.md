@@ -820,3 +820,32 @@ winner links to their profile where one member of that chamber in
 `it_members` has the same name (213 of 221 on the laptop store). The files
 print no licence; the pages credit the Ministero dell'Interno (DAIT) and
 cite CAD art. 52 (public data published without a licence are open data).
+
+## The Camera's votes of 2008 to 2018 (11 December 2026)
+
+dati.camera.it answers 503 and Openpolis holds no vote of the 16th or 17th
+legislature, so `tools/it_stenografici.py` (parsing in
+`src/it_stenografici.py`) reads them from the sitting records on
+documenti.camera.it, whose last pages are the electronic votes: an index of
+each vote with its totals, and a grid of 629 deputies by 13 votes (the
+Speaker is not listed). `jobs/it-stenografici-backfill.sh` runs it by hand;
+`src/history_plans.py` gives it the periods camera-16 and camera-17.
+
+- The grid is read by word position (`pdftotext -bbox`), because an empty cell
+  (did not vote) prints nothing.
+- Every vote's column is checked against its printed totals. One that does not
+  add up keeps the totals and no positions (`positions_source`
+  "stenografico: totals differ"). From 2017 some lists lose their last few
+  names; where that alone explains the difference the printed rows are stored
+  ("stenografico: N name(s) not printed") and the sitting is a gap.
+- Positions are stored for votes on our ground only (`--positions all` for
+  every vote, some 25 million rows). Votes off our ground keep their totals;
+  if a bill's title later puts one on our ground its sitting is read again.
+- The names are matched to `config/it-camera-deputies.json`, the deputies of
+  both legislatures with their Camera IDs from Wikidata (CC0). A name that
+  fits nobody, or two, is left out and named as a gap. Deputies not in the
+  store are `CD:<Camera ID>`, dated to the end of their mandate, and never
+  count as sitting. The record prints no parliamentary group.
+- A secret ballot stores who took part ("secret"), never how.
+- The archive keeps the text read from each record, not the PDF (1.3 GB in
+  all); the URL and SHA-256 are kept.

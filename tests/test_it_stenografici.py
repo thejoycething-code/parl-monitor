@@ -1,0 +1,185 @@
+"""The Camera's roll calls of 2008 to 2018 from its sitting records
+(src/it_stenografici.py, tools/it_stenografici.py). No network: two real
+records as the run archives them (16th, sitting 171; 17th, sitting 621)."""
+
+import collections
+import gzip
+import importlib.util
+import json
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, filter as filt, it_stenografici as st  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "it_steno")
+spec = importlib.util.spec_from_file_location("it_stenografici_tool", os.path.join(ROOT, "tools", "it_stenografici.py"))
+tool = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(tool)
+TAX = filt.load_taxonomy(tool.rc.taxonomy_path(), country=tool.rc.TAXONOMY_COUNTRY)
+WL = tool.rc.empty_watchlist()
+
+
+def record(name):
+    with gzip.open(os.path.join(FIX, "it-stenografici_{0}.json.gz".format(name))) as fh:
+        return json.load(fh)
+
+
+class Parsing(unittest.TestCase):
+    def test_index_and_grid_add_up(self):
+        for name, date, n in (("leg16-171", "2009-05-05", 1), ("leg17-621", "2016-05-10", 2)):
+            parts = record(name)
+            votes, notes = st.parse_annex(parts["bbox"])
+            self.assertEqual((parts["header"][0], len(votes), notes), (date, n, []))
+            for rec in votes.values():
+                self.assertEqual(len(rec["cells"]), st.ROWS)
+                self.assertTrue(st.adds_up(rec))
+
+    def test_a_vote(self):
+        votes, _ = st.parse_annex(record("leg17-621")["bbox"])
+        rec = votes[1]
+        self.assertEqual((rec["Fav"], rec["Contr"], rec["outcome"], rec["secret"]),
+                         (31, 367, "Respinta", False))
+        self.assertEqual(rec["label"], "Pdl 3634 - ques. preg. cost. 1 e 2")
+
+    def test_every_name_is_one_deputy(self):
+        for leg, name in ((16, "leg16-171"), (17, "leg17-621")):
+            parts = record(name)
+            votes, _ = st.parse_annex(parts["bbox"])
+            deputies = st.Deputies(leg)
+            ids = [deputies.resolve(n, parts["header"][0]) for n in votes[1]["cells"]]
+            self.assertNotIn(None, ids)
+            self.assertEqual(len(set(ids)), st.ROWS)
+
+    def test_names_never_guessed(self):
+        d = st.Deputies(16)
+        self.assertIsNone(d.resolve("ROSSI"))                # several, or none by that name alone
+        self.assertIsNone(d.resolve("PEPE MARIO"))
+        self.assertNotEqual(d.resolve("PEPE MARIO (PD)"), d.resolve("PEPE MARIO (IR)"))
+        self.assertIsNone(d.resolve("NESSUNO"))
+
+    def test_run_of_letters_printed_as_one_word(self):
+        self.assertEqual([c for *_x, c in st._split((189.0, 1, 293.0, "FCFF"))], list("FCFF"))
+
+    def test_cut_short(self):
+        cells = dict.fromkeys(map(str, range(624)))
+        cells.update({"0": "F", "1": "C"})
+        rec = {"cells": cells, "secret": False, "Fav": 1, "Contr": 3, "Ast": 0}
+        self.assertEqual(st.cut_short(rec), 5)
+        self.assertEqual(st.cut_short(dict(rec, Contr=9)), 0)       # more votes short than names
+        self.assertEqual(st.cut_short(dict(rec, Fav=0)), 0)         # more than printed
+
+    def test_subjects(self):
+        labels = ["Ddl 2008-A/R e abb. - em. 2.100", "em. 2.101", "odg 9/2008/4", "Moz. Di Pietro e a 1-336",
+                  "Moz. Bersani e a 1-340", "T.U. pdl 259 e abb.-B - em. 6.6", "em. 6.53", "TU pdl 3 e ab-bis-B-odg 9/3 e ab/4",
+                  "odg 9/3 e ab-bis-B/5"]
+        got = st.subjects({i + 1: {"label": x} for i, x in enumerate(labels)})
+        self.assertEqual([got[i][0] for i in range(1, 10)],
+                         ["2008", "2008", "2008", None, None, "259-B", "259-B", "3-bis-B", "3-bis-B"])
+        self.assertEqual(got[2], ("2008", 1, "Ddl 2008-A/R e abb. - em. 2.101"))
+
+    def test_index_titles(self):
+        bills, motions = st.index_titles(
+            "Testo unificato delle proposte di legge: Mantero ed altri; Roccella ed altri: Norme in materia di con-\n"
+            "senso informato (A.C.\n:1142-1298-A) (Seguito della discussione)....... 1\n"
+            "Mozioni Di Pietro ed altri n. 1-00336 e Bersani n. 1-00340 concernenti misure contro la crisi (Seguito)")
+        self.assertEqual(bills["1142"], "Norme in materia di consenso informato")
+        self.assertEqual(st.motion_subject("Moz. Di Pietro e a 1-336", motions), "misure contro la crisi")
+        self.assertIsNone(st.motion_subject("Moz. Di Pietro e a 1-36", motions))
+
+
+class Store(unittest.TestCase):
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+
+    def store(self, leg=17, n=621, name="leg17-621", **kw):
+        return tool.store_sitting(self.conn, leg, n, record(name), tool.Members(self.conn, leg, "2026-12-11"),
+                                  TAX, WL, "2026-12-11", **kw)
+
+    def test_vote_on_our_ground(self):
+        got = self.store()
+        self.assertEqual((got["votes"], got["ground"], got["gaps"]), (2, 2, 0))
+        row = self.conn.execute("SELECT bill_key, ayes, noes, outcome, date, positions_source, areas FROM "
+                                "it_divisions WHERE division_key='camera-vs17_621_001'").fetchone()
+        self.assertEqual(tuple(row), ("17/C.3634", 31, 367, "Respinta", "2016-05-10", "stenografico", "[9]"))
+        held = collections.Counter(p for (p,) in self.conn.execute(
+            "SELECT position FROM it_votes WHERE division_key='camera-vs17_621_001'"))
+        self.assertEqual((held["aye"], held["no"], sum(held.values())), (31, 367, st.ROWS))
+
+    def test_off_our_ground_keeps_totals_only(self):
+        self.store(16, 171, "leg16-171")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM it_divisions").fetchone()[0], 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM it_votes").fetchone()[0], 0)
+        self.assertEqual(self.store(16, 171, "leg16-171", positions="all")["positions"], st.ROWS)
+
+    def test_untrusted_vote_keeps_totals(self):
+        with mock.patch.object(st, "adds_up", return_value=False):
+            got = self.store()
+        self.assertEqual((got["untrusted"], got["positions"], got["gaps"]), (2, 0, 1))
+        self.assertEqual({r[0] for r in self.conn.execute("SELECT positions_source FROM it_divisions")},
+                         {tool.UNTRUSTED})
+
+    def test_members(self):
+        self.conn.execute("INSERT INTO it_members (member_key, chamber, name, camera_id) VALUES "
+                          "('C:1','camera','Ivan Scalfarotto','305933')")
+        self.store()
+        keys = {r[0] for r in self.conn.execute("SELECT member_key FROM it_votes")}
+        self.assertIn("C:1", keys)
+        self.assertNotIn("CD:305933", keys)
+        from src import country5ca
+        self.assertEqual(self.conn.execute(
+            "SELECT MAX(last_seen) FROM it_members WHERE member_key LIKE 'CD:%'").fetchone()[0], "2018-03-22")
+        rows = {r[0]: r[4] for r in self.conn.execute(country5ca.SPECS["it"].roster_sql)}
+        self.assertEqual((rows["C:1"], rows["CD:302950"]), (1, 0))
+
+    def test_heading_of_another_sitting_stores_nothing(self):
+        got = self.store(n=622)
+        self.assertEqual((got["votes"], got["gaps"]), (0, 1))
+
+
+class Walk(unittest.TestCase):
+    def test_resumes_and_stops_at_a_refusal(self):
+        conn = db.init_db(db.connect(":memory:"))
+        asked = []
+
+        def fetch(_client, leg, n):
+            asked.append(n)
+            if n == 621:
+                return record("leg17-621")
+            if n == 620:
+                raise tool.Refused("403")
+            return None
+        with mock.patch.object(tool, "fetch", fetch), mock.patch.dict(tool.TOP, {17: 622}):
+            total, done = tool.run(conn, None, 17, TAX, WL, "2026-12-11")
+            self.assertEqual((asked, total["votes"], done), ([622, 621, 620], 2, False))
+            asked.clear()
+            tool.run(conn, None, 17, TAX, WL, "2026-12-11")
+            self.assertEqual(asked, [620])
+
+    def test_fetch(self):
+        class Client:
+            def __init__(self, out):
+                self.out = out
+
+            def get_bytes(self, *_a, **_k):
+                if isinstance(self.out, Exception):
+                    raise self.out
+                return self.out
+        with self.assertRaises(tool.Refused):
+            tool.fetch(Client(b"<html>Just a moment"), 17, 1)
+        for status, wanted in ((404, None), (403, tool.Refused), (503, FetchError)):
+            with mock.patch.object(tool.rc, "_status", return_value=status):
+                if wanted is None:
+                    self.assertIsNone(tool.fetch(Client(FetchError("u", "f", "s", 1, Exception("x"))), 17, 1))
+                else:
+                    with self.assertRaises(wanted):
+                        tool.fetch(Client(FetchError("u", "f", "s", 1, Exception("x"))), 17, 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

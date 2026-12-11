@@ -966,7 +966,8 @@ SPECS = {
                      "pl_votes v JOIN pl_divisions d USING (division_key) GROUP BY 1, 3",
         party_note="The club the Sejm's vote record names at each vote."),
     "it": Spec(
-        "it", "SELECT member_key, name, grp, chamber, NULL, NULL FROM it_members",
+        "it", "SELECT member_key, name, grp, chamber, NULL, CASE WHEN member_key LIKE 'CD:%' "
+              "AND last_seen < date('now', '-400 days') THEN 0 END FROM it_members",
         sql_positions("SELECT v.member_key, m.name, v.grp, v.position FROM it_votes v LEFT JOIN "
                       "it_members m USING (member_key) WHERE v.division_key = ?"),
         vote_parties="SELECT v.member_key, NULL, v.grp, MIN(d.date), MAX(d.date) FROM it_votes v "

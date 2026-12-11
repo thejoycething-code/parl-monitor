@@ -292,6 +292,24 @@ SCHEMA = SCHEMA + (
 )
 TABLES = TABLES + ("it_seat_results", "it_seat_lists", "it_seat_events")
 
+# The Camera's printed sitting records of 2008 to 2018 (11 December 2026,
+# tools/it_stenografici.py): which sittings have been read, so a run resumes
+# and a sitting without a vote is not asked for twice.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS it_steno_sittings (
+        legislature  INTEGER NOT NULL,
+        sitting      INTEGER NOT NULL,
+        date         TEXT,
+        votes        INTEGER,            -- electronic votes in its annex
+        untrusted    INTEGER,            -- of them, with a grid that does not add up
+        status       TEXT,               -- 'read' / 'missing' (the record answers 404)
+        url          TEXT,
+        read_at      TEXT,
+        PRIMARY KEY (legislature, sitting)
+    )""",
+)
+TABLES = TABLES + ("it_steno_sittings",)
+
 # Columns added after a table was first shipped: (table, column, type).
 # IT2 (10 October 2026): the dati.camera.it backup for the Camera.
 ADDED_COLUMNS = (
