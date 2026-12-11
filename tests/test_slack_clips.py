@@ -280,3 +280,77 @@ class Engine(unittest.TestCase):
                                   today=datetime.date(2026, 12, 1))
             self.assertEqual((n, len(sent[0])), (1, 1))
             self.assertEqual(lc.engine_suggest({}, node=lambda *a: sent.append(a), today=datetime.date(2026, 12, 1)), 0)
+
+
+class SlackQueue(unittest.TestCase):
+    """James Bot queues clip tags (Chris, 11 December 2026): a tag that has to
+    wait is told so at once, and tags are cut one at a time, oldest first."""
+
+    def tag(self, ts):
+        return {"channel": "C1", "ts": ts, "thread_ts": "100.0", "text": "clip someone"}
+
+    def lane(self, batches, handled, sent):
+        lc = live_clip()
+        batches = list(batches)
+        return lc.SlackLane({}, {}, None, None, connect=lambda: None,
+                            read=lambda: batches.pop(0) if batches else [],
+                            handle=lambda tag, conn: handled.append(tag["ts"]),
+                            send=lambda ch, ts, text: sent.append((ts, text)), log=lambda *a: None)
+
+    def test_two_tags_at_once_second_is_told_it_waits(self):
+        handled, sent = [], []
+        lane = self.lane([[self.tag("1.0"), self.tag("2.0")]], handled, sent)
+        self.assertEqual(len(lane.intake()), 2)
+        # the first starts straight away (its own "Looking for it now"); the second hears it is queued
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(sent[0][0], "100.0")
+        self.assertIn("one clip ahead of yours", sent[0][1])
+        self.assertTrue(lane.work_one(None, timeout=0.01))
+        self.assertTrue(lane.work_one(None, timeout=0.01))
+        self.assertFalse(lane.work_one(None, timeout=0.01))
+        self.assertEqual(handled, ["1.0", "2.0"])
+
+    def test_tag_during_a_cut_counts_the_cut_in_progress(self):
+        handled, sent = [], []
+        lane = self.lane([[self.tag("1.0"), self.tag("2.0")], [self.tag("3.0")]], handled, sent)
+        lane.intake()
+        lane.busy.set()                    # the worker is cutting 1.0; 2.0 waits
+        lane.queue.get_nowait()
+        lane.intake()
+        self.assertIn("2 clips ahead of yours", sent[-1][1])
+
+    def test_idle_lane_sends_no_queue_note(self):
+        handled, sent = [], []
+        lane = self.lane([[self.tag("1.0")]], handled, sent)
+        lane.intake()
+        self.assertEqual(sent, [])
+
+    def test_a_failed_cut_does_not_stop_the_queue(self):
+        lc = live_clip()
+        done = []
+
+        def handle(tag, conn):
+            if tag["ts"] == "1.0":
+                raise RuntimeError("ffmpeg")
+            done.append(tag["ts"])
+        lane = lc.SlackLane({}, {}, None, None, connect=lambda: None,
+                            read=lambda: [self.tag("1.0"), self.tag("2.0")], handle=handle,
+                            send=lambda *a: None, log=lambda *a: None)
+        lane.intake()
+        lane.work_one(None, timeout=0.01)
+        lane.work_one(None, timeout=0.01)
+        self.assertEqual(done, ["2.0"])
+        self.assertFalse(lane.busy.is_set())
+
+    def test_threads_drain_the_queue_on_finish(self):
+        handled, sent = [], []
+        lane = self.lane([[self.tag("1.0"), self.tag("2.0"), self.tag("3.0")]], handled, sent)
+        lane.slack = {"intake_seconds": 0.01}
+        lane.start()
+        import time
+        for _ in range(200):
+            if len(handled) == 3:
+                break
+            time.sleep(0.01)
+        lane.finish(wait=5)
+        self.assertEqual(handled, ["1.0", "2.0", "3.0"])

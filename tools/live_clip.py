@@ -1330,13 +1330,14 @@ def cut_fetched(req, ff, log=print):
 def report(req, status, day):
     """The request's answer for the page: live/<date>/requests.json."""
     path = os.path.join(LIVE, "requests-%s.json" % day)
-    have = json.load(open(path)) if os.path.exists(path) else {"requests": []}
-    have["requests"] = [r for r in have["requests"] if r.get("id") != req["id"]][-40:] + [{
-        "id": req["id"], "status": status, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "what": req.get("link") or ("%s %s" % (req.get("sitting") or "", "own clip"))}]
-    with open(path, "w") as fh:
-        json.dump(have, fh)
-    publish(path, "live/%s/requests.json" % day, "application/json")
+    with LOCK:                                              # Slack's lane and serve's loop both report
+        have = json.load(open(path)) if os.path.exists(path) else {"requests": []}
+        have["requests"] = [r for r in have["requests"] if r.get("id") != req["id"]][-40:] + [{
+            "id": req["id"], "status": status, "at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "what": req.get("link") or ("%s %s" % (req.get("sitting") or "", "own clip"))}]
+        with open(path, "w") as fh:
+            json.dump(have, fh)
+        publish(path, "live/%s/requests.json" % day, "application/json")
 
 
 def serve(args):
@@ -1351,6 +1352,7 @@ def serve(args):
     until = args.until or cfg.get("serve_until") or "23:30"
     seen = None
     slack = slack_setup()
+    lane = SlackLane(slack, cfg, yt, ff).start() if slack and not args.once else None
     engine, engine_tried = engine_setup(), time.time()
     print("taking clip requests until %s%s%s" % (until, " (and Slack tags)" if slack else "",
                                                 " (and the content engine's)" if engine else ""))
@@ -1373,7 +1375,7 @@ def serve(args):
                     print("  request %s: %s" % (req.get("id"), exc))
                     report(req, "couldn't be cut: %s" % str(exc)[:160], day)
                 helper("del", req["pathname"], timeout=60)
-        if slack_due(slack):
+        if lane is None and slack_due(slack):
             slack_requests(slack, cfg, yt, ff, conn)
         if engine is None and time.time() - engine_tried > 600:
             # the engine's checkout may be updated later in the day (its hourly pull)
@@ -1386,6 +1388,8 @@ def serve(args):
         if args.once:
             break
         time.sleep(30)
+    if lane is not None:
+        lane.finish()
     return 0
 
 
@@ -1453,6 +1457,98 @@ def slack_due(slack):
     return True
 
 
+def queued_text(ahead):
+    """The thread's answer when a tag has to wait for clips asked before it."""
+    if ahead <= 1:
+        return "Got it. I'm cutting one clip ahead of yours; I'll start this as soon as it's done."
+    return "Got it. There are %d clips ahead of yours; I'll start this as soon as they're done." % ahead
+
+
+class SlackLane:
+    """Slack clip tags in a queue of their own (Chris, 11 December 2026: "Rework
+    his logic if needed so he can queue requests").
+
+    One thread reads new tags every `intake_seconds` and answers at once when a
+    tag has to wait ("Got it. There is one clip ahead of yours"); another cuts
+    them one at a time, oldest first, with its own read-only store connection.
+    The page's queue and the content engine's requests keep running in serve's
+    own loop meanwhile, so a long cut no longer holds up the other two."""
+
+    def __init__(self, slack, cfg, yt, ff, connect=None, read=None, handle=None, send=None, log=print):
+        import queue
+        from src import slack_clips as sc
+        self.slack, self.cfg, self.yt, self.ff, self.log = slack, cfg, yt, ff, log
+        self.connect = connect or store
+        self.read = read or (lambda: slack_tags(slack, log=log))
+        self.handle = handle or (lambda tag, conn: slack_requests(slack, cfg, yt, ff, conn, log=log, tags=[tag]))
+        self.send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack.get("token")))
+        self.queue = queue.Queue()
+        self.busy = threading.Event()
+        self.stop = threading.Event()
+        self.threads = []
+
+    def ahead(self):
+        return self.queue.qsize() + (1 if self.busy.is_set() else 0)
+
+    def intake(self):
+        """Read new tags once; queue them, answering any that must wait. -> tags read."""
+        try:
+            tags = self.read() or []
+        except Exception as exc:                            # noqa: BLE001
+            self.log("  slack: %s" % exc)
+            return []
+        for tag in tags:
+            ahead = self.ahead()
+            if ahead:
+                try:
+                    self.send(tag["channel"], tag.get("thread_ts") or tag["ts"], queued_text(ahead))
+                except Exception as exc:                    # noqa: BLE001
+                    self.log("  slack queue note %s: %s" % (tag.get("ts"), exc))
+            self.queue.put(tag)
+        return tags
+
+    def work_one(self, conn, timeout=1.0):
+        """Cut the oldest waiting tag, if any. -> True when one was handled."""
+        import queue
+        try:
+            tag = self.queue.get(timeout=timeout)
+        except queue.Empty:
+            return False
+        self.busy.set()
+        try:
+            self.handle(tag, conn)
+        except Exception as exc:                            # noqa: BLE001
+            self.log("  slack request %s: %s" % (tag.get("ts"), exc))
+        finally:
+            self.busy.clear()
+            self.queue.task_done()
+        return True
+
+    def _reader(self):
+        every = float(self.slack.get("intake_seconds") or 10)
+        while not self.stop.is_set():
+            self.intake()
+            self.stop.wait(every)
+
+    def _worker(self):
+        conn = self.connect()
+        while not (self.stop.is_set() and self.queue.empty()):
+            self.work_one(conn)
+
+    def start(self):
+        for fn in (self._reader, self._worker):
+            t = threading.Thread(target=fn, daemon=True)
+            t.start()
+            self.threads.append(t)
+        return self
+
+    def finish(self, wait=3600):
+        """Stop reading; let the worker finish what is queued (up to `wait` seconds)."""
+        self.stop.set()
+        for t in self.threads:
+            t.join(wait)
+
+
 def slack_page():
     import yaml
     with open(os.path.join(ROOT, "config", "settings.yaml"), encoding="utf-8") as fh:
@@ -1470,10 +1566,10 @@ def failure_text(exc):
             "the clip log; try again in a few minutes, or ask Christopher.")
 
 
-def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
-                   threads_path=None):
+def slack_tags(slack, get=None, log=print):
+    """The new clip tags: polled channels and James Bot's inbox, oldest first.
+    Each is read once (the inbox files are removed, the poll state saved)."""
     from src import slack_clips as sc
-    from src import supercut as su
     tags = []
     if slack.get("polls", True) and slack.get("channels"):
         state = json.load(open(SLACK_STATE)) if os.path.exists(SLACK_STATE) else {}
@@ -1487,6 +1583,16 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             json.dump(state, fh)
     if slack.get("inbox"):
         tags += sc.inbox(slack["inbox"], log=log)
+    return tags
+
+
+def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
+                   threads_path=None, tags=None):
+    """Read the new tags (or take `tags`) and answer each in turn."""
+    from src import slack_clips as sc
+    from src import supercut as su
+    if tags is None:
+        tags = slack_tags(slack, get=get, log=log)
     send = send or (lambda ch, ts, text: sc.reply(ch, ts, text, token=slack.get("token")))
     attach = attach or sc.reply_files
     cut = cut or (lambda req, *a, **k: (supercut_request if req.get("kind") == "supercut" else cut_request)(

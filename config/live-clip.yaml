@@ -104,6 +104,9 @@ slack:
   mention_ids:
     - U0CLE85KQEQ        # James Bot
   every_seconds: 60
+  # serve reads new tags this often in Slack's own lane, and a tag that has to
+  # wait for clips asked before it is told so at once (Chris, 11 December 2026).
+  intake_seconds: 10
 
 # The content engine's video requests (citizengo-meta-reports
 # collector/clip-queue.js; docs/live-clip.md "The content engine"). Chris,

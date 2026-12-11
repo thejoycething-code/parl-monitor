@@ -287,6 +287,14 @@ stream itself (no rules). Every request asks `src/robots_guard` first.
 
 ## Asking in Slack: tag James Bot
 
+**Queue** (11 December 2026, Chris: "rework his logic if needed so he can queue
+requests"). `serve` reads Slack tags in a lane of its own (`SlackLane`): every
+`slack.intake_seconds` (10) it takes new tags, and a tag that has to wait is
+answered at once ("Got it. I'm cutting one clip ahead of yours..."). Tags are
+cut one at a time, oldest first, in a worker with its own read-only store
+connection, so a long cut no longer holds up the page's queue or the content
+engine's requests. At `serve_until` it stops reading and finishes what is queued.
+
 Chris, 1 December 2026: "Can you make videos by request if someone tags James
 Bot with the necessary speech", then "build it". In #campaigns-en-gb, write a
 new message (not a thread reply) that tags James Bot with the speech:
