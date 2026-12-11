@@ -245,6 +245,36 @@ class SwitzerlandTests(unittest.TestCase):
         lang = self.ch.language(row.get("LanguageOfText"), text)
         return cs.classify_speech(self.ch.taxes_for(self.by_file, lang), self.ch.mask(text)).areas
 
+    def run_for(self, until=None):
+        import ch_chamber
+        asked = []
+
+        class Client:
+            def get_json(self, url, feed, slug, **kw):
+                asked.append(url)
+                return {"d": {"results": [{"MeetingDate": "20150601", "Modified": None,
+                                           "MeetingCouncilAbbreviation": "N"}]}}
+        conn = store()
+        cs.mark_read(conn, "ch", "N-20150601", "speeches", "2015-06-01", "0", 1, 0, 1, TODAY)
+        run = cs.Run("ch", conn, Client(), TODAY, "2015-01-01", drain.Budget(600), {},
+                     log=lambda *_: None)
+        run.until = until
+        return ch_chamber, run, asked
+
+    def test_a_past_year_ends_at_until(self):
+        ch_chamber, run, asked = self.run_for("2015-12-31")
+        ch_chamber.speeches(run)
+        self.assertIn("MeetingDate%20le%20'20151231'", asked[0])
+        ch_chamber, run, asked = self.run_for()
+        ch_chamber.speeches(run)
+        self.assertNotIn("MeetingDate%20le", asked[0])
+
+    def test_a_listing_cut_short_is_a_gap(self):
+        ch_chamber, run, asked = self.run_for()
+        with mock.patch.object(ch_chamber, "PAGE", 1), mock.patch.object(ch_chamber, "MAX_PAGES", 3):
+            ch_chamber.speeches(run)
+        self.assertEqual((len(asked), run.gaps), (3, 1))
+
     def test_ivg_the_disability_law_is_not_abortion(self):
         inclusion = [r for r in self.rows if r["MeetingDate"] == "20260921"
                      and not self.ch.is_chair(r["SpeakerFunction"])]
@@ -525,6 +555,29 @@ class BelgiumTests(unittest.TestCase):
             be_chamber.speeches(run)
         self.assertEqual(run.gaps, 0)
         self.assertEqual(cs.read_state(conn, "be", "55/295")[0], "2024-03-21")
+
+    def test_the_cap_counts_the_sittings_read_not_those_already_held(self):
+        import be_chamber
+        page = ("<html><body><p>Séance plénière du Jeudi {0} mars 2024</p></body></html>")
+        with tempfile.TemporaryDirectory() as raw_dir, mock.patch.object(
+                be_chamber, "record_cache", lambda: None), mock.patch.object(
+                be_chamber, "MAX_SITTINGS_TERM", 1):
+            os.makedirs(os.path.join(raw_dir, "2026-10-23"))
+            for n, day in ((294, 14), (295, 21)):
+                with gzip.open(os.path.join(raw_dir, "2026-10-23",
+                                            "be-rollcalls_criv-55-{0}.json.gz".format(n)), "wb") as fh:
+                    fh.write(page.format(day).encode("cp1252"))
+            conn, said = store(), []
+            for _ in range(3):
+                run = cs.Run("be", conn, mock.Mock(raw_dir=raw_dir), "2026-11-13", "2019-06-20",
+                             drain.Budget(600), cs.load_taxonomies("be"), log=said.append)
+                run.term, run.until = "55", "2024-06-09"
+                said.append("--")
+                be_chamber.speeches(run)
+        self.assertEqual([cs.read_state(conn, "be", "55/{0}".format(n))[1] for n in (294, 295)],
+                         ["read", "read"])
+        runs = "\n".join(said).split("--")[1:]
+        self.assertEqual(["the rest next run" in r for r in runs], [True, False, False])
 
     def test_a_maintenance_page_is_not_a_record(self):
         import be_chamber
