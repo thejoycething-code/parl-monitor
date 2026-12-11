@@ -310,7 +310,12 @@ VOTES = [
          "Every vote and position, as the weekly. One window from 2010 (--from-year) that "
          "resumes by itself; the roster is the current legislature's.",
          periods=once("since-2010", "2010-01-01", ["tools/br_rollcalls.py", "--from-year", "2010",
-                                                   "--budget-seconds", B], 40000),
+                                                   "--budget-seconds", B], 40000)
+         # 11 December 2026: 2015-17 again, some 310 votes missing, and 1998-99 for the
+         # true dates of the 32 the API had filed under those years.
+         + (Period("senado-2015-17", "2015-01-01", "2017-12-31",
+                   ("tools/br_rollcalls.py", "--senado-years", "1998,1999,2015,2016,2017"), 5,
+                   hosts=("legis.senado.leg.br",)),),
          hosts=("dadosabertos.camara.leg.br", "legis.senado.leg.br")),
     Plan("cl", "votes", "ready",
          "Cámara opendata (votes by year); Senate votes per bill on our ground",
