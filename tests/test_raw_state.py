@@ -793,6 +793,76 @@ class PartsTests(RawReleaseFixture):
         self.assertEqual(self.deleted, [rs.asset_name("2026-11-10", i) for i in range(2, parts + 1)])
 
 
+class LostPartTests(RawReleaseFixture):
+    """Two jobs publishing one folder at once lost parts of it (11 December 2026)."""
+
+    DAY = "2026-11-10"
+
+    def republish(self, lose):
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        parts = self.side["folders"][self.DAY]["parts"]
+        self.assertGreaterEqual(parts, 2)
+        # Two more add-ons, as later runs of the day send.
+        for i, body in ((parts + 1, b"x"), (parts + 2, b"y")):
+            rel = "late{0}.gz".format(i)
+            path = os.path.join(self.raw, self.DAY, rel)
+            with open(path, "wb") as fh:
+                fh.write(body)
+            tar = os.path.join(self.tmp, "t.tar")
+            rs.make_tar(os.path.join(self.raw, self.DAY), tar, [rel])
+            rs.upload_asset(self.DAY, tar, part=i)
+        self.side["folders"][self.DAY].update(
+            parts=parts + 2, sha256=rs.folder_digest(os.path.join(self.raw, self.DAY))[0])
+        before = dict(self.store)
+        for i in lose(parts):
+            del self.store[rs.asset_name(self.DAY, i)]
+        return before
+
+    def whole(self):
+        shutil.rmtree(self.raw)
+        os.makedirs(self.raw)
+        self.held.clear()
+        self.assertEqual(rs.pull(log=lambda *a: None), 0)
+        return rs.folder_digest(os.path.join(self.raw, self.DAY))[0]
+
+    def test_lost_parts_are_published_again_and_nothing_else_is_touched(self):
+        before = self.republish(lambda n: [n, n + 1])
+        kept = {k: v for k, v in self.store.items()}
+        self.assertLess(len(kept), len(before))
+        self.assertEqual(rs.fill_parts(self.DAY, log=lambda *a: None), 0)
+        self.assertEqual({k: self.store[k] for k in kept}, kept)
+        self.assertEqual(sorted(self.store), sorted(before))
+        self.assertEqual(self.deleted, [])
+        self.assertEqual(self.whole(), self.side["folders"][self.DAY]["sha256"])
+
+    def test_a_copy_that_is_not_the_published_content_sends_nothing(self):
+        self.republish(lambda n: [n])
+        kept = dict(self.store)
+        with open(os.path.join(self.raw, self.DAY, "a.json.gz"), "wb") as fh:
+            fh.write(b"other")
+        self.assertEqual(rs.fill_parts(self.DAY, log=lambda *a: None), 1)
+        self.assertEqual(self.store, kept)
+
+    def test_a_whole_folder_is_left_alone(self):
+        self.republish(lambda n: [])
+        kept = dict(self.store)
+        self.assertEqual(rs.fill_parts(self.DAY, log=lambda *a: None), 0)
+        self.assertEqual(self.store, kept)
+
+    def test_a_folder_published_while_this_one_packed_is_not_replaced(self):
+        self.assertEqual(rs.push(log=lambda *a: None), 0)
+        kept, entry = dict(self.store), dict(self.side["folders"][self.DAY])
+        with open(os.path.join(self.raw, self.DAY, "new.gz"), "wb") as fh:
+            fh.write(b"n")
+        seen = iter([{self.DAY: entry}])
+        rs.origin_sidecar = lambda: next(seen, {self.DAY: dict(entry, sha256="another job's")})
+        lines = []
+        rs.push(log=lines.append)
+        self.assertEqual(self.store, kept)
+        self.assertEqual(self.deleted, [])
+        self.assertTrue(any("another job published it" in l for l in lines), lines)
+
+
 class AddOnTests(RawReleaseFixture):
     """A push sends only the files added since this copy's own publish, as
     the next part (12 November 2026: today's folder went up whole 7 to 18

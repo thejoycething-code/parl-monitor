@@ -26,5 +26,15 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Same-day alerts}"
 ARGS=()
 [ -n "${ALERTS_DATE:-}" ] && ARGS+=(--date "$ALERTS_DATE")
 [ -n "${ALERTS_ONLY:-}" ] && ARGS+=(--only "$ALERTS_ONLY")
+RAW_MARK="$(mktemp)"
+trap 'rm -f "$RAW_MARK"' EXIT
 python3 run_alerts.py "${ARGS[@]}"
-python3 tools/raw_state.py --push
+# Only the folders this run wrote to, as the deploy does: this lane's older
+# copies differ from the writers' in a few files, and each side sent
+# 2026-11-23 (439 MB) over the other's twice a day (11 December 2026).
+RAW_NEW="$(find data/raw -type f -newer "$RAW_MARK" 2>/dev/null | cut -d/ -f3 | sort -u | paste -sd, -)"
+if [ -n "$RAW_NEW" ]; then
+  python3 tools/raw_state.py --push --only "$RAW_NEW"
+else
+  echo "raw archive: nothing new to publish"
+fi
