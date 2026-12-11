@@ -1502,6 +1502,9 @@ EXEMPT = {
 ON_DEMAND = {
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
                        "moved to their side tables (src/votes_set_aside.py), or put back",
+    "Spain BOPARL backfill": "Mac Mini only, by hand (jobs/es-boparl-backfill.sh, 11 December 2026): back issues of "
+                             "the monthly bulletin of regional bills and motions (tools/es_regions.py --sources "
+                             "boparl), each new issue of which the Spain weekly then reads",
     "Spain regional speeches backfill": "Mac Mini only, by hand (jobs/esr-chamber-backfill.sh, 11 December "
                                         "2026): the regional parliaments' Diarios of the current legislatures "
                                         "(tools/esr_chamber.py), which the Spain weekly then reads each week",
