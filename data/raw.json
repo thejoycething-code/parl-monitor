@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1664983855,
+      "bytes": 1665555292,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6241,6 +6241,9 @@
         "hu-felicitas",
         "hu-wapi",
         "ie-amendment-text",
+        "ie-ministers",
+        "ie-rollcalls",
+        "ie-schedule",
         "it-probe",
         "legislation-gov-uk",
         "mx-agenda",
@@ -6272,11 +6275,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 32185,
-      "parts": 3,
+      "files": 32196,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-11T13:42:02Z",
-      "sha256": "3691a606a6b22b980f650c50855229bdb10af973f5f5095e9158ba8a5932c185"
+      "published_utc": "2026-12-11T13:44:33Z",
+      "sha256": "fa2eb036f52b0488534b65fa73e0f956d8bac6bf746250e766cab91b2bf2ba60"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
