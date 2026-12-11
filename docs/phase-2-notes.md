@@ -15,3 +15,16 @@
   JSON entity list for votes from the Mini (as the MPSpeech probe was done),
   and if it holds per-member positions, ask Zgibor whether the export can
   carry votes under the same credit. Not built; no email sent.
+
+## The raw archive is 1.27 million small files (11 December 2026)
+
+On the night of 10-11 December the Mini's lanes spent longer starting and
+saving than collecting. Each lane clones `data/raw` file by file (`cp -cR`,
+20 to 50 minutes when several start at once), and a brand-new lane does it
+twice (tools/mini_run.sh, the two "starts as a clone" steps). Then
+`raw_state.py --pull` checks every folder (700 to 2,100 seconds), and a save
+places and packs each file. More lanes at once make all of it slower.
+
+Not built. Ways to cut it: a lane that starts with only the dates and sources
+its job reads; old dates kept packed, unpacked on request; the pull's check
+kept per folder (a count and a newest time) rather than per file.
