@@ -298,7 +298,7 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
-HEAR_ON_REQUEST = {"be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
+HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
                    "de-he", "it-lz", "it-ml"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
@@ -343,6 +343,11 @@ RIDING_CHANNELS = {
     # broadcast ("Question Time 26/11/2026 - NT Legislative Assembly"), captioned. Only those videos are read
     # (its other uploads carry its own titles). The Speaker: ">> Member for Nightcliff, what is your question?"
     "au-nt": ("UC7aUAcQ_FXu40vVeRQrkc4A", "Legislative Assembly of the Northern Territory", "en"),
+    # Victoria (10 December 2026): the Parliament's own channel posts each Question Time whole, uncaptioned
+    # ("Question Time: Legislative Assembly - 24 September 2026"): heard on request. The Speaker: "Member for
+    # Brighton, on a question." / "The member for Ringwood on a supplementary question." Seats: Wikipedia's
+    # list of the 2022 to 2026 Assembly, whose Question Times these are (src/au_qld.py).
+    "au-vic": ("UCbt8SycZej80mabDtc-wuEQ", "Legislative Assembly of Victoria", "en"),
     # The Parliament of Australia's own channel (6 December 2026, Chris: "Try and solve for all these now"):
     # each sitting day of each chamber whole ("House of Representatives | 25/11/2026", "Senate | 25/11/2026"),
     # with the broadcast's captions; the Speaker calls the member by electorate (">> The member for Kooyong.
@@ -350,7 +355,8 @@ RIDING_CHANNELS = {
     "au-hor": ("UCzx6ti0rql6Q2Dc2zSAPmuA", "House of Representatives", "en"),
 }
 AU_SENATE = {"au-sen": ("UCzx6ti0rql6Q2Dc2zSAPmuA", "Australian Senate", "en")}
-ASKED_ONLY = {"au-nt"}              # the NT Speaker gives the floor with "Member for X, what is your question?"
+ASKED_LONGEST = 75.0                # seconds: a question, heard without captions, runs no longer
+ASKED_ONLY = {"au-nt", "au-vic"}              # the NT Speaker gives the floor with "Member for X, what is your question?"
 CHANGE_ONLY = {"au-hor", "au-nt"}          # a call is the Speaker's only where the captions change speaker after it
 SEARCH_ALL = {"au-qld"}             # a day's sitting is posted in parts: each is searched
 CHANNELS.update(RIDING_CHANNELS)
@@ -373,7 +379,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
            "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
-           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
+           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "au-vic": r"^question time: legislative assembly - ", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
     "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
@@ -556,6 +562,8 @@ def date_forms(day, cc=""):
     nth = {1: "st", 2: "nd", 3: "rd", 21: "st", 22: "nd", 23: "rd", 31: "st"}.get(day.day, "th")
     if cc in ("au-hor", "au-sen", "au-nt"):   # "Senate | 25/11/2026", "Question Time 26/11/2026 - NT ..."
         return {day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
+    if cc == "au-vic":               # "Question Time: Legislative Assembly - 24 September 2026"
+        return {"%d %s %d" % (day.day, MONTHS[day.month - 1], day.year)}
     if str(cc).startswith("au-"):    # "Thursday 3rd December 2026", "Thursday 19th Nov 2026"
         return {"%d%s %s %d" % (day.day, nth, m, day.year) for m in (MONTHS[day.month - 1], MONTHS[day.month - 1][:3])}
     if cc in RIDING_CHANNELS:        # "December 2nd, 2026" too, and Quebec's "18 février 2026", "1er décembre 2026"
@@ -1059,7 +1067,7 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
                 continue    # "the amendment moved by the member for Kooyong", said in debate
             if not called_only or any(_w(words, k) in CALLS for k in range(max(0, i - 10), i - 1)):
                 marks.append((i, True))
-        elif called_only and _w(words, i) in CALLS and _w(words, i - 1) == "i" and not any(
+        elif (called_only or asked_only) and _w(words, i) in CALLS and _w(words, i - 1) == "i" and not any(
                 _w(words, k) == "member" for k in range(i + 1, i + 4)):
             marks.append((i, False))
         elif words[i][1] == ">>" and any(_w(words, k) in HANDOVER_TITLES for k in range(i + 1, i + 4)):
@@ -1072,8 +1080,9 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
         after = next((k for k in range(i + 1, min(i + 10, stop)) if words[k][1] == ">>"), None)
         said = [_w(words, k) for k in range(i + 1, min(after if after is not None else i + 8, stop))]
         heard = [t for h in said for t in h.split()]     # "Morell-Donagh." folds to "morell donagh": two words
-        if asked_only and not any("question" in _w(words, k).split()
-                                  for k in range(max(0, i - 4), after if after is not None else i + 8)):
+        if asked_only and (any(_w(words, k) in ("thank", "thanks", "order") for k in range(max(0, i - 4), i - 1))
+                           or "order" in [_w(words, k) for k in range(i + 1, min(i + 5, len(words)))] or not any(
+                "question" in _w(words, k).split() for k in range(max(0, i - 4), after if after is not None else i + 8))):
             continue    # the Northern Territory: "What's your point of order, member for Nightcliff?" ends a turn
         mine = riding_score(heard, riding)
         if mine[1] < 0.5 or any(riding_score(heard, r)[0] >= mine[0] for r in ridings if r != riding):
@@ -1089,6 +1098,8 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
         end = min(end, start + LONGEST_TURN)
         if after is None:   # words heard: the member's own closing "Thank you, Madam Speaker." ends it
             end = closing(words, start, end)
+            if asked_only:  # Victoria: the answer follows the question with no call heard; a question is short
+                end = min(end, start + ASKED_LONGEST)
         if end - start > 5:
             found.add((start, end))
     return sorted(found)

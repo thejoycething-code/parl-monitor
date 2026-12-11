@@ -491,7 +491,7 @@ def apply(conn, path, log=print):
     conn.commit()
     conn.execute("ATTACH DATABASE ? AS st", (path,))
     summary = {"id": sid, "job": info.get("job", ""), "tables": 0, "rows": 0, "deletes": 0,
-               "conflicts": 0, "names": touched(path)}
+               "conflicts": 0, "names": touched(path, conn)}
     try:
         conn.execute("BEGIN IMMEDIATE")
         try:
@@ -512,16 +512,44 @@ def apply(conn, path, log=print):
     return summary
 
 
-def touched(path):
+ROW_KEY = "cc"      # tools/store_shards.ROW_KEY: a shared table is split by country
+
+
+def _countries(conn, n, name, mode, cols, key, hung, store):
+    """The cc values of one staged table's changes, or None when they cannot be
+    told. Only for a table whose key holds cc (a changed row cannot come from
+    another country), with nothing hung on it and no column this store lacks."""
+    cols, key = json.loads(cols), json.loads(key)
+    if store is None or mode != "keyed" or ROW_KEY not in key or name in hung:
+        return None
+    if not set(cols) <= {r[1] for r in store.execute("PRAGMA main.table_info({0})".format(q(name)))}:
+        return None
+    return {r[0] for t in ("up_{0}".format(n), "del_{0}".format(n))
+            for r in conn.execute("SELECT DISTINCT {0} FROM {1}".format(q(ROW_KEY), q(t)))}
+
+
+def touched(path, store=None):
     """Every table (or view) a staging file can write when merged: its
     tables, the tables its indexes, views and triggers hang on, and the
     ledger. A save publishes only the shards these live in
-    (tools/store_shards.touched_shards; 14 November 2026)."""
+    (tools/store_shards.touched_shards; 14 November 2026).
+
+    With `store` (the store it is about to be merged into), a table every
+    country shares is named once a country changed, 'amendment_text#nl'
+    (11 December 2026: the Netherlands' texts re-exported 21 countries'
+    shards, some 4 GB, and history_backfill_progress made every backfill's
+    save export 31)."""
     conn = sqlite3.connect(path)
     try:
-        names = {r[0] for r in conn.execute("SELECT name FROM _stage_tables")}
-        names |= {r[0] for r in conn.execute("SELECT tbl FROM _stage_ddl") if r[0]}
+        names = {r[0] for r in conn.execute("SELECT tbl FROM _stage_ddl") if r[0]}
         names |= {r[0] for r in conn.execute("SELECT name FROM _stage_ddl") if r[0]}
+        hung = set(names)
+        for row in conn.execute("SELECT n, name, mode, cols, key FROM _stage_tables").fetchall():
+            ccs = _countries(conn, *row, hung, store)
+            if ccs is None:
+                names.add(row[1])
+            else:
+                names |= {"{0}#{1}".format(row[1], "" if c is None else c) for c in ccs}
     finally:
         conn.close()
     return sorted(names | {APPLIED})

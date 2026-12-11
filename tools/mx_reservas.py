@@ -89,10 +89,20 @@ REREAD_BEFORE = "2026-10-25"            # reservas read before the matching fix 
 RESERVA = re.compile(
     r"• ([A-ZÁÉÍÓÚÑ][^•;]{3,80}?), (?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)"
     r"(?=[,.;]| misma| quien| que)(.{0,4000}?)(?=• |[Ll]a Presidencia, de conformidad|$)")
-PARTY = r"(?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)(?=[,.;]| misma| quien| que)"
+PARTY = r"(?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)(?=[,.;:]| misma| quien| que)"
 NAME = r"(?:(?<=[.:] )|(?<= - ))[A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?"     # the LXIV dashes each reserva
 UNBULLETED = re.compile(r"(" + NAME + r"), " + PARTY + r"(.{0,4000}?)(?=" + NAME + r", (?:de |del )(?:Morena|"
                         r"Partido|Movimiento Ciudadano)|[Ll]a Presidencia, de conformidad|$)")
+# 11 December 2026: some actas narrate a lone reserva in prose ("se concede el
+# uso de la palabra a la diputada X, de Morena, para presentar propuestas de
+# modificación ...", "interviene la diputada X, de Morena, quien solicita ...
+# que sus propuestas de modificación ... sean retiradas"), and the LXIV's dash
+# a presenter and bullet each of their reservas ("- X, del PRI: • Al artículo
+# ..."). Read only when no bulleted or dashed reserva is.
+PROSE = re.compile(r"(?:a la diputada|al diputado|interviene la diputada|interviene el diputado) "
+                   r"([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
+                   r"(,? (?:para presentar propuestas? de modificación|quien solicita[^.]{0,200}?propuestas? de "
+                   r"modificación).{0,4000}?)(?=[Ee]n votación nominal|$)")
 NOMINAL = re.compile(r"[Ee]n votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
 UNANIMOUS = re.compile(r"unanimidad (?:y mayoría calificada )?de (\S+(?: \S+){0,5}?) votos")
 COUNT = re.compile(r"(\d+|[a-zé]+(?: [a-zé]+){0,5}?) (?:votos? )?"
@@ -153,6 +163,8 @@ def fate_of(s):
         return "retirada"
     if "se admite a discusión" in s:
         return "admitida"
+    if "se acepta" in s:                # "la propuesta de modificación, que, en votación económica, se acepta"
+        return "aceptada"
     return None
 
 
@@ -235,9 +247,14 @@ def parse_acta(page, date=None):
         before = t[max(0, a - 3000):a]
         r = before.rfind("se han reservado")
         votes = [v for v in (tally_of(c, w) for c, w in NOMINAL.findall(blk)) if v]
-        reservas = [{"presenter": m.group(1).strip(), "party": m.group(2).strip(),
-                     "fate": fate_of(m.group(3)), "text": m.group(3).strip()[:600]}
-                    for m in (RESERVA if "•" in blk else UNBULLETED).finditer(blk)]
+        reservas = []
+        for rx in ((RESERVA, UNBULLETED, PROSE) if "•" in blk else (UNBULLETED, PROSE)):
+            reservas = [{"presenter": re.sub(r"^(?:El|La) diputad[oa] ", "", m.group(1).strip()),
+                         "party": m.group(2).strip(),
+                         "fate": fate_of(m.group(3)), "text": m.group(3).strip()[:600]}
+                        for m in rx.finditer(blk)]
+            if reservas:
+                break
         block = {"reserved": before[r:][:1500] if r >= 0 else "", "votes": votes, "reservas": reservas}
         if block not in out:            # an issue can print the same acta twice
             out.append(block)

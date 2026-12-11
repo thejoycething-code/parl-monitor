@@ -1,0 +1,259 @@
+"""Duplicate vote rows, set aside and kept (Chris, 11 December 2026).
+
+Vote records are never deleted. Where the same vote, or the same member in one
+vote, is stored twice, the second row is MOVED whole to a side table beside its
+own (`<table>_set_aside`: every column, then why, when, and the key of the row
+that stayed), so counts and scores see it once. `restore` puts it back.
+
+Only these, and nothing else:
+
+  be  Bern's cantonal votes. The canton's export gives each vote a new id every
+      time it is made, so the weekly stored every vote up to nine times. Same
+      Tagblatt address, date, result and tallies: the first stored stays (the
+      one tools/ch_cantons.keep_bern_keys goes on updating).
+  pe  Peru. A re-read added a member again under another reading of the name
+      ('sP AZURÍN LOAYZA, ALFREDO'). Same vote, same member, same position:
+      the row with the party printed stays, then the name closest to the
+      member's own.
+  cl  Chile's Senate. A list read without the 2026 intake left a senator under
+      the printed name ('S-?longton h., andres') beside their own row, and two
+      senators stand under two ids. Same vote, same person, same position: the
+      first id stays.
+
+A pair whose positions differ is never touched. `APPROVED` is the most rows
+Chris has agreed to for each: a run that finds more moves none.
+"""
+
+import difflib
+import re
+import unicodedata
+
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412}
+
+SCHEMA = {
+    "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
+        vote_key     TEXT PRIMARY KEY,
+        canton       TEXT, act_key TEXT, date TEXT, subject TEXT, result TEXT,
+        yes          INTEGER, no INTEGER, abstain INTEGER,
+        url          TEXT, areas TEXT, matched_terms TEXT, tier INTEGER,
+        first_seen   TEXT, last_seen TEXT, source_url TEXT, counts_from TEXT,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT                -- the vote_key of the row that stayed
+    )""",
+    "pe": """CREATE TABLE IF NOT EXISTS pe_votes_set_aside (
+        division_key TEXT NOT NULL, name_raw TEXT NOT NULL, member_key TEXT, bancada TEXT,
+        position     TEXT, inferred INTEGER,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT,               -- the name_raw of the row that stayed
+        PRIMARY KEY (division_key, name_raw)
+    ) WITHOUT ROWID""",
+    "cl": """CREATE TABLE IF NOT EXISTS cl_votes_set_aside (
+        division_key TEXT NOT NULL, member_key TEXT NOT NULL, position TEXT, party TEXT,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT,               -- the member_key of the row that stayed
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
+}
+TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "cl_votes_set_aside")
+
+# country: (table, key columns, every column)
+SPEC = {
+    "be": ("ch_canton_divisions", ("vote_key",),
+           ("vote_key", "canton", "act_key", "date", "subject", "result", "yes", "no", "abstain",
+            "url", "areas", "matched_terms", "tier", "first_seen", "last_seen", "source_url",
+            "counts_from")),
+    "pe": ("pe_votes", ("division_key", "name_raw"),
+           ("division_key", "name_raw", "member_key", "bancada", "position", "inferred")),
+    "cl": ("cl_votes", ("division_key", "member_key"),
+           ("division_key", "member_key", "position", "party")),
+}
+
+
+class Unknown(Exception):
+    """The table has a column this module does not carry: a move would lose it."""
+
+
+def fold(text):
+    text = unicodedata.normalize("NFKD", text or "")
+    text = "".join(c for c in text if not unicodedata.combining(c)).lower()
+    return " ".join(re.sub(r"[^a-z ]", " ", text).split())
+
+
+def ensure_schema(conn, cc):
+    conn.execute(SCHEMA[cc])
+
+
+# --- what is a duplicate ------------------------------------------------------
+
+def find_be(conn):
+    """[(key of the repeat, reason, key kept)]. A vote that carries its
+    members' positions is left (Bern's carry none)."""
+    out, kept = [], {}
+    for row in conn.execute(
+            "SELECT vote_key, url, date, result, yes, no, abstain FROM ch_canton_divisions "
+            "WHERE canton='be' AND COALESCE(url, '') != '' ORDER BY first_seen, vote_key"):
+        key, facts = row[0], tuple(row[1:])
+        if facts not in kept:
+            kept[facts] = key
+        elif not conn.execute("SELECT 1 FROM ch_canton_votes WHERE vote_key=?", (key,)).fetchone():
+            out.append(((key,), "the same vote under a new export id", kept[facts]))
+    return out
+
+
+# Below this a second name under one member is too unlike theirs to be sure of.
+NAME_LIKE = 0.8
+
+
+def _like(raw, name):
+    # The party code a misread column leaves before the name: 'sP ', 'Pp ', 'uDP '.
+    bare = re.sub(r"^[A-Za-z]{1,4}\s+(?=[^\s,]+.*,)", "", raw) if not raw[:3].isupper() else raw
+    return max(difflib.SequenceMatcher(None, fold(x), fold(name)).ratio() for x in (raw, bare))
+
+
+def find_pe(conn):
+    out = []
+    names = dict(conn.execute("SELECT member_key, name FROM pe_members"))
+    pairs = conn.execute(
+        "SELECT division_key, member_key FROM pe_votes WHERE member_key IS NOT NULL "
+        "GROUP BY 1, 2 HAVING COUNT(*) > 1 AND COUNT(DISTINCT COALESCE(position, '')) = 1").fetchall()
+    for div, member in pairs:
+        name = names.get(member) or ""
+        rows = conn.execute("SELECT name_raw, bancada, inferred FROM pe_votes WHERE division_key=? "
+                            "AND member_key=?", (div, member)).fetchall()
+        rows = sorted(rows, key=lambda r: (bool(r[2]), not r[1], -_like(r[0], name), r[0]))
+        keep = rows[0][0]
+        for raw, _b, _i in rows[1:]:
+            # A name the column cut ('ALVARÓN DE LA CRUZ,') is the start of theirs.
+            cut = len(fold(raw).split()) > 1 and fold(name).startswith(fold(raw))
+            if cut or _like(raw, name) >= NAME_LIKE:
+                out.append(((div, raw), "the same member, the name read another way", keep))
+    return out
+
+
+# José Manuel Rojo Edwards Silva, whom the Senate prints with no second surname.
+PRINTED = {"S-?edwards ., rojo": "S-1328"}
+
+
+def _same_senator(printed, name):
+    """'Longton H., Andrés' is 'Andrés Longton Herrera': the surname, the
+    second surname's initial and a given name."""
+    head, _, given = printed.partition(",")
+    words = fold(head).split()
+    first = fold(given).split()
+    have = fold(name).split()
+    if len(words) < 2 or not first or first[0] not in have:
+        return False
+    surname, initial = words[:-1], words[-1]
+    for i in range(1, len(have) - len(surname)):
+        if have[i:i + len(surname)] == surname and have[i + len(surname)].startswith(initial):
+            return True
+    return False
+
+
+def find_cl(conn):
+    out, taken = [], set()
+    names = {k: (n, s or "") for k, n, s in conn.execute(
+        "SELECT member_key, name, first_seen FROM cl_members WHERE chamber='senado'")}
+    real = {k: v for k, v in names.items() if not k.startswith("S-?")}
+    alias = {}
+    for k in names:
+        if k.startswith("S-?"):
+            hits = {fold(n) for m, (n, _) in real.items()
+                    if PRINTED.get(k) == m or _same_senator(names[k][0] or "", n or "")}
+            alias[k] = hits.pop() if len(hits) == 1 else None
+        else:
+            alias[k] = fold(names[k][0])
+    for k, who in alias.items():
+        if not who:
+            continue
+        for other in real:
+            if other == k or alias[other] != who:
+                continue
+            # A printed name gives way to an id; of two ids, the first seen stays.
+            if not k.startswith("S-?") and (names[k][1], k) < (names[other][1], other):
+                continue
+            for (div,) in conn.execute(
+                    "SELECT a.division_key FROM cl_votes a JOIN cl_votes b USING (division_key) "
+                    "WHERE a.member_key=? AND b.member_key=? AND a.position=b.position",
+                    (k, other)).fetchall():
+                if (div, k) not in taken:
+                    taken.add((div, k))
+                    out.append(((div, k), "the same senator under another key", other))
+    return out
+
+
+FIND = {"be": find_be, "pe": find_pe, "cl": find_cl}
+
+
+# --- the move and the way back ------------------------------------------------
+
+def _count(conn, table):
+    return conn.execute("SELECT COUNT(*) FROM {0}".format(table)).fetchone()[0]
+
+
+def _columns(conn, cc):
+    table, keys, cols = SPEC[cc]
+    have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+    if not have <= set(cols):
+        raise Unknown("{0}: {1}".format(table, ", ".join(sorted(have - set(cols)))))
+    return table, keys, cols
+
+
+def _where(keys):
+    return " AND ".join(k + "=?" for k in keys)
+
+
+def move(conn, cc, today, cap=None, dry_run=False):
+    """{table, before, after, found, moved, aside, cap}. All or nothing: over
+    the cap (rows already aside included) nothing moves; a row count that does
+    not add up rolls the move back."""
+    ensure_schema(conn, cc)
+    table, keys, cols = _columns(conn, cc)
+    cap = APPROVED[cc] if cap is None else cap
+    side = table + "_set_aside"
+    found = FIND[cc](conn)
+    before, aside = _count(conn, table), _count(conn, side)
+    st = {"table": table, "before": before, "after": before, "found": len(found), "moved": 0,
+          "aside": aside, "cap": cap, "over": len(found) + aside > cap}
+    if dry_run or st["over"] or not found:
+        return st
+    conn.commit()
+    try:
+        for key, reason, kept in found:
+            conn.execute(
+                "INSERT INTO {0} ({1}, reason, set_aside_on, kept) SELECT {1}, ?, ?, ? FROM {2} "
+                "WHERE {3}".format(side, ", ".join(cols), table, _where(keys)),
+                (reason, today, kept) + key)
+            conn.execute("DELETE FROM {0} WHERE {1}".format(table, _where(keys)), key)
+        after, now = _count(conn, table), _count(conn, side)
+        if before - after != len(found) or now - aside != len(found):
+            raise RuntimeError("{0}: {1} rows found, {2} left it, {3} arrived".format(
+                table, len(found), before - after, now - aside))
+    except Exception:
+        conn.rollback()
+        raise
+    conn.commit()
+    st.update(after=after, moved=len(found), aside=now)
+    return st
+
+
+def restore(conn, cc):
+    """Every row set aside, put back where its key is free. (back, left)."""
+    ensure_schema(conn, cc)
+    table, keys, cols = _columns(conn, cc)
+    side = table + "_set_aside"
+    back = left = 0
+    for key in conn.execute("SELECT {0} FROM {1}".format(", ".join(keys), side)).fetchall():
+        key = tuple(key)
+        if conn.execute("SELECT 1 FROM {0} WHERE {1}".format(table, _where(keys)), key).fetchone():
+            left += 1
+            continue
+        conn.execute("INSERT INTO {0} ({1}) SELECT {1} FROM {2} WHERE {3}".format(
+            table, ", ".join(cols), side, _where(keys)), key)
+        conn.execute("DELETE FROM {0} WHERE {1}".format(side, _where(keys)), key)
+        back += 1
+    conn.commit()
+    return back, left

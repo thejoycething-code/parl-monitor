@@ -83,15 +83,16 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
         if not left:
             continue
         owed = [rows.get((cc, kind, p.label)) or {} for p in left]
-        tries = [r.get("runs") or 0 for r in owed]
         # Left out only on evidence: a period whose last run FAILED or was
         # refused. One that ran out of time, yielded the lock, or stopped
         # partial for any other reason is not a refusal or a broken reader
         # (15 November 2026: the first nights' runs yielded at once, again and
         # again, with last lines no pattern names, and br cl do ec it votes
         # were still left out after #680).
-        refused = any(_refused(r) for r in owed)
-        if min(tries) >= max_runs and refused:
+        # A plan is left out only when EVERY owed period is stuck (refused
+        # max_runs times); otherwise it runs, and HB_SKIP_STUCK leaves its
+        # stuck periods out (11 December 2026).
+        if all(hb.stuck(r, max_runs) for r in owed):
             stuck.append("{0}:{1}".format(cc, kind))
             continue
         out.append((cc, kind))
@@ -177,6 +178,7 @@ def main(argv=None):
         if args.left:
             return 0
         args.plans = " ".join("{0}:{1}".format(*k) for k in keys)
+        os.environ.setdefault(hb.SKIP_STUCK_ENV, str(AUTO_MAX_RUNS))
     if args.plans:
         try:
             keys = backfill_pool.parse_plans(args.plans, plans)

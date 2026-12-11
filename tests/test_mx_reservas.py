@@ -101,6 +101,31 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([[(v["favor"], v["contra"]) for v in b["votes"]] for b in got], [[(481, 0), (481, 0)]])
         self.assertEqual([r["presenter"] for r in got[0]["reservas"]], ["Lilia Aguilar Gil"])
 
+    def test_prose_and_dashed_bulleted_reservas(self):
+        # 11 December 2026: a lone reserva narrated in prose, and a dashed presenter whose reservas are bulleted.
+        page = ("<p>Cámara de Diputados del Congreso de la Unión, celebrada el jueves 4 de abril de 2019</p>"
+                "<p>En votación nominal por unanimidad de cuatrocientos treinta y nueve votos, se aprueba en lo "
+                "general y en lo particular los artículos no reservados. Se concede el uso de la palabra a la "
+                "diputada María Guadalupe Edith Castañeda Ortiz, de Morena, para presentar propuestas de "
+                "modificación a los artículos segundo y tercero transitorios, que, en votación económica, se "
+                "acepta y en votación nominal por trescientos setenta y dos votos a favor; y cuarenta y nueve en "
+                "contra, se aprueba en lo particular, la supresión de los artículos transitorios.</p>")
+        got = mr.parse_acta(page, "2019-04-04")
+        self.assertEqual([(r["presenter"], r["party"], r["fate"]) for r in got[0]["reservas"]],
+                         [("María Guadalupe Edith Castañeda Ortiz", "Morena", "aceptada")])
+        page = ("<p>Cámara de Diputados del Congreso de la Unión, celebrada el martes 27 de noviembre de 2018</p>"
+                "<p>En votación nominal por cuatrocientos sesenta y nueve votos a favor; tres en contra; y seis "
+                "abstenciones, se aprueba en lo general y en lo particular los artículos no reservados. Se somete a "
+                "discusión en lo particular: - Claudia Pastor Badilla, del Partido Revolucionario Institucional: "
+                "• Al artículo treinta y ocho, que en votación económica no se admite a discusión, se desecha. "
+                "• Al artículo treinta y nueve, que en votación económica no se admite a discusión, se desecha. "
+                "- Kehila Abigail Ku Escalante, de Movimiento Ciudadano, al artículo treinta y ocho, que en "
+                "votación económica no se admite a discusión, se desecha. En votación nominal por doscientos "
+                "ochenta votos a favor; y ciento setenta y uno en contra, se aprueban los artículos reservados.</p>")
+        got = mr.parse_acta(page, "2018-11-27")
+        self.assertEqual([r["presenter"] for r in got[0]["reservas"]],
+                         ["Claudia Pastor Badilla", "Kehila Abigail Ku Escalante"])
+
 
 class Client:
     def __init__(self):

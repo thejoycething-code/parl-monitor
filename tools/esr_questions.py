@@ -155,10 +155,10 @@ def consider(ctx, rec, detail=None):
     """Classify one listed question on its own words; keep it if on our ground. `detail(rec)` fills
     what the list lacks (asker, party, date), asked only for a question on our ground not yet held."""
     ctx.listed += 1
-    match = cs.classify_question(ctx.taxes, rec.get("title"), rec.get("text"))
+    region = rec["question_id"].split(":", 1)[0]
+    match = cs.classify_question(esr_chamber.taxes_for(ctx.taxes, region), rec.get("title"), rec.get("text"))
     if not match.areas:
         return False
-    region = rec["question_id"].split(":", 1)[0]
     if detail and not rec.get("asker"):
         if ctx.have(rec["question_id"]):
             return True

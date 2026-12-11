@@ -141,12 +141,43 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS cl_votes_member ON cl_votes (member_key)",
 )
 
+# The BCN's and the Senate's old list's ids for senators the Senate itself gives
+# another (11 December 2026): read from both, one senator stood twice in 28
+# votes. The Senate's own id is the one kept.
+SENATE_ID = {"1264": "1512",      # Andrés Longton Herrera
+             "1144": "1513"}      # Vlado Mirosevic Verdugo
+
+
+def senate_id(pid):
+    return SENATE_ID.get(str(pid), str(pid))
+
+
+def one_senate_id(conn):
+    """Votes stored under a senator's other id, given the one kept; a vote
+    already holding that one is left (src/votes_set_aside.py). Returns the count."""
+    n = 0
+    for old, new in SENATE_ID.items():
+        old, new = "S-" + old, "S-" + new
+        if not conn.execute("SELECT 1 FROM cl_members WHERE member_key=?", (new,)).fetchone():
+            continue
+        for (div,) in conn.execute(
+                "SELECT division_key FROM cl_votes WHERE member_key=? AND division_key NOT IN "
+                "(SELECT division_key FROM cl_votes WHERE member_key=?)", (old, new)).fetchall():
+            conn.execute("UPDATE cl_votes SET member_key=? WHERE division_key=? AND member_key=?",
+                         (new, div, old))
+            n += 1
+    conn.commit()
+    return n
+
+
 TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes", "cl_resolutions")
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
     vote_intern.run_schema(conn, SCHEMA)
+    votes_set_aside.ensure_schema(conn, 'cl')
     conn.commit()
     return conn
 

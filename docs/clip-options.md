@@ -61,7 +61,7 @@ only, to check before relying on it.
 | Belgian Chamber | media.lachambre.be | yes (Crawl-delay 5) | yes | no video licence | needs-permission | the Chamber |
 | Belgian Senate | senate.be | allowed | not checked | none found | needs-permission | communication service |
 | Tweede Kamer | Debat Direct | no | - | edited extracts allowed | attached-file | - |
-| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **fetched on request** (Chris's override, 4 Dec); permission asked | pers@eerstekamer.nl |
+| Eerste Kamer | per-speech MP4 (blob host) | **yes** | yes | images not republished without permission (read) | **complete**: clipped under UK fair dealing (Chris, 10 Dec); press office's answer of 7 Dec noted, no reply planned | none |
 | Italy Camera, Senato | own | - | - | CC BY-NC-ND; derivatives need authorisation | needs-permission | - |
 | Spain Congreso | per-intervention MP4 (open data) | **yes** from the Mini (the laptop gets 403) | yes | unaltered, source cited; never the interpretation (read) | **fetched on request**, trim-only, floor sound only (4 Dec) | comunicacion@congreso.es (via search) |
 | Parlamento de Cantabria | videoteca MP4 + per-speaker marks | **yes** | yes | none published | **fetched on request** (Chris's override, 4 Dec; permission assumed, no email) | presidencia@parlamento-cantabria.es |
@@ -456,9 +456,14 @@ src/nl_ek_video.py), with credit and the chamber's own picture untouched, and
 recorded as `override` in clip-sources. Permission letters were drafted the same
 day for Chris to send (Sejm: Biuro Obsługi Medialnej; Eerste Kamer: press office).
 
+**Eerste Kamer, complete (10 December 2026):** Chris marked it complete, clipped under UK fair dealing.
+The press office's answer of 7 December is noted; no permission is pending and no reply is planned. Its
+clip-sources entry is now `manual`, basis `fair-dealing`, with no override.
+
 ## What would open the most
 
-1. **Replies from the Sejm and the Eerste Kamer** turn the override into consent.
+1. **A reply from the Sejm** turns the override into consent. (The Eerste Kamer is complete under fair
+   dealing, Chris, 10 December 2026; no permission is pending.)
 2. **Mexico's Senado**: speeches are not in the store; adding its stenographic
    record would let James Bot find a senator in the Canal's session as it does a
    deputy.
@@ -1091,3 +1096,9 @@ and requested logins. Some with no online archive do have them".
   next call (a point of order called by electorate gives no turn); electorates from Wikipedia's list of
   members. The post credits the Assembly and the reply warns it is a third-party upload. Tested: Ed Smelt
   (Nightcliff), 26 November 2026, his question to the Minister for Essential Services.
+- **Victoria (10 December 2026):** the Legislative Assembly's Question Time from the Parliament's own channel,
+  heard on request (no captions). A turn is the Speaker's "Member for Brighton, on a question." (or "On a
+  question, the member for Ringwood."), not a minister's "I thank the member for ..." nor a point of order;
+  heard without captions, the answer follows unannounced, so a question runs at most 75 seconds. Seats from
+  Wikipedia's list of the 2022 to 2026 Assembly. Tested: Will Fowles (Ringwood) and James Newbury (Brighton),
+  24 September 2026. The new Assembly (elected 28 November) needs the next list when its Question Times start.

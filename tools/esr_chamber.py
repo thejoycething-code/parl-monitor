@@ -95,6 +95,27 @@ def taxonomies():
     return [filt.load_taxonomy(TAXONOMY_ES, country="es")]
 
 
+# Regions whose transcripts and questions are in Catalan or Valencian (11 December 2026): their text is also
+# classified with config/taxonomy-ca.yaml (Chris's approved list of 12 October 2026, as tools/es_regions.py
+# uses it), since the Spanish list misses "avortament", "gestació subrogada" and the like.
+CATALAN_REGIONS = ("ct", "ib", "vc")
+CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used the Catalan list
+# region -> the esr_record_reads.version its reads must carry; an older read is read once more. 11 December
+# 2026: the Catalan list (ct, ib, vc); Cantabria's sidebar PDFs (dated 2013) were read into every Diario;
+# Galicia's "O señor"/"A señora" heads and Galician months were not recognised.
+REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": CA_VERSION, "cb": "cb-2026-12-11", "ga": "ga-2026-12-11b"}
+TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
+_CA = []
+
+
+def taxes_for(taxes, region):
+    if region not in CATALAN_REGIONS:
+        return taxes
+    if not _CA:
+        _CA.append(filt.load_taxonomy(TAXONOMY_CA, country="es") if os.path.exists(TAXONOMY_CA) else None)
+    return list(taxes) + ([_CA[0]] if _CA[0] else [])
+
+
 class Ctx:
     def __init__(self, conn, client, taxes, today, budget, max_docs, dry_run=False, log=print):
         self.conn, self.client, self.taxes, self.today = conn, client, taxes, today
@@ -109,22 +130,30 @@ class Ctx:
                               (self.today, FEED, detail[:300]))
 
     def done(self, doc_id):
-        return self.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=? AND status='read'",
-                                 (doc_id,)).fetchone() is not None
+        row = self.conn.execute("SELECT version FROM esr_record_reads WHERE doc_id=? AND status='read'",
+                                (doc_id,)).fetchone()
+        if row is None:
+            return False
+        # a transcript read before its region's reader was fixed is read once more (REREAD)
+        want = REREAD.get(doc_id.split(":", 1)[0])
+        return want is None or row[0] == want
 
 
 def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
     turns = esr_diario.turns(lines) if turns is None else turns
     kept, title_cache = 0, {}
+    taxes = taxes_for(ctx.taxes, region)
+    if version is None:
+        version = REREAD.get(region)
     chars = sum(len(t["text"]) for t in turns)
     for n, t in enumerate(turns, 1):
         if t["role"] == "chair":
             continue
         debate = t["debate"]
         if debate not in title_cache:
-            title_cache[debate] = cs.classify_title(ctx.taxes, debate or "")
-        match = cs.classify_speech(ctx.taxes, t["text"], title_cache[debate])
+            title_cache[debate] = cs.classify_title(taxes, debate or "")
+        match = cs.classify_speech(taxes, t["text"], title_cache[debate])
         if not match.areas:
             continue
         kept += 1
@@ -136,6 +165,9 @@ def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
             "role": t["role"], "person_id": None, "text": t["text"], "url": url,
             "title_areas": sorted(title_cache[debate].areas or [])}, match, ctx.today)
     if not ctx.dry_run:
+        if date:      # a re-read corrects the date of every speech stored from this transcript before
+            ctx.conn.execute("UPDATE esr_speeches SET date=? WHERE doc_id=? AND (date IS NULL OR date<>?)",
+                             (date, doc_id, date))
         cs.mark_read(ctx.conn, CC, doc_id, "speeches", date, version, len(turns), kept, chars, ctx.today)
         ctx.conn.commit()
     ctx.docs += 1
@@ -373,11 +405,15 @@ def parse_cb_list(page):
     return out
 
 
+# Files linked from the sidebar of every Cantabria Diario page, not part of the Diario (11 December 2026)
+CB_SIDEBAR = re.compile(r"/(?:Subsidiariedad|Gu[ií]a(?:%20|[ _+])*SBAD)[^/]*\.pdf$", re.I)
+
+
 def pdf_links(page, base):
     out = []
     for m in re.finditer(r'href="([^"]+?\.pdf)(?:[?#][^"]*)?"', page or "", re.I):
         u = urllib.parse.urljoin(base, htmlmod.unescape(m.group(1)))
-        if u not in out:
+        if u not in out and not CB_SIDEBAR.search(u):
             out.append(u)
     return out
 
@@ -472,17 +508,38 @@ def parse_cdx(text):
     return out
 
 
-def ga_items(rows):
-    """[(doc_id, wayback raw url)] of Galicia's Diarios D12NNNN.pdf, the newest capture of each, newest issue first."""
-    best = {}
+# Galicia's Diarios since about September 2025 write a head without señor/señora ("O PRESIDENTE:",
+# "JOSÉ RAMÓN GÓMEZ BESTEIRO:", "A CONSELLEIRA DO MEDIO RURAL (María José Gómez Rodríguez):"). Galicia only:
+# such a line is rewritten to the older form the shared splitter reads.
+_GA_CAPS = "A-ZÁÉÍÓÚÑÜÇ"
+GA_NEW_HEAD = re.compile(r"^\s*(?:(?:O|A)\s+)?(?P<name>[" + _GA_CAPS + r"][" + _GA_CAPS + r" .'’\-]{2,78}[" + _GA_CAPS
+                         + r".])\s*(?P<paren>\([^)]{2,80}\))?\s*:\s*(?P<rest>.*)$")
+
+
+def ga_lines(lines):
+    out = []
+    for line in lines:
+        m = GA_NEW_HEAD.match(line or "")
+        if m and not re.search(r"\d", m.group("name")) and not esr_diario.HEAD.match(line):
+            line = "O señor {0} {1}: {2}".format(m.group("name"), m.group("paren") or "", m.group("rest")).replace("  ", " ")
+        out.append(line)
+    return out
+
+
+def ga_captures(rows):
+    """{doc_id: [wayback raw url, newest capture first]} of Galicia's Diarios D12NNNN.pdf."""
+    caps = {}
     for ts, url in rows:
         m = re.search(r"/BibliotecaDiarioSesions/(D12\d{3,5})\.pdf$", url, re.I)
-        if not m:
-            continue
-        key = m.group(1).upper()
-        if key not in best or ts > best[key][0]:
-            best[key] = (ts, url)
-    return [("ga:" + k, RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+        if m:
+            caps.setdefault("ga:" + m.group(1).upper(), set()).add((ts, url))
+    return {k: [RAW.format(ts=t, url=u) for t, u in sorted(v, reverse=True)] for k, v in caps.items()}
+
+
+def ga_items(rows):
+    """[(doc_id, wayback raw url)] of Galicia's Diarios D12NNNN.pdf, the newest capture of each, newest issue first."""
+    caps = ga_captures(rows)
+    return [(k, caps[k][0]) for k in sorted(caps, reverse=True)]
 
 
 def galicia(ctx):
@@ -494,7 +551,25 @@ def galicia(ctx):
             rows += parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ga-wayback-cdx-" + host, timeout=180))
         except FetchError as e:
             ctx.gap("ga: Wayback index for {0}: {1}".format(host, str(e)[:120]))
-    read_pdfs(ctx, "ga", ga_items(rows))
+    caps = ga_captures(rows)
+    todo = [k for k in sorted(caps, reverse=True) if not ctx.done(k)]
+    for doc_id in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        lines, url, err = [], None, None
+        for url in caps[doc_id][:3]:          # a capture cut short has no text: the next older one
+            try:
+                lines = _pdf_lines(ctx.client.get_bytes(url, FEED, re.sub(r"[^A-Za-z0-9.-]+", "-", doc_id)[:80]))
+            except FetchError as e:
+                err = e
+                continue
+            if lines:
+                break
+        if not lines:
+            ctx.gap("ga {0}: {1}".format(doc_id, str(err)[:120] if err else "no text in any capture"))
+            continue
+        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, ga_lines(lines))
+    ctx.left += len([d for d in todo if not ctx.done(d)])
 
 
 def ib_items(rows):
