@@ -6179,8 +6179,9 @@
       "sha256": "6e3806588dbf565d9e801a7b65809cb2b9fbce104f087ebd8ece1abdebe57df1"
     },
     "2026-12-11": {
-      "bytes": 27173298,
+      "bytes": 30441983,
       "feeds": [
+        "at-ris",
         "au-agenda",
         "au-committees",
         "au-elections",
@@ -6201,16 +6202,17 @@
         "mx-reservas",
         "mx-rollcalls",
         "mx-states",
+        "nl-eerstekamer",
         "prov-sk",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1149,
-      "parts": 8,
+      "files": 1348,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-11T02:41:21Z",
-      "sha256": "0351a7899a8e7662d2b33600b0c151626375abd78bb686a0b4c3f200d0831102"
+      "published_utc": "2026-12-11T02:55:19Z",
+      "sha256": "f38030076be11c923395295dc7f7b3bd512e22c876f112ac798b35168398adba"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

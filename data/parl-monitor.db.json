@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 7192559616,
+  "bytes": 7194898432,
   "form": "shards",
   "gz_bytes": 163242883,
-  "gz_total_bytes": 1437460890,
-  "manifest_sha256": "bd872f37e072f21934436e7d4f0617a07bca9694a46534e8249a11d0d79e3424",
+  "gz_total_bytes": 1437933540,
+  "manifest_sha256": "9d106e9d9406889caf2e401068b30f454ab52213d21b1d1f7ed9f0e3ea18dbe6",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-11T02:45:29Z",
-  "sha256": "1de2f7d72ea24437d4a2f7c20f7cfb8982fc643be3c70e24b410a3c561c07e73",
+  "published_utc": "2026-12-11T03:01:09Z",
+  "sha256": "5c7d9d29b02c0f2a41aab21ca453523c29743041bbe9801a80e2cce82d1df3b0",
   "shards": {
     "ar": {
       "asset": "store-ar-34c9850a42094f53.db.gz",
@@ -26,11 +26,11 @@
       "sha256": "590bd3830c0222b09594dfdd1c51a08d09cd51d569590a3d33aac94d8c1fd8ef"
     },
     "at": {
-      "asset": "store-at-f9822957e542d157.db.gz",
+      "asset": "store-at-4a173c9b5bde6b13.db.gz",
       "bytes": 108273664,
-      "gz_bytes": 22826424,
-      "gz_sha256": "f9822957e542d1574d855c76fdae560499144e5d4fe14e5976b785cdb10922b2",
-      "sha256": "058aadba4bb61951296bbc7c36de766487aef326bb73cd3d882f45a184f3dd5b"
+      "gz_bytes": 22826513,
+      "gz_sha256": "4a173c9b5bde6b1304ddbb4c3f95ad44d5725d9439f1e64a99a9f659af2cb379",
+      "sha256": "5da46694b5a38015ba21f1b34b10d08b55c5c65056f90b5859e843a6fd7e67ef"
     },
     "atl": {
       "asset": "store-atl-d37748c8550cff9a.db.gz",
@@ -236,11 +236,11 @@
       "sha256": "b269981e5fc85837aadb7bde6cb6cfd0e400332f3fae6e4749f99c643ed05466"
     },
     "nl": {
-      "asset": "store-nl-48dc4db44f0f1d95.db.gz",
-      "bytes": 415285248,
-      "gz_bytes": 127698024,
-      "gz_sha256": "48dc4db44f0f1d959a15ae2cf4e3286119d30f7c64a9fb5c4ba945b188e2e8e0",
-      "sha256": "dea55d5f40c0f6eebc92d0430a8e1e04c4164a84edf7211c4389787e5144579f"
+      "asset": "store-nl-7baa6940b85e5352.db.gz",
+      "bytes": 417603584,
+      "gz_bytes": 128170501,
+      "gz_sha256": "7baa6940b85e53525c15df410f7d246275e031b84640281eab2373ce8ae3455b",
+      "sha256": "42e64aea002a047dd874f37b6c39866d9662e85d0c551d756689ff32fb517211"
     },
     "pa": {
       "asset": "store-pa-5d79b67422d7d485.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "2618bbf6e3e21c641aa008057b980a66696f7d184c6b5f60c69b34d668a9523b"
     },
     "runs": {
-      "asset": "store-runs-6e4e258659cccfaa.db.gz",
+      "asset": "store-runs-6f4c8282c6210737.db.gz",
       "bytes": 135168,
-      "gz_bytes": 40914,
-      "gz_sha256": "6e4e258659cccfaa339c897b1ed91ed48330938e2654a029b5891c1543e10b09",
-      "sha256": "401a12e18c54c4e849919a9ec19d968d6084c169f04a7c9e5eb0f1bd2a620cea"
+      "gz_bytes": 40998,
+      "gz_sha256": "6f4c8282c621073711eda8f43246c502d3396b631b8197c23e9aa2405a8fa407",
+      "sha256": "bda3e9c38c74bc4ca13f9d93d4aecc68adbc9223a34751faa7ff3d38cfb116b2"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "6b6c3164a377d6206b63aefe81861c5323bc32ccdd66afe8ce65d3466321c06b",
+  "store_sha": "adbb067c344503f8dbf1c738fb8b1139ec7c3ec64750948cd2b3410a28be8443",
   "tables": {
-    "_delta_applied": 876,
+    "_delta_applied": 878,
     "ad_spend": 1360,
     "amendment_text": 69988,
     "api_spend": 5416,
@@ -694,7 +694,7 @@
     "gt_votes": 690006,
     "gt_votes_n": 690006,
     "hansard_sections": 2391,
-    "history_backfill_progress": 499,
+    "history_backfill_progress": 508,
     "hn_agenda_items": 1490,
     "hn_bills": 1229,
     "hn_gazette": 279,
@@ -831,9 +831,9 @@
     "nic_gazette_issues": 54,
     "nic_gazette_items": 84,
     "nl_divisions": 60976,
-    "nl_ek_bills": 777,
-    "nl_ek_divisions": 1168,
-    "nl_ek_votes": 10904,
+    "nl_ek_bills": 2655,
+    "nl_ek_divisions": 3768,
+    "nl_ek_votes": 27916,
     "nl_fracties": 17,
     "nl_members": 666,
     "nl_questions": 2385,
