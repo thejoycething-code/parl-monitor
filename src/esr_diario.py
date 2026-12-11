@@ -66,7 +66,7 @@ def _role_and_name(name, paren):
     core, tail = core.strip(" ."), tail.strip()
     paren = re.sub(r"^(?i:don|doña|d\.|dña\.)\s+", "", (paren or "").strip())
     whole = fold(core + " " + tail)
-    role_only = bool(CHAIR.match(fold(core)) or re.match(r"CONSEJER|CONSELLER|MINISTR", fold(core)))
+    role_only = bool(CHAIR.match(fold(core)) or re.match(r"CONSEJER|CONSELLER|CONSELLEIR|MINISTR", fold(core)))
     if GOVERNMENT.search(whole):
         role = "government"
     elif CHAIR.search(whole) and (role_only or CHAIR_OF_HOUSE.search(whole) or not tail):
