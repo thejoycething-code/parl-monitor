@@ -89,6 +89,28 @@ class KeyedTests(Base):
         self.assertEqual(out["tables"], 1)
         self.assertEqual(self.rows("SELECT name FROM members WHERE id=1"), [("Ana Maria",)])
 
+    def test_a_shared_table_is_named_by_the_countries_that_changed(self):
+        """11 December 2026 (store_shards.touched_shards)."""
+        self.mine.execute("UPDATE progress SET status='done' WHERE period='2019'")
+        self.mine.execute("INSERT INTO progress VALUES ('ni', 'votes', '2020', 'done')")
+        self.mine.execute("INSERT INTO speeches VALUES ('s3', 'x', '[]')")
+        out, stage = self.merge()
+        self.assertEqual([n for n in out["names"] if n != sd.APPLIED],
+                         ["progress#br", "progress#ni", "speeches"])
+        # Without the store it goes into, the whole table, as before.
+        self.assertIn("progress", sd.touched(stage))
+
+    def test_a_shared_table_with_a_new_column_is_named_whole(self):
+        self.mine.execute("ALTER TABLE progress ADD COLUMN note TEXT")
+        self.mine.execute("UPDATE progress SET note='x' WHERE period='2019'")
+        out, _ = self.merge()
+        self.assertIn("progress", out["names"])
+
+    def test_a_deleted_row_names_its_country(self):
+        self.mine.execute("DELETE FROM progress WHERE cc='br'")
+        out, _ = self.merge()
+        self.assertIn("progress#br", out["names"])
+
     def test_applied_once(self):
         self.mine.execute("INSERT INTO log_lines VALUES ('d2', 'new')")
         _, stage = self.merge()

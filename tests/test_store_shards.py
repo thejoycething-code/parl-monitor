@@ -400,6 +400,31 @@ class ShardPublishTests(Base):
         self.assertEqual(got, {"it", "fr", "uk", "core", "runs"})
         self.assertEqual(ss.touched_shards(layout, ["xx_view_only"]), {"core", "runs"})
 
+    def test_one_countrys_rows_of_a_split_table_touch_its_shard_alone(self):
+        self.push()
+        layout = ss.shard_tables(self.db)
+        self.assertEqual(ss.touched_shards(layout, ["amendment_text#it"]), {"it", "runs"})
+        self.assertEqual(ss.touched_shards(layout, ["amendment_text#"]), {"core", "runs"})
+        self.assertEqual(ss.touched_shards(layout, ["amendment_text#zz"]), {"core", "runs"})
+        self.assertEqual(ss.touched_shards(layout, ["amendment_text#it", "amendment_text"]),
+                         {"it", "fr", "uk", "core", "runs"})
+
+    def test_a_save_of_one_countrys_rows_exports_its_shard_and_loses_nothing(self):
+        """11 December 2026: the Netherlands' amendment texts re-exported 21
+        countries' shards."""
+        self.push()
+        conn = sqlite3.connect(self.db)
+        conn.execute("INSERT INTO amendment_text VALUES ('it', 'a new one', 'text')")
+        conn.commit()
+        conn.close()
+        rc, exported = self.save_push(["amendment_text#it", "_delta_applied"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(exported, [["it", "runs"]])
+        other = self.p("other.db")
+        rc, _side, _pulled = self.pull_into(other)
+        self.assertEqual(rc, 0)
+        self.assertTrue(ss.same_content(self.db, other))
+
     def test_an_untouched_shard_that_changed_means_a_full_export(self):
         self.push()
         conn = sqlite3.connect(self.db)

@@ -1954,12 +1954,12 @@ def prune_shard_assets(keep, api_tok=None, log=print):
 # after the export: a table in an untouched shard whose row count differs
 # from the published record, or that the record lacks, means something else
 # wrote the store, and every shard is exported after all.
-_layout_cache = {"layout": {}}
+_layout_cache = {"layout": {}, "narrow": set()}
 
 
 def save_shards(store_shards, side, log=print):
     """The shards to export for a save, or None (all)."""
-    _layout_cache["layout"] = {}
+    _layout_cache["layout"], _layout_cache["narrow"] = {}, set()
     path = os.environ.get("SAVE_TABLES")
     if not path or side.get("form") != "shards" or not side.get("shards"):
         return None
@@ -1980,6 +1980,7 @@ def save_shards(store_shards, side, log=print):
         return None
     layout = store_shards.shard_tables(DB)
     _layout_cache["layout"] = layout
+    _layout_cache["narrow"] = {n.split("#", 1)[0] for n in names if "#" in n}
     only = store_shards.touched_shards(layout, names)
     only |= {s for s in layout if s not in side["shards"]}   # a shard new since the publish
     log("  save: exporting {0} of {1} shards ({2}); the rest stand as published".format(
@@ -1996,6 +1997,10 @@ def skipped_moved(store_shards, only, side, counts):
         if shard in only:
             continue
         for t in sorted(tables):
+            # One country's rows changed (src/store_delta.touched): its count
+            # differs on purpose, and this is another country's shard.
+            if t in _layout_cache["narrow"]:
+                continue
             if t not in published or published[t] != counts.get(t):
                 out.append(t)
     return out
