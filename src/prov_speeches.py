@@ -72,6 +72,13 @@ MIN_RESOLVED_SHARE = 0.5       # below this, a day with >= MIN_SPEAKERS speaker 
 # day does not -- Saskatchewan's opening of 22 October 2025 had six turns by
 # elders and guests who are rightly nobody's member key.
 MIN_SPEAKERS = 20
+# Witnesses (11 December 2026): Nunavut's Committee of the Whole of 1 June
+# 2011 heard two retailers' officials for 106 of its 193 turns; every member
+# resolved, yet the turn share made the day a gap. A day whose low turn share
+# comes from at most WITNESS_LABELS unresolved labels, with at least
+# WITNESS_LABEL_SHARE of its distinct labels resolved, is not a broken roster.
+WITNESS_LABELS = 3
+WITNESS_LABEL_SHARE = 0.8
 
 
 def feed(prov):
@@ -345,6 +352,7 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
     totals = {"turns": len(turns), "chair": 0, "members": 0, "resolved": 0,
               "stored": 0, "unresolved": 0, "chars": 0}
     bills = {}
+    labels = {}
     for seq, (t, (key, how)) in enumerate(zip(turns, keys), 1):
         text = "\n".join(p for p in t.get("paras") or [] if p)
         totals["chars"] += len(text)
@@ -352,8 +360,10 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
             totals["chair"] += 1
             continue
         totals["members"] += 1
+        labels.setdefault(clean_label(t["label"]), False)
         if key:
             totals["resolved"] += 1
+            labels[clean_label(t["label"])] = True
         number = t.get("bill")
         cache = (number, t.get("subject"))
         if cache not in bills:
@@ -381,7 +391,11 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
              how, json.dumps(res.terms), res.tier, day.get("url")))
         totals["stored"] += 1
     problems = list(problems or [])
-    if totals["members"] >= MIN_SPEAKERS and totals["resolved"] < MIN_RESOLVED_SHARE * totals["members"]:
+    unresolved_labels = [k for k, ok in labels.items() if not ok]
+    witnesses = (labels and len(unresolved_labels) <= WITNESS_LABELS
+                 and len(labels) - len(unresolved_labels) >= WITNESS_LABEL_SHARE * len(labels))
+    if (totals["members"] >= MIN_SPEAKERS and totals["resolved"] < MIN_RESOLVED_SHARE * totals["members"]
+            and not witnesses):
         problems.append("only {0} of {1} speaker turns resolved: the roster for the day is "
                         "missing or the labels changed".format(totals["resolved"], totals["members"]))
     if not turns:
