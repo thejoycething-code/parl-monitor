@@ -1,0 +1,122 @@
+{
+ "date": "2026-07-08",
+ "videos": [
+  "4iJDOuscMIM"
+ ],
+ "read_on": "2026-12-11",
+ "seats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "boards": [
+  {
+   "t": 331.3,
+   "board": "GGGGG.G...G..G..GGGG..GGGGGG..G.",
+   "tiles": "GGGGG.G...G..G..GGGG..GGGGGG..G.."
+  },
+  {
+   "t": 726.3,
+   "board": "GGGGGGG.GGGGGG..GGGGG.GGGGGGGGGY",
+   "tiles": "GGGGGGG.GGGGGG..GGGGG.GGGGGGGGGY.",
+   "acta": "123",
+   "vote": "001",
+   "fit": 2
+  },
+  {
+   "t": 1130.6,
+   "board": "GRGGRGG.GGGGGG..GGGGRRGGGGRGGGRG",
+   "tiles": "GRGGRGG.GGGGGG..GGGGRRGGGGRGGGRG.",
+   "acta": "123",
+   "vote": "003",
+   "fit": 2
+  },
+  {
+   "t": 2332.8,
+   "board": "GGGGRGGGGGGGGG.GGGGGGRGRGGGGGRRG",
+   "tiles": "GGGGRGGGGGGGGG.GGGGGGRGRGGGGGRRG.",
+   "acta": "123",
+   "vote": "004",
+   "fit": 2
+  },
+  {
+   "t": 3814.7,
+   "board": "GGGGGGGGGRGGGGGGGRGGRY.GGGGRGGRG",
+   "tiles": "GGGGGGGGGRGGGGGGGRGGRY.GGGGRGGRG.",
+   "acta": "123",
+   "vote": "005",
+   "fit": 2
+  },
+  {
+   "t": 6055.9,
+   "board": "GGGGGGGGG.G.GGGGGRRGGG.GGGGGGGRG",
+   "tiles": "GGGGGGGGG.G.GGGGGRRGGG.GGGGGGGRG."
+  },
+  {
+   "t": 6142.6,
+   "board": "RGGGGGGRGGG.GGGGGGGGGG.GGGGGGGGG",
+   "tiles": "RGGGGGGRGGG.GGGGGGGGGG.GGGGGGGGG.",
+   "acta": "123",
+   "vote": "007",
+   "fit": 2
+  },
+  {
+   "t": 7292.4,
+   "board": "GGGGGGGRGRG..GGGGGGGGG.GGGGG.GGG",
+   "tiles": "GGGGGGGRGRG..GGGGGGGGG.GGGGG.GGG.",
+   "acta": "123",
+   "vote": "008",
+   "fit": 2
+  },
+  {
+   "t": 30878.8,
+   "board": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR",
+   "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR.",
+   "acta": "123",
+   "vote": "009",
+   "fit": 2
+  },
+  {
+   "t": 30927.8,
+   "board": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR",
+   "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR.",
+   "acta": "123",
+   "vote": "010",
+   "fit": 2
+  },
+  {
+   "t": 30966.3,
+   "board": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RG",
+   "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RG."
+  }
+ ]
+}

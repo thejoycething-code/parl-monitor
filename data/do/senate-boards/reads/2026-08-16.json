@@ -1,0 +1,51 @@
+{
+ "date": "2026-08-16",
+ "videos": [
+  "V6Re6xopKIY"
+ ],
+ "read_on": "2026-12-11",
+ "seats": [
+  0,
+  11,
+  13,
+  3,
+  4,
+  5,
+  6,
+  7,
+  1,
+  8,
+  2,
+  9,
+  10,
+  12,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "boards": [
+  {
+   "t": 1008.1,
+   "board": "GGGGR.GGGGRGGGGGYGGGGGGGGGGGGGG.",
+   "tiles": "GGRGR.GGGGGGGGGGYGGGGGGGGGGGGGG..",
+   "acta": "129",
+   "vote": "001",
+   "fit": 2
+  }
+ ]
+}

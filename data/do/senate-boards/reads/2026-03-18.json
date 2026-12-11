@@ -1,0 +1,256 @@
+{
+ "date": "2026-03-18",
+ "videos": [
+  "u9mhEUmn6bU"
+ ],
+ "read_on": "2026-12-11",
+ "seats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  31,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "boards": [
+  {
+   "t": 6348.3,
+   "board": "GG.G..GR.....GGGGGG.GRG..G.GGGGG",
+   "tiles": "GG.G..GR.....GGGGGG.GR..G.GGGGGG.",
+   "acta": "104",
+   "vote": "001",
+   "fit": 2
+  },
+  {
+   "t": 6492.5,
+   "board": "GG.G..GR.R...RRGGRG.RGR..GRGGGRG",
+   "tiles": "GG.G..GR.R...RRGGRG.RG..GRGGGRGR."
+  },
+  {
+   "t": 8180.4,
+   "board": "GGGG..GG.GGGGGGGGGGGGGG..GGGGYGG",
+   "tiles": "GGGG..GG.GGGGGGGGGGGGG..GGGGYGGG.",
+   "acta": "104",
+   "vote": "003",
+   "fit": 2
+  },
+  {
+   "t": 8977.2,
+   "board": "GGGG..GG.GGGGYYGGGGGGG...Y.GGGGG",
+   "tiles": "GGGG..GG.GGGGYYGGGGGGG..Y.GGGGG..",
+   "acta": "104",
+   "vote": "004",
+   "fit": 2
+  },
+  {
+   "t": 9616.1,
+   "board": "GGGG..GG.GGGGGGGGGGGGRG....GGGGR",
+   "tiles": "GGGG..GG.GGGGGGGGGGGGR....GGGGRG.",
+   "acta": "104",
+   "vote": "005",
+   "fit": 2
+  },
+  {
+   "t": 12932.5,
+   "board": "GGGG..GRGGGGGG.GGGGG..G..GGG.GGG",
+   "tiles": "GGGG..GRGGGGGG.GGGGG....GGG.GGGG.",
+   "acta": "104",
+   "vote": "006",
+   "fit": 2
+  },
+  {
+   "t": 12999.0,
+   "board": "GGGG..GRGGGGGG.GGGGG..G..GGG.GGG",
+   "tiles": "GGGG..GRGGGGGG.GGGGG....GGG.GGGG.",
+   "acta": "104",
+   "vote": "007",
+   "fit": 2
+  },
+  {
+   "t": 13041.5,
+   "board": "GGGG..GYGGGGGG.GGGGG..Y..GGG.GGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG....GGG.GGGY.",
+   "acta": "104",
+   "vote": "008",
+   "fit": 2
+  },
+  {
+   "t": 13079.5,
+   "board": "GGGG..RGGGGGGG.GGGGG..R..GGG.GGG",
+   "tiles": "GGGG..RGGGGGGG.GGGGG....GGG.GGGR.",
+   "acta": "104",
+   "vote": "009",
+   "fit": 2
+  },
+  {
+   "t": 13115.5,
+   "board": "GGGG..GGGGGGGG.GGGGG..G..GGG.GGG",
+   "tiles": "GGGG..GGGGGGGG.GGGGG....GGG.GGGG.",
+   "acta": "104",
+   "vote": "010",
+   "fit": 2
+  },
+  {
+   "t": 13196.4,
+   "board": "GGGG..GGGGGGGG.YGGGG..G..GGGGGGG",
+   "tiles": "GGGG..GGGGGGGG.YGGGG....GGGGGGGG.",
+   "acta": "104",
+   "vote": "011",
+   "fit": 2
+  },
+  {
+   "t": 13241.4,
+   "board": "GGGG..GYGGYGGG.GGGGG..G..GGGGGGG",
+   "tiles": "GGGG..GYGGYGGG.GGGGG....GGGGGGGG.",
+   "acta": "104",
+   "vote": "012",
+   "fit": 2
+  },
+  {
+   "t": 13285.4,
+   "board": "GGGG..GRGGRGGG.GGGGG..G..GGGGGGG",
+   "tiles": "GGGG..GRGGRGGG.GGGGG....GGGGGGGG.",
+   "acta": "104",
+   "vote": "013",
+   "fit": 2
+  },
+  {
+   "t": 13353.4,
+   "board": "GGGG..GGGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GGGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "014",
+   "fit": 2
+  },
+  {
+   "t": 14319.2,
+   "board": "GGGG..GYGGGGGG.GGYGG.YG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGYGG.Y..GGGGGGGG.",
+   "acta": "104",
+   "vote": "015",
+   "fit": 2
+  },
+  {
+   "t": 14384.2,
+   "board": "GGGG..GRGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GRGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "016",
+   "fit": 2
+  },
+  {
+   "t": 14431.2,
+   "board": "GGGG..YYGGGGGG.GYGGG.GG..GGGGGGG",
+   "tiles": "GGGG..YYGGGGGG.GYGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "017",
+   "fit": 2
+  },
+  {
+   "t": 14488.7,
+   "board": "GYGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GYGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "018",
+   "fit": 2
+  },
+  {
+   "t": 14544.7,
+   "board": "GGGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "019",
+   "fit": 2
+  },
+  {
+   "t": 14595.2,
+   "board": "GGGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "020",
+   "fit": 2
+  },
+  {
+   "t": 14634.7,
+   "board": "GGGG..GGGGGGRG.GGGGG.RG..GGGGGGG",
+   "tiles": "GGGG..GGGGGGRG.GGGGG.R..GGGGGGGG.",
+   "acta": "104",
+   "vote": "021",
+   "fit": 2
+  },
+  {
+   "t": 14688.2,
+   "board": "GGGG..GGGGGGGG.YGGGG.YG..GGGGGGG",
+   "tiles": "GGGG..GGGGGGGG.YGGGG.Y..GGGGGGGG.",
+   "acta": "104",
+   "vote": "022",
+   "fit": 2
+  },
+  {
+   "t": 14731.2,
+   "board": "GGGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "023",
+   "fit": 2
+  },
+  {
+   "t": 14777.2,
+   "board": "GGGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "024",
+   "fit": 2
+  },
+  {
+   "t": 14827.2,
+   "board": "GGGG..GRGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GRGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "025",
+   "fit": 2
+  },
+  {
+   "t": 14871.2,
+   "board": "GGGG..GYGGGGGG.GGGGG.GG..GGGGGGG",
+   "tiles": "GGGG..GYGGGGGG.GGGGG.G..GGGGGGGG.",
+   "acta": "104",
+   "vote": "026",
+   "fit": 2
+  },
+  {
+   "t": 14922.7,
+   "board": "GGGG..GGGGGGGG.GGGGG.YG..GGGGYYY",
+   "tiles": "GGGG..GGGGGGGG.GGGGG.Y..GGGGYYYG.",
+   "acta": "104",
+   "vote": "027",
+   "fit": 2
+  }
+ ]
+}
