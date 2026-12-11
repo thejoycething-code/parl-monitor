@@ -132,5 +132,51 @@ class CommitteeTests(unittest.TestCase):
         self.assertTrue({"body", "anteproyecto", "motion", "bill_title"} <= cols)
 
 
+class HistoryTests(unittest.TestCase):
+    def test_term_of(self):
+        self.assertEqual(pt.term_of("2026-08-19"), "2024-2029")
+        self.assertEqual(pt.term_of("2024-06-30"), "2019-2024")
+        self.assertEqual(pt.term_of("2024-07-01"), "2024-2029")
+        self.assertEqual(pt.term_of("2012-03-01"), "2009-2014")
+
+    def test_older_term_never_joins_a_current_bill(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pa_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pa_bills (ficha, term, proyecto, title, areas, tier) VALUES "
+                     "(9001, '2024-2029', 553, 'Que protege a la familia', '[7]', 1)")
+        rec = list(pt.records(PAGE)[0])
+        rec[0], rec[2] = "old-acta", "2018-08-19"
+        pt.store(conn, tuple(rec), "2026-12-11")
+        row = conn.execute("SELECT proyecto, ficha FROM pa_tallies WHERE acta_id='old-acta' AND seq=1").fetchone()
+        self.assertEqual(tuple(row), (553, None))
+
+    def test_history_resumes_under_stored_actas_and_reads_to_back_to(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pa_store.ensure_schema(conn)
+        for i in range(45):
+            conn.execute("INSERT INTO pa_tallies (acta_id, seq, date, favor) VALUES (?, 1, '2026-01-01', 1)",
+                         ("a{0}".format(i),))
+        self.assertEqual(pt.history_start(conn, "PLENARY"), 2)
+        self.assertEqual(pt.history_start(conn, "COMMISSION"), 1)
+        client = Client()
+        read, stored, gaps = pt.pull_kind(conn, client, "2026-12-11", "PLENARY", log=lambda *a: None,
+                                          back_to="2010-01-01", max_pages=3)
+        self.assertIn("page=2&", client.asked[0])
+        self.assertEqual(len(client.asked), 1)  # page 2 empty: the list ended
+        self.assertEqual(gaps, 0)
+
+    def test_history_page_cap_is_a_gap(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pa_store.ensure_schema(conn)
+
+        class Always(Client):
+            def get_json(self, url, feed, slug, **kw):
+                self.asked.append(url)
+                return PAGE
+        read, stored, gaps = pt.pull_kind(conn, Always(), "2026-12-11", "PLENARY", log=lambda *a: None,
+                                          back_to="2010-01-01", max_pages=2)
+        self.assertEqual(gaps, 1)
+
+
 if __name__ == "__main__":
     unittest.main()
