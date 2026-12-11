@@ -1367,12 +1367,29 @@ def _line_text(cells):
 # words only (particles allowed), no comma, colon or digit: prose never fits.
 _BARE_NAME = re.compile(r"^(?:(?:[A-ZÀ-Ý][\w'’\-]*|de|du|des|la|le|van|von|di|da)\s?){1,4}$")
 
+# The 44th legislature's annexes (December 2026) print "Surname, Given
+# (PARTY)", wrapped inside the cell at any word or hyphen: "Archambault,
+# Marcos" / "(PCQ)", "Savard-Tremblay, Simon-" / "Pierre (PQ)",
+# "Girard-Duchaine," / "Alexandre (PQ)". The first line of such a cell, and
+# the one that opens the label until its party is read.
+_COMMA_NAME = re.compile(r"^[A-ZÀ-Ý][\w'’. \-]*,(?:\s*[A-ZÀ-Ý][\w'’.\-]*){0,3}$")
+
+
+def given_first(name):
+    """'Bujold, Pier-Luc' -> 'Pier Luc Bujold', as the resolver reads it."""
+    sur, comma, given = (name or "").partition(",")
+    if not comma or not given.strip():
+        return name
+    given, paren, riding = given.partition("(")
+    return " ".join(given.replace("-", " ").split()) + " " + sur.strip() + (" (" + riding if paren else "")
+
 
 def _is_name_row(cells):
     """Every cell is 'Surname (PARTY)', a bare wrapped surname, or a
     '(...)' riding or party (whole, opened or closed): a row of the annex
     grid, or the continuation row under it."""
     return bool(cells) and all(_NAME_CELL.match(t) or _RIDING_CELL.match(t) or _BARE_NAME.match(t)
+                               or _COMMA_NAME.match(t)
                                for _, t in cells)
 
 
@@ -1614,7 +1631,7 @@ def parse_annex(pages, plain=None):
                 # "(Marguerite-" / "D'Youville)": a riding broken at its hyphen
                 t = pending + ("" if pending.endswith(("-", "–")) else " ") + t
                 pending = None
-            if t.count("(") > t.count(")"):
+            if t.count("(") > t.count(")") or _COMMA_NAME.match(t):
                 pending = t
                 continue
             if _RIDING_CELL.match(t) and not _NAME_CELL.match(t):
@@ -1952,6 +1969,7 @@ def resolve_division(body_vote, annex_vote, resolver, date, legislature=None, re
     for position in ps.POSITIONS:
         for k, label in enumerate(labels.get(position, []), 1):
             name, party = split_label(label)
+            name = given_first(name)
             # The 2008-2012 annex prints no party: its labels are read as
             # printed ("Bachand (Arthabaska)"), and the party stays NULL.
             readable = party or (bare and _BARE_NAME.match(re.sub(r"\s*\([^()]*\)$", "", name or "")))
