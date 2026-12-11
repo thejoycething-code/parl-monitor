@@ -6179,7 +6179,7 @@
       "sha256": "22b33600871f229ff3ee9858e7f2518e8f93184dff8b617b50470eae7861b45e"
     },
     "2026-12-11": {
-      "bytes": 52925491,
+      "bytes": 143399820,
       "feeds": [
         "at-ris",
         "au-agenda",
@@ -6207,16 +6207,17 @@
         "mx-states",
         "nl-eerstekamer",
         "pe-pq-answers",
+        "prov-pe",
         "prov-sk",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1561,
-      "parts": 10,
+      "files": 1865,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-11T03:47:59Z",
-      "sha256": "bd15ab76dbb2929031099ac22b502c74381a3104e24c4d51a98b93eedeacc463"
+      "published_utc": "2026-12-11T04:17:38Z",
+      "sha256": "bd8c331c098d82d4d30d7814880fca8fe42f629186097cb186f44ffc5db06737"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
