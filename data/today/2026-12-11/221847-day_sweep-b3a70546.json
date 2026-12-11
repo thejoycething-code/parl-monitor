@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-11T22:18:47+00:00",
+ "source": "day_sweep",
+ "text": "*Debate radar — 2026-12-11*\n\n*Regulated Professions (Freedom of Speech) Bill [HL]* (Lords) — 14 members, 17 contributions, strong\nhttps://hansard.parliament.uk/Lords/2026-12-11/debates/60971573-8CA0-449E-AC1A-FFFBFF11D5E0/\n\n18 ledger row(s) written.\n\nTo build a pack:\n```python3 tools/debate_pack.py --date 2026-12-11 --find \"<term>\"```",
+ "job": "evening-chain"
+}

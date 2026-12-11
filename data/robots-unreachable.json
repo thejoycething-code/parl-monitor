@@ -41,7 +41,7 @@
  },
  "https://sencanada.ca": {
   "first": "2026-12-09",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "reason": "<urlopen error [Errno 54] Connection reset by peer>"
  },
  "https://service.salzburg.gv.at": {
@@ -51,7 +51,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "reason": "500"
  },
  "https://sjconsulta.csjn.gov.ar": {
