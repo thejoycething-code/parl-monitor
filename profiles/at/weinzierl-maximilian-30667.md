@@ -60,7 +60,7 @@ The latest 20:
 ## Committees and groups (9)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Familie und Jugend (Schriftführer, since 26 February 2025)** (on our ground: the family committee); Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Polen (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Polen (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

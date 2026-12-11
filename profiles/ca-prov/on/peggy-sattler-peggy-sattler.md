@@ -19,7 +19,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: NDP, LondonWest; 3 December 2019 to 3 December 2019 (hansard-cover)
 - 43th Legislature: NDP, London West; 8 August 2022 to 12 December 2024 (hansard-cover)
 - 43th Legislature: NDP, London W est; 16 October 2023 to 16 October 2023 (hansard-cover)
-- 44th Legislature: NDP, London West; 14 April 2025 to 1 December 2026 (hansard-cover)
+- 44th Legislature: NDP, London West; 14 April 2025 to 8 December 2026 (hansard-cover)
 
 ## 5CA placement
 

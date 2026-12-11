@@ -1,0 +1,42 @@
+{
+ "cc": "mx",
+ "date": "2026-12-10",
+ "built": "2026-12-10",
+ "sample": false,
+ "subject": "agenda:od-b181bd80d7778d",
+ "title": "Que adiciona el artículo 17 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para sancionar el consumo intencional de la explotación sexual en línea, a cargo de la Dip. Diana Karina Barreras Samaniego, del Grupo Parlamentario del Partido del Trabajo.",
+ "ids": [
+  "agenda:od-b181bd80d7778d"
+ ],
+ "areas": [
+  7,
+  12
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "dip-66-316",
+  "dip-66-283",
+  "dip-66-280",
+  "dip-66-234",
+  "dip-65-538",
+  "dip-65-518"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "od-b181bd80d7778d"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 1030,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "DIPUTADOS",
+  "matched_by": "agenda:od-b181bd80d7778d"
+ }
+}

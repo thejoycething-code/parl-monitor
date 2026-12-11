@@ -15,7 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 41th Legislature: NDP, Oshawa; 2 July 2014 to 8 May 2018 (hansard-cover)
 - 42th Legislature: NDP, Oshawa; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 43th Legislature: NDP, Oshawa; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: NDP, Oshawa; 14 April 2025 to 1 December 2026 (hansard-cover)
+- 44th Legislature: NDP, Oshawa; 14 April 2025 to 8 December 2026 (hansard-cover)
 
 ## 5CA placement
 

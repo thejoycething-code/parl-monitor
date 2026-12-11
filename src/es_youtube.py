@@ -934,6 +934,30 @@ ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chai
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
 
 
+US_TITLES = {"senator", "representative", "rep", "delegate", "assemblyman", "assemblywoman", "assemblymember",
+             "gentleman", "gentlewoman", "gentlelady", "lady", "leader", "member", "mr", "ms", "mrs"}
+
+
+def _only_thanked(words, k, i):
+    """Whether the member named at word k is thanked, not called, by the recognition at word i. "Thank you, Senator
+    Storm. Senator Kauth, you're recognized", "Thank you, Senator Storm. The chair recognizes Senator Kauth" (Nebraska,
+    11 December 2026): Storm has finished. Named last before "you're recognized" they may be the one called, after a
+    "Thank you." the captions run on from."""
+    for b in range(1, min(5, k)):               # "thank you [Senator [first name]] Storm"
+        if _w(words, k - b) == "you" and _w(words, k - b - 1) in ("thank", "thanks"):
+            break
+        if words[k - b][1][-1:] in ".?!" and _w(words, k - b) not in US_TITLES:
+            return False
+    else:
+        return False
+    if any(_w(words, j) in US_TITLES for j in range(k - b + 2, k)) or words[k - b][1][-1:] in ".?!":
+        return False                            # "thank you, Senator Storm. Senator Kauth": another's name between
+    if k > i:
+        return True
+    forward = _w(words, i - 1) in ("chair", "will", "now") or _w(words, i) in ("recognizes", "recognises")
+    return forward or any(_w(words, j) in US_TITLES for j in range(k + 1, i))
+
+
 def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice=False):
     """The member's turns [(from, to)] from each handover that names them to the next handover. An American
     chamber by default ("the chair recognizes Senator Smith", "Representative Smith, you are recognized"):
@@ -941,6 +965,7 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
     the two. `marker(words, i)` -> (words back, words ahead) to look for the name, or None when word i is no
     handover; `called` is the Northern Ireland Speaker's ("I call Cara Hunter"); `one_voice` ends the turn at
     the captions' next change of speaker, where others answer without a handover (Mayor's Question Time)."""
+    thanks = marker is None and not called or marker is mark_recognised_or_bare
     marker = marker or (mark_called if called else (lambda ws, k: (back, ahead) if mark_recognised(ws, k) else None))
     looks = {}
     for i in range(len(words)):
@@ -959,7 +984,8 @@ def turns_en(words, name, back=8, ahead=10, called=False, marker=None, one_voice
         b, a = looks[i]
         lo = max(marks[n - 1] + 1 if n else 0, i - b)
         hi = min(marks[n + 1] if n + 1 < len(marks) else len(words), i + 1 + a)
-        hits = [k for k in range(lo, hi) if surname & set(_w(words, k).replace("-", " ").split())]
+        hits = [k for k in range(lo, hi) if surname & set(_w(words, k).replace("-", " ").split())
+                and not (thanks and _only_thanked(words, k, i))]
         if not hits:
             continue
         if first and not any(_near(f, _w(words, k)) for k in range(lo, hi) for f in first):

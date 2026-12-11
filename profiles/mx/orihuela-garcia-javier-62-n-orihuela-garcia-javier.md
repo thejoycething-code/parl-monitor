@@ -11,7 +11,9 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-11-05; weak (automatic verdict, not signed off)).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-03-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (17): “Ausente” 12, “A favor” 5.
 By area (every vote): abortion: “Ausente” 1; sex-based rights: “Ausente” 8, “A favor” 4; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “Ausente” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -37,7 +40,7 @@ Every vote:
 | 9 Oct 2014 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma los artículos 14 de la Ley de Adquisiciones, Arrendamientos y Ser… | sex-based rights, tier 2 |
 | 2 Oct 2014 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Igualdad de Género, con proyecto de decreto que reforma la fracción III del Apart… | sex-based rights, tier 2 |
 | 22 Apr 2014 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Igualdad de Género, con proyecto de decreto que reforma las fracciones IV del artículo 1… | sex-based rights, tier 2 |
-| 19 Mar 2014 | A favor | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… | marriage and family, tier 2 |
+| 19 Mar 2014 | A favor | PRD (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Mar 2014 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma el artículo 11 de la Ley General de Acceso de las Mujeres a una V… | sex-based rights, tier 2 |
 | 4 Dec 2013 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que adiciona la fracción XII al artículo 17 de la Ley General para la Igualda… | sex-based rights, tier 2 |
 | 8 Oct 2013 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para la Igual… | sex-based rights, tier 2 |

@@ -11,7 +11,7 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
 : "${COLLECT_STAGE:?COLLECT_STAGE (the staging folder) is required}"
-rm -f "$COLLECT_STAGE/.conflict"
+rm -f "$COLLECT_STAGE/.conflict" "$COLLECT_STAGE/.published"
 rc=0
 python3 tools/collect_stage.py save || rc=$?
 if [ "$rc" = 4 ]; then
@@ -33,6 +33,10 @@ else
   echo "save: a no-store job; the store is not published"
 fi
 [ "$prc" = 0 ] || exit 1
-python3 tools/collect_stage.py done
+# The stages are retired by tools/mini_run.sh once the sidecars are pushed
+# (10 December 2026: a save uploaded its store and retired its stages, then
+# the Mini lost power before the sidecar went to main; main still named the
+# old store, so the save was lost and nothing was left to apply again).
+: > "$COLLECT_STAGE/.published"
 [ -s "$COLLECT_STAGE/.conflict" ] && exit 5
 exit 0

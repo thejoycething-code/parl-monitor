@@ -1690,11 +1690,59 @@ def fl_floor(tag, conn, today=None, src=None, find=None, **_):
         " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
     return req
 
-def mi_floor(tag, conn, today=None, src=None, find=None, **_):
+def oh_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A speech on the Ohio House's or Senate's floor by name and day, found in The Ohio Channel's own markers of
+    the session, which name every member given the floor (src/oh_channel.py; the Channel answers only through
+    the US in-country route) -> the request, or None when the message isn't about either house."""
+    from src import clip_describe as cd
+    from src import oh_channel as oc
+    text = tag.get("text") or ""
+    cc = named_country(text)
+    if cc not in oc.HOUSES or not re.search(r"\bclip\b", text, re.I):
+        return None
+    house = oc.HOUSES[cc]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("ohio", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Andrew Brenner in the Ohio Senate on 2 December\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the floor session's date (\"clip %s in the Ohio Senate on 2 December\")."
+                         % name)
+    try:
+        got = (find or oc.find)(cc, last, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("The Ohio Channel didn't answer for the %s on %s (%s)." % (house, last.strftime("%-d %B"), e))
+    if not got["sat"]:
+        raise ValueError("The Ohio Channel has no %s floor session on %s." % (house, last.strftime("%-d %B")))
+    if not got["turns"]:
+        raise ValueError("I couldn't find %s given the floor in the %s on %s. Send the times instead (\"from 1:02:10 "
+                         "to 1:05:00\") or the video file." % (name, house, last.strftime("%-d %B")))
+    lo, hi, mp4 = max(got["turns"], key=lambda t: t[1] - t[0])
+    who = got.get("who") or name
+    cfg = (src if src is not None else sources()).get(cc) or {}
+    try:
+        party = _us_state_party(conn, cc, who) if conn is not None else ""
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        party = ""
+    member = {"id": "", "name": who, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": cc, "name": who, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the %s's floor session (The Ohio Channel), %s, %s to %s into the recording%s" % (
+        who, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+def mi_floor(tag, conn, today=None, src=None, find=None, routed=None, **_):
     """A speech on the Michigan Senate's floor by name and day, found in the captions of the Senate's own Castus
-    Cloud archive of the session (src/mi_video.py). The archive's video host refuses its recordings from here
-    (403, in a browser too, 8 December 2026) while its captions answer, so the answer is in words: the stretch
-    found, and the file asked for. None when the message isn't about the Senate."""
+    Cloud archive of the session (src/mi_video.py) -> the request. The archive's video host serves its recordings
+    only in the United States (10 December 2026): with the US in-country route up (GEO_PROXY_US, on the Mini) the
+    stretch is fetched through it; without it the answer is in words: the stretch found, and the file asked for.
+    None when the message isn't about the Senate."""
     from src import clip_describe as cd
     from src import mi_video as mv
     text = tag.get("text") or ""
@@ -1721,6 +1769,20 @@ def mi_floor(tag, conn, today=None, src=None, find=None, **_):
     lo, hi, vid = max(got["turns"], key=lambda t: t[1] - t[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
     clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    if (routed or mv.routed)(vid):
+        try:
+            party = _us_state_party(conn, cc, name) if conn is not None else ""
+        except Exception:                                       # noqa: BLE001 - a store without the roster
+            party = ""
+        member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
+        req = {"kind": "mi-senate", "country": cc, "name": name, "member": member,
+               "source": {"video": vid}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+               "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text),
+               "clean": cd.clean(text), "settings": settings(cc, cfg), "link": mv.PAGE % vid, "date": last.isoformat()}
+        req["found"] = "%s in the %s's session (its Castus archive), %s, %s to %s into the recording%s" % (
+            name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+            " (%d turns: the longest)" % len(got["turns"]) if len(got["turns"]) > 1 else "") + warned(terms_warning(cfg))
+        return req
     raise ValueError(("%s has the floor in the %s's session on %s from %s to %s into the video%s (%s). Its video "
                       "host won't serve the recording here, so I can't fetch it: download it from that page (or ask "
                       "Senate TV for it) and send it to me with \"clip %s in the %s from %s to %s\".%s")
@@ -2584,7 +2646,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

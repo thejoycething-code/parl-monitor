@@ -16,7 +16,6 @@ Group spells, as the source dates them: Ã–VP (24 April 2003 to 23 April 2013); Ã
 
 ## 5CA placement
 
-- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-06-07; weak (automatic verdict, not signed off)).
 - assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-16; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-10; weak (automatic verdict, not signed off)).

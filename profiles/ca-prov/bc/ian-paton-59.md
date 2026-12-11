@@ -23,8 +23,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Gender medicine children (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
 - Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 

@@ -2322,3 +2322,69 @@ and no per-MEP positions for those years, and nothing a reader of it can fix.
 The 9th term's roll calls (2019 to mid-2024) are only in the plenary minutes'
 roll-call annexes (PV-9-<date>-RCV, XML and PDF on europarl.europa.eu): a
 separate reader, not built (docs/phase-2-notes.md).
+Update, 10 December 2026: the annex is on the open data host, not only on
+doceo (which answers a bot challenge). `api/v2/plenary-session-documents/
+PV-9-<date>-RCV` lists its expressions; the English XML is
+`distribution/reds_iPlPv_Rcv/PV-9-<date>-RCV/PV-9-<date>-RCV-FNL_en.xml`
+(about 2 MB). Each `RollCallVote.Result` has the description, and
+`Result.For/Against/Abstention Number=` with members by `PersId`, which is
+the API's person id. tools/eu_rcv.py reads it.
+
+## Canada gap probes from the MacBook Air (10 December 2026)
+
+Raw listings: scratch/probe-20261210-canada/ on branch claude/probe-ca-1210.
+
+- **PEI Hansard links from web archives.** The Wayback Machine's CDX index
+  holds 663 docs.assembly.pe.ca dms links (76 Hansards, 1996 to 6 November
+  2025, scattered days; 1 Journal, whose live link answers 500). Common
+  Crawl's index adds none new (its CDX server answered 50x on most crawls).
+  The live server still serves a Hansard by its archived objectId. The 67
+  days from 2010 not yet listed went into config/prov_pe_hansard.yaml.
+  Archived House Records pages carry no dms links: their results load from
+  wdf.princeedwardisland.ca/legislative-assembly/services/api (not queried;
+  held for Chris).
+- **Federal written-question returns.** The answered pages no longer link
+  the Library of Parliament catalogue; the House shows a return in its own
+  viewer, whose text call refuses requests without the page's anti-forgery
+  token. Not read (held for Chris).
+- **British Columbia.** LIMS lists the 44th Parliament (start 26 October
+  2026) with no session yet; 43-2 ended 22 September 2026.
+- **Quebec 44-1.** Procès-verbaux from 1 December 2026; recorded divisions
+  are headed "Votes électroniques" (vote n° 1 to 3 on 4 December, n° 4 on
+  8 December), already read by src/ingest/prov_qc.py.
+- **Federal returns, read from 10 December 2026** (Chris chose "Both" on
+  the gaps card). The viewer page's `<meta name="request-verification-token">`
+  plus its cookies, sent back on `/<..>/<response id>/ajax/file-content?
+  section=all` with a `RequestVerificationToken` header, answer the return's
+  HTML as newline-delimited JSON (src/pq_answers_ca.py). PEI's wdf search
+  answers a Radware CAPTCHA (probe 10 December, Air): not used.
+
+Update, 11 December 2026, the annex's older shapes. `/meetings?year=2019`
+dates its sittings as `eli-dl:activity_date: {"@value": ...}`, with no
+`activity_date`. To spring 2021 the English XML names members
+`<Member.Name MepId=...>` with no PersId; the French one prints both, and a
+MepId is one member's throughout the term (812 pairs, no clash:
+config/eu-mep-ids.json). Labels of that time are a reference only
+("RC-B9-0193/2019 - Am 1"): the English title is at
+`api/v2/documents/RC-9-2019-0193` (`title_dcterms`). C9- proposals answer 404
+there. 2020-10-07, 2021-05-21 and 2022-10-03 have no English XML.
+
+## Duplicate vote rows are set aside, never deleted (11 December 2026)
+
+Chris's decision: where the same vote, or the same member in one vote, is
+stored twice, the repeat moves whole to a side table (`ch_canton_divisions_set_aside`,
+`pe_votes_set_aside`, `cl_votes_set_aside`: every column, then why, when and
+which row stayed). Counts and scores read the live table, so they see it once;
+`RESTORE=1` puts the rows back. `src/votes_set_aside.py` says what counts as a
+duplicate, and a pair whose positions differ is never touched.
+
+    cd ~ && CC=be,pe ~/runner/parl-monitor/tools/mini_run.sh votes-set-aside
+
+`APPROVED` there holds the most rows Chris agreed to, and a run that finds more
+moves none: 26,375 for Bern and 3,080 for Peru. Chile's is 48, but its Senate
+holds some 400 such rows, so it waits for Chris's word.
+
+Where the repeats came from: Bern's export gives each vote a new
+`abstimmung_uid` each time it is made (nine weeklies stored it nine times);
+Peru's re-read of 10 December added members again under another reading of the
+name; Chile's weekly sometimes read a senators' list without the 2026 intake.

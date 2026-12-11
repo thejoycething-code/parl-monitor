@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Quebec): **--**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (38)
@@ -66,12 +66,13 @@ Recorded positions (38): “Yea” 32, “Nay” 6. Only divisions whose printed
 | 31 January 2023 | Yea | PLQ (at the vote) | [Motion (La motion est adoptée, 108-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties, freedom of religion |
 | 31 January 2023 | Yea | PLQ (at the vote) | [Motion (La motion est adoptée, 119-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_186371&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 8 December 2026 | [Natalie Bisaillon](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/journal-debats/20261208/450695.html) | 1 | assisted dying | Je suis aussi très fière de reprendre mes dossiers de critiques en matière de handicaps, personnes sur le spectre de l'autisme et en matière de santé mentale. E |
 | 4 June 2026 | [Projet de loi n° 23 - Adoption du principe](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260604/436481.html) | 1 | assisted dying | J'ai mentionné plus tôt un élément innovateur, quand même, intéressant dans le projet de loi, qui est nouveau, c'est les directives psychiatriques anticipées qu |
 | 6 May 2026 | [Mettre en place des mesures permettant l'accès à des soins appropriés pour les patients atteints d'i](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260506/433975.html) | 1 | assisted dying | «Considérant qu'on refuse de soigner plusieurs victimes d'ICC qui finissent alitées, oscillant entre survie, soins coûteux hors pays ou aide médicale à mourir; |
 | 31 March 2026 | [Poursuite du débat sur l'adoption du principe](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260331/431421.html) | 1 | abortion, free speech, privacy and civil liberties, freedom of religion | Encore une fois, une constitution est là pour protéger les droits, pas pour les restreindre, et, quand l'ONU sonne l'alarme, on a de sérieux questionnements à s |

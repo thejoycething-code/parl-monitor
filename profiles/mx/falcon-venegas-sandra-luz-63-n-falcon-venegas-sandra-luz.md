@@ -11,7 +11,9 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-28; weak (automatic verdict, not signed off)).
+- parental rights and education (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-10-11; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 

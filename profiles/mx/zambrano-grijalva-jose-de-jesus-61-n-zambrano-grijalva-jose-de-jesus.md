@@ -27,7 +27,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Mar 2011 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trat… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 15 Mar 2011 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trat… · their vote meant: voting Yes approved a decree adding provisions to the law on preventing and punishing human trafficking, in general and article by article, in one vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Apr 2010 | A favor | PRD (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General de… | sex-based rights, tier 2 |
 
 ## Notes

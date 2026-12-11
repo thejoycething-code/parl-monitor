@@ -5,22 +5,22 @@ Legislative Assembly of the Northwest Territories. One profile per member with a
 | Member | Party | Electoral district | Status | Placements | Votes | Debates |
 |---|---|---|---|---|---|---|
 | [Caitlin Cleveland](caitlin-cleveland-caitlin-cleveland.md) |  | Kam Lake | sitting | 0 | 0 | 12 |
-| [Richard Edjericon](richard-edjericon-richard-edjericon.md) |  | Tu Nedhe-Wiilideh | sitting | 0 | 1 | 3 |
-| [Robert Hawkins](robert-hawkins-robert-hawkins.md) |  | Yellowknife Centre | sitting | 0 | 1 | 9 |
+| [Richard Edjericon](richard-edjericon-richard-edjericon.md) |  | Tu Nedhe-Wiilideh | sitting | 3 | 1 | 3 |
+| [Robert Hawkins](robert-hawkins-robert-hawkins.md) |  | Yellowknife Centre | sitting | 3 | 1 | 9 |
 | [Lucy Kuptana](lucy-kuptana-lucy-kuptana.md) |  | Nunakput | sitting | 0 | 1 | 1 |
 | [Jay Macdonald](jay-macdonald-jay-macdonald.md) |  | Thebacha | sitting | 0 | 1 | 1 |
 | [Vince McKay](vince-mckay-vince-mckay.md) |  | Hay River South | sitting | 0 | 1 | 0 |
-| [Danny McNeely](danny-mcneely-danny-mcneely.md) |  | Sahtu | sitting | 0 | 1 | 0 |
-| [Shauna Morgan](shauna-morgan-shauna-morgan.md) |  | Yellowknife North | sitting | 0 | 1 | 1 |
-| [Julian Morse](julian-morse-julian-morse.md) |  | Frame Lake | sitting | 0 | 1 | 2 |
-| [George Nerysoo](george-nerysoo-george-nerysoo.md) |  | Mackenzie Delta | sitting | 0 | 1 | 1 |
-| [Kate Reid](kate-reid-kate-reid.md) |  | Great Slave | sitting | 0 | 1 | 4 |
+| [Danny McNeely](danny-mcneely-danny-mcneely.md) |  | Sahtu | sitting | 3 | 1 | 0 |
+| [Shauna Morgan](shauna-morgan-shauna-morgan.md) |  | Yellowknife North | sitting | 3 | 1 | 1 |
+| [Julian Morse](julian-morse-julian-morse.md) |  | Frame Lake | sitting | 3 | 1 | 2 |
+| [George Nerysoo](george-nerysoo-george-nerysoo.md) |  | Mackenzie Delta | sitting | 3 | 1 | 1 |
+| [Kate Reid](kate-reid-kate-reid.md) |  | Great Slave | sitting | 3 | 1 | 4 |
 | [Denny Rodgers](denny-rodgers-denny-rodgers.md) |  | Inuvik Boot Lake | sitting | 0 | 1 | 1 |
 | [R.J. Simpson](r-j-simpson-r-j-simpson.md) |  | Hay River North | sitting | 0 | 1 | 8 |
-| [Kieron Testart](kieron-testart-kieron-testart.md) |  | Range Lake | sitting | 0 | 1 | 11 |
+| [Kieron Testart](kieron-testart-kieron-testart.md) |  | Range Lake | sitting | 3 | 1 | 11 |
 | [Shane Thompson](shane-thompson-shane-thompson.md) |  | Nahendeh | sitting | 0 | 0 | 1 |
 | [Caroline Wawzonek](caroline-wawzonek-caroline-wawzonek.md) |  | Yellowknife South | sitting | 0 | 1 | 4 |
-| [Jane Weyallon Armstrong](jane-weyallon-armstrong-jane-weyallon-armstrong.md) |  | Monfwi | sitting | 0 | 1 | 3 |
+| [Jane Weyallon Armstrong](jane-weyallon-armstrong-jane-weyallon-armstrong.md) |  | Monfwi | sitting | 3 | 1 | 3 |
 | [Glen Abernethy](glen-abernethy-glen-abernethy.md) |  | Great Slave | former | 0 | 0 | 14 |
 | [Tom Beaulieu](tom-beaulieu-tom-beaulieu.md) |  | Tu Nedhe-Wiilideh | former | 0 | 0 | 7 |
 | [Wendy Bisaro](wendy-bisaro-wendy-bisaro.md) |  | Frame Lake | former | 0 | 0 | 1 |

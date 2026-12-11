@@ -187,7 +187,7 @@ class RouteTableTests(unittest.TestCase):
         held = {(cc, r.rid) for cc, rs in mph.ROUTES.items() for r in rs if r.hold}
         for want in (("au", "parliament-of-australia"),
                      ("fr", "assemblee-nationale-and-senat"),
-                     ("sk", "narodna-rada-sr"), ("mx", "camara-de-diputados")):
+                     ("sk", "narodna-rada-sr")):
             self.assertIn(want, held)
 
     def test_canada_house_is_official_first_commons_after(self):
@@ -450,6 +450,23 @@ class PageAndIndexRouteTests(unittest.TestCase):
         self.assertEqual(mph._es_photo("Abascal Conde, Santiago", "", None, ix["Abascal Conde, Santiago"])[0],
                          "https://www.congreso.es/docu/imgweb/diputados/317_15.jpg")
         mph._es_cache.clear()
+
+    def test_mx_sitl_curricula_photo_through_the_route(self):
+        # 10 December 2026: SITL read through the Mexican in-country route;
+        # the curricula page names the photo by its own number, relative to
+        # the page (trimmed from dipt 102's page, read through the route).
+        page = "https://sitl.diputados.gob.mx/LXVI_leg/curricula.php?dipt=102"
+        g = self.guarded({page: '<img src="images/logo_lxvi.webp" width="260" alt="Logo">'
+                                '<img alt="" src= ./fotos_lxviconfondo/194_foto_chica.jpg '
+                                'class="header-image" data-aos="zoom-in">'
+                                '<img src="images/morena.webp" class="header-gp" alt="">'})
+        route = mph.ROUTES["mx"][0]
+        self.assertTrue(route.usable)
+        self.assertFalse(route.hold)
+        self.assertIn("dipt > 0", route.members)
+        self.assertEqual(route.photo_from_page(g, "66/102", "", None, None),
+                         ("https://sitl.diputados.gob.mx/LXVI_leg/fotos_lxviconfondo/194_foto_chica.jpg",
+                          page))
 
     def test_pe_og_image_and_pa_upload(self):
         pe = "https://diputados.congreso.gob.pe/diputado/x/"

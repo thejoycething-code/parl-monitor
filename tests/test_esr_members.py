@@ -4,6 +4,7 @@ parsers, the short party names, the confident match, and the clip requests that 
 import datetime
 import sqlite3
 import unittest
+import unittest.mock
 
 from src import es_regions_store, esr_members as esm
 from src import file_clips as fc
@@ -175,8 +176,13 @@ class Bulletin(unittest.TestCase):
         self.assertTrue(tool.not_due(conn, "es-cm", "2026-12-31"))
         self.assertFalse(tool.not_due(conn, "es-cm", "2027-01-01"))
         self.assertFalse(tool.not_due(conn, "es-mu", "2026-12-05"))           # weekly: always read
+        from src.http import FetchError
+
+        class Refusing:
+            def get_text(self, url, feed, slug):
+                raise FetchError(url, feed, slug, 1, "403")
         with self.assertRaises(ValueError):
-            tool.read(object(), "es-cm", None)                                  # never through the guard by mistake
+            tool.read(Refusing(), "es-cm", None)        # own list refused: the notice, never through the guard
 
     def test_the_proclamation_list(self):
         rows = esm.parse_proclamation(BORM, "borm:2023-3692")
@@ -249,5 +255,160 @@ class Requests(unittest.TestCase):
         self.assertEqual(req["member"]["party"], "")                    # no roster: the name alone
 
 
+
+class OwnLists(unittest.TestCase):
+    """The parliaments' own lists scoped on 11 December 2026 (tests/fixtures/es_regions_scope)."""
+
+    @staticmethod
+    def page(name, enc="utf-8"):
+        import os
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(root, "tests", "fixtures", "es_regions_scope", name), encoding=enc,
+                  errors="replace") as fh:
+            return fh.read()
+
+    def parties(self, rows):
+        out = {}
+        for r in rows:
+            out[r["party"]] = out.get(r["party"], 0) + 1
+        return out
+
+    def test_canarias_api_sitting_only(self):
+        import json
+        rows = esm.parse_canarias_api(json.loads(self.page("cn-roster.json")))
+        self.assertEqual(len(rows), 70)
+        self.assertEqual(rows[0]["name"], "Manuel Jesús Abrante Brito")
+        self.assertEqual(rows[0]["party"], "PSOE")
+
+    def test_andalucia_without_resignations(self):
+        rows = esm.parse_andalucia(self.page("an-roster.html", "latin-1"))
+        self.assertEqual(len(rows), 108)
+        self.assertEqual(rows[0]["name"], "José Aurelio Aguilar Román")
+        self.assertNotIn(None, self.parties(rows))
+
+    def test_aragon_current_with_groups(self):
+        rows = esm.parse_aragon(self.page("ar-roster.html"))
+        self.assertEqual(len(rows), 67)
+        self.assertEqual(self.parties(rows), {"PP": 26, "PSOE": 18, "VOX": 14, "CHA": 6, None: 3})
+
+    def test_cantabria_castilla_leon_extremadura_la_rioja_clm(self):
+        self.assertEqual(len(esm.parse_cantabria(self.page("cb-roster.html"))), 12)
+        cl = esm.parse_castilla_leon(self.page("cl-roster.html"))
+        self.assertEqual((len(cl), cl[0]["party"]), (14, "VOX"))
+        ex = esm.parse_extremadura(self.page("ex-roster.html", "latin-1"))
+        self.assertEqual(len(ex), 20)
+        self.assertNotIn(None, self.parties(ex))
+        ri = esm.parse_la_rioja(self.page("ri-roster.html"))
+        self.assertEqual(self.parties(ri), {"PP": 17, "PSOE": 12, "VOX": 2, "Podemos": 2})
+        cm = esm.parse_castilla_la_mancha(self.page("cm-roster.html", "latin-1"))
+        self.assertEqual(self.parties(cm), {"PSOE": 17, "PP": 12, "VOX": 4})
+
+    def test_own_list_retires_the_fallbacks_rows(self):
+        conn = store_with({})
+        esm.store(conn, "es-ri", [{"key": "wikidata:Q1", "name": "Ana Pérez López", "party": "PP"}],
+                  "wikidata", "https://w", "2026-12-01")
+        esm.store(conn, "es-ri", [{"key": "own:1", "name": "Ana Pérez López", "party": "PP"}], "own", "https://o",
+                  "2026-12-11", exclusive=True)
+        self.assertEqual(conn.execute("SELECT member_key FROM esr_members WHERE current=1").fetchall(),
+                         [("own:1",)])
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class WikiRosters(unittest.TestCase):
+    """11 December 2026: the regions Wikidata left thin, from their Wikipedia articles (fixtures as fetched)."""
+
+    @staticmethod
+    def text(region):
+        import os
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "es_regions_wiki",
+                               region + ".wikitext"), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_asturias_drops_those_who_left(self):
+        rows = esm.parse_wiki_asturias(self.text("as"))
+        self.assertEqual(len(rows), 42)
+        names = {r["name"] for r in rows}
+        self.assertIn("Adrián Barbón", names)
+        self.assertNotIn("Concepción Saavedra", names)      # left 9 August 2023
+        self.assertEqual({r["party"] for r in rows if r["name"] == "Ovidio Zapico González"}, {"IU"})
+
+    def test_pais_vasco_active_table_given_name_first(self):
+        rows = esm.parse_wiki_pais_vasco(self.text("pv"))
+        self.assertEqual(len(rows), 75)
+        self.assertTrue(all(r["party"] for r in rows))
+        self.assertIn("Aritz Abaroa Cantuariense", {r["name"] for r in rows})
+
+    def test_galicia_and_navarra_elected_lists(self):
+        ga = esm.parse_wiki_galicia(self.text("ga"))
+        nc = esm.parse_wiki_navarra(self.text("nc"))
+        self.assertEqual((len(ga), len(nc)), (75, 50))
+        self.assertEqual(sum(1 for r in ga if r["party"] == "PP"), 40)
+        self.assertEqual(sum(1 for r in nc if r["party"] == "UPN"), 15)
+        self.assertIn("Marta Álvarez Alonso", {r["name"] for r in nc})
+
+    def test_short_article_falls_back_to_wikidata(self):
+        import tools.esr_members as tem
+
+        class Client:
+            def __init__(self):
+                self.asked = []
+
+            def get_json(self, url, feed, slug):
+                self.asked.append(slug)
+                if "wikidata" in slug:
+                    return {"results": {"bindings": []}}
+                return {"parse": {"wikitext": "== Diputados ==\n"}}
+
+        c = Client()
+        rows, source, _url, _floor = tem.read(c, "es-as")
+        self.assertEqual(source, "wikidata")
+        self.assertEqual(c.asked, ["es-as-eswiki", "es-as-wikidata"])
+
+
+class BalearsWayback(unittest.TestCase):
+    """11 December 2026: the Balearic Parlament's list by group, from its newest Wayback capture."""
+
+    PAGE = ("<ul><li><h2>GRUP PARLAMENTARI POPULAR</h2></li><li><a href=\"javascript: showDiputado('600','Sra.',"
+            "'Teresa','SUÁREZ I GENOVARD')\">x</a></li><li><h2>GRUP PARLAMENTARI VOX</h2></li><li><a href=\""
+            "javascript: showDiputado('532','Sra.','Patricia','DE LAS HERAS FERNÁNDEZ')\">x</a></li>"
+            "<li><h2>GRUP PARLAMENTARI MIXT</h2></li><li><a href=\"javascript: showDiputado('9','Sr.','Josep',"
+            "'CASTELLS BARÓ')\">x</a></li></ul>")
+
+    def test_groups_and_names(self):
+        rows = esm.parse_balears(self.PAGE)
+        self.assertEqual([(r["name"], r["party"]) for r in rows],
+                         [("Teresa Suárez i Genovard", "PP"), ("Patricia de las Heras Fernández", "VOX"),
+                          ("Josep Castells Baró", None)])
+        self.assertEqual(rows[0]["key"], "parlamentib:600")
+
+    def test_the_fixture_has_all_59(self):
+        import os
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "es_regions_wiki", "ib-diputats.html")
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            self.assertEqual(len(esm.parse_balears(fh.read())), 59)
+
+    def test_newest_criteria_2_capture_is_read(self):
+        import tools.esr_members as tem
+        page = self.PAGE
+
+        class Client:
+            def __init__(self):
+                self.urls = []
+
+            def get_text(self, url, feed, slug, timeout=None):
+                self.urls.append(url)
+                if "cdx" in url:
+                    return ("20260101000000 https://parlamentib.es/Representants/Diputats.aspx?criteria=2\n"
+                            "20260712154234 https://parlamentib.es/Representants/Diputats.aspx?criteria=0\n"
+                            "20260608080634 https://parlamentib.es/Representants/Diputats.aspx?criteria=2\n")
+                return page * 20
+
+        c = Client()
+        with unittest.mock.patch.dict(tem.WAYBACK, {"es-ib": tem.WAYBACK["es-ib"][:3] + (1,)}):
+            rows, source, url, _ = tem.read(c, "es-ib", c)
+        self.assertEqual(source, "own")
+        self.assertIn("20260608080634id_/", url)
+        self.assertEqual(len(rows), 3)

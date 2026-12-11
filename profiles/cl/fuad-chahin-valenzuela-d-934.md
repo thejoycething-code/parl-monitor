@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (142)
 
 Recorded positions (142): “Afirmativo” 116, “En Contra” 18, “Abstención” 8.
 By area (every vote): abortion: “Afirmativo” 37, “En Contra” 9, “Abstención” 2; sex-based rights: “Afirmativo” 7; parental rights and education: “Afirmativo” 15, “En Contra” 3, “Abstención” 1; free speech and civil liberties: “Afirmativo” 3, “En Contra” 1; religious freedom: “Afirmativo” 20, “En Contra” 4, “Abstención” 1; marriage and family: “Afirmativo” 25, “Abstención” 5, “En Contra” 4; prostitution and trafficking: “Afirmativo” 26, “En Contra” 2; organ donation: “Afirmativo” 3.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 16, against us 8 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -22,7 +22,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 4°, incisos séptimo, octavo y noveno; 7 inciso final; 8; 9; 10; 12 que pasaría a ser 13; 13 que pasaría a ser 14; 15, qu… | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 22 que pasaría a ser 23 con la salvedad de su inciso cuarto. | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
-| 2 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 | abortion |
+| 2 Aug 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
 | 20 Jul 2017 | Afirmativo | not known (no militancia covers the day) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
 | 2 May 2017 | En Contra | not known (no militancia covers the day) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |

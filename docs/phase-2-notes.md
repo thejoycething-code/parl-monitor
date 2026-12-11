@@ -1,7 +1,8 @@
 
 - EU votes 2019 to mid-2024 (8 December 2026): the EP open data API has no
   tallies or positions for the 9th term (docs/api-notes.md). A reader of the
-  minutes' roll-call annexes (PV-9-<date>-RCV XML) would fill it; not built.
+  minutes' roll-call annexes (PV-9-<date>-RCV XML) would fill it. DONE 10 December
+  2026 (Chris: "Build it"): tools/eu_rcv.py, history plan eu votes rcv-2019 to rcv-2024.
 
 - Slovakia votes from Parlament SR (9 December 2026, weekly routes check):
   parlamentsr.sk/hlasovania (Civis Actum, Kristián Zgibor) now lists NR SR
@@ -14,3 +15,16 @@
   JSON entity list for votes from the Mini (as the MPSpeech probe was done),
   and if it holds per-member positions, ask Zgibor whether the export can
   carry votes under the same credit. Not built; no email sent.
+
+## The raw archive is 1.27 million small files (11 December 2026)
+
+On the night of 10-11 December the Mini's lanes spent longer starting and
+saving than collecting. Each lane clones `data/raw` file by file (`cp -cR`,
+20 to 50 minutes when several start at once), and a brand-new lane does it
+twice (tools/mini_run.sh, the two "starts as a clone" steps). Then
+`raw_state.py --pull` checks every folder (700 to 2,100 seconds), and a save
+places and packs each file. More lanes at once make all of it slower.
+
+Not built. Ways to cut it: a lane that starts with only the dates and sources
+its job reads; old dates kept packed, unpacked on request; the pull's check
+kept per folder (a count and a newest time) rather than per file.

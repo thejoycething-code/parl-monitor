@@ -11,7 +11,12 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- abortion (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-10-10; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-12-14; weak (automatic verdict, not signed off)).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-28; weak (automatic verdict, not signed off)).
+- parental rights and education (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-10-11; weak (automatic verdict, not signed off)).
+- sex-based rights (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-03-10; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,6 +27,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (41): “A favor” 30, “Ausente” 8, “En contra” 3.
 By area (every vote): abortion: “A favor” 1, “En contra” 1; sex-based rights: “A favor” 26, “Ausente” 5, “En contra” 1; free speech and civil liberties: “Ausente” 2, “A favor” 1, “En contra” 1; religious freedom: “A favor” 1; marriage and family: “A favor” 2; prostitution and trafficking: “A favor” 2, “Ausente” 1; organ donation: “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 32, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

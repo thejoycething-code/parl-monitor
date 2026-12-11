@@ -15,7 +15,6 @@ Group spells, as the source dates them: SPÖ (9 November 2017 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
@@ -26,7 +25,7 @@ Group spells, as the source dates them: SPÖ (9 November 2017 to now).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-25; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-17; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Votes on our ground (241)
 

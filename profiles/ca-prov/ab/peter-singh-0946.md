@@ -18,11 +18,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (Alberta): **+**: a vote, 2 years ago; strong (recorded vote, human-confirmed reading).
-- Assisted dying (Alberta): **+**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Alberta): **+**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - Free speech, privacy and civil liberties (Alberta): **+**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Alberta): **+**: AUTOMATIC verdict from our settled positions, 2026-11-26; weak (automatic verdict, not signed off).
 - From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (40)

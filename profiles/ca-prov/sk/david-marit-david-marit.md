@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 28th Legislature: SP, Wood River; 17 May 2016 to 3 July 2020 (hansard-cover)
 - 29th Legislature: SP, Wood River; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: SP, Wood River; 25 November 2024 to 30 November 2026 (hansard-cover)
+- 30th Legislature: SP, Wood River; 25 November 2024 to 7 December 2026 (hansard-cover)
 
 ## 5CA placement
 

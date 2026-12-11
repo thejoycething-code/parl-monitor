@@ -15,6 +15,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 18th Legislature: party not recorded, Kam Lake (hansard-cover)
 - 20th Legislature: party not recorded, Range Lake; ? to 6 November 2026 (hansard-cover)
 
+## 5CA placement
+
+- Abortion (Northwest Territories): **-**: AUTOMATIC verdict from our settled positions, 2026-11-06; weak (automatic verdict, not signed off).
+- Gender medicine children (Northwest Territories): **-**: AUTOMATIC verdict from our settled positions, 2026-11-06; weak (automatic verdict, not signed off).
+- Surrogacy embryology (Northwest Territories): **-**: AUTOMATIC verdict from our settled positions, 2026-11-06; weak (automatic verdict, not signed off).
+- From the provincial sheets (data/5ca/prov-5ca-nt-*.csv, tools/prov_5ca.py).
+
 ## Votes on our ground (1)
 
 Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.

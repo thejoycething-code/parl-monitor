@@ -1,0 +1,39 @@
+# In-country routes for hosts behind a country-only block (src/geo_routes.py).
+# Chris, 10 December 2026: geographic blocks on public parliamentary sites may
+# be routed around in that country (free routes only for now, no paid route or
+# VPN: Chris, the same day); never bot checks,
+# CAPTCHAs, WAF challenges or logins. A host goes here only after
+# tools/geo_probe.py found it "geo" (UK and a UK exit refused, an exit in its
+# own country answered with no challenge). The proxy comes from the
+# environment: GEO_PROXY_<COUNTRY>=127.0.0.1:<port> (docs/geo-routes.md).
+# A listed host covers its subdomains. Probe of 10 December 2026 (the Air).
+routes:
+  # United States
+  - {host: ilga.gov, country: us}                 # Illinois General Assembly
+  - {host: ohiochannel.org, country: us}          # Ohio Channel (floor video)
+  - {host: ohiohouse.gov, country: us}
+  - {host: ohiosenate.gov, country: us}
+  - {host: legislature.mi.gov, country: us}       # Michigan Legislature
+  - {host: www.senate.gov, country: us}           # Akamai "Access Denied" from both UK routes, real page from the US
+  - {host: dlttx48mxf9m3.cloudfront.net, country: us}  # Michigan Senate's Castus recordings: CloudFront 403 from both UK routes, the MP4 from a US exit (10 Dec 2026)
+  # Mexico
+  - {host: gaceta.diputados.gob.mx, country: mx}  # Gaceta Parlamentaria (X9)
+  - {host: sitl.diputados.gob.mx, country: mx}    # SITL votes
+  - {host: cronica.diputados.gob.mx, country: mx} # Crónica (speeches): geo, 10 Dec 2026 recheck
+  - {host: web.diputados.gob.mx, country: mx}     # Chamber site: geo, 10 Dec 2026 recheck
+  - {host: congresodurango.gob.mx, country: mx}   # Wordfence geo block
+  - {host: periodicooficial.puebla.gob.mx, country: mx}
+  # Spain
+  - {host: legebiltzarra.eus, country: es}        # Parlamento Vasco: no answer from the UK, real pages from a Spanish exit (10 Dec 2026)
+  # Italy
+  - {host: consiglio.regione.abruzzo.it, country: it}
+
+# US sites that refuse the UK and Tor's US exits but answer GitHub's US runners
+# (11 December 2026): their session lists are read by one short GitHub run per
+# clip request (src/us_relay.py, .github/workflows/us-relay.yml). Exact hosts,
+# no subdomains. src/http.py does not use these.
+github:
+  - {host: malegislature.gov, via: github}          # Massachusetts: the recordings (Azure) answer the UK
+  - {host: video.legislature.ne.gov, via: github}   # Nebraska: the recordings (CloudFront) answer the UK
+  - {host: www.njleg.state.nj.us, via: github}      # New Jersey's session lists
+  - {host: 5b73e41adb3b9.streamlock.net, via: github, media: true}  # and its recordings: they refuse the UK

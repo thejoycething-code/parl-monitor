@@ -11,7 +11,10 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-26; weak (automatic verdict, not signed off)).
+- abortion (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-10-10; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-12-14; weak (automatic verdict, not signed off)).
+- religious freedom (Cámara de Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-10-10; weak (automatic verdict, not signed off)).
+- sex-based rights (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-03-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
@@ -23,7 +26,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 Recorded positions (41): “Ausente” 21, “A favor” 20.
 By area (every vote): abortion: “Ausente” 2; sex-based rights: “A favor” 16, “Ausente” 16; free speech and civil liberties: “A favor” 3, “Ausente” 1; religious freedom: “Ausente” 1; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “Ausente” 2, “A favor” 1; organ donation: “Ausente” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

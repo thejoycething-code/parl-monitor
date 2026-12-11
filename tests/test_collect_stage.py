@@ -145,6 +145,22 @@ class RoundTripTests(unittest.TestCase):
         self.assertEqual(writers.pending(self.stage_dir), [])
         self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 4)
 
+    def test_a_raw_file_already_placed_is_not_copied_again(self):
+        self.assertEqual(self.collect(), 0)
+        writers = self.tool(self.writers)
+        copied, real = [], writers.clone_copy
+        writers.clone_copy = lambda src, dest: (copied.append(dest), real(src, dest))
+        raw = os.path.join(self.writers.raw, "2026-11-14", "br", "list.xml")
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertEqual(copied.count(raw), 1)
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertEqual(copied.count(raw), 1)
+        # A different file there is still replaced by the one collected.
+        with open(raw, "w") as h:
+            h.write("<other/>")
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertEqual(open(raw).read(), "<x/>")
+
     def test_nothing_changed_stages_nothing(self):
         lane = self.tool(self.lane)
         lane.begin(log=self.out.append)

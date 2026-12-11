@@ -1,0 +1,817 @@
+#!/usr/bin/env python3
+"""Spain's regional parliaments: deputies' questions on our ground, from each parliament's own lists.
+
+Scoped 11 December 2026 (tests/fixtures/es_regions_q, saved from each site with our own user agent;
+docs/spain-regions-scope.md). Each list is read and every question's title is classified with the
+Spanish taxonomy first; only a question on our ground has its own page asked, where the list lacks the
+asker or the date. So a full backfill costs the lists plus a handful of item pages.
+
+    cb  Cantabria    the list by type carries number, date and "presentada por D. X, del Grupo Y"
+    an  Andalucía    portipo.do, the whole legislature by type on one page: askers, groups, title, date
+    ri  La Rioja     the initiatives list by type (number, date, title); the asker from the item page
+    cn  Canarias     the year's JSON (number, date, title) for written questions; oral ones (PO/P,
+                     PO/C) have no JSON, so the site's own search form, one reply for the whole
+                     legislature; the asker from tramites.py
+    ar  Aragón       the Domino view (number, title); asker from the item, date from its BOCA page
+    ex  Extremadura  the list by type (title, number); asker and date from the item; the "gvertodos" lists hold the whole legislature, answered ones too
+
+    cl  Castilla y León  no list: one page per number (POP, PE, POC), read upwards from where the
+                         last run stopped (a cursor row in esr_record_reads); five missing in a row end it
+
+Stored in esr_questions
+(src/chamber_store's questions shape under the prefix 'esr'); question_id is '<region>:<number>'.
+Never asks a host that refuses us; no challenge is ever answered.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import html as htmlmod
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import chamber_store as cs, db, drain, es_regions_store, esr_diario  # noqa: E402
+from src.http import FetchError  # noqa: E402
+from src.pq_answers_ca import cookie_header  # noqa: E402
+import esr_chamber  # noqa: E402
+
+CC = "esr"
+FEED = "esr-questions"
+PAGES = 3                 # list pages per type per weekly run; the backfill passes more
+MAX_ITEMS = 60            # item pages per region per run
+
+CB_LIST = "https://parlamento-cantabria.es/actividad/tramitacion-parlamentaria?field_tipo_expediente_target_id={t}&page={p}"
+CB_TYPES = {"85137": "written", "85135": "oral", "85136": "oral-committee", "85174": "oral-president"}
+CB_HOST = "https://parlamento-cantabria.es"
+AN_BASE = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/"
+           "tramitacionencurso/")
+AN_LIST = AN_BASE + "decontrol.do?indice={i}"
+# The whole legislature by type in one page (scoped 11 December 2026); `situacion` must be present.
+AN_ALL = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/actividadparlamentaria/"
+          "todaslasiniciativas/portipo.do?seleccion=publicadosen&legislatura={leg}&desdemes=null&desdeanyo=null"
+          "&hastames=null&hastaanyo=null&tipogeneral=3&tipoespecifico={t}&estado=&situacion="
+          "&accion=Ver+iniciativas&sinpaginacion=1")
+AN_LEG = 13
+AN_TYPES = {"PE": "written", "POP": "oral", "POC": "oral-committee"}
+RI_LIST = ("https://www.parlamento-larioja.org/actividad-parlamentaria/iniciativas?legislaturas=11"
+           "&tipologia={t}&b_start:int={i}")
+RI_TYPES = {"PE": "written", "POP": "oral", "POPG": "oral-president", "POCO": "oral-committee"}
+CN_YEAR = "https://www.parcan.es/api/iniciativas/{y}/11/{t}?format=json"
+CN_ITEM = "https://www.parcan.es/iniciativas/tramites.py?id_iniciativa={id}"
+CN_TYPES = {"PE": "written"}
+CN_SEARCH = "https://www.parcan.es/iniciativas/index.py"
+CN_ORAL = {"PO/P": "oral", "PO/C": "oral-committee"}     # no JSON: the site's own search form, one reply each
+CN_MONTHS = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9,
+             "oct": 10, "nov": 11, "dic": 12}
+CN_FIRST_YEAR = 2023
+AR_HOST = "https://bases.cortesaragon.es"
+AR_VIEW = AR_HOST + "/bases/tramitacion.nsf/ALegislaturaW?OpenView&Start={e}.{s}&Count={n}&Expand={e}"
+AR_COUNT = 200
+# Questions are category 6 of the XII's view, one sub-category per year, newest first: 6.1 is 2026
+# (scoped 11 December 2026). A Domino Start is a position, so each year is paged as 6.k.1, 6.k.201...
+# and only numbers of that year ('n/26') are taken: the page runs on into the next category.
+AR_YEARS = (("6.1", "26"), ("6.2", "25"), ("6.3", "24"), ("6.4", "23"))
+CL_ITEM = "https://www.ccyl.es/Publicaciones/PublicacionesIniciativa?Legislatura={leg}&CodigoIniciativa={k}&NumeroExpediente={n}"
+CL_LEG = 12
+CL_KINDS = {"POP": "oral", "PE": "written", "POC": "oral-committee"}
+EX_HOST = "https://www.asambleaex.es/"
+EX_TYPES = {"MTJ8MTE=": "written", "MTJ8MTI=": "oral", "MTJ8MTM=": "oral-committee",
+            "MTJ8MTQ=": "oral-president"}
+
+# 11 December 2026 (fixtures in tests/fixtures/es_regions_q3): Castilla-La Mancha's kiniciativas search
+# (25 a page, the whole XI, not newest first) and Asturias's agoranet (20 a page, newest first, in an
+# anonymous session: SInicial sets the cookie the search needs)
+CM_LIST = ("https://www.cortesclm.es/kiniciativas/do/search?BBDD_alias=INICIATIVAS&domain=2&NMCMP_2=LEGISLATURA"
+           "&VLCMP_2=11+.O+XI&OPCMP_2=.Y&NMCMP_3=INICIATIVA&VLCMP_3=pregunta&page={p}")
+CM_ITEM = ("https://www.cortesclm.es/kiniciativas/do/view?doc={doc}&qry=.EN+LEGISLATURA+%2811%29&order="
+           "&BBDD_alias=INICIATIVAS&domain=2")
+AS_HOST = "https://agoranet.jgpa.es"
+AS_LEG = 12
+AS_SEARCH = (AS_HOST + "/appAst/SConsIniciat?LB_RLEGIS={leg}&EF_TIPEXP=&EF_NUMEXP=&EF_FECCRE=&EF_FECCRE2="
+             "&EF_ORGPRO=&EF_RNOMBR=&EF_EXTRAC=PREGUNTA&CB_ORDER=EXP_FECCRE&RB_ASC=%2FDESC&RB_CONEC=AND"
+             "&PB_CONSULTAR=Buscar")
+# Catalonia (scoped 11 December 2026): siap-cerca, an Oracle APEX page; the search page then one POST to
+# wwv_flow.ajax returns the report. The expedient filter is a substring: "314-" etc., rows checked.
+CT_LEG = 15
+CT_SEARCH = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/cerca-expedients?clear=10,RR"
+             "&p10_legislatura=15&p10_num_expedient={num}&p10_ordenacio=DATA_OBERTURA_DESC&p10_cerca_executada=S")
+CT_AJAX = "https://www.parlament.cat/ext/wwv_flow.ajax"
+CT_ITEM = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/expedient?p15_num_expedient={num}"
+           "&p15_branch=10&clear=15")
+CT_KINDS = {"314-": "written", "310-": "oral", "311-": "oral-committee"}
+CT_LIMIT = 200
+
+MONTHS = esr_diario.MONTHS
+
+
+def _text(fragment):
+    return re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))).strip()
+
+
+def _dmy(s):
+    m = re.search(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})", s or "")
+    return "{0}-{1:02d}-{2:02d}".format(m.group(3), int(m.group(2)), int(m.group(1))) if m else None
+
+
+class Ctx:
+    def __init__(self, conn, client, taxes, today, budget, pages=PAGES, max_items=MAX_ITEMS,
+                 dry_run=False, log=print):
+        self.conn, self.client, self.taxes, self.today = conn, client, taxes, today
+        self.budget, self.pages, self.max_items, self.dry_run, self.log = budget, pages, max_items, dry_run, log
+        self.listed = self.kept = self.items = self.gaps = self.left = 0
+        self._fetched = {}
+
+    def gap(self, detail):
+        self.gaps += 1
+        self.log("  [gap] esr-questions: " + detail)
+        if not self.dry_run:
+            self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                              (self.today, FEED, detail[:300]))
+
+    def have(self, qid):
+        row = self.conn.execute("SELECT asker FROM esr_questions WHERE question_id=?", (qid,)).fetchone()
+        return row is not None and bool(row[0])
+
+    def may_fetch(self, region):
+        n = self._fetched.get(region, 0)
+        if n >= self.max_items or self.budget.exhausted():
+            self.left += 1
+            return False
+        self._fetched[region] = n + 1
+        self.items += 1
+        return True
+
+
+def consider(ctx, rec, detail=None):
+    """Classify one listed question on its own words; keep it if on our ground. `detail(rec)` fills
+    what the list lacks (asker, party, date), asked only for a question on our ground not yet held."""
+    ctx.listed += 1
+    region = rec["question_id"].split(":", 1)[0]
+    match = cs.classify_question(esr_chamber.taxes_for(ctx.taxes, region), rec.get("title"), rec.get("text"))
+    if not match.areas:
+        return False
+    if detail and not rec.get("asker"):
+        if ctx.have(rec["question_id"]):
+            return True
+        if not ctx.may_fetch(region):
+            return False
+        try:
+            detail(rec)
+        except FetchError as e:
+            ctx.gap("{0}: {1}".format(rec["question_id"], str(e)[:120]))
+            return False
+    ctx.kept += 1
+    if not ctx.dry_run:
+        cs.store_question(ctx.conn, CC, rec, match, ctx.today)
+    return True
+
+
+# --- Cantabria ---------------------------------------------------------------------------------------
+
+def parse_cb_list(page, kind):
+    out = []
+    for row in re.findall(r"(?s)<tr>(.*?)</tr>", page or ""):
+        num = re.search(r'views-field-field-numexp"><a href="([^"]+)"[^>]*>([^<]+)</a>', row)
+        if not num:
+            continue
+        date = re.search(r'<time datetime="[^"]*" class="datetime">([^<]+)</time>', row)
+        ext = re.search(r'views-field-field-extracto">(.*?)</td>', row, re.S)
+        title = _text(ext.group(1)) if ext else ""
+        asker, party = None, None
+        m = re.search(r",? presentada por (?:D\.ª|Dña\.|D\.|Dª)?\s*(.+?),\s*(?:del (Grupo Parlamentario [^,.]+)|"
+                      r"(Diputad[oa] no adscrit[oa]))", title)
+        if m:
+            asker, party = m.group(1).strip(), (m.group(2) or m.group(3)).strip()
+        out.append({"question_id": "cb:" + num.group(2).strip(), "kind": kind,
+                    "date": _dmy(date.group(1) if date else ""), "title": title, "asker": asker,
+                    "party": party, "url": CB_HOST + num.group(1)})
+    return out
+
+
+def cantabria(ctx):
+    for t, kind in CB_TYPES.items():
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            try:
+                rows = parse_cb_list(ctx.client.get_text(CB_LIST.format(t=t, p=p), FEED,
+                                                         "cb-q-{0}-{1}".format(t, p)), kind)
+            except FetchError as e:
+                ctx.gap("cb list {0} page {1}: {2}".format(t, p, str(e)[:120]))
+                break
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r)
+            if p == ctx.pages - 1:
+                ctx.left += 1             # the list goes on past this run's pages
+
+
+# --- Andalucía ---------------------------------------------------------------------------------------
+
+def parse_an_list(page):
+    out = []
+    for block in re.findall(r"(?s)<dl class=\"row mt-3\">(.*?)</dl>", page or ""):
+        fields = dict((_text(k).rstrip(":").lower(), v) for k, v in
+                      re.findall(r"(?s)<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", block))
+        num = _text(fields.get("número expediente", ""))
+        if not num:
+            continue
+        people = re.findall(r"([^,\[\]]+?)\s*\[([^\]]+)\]", _text(fields.get("proponente", "")))
+        kind = "written" if "/PE-" in num else "oral" if "/PO" in num else "other"
+        out.append({"question_id": "an:" + num, "kind": kind,
+                    "date": _dmy(_text(fields.get("fecha creación", ""))),
+                    "title": _text(fields.get("extracto", "")),
+                    "asker": "; ".join(p.strip() for p, _ in people) or None,
+                    "party": "; ".join(sorted(set(g.strip() for _, g in people))) or None,
+                    "url": AN_BASE + "decontrol.do?numexp=" + urllib.parse.quote(num, safe="/-")})
+    return out
+
+
+def andalucia(ctx, leg=AN_LEG):
+    """Every question of the legislature, one page per type (sinpaginacion=1: about 800 a page)."""
+    for t, kind in AN_TYPES.items():
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            rows = parse_an_list(ctx.client.get_text(AN_ALL.format(leg=leg, t=t), FEED, "an-q-{0}-{1}".format(leg, t),
+                                                     timeout=300, fallback_encoding="latin-1"))
+        except FetchError as e:
+            ctx.gap("an {0} list: {1}".format(t, str(e)[:120]))
+            continue
+        for r in rows:
+            r["kind"] = kind
+            consider(ctx, r)
+
+
+# --- La Rioja ----------------------------------------------------------------------------------------
+
+def parse_ri_list(page, kind):
+    out = []
+    for num, date, url, title in re.findall(
+            r'(?s)<p class="tileItem">\s*<span class="muestra-block">([^<]+)</span>\s*'
+            r'<span class="discreet muestra-block">([^<]+)</span>\s*<a href="([^"]+)">(.*?)</a>', page or ""):
+        out.append({"question_id": "ri:" + num.strip(), "kind": kind, "date": _dmy(date),
+                    "title": _text(title), "url": url})
+    return out
+
+
+def parse_ri_item(page):
+    m = re.search(r"(?s)Proponentes:</h3>\s*<ul>(.*?)</ul>", page or "")
+    askers, parties = [], []
+    for li in re.findall(r"(?s)<li>(.*?)</li>", m.group(1) if m else ""):
+        parts = [x.strip() for x in _text(li).split(" - ")]
+        askers.append(parts[0])
+        if len(parts) > 2:
+            parties.append(parts[-1])
+    return "; ".join(askers) or None, "; ".join(sorted(set(parties))) or None
+
+
+def la_rioja(ctx):
+    def detail(rec):
+        rec["asker"], rec["party"] = parse_ri_item(ctx.client.get_text(rec["url"], FEED, rec["question_id"]
+                                                                       .replace(":", "-").replace("/", "-")))
+    for t, kind in RI_TYPES.items():
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            try:
+                rows = parse_ri_list(ctx.client.get_text(RI_LIST.format(t=t, i=p * 10), FEED,
+                                                         "ri-q-{0}-{1}".format(t, p)), kind)
+            except FetchError as e:
+                ctx.gap("ri list {0} page {1}: {2}".format(t, p, str(e)[:120]))
+                break
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r, detail)
+            if p == ctx.pages - 1 and len(rows) >= 10:
+                ctx.left += 1             # the list goes on past this run's pages
+
+
+# --- Canarias ----------------------------------------------------------------------------------------
+
+def parse_cn_item(page):
+    def dd(label):
+        m = re.search(r"(?s)<dt>\s*" + label + r"\s*</dt>\s*<dd>(.*?)</dd>", page or "")
+        return _text(m.group(1)) if m else ""
+    who = dd("Proponentes")
+    askers, parties = [], []
+    for part in re.split(r";|\s+y\s+(?=Excm|Ilm|Sr|D)", who):
+        m = re.match(r"(?:.*?\b(?:D\.ª|Dña\.|D\.)\s+)?(.+?)(?:,\s*(GP .+))?$", part.strip())
+        if m and m.group(1):
+            askers.append(m.group(1).strip())
+            if m.group(2):
+                parties.append(m.group(2).strip())
+    return "; ".join(askers) or None, "; ".join(sorted(set(parties))) or None, esr_diario.first_date(dd("Fecha de alta"))
+
+
+def canarias(ctx, this_year=None):
+    this_year = this_year or int(ctx.today[:4])
+
+    def detail(rec):
+        rec["asker"], rec["party"], date = parse_cn_item(ctx.client.get_text(
+            CN_ITEM.format(id=urllib.parse.quote(rec["question_id"][3:], safe="")), FEED,
+            rec["question_id"].replace(":", "-").replace("/", "-")))
+        rec["date"] = rec.get("date") or date
+    years = list(range(this_year, CN_FIRST_YEAR - 1, -1))[:max(1, ctx.pages)]
+    for y in years:
+        for t, kind in CN_TYPES.items():
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            try:
+                data = ctx.client.get_json(CN_YEAR.format(y=y, t=t), FEED, "cn-q-{0}-{1}".format(y, t.replace("/", "")))
+            except (FetchError, ValueError) as e:
+                if not (isinstance(e, FetchError) and cs.not_found(e)):
+                    ctx.gap("cn {0} {1}: {2}".format(y, t, str(e)[:120]))
+                continue
+            for d in (data if isinstance(data, list) else (data or {}).get("results") or []):
+                if not d.get("id_iniciativa"):
+                    continue
+                consider(ctx, {"question_id": "cn:" + d["id_iniciativa"], "kind": kind,
+                               "date": d.get("f_creacion"), "title": d.get("extracto") or "",
+                               "answered": "yes" if (d.get("tipo_finalizacion") or "").startswith("Contestada") else None,
+                               "url": CN_ITEM.format(id=d["id_iniciativa"])}, detail)
+
+
+def parse_cn_search(page, kind):
+    out = []
+    for row in re.findall(r"(?s)<!-- RESULT ITEM START -->(.*?)<!-- RESULT ITEM END -->", page or ""):
+        m = re.search(r'id_iniciativa=([^"&]+)"[^>]*>([^<]+)</a>.*?<td class="text">(.*?)</td>', row, re.S)
+        if not m:
+            continue
+        cell = m.group(3)
+        d = re.search(r"Creada el (\d{1,2})/(\w{3})/(\d{4})", cell)
+        date = "{0}-{1:02d}-{2:02d}".format(d.group(3), CN_MONTHS.get(d.group(2).lower(), 0), int(d.group(1))) \
+            if d and d.group(2).lower() in CN_MONTHS else None
+        title = _text(re.sub(r'(?s)<em class="fecha_iniciativa">.*?</em>', "", cell))
+        out.append({"question_id": "cn:" + m.group(2).strip(), "kind": kind, "date": date, "title": title,
+                    "url": CN_ITEM.format(id=m.group(1))})
+    return out
+
+
+def canarias_oral(ctx, leg=11):
+    def detail(rec):
+        rec["asker"], rec["party"], date = parse_cn_item(ctx.client.get_text(
+            rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-")))
+        rec["date"] = rec.get("date") or date
+    for t, kind in CN_ORAL.items():
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            page = ctx.client.post_form(CN_SEARCH, {"LEGIS": str(leg), "TIPO": t, "EXTRACTO": "", "PROPONENTE": "",
+                                                    "SITUACION": "*", "rango": "", "BUSCAR": "Buscar"},
+                                        FEED, "cn-q-{0}".format(t.replace("/", "")), timeout=600, archive=True)
+        except FetchError as e:
+            ctx.gap("cn {0} search: {1}".format(t, str(e)[:120]))
+            continue
+        for r in parse_cn_search(page, kind):
+            consider(ctx, r, detail)
+
+
+# --- Aragón ------------------------------------------------------------------------------------------
+
+def parse_ar_view(page):
+    out = []
+    for href, num, title in re.findall(r'(?is)<a href="(/bases/tramitacion\.nsf/\(ID\)/[0-9A-F]+\?OpenDocument)"[^>]*>'
+                                       r'\s*(\d+/\d+)(?:&nbsp;|\s)+(.*?)</a>', page or ""):
+        out.append({"question_id": "ar:" + num, "kind": "question", "title": _text(title),
+                    "url": AR_HOST + htmlmod.unescape(href)})
+    return out
+
+
+def parse_ar_item(page):
+    m = re.search(r"Formulada por:\s*([^<\n]+)", page or "")
+    who = _text(m.group(1)) if m else ""
+    asker, party = None, None
+    n = re.match(r"(?:Sr\.|Sra\.)?\s*([^,]+),\s*([^,]+),\s*Diputad[oa] del G\.\s*P\.\s*(.+?)\.?$", who)
+    if n:
+        asker, party = "{0} {1}".format(n.group(2).strip(), n.group(1).strip()), n.group(3).strip()
+    elif who:
+        asker = who
+    kind = re.search(r"Respuesta solicitada:\s*(\w+)", page or "")
+    boca = re.search(r'###linkBOCAAdmision###\s*begin -->\s*<a href="([^"]+)"', page or "")
+    return asker, party, (kind.group(1).lower() if kind else None), (AR_HOST + htmlmod.unescape(boca.group(1))
+                                                                       if boca else None)
+
+
+def ar_dates(page):
+    """The question's date on its BOCA page: the earliest 'Zaragoza, d de mes de aaaa' (signed)."""
+    dates = [esr_diario.first_date(m.group(1)) for m in re.finditer(r"Zaragoza,\s*(\d{1,2} de \w+ de \d{4})",
+                                                                     _text(page))]
+    dates = [d for d in dates if d]
+    return min(dates) if dates else None
+
+
+def aragon(ctx):
+    def detail(rec):
+        asker, party, kind, boca = parse_ar_item(ctx.client.get_text(rec["url"], FEED, rec["question_id"]
+                                                                     .replace(":", "-").replace("/", "-")))
+        rec.update(asker=asker, party=party)
+        if kind:
+            rec["kind"] = {"escrita": "written", "oral": "oral"}.get(kind, kind)
+        if boca:
+            try:
+                rec["date"] = ar_dates(ctx.client.get_text(boca, FEED, rec["question_id"].replace(":", "-")
+                                                           .replace("/", "-") + "-boca"))
+            except FetchError as e:
+                ctx.log("  esr-questions: {0}: its BOCA page did not answer ({1}); no date".format(
+                    rec["question_id"], str(e)[:80]))
+    for e, yy in AR_YEARS:
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            try:
+                rows = parse_ar_view(ctx.client.get_text(AR_VIEW.format(s=1 + p * AR_COUNT, e=e, n=AR_COUNT),
+                                                         FEED, "ar-q-{0}-{1}".format(e, p)))
+            except FetchError as err:
+                ctx.gap("ar view {0} page {1}: {2}".format(e, p, str(err)[:120]))
+                break
+            mine = [r for r in rows if r["question_id"].endswith("/" + yy)]
+            for r in mine:
+                consider(ctx, r, detail)
+            if len(mine) < len(rows) or not mine:
+                break
+
+
+# --- Extremadura -------------------------------------------------------------------------------------
+
+def parse_ex_list(page, kind):
+    out = []
+    for href, title, num in re.findall(r'(?s)<li><a href="(gdocparlamentario-[^"]+)" class="pn-title">(.*?)</a>'
+                                       r'.*?<strong>Expediente</strong>\s*([A-Z0-9]+-\d+)', page or ""):
+        out.append({"question_id": "ex:" + num, "kind": kind, "title": _text(title), "url": EX_HOST + href})
+    return out
+
+
+def parse_ex_item(page):
+    def field(label):
+        m = re.search(r"<strong>" + label + r"</strong>\s*([^<]+)", page or "")
+        return _text(m.group(1)) if m else None
+    author, group = field("Autor/Remitente"), field("Proponente")
+    if author and "," in author:
+        sur, given = [x.strip() for x in author.split(",", 1)]
+        author = "{0} {1}".format(given.title(), sur.title())
+    m = re.search(r"Registro\s+Fecha:\s*(\d{2}-\d{2}-\d{4})", _text(page))
+    return author, (group.title() if group else None), _dmy(m.group(1)) if m else None
+
+
+def ex_answered(page):
+    m = re.search(r"Respuesta de la Junta de Extremadura\s+Fecha:\s*(\d{2}-\d{2}-\d{4})", _text(page))
+    return _dmy(m.group(1)) if m else None
+
+
+def extremadura(ctx):
+    def detail(rec):
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252")
+        rec["asker"], rec["party"], rec["date"] = parse_ex_item(page)
+        rec["answered"] = ex_answered(page)
+    for t, kind in EX_TYPES.items():
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            url = EX_HOST + "gvertodos-" + t + ("-{0}".format(1 + p * 20) if p else "")
+            try:
+                rows = parse_ex_list(ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p),
+                                                         fallback_encoding="cp1252"), kind)
+            except FetchError as e:
+                ctx.gap("ex list {0} page {1}: {2}".format(kind, p, str(e)[:120]))
+                break
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r, detail)
+            if p == ctx.pages - 1 and len(rows) >= 10:
+                ctx.left += 1             # the list goes on past this run's pages
+            if len(rows) < 20:
+                break
+
+
+# --- Castilla y León ---------------------------------------------------------------------------------
+
+def parse_cl_item(page, code, n, leg=CL_LEG):
+    """(title, text, askers, party, date) from one initiative's page, or None when it has no such number."""
+    m = re.search(r"<h4>\s*" + re.escape("{0} {1}/{2}".format(code, n, leg)) + r"\s+(.*?)</h4>", page or "", re.S)
+    if not m:
+        return None
+    title = _text(m.group(1))
+    body = re.search(r'(?s)cc_pub_PublicacionTextos"[^>]*>(.*?)</div>', page)
+    body = _text(body.group(1)) if body else ""
+    date = re.search(r'(?s)cc_pub_Publicacionfecha">.*?(\d{2}/\d{2}/\d{4})', page)
+    who = re.search(r"por (?:el|la|los|las) Procurador(?:a|es|as)? (.+?)(?:, relativa|, sobre|$)", body)
+    askers, party = [], None
+    if who:
+        names = who.group(1)
+        g = re.search(r",\s*(?:Portavoz )?del (Grupo Parlamentario [^,.]+)", names)
+        if g:
+            party, names = g.group(1).strip(), names[:g.start()]
+        for part in re.split(r",\s*|\s+y\s+", names):
+            part = re.sub(r"^(?:D\.ª|Dña\.|D\.|Dª)\s*", "", part.strip())
+            if part and not part.lower().startswith(("portavoz", "procurador")):
+                askers.append(part)
+    return title, body, "; ".join(askers) or None, party, _dmy(date.group(1)) if date else None
+
+
+def castilla_leon(ctx, leg=CL_LEG, misses_end=5):
+    for code, kind in CL_KINDS.items():
+        cursor = "cl-q-cursor:{0}-{1}".format(leg, code)
+        row = ctx.conn.execute("SELECT segments FROM esr_record_reads WHERE doc_id=?", (cursor,)).fetchone()
+        n, last_found, misses = (row[0] if row else 0), (row[0] if row else 0), 0
+        while misses < misses_end:
+            n += 1
+            if not ctx.may_fetch("cl"):
+                break
+            try:
+                page = ctx.client.get_text(CL_ITEM.format(leg=leg, k=code, n=n), FEED, "cl-q-{0}-{1}".format(code, n))
+            except FetchError as e:
+                if cs.not_found(e):
+                    misses += 1
+                    continue
+                ctx.gap("cl {0} {1}: {2}".format(code, n, str(e)[:120]))
+                break
+            got = parse_cl_item(page, code, n, leg)
+            if not got:
+                misses += 1
+                continue
+            misses, last_found = 0, n
+            title, body, asker, party, date = got
+            consider(ctx, {"question_id": "cl:{0} {1}/{2}".format(code, n, leg), "kind": kind, "date": date,
+                           "title": title, "text": body, "asker": asker, "party": party,
+                           "url": CL_ITEM.format(leg=leg, k=code, n=n)})
+        if not ctx.dry_run and last_found:
+            cs.mark_read(ctx.conn, CC, cursor, "questions", ctx.today, None, last_found, 0, 0, ctx.today)
+
+
+# --- Castilla-La Mancha ------------------------------------------------------------------------------
+
+def parse_cm_list(page):
+    """The kiniciativas search's rows: doc id, kind and title (no asker or date in the list)."""
+    out = []
+    for doc, body in re.findall(r'(?s)<dl id="n(\d+)".*?<dd[^>]*>(.*?)</dd>', page or ""):
+        parts = [_text(p) for p in re.split(r"<br\s*/?>", body)]
+        parts = [p for p in parts if p]
+        if len(parts) < 3 or not parts[1].lower().startswith("pregunta"):
+            continue
+        typ, title = parts[1], " ".join(parts[2:])
+        num = re.search(r"expediente (\d+/P[A-Z]+-\d+)", title)
+        low = typ.lower()
+        kind = "written" if "escrita" in low else "oral-committee" if "comisi" in low else "oral"
+        out.append({"question_id": "cm:" + (num.group(1) if num else "doc-" + doc), "kind": kind,
+                    "title": title, "url": CM_ITEM.format(doc=doc)})
+    return out
+
+
+def parse_cm_item(page):
+    """(asker, party, date, answered) from a kiniciativas document."""
+    def field(cls):
+        return [_text(x) for x in re.findall(r'(?s)<p class="%s"[^>]*>(.*?)</p>' % cls, page or "")]
+    prop = (field("PROPONENTE") or [None])[0]
+    asker = None
+    if prop:
+        name = re.sub(r"\s*\([^)]*\)\s*$", "", prop)
+        if "," in name:
+            sur, given = [x.strip() for x in name.split(",", 1)]
+            name = "{0} {1}".format(given, sur)
+        asker = name or None
+    party = (field("GRUPOCONSEJERIA") or [None])[0] or None
+    if asker and not party and asker.lower().startswith("grupo parlamentario"):
+        party, asker = asker, None            # a group's question: no one deputy asks it
+    tram = " ".join(field("TRAMITACION"))
+    dates = re.findall(r"\((\d{2}/\d{2}/\d{4})\)", tram)
+    ans = re.search(r"[Rr]espuesta:?\s+(?:BOCCLM[^(]*\()?(\d{2}/\d{2}/\d{4})", tram)
+    return asker, party, _dmy(dates[0]) if dates else None, _dmy(ans.group(1)) if ans else None
+
+
+def castilla_la_mancha(ctx):
+    """The whole XI by pages (the search isn't newest first: the backfill reads every page)."""
+    def detail(rec):
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"))
+        rec["asker"], rec["party"], rec["date"], rec["answered"] = parse_cm_item(page)
+    for p in range(1, ctx.pages + 1):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p), FEED, "cm-q-{0}".format(p)))
+        except FetchError as e:
+            ctx.gap("cm list page {0}: {1}".format(p, str(e)[:120]))
+            return
+        if not rows:
+            return
+        for r in rows:
+            consider(ctx, r, detail)
+        if p == ctx.pages and len(rows) >= 20:
+            ctx.left += 1
+
+
+# --- Asturias ----------------------------------------------------------------------------------------
+
+AS_KINDS = {"0186": "oral", "0187": "oral-urgent", "0188": "oral-committee", "0252": "oral-committee-urgent",
+            "0189": "written"}
+
+
+def parse_as_list(page):
+    out = []
+    for code, title in re.findall(r'(?s)SConsDetallIniciat\?C=([0-9/]+)[^"]*"[^>]*>[^<]*</a>\s*</dt>\s*<dd>(.*?)</dd>',
+                                  page or ""):
+        parts = code.split("/")
+        if len(parts) < 3 or parts[1] not in AS_KINDS:
+            continue
+        out.append({"question_id": "as:" + "/".join(parts[:3]), "kind": AS_KINDS[parts[1]],
+                    "title": _text(title), "url": AS_HOST + "/appAst/SConsDetallIniciat?C=" + code})
+    return out
+
+
+def parse_as_item(page):
+    """(asker, party, date) from an expediente: 'Proponentes: Grupo ... - Surname, Given' and the first
+    trámite's date ('entrada de la iniciativa dd.mm.yyyy')."""
+    t = _text(page)
+    asker = party = None
+    m = re.search(r"Proponentes:\s*(Grupo Parlamentario[^-]+?|Diputad[oa][^-]*?)\s+-\s+([^,]+),\s*(.+?)\s+"
+                  r"(?:Procedimiento|Situaci|Trámites|Tr.mites)", t)
+    if m:
+        party, asker = m.group(1).strip(), "{0} {1}".format(m.group(3).strip(), m.group(2).strip())
+    d = re.search(r"entrada de la iniciativa\s+(\d{2})\.(\d{2})\.(\d{4})", t)
+    return asker, party, "{0}-{1}-{2}".format(d.group(3), d.group(2), d.group(1)) if d else None
+
+
+def asturias(ctx, leg=AS_LEG):
+    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie)."""
+    try:
+        ctx.client.get_text(AS_HOST + "/appAst/SInicial?HC=0", FEED, "as-q-session", fallback_encoding="latin-1")
+        cookie = {"Cookie": cookie_header(getattr(ctx.client, "last_set_cookies", None))}
+    except FetchError as e:
+        ctx.gap("as: no session ({0})".format(str(e)[:120]))
+        return
+
+    def detail(rec):
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"),
+                                   fallback_encoding="latin-1", headers=cookie)
+        rec["asker"], rec["party"], rec["date"] = parse_as_item(page)
+    for p in range(ctx.pages):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        url = AS_SEARCH.format(leg=leg) if p == 0 else AS_HOST + "/appAst/SConsIniciat?M={0}".format(p * 20)
+        try:
+            rows = parse_as_list(ctx.client.get_text(url, FEED, "as-q-{0}".format(p), fallback_encoding="latin-1",
+                                                     headers=cookie))
+        except FetchError as e:
+            ctx.gap("as list page {0}: {1}".format(p, str(e)[:120]))
+            return
+        if not rows:
+            return
+        for r in rows:
+            consider(ctx, r, detail)
+        if p == ctx.pages - 1:
+            ctx.left += 1
+
+
+# --- Catalonia ---------------------------------------------------------------------------------------
+
+def parse_ct_rows(reply, prefix):
+    """The siap-cerca report's rows whose expedient starts with `prefix` ('314-'): number, date, title and
+    the proponents ('Name (GP X), Name (GP X)': the first is the asker)."""
+    out = []
+    for row in re.findall(r"(?s)<tr>(.*?)</tr>", reply or ""):
+        def cell(h):
+            m = re.search(r'(?s)headers="%s"[^>]*>(.*?)</td>' % h, row)
+            return _text(m.group(1)) if m else ""
+        num = cell("NUM_EXPEDIENT")
+        if not num.startswith(prefix):
+            continue
+        props = cell("PROPONENTS_BREU")
+        first = re.match(r"\s*([^,(]+?)\s*\(([^)]+)\)", props)
+        out.append({"question_id": "ct:" + num, "kind": CT_KINDS[prefix], "date": _dmy(cell("DATA_OBERTURA")),
+                    "title": cell("TITOL_TRAMITACIO"),
+                    "asker": first.group(1).strip() if first else (props or None),
+                    "party": first.group(2).strip() if first else None,
+                    "url": CT_ITEM.format(num=urllib.parse.quote(num, safe=""))})
+    return out
+
+
+def _ct_input(page, ident):
+    m = re.search(r'<input[^>]*id="%s"[^>]*>' % re.escape(ident), page or "")
+    v = re.search(r'value="([^"]*)"', m.group()) if m else None
+    return htmlmod.unescape(v.group(1)) if v else ""
+
+
+def ct_request(page, prefix, offset, limit):
+    """(url, fields) of the one wwv_flow.ajax POST that returns the search's report (Oracle APEX), built
+    from the search page's own tokens, as the page's script would send it."""
+    ms = re.findall(r'"?([\w-]*)"?,"(UkVH[^"]+)",\{"pageItems":"([^"]+)"', page or "")
+    if not ms:
+        raise ValueError("no report region on the search page")
+    ms = [m for m in ms if "result" in m[0]] or ms
+    ident = json.loads('"%s"' % ms[0][1])
+    items = [x[1:] for x in ms[0][2].split(",")]
+    rid = re.search(r"report_(\d{10,})", page)
+    cks = dict((a, htmlmod.unescape(b)) for a, b in re.findall(r'data-for="([^"]+)" value="([^"]+)"', page))
+    vals = {"P10_CERCA_EXECUTADA": "S", "P10_NUM_EXPEDIENT": prefix, "P10_LEGISLATURA": str(CT_LEG),
+            "P10_PAGE_OFFSET": str(offset), "P10_ORDENACIO": "DATA_OBERTURA_DESC", "P10_PAGE_LIMIT": str(limit)}
+    lst = []
+    for n in items:
+        d = {"n": n, "v": vals.get(n, _ct_input(page, n) if n in cks else "")}
+        if n in cks:
+            d["ck"] = cks[n]
+        lst.append(d)
+    pj = {"pageItems": {"itemsToSubmit": lst, "protected": _ct_input(page, "pPageItemsProtected"),
+                        "rowVersion": "", "formRegionChecksums": []}, "salt": _ct_input(page, "pSalt")}
+    fields = {"p_flow_id": "300", "p_flow_step_id": "10", "p_instance": _ct_input(page, "pInstance"),
+              "p_debug": "", "p_request": "PLUGIN=" + ident, "p_widget_action": "reset",
+              "x01": rid.group(1) if rid else "", "p_json": json.dumps(pj)}
+    return CT_AJAX + "?p_context=" + urllib.parse.quote(_ct_input(page, "pContext"), safe=""), fields
+
+
+def catalonia(ctx):
+    """parlament.cat's siap-cerca, newest first: for each type, a fresh search page and one POST per page
+    of CT_LIMIT rows. The site times out often: one retry after 8 s."""
+    for prefix in CT_KINDS:
+        for p in range(ctx.pages):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            slug = "ct-q-{0}{1}".format(prefix.strip("-"), p)
+            reply = None
+            for attempt in range(2):
+                try:
+                    page = ctx.client.get_text(CT_SEARCH.format(num=prefix), FEED, slug + "-form")
+                    url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT)
+                    cookies = cookie_header(getattr(ctx.client, "last_set_cookies", None))
+                    reply = ctx.client.post_form(url, fields, FEED, slug, timeout=120, archive=True,
+                                                 headers={"Cookie": cookies} if cookies else None)
+                    break
+                except (FetchError, ValueError) as e:
+                    if attempt:
+                        ctx.gap("ct list {0} page {1}: {2}".format(prefix, p, str(e)[:120]))
+                    else:
+                        time.sleep(8)
+            if reply is None:
+                break
+            rows = parse_ct_rows(reply, prefix)
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r)
+            if p == ctx.pages - 1 and len(rows) >= CT_LIMIT // 2:
+                ctx.left += 1
+            if len(rows) < CT_LIMIT // 2:
+                break
+
+
+READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--only", help="comma-separated regions: " + ",".join(READERS))
+    ap.add_argument("--pages", type=int, default=PAGES, help="list pages per type per run")
+    ap.add_argument("--max-items", type=int, default=MAX_ITEMS, help="item pages per region per run")
+    ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args(argv)
+    conn = es_regions_store.ensure_schema(db.init_db(db.connect(args.db)))
+    ctx = Ctx(conn, esr_chamber.make_client(args.raw_dir), esr_chamber.taxonomies(),
+              datetime.date.today().isoformat(), drain.Budget(args.budget_seconds), args.pages,
+              args.max_items, dry_run=args.dry_run)
+    for region, fn in READERS.items():
+        if args.only and region not in args.only.split(","):
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            continue
+        try:
+            fn(ctx)
+        except Exception as e:                       # noqa: BLE001
+            ctx.gap("{0} failed: {1}: {2}".format(region, type(e).__name__, str(e)[:160]))
+        conn.commit()
+    conn.close()
+    print("esr-questions: {listed} listed, {kept} on our ground, {items} item page(s) asked; {gaps} gap(s); "
+          "{left} left{dry}".format(dry=" (dry run)" if args.dry_run else "",
+                                   **{k: v for k, v in vars(ctx).items() if not k.startswith("_")}))
+    if ctx.gaps or ctx.left:
+        return 3 if ctx.listed else 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -201,7 +201,7 @@ def _raw_images(page):
         if data[:2] == b"\xff\xd8":
             out.append((name + ".jpg", data))
         elif data[:4] in (b"II*\x00", b"MM\x00*"):
-            out.append((name + ".tif", data))
+            out.append((name + ".tif", _whole_tiff(data)))
         elif data[:8] == b"\x89PNG\r\n\x1a\n":
             out.append((name + ".png", data))
         else:
@@ -213,6 +213,39 @@ def _raw_images(page):
                 head = "{0}\n{1} {2}\n255\n".format("P5" if chans == 1 else "P6", w, h).encode()
                 out.append((name + (".pgm" if chans == 1 else ".ppm"), head + data))
     return out
+
+
+def _whole_tiff(data):
+    """pypdf's one-strip TIFF of a CCITT scan with the tags macOS needs to open
+    it (SamplesPerPixel, the resolution), or the data as it came. Without them
+    sips refuses the file, so _upscaled and rotated did nothing to Peru's
+    200 dpi CCITT vote scans (11 December 2026)."""
+    import struct
+    try:
+        if data[:4] != b"II*\x00":
+            return data
+        off = struct.unpack("<I", data[4:8])[0]
+        n = struct.unpack("<H", data[off:off + 2])[0]
+        tags = {}
+        for i in range(n):
+            tag, typ, count, val = struct.unpack("<HHI4s", data[off + 2 + 12 * i:off + 14 + 12 * i])
+            if typ not in (3, 4) or count != 1:
+                return data
+            tags[tag] = struct.unpack("<H2x" if typ == 3 else "<I", val)[0]
+        if 277 in tags or not {256, 257, 258, 259, 262, 273, 279} <= set(tags):
+            return data
+        strip = data[tags[273]:tags[273] + tags[279]]
+        tags.update({277: 1, 278: tags[257], 282: 0, 283: 0, 296: 2})
+        base = 8 + 2 + 12 * len(tags) + 4
+        tags[273], tags[282], tags[283] = base + 8, base, base
+        out = b"II*\x00" + struct.pack("<IH", 8, len(tags))
+        for tag in sorted(tags):
+            typ = 5 if tag in (282, 283) else 3 if tag in (258, 259, 262, 277, 296) else 4
+            out += struct.pack("<HHI", tag, typ, 1) + (
+                struct.pack("<H2x", tags[tag]) if typ == 3 else struct.pack("<I", tags[tag]))
+        return out + struct.pack("<I", 0) + struct.pack("<II", 200, 1) + strip
+    except (struct.error, IndexError):
+        return data
 
 
 def page_images(pdf_bytes, max_pages=MAX_PAGES):
@@ -227,7 +260,7 @@ def page_images(pdf_bytes, max_pages=MAX_PAGES):
         imgs = []
         try:
             for img in page.images:
-                imgs.append((img.name, img.data))
+                imgs.append((img.name, _whole_tiff(img.data)))
         except ImportError:     # no Pillow: the streams themselves
             imgs = _raw_images(page)
         except Exception:       # an unreadable image stream: the raw route, else the page is skipped
@@ -281,6 +314,36 @@ def _upscaled(path, min_width, run=subprocess.run):
         return out if os.path.exists(out) else None
     except (OSError, subprocess.SubprocessError, ValueError):
         return None
+
+
+def rotated(data, name="page.png", degrees=270, run=subprocess.run):
+    """The image turned clockwise by `degrees` as PNG bytes (macOS sips), or
+    None without sips. Peru's SICR scans of 2022-2023 are often landscape
+    pages scanned on their side: Tesseract reads only noise from them, and
+    the same page turned 270 degrees reads and adds up (10 December 2026,
+    the 21 December 2022 record)."""
+    sips = shutil.which("sips") or ("/usr/bin/sips" if os.path.exists("/usr/bin/sips") else None)
+    if not sips:
+        return None
+    suffix = os.path.splitext(name or "")[1] or ".png"
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False,
+                                     dir=os.path.realpath(tempfile.gettempdir())) as fh:
+        fh.write(data)
+        path = fh.name
+    out = path + ".rot.png"
+    try:
+        run([sips, "-r", str(int(degrees)), path, "-s", "format", "png", "--out", out],
+            capture_output=True, timeout=120)
+        if not os.path.exists(out):
+            return None
+        with open(out, "rb") as fh:
+            return fh.read()
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+    finally:
+        os.unlink(path)
+        if os.path.exists(out):
+            os.unlink(out)
 
 
 def image_tsv(data, name="page.png", lang="spa", psm=6, run=subprocess.run, min_width=0):

@@ -181,7 +181,9 @@ def archived_records(run, leg):
 
 def speeches(run):
     leg = leg_of(run)
-    archived = archived_records(run, leg) if leg != LEG else {}
+    # A past window of the current legislature (--until) is a backfill too.
+    past = leg != LEG or bool(getattr(run, "until", None))
+    archived = archived_records(run, leg) if past else {}
     if archived:
         listed = sorted(archived)
         run.log("  [CRIV] legislature {0}: {1} archived record(s), read without a request".format(
@@ -193,12 +195,18 @@ def speeches(run):
         except FetchError as exc:
             run.gap("plenary listing unreadable: {0}".format(str(exc)[:100]))
             return
-    cap = MAX_SITTINGS if leg == LEG else MAX_SITTINGS_TERM
+    cap = MAX_SITTINGS_TERM if past else MAX_SITTINGS
     until = getattr(run, "until", None)
-    if len(listed) > cap and leg != LEG:
-        run.log("  [CRIV] {0} sitting(s) listed, {1} a run; the rest next run".format(
-            len(listed), cap))
-    for number in sorted(listed, reverse=True)[:cap]:
+    # The cap counts the sittings this run reads, not those it passes: counted
+    # over the list, the same newest 200 filled it every run and a legislature's
+    # first years were never reached (the 54th's to 2016, the 55th's to 2021).
+    taken = 0
+    for k, number in enumerate(sorted(listed, reverse=True)):
+        if (taken if past else k) >= cap:
+            if past:
+                run.log("  [CRIV] {0} sitting(s) listed, {1} a run; the rest next run".format(
+                    len(listed), cap))
+            break
         doc_id = "{0}/{1}".format(leg, number)
         old, status = cs.read_state(run.conn, CC, doc_id)
         if status == "read":
@@ -211,6 +219,7 @@ def speeches(run):
             continue
         if run.out_of_time("sittings", run.docs):
             return
+        taken += 1
         url = be.CRIV.format(leg, number)
         if number in archived:
             with gzip.open(archived[number]) as fh:

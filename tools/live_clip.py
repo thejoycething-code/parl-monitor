@@ -1252,6 +1252,13 @@ def _fetch_fl(req, path, ff, log):
     fl_video.fetch_stretch(req["source"]["entry"], req["from_s"], req["to_s"], path, ff)
 
 
+def _fetch_mi(req, path, ff, log):
+    """The Michigan Senate: only the stretch asked for, from the recording's MP4 through the US in-country route
+    (the host serves only the United States; src/mi_video.py)."""
+    from src import mi_video
+    mi_video.fetch_stretch(req["source"]["video"], req["from_s"], req["to_s"], path, ff)
+
+
 def _fetch_nds(req, path, ff, log):
     """Niedersachsen's Plenar-TV: the server's own trim of the stream, then only the speech (src/nds_plenartv.py)."""
     from src import nds_plenartv
@@ -1301,6 +1308,7 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "tvw": ("TVW's archive", _fetch_be),
            "utleg": ("the Utah Legislature's streaming archive", _fetch_ut),
            "flchannel": ("The Florida Channel", _fetch_fl),
+           "mi-senate": ("the Michigan Senate's Castus archive", _fetch_mi),
            "nds-plenartv": ("Plenar-TV", _fetch_nds)}
 
 

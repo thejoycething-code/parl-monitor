@@ -108,8 +108,7 @@ CURRENT_TERM = int(hu_wapi.TERM)   # 43; with TERM_START, moved when a new term 
 # p_ckl=N) and their votes, day by day, between its first sitting and the
 # next term's. The W-API's szavazasok is asked by date, as for the current
 # term; the karzat mirror (tools/hu_karzat_backfill.py) stays the 43rd's.
-TERM_STARTS = {38: "2006-05-16", 39: "2010-05-14", 40: "2014-05-06", 41: "2018-05-08",
-               42: "2022-05-02", 43: TERM_START}
+TERM_STARTS = hu_store.TERM_STARTS
 
 
 def term_span(term):
@@ -347,10 +346,14 @@ def by_izon(conn):
 
 def store_division(conn, v, tax, wl, today, izon=None, source=SOURCE):
     """Upsert one vote from szavazasok (or szavazas). Returns its paper key."""
-    izon = izon if izon is not None else by_izon(conn)
+    past = hu_store.past_term(v["date"])
+    izon = izon if izon is not None else ({} if past else by_izon(conn))
     motion = (v.get("motions") or [None])[0] or {}
     paper_key = hu_store.paper_of(motion.get("iromany") or "", izon) if motion else None
-    title = _paper_title(conn, paper_key) or motion.get("title") or v.get("note")
+    # An earlier term's vote takes nothing from hu_papers, which holds the
+    # current term's papers under the same numbers (hu_store.term_key).
+    paper_key = hu_store.term_key(paper_key, v["date"])
+    title = (None if past else _paper_title(conn, paper_key)) or motion.get("title") or v.get("note")
     kind_m = hu_store.motion_kind(motion.get("iromany") or "")
     areas, terms, tier, rule, watched = hu_store.classify_division(
         tax, wl, paper_key, title, kind_m, motion.get("outcome"))
@@ -465,16 +468,48 @@ def store_paper_detail(conn, d, tax, wl, today, source=SOURCE):
           today) for e in d["events"]])
 
 
+def past_terms(conn, tax, wl):
+    """The votes of earlier terms: their papers' keys with the term, and the
+    classification from the title each vote itself carries. A title that is
+    the current term's paper of the same number was written by the join this
+    replaces: it is cleared (tools/hu_felicitas.py --term N --since reads the
+    record's own again), and so is a letter that join gave a bare number.
+    Returns how many votes changed. No vote or position is removed."""
+    n = 0
+    current = dict(conn.execute("SELECT paper_key, title FROM hu_papers"))
+    for ts, date, motion, paper, title, kind, outcome, old in conn.execute(
+            "SELECT vote_ts, date, motion, paper_key, title, motion_kind, outcome, "
+            "areas || '|' || COALESCE(rule, '') || '|' || COALESCE(watched, 0) FROM hu_divisions "
+            "WHERE source IN (?, ?) AND date < ?",
+            (SOURCE, FELICITAS, hu_store.CURRENT_FROM)).fetchall():
+        key, t = paper, title
+        if paper in current and t == current[paper]:
+            t = None
+            if not (motion or "")[:1].isalpha():
+                key = None
+        key = hu_store.term_key(key, date)
+        areas, terms, tier, rule, watched = hu_store.classify_division(tax, wl, key, t, kind, outcome)
+        new = "{0}|{1}|{2}".format(hu_store.dumps(areas), rule or "", int(watched))
+        if key != paper or t != title or new != old:
+            conn.execute("UPDATE hu_divisions SET paper_key=?, title=?, areas=?, matched_terms=?, "
+                         "tier=?, rule=?, watched=? WHERE vote_ts=?",
+                         (key, t, hu_store.dumps(areas), hu_store.dumps(terms), tier, rule,
+                          int(watched), ts))
+            n += 1
+    return n
+
+
 def link_divisions(conn, tax, wl):
     """Join every vote whose paper is unknown to the papers now stored (by the
     paper's number in the term, never by title), and re-derive each vote's
     classification from its paper. Returns how many votes changed."""
     izon = by_izon(conn)
-    n = 0
+    n = past_terms(conn, tax, wl)
     for ts, motion, paper, title, kind, outcome, src, old in conn.execute(
             "SELECT vote_ts, motion, paper_key, title, motion_kind, outcome, source, "
             "areas || '|' || COALESCE(rule, '') || '|' || COALESCE(watched, 0) FROM hu_divisions "
-            "WHERE source IN (?, ?)", (SOURCE, FELICITAS)).fetchall():
+            "WHERE source IN (?, ?) AND date >= ?",
+            (SOURCE, FELICITAS, hu_store.CURRENT_FROM)).fetchall():
         key = paper or (hu_store.paper_of(motion or "", izon) if motion else None)
         t = _paper_title(conn, key) or title
         areas, terms, tier, rule, watched = hu_store.classify_division(tax, wl, key, t, kind, outcome)
@@ -704,7 +739,7 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None, te
                 store_paper_row(conn, p, tax, wl, today)
                 s["papers"] += 1
             conn.commit()
-    izon = by_izon(conn)
+    izon = {} if term and term != CURRENT_TERM else by_izon(conn)
     floor, until = term_span(term) if term else (TERM_START, None)
     for day in ([] if s["blocked"] else days_to_read(conn, today, since, sittings, floor, until)):
         root = ask("szavazasok", p_datum_tol=hu_wapi.api_date(day), p_datum_ig=hu_wapi.api_date(day))

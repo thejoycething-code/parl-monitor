@@ -299,7 +299,87 @@ def first_after(run, session):
     return lo
 
 
+CRI14 = "https://www.assemblee-nationale.fr/14/cri/{0}/"
+# The 14th's sessions, as /14/debats/index.asp lists them (10 December 2026).
+SESSIONS_14 = ("2011-2012-extra", "2011-2012-extra2", "2012-2013", "2012-2013-extra",
+               "2012-2013-extra2", "2012-2013-extra3", "2013-2014", "2013-2014-extra",
+               "2013-2014-extra2", "2013-2014-extra3", "2014-2015", "2014-2015-extra",
+               "2014-2015-extra2", "2015-2016", "2015-2016-extra", "2015-2016-extra2", "2016-2017")
+
+
+def speeches_14(run):
+    """The 14th legislature (2012-2017) from its sitting pages (src/fr_cri14.py):
+    each session's index, then each sitting not yet read, kept when its date
+    falls between --since and --until. Stored as the later legislatures'
+    speeches are; doc ids 'CRI14-<session>-<page>'."""
+    from src import fr_cri14
+    roster = groups(run.conn)
+    until = getattr(run, "until", None) or run.today
+    for session in SESSIONS_14:
+        y0 = int(session[:4])
+        if "{0}-07-01".format(y0 + 1) < run.since[:10] or "{0}-06-01".format(y0) > until:
+            continue                       # a session (July to the next September) outside the window
+        try:
+            index = run.client.get_bytes(CRI14.format(session), FEED, "cri14-index-{0}".format(session))
+        except FetchError as exc:
+            run.gap("14th sitting index {0} unreadable: {1}".format(session, str(exc)[:100]))
+            continue
+        pages = fr_cri14.sittings(fr_cri14.decode(index))
+        done = {r[0] for r in run.conn.execute(
+            "SELECT doc_id FROM fr_record_reads WHERE doc_id LIKE ? AND status='read'",
+            ("CRI14-{0}-%".format(session),))}
+        todo = [p for p in pages if "CRI14-{0}-{1}".format(session, p[:-4]) not in done]
+        run.log("  [compte rendu 14] {0}: {1} sitting(s) listed, {2} to read".format(
+            session, len(pages), len(todo)))
+        for page in todo:
+            if run.out_of_time("sittings", run.docs):
+                return
+            doc_id = "CRI14-{0}-{1}".format(session, page[:-4])
+            url = CRI14.format(session) + page
+            try:
+                blob = run.client.get_bytes(url, FEED, "cri14-{0}-{1}".format(session, page[:-4]))
+            except FetchError as exc:
+                run.gap("compte rendu {0}: {1}".format(doc_id, str(exc)[:100]))
+                continue
+            date, items = fr_cri14.parse(blob)
+            if not date or (not items and not fr_cri14.chair_only(blob)):
+                run.gap("compte rendu {0}: no date or no speech read".format(doc_id))
+                continue
+            if not (run.since[:10] <= date <= until):
+                continue
+            if not items:
+                # Only the chair spoke (a session opened or closed, a sitting
+                # adjourned): read, nothing to keep (10 December 2026).
+                run.read(doc_id, "speeches", date, None, 0, 0, len(blob))
+                run.log("  [compte rendu 14] {0} {1}: only the chair spoke".format(doc_id, date))
+                continue
+            titles, kept, matched = {}, [], 0
+            for i, (debate, actor, name, quality, text) in enumerate(items):
+                if debate not in titles:
+                    titles[debate] = cs.classify_title(run.taxes, debate)
+                m = cs.classify_speech(run.taxes, text, titles[debate])
+                if not m:
+                    continue
+                sid = "{0}#{1}".format(doc_id, i)
+                kept.append(sid)
+                matched += 1
+                run.speech({"speech_id": sid, "doc_id": doc_id, "date": date,
+                            "debate_id": cs.short_id(debate or doc_id), "debate": debate,
+                            "speaker": split_name(name)[0],
+                            "party": roster.get(actor) or split_name(name)[1],
+                            "role": quality or "member", "person_id": actor or None,
+                            "text": text, "url": url,
+                            "title_areas": titles[debate].areas}, m)
+            if not run.dry_run:
+                cs.forget_speeches(run.conn, CC, doc_id, kept)
+            run.read(doc_id, "speeches", date, None, len(items), matched, len(blob))
+            run.log("  [compte rendu 14] {0} {1}: {2} speech(es), {3} on our ground".format(
+                doc_id, date, len(items), matched))
+
+
 def speeches(run):
+    if leg_of(run) == 14:
+        return speeches_14(run)
     roster = groups(run.conn)
     leg = leg_of(run)
     for session in sessions_for(run.since, getattr(run, "until", None) or run.today):

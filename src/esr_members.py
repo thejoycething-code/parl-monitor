@@ -53,11 +53,24 @@ _PARTICLES = {"de", "del", "la", "las", "los", "y", "i", "e", "da", "do", "dos",
 # ("Agrupación Socialista Gomera" before "socialista"). A mixed group or a non-attached member gives None.
 SHORT = (
     ("agrupacion socialista gomera", "ASG"),
+    ("regionalista de cantabria", "PRC"),
+    ("chunta aragonesista", "CHA"),
+    ("aragon teruel existe", "Teruel Existe"),
+    ("teruel existe", "Teruel Existe"),
     ("agrupacion herrena", "AHI"),
     ("nueva canarias", "NC-BC"),
     ("nacionalista canario", "CC"),
     ("coalicion canaria", "CC"),
     ("partido nacionalista vasco", "PNV"),
+    ("ea nv", "PNV"),
+    ("sv es", "PSE-EE"),
+    ("psdeg", "PSOE"),
+    ("democracia ourensana", "DO"),
+    ("foro asturias", "Foro"),
+    ("foro", "Foro"),
+    ("cn zn", "Contigo-Zurekin"),
+    ("gbai", "Geroa Bai"),
+    ("psn", "PSN"),
     ("eaj pnv", "PNV"),
     ("bildu", "EH Bildu"),
     ("bloque nacionalista galego", "BNG"),
@@ -76,6 +89,9 @@ SHORT = (
     ("vox", "VOX"),
     ("podemos", "Podemos"),
     ("sumar", "Sumar"),
+    ("izquierda unida", "IU"),
+    ("convocatoria por asturies", "IU"),
+    ("convocatoria por asturias", "IU"),
     ("socialistes", "PSC"),
     ("partit dels socialistes", "PSC"),
     ("socialista de euskadi", "PSE-EE"),
@@ -131,6 +147,136 @@ def parse_canarias(page):
         if grupo is None:
             continue
         rows.append({"key": "parcan:" + m.group(2), "name": given_first(m.group(3)), "grupo": grupo,
+                     "party": short_party(grupo)})
+    return rows
+
+
+# --- the parliaments' own lists, scoped 11 December 2026 (docs/spain-regions-scope.md, "Members, votes,
+# speeches and questions"); samples in tests/fixtures/es_regions_scope/<code>-roster.* ---------------------
+
+# Group initials as the regional lists print them ('(GPS)', 'GPPCA', 'GPVOX') -> the plate's short party.
+INITIALS = {"GPP": "PP", "GPPCA": "PP", "GPPCYL": "PP", "GPPEX": "PP", "GPS": "PSOE", "GPSOE": "PSOE",
+            "GPSOCIALISTA": "PSOE", "GPV": "VOX", "GPVA": "VOX", "GPVOX": "VOX", "GPPORA": "Por Andalucía",
+            "GPAA": "Adelante Andalucía", "GPCHA": "CHA", "GPPAR": "PAR", "GPTE": "Teruel Existe"}
+
+
+def short_initials(text):
+    key = re.sub(r"[^A-Z]", "", fold(text).upper())
+    if not key:
+        return None
+    if key in INITIALS:
+        return INITIALS[key]
+    return "VOX" if "VOX" in key else short_party(text)
+
+
+def _clean(text):
+    return " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", text or "")).split())
+
+
+def parse_canarias_api(rows):
+    """www.parcan.es/api/diputados/por_legislatura/<n>/?format=json: the sitting deputies (no baja_cargo)."""
+    out = []
+    for r in rows or []:
+        if r.get("baja_cargo"):
+            continue
+        name = " ".join(x for x in (r.get("nombre"), r.get("apellido1"), r.get("apellido2")) if x)
+        grupo = r.get("grupo") or r.get("alias_grupo")
+        out.append({"key": "parcan:%s" % r.get("miembro"), "name": " ".join(name.split()), "grupo": grupo,
+                    "party": short_party(r.get("alias_grupo") or "") or short_party(grupo or "")})
+    return out
+
+
+def parse_andalucia(page):
+    """diputadosysenadores.do: each deputy's card ('Aguilar Román, José Aurelio' then '(GPS)'); the list of
+    resignations after 'Listado de renuncias' is left out."""
+    page = page or ""
+    cut = page.find("Listado de renuncias")
+    if cut > 0:
+        page = page[:cut]
+    rows, seen = [], set()
+    for m in re.finditer(r'diputadosysenadores\.do\?codmie=(\d+)[^"]*"[^>]*>([^<]+)</a>\s*(?:<br\s*/?>)?\s*\(([^)]+)\)',
+                         page):
+        if m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        rows.append({"key": "parlamentodeandalucia:" + m.group(1), "name": given_first(_clean(m.group(2))),
+                     "grupo": m.group(3).strip(), "party": short_initials(m.group(3))})
+    return rows
+
+
+def parse_aragon(page):
+    """Quienes-somos (numleg=12): each card's name (uiddip) and '(GPPCA)' after any office; members whose
+    card says they left (a closing date instead of 'Actualidad') are left out."""
+    rows, seen = [], set()
+    for m in re.finditer(r'uiddip%5D=(\d+)" target="_self">([^<]+)</a></h4><span>(.*?)</span>', page or "", re.S):
+        if m.group(1) in seen or "Actualidad" not in m.group(3):
+            continue
+        seen.add(m.group(1))
+        g = re.search(r"\(([A-Z][A-Za-z\-]*)\)", m.group(3))
+        grupo = g.group(1) if g else _clean(m.group(3).split("<h6", 1)[0]) or None
+        party = (short_initials(grupo) if g else short_party((grupo or "").replace("G.P.", "Grupo Parlamentario")))
+        rows.append({"key": "cortesaragon:" + m.group(1), "name": _clean(m.group(2)), "grupo": grupo,
+                     "party": party})
+    return rows
+
+
+def parse_cantabria(page):
+    """pleno-del-parlamento-de-cantabria?page=N: name ('Alonso Venero, Juan José'), 'Diputado', party logo's alt."""
+    rows = []
+    for m in re.finditer(r'href="/informacion-general/composicion/([a-z0-9-]+)">([^<]+)</a></p>\s*<p><span class="label '
+                         r'label-success">Diputad[oa]</span></p>(.*?)</div>', page or "", re.S):
+        alt = re.search(r'alt="([^"]+)"', m.group(3))
+        grupo = alt.group(1) if alt else None
+        rows.append({"key": "parlamento-cantabria:" + m.group(1), "name": given_first(_clean(m.group(2))),
+                     "grupo": grupo, "party": short_party(grupo or "")})
+    return rows
+
+
+def parse_castilla_leon(page):
+    """/Organizacion/DetalleGrupo?Legislatura=12&CodigoGrupoParlamentario=X: the group's procuradores."""
+    title = re.search(r"<title>(.*?)</title>", page or "", re.S)
+    grupo = _clean(title.group(1)).split(":", 1)[-1].strip() if title else None
+    grupo = re.sub(r"\s+en las Cortes de Castilla y Le.n$", "", grupo or "") or None
+    rows = []
+    for m in re.finditer(r'CodigoPersona=(\w+)".*?cc_org_ProcuradorNombre">([^<]*)</span>.*?'
+                         r'cc_org_ProcuradorApellidos"><strong>([^<]*)</strong>', page or "", re.S):
+        rows.append({"key": "ccyl:" + m.group(1), "name": _clean(m.group(2) + " " + m.group(3)), "grupo": grupo,
+                     "party": short_party(grupo or "")})
+    return rows
+
+
+def parse_castilla_la_mancha(page):
+    """resul_diputados.php?legislatura=11: name, province, legislature, group initials per row."""
+    rows = []
+    for m in re.finditer(r"abrirventana\((\d+),\s*(\d+)\);\">([^<]+)</a>.*?</tr>", page or "", re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", m.group(0), re.S)
+        grupo = _clean(cells[-1]).replace("\xa0", " ").strip() if cells else None
+        rows.append({"key": "cortesclm:" + m.group(1), "name": given_first(_clean(m.group(3))), "grupo": grupo,
+                     "party": short_initials(grupo) if grupo else None})
+    return rows
+
+
+def parse_extremadura(page):
+    """dipslegis[-12-ALTA-N]: 'verdiputado-392' name, then 'Grupo Parlamentario ... PROVINCE'."""
+    rows = []
+    for m in re.finditer(r'href="verdiputado-(\d+)">([^<]+)</a>\s*<p class="pn-normal">([^<]*)</p>', page or ""):
+        grupo = re.sub(r"\s+(BADAJOZ|C.CERES)\s*$", "", _clean(m.group(3))) or None
+        rows.append({"key": "asambleaex:" + m.group(1), "name": given_first(_clean(m.group(2))), "grupo": grupo,
+                     "party": short_party(grupo or "")})
+    return rows
+
+
+def parse_la_rioja(page):
+    """composicion-y-organos/diputados: each group's <h2> then its deputies' links."""
+    rows, grupo = [], None
+    for m in re.finditer(r"<h2>([^<]+)</h2>|href=\"https://www\.parlamento-larioja\.org/composicion-y-organos/"
+                         r"legislatura-\d+/diputados/([a-z0-9-]+)\">([^<]+)</a>", page or ""):
+        if m.group(1):
+            grupo = _clean(m.group(1))
+            continue
+        if grupo is None:
+            continue
+        rows.append({"key": "parlamento-larioja:" + m.group(2), "name": _clean(m.group(3)), "grupo": grupo,
                      "party": short_party(grupo)})
     return rows
 
@@ -194,6 +340,172 @@ def parse_wiki_pleno(wikitext, heading="Pleno"):
             continue
         rows.append({"key": "eswiki:" + article.replace(" ", "_"), "name": name, "grupo": grupo,
                      "party": short_party(party) or short_party(grupo)})
+    return rows
+
+
+_SORTNAME = re.compile(r"\{\{\s*Sortname\s*\|([^|}]*)\|([^|}]*)[^}]*\}\}", re.I)
+
+
+_FILE_LINK = re.compile(r"\[\[(?:Archivo|File|Imagen|Ficheiro|Fitxer):[^\]]*\]\]", re.I)
+
+
+def _wiki_rows(table):
+    """A wikitable's data rows, each a list of its cells (style prefixes dropped)."""
+    out = []
+    for raw in table.split("\n|-")[1:]:
+        lines = [ln for ln in raw.split("\n") if ln.startswith("|") and not ln.startswith(("|}", "|+"))]
+        cells = []
+        for ln in lines:
+            for c in ln[1:].split("||"):
+                c = re.sub(r'^\s*(?:(?:bgcolor|align|style|scope|colspan|rowspan|width)\s*=\s*"?[^|"]*"?\s*)+\|', "", c)
+                cells.append(c.strip())
+        if cells:
+            out.append(cells)
+    return out
+
+
+def _wiki_person(cell):
+    """(name, article or None) of a member cell: a link, a {{Sortname}} or plain text."""
+    m = _SORTNAME.search(cell or "")
+    if m:
+        return " ".join(("%s %s" % (m.group(1), m.group(2))).split()), None
+    name, article = _link_text(cell)
+    name = re.sub(r"<[^>]+>", "", name).strip()
+    return name, article
+
+
+def _wiki_key(prefix, name, article):
+    return prefix + (article or fold(name)).replace(" ", "_")
+
+
+def _section(wikitext, heading):
+    m = re.search(r"^==+\s*%s\s*==+\s*$" % heading, wikitext or "", re.M)
+    if not m:
+        return ""
+    body = wikitext[m.end():]
+    end = re.search(r"^==[^=]", body, re.M)
+    return body[:end.start()] if end else body
+
+
+def parse_wiki_asturias(wikitext):
+    """"XII Legislatura de la Junta General del Principado de Asturias", "== Diputados ==": name |
+    circunscripcion | colour | party | group | took seat | left | notes. A row with a leaving date is gone."""
+    body = _section(wikitext, "Diputados")
+    t0 = body.find("{|")
+    rows, seen = [], set()
+    if t0 < 0:
+        return rows
+    for cells in _wiki_rows(body[t0:body.find("\n|}", t0)]):
+        if len(cells) < 6:
+            continue
+        name, article = _wiki_person(cells[0])
+        if not name or not re.search(r"[a-zá-ú]", name):
+            continue
+        if len(cells) > 6 and "{{" in cells[6]:          # Abandonó has a date
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        party, target = _link_text(_FILE_LINK.sub("", cells[3]))
+        grupo, _ = _link_text(cells[4])
+        rows.append({"key": key, "name": name, "grupo": grupo or None,
+                     "party": short_party(party) or short_party(target) or short_party(grupo)})
+    return rows
+
+
+def parse_wiki_pais_vasco(wikitext):
+    """"Anexo:Parlamentarios de la XIII legislatura del Pais Vasco": the table captioned "activos/as";
+    name ("Surname, Forename") | colour | group | colour | party | circunscripcion | alta | notes."""
+    i = (wikitext or "").find("activos/as")
+    if i < 0:
+        return []
+    t0 = wikitext.rfind("{|", 0, i)
+    t1 = wikitext.find("\n|}", i)
+    rows, seen = [], set()
+    for cells in _wiki_rows(wikitext[t0:t1]):
+        cells = [c for c in cells if c]
+        if len(cells) < 3:
+            continue
+        name, article = _wiki_person(cells[0])
+        name = given_first(name)
+        if not name or not article:
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        grupo, _ = _link_text(cells[1])
+        party, target = _link_text(_FILE_LINK.sub("", cells[2]))
+        rows.append({"key": key, "name": name, "grupo": grupo or None,
+                     "party": short_party(party) or short_party(target) or short_party(grupo)})
+    return rows
+
+
+_PARTY_LABEL = re.compile(r"'''\[\[([^\]|]+)(?:\|([^\]]*))?\]\]'''")
+
+
+def _parse_party_lists(body, prefix, bullet):
+    """Party rows whose label is '''[[...|PARTY]]''' followed by bulleted names (an election's elected)."""
+    rows, seen, party = [], set(), None
+    for ln in body.split("\n"):
+        s = ln.lstrip()
+        if s.startswith("|<small>"):
+            s = s[len("|<small>"):]
+        if not s.startswith(bullet):
+            m = _PARTY_LABEL.search(ln)
+            if m:
+                party = (m.group(2) or m.group(1)).strip()
+            continue
+        if not party:
+            continue
+        name, article = _wiki_person(s[1:].replace("'''", ""))
+        if not name:
+            continue
+        key = _wiki_key(prefix, name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append({"key": key, "name": name, "grupo": party, "party": short_party(party) or party})
+    return rows
+
+
+def parse_wiki_galicia(wikitext):
+    """Galician Wikipedia "Lista de deputados da XII Lexislatura do Parlamento de Galicia": the elected of
+    2024 by party and province (no later replacements; config/esr-member-changes.yaml corrects)."""
+    return _parse_party_lists(_section(wikitext, "Deputados elixidos"), "glwiki:", "*")
+
+
+def parse_wiki_navarra(wikitext):
+    """"Elecciones al Parlamento de Navarra de 2023", "== Diputados electos ==": the elected by list."""
+    return _parse_party_lists(_section(wikitext, "Diputados electos"), "eswiki:", "#")
+
+
+_IB_ITEM = re.compile(r"<h2>([^<]+)</h2>|showDiputado\('(\d+)','[^']*','([^']*)','([^']*)'\)")
+
+
+def _title_surnames(caps):
+    """'SUÁREZ I GENOVARD' -> 'Suárez i Genovard'; 'DE LAS HERAS' -> 'de las Heras'."""
+    out = []
+    for w in caps.split():
+        lw = w.lower()
+        out.append(lw if lw in _PARTICLES else "-".join(p[:1].upper() + p[1:] for p in lw.split("-")))
+    return " ".join(out)
+
+
+def parse_balears(page):
+    """The Parlament de les Illes Balears's deputies by group (Representants/Diputats.aspx?criteria=2, read
+    from the Wayback Machine): each <h2> names the group of the showDiputado(...) links after it."""
+    rows, seen, grupo = [], set(), None
+    for m in _IB_ITEM.finditer(_html.unescape(page or "")):
+        if m.group(1):
+            grupo = " ".join(m.group(1).split())
+            continue
+        if grupo is None or m.group(2) in seen:
+            continue
+        seen.add(m.group(2))
+        name = "%s %s" % (" ".join(m.group(3).split()), _title_surnames(m.group(4)))
+        rows.append({"key": "parlamentib:" + m.group(2), "name": name, "grupo": grupo.title(), "party": short_party(grupo)})
     return rows
 
 
@@ -295,8 +607,10 @@ def apply_changes(rows, changes):
     return unapplied
 
 
-def store(conn, region, rows, source, url, today):
-    """Upsert a region's rows from one source; that source's rows not read today are no longer current."""
+def store(conn, region, rows, source, url, today, exclusive=False):
+    """Upsert a region's rows from one source; that source's rows not read today are no longer current.
+    `exclusive` (the parliament's own list): every other source's rows of the region stop being current too,
+    so a fallback's copy of the same deputy never makes a name fit two rows."""
     for r in rows:
         conn.execute(
             "INSERT INTO esr_members (region, member_key, name, party, grupo, source, source_url, current, "
@@ -307,6 +621,8 @@ def store(conn, region, rows, source, url, today):
     keys = [r["key"] for r in rows]
     conn.execute("UPDATE esr_members SET current=0 WHERE region=? AND source=? AND member_key NOT IN (%s)"
                  % ",".join("?" * len(keys)), [region, source] + keys)
+    if exclusive and rows:
+        conn.execute("UPDATE esr_members SET current=0 WHERE region=? AND source<>?", (region, source))
     return len(rows)
 
 

@@ -6,6 +6,7 @@ printed in the Aanhangsel (ah-tk-20252026-2638, a PDF), and the ministry's
 Word answer to 2026Z19366 (lhbtiq+ asylum seekers, "AH 388"). No network.
 """
 
+import time
 import json
 import os
 import sys
@@ -132,6 +133,15 @@ class TextTests(unittest.TestCase):
         for gone in ("Bent u bekend", "Deelt u de opvatting", "Kunt u deze vragen", "Antwoord 2",
                      "Reuters", "ah-tk-"):
             self.assertNotIn(gone, body)
+
+    def test_a_long_run_of_digits_does_not_hang(self):
+        # 2021Z10449: the footnote-marker pattern took exponential time.
+        t = time.monotonic()
+        body = nl.answer_only("Antwoord 1\nDe cijfers staan hier: " + "1234567890 " * 60 + "eind.\n"
+                              "De cijfers waren dit: " + "1234567890" * 60 + "x", "")
+        self.assertLess(time.monotonic() - t, 5)
+        self.assertIn("De cijfers staan hier", body)
+        self.assertEqual(nl.answer_only("Klopt dat bericht? [1] 12\nJa, dat klopt.", ""), "Ja, dat klopt.")
 
     def test_answer_only_docx(self):
         a = nl.clean(ANSWER_DOCX, "docx")

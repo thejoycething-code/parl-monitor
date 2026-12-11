@@ -192,6 +192,14 @@ class SenatorNameTests(unittest.TestCase):
         self.assertEqual(self.idx.resolve("Núñez A., Daniel")["surname2"], "Arancibia")
         # No second surname printed as "  ."
         self.assertEqual(self.idx.resolve("Edwards  ., Rojo")["given"], "Rojo")
+        # The BCN's list spells them out: María Loreto; José Manuel, not Rojo.
+        bcn = clr.SenatorIndex([
+            {"member_key": "S-1320", "given": "María Loreto", "surname1": "Carvajal",
+             "surname2": "Ambiado"},
+            {"member_key": "S-1328", "given": "José Manuel", "surname1": "Edwards",
+             "surname2": "Silva"}])
+        self.assertEqual(bcn.resolve("Carvajal A., Loreto")["member_key"], "S-1320")
+        self.assertEqual(bcn.resolve("Edwards  ., Rojo")["member_key"], "S-1328")
 
     def test_never_guesses(self):
         # A former senator sharing a current senator's surname.

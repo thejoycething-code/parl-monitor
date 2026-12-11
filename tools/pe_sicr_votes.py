@@ -52,14 +52,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, ocr, pe_sicr, pe_store  # noqa: E402
+from src import db, ocr, pe_nominal, pe_sicr, pe_store  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import pe_rollcalls as rc  # noqa: E402
+import pe_congress_roster as roster  # noqa: E402
 
 FEED = "pe-sicr-votes"
 CHAMBER = "congreso"
 LANG = "spa"
+ROTATIONS = (270, 90)   # a page read as nothing is tried turned, 270 first (the 2022 scans)
+PASSES = ((0, 6), (4900, 6), (3300, 4))   # (min_width, psm) of the readings after the first
 MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
 BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
 LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
@@ -92,14 +95,44 @@ def list_files(page):
 
 def file_done(conn, url, redo_untrusted=False):
     """True for a file read before; with redo_untrusted, not when any of its
-    votes is still untrusted (a reader that has learned to read more)."""
-    row = conn.execute("SELECT read_at FROM pe_vote_files WHERE url=?", (url,)).fetchone()
+    votes is still untrusted, or none was read from it (a reader that has
+    learned to read more)."""
+    row = conn.execute("SELECT read_at, divisions FROM pe_vote_files WHERE url=?", (url,)).fetchone()
     if not (row and row[0]):
         return False
     if redo_untrusted:
+        if not row[1]:
+            return False        # no vote read from it at all: the sideways scans (10 December 2026)
         return not conn.execute("SELECT 1 FROM pe_divisions WHERE source_url=? AND counts_match=0 "
                                 "LIMIT 1", (url,)).fetchone()
     return True
+
+
+def read_page(data, name):
+    """One page image's record, or None. A vote that does not add up is read
+    again at other sizes and the readings put together (pe_sicr.combine): the
+    same guard decides (11 December 2026)."""
+    tsv = ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or ""
+    rec = pe_sicr.parse_page(tsv)
+    if rec is None:
+        return pe_nominal.parse(data, name) if pe_nominal.is_nominal(tsv) else None
+    if rec["kind"] != "vote" or pe_sicr.adds_up(rec):
+        return rec
+    reads, seen = [rec], {tsv}
+    for width, psm in PASSES:
+        tsv = ocr.image_tsv(data, name, LANG, psm=psm, min_width=width) or ""
+        again = None if tsv in seen else pe_sicr.parse_page(tsv)
+        seen.add(tsv)
+        if again is None or again["kind"] != "vote":
+            continue
+        reads.append(again)
+        for got in (again, pe_sicr.combine(reads)):
+            if pe_sicr.adds_up(got):
+                return got
+    for got in [pe_sicr.combine(reads)] + reads:
+        if pe_sicr.infer_one(got):
+            return got
+    return rec
 
 
 def read_pdf(raw, workers=4):
@@ -111,13 +144,33 @@ def read_pdf(raw, workers=4):
         if not imgs:
             return n, None
         name, data = max(imgs, key=lambda x: len(x[1]))
-        return n, pe_sicr.parse_page(ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or "")
+        rec = read_page(data, name)
+        if rec is None:
+            # A page scanned on its side (2022-2023): turned and read again.
+            for deg in ROTATIONS:
+                turned = ocr.rotated(data, name, deg)
+                if turned:
+                    rec = read_page(turned, "turned.png")
+                if rec is not None:
+                    break
+        return n, rec
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         return sorted(pool.map(one, pages), key=lambda x: x[0])
 
 
-def member_index(conn):
-    """Every stored member, either chamber: [(key, surname, given, bancada)]."""
+def member_index(conn, period=None):
+    """The period's Congress members (tools/pe_congress_roster.py) when it has a
+    roster; otherwise every stored member, either chamber. [(key, surname, given, bancada)].
+    A file period that holds two Congresses (2016: the 2016 and 2020 ones) gets
+    a function of the vote's date: the roster of the Congress then sitting,
+    empty (nothing linked; --relink later) before its roster is stored."""
+    if period in roster.SICR_SPLIT:
+        rosters = {p: roster.roster_index(conn, p) for p in roster.SICR_SPLIT[period]}
+        return lambda date: rosters.get(roster.period_of(date, roster.SICR_SPLIT[period])) or []
+    if period in roster.PERIODS:
+        got = roster.roster_index(conn, period)
+        if got:
+            return got
     out = []
     for key, name, bancada in conn.execute("SELECT member_key, name, bancada FROM pe_members"):
         s, g = rc._surname_given(name or "")
@@ -132,14 +185,52 @@ def division_key(rec, page):
                                           (rec.get("time") or "0000").replace(":", ""), page)
 
 
+COLUMN_OF = {"yes": "SI", "no": "NO", "abstain": "ABST", "no_answer": "SR", "absent": "AUS"}
+MOST = 140      # no Congress of 2006-2026 counted more members
+
+
+def settled_totals(rec):
+    """A trusted record's totals, the one misread ('882' for 88) as its cells
+    count it; one a single member out is left as printed."""
+    n = pe_sicr.tally(rec)
+    return {k: (n.get(k, 0) if v is not None and abs(v - n.get(k, 0)) > 1 else v)
+            for k, v in rec["totals"].items()}
+
+
+def mend_totals(conn):
+    """Impossible totals stored for trusted votes before 11 December 2026, as
+    their members' positions count them. How many."""
+    mended = 0
+    for col, code in COLUMN_OF.items():
+        for (key,) in conn.execute(
+                "SELECT division_key FROM pe_divisions WHERE counts_match=1 AND source_url LIKE ? "
+                "AND {0} > ?".format(col), (BASE + "%", MOST)).fetchall():
+            n = conn.execute("SELECT COUNT(DISTINCT COALESCE(member_key, name_raw)) FROM pe_votes "
+                             "WHERE division_key=? AND (position=? OR (?='SR' AND position='PRES'))",
+                             (key, code, code)).fetchone()[0]
+            conn.execute("UPDATE pe_divisions SET {0}=? WHERE division_key=?".format(col), (n, key))
+            mended += 1
+    return mended
+
+
 def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched):
     """Store one vote record; (key, trusted)."""
     key = division_key(rec, page)
     t = rec["totals"]
     trusted = pe_sicr.adds_up(rec)
+    inferred = None
+    if not trusted:
+        got = pe_sicr.infer_one(rec)
+        if got:
+            inferred = got[0]
+            rec["cells"][got[0]]["position"] = got[1]
+            rec["inferred"] = rec["cells"][got[0]]["name_raw"]
+            trusted = True
     held = conn.execute("SELECT counts_match FROM pe_divisions WHERE division_key=?", (key,)).fetchone()
     if held and held[0] and not trusted:
         return key, True        # a re-read never undoes a record that added up before
+    if trusted:
+        t = rec["totals"] = settled_totals(rec)
     refs = rc.resolve_bills(conn, CHAMBER, rec.get("subject"), period=period)
     own, areas = rc.classify_division(tax, wl, rec, rc._bill_areas(conn, refs))
     on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t else None
@@ -148,7 +239,8 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
         "source_url, provisional, yes, no, abstain, no_answer, absent, on_leave, counts_match, "
         "own_areas, areas, matched_terms, tier, first_seen, last_seen) "
         "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
-        "ON CONFLICT(division_key) DO UPDATE SET subject=excluded.subject, "
+        "ON CONFLICT(division_key) DO UPDATE SET date=COALESCE(pe_divisions.date, excluded.date), "
+        "subject=excluded.subject, "
         "bill_refs=excluded.bill_refs, source_url=excluded.source_url, yes=excluded.yes, "
         "no=excluded.no, abstain=excluded.abstain, no_answer=excluded.no_answer, "
         "absent=excluded.absent, on_leave=excluded.on_leave, counts_match=excluded.counts_match, "
@@ -160,18 +252,27 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
          pe_store.dumps(own.matched_terms), own.tier, today, today))
     if not trusted:
         return key, False
+    if held and held[0] and conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1",
+                                         (key,)).fetchone():
+        # Its positions are in: a re-read that spells a name another way ('sP
+        # AZURÍN LOAYZA') would add that member a second time, as 1,015 votes
+        # re-read on 10 December 2026 did.
+        return key, True
+    if callable(members):
+        members = members(rec.get("date"))
     for c in rec["cells"]:
-        mkey = rc.resolve_member(members, c["name_raw"])
+        mkey = roster.resolve(members, c["name_raw"])
         if not mkey:
             unmatched[c["name_raw"]] = unmatched.get(c["name_raw"], 0) + 1
         conn.execute("INSERT OR REPLACE INTO pe_votes (division_key, name_raw, member_key, bancada, "
-                     "position) VALUES (?,?,?,?,?)",
-                     (key, c["name_raw"], mkey, c["bancada"], c["position"]))
+                     "position, inferred) VALUES (?,?,?,?,?,?)",
+                     (key, c["name_raw"], mkey, c["bancada"], c["position"],
+                      1 if inferred is not None and c is rec["cells"][inferred] else None))
     return key, True
 
 
 def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print,
-        redo_untrusted=False):
+        redo_untrusted=False, oldest_first=False):
     """{'files', 'votes', 'trusted', 'untrusted', 'attendance', 'attendance_ok'}, gaps, finished."""
     t0 = time.monotonic()
     page = client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120)
@@ -180,10 +281,23 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
         db.record_gap(conn, FEED, "SICR lists no record for the {0} Congress".format(period), today)
         return {}, 1, True
     tax, wl = rc.load_taxonomy(), rc.empty_watchlist()
-    members = member_index(conn)
+    members = member_index(conn, period)
+    # Votes stored before 10 December 2026 with their header unread have no
+    # date; the file they came from carries the session's.
+    dated = conn.execute(
+        "UPDATE pe_divisions SET date = (SELECT f.uploaded FROM pe_vote_files f WHERE f.url = "
+        "pe_divisions.source_url) WHERE date IS NULL AND source_url IN (SELECT url FROM pe_vote_files "
+        "WHERE uploaded IS NOT NULL)").rowcount
+    if dated:
+        log("  {0} vote(s) with an unread header dated from their file".format(dated))
+    mended = mend_totals(conn)
+    if mended:
+        log("  {0} impossible total(s) set to what the members' positions count".format(mended))
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
+    if oldest_first:
+        todo.reverse()
     log("pe-sicr-votes {0}: {1} file(s) listed, {2} to read".format(period, len(files), len(todo)))
     finished = True
     for f in todo:
@@ -208,6 +322,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
             continue
         pages = read_pdf(raw, workers)
         n_div = untrusted = 0
+        inferred = []
         for n, rec in pages:
             stats["pages"] += 1
             if not rec:
@@ -216,24 +331,35 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                 stats["attendance"] += 1
                 stats["attendance_ok"] += int(pe_sicr.adds_up(rec))
                 continue
+            if not rec.get("date"):
+                rec["date"] = f["date"]     # the header went unread: the session's own date
             key, ok = store_vote(conn, rec, n, f["url"], period, tax, wl, members, today, unmatched)
             n_div += 1
             stats["votes"] += 1
             stats["trusted" if ok else "untrusted"] += 1
             if not ok:
                 untrusted += 1
+            elif rec.get("inferred"):
+                inferred.append("{0} ({1})".format(rec["inferred"], rec.get("time") or "p{0}".format(n)))
         if untrusted:
             gaps += 1
             db.record_gap(conn, FEED, "{0}: {1} of {2} vote record(s) do not add up when read; their "
                           "totals are stored (counts_match 0), their positions are not ({3})".format(
                               f["date"], untrusted, n_div, f["url"]), today)
+        if inferred:
+            gaps += 1
+            stats["inferred"] = stats.get("inferred", 0) + len(inferred)
+            db.record_gap(conn, FEED, "{0}: {1} vote(s) trusted with one position not read but proven "
+                          "from the printed totals, stored flagged (pe_votes.inferred 1): {2} ({3})".format(
+                              f["date"], len(inferred), "; ".join(inferred[:20]), f["url"]), today)
         conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
                      "VALUES (?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET divisions=excluded.divisions, "
                      "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, today))
         conn.commit()
         stats["files"] += 1
-        log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted".format(
-            f["date"], len(pages), n_div, n_div - untrusted))
+        log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted{4}".format(
+            f["date"], len(pages), n_div, n_div - untrusted,
+            " ({0} with one position inferred)".format(len(inferred)) if inferred else ""))
     if unmatched:
         gaps += 1
         names = sorted(unmatched, key=lambda k: -unmatched[k])
@@ -256,6 +382,8 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true", help="count the listed files and stop")
     ap.add_argument("--redo-untrusted", action="store_true",
                     help="read again the files with a vote that did not add up (after a reader fix)")
+    ap.add_argument("--oldest-first", action="store_true",
+                    help="read the oldest files first (a redo's tail)")
     args = ap.parse_args(argv)
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
     if args.list:
@@ -272,13 +400,15 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     pe_store.ensure_schema(conn)
     stats, gaps, finished = run(conn, client, args.period, today, args.workers,
-                                args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted)
+                                args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted,
+                                oldest_first=args.oldest_first)
     conn.close()
-    print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted, {5} "
-          "flagged (totals only); attendance {6}, {7} adding up{8}.".format(
+    print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted ({9} with one "
+          "position inferred), {5} flagged (totals only); attendance {6}, {7} adding up{8}.".format(
               args.period, stats.get("files", 0), stats.get("pages", 0), stats.get("votes", 0),
               stats.get("trusted", 0), stats.get("untrusted", 0), stats.get("attendance", 0),
-              stats.get("attendance_ok", 0), "" if finished else "; the rest drains on later runs"))
+              stats.get("attendance_ok", 0), "" if finished else "; the rest drains on later runs",
+              stats.get("inferred", 0)))
     return 3 if gaps else 0
 
 

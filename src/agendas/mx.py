@@ -155,8 +155,12 @@ ANEXO = re.compile(r'<a href="([^"]+)"[^>]*>\s*Anexo ([A-Z0-9-]+)\s*</a>(.*?)</p
 
 def anexos(page):
     """[(code, href, title)] in the issue's order: ('O', '/Gaceta/66/...-O.html',
-    'Orden del día de la sesión ordinaria del martes 13 de octubre de 2026')."""
-    return [(code, href, text_of(rest)) for href, code, rest in ANEXO.findall(page or "")]
+    'Orden del día de la sesión ordinaria del martes 13 de octubre de 2026').
+    Links inside HTML comments are not the issue's (10 December 2026: the
+    editors hid 20210901-IV and 20230919-III-3/III-7 that way, and asking
+    for them failed every run)."""
+    page = re.sub(r"<!--.*?-->", "", page or "", flags=re.S)
+    return [(code, href, text_of(rest)) for href, code, rest in ANEXO.findall(page)]
 
 
 def _blocks(page, names):

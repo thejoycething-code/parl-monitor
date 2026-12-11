@@ -249,6 +249,82 @@ class Classification(unittest.TestCase):
             self.assertTrue(spec["areas"] and spec["why"])
 
 
+class LxvTitles(unittest.TestCase):
+    """10 December 2026: the LXV's totals pages print the letterhead in the
+    title's class and the title in a <td>; all 689 LXV votes were stored with
+    the letterhead as title."""
+
+    PAGE = ('<td><span class="Estilo61encdx">SECRETAR\u00cdA GENERAL <BR> SECRETAR\u00cdA DE SERVICIOS '
+            'PARLAMENTARIOS <BR> <b><i>Direcci\u00f3n General de Apoyo Parlamentario</i></b></span></TD>'
+            '<td class="Estilo61enex1" align="center">&nbsp;</td>'
+            '<td colspan=7 class="Estilo61enex1" align="center">DECRETO POR EL QUE SE REFORMA LA LEY '
+            'GENERAL DE SALUD, EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO</td>'
+            '<td class="textoNegro titulos">GRUPO PARLAMENTARIO</td>')
+
+    def test_letterhead_is_not_the_title(self):
+        est = mxr.parse_estadistico(self.PAGE)
+        self.assertTrue(est["title"].startswith("DECRETO POR EL QUE SE REFORMA LA LEY GENERAL DE SALUD"))
+
+    def test_shipped_titles_cover_the_lxv(self):
+        with open(mxr.RETITLE_PATH, encoding="utf-8") as handle:
+            titles = json.load(handle)["titles"]
+        self.assertEqual(len(titles), 689)
+        self.assertFalse(any(mxr.HEADER.match(t["title"]) for t in titles.values()))
+
+    def test_retitle_fixes_and_classifies_once(self):
+        conn = store()
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, title, "
+                     "positions, first_seen, last_seen) VALUES ('dip-65-9','diputados',65,9,"
+                     "'SECRETAR\u00cdA GENERAL SECRETAR\u00cdA DE SERVICIOS PARLAMENTARIOS',3,'d','d')")
+        path = watch_file("")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump({"titles": {"dip-65-9": {"title": "EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO",
+                                               "date": "2022-01-01"}}}, fh)
+        self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 1)
+        title, areas = conn.execute("SELECT title, areas FROM mx_divisions").fetchone()
+        self.assertEqual(title, "EN MATERIA DE INTERRUPCION LEGAL DEL EMBARAZO")
+        self.assertEqual(json.loads(areas), [1])
+        self.assertEqual(mxr.retitle(conn, TAX, log=lambda *a: None, watch_path=EMPTY_WATCH, path=path), 0)
+
+
+class ExtraTables(unittest.TestCase):
+    def test_lxii_extra_tables_have_their_own_numbers(self):
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla1extra2-4.php3"), 132004)
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla1ex2-4.php3"), 122004)
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla2or1-14.php3"), 211014)
+
+
+class Doubled(unittest.TestCase):
+    """10 December 2026: SITL lists dip-65-194..201 twice over."""
+
+    EST = {"total": [4, 0, 0, 0, 2, 6], "groups": {"A": [4, 0, 0, 0, 2, 6]}}
+    POS = [(1, "a", "A favor", "A"), (2, "b", "A favor", "A"), (3, "c", "Ausente", "A")] * 2
+
+    def test_doubled_lists_are_made_single(self):
+        pos, est = mxr.undouble(self.POS, self.EST)
+        self.assertEqual(len(pos), 3)
+        self.assertEqual(est["total"], [2, 0, 0, 0, 1, 3])
+        self.assertEqual(est["groups"]["A"], [2, 0, 0, 0, 1, 3])
+
+    def test_a_true_vote_is_untouched(self):
+        pos = [(1, "a", "A favor", "A"), (2, "b", "Ausente", "A")]
+        est = {"total": [1, 0, 0, 0, 1, 2], "groups": {}}
+        self.assertEqual(mxr.undouble(pos, est), (pos, est))
+
+    def test_stored_doubled_vote_is_halved_once(self):
+        conn = store()
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, favor, contra, "
+                     "abstencion, solo_asistencia, ausente, total, positions, groups, first_seen, last_seen) "
+                     "VALUES ('dip-65-194','diputados',65,194,4,0,0,0,2,6,6,'{\"A\": [4,0,0,0,2,6]}','d','d')")
+        for m, p in ((1, "A favor"), (2, "A favor"), (3, "Ausente")):
+            conn.execute("INSERT INTO mx_votes (division_key, member_key, position, party) VALUES (?,?,?,?)",
+                         ("dip-65-194", "m%d" % m, p, "A"))
+        self.assertEqual(mxr.undouble_stored(conn, log=lambda *a: None), 1)
+        self.assertEqual(tuple(conn.execute("SELECT favor, ausente, total, positions FROM mx_divisions").fetchone()),
+                         (2, 1, 3, 3))
+        self.assertEqual(mxr.undouble_stored(conn, log=lambda *a: None), 0)
+
+
 class Store(unittest.TestCase):
     def test_db_declares_and_creates_the_tables(self):
         conn = store()

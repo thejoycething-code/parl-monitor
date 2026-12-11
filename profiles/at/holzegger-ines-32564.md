@@ -58,7 +58,7 @@ The latest 20:
 ## Committees and groups (12)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 14 March 2025)** (on our ground: the equal treatment committee); Ausschuss für Konsumentenschutz (Mitglied, since 14 March 2025); Ausschuss für Konsumentenschutz (Schriftführerin, since 10 March 2026); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 14 March 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Schriftführerin, since 4 June 2025); Bildungsausschuss (Ersatzmitglied, since 14 March 2025); Kulturausschuss (Ersatzmitglied, since 14 March 2025); Sportausschuss (Ersatzmitglied, since 24 November 2025); Umweltausschuss (Mitglied, since 14 March 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Schriftführerin, since 3 June 2026).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Albanien, Nordmazedonien (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Albanien, Nordmazedonien (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

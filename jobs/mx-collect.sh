@@ -3,9 +3,14 @@
 # Chamber of Deputies (tools/mx_rollcalls.py), then the state congresses
 # (tools/mxs_collect.py).
 #
-# Called by .github/workflows/mx-weekly.yml only. Unlike the other country
-# jobs it has no Mac Mini caller: diputados.gob.mx refuses UK addresses, so
-# the Mini's jobs/mx-weekly.sh dispatches the workflow instead. The workflow
+# mini_run: commit editions profiles briefs reviews
+#
+# Called by .github/workflows/mx-weekly.yml and, since 10 December 2026, on
+# the Mac Mini by `tools/mini_run.sh mx-collect`, which jobs/mx-weekly.sh
+# queues when the Chamber answers through the Mexican in-country route
+# (docs/geo-routes.md); otherwise the Mini dispatches the workflow.
+# On the Mini (MINI_JOB=mx-collect) this script publishes the raw archive and
+# the store itself as its last step. The workflow
 # fetches the store first, then publishes the raw archive and the store in
 # its own steps (under the commit step's condition, as every store workflow
 # does) and commits the sidecars.
@@ -43,9 +48,11 @@ python3 tools/mx_rollcalls.py --budget-seconds 2400 || rc=$?
 # branch gaps-latam, tools/mx_reservas.py): the Gaceta Parlamentaria's Proyecto
 # de Acta of the sitting, tied to the vote by date and tally; robots.txt asked
 # on the runner (the hosts refuse UK addresses: unmeasured until this runs).
-# At most five minutes; exit 3 is gaps recorded; never fatal.
+# At most fifteen minutes (10 December 2026: the LXIV and LXV join, about 150
+# vote days to catch up; MX_RESERVAS_SECONDS overrides); exit 3 is gaps
+# recorded; never fatal.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/mx_reservas.py --budget-seconds 300 \
+  python3 tools/mx_reservas.py --budget-seconds "${MX_RESERVAS_SECONDS:-900}" \
     || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
 fi
 # The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
@@ -181,4 +188,10 @@ python3 tools/country_briefs.py --cc mx \
 python3 tools/country_debate_packs.py --cc mx \
   || echo "  [gap] debate packs failed for mx; last week's packs stand"
 [ "$rc" -eq 3 ] && echo "mx-rollcalls recorded gaps; keeping what it stored"
+if [ "${MINI_JOB:-}" = mx-collect ] && [ -z "${GITHUB_ACTIONS:-}" ]; then
+  # The Mini's caller: the archive before the store, both merge, never clobber.
+  python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1
+  python3 tools/db_state.py --push
+  [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
+fi
 exit 0

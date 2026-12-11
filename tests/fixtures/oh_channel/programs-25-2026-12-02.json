@@ -1,0 +1,23 @@
+{
+ "records": [
+  {
+   "id": 213117,
+   "name": "12-2-2026 Part 2",
+   "releaseDate": "2026-12-02 00:00:00",
+   "duration": 3600,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-12-2-2026-part-2"
+  },
+  {
+   "id": 213033,
+   "name": "12-2-2026",
+   "releaseDate": "2026-12-02 00:00:00",
+   "duration": 15180,
+   "isInVideoLibrary": true,
+   "isDownloadable": false,
+   "fullNameHandle": "ohio-senate-12-2-2026"
+  }
+ ],
+ "recordCount": 2
+}

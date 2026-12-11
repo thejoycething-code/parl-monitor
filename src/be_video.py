@@ -115,16 +115,21 @@ def title(meeting_, language="fr"):
     return ""
 
 
-def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720):
+def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720, relay=True):
     """[lo, hi] seconds of the meeting's MP4, re-encoded; the file is one input, picture and sound on one clock.
 
     5 December 2026: the lane's bundled ffmpeg (macOS SecureTransport) cannot agree TLS with www1.lachambre.be
     ("Unable to negotiate TLS/SSL session: -9806"); an ffmpeg built on OpenSSL can. A TLS refusal is tried
-    again with the system's ffmpeg."""
+    again with the system's ffmpeg. A recording only a GitHub runner reaches (New Jersey's) is cut there."""
     import shutil
     import subprocess
     from src.es_video import user_agent
     from src.http import ffmpeg_env
+    if relay:
+        from src import us_relay
+        if us_relay.carries(mp4):
+            us_relay.cut(mp4, lo, hi, out_path)
+            return
     pre = max(0.0, lo - 4.0)
     tail = ["-y", "-v", "error", "-user_agent", user_agent(), "-ss", "%.3f" % pre, "-i", mp4,
             "-ss", "%.3f" % (lo - pre), "-t", "%.3f" % (hi - lo), "-vf", "scale=-2:%d" % height,
@@ -134,7 +139,7 @@ def fetch_stretch(mp4, lo, hi, out_path, ffmpeg, height=720):
               if p and os.path.exists(p) and os.path.realpath(p) != os.path.realpath(ffmpeg)]
     for n, ff in enumerate([ffmpeg] + list(dict.fromkeys(others))):
         got = subprocess.run([ff] + tail, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL,
-                             env=ffmpeg_env())    # intermediates a host leaves out (config/tls): BC's archive
+                             env=ffmpeg_env(url=mp4))   # config/tls intermediates (BC); a routed host's proxy (Ohio)
         if got.returncode == 0:
             return
         if "TLS" not in got.stderr or n == len(others):

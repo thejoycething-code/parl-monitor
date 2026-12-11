@@ -1,0 +1,24 @@
+# Prince Edward Island: who held the offices the Journal names instead of a
+# person ("Hon. Premier", "Hon. Leader of the Opposition", "Leader of the
+# Third Party"), for src/ingest/prov_pe_journal.py. Dated from public records
+# (11 December 2026): `from` inclusive, `to` exclusive. A day not covered
+# leaves the office unknown; nothing is guessed.
+#   Premier: the Executive Council's list of premiers.
+#   Leader of the Opposition: Jamie Fox 15 Oct 2015 to 20 Oct 2017 (interim
+#   PC leader); James Aylward 20 Oct 2017 to the 23 April 2019 election;
+#   Peter Bevan-Baker from then to the 3 April 2023 election.
+#   Leader of the Third Party: Peter Bevan-Baker (Green) from the 4 May 2015
+#   election to 23 April 2019; Robert Mitchell (interim Liberal leader) from
+#   then to September 2019, when Sonny Gallant succeeded him (left open:
+#   the Journals read end in July 2019).
+roles:
+  premier:
+    - {from: 2015-02-23, to: 2019-05-09, name: Wade MacLauchlan}
+    - {from: 2019-05-09, to: 2025-02-21, name: Dennis King}
+  leader_of_the_opposition:
+    - {from: 2015-10-15, to: 2017-10-20, name: Jamie Fox}
+    - {from: 2017-10-20, to: 2019-04-23, name: James Aylward}
+    - {from: 2019-04-23, to: 2023-04-03, name: Peter Bevan-Baker}
+  leader_of_the_third_party:
+    - {from: 2015-05-04, to: 2019-04-23, name: Peter Bevan-Baker}
+    - {from: 2019-04-23, to: 2019-09-01, name: Robert Mitchell}

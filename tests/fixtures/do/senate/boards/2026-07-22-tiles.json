@@ -1,0 +1,146 @@
+{
+ "source": "https://www.youtube.com/watch?v=WPAKY8C2yNg",
+ "about": "The 28 boards of 22 July 2026 as read for PR 956 (G Si, R No, Y not voted, . absent, ? unreadable), tile order row by row.",
+ "boards": [
+  {
+   "t": 201,
+   "tiles": "G.G...GG..GG.R.GGGGG..GGG..GRGR.",
+   "read_as": "sen/2026-07-22/126/001"
+  },
+  {
+   "t": 432,
+   "tiles": "G.G...GG..GG.G.GGGGG..GGG..GYYR?",
+   "read_as": "sen/2026-07-22/126/002"
+  },
+  {
+   "t": 516,
+   "tiles": "G.GG..RR..GG.G.GGGGG..GGG..GRRRG",
+   "read_as": "sen/2026-07-22/126/003"
+  },
+  {
+   "t": 1347,
+   "tiles": "G.GG..GGG.GG.G.GRGGG.GGGGR.GGGGG",
+   "read_as": "sen/2026-07-22/126/004"
+  },
+  {
+   "t": 2107,
+   "tiles": "G.GG..GGG.GGGG.GGGGG.GGGGG.GRRRG",
+   "read_as": "sen/2026-07-22/126/005"
+  },
+  {
+   "t": 3317,
+   "tiles": "G.GG..GGG.GGGG.GRGGG.GGGGG.GRRRG",
+   "read_as": "sen/2026-07-22/126/006"
+  },
+  {
+   "t": 3495,
+   "tiles": "G.GG..GGG.GGGG.GYGGG.GGGGG.GGGYG",
+   "read_as": "sen/2026-07-22/126/007"
+  },
+  {
+   "t": 7205,
+   "tiles": "R.RR..RRR.RRRRYRRRRRRRRGRRRGGGGG",
+   "read_as": "sen/2026-07-22/126/008"
+  },
+  {
+   "t": 7697,
+   "tiles": "R.RR..RRR.RRRRRRRRRRRRRRRRRGGGGR",
+   "read_as": "sen/2026-07-22/126/009"
+  },
+  {
+   "t": 8803,
+   "tiles": "R.RR..RRR.RRRRRRRRRGRRRRRRRG.RRG",
+   "read_as": "sen/2026-07-22/126/010"
+  },
+  {
+   "t": 11330,
+   "tiles": "R.RR..RGR.RRRRGGRRRRRRRRRRRGGGGG",
+   "read_as": "sen/2026-07-22/126/011"
+  },
+  {
+   "t": 11765,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGRRRG",
+   "read_as": "sen/2026-07-22/126/012"
+  },
+  {
+   "t": 13943,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGRRRR",
+   "read_as": "sen/2026-07-22/126/013"
+  },
+  {
+   "t": 13988,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGYYYG",
+   "read_as": "sen/2026-07-22/126/014"
+  },
+  {
+   "t": 14028,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/015"
+  },
+  {
+   "t": 14057,
+   "tiles": "G.GG..YGG.GGGGGYGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/016"
+  },
+  {
+   "t": 14489,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/017"
+  },
+  {
+   "t": 14535,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/018"
+  },
+  {
+   "t": 14579,
+   "tiles": "G.GG..GGG.GGGGRGGGGGGGGGGGGGRRRG",
+   "read_as": "sen/2026-07-22/126/019"
+  },
+  {
+   "t": 14629,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/020"
+  },
+  {
+   "t": 14674,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/021"
+  },
+  {
+   "t": 14715,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/022"
+  },
+  {
+   "t": 14752,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/023"
+  },
+  {
+   "t": 14798,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGGGGG",
+   "read_as": "sen/2026-07-22/126/024"
+  },
+  {
+   "t": 15034,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGYYYG",
+   "read_as": "sen/2026-07-22/127/001"
+  },
+  {
+   "t": 15093,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGRRRG",
+   "read_as": "sen/2026-07-22/127/002"
+  },
+  {
+   "t": 15395,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGYYRG",
+   "read_as": "sen/2026-07-22/127/003"
+  },
+  {
+   "t": 15430,
+   "tiles": "G.GG..GGG.GGGGGGGGGGGGGGGGGGYYRR",
+   "read_as": "sen/2026-07-22/127/004"
+  }
+ ]
+}

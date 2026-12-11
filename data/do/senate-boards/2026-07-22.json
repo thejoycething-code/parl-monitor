@@ -2,7 +2,7 @@
  "source": "https://www.youtube.com/watch?v=WPAKY8C2yNg",
  "date": "2026-07-22",
  "read_on": "2026-12-05",
- "method": "The Senate's electronic vote board as broadcast: one photo tile per seat with a coloured bar (green Sí, red No, yellow not voted when the board closed, greyed absent). The board shows no names. Tiles were named from on-screen name captions when senators spoke, from acta 0126's late-arrival times against when each tile went live, and by elimination. The last 8 tiles were named on 7 December 2026 by comparing them with the senators' photos in Diario Libre's 2024 election coverage (\"nuevos rostros del Senado\", 22 May 2024, and the 7 July 2025 piece on doctors in the Senate): seven by face, Lama Pérez by face and elimination. Only tiles named with high or medium confidence are listed; no tile is unnamed.",
+ "method": "The Senate's electronic vote board as broadcast: one photo tile per seat with a coloured bar (green Sí, red No, yellow not voted when the board closed, greyed absent). The board shows no names. Tiles were named from on-screen name captions when senators spoke, from acta 0126's late-arrival times against when each tile went live, and by elimination. The last 8 tiles were named on 7 December 2026 by comparing them with the senators' photos in Diario Libre's 2024 election coverage (\"nuevos rostros del Senado\", 22 May 2024, and the 7 July 2025 piece on doctors in the Senate): seven by face, one by face and elimination. On 10 December 2026 the 29 April 2025 sitting, where Tineo Núñez was excused all day, showed that he and Lama Pérez had been taken for each other; corrected here. Only tiles named with high or medium confidence are listed; no tile is unnamed.",
  "boards": {
   "sen/2026-07-22/126/001": {
    "video_time": "0:03:21",
@@ -41,9 +41,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -71,9 +71,9 @@
      "confidence": "high"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -147,9 +147,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -177,9 +177,9 @@
      "confidence": "high"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -253,9 +253,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -283,9 +283,9 @@
      "confidence": "high"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -374,9 +374,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -409,9 +409,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -510,9 +510,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -545,9 +545,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -646,9 +646,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -681,9 +681,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -782,9 +782,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -812,9 +812,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -911,9 +911,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Milciades Aneudy Ortiz Sajiun",
@@ -951,9 +951,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1059,9 +1059,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1104,9 +1104,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1210,9 +1210,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1255,9 +1255,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1356,9 +1356,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1401,9 +1401,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "NO",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1507,9 +1507,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1552,9 +1552,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1658,9 +1658,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1703,9 +1703,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1809,9 +1809,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1854,9 +1854,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -1949,9 +1949,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -1994,9 +1994,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2095,9 +2095,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2135,9 +2135,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2244,9 +2244,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2289,9 +2289,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2395,9 +2395,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2440,9 +2440,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2546,9 +2546,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2591,9 +2591,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2697,9 +2697,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2742,9 +2742,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2848,9 +2848,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -2893,9 +2893,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -2999,9 +2999,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3044,9 +3044,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3150,9 +3150,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3195,9 +3195,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3301,9 +3301,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3346,9 +3346,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3452,9 +3452,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3497,9 +3497,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3592,9 +3592,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3637,9 +3637,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3743,9 +3743,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3788,9 +3788,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",
@@ -3888,9 +3888,9 @@
      "confidence": "high"
     },
     {
-     "name": "Pedro Antonio Tineo Núñez",
+     "name": "Andrés Guillermo Lama Pérez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Gustavo Lara Salazar",
@@ -3933,9 +3933,9 @@
      "confidence": "medium"
     },
     {
-     "name": "Andrés Guillermo Lama Pérez",
+     "name": "Pedro Antonio Tineo Núñez",
      "position": "SI",
-     "confidence": "medium"
+     "confidence": "high"
     },
     {
      "name": "Secundino Velázquez Pimentel",

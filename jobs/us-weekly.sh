@@ -99,11 +99,12 @@ fi
 # The GitHub-only states (tools/us_states_github.py): which of their hosts
 # this machine can reach decides whether the step runs here or on GitHub.
 GH_STATES="nj,ma,mi"
+source tools/geo_curl.sh   # in-country routes for the reachability checks (docs/geo-routes.md)
 gh_states_reach() {
   local u
   for u in https://pub.njleg.gov/votes/ https://malegislature.gov/robots.txt \
            https://www.legislature.mi.gov/Home/AutomatedDataCollectionPolicy; do
-    curl -fsS -o /dev/null -m 20 -A "$UA" "$u" 2>/dev/null || return 1
+    geo_curl -fsS -o /dev/null -m 30 -A "$UA" "$u" 2>/dev/null || return 1
   done
 }
 gh_states_half() {
@@ -181,7 +182,9 @@ NEED_STATES=false
 # How the GitHub-only states go this week: here (inline), done by GitHub's
 # half (github), or not at all (skipped, a [gap] line said why).
 GH_STATES_MODE=inline
-if ! curl -fsS -o /dev/null -m 30 -A "$UA" "$SENATE_MENU" 2>/dev/null; then
+# senate.gov refuses UK addresses (Akamai "Access Denied") and answers a US
+# exit (10 December 2026): with the US route up the Senate half runs here.
+if ! geo_curl -fsS -o /dev/null -m 45 -A "$UA" "$SENATE_MENU" 2>/dev/null; then
   echo "senate.gov refuses this machine; asking GitHub for the Senate half"
   SENATE_ARGS=(--no-senate)
   NEED_SENATE=true

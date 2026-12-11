@@ -74,6 +74,14 @@ fi
 # mcp-sync stopped with "PM_SYNC_DSN is not set" on 23 and 24 November.
 # set -a exports whatever the file sets, in either format.
 if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi
+# In-country routes (docs/geo-routes.md; Chris, 10 December 2026): start the Tor
+# exits config/geo_routes.yaml names and export GEO_PROXY_<CC> for those that are up.
+# No tor installed, or GEO_ROUTES=0: nothing changes and routed hosts fail as before.
+if [ "${GEO_ROUTES:-1}" = 1 ] && [ -x "$CLONE/tools/geo_tor.sh" ] && command -v tor >/dev/null 2>&1; then
+  mkdir -p "$RUNNER/logs"
+  (cd "$CLONE" && tools/geo_tor.sh ensure) >>"$RUNNER/logs/geo-tor.log" 2>&1 || true
+  eval "$(cd "$CLONE" && tools/geo_tor.sh env | sed 's/^/export /')"
+fi
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
 STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
@@ -222,7 +230,7 @@ fi
 #     files) is staged in ~/runner/collect-stage/<job>/. Nothing is
 #     committed or published from the lane.
 #   SAVE: then this run carries on as a writer with COLLECT_PHASE=save and
-#     JOB_TIMEOUT=COLLECT_SAVE_TIMEOUT (2700 s): the lock, the latest store,
+#     JOB_TIMEOUT=COLLECT_SAVE_TIMEOUT (5400 s): the lock, the latest store,
 #     and tools/collect_save.sh in place of the job: merge every staged
 #     change, publish the raw archive and the store, commit. Minutes under
 #     the lock instead of hours.
@@ -313,7 +321,10 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         export COLLECT_RC
         export COLLECT_PHASE=save
         export COLLECT_JOB_TIMEOUT="$JOB_TIMEOUT"
-        JOB_TIMEOUT="${COLLECT_SAVE_TIMEOUT:-2700}"
+        # Ninety minutes, not 45 (11 December 2026): a save with tens of thousands
+        # of raw files to place was killed at 2,700 s as its store uploaded, and
+        # the next, with the same files and more, would have been too.
+        JOB_TIMEOUT="${COLLECT_SAVE_TIMEOUT:-5400}"
         export JOB_TIMEOUT
         echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB: save phase (JOB_TIMEOUT ${JOB_TIMEOUT}s)" ;;
     esac
@@ -949,6 +960,13 @@ if ! git diff --cached --quiet; then
   echo "  pushed $(git rev-parse --short HEAD)"
 else
   echo "  nothing to commit"
+fi
+# A save's stages are retired only now, with the store's sidecar on main
+# (tools/collect_save.sh): a power cut before this leaves them to apply again.
+if [ "${COLLECT_PHASE:-}" = save ] && [ -n "${COLLECT_STAGE:-}" ] && [ -f "$COLLECT_STAGE/.published" ] \
+    && [ -z "$store_unpublished" ]; then
+  rm -f "$COLLECT_STAGE/.published"
+  python3 tools/collect_stage.py done || echo "  save: stages not retired (they apply again harmlessly)"
 fi
 
 # 4a. A store that was not published fails the run now that the raw

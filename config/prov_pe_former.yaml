@@ -1,0 +1,30 @@
+# Members who sat on days whose Hansard prints no member list and who left
+# before any stored cover named them, so the stored cover nearest the day
+# (prov_store.cover_members_on) misses them and their roll-call surnames go
+# unresolved. Each entry replaces the stored holder of its riding on days
+# from `from` (inclusive) to `to` (exclusive). Checked 11 December 2026.
+members:
+  # Premier; elected 2023 general election; resigned as Premier and MLA
+  # February 2025. Seat won by Kent Dollar (PC) at the 12 August 2025
+  # by-election. https://en.wikipedia.org/wiki/2025_Brackley-Hunter_River_provincial_by-election
+  - key: dennis-king
+    name: Dennis King
+    given: Dennis
+    surname: King
+    riding: Brackley-Hunter River
+    party: PC
+    legislature: 67
+    from: "2023-04-03"
+    to: "2025-02-21"
+  # Resigned 11 February 2025 (federal candidacy). Seat won by Carolyn
+  # Simpson (Liberal) at the 12 August 2025 by-election.
+  # https://en.wikipedia.org/wiki/2025_Charlottetown-Hillsborough_Park_provincial_by-election
+  - key: natalie-jameson
+    name: Natalie Jameson
+    given: Natalie
+    surname: Jameson
+    riding: Charlottetown-Hillsborough Park
+    party: PC
+    legislature: 67
+    from: "2023-04-03"
+    to: "2025-02-11"

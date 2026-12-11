@@ -7,12 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (86)
 
 Recorded positions (86): “Afirmativo” 56, “Abstención” 15, “En Contra” 15.
 By area (every vote): abortion: “Afirmativo” 14, “En Contra” 1; sex-based rights: “En Contra” 3, “Afirmativo” 2; parental rights and education: “Afirmativo” 14, “En Contra” 3; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; religious freedom: “Afirmativo” 13, “En Contra” 7; marriage and family: “Afirmativo” 22, “En Contra” 7, “Abstención” 5; prostitution and trafficking: “Abstención” 9, “Afirmativo” 3, “En Contra” 1; organ donation: “Abstención” 1, “Afirmativo” 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -26,7 +27,7 @@ The latest 20:
 | 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
 | 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
 | 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 | marriage and family |
+| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 Nov 2011 | Abstención | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
 | 29 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 | abortion |
 | 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 1° y 2°, salvo el numeral 3 del artículo 1° | abortion |

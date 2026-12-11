@@ -315,12 +315,14 @@ ADDED_COLUMNS = (
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
     vote_intern.run_schema(conn, SCHEMA)
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:
             conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
+    votes_set_aside.ensure_schema(conn, 'be')
     conn.commit()
     return conn
 

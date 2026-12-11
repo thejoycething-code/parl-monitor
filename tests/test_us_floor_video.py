@@ -2,6 +2,7 @@
 (src/us_floor_video.py, src/file_clips.us_heard_floor), on replies read 7 December 2026."""
 
 import datetime
+import json
 import os
 import unittest
 
@@ -265,6 +266,160 @@ class ConnecticutRhodeIslandArkansasHouse(unittest.TestCase):
         self.assertEqual("us-ar-house", fc.named_country("clip Jo Smith in the Arkansas House on 14 April"))
         for cc in ("us-ct-sen", "us-ct-house", "us-ri-sen", "us-ri-house", "us-ar-house"):
             self.assertIn(cc, uv.HOUSES)
+
+
+class MassachusettsNebraska(unittest.TestCase):
+    """Session lists read through a GitHub runner (src/us_relay.py); pages of 10 December 2026."""
+
+    def ma(self, url):
+        if url.startswith("https://malegislature.gov/Events/Sessions/List/"):
+            return read("ma-list-excerpt.html")
+        if url.endswith("/Detail/7751"):
+            return read("ma-session-7751.html")
+        raise OSError("404 " + url)
+
+    def test_ma_sessions_by_chamber(self):
+        page = read("ma-list-excerpt.html")
+        self.assertEqual(["/Events/Sessions/Detail/7751"], uv.ma_events(page, "us-ma-sen"))
+        self.assertEqual(["/Events/Sessions/Detail/7752", "/Events/Sessions/Detail/7753"],
+                         uv.ma_events(page, "us-ma-house"))
+
+    def test_ma_parts_in_order(self):
+        got = uv.sitting("us-ma-sen", datetime.date(2026, 7, 23), get=self.ma)
+        self.assertEqual(["Senate Session of July 23, 2026 (Part %d)" % n for n in range(1, 6)], [t for _u, _s, t in got])
+        self.assertTrue(got[0][0].endswith("/Senate/July/23Session%20072326%20%28Caption%29%20PT-1.mp4"))
+        self.assertEqual(5671.0, got[0][1])
+
+    def test_ma_a_day_on_a_later_days_page(self):
+        self.assertIn("/07-22-2026/07-24-2026", uv.ma_list_url(datetime.date(2026, 7, 22)))
+        self.assertEqual(["Senate Session of July 22, 2026"],
+                         [t for _u, _s, t in uv.sitting("us-ma-sen", datetime.date(2026, 7, 22), get=self.ma)])
+
+    def test_nebraska(self):
+        got = uv.sitting("us-ne", datetime.date(2026, 4, 9), get=lambda u: read("ne-20260409.json"))
+        self.assertEqual(["Legislative Morning Session", "Legislative Afternoon Session"], [t for _u, _s, t in got])
+        self.assertTrue(got[0][0].endswith("/50030201/master.m3u8"))
+        self.assertEqual([], uv.sitting("us-ne", datetime.date(2026, 4, 8), get=lambda u: read("ne-20260409.json")))
+
+    def test_nebraska_the_thanked_senator_is_not_the_one_called(self):      # 9 April 2026
+        from src import es_youtube as yt
+        ws = said("Thank you, Mr. President. Thank you, Senator Storm. Senator Kauth, you're recognized to speak. "
+                  + "I rise in support of this bill. " * 20 + "Thank you, Senator Kauth. Senator Von Gillern, "
+                  + "you are recognized to speak. " + "I do too. " * 20)
+        mark = uv.marker("us-ne")
+        self.assertEqual([], yt.turns_en(ws, "Jared Storm", marker=mark))
+        self.assertEqual(1, len(yt.turns_en(ws, "Kathleen Kauth", marker=mark)))
+        self.assertEqual(1, len(yt.turns_en(ws, "Brad von Gillern", marker=mark)))
+
+    def test_massachusetts_and_new_jersey_chairs(self):       # heard 11 December 2026
+        from src import es_youtube as yt
+        for cc, text, yes, no in (
+                ("us-ma-house", "Court officers will clear the aisles. Mr. Cusack of Braintree. Thank you, Madam "
+                 "Speaker, and through you. " + "This measure recognizes the need. " * 20 + "Thank you, Madam Speaker. "
+                 "Thank you, Mr. Cusack. The chair recognizes Ms. Gregoire of Marlboro. Thank you, Madam Speaker. "
+                 + "This is a good bill. " * 20, ("Mark Cusack", "Danielle Gregoire"), ("Anne Need",)),
+                ("us-ma-sen", "Thank you, Senator Brady. Senator Fattman. Thank you, Madam President. "
+                 + "I rise to oppose it. " * 20, ("Ryan Fattman",), ("Michael Brady",)),
+                ("us-nj-sen", "Senator Stack, why do you rise? Thank you, Senate President. " + "On the desk is a list. "
+                 * 20 + "Thank you, Senator Stack. Senator Johnson. Thank you, Senate President. " + "It is good. " * 20,
+                 ("Brian Stack", "Gordon Johnson"), ("Nicholas Scutari",))):
+            ws, mark = said(text), uv.marker(cc)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name, marker=mark)), name)
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
+
+    def test_colorado_and_new_mexico_chairs(self):       # heard 11 December 2026
+        from src import es_youtube as yt
+        for cc, text, yes, no in (
+                ("us-co-sen", "The ayes have it. Senator Bridges. Thank you, Madam Chair. " + "The bill says no loans. " * 20
+                 + "Senator Wallace. Thank you Mr. President. " + "The committee had a bill. " * 20,
+                 ("Jeff Bridges", "Angela Wallace"), ()),
+                ("us-nm-sen", "Thank you, Senator Pope. Senator Figueroa. Thank you, Mr. President. " + "I also rise. " * 20
+                 + "Let's please welcome them. Senator Padilla. I thank you very much, Mr. President. " + "It is good. " * 20,
+                 ("Natalie Figueroa", "Michael Padilla"), ("Harold Pope",))):
+            ws, mark = said(text), uv.marker(cc)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name, marker=mark)), name)
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
+
+    def test_the_member_thanked_is_not_the_one_called(self):
+        from src import es_youtube as yt
+        rest = "This bill is a good one. " * 20
+        for text, yes, no in (
+                ("Thank you, Senator Storm. Senator Kauth, you're recognized. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("thank you senator storm senator kauth you're recognized " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("Thank you. Senator Kauth, you're recognized. " + rest, ("Kathleen Kauth",), ()),
+                ("thank you senator kauth you're recognized " + rest, ("Kathleen Kauth",), ()),
+                ("Thank you, Senator Storm. The chair recognizes Senator Kauth. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("Senator Kauth, you're recognized. Thank you, Senator Storm. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                # Arkansas and Iowa, as heard
+                ("Representative Shad Pierce, what purpose? Announcement. You're recognized. " + rest, ("Shad Pierce",), ()),
+                ("Welcome to the Senate, Calla. Chair recognizes the Senator from Hardin, Senator Sweeney. " + rest,
+                 ("Annette Sweeney",), ())):
+            ws = said(text)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name)), text[:60])
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name), text[:60])
+
+    def test_oregon(self):
+        from src import es_youtube as yt
+        rows = [{"title": t, "startDateTime": "2026-02-18 " + h, "status": st, "videoDownload": "https://m/%s.mp4" % n}
+                for n, (t, h, st) in enumerate((("House Chamber Convenes 02/18/2026 1:00 PM", "13:00:00", "published"),
+                                                ("House Chamber Convenes 02/18/2026 10:00 AM", "10:00:00", "published"),
+                                                ("House Chamber Convenes 02/18/2026 4:00 PM", "16:00:00", "upcoming"),
+                                                ("House Committee On Rules 02/18/2026", "08:00:00", "published")))]
+        asked = []
+
+        def search(body):
+            asked.append(json.loads(body))
+            return json.dumps({"errors": {"hasError": False}, "data": rows})
+        day = datetime.date(2026, 2, 18)
+        self.assertEqual(["https://m/1.mp4", "https://m/0.mp4"], [u for u, _s, _t in uv.or_sitting("us-or-house", day, search)])
+        self.assertEqual([], uv.or_sitting("us-or-sen", day, search))
+        self.assertEqual("2026-02-18 00:00:00", asked[0]["startDateTime"])
+        with self.assertRaises(OSError):
+            uv.or_sitting("us-or-sen", day, lambda b: '{"errors": {"hasError": true, "message": "no"}}')
+        self.assertEqual("https://m-download.invintus.com/4879615486/ab12_audio.mp3",
+                         uv.hear_url("https://m-download.invintus.com/4879615486/ab12.mp4"))
+        ws = said("Thank you, Representative Wise. Further courtesies, Representative Scharf. Thank you, Mr. Speaker. "
+                  + "I rise today to recognize it. " * 20)
+        self.assertEqual(1, len(yt.turns_en(ws, "Anna Scharf", marker=uv.marker("us-or-house"))))
+        self.assertEqual([], yt.turns_en(ws, "Gina Wise", marker=uv.marker("us-or-house")))
+        ws = said("Additional courtesies recognized. Senator Weber. Good morning and thank you, Mr. President. "
+                  + "February is a month. " * 20)
+        self.assertEqual(1, len(yt.turns_en(ws, "Suzanne Weber", marker=uv.marker("us-or-sen"))))
+        self.assertEqual("us-or-sen", fc.named_country("clip Jo Smith in the Oregon Senate on 18 February"))
+
+    def test_new_jersey(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return read("nj-assembly-2026.json")
+        got = uv.sitting("us-nj-asm", datetime.date(2026, 10, 29), get=get)
+        self.assertEqual([uv.NJ_MEDIA + "2026/A/1029-0100PM-S0-1.mp4/playlist.m3u8"], [u for u, _s, _t in got])
+        self.assertTrue(asked[0].endswith("/getCommitteeParams/A/2026"))
+        self.assertTrue(uv.nj_list_url("us-nj-sen", datetime.date(2027, 1, 9)).endswith("/S/2026"))
+        self.assertEqual([], uv.sitting("us-nj-asm", datetime.date(2026, 2, 24), get=get))     # sound only that day
+        self.assertIn("S0-1_360p.mp4/", uv.hear_url(got[0][0]))
+        self.assertEqual("us-nj-asm", fc.named_country("clip Jo Smith in the New Jersey Assembly on 29 October"))
+
+    def test_listed_through_the_relay(self):
+        from unittest import mock
+        from src import us_relay
+        url = uv.ne_day_url(datetime.date(2026, 4, 9))
+        with mock.patch.object(us_relay, "fetch", return_value={url: read("ne-20260409.json")}) as f:
+            self.assertEqual(2, len(uv.sitting("us-ne", datetime.date(2026, 4, 9))))
+        f.assert_called_once_with([url], "")
+
+    def test_named_and_warned(self):
+        self.assertEqual("us-ma-sen", fc.named_country("clip Cindy Friedman in the Massachusetts Senate on 23 July"))
+        self.assertEqual("us-ma-house", fc.named_country("clip Aaron Michlewitz in the Massachusetts House on 29 July"))
+        self.assertEqual("us-ne", fc.named_country("clip John Cavanaugh in the Nebraska Legislature on 9 April"))
+        self.assertIn("political", fc.terms_warning(fc.sources()["us-ne"]))
 
 
 if __name__ == "__main__":

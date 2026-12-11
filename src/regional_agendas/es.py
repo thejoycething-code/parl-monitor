@@ -9,7 +9,7 @@ calendar of the period (a booked date with no order of the day yet is one
 'to be announced' item). Region codes are tools/es_regions.py's
 (src/es_regions_store.PARLIAMENTS), so the renderer can join the two.
 
-Read (seven), all HTML or CSV, robots.txt read first, honest user agent:
+Read (eight), all HTML or CSV, robots.txt read first, honest user agent:
 
   an  Parlamento de Andalucía: the weekly agenda (agendasemanal.do?id=N,
       every sitting with its numbered initiatives, '13-26/PNLC-000012') and
@@ -40,13 +40,19 @@ Read (seven), all HTML or CSV, robots.txt read first, honest user agent:
       page loads (/fileadmin/_DMZMedia/comunicacion/web/varios/calendario.csv).
   cb  Parlamento de Cantabria: /agenda-semana?date=YYYY-MM-DD, one page a
       week with each sitting's order of the day inline.
+  pv  Parlamento Vasco (11 December 2026), through the Spanish in-country
+      route (www.legebiltzarra.eus answers only from inside Spain): the
+      agenda "de hoy en adelante" (one page: every sitting convened and the
+      plenary and control days programmed for the period), and the page of
+      each sitting that has an order of the day, with its expedientes
+      ('13/09/02/02/00014').
 
 Not read (each says why on every run): Madrid (Sucuri firewall), Galicia
 (Akamai 403), Navarra (Cloudflare challenge), Asturias (a "Voight-Kampff"
 browser test since October 2026), Castilla-La Mancha (the agenda is an
 iframe of /web2/paginas/calendario.php, which robots.txt disallows), Murcia
-and Extremadura (robots.txt disallows everything), País Vasco and Illes
-Balears (no answer from the laptop), La Rioja (the plenary calendar is an
+and Extremadura (robots.txt disallows everything), Illes Balears (no
+answer), La Rioja (the plenary calendar is an
 encrypted PDF, the iCal export answers 500 and session pages carry the
 attendance, not an order of the day).
 
@@ -73,7 +79,7 @@ from src.http import FetchError
 CC = "es"
 TAXONOMIES = (("taxonomy-es.yaml", "es"),)
 CATALAN = "taxonomy-ca.yaml"     # tools/es_regions.TAXONOMY_CA, the same list
-THROTTLES = {"www.parcan.es": 3.0}
+THROTTLES = {"www.parcan.es": 3.0, "www.legebiltzarra.eus": 2.0}
 FEED = ra.feed(CC)
 
 MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -931,6 +937,93 @@ def read_cb(client, ctx):
                          source="weekly agenda with orders of the day", gaps=gaps)
 
 
+# --- País Vasco ------------------------------------------------------------------------
+
+PV = "https://www.legebiltzarra.eus"
+PV_LIST = PV + "/agenda/c_agenda_enadelante.html"
+PV_MAX_SITTINGS = 30
+
+
+def parse_pv_list(page):
+    """[{dated, time, body, url, agenda}] of the sittings on the agenda from
+    today on; a sitting called off ('DESCONVOCADA') is left out."""
+    out = []
+    for day in re.split(r'class="calendario"', no_comments(page))[1:]:
+        when = re.search(r"<h2>[^<]*?(\d\d)\.(\d\d)\.(\d{4})</h2>", day)
+        if not when:
+            continue
+        for entry in re.split(r'class="agenda-item"', day)[1:]:
+            head = re.search(r'class="agenda-hora">\s*(\d{1,2}:\d\d)?(?:&nbsp;|\s)*'
+                             r'<a href="([^"]+)">(.*?)</a>', entry, re.S)
+            if not head:
+                continue
+            name = text(head.group(3)).strip(" .")
+            if not is_business_body(name) or "(visita)" in name.lower() or \
+                    re.search(r"\bDESCONVOCAD[AO]\b|\bSUSPENDID[AO]\b", text(entry)):
+                continue
+            out.append({"dated": "-".join(reversed(when.groups())), "time": head.group(1),
+                        "body": body_name(re.sub(r"\s*\(comisi[óo]n\)$", "", name, flags=re.I)),
+                        "name": re.sub(r"\s*\(comisi[óo]n\)$", "", name, flags=re.I),
+                        "url": urllib.parse.urljoin(PV_LIST, head.group(2)),
+                        "agenda": "Orden del d" in entry})
+    return out
+
+
+def _pv_item(s, business, order, detail=None, reference=None, url=None):
+    return ra.item(s["dated"], business, s["body"], s["time"], order,
+                   "{0}:{1}".format(mid(s["dated"], s["body"]), (s["time"] or "").replace(":", "")),
+                   detail=detail, reference=reference, url=url or PV_LIST)
+
+
+def parse_pv_sitting(page, s):
+    """The points of one sitting's page, less the minutes, any other
+    business and a point put off ('POSPUESTO')."""
+    items = []
+    for block in re.split(r'<p class="bloque_subrayado">', page or "")[1:]:
+        head = re.match(r"\s*-\s*(.*?)(\d{1,2})\.\s*(.*?)</p>(.*)", block, re.S)
+        if not head:
+            continue
+        moved, n, kind, rest = text(head.group(1)), int(head.group(2)), text(head.group(3)), head.group(4)
+        lines = [text(x) for x in re.findall(r'<p class="bloque_indentado">(.*?)</p>', rest, re.S)]
+        what = re.sub(r"\s*\(\d+(?:\\\d+){4}\)$", "", lines[0]) if lines else ""
+        if "POSPUEST" in moved.upper() or kind.lower() == "acta" or \
+                re.match(r"ruegos y preguntas", what, re.I):
+            continue
+        ref = re.search(r"P5_NUM_EXPE_5:(\d+(?:\\\d+){4})", rest)
+        ref = ref.group(1) if ref else None
+        link = (PV + "/ords/f?p=CTP:EXPEDIENTES_INFORME::::SESSION:RESETBRCRMB,P5_NUM_EXPE_1,"
+                "P5_NUM_EXPE_2,P5_NUM_EXPE_3,P5_NUM_EXPE_4,P5_NUM_EXPE_5:Y," +
+                ref.replace("\\", ",") + "&p_lang=es") if ref else None
+        business = "{0}. {1}".format(kind.rstrip("."), what) if what else kind
+        items.append(_pv_item(s, business, n, detail=". ".join([business] + lines[1:]),
+                              reference=ref.replace("\\", "/") if ref else None, url=link))
+    return items
+
+
+def read_pv(client, ctx):
+    page = fetch(client, PV_LIST, "pv-agenda")
+    if 'class="calendario"' not in page:
+        return ra.RegionRead([], [], gaps=["País Vasco agenda: no day on the page"])
+    sittings = [s for s in parse_pv_list(page) if ctx.in_window(s["dated"])]
+    items, gaps, read = [], [], 0
+    for s in sittings:
+        got = []
+        if s["agenda"] and read < PV_MAX_SITTINGS and not ctx.out_of_time():
+            read += 1
+            try:
+                got = parse_pv_sitting(fetch(client, s["url"], "pv-" + ra.slug(
+                    s["dated"] + "-" + s["body"], 60)), s)
+            except FetchError as e:
+                gaps.append("País Vasco order of the day {0} {1}: {2}".format(
+                    s["dated"], s["body"], str(e.cause)[:120]))
+        items += got or [_pv_item(s, "" if s["body"] != "Pleno" or "control" not in s["name"].lower()
+                                  else "Pleno de control", 1)]
+    return ra.RegionRead(items, [] if gaps else [ra.window(ctx.today, ctx.until)],
+                         source="agenda de hoy en adelante, with orders of the day",
+                         note="{0} sitting(s); read through the Spanish in-country route".format(
+                             len(sittings)), gaps=gaps)
+
+
 # --- the seventeen ----------------------------------------------------------------------
 
 REGIONS = {
@@ -952,9 +1045,7 @@ REGIONS = {
                     note="parlamentodegalicia.gal (and .es) answer Akamai 403 'Access Denied' on "
                          "every path, robots.txt included"),
     "cl": ra.region("Castilla y León", reader=read_cl),
-    "pv": ra.region("País Vasco", status="no-route",
-                    note="legebiltzarra.eus does not answer from the laptop (connect timeout, 12, 16 "
-                         "and 23 October 2026); re-probe from GitHub's runners"),
+    "pv": ra.region("País Vasco", reader=read_pv),
     "cn": ra.region("Canarias", reader=read_cn),
     "cm": ra.region("Castilla-La Mancha", status="blocked",
                     note="the agenda is an iframe of /web2/paginas/calendario.php and robots.txt "
@@ -963,8 +1054,9 @@ REGIONS = {
                     note="asambleamurcia.es robots.txt: 'Disallow: /' for every agent"),
     "ar": ra.region("Aragón", reader=read_ar),
     "ib": ra.region("Illes Balears", status="no-route",
-                    note="parlamentib.es does not answer from the laptop (connect timeout, 12, 16 and "
-                         "23 October 2026); re-probe from GitHub's runners"),
+                    note="parlamentib.es does not answer from the UK or through the Spanish route "
+                         "(connect timeout, October and 10 December 2026); the Govern's open-data "
+                         "catalogue holds nothing of the Parlament's"),
     "ex": ra.region("Extremadura", status="blocked",
                     note="asambleaex.es robots.txt: 'Disallow: /' for every agent (Crawl-delay 60)"),
     "as": ra.region("Asturias", status="blocked",

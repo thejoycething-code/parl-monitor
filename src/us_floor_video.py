@@ -33,6 +33,15 @@ chair's recognition by name, as Louisiana's is (src/us_la_video.py).
     AWS WAF's challenge and are not read.
 
 Measured 7 December 2026 (tests/fixtures/us_floor_video/).
+  * Massachusetts and Nebraska (11 December 2026): the sites answer only US addresses, so the day's session list
+    is read by a GitHub runner (src/us_relay.py); the recordings (Massachusetts' MP4s on Azure, Nebraska's HLS on
+    CloudFront) answer the UK. malegislature.gov lists a day's sessions, and each session's page its recordings
+    with start and length; Nebraska's archive has its own API. Nebraska asks that its video not be used for
+    political purposes: the clip carries that warning. New Jersey's recordings (Wowza) refuse the UK too: their
+    sound and their cut are made on the runner.
+  * Oregon (11 December 2026): the Legislature's own Invintus event list ("House Chamber Convenes ..."), asked with
+    the key its player carries (Chris, 11 December 2026: use it for Oregon as for Washington). It and the MP4s
+    answer the UK; each session's MP3 is what the Mini hears.
 """
 
 from __future__ import annotations
@@ -79,7 +88,21 @@ CT_ANCHORS = ((25900, datetime.date(2026, 2, 10)), (26200, datetime.date(2026, 3
 CT_PER_DAY = 8.0
 RI_HOME = "https://capitoltvri.cablecast.tv/"
 RI_FLOOR = {"us-ri-house": "House of Representatives", "us-ri-sen": "Rhode Island Senate"}
-HOUSES = {"us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
+MA = "https://malegislature.gov"
+MA_FLOOR = {"us-ma-house": "House", "us-ma-sen": "Senate"}
+NJ = "https://www.njleg.state.nj.us"
+NJ_MEDIA = "https://5b73e41adb3b9.streamlock.net/archive/_definst_/"
+NJ_FLOOR = {"us-nj-sen": "S", "us-nj-asm": "A", "us-nj-house": "A"}
+OR_CLIENT = "4879615486"
+OR_SEARCH = "https://api.v3.invintus.com/v2/Search/general"
+OR_FLOOR = {"us-or-house": "House Chamber", "us-or-sen": "Senate Chamber"}
+THANKED_FLOOR = {"us-co-house", "us-co-sen", "us-nm-house", "us-nm-sen"}     # "Senator Pope. Thank you, Mr. President"
+NE = "https://video.legislature.ne.gov/api"
+HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
+          "us-or-house": "Oregon House of Representatives", "us-or-sen": "Oregon Senate",
+          "us-ne": "Nebraska Legislature", "us-nj-sen": "New Jersey Senate",
+          "us-nj-asm": "New Jersey General Assembly", "us-nj-house": "New Jersey General Assembly",
+          "us-ri-house": "Rhode Island House of Representatives", "us-ri-sen": "Rhode Island Senate",
           "us-ar-house": "Arkansas House of Representatives",
           "us-ct-house": "Connecticut House of Representatives", "us-ct-sen": "Connecticut State Senate",
           "us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
@@ -243,6 +266,26 @@ def wi_sitting(cc, day, get, event=_wi_event):
     return out
 
 
+# --- Oregon (Invintus) ------------------------------------------------------------------------------------------
+
+def _or_search(body):
+    from src import tvw_video as tv
+    return tv._get(OR_SEARCH, body, tv.headers())
+
+
+def or_sitting(cc, day, search=_or_search):
+    """The Legislature's own event list, asked as its page's Invintus listing asks."""
+    d = day.isoformat()
+    doc = json.loads(search(json.dumps({"clientID": OR_CLIENT, "resultMax": 50, "resultPage": 1, "terms": "*",
+                                        "startDateTime": d + " 00:00:00", "stopDateTime": d + " 23:59:59"}).encode()))
+    if (doc.get("errors") or {}).get("hasError"):
+        raise OSError("Invintus: %s" % ((doc["errors"].get("message") or "")[:120]))
+    rows = [e for e in doc.get("data") or [] if (e.get("title") or "").startswith(OR_FLOOR[cc])
+            and (e.get("startDateTime") or "").startswith(d) and e.get("status") == "published"
+            and (e.get("videoDownload") or "").startswith("https://")]
+    return [(e["videoDownload"], None, e["title"]) for e in sorted(rows, key=lambda e: e["startDateTime"])]
+
+
 # --- Connecticut (CT-N) ----------------------------------------------------------------------------------------
 
 def ct_guess(day):
@@ -319,10 +362,36 @@ def ri_shows(page, cc, day):
     return sorted(out, key=lambda r: int(r[0]))
 
 
+def mark_thanks(words, i):
+    """Massachusetts, New Jersey, Oregon, Colorado and New Mexico (heard 11 December 2026): the chair says little more than the name, and the
+    member thanks the chair. "Mr. Cusack of Braintree. Thank you, Madam Speaker", "Senator Johnson. Thank you,
+    Senate President", "Senator Stack, why do you rise? Thank you, ...": the name is looked for in the sentence
+    before the thanks only. "The chair recognizes Ms. Gregoire of Marlboro" too. A member's closing thanks, which
+    follow no name, end the turn."""
+    w = lambda k: re.sub(r"[^a-z']", "", words[k][1].lower()) if 0 <= k < len(words) else ""
+    if w(i).startswith("recogni") and (w(i - 1) == "chair" or w(i - 1) in ("are", "you're")):
+        return (3, 0) if w(i).endswith("ed") else (0, 5)
+    n = i + 4 if w(i + 2) == "very" and w(i + 3) == "much" else i + 2
+    if not (w(i) == "thank" and w(i + 1) == "you" and w(n) in ("mr", "madam", "senate")
+            and w(n + 1) in ("speaker", "president", "chair", "chairman")):
+        return None
+    b = 1                               # "Senator Weber. Good morning and thank you, Mr. President"
+    while b <= 4 and w(i - b) in ("well", "good", "morning", "afternoon", "evening", "and", "i"):
+        b += 1
+    while b < 8 and i - b - 1 >= 0 and not (words[i - b - 1][1][-1:] in ".?!" and
+                                            w(i - b - 1) not in ("mr", "ms", "mrs", "rep", "sen")):
+        b += 1
+    return (b, 0)
+
+
 def marker(cc):
     """The chair's handover to look for in a heard session: Connecticut's bare "Senator Cohen." and Rhode
     Island's "Representative Knight, please." as well."""
     from src import es_youtube as yt
+    if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
+        return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
+    if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR or cc in THANKED_FLOOR:
+        return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
 
 
@@ -331,11 +400,110 @@ def hear_url(url):
     rendition, and ffmpeg reading it from the start stops after the first five seconds (8 December 2026; a cut,
     which seeks, reads it whole): its sound is heard from the audio rendition's own file instead."""
     m = re.match(r"(%svod/\d+-v2/)vod\.m3u8$" % re.escape(RI_HOME), url)
-    return m.group(1) + "1080p_audio.mp4" if m else url
+    if m:
+        return m.group(1) + "1080p_audio.mp4"
+    m = re.match(r"(https://m-download\.invintus\.com/%s/\w+)\.mp4$" % OR_CLIENT, url)
+    if m:                               # Oregon's archive has each session's sound too
+        return m.group(1) + "_audio.mp3"
+    if url.startswith(NJ_MEDIA):        # the smallest picture: only the sound is wanted
+        return url.replace(".mp4/playlist.m3u8", "_360p.mp4/playlist.m3u8")
+    return url
 
 
 def ri_sitting(cc, day, get):
     return [("%svod/%s-v2/vod.m3u8" % (RI_HOME, sid), None, title) for sid, title in ri_shows(get(RI_HOME), cc, day)]
+
+
+# --- Massachusetts and Nebraska: the day's list through GitHub's US runners (src/us_relay.py) --------------------
+
+def _relayed(urls, follow, get):
+    """A reader of the pages: the relay's, or the one given (tests, and anything that reaches the site itself)."""
+    if get is not _get:
+        return get
+    from src import us_relay
+    pages = us_relay.fetch(urls, follow)
+
+    def read(url):
+        if url not in pages:
+            raise OSError("%s was not read" % url)
+        return pages[url]
+    return read
+
+
+def ma_list_url(day):
+    """The sessions of the day and the two after: a Senate session that runs over days has one page, under its
+    last day, with every day's recordings on it."""
+    last = day + datetime.timedelta(days=2)
+    return MA + "/Events/Sessions/List/%s/%s" % (day.strftime("%m-%d-%Y"), last.strftime("%m-%d-%Y"))
+
+
+def ma_events(page, cc):
+    """The paths of the chamber's sessions with a recording in a list page."""
+    out = []
+    for row in re.split(r"<tr>", page or ""):
+        if "Archived video" in row and re.search(r"<td>\s*%s Chamber\s*</td>" % MA_FLOOR[cc], row):
+            m = re.search(r'href="(/Events/Sessions/Detail/\d+)"', row)
+            if m and m.group(1) not in out:
+                out.append(m.group(1))
+    return out
+
+
+def ma_videos(page, day):
+    """[(start, url, seconds, title)] of the recordings a session page dates to the day."""
+    out = []
+    for name, start, length, url in re.findall(
+            r"<td>([^<]+)</td>\s*<td>([^<]+)</td>\s*<td>\s*([\d:]*)\s*</td>\s*<td[^>]*>\s*<button[^>]*?"
+            r"switchVideo\('(https://[^']+)'", page or ""):
+        try:
+            at = datetime.datetime.strptime(start.strip(), "%m/%d/%Y %I:%M %p")
+        except ValueError:
+            continue
+        secs = 0
+        for n in [x for x in length.split(":") if x]:
+            secs = secs * 60 + int(n)
+        if at.date() == day:
+            out.append((at, html.unescape(url), float(secs) or None, html.unescape(name).strip()))
+    return out
+
+
+def ma_sitting(cc, day, get):
+    url = ma_list_url(day)
+    get = _relayed([url], r"/Events/Sessions/Detail/\d+$", get)
+    found = {}
+    for path in ma_events(get(url), cc):
+        for at, video, secs, title in ma_videos(get(MA + path), day):
+            found.setdefault(video, (at, title, video, secs))
+    return [(video, secs, title) for _at, title, video, secs in sorted(found.values(), key=lambda v: v[:2])]
+
+
+def ne_day_url(day):
+    return NE + "/sessions?keyword=&date=%s&page=1&limit=20" % day.isoformat()
+
+
+def ne_sitting(day, get):
+    doc = json.loads(_relayed([ne_day_url(day)], "", get)(ne_day_url(day)))
+    rows = [s for s in doc.get("sessions") or [] if s.get("series_title") == "Unicameral"
+            and (s.get("start_date") or "").startswith(day.isoformat()) and (s.get("url") or "").startswith("https://")]
+    return [(s["url"], None, s.get("title") or "") for s in sorted(rows, key=lambda s: s["start_date"])]
+
+
+def nj_list_url(cc, day):
+    """The chamber's sessions in the Legislature's two years, named by the first (even) year."""
+    return NJ + "/api/videoRetrieval/getCommitteeParams/%s/%d" % (NJ_FLOOR[cc], day.year - day.year % 2)
+
+
+def nj_sitting(cc, day, get):
+    url = nj_list_url(cc, day)
+    doc = json.loads(_relayed([url], "", get)(url))
+    out = {}
+    for group in doc if isinstance(doc, list) else []:
+        for r in group if isinstance(group, list) else []:
+            name = r.get("Archive_Name") or ""
+            if (r.get("Agenda_Type") == "S" and r.get("Audio_Video") == "V" and str(r.get("Media_Version")) in "23"
+                    and (r.get("Agenda_Date_Parameter") or "").startswith(day.isoformat())
+                    and re.match(r"^\d{4}/%s/[\w-]+\.mp4$" % NJ_FLOOR[cc], name)):
+                out[name] = (r["Agenda_Date_Parameter"], NJ_MEDIA + name + "/playlist.m3u8")
+    return [(u, None, "Session") for _at, u in sorted(out.values())]
 
 
 # --- both ------------------------------------------------------------------------------------------------------
@@ -350,10 +518,18 @@ def sitting(cc, day, get=_get):
         return az_sitting(cc, day, get)
     if cc in WI_FLOOR:
         return wi_sitting(cc, day, get)
+    if cc in OR_FLOOR:
+        return or_sitting(cc, day)
     if cc in CT_FLOOR:
         return ct_sitting(cc, day, get)
     if cc in RI_FLOOR:
         return ri_sitting(cc, day, get)
+    if cc in MA_FLOOR:
+        return ma_sitting(cc, day, get)
+    if cc == "us-ne":
+        return ne_sitting(day, get)
+    if cc in NJ_FLOOR:
+        return nj_sitting(cc, day, get)
     raise KeyError(cc)
 
 

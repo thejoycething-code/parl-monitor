@@ -72,6 +72,12 @@ The latest 20:
 | 10 Dec 2021 | [Sterbeverfügungsgesetz, Suchtmittelgesetz und Strafgesetzbuch](https://www.parlament.gv.at/gegenstand/XXVII/I/1255) | XXVII/I/1255 | named on the item (Ausschussbericht) | assisted dying |
 | 6 Jul 2020 | [Datenerhebung und Forschung im Bereich häusliche Gewalt und Gewalt gegen Frauen](https://www.parlament.gv.at/gegenstand/XXVII/I/329) | XXVII/I/329 | named on the item (Ausschussbericht) | sex-based rights |
 
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Dec 2026 | [Reform des Scheidungs- und Obsorgerechts (ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/M/117) | XXVIII/M/117 | named on the item (Mündliche Anfrage) | marriage and family |
+
 ## Committees and groups (14)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Familie und Jugend (Obfrau, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 24 October 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 26 February 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).

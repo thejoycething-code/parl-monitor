@@ -7,12 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (92)
 
 Recorded positions (92): “Afirmativo” 79, “En Contra” 12, “Abstención” 1.
 By area (every vote): abortion: “Afirmativo” 16, “En Contra” 4; sex-based rights: “En Contra” 3, “Afirmativo” 2; parental rights and education: “Afirmativo” 17, “Abstención” 1, “En Contra” 1; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 17, “En Contra” 3; marriage and family: “Afirmativo” 34, “En Contra” 3; prostitution and trafficking: “Afirmativo” 8, “En Contra” 1; organ donation: “Afirmativo” 2.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -22,7 +23,7 @@ The latest 20:
 | 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo único | parental rights and education |
 | 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo segundo nuevo | parental rights and education |
 | 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
-| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado | abortion |
+| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 | prostitution and trafficking |
 | 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 1° | prostitution and trafficking |
 | 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
@@ -34,7 +35,7 @@ The latest 20:
 | 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
 | 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
 | 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 | marriage and family |
+| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 Nov 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
 | 29 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 | abortion |
 | 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 1° y 2°, salvo el numeral 3 del artículo 1° | abortion |

@@ -114,7 +114,8 @@ def make_client(raw_dir=None):
     if os.path.exists(EXTRA_CA):
         ctx.load_verify_locations(cafile=EXTRA_CA)
     opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
-    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
+    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener,
+                              route_context=ctx), FEED)
     for host in ("sitl.diputados.gob.mx", "gaceta.diputados.gob.mx"):
         client.set_host_throttle(host, HOST_DELAY)
     return client
@@ -194,6 +195,120 @@ def proposiciones(page, date, url):
     return out
 
 
+# PDF-ONLY ANEXOS (10 December 2026, the 2018-24 backfill): five day issues
+# (2018-10-15, 2020-03-26, 2020-03-31, 2021-11-25, 2023-07-21) carry their
+# proposiciones anexo as a PDF only. Its text (pypdf) is split at each heading
+# "(Proposición) con punto de acuerdo ..., a cargo/suscrita del diputado X, del
+# Grupo Parlamentario de Y." and read like the HTML. No heading found: the gap
+# stays, "PDF text layout not recognised"; a PDF with no text layer the same.
+PDF_HEADING = re.compile(
+    r"(?m)^\s*((?:\d+\.\s*)?(?:Proposici[oó]n\s+)?[Cc]on\s+punto\s+de\s+acuerdo\b.{10,900}?"
+    r"(?:a\s+cargo|suscrita|presentada)\s+(?:de|del|de\s+la|de\s+los|de\s+las|por)\b.{3,300}?"
+    r"(?:Grupo\s+Parlamentario|Partido)\b[^.\n]*(?:\n[^.\n]*)?\.)", re.S)
+
+
+def pdf_text(data):
+    """The words of a PDF, or '' (never raises)."""
+    try:
+        import io
+        import logging
+        import pypdf
+        logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+        reader = pypdf.PdfReader(io.BytesIO(data))
+        return "\n".join((pg.extract_text() or "") for pg in reader.pages)
+    except Exception:                                   # noqa: BLE001
+        return ""
+
+
+# The real PDFs (10 December 2026, raw archive of run 48547508746) open with a
+# CONTENIDO page listing each item: a section heading ("Proposiciones",
+# "Iniciativas", "Efemérides", ...), then entries "Con punto de acuerdo, ...,
+# a cargo de la diputada X, del Grupo Parlamentario de Y" (no full stop),
+# then a column of page numbers; a long list goes on after "Pase a la página
+# 2" / "Anexo IV" / the running head. The bodies have no regular heading, so
+# the contents entry is the title and the text. A CONTENIDO with no
+# "Proposiciones" section (an acuerdo, dictámenes, comunicaciones) holds none.
+CONTENTS_START = re.compile(r"^\s*CONTENIDO\s*$")
+CONTENTS_ENTRY = re.compile(r"^\s*Con\s+punto\s+de\s+acuerdo\b")
+CONTENTS_SECTION = re.compile(r"^\s*(Proposiciones|Iniciativas|Efem[eé]rides|Comunicaciones|Acuerdos|"
+                              r"Dict[aá]menes\b.*|Agenda\s+pol[ií]tica|Convocatorias|Avisos|"
+                              r"Informes|Minutas|Declaratorias?)\s*$")
+CONTENTS_SKIP = re.compile(r"^\s*(\d+\s*|Pase a la p[aá]gina.*|Anexo\s+[IVX]+(-\d+)?\s*|"
+                           r"Gaceta Parlamentaria\b.*)$")
+
+
+def pdf_contents(text):
+    """(found, proposiciones_section, [entry title]) from a PDF's CONTENIDO."""
+    lines = (text or "").splitlines()
+    start = next((i for i, ln in enumerate(lines[:40]) if CONTENTS_START.match(ln)), None)
+    if start is None:
+        return False, False, []
+    section = False
+    entries, cur, skipped = [], None, False
+    for ln in lines[start + 1:]:
+        if not ln.strip():
+            continue
+        sec = CONTENTS_SECTION.match(ln)
+        if sec:
+            section = section or sec.group(1) == "Proposiciones"
+            cur, skipped = None, False
+            continue
+        if CONTENTS_SKIP.match(ln):
+            cur, skipped = None, True
+            continue
+        if CONTENTS_ENTRY.match(ln):
+            cur = [ln.strip()]
+            entries.append(cur)
+            skipped = False
+            continue
+        if cur is not None and not skipped:
+            cur.append(ln.strip())
+            continue
+        if skipped or cur is None:
+            if entries or skipped:
+                break            # the body begins
+            continue             # an entry of another section
+    titles = [" ".join(" ".join(e).split()) for e in entries]
+    return True, section, titles
+
+
+def pdf_proposiciones(text, date, url):
+    """[{n, title, text, asker, party, url}] from a PDF anexo's text: its
+    CONTENIDO list, else headings in the body."""
+    found, _section, titles = pdf_contents(text)
+    if found and titles:
+        out = []
+        for i, title in enumerate(titles):
+            pm = PRESENTER.search(title)
+            asker = party = None
+            if pm:
+                asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "",
+                               pm.group(1).strip(), flags=re.I)
+                party = (pm.group(2) or "").strip().rstrip(".") or None
+                both = re.match(r"(.+?)\s+e\s+integrantes\s+del\s+Grupo\s+Parlamentario\s+(?:del?\s+)?(.+)$",
+                                asker)
+                if both and not party:
+                    asker, party = both.group(1), both.group(2).rstrip(".")
+            out.append({"n": i + 1, "title": title, "text": title, "asker": asker,
+                        "party": party, "url": url, "date": date})
+        return out
+    heads = list(PDF_HEADING.finditer(text or ""))
+    out = []
+    for i, m in enumerate(heads):
+        title = " ".join(re.sub(r"^\s*\d+\.\s*", "", m.group(1)).split())
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+        body = " ".join(text[m.end():end].split())
+        pm = PRESENTER.search(title)
+        asker = party = None
+        if pm:
+            asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "", pm.group(1).strip(),
+                           flags=re.I)
+            party = (pm.group(2) or "").strip().rstrip(".") or None
+        out.append({"n": i + 1, "title": title, "text": body, "asker": asker, "party": party,
+                    "url": url, "date": date})
+    return out
+
+
 def sub_pages(page, code="III"):
     """The per-group pages an Anexo III (or the proposiciones anexo `code`)
     lists: [(code, href, title)]."""
@@ -225,7 +340,7 @@ def read_proposiciones(run, client, issues, wl=None):
             continue
         third = [chosen]
         doc_id = "prop/{0}".format(iso)
-        if not run.dry_run and cs.read_state(run.conn, CC, doc_id)[1] == "read" and iso < run.today:
+        if not run.dry_run and done_day(run.conn, doc_id) and iso < run.today:
             cs.seen(run.conn, CC, doc_id, run.today)
             continue
         code, href, title = third[0][0], third[0][1], third[0][2] or ""
@@ -244,7 +359,36 @@ def read_proposiciones(run, client, issues, wl=None):
                 # Gaceta's lists). No proposiciones to read: the day is read.
                 run.read(doc_id, "questions", iso, "Anexo III is not proposiciones", 0, 0, 0)
                 continue
-            run.gap("proposiciones of {0}: Anexo III is a PDF ({1})".format(iso, href[-30:]))
+            try:
+                data = client.get_bytes(BASE + href, FEED, "gaceta-{0}-{1}-pdf".format(iso, code))
+            except FetchError as exc:
+                run.gap("proposiciones of {0}: PDF anexo unreadable: {1}".format(iso, str(exc)[:100]))
+                continue
+            ptext = pdf_text(data)
+            got = pdf_proposiciones(ptext, iso, BASE + href)
+            found, section, _t = pdf_contents(ptext)
+            if not got and found and not section:
+                run.read(doc_id, "questions", iso, "Anexo III (PDF): no proposiciones", 0, 0, 0)
+                continue
+            if not got:
+                run.gap("proposiciones of {0}: Anexo III is a PDF ({1}); PDF text layout not "
+                        "recognised (the file is in the raw archive)".format(iso, href[-30:]))
+                continue
+            n = matched = chars = 0
+            for prop in got:
+                n += 1
+                chars += len(prop["text"])
+                m = cs.classify_question(run.taxes, prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
+                if not m:
+                    continue
+                matched += 1
+                run.question({"question_id": "{0}/prop/{1}-pdf#{2}".format(mxa.leg_of(iso), iso, prop["n"]),
+                              "kind": "proposicion", "date": iso, "title": prop["title"],
+                              "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
+                              "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
+            run.read(doc_id, "questions", iso, "Anexo III (PDF)", n, matched, chars)
+            run.log("  mx-gaceta: proposiciones of {0}: {1} read from the PDF anexo, {2} on our "
+                    "ground".format(iso, n, matched))
             continue
         pages = []
         try:
@@ -253,6 +397,7 @@ def read_proposiciones(run, client, issues, wl=None):
             run.gap("proposiciones of {0} unreadable: {1}".format(iso, str(exc)[:100]))
             continue
         pages.append((BASE + href, ipage))
+        missed = 0
         for sub_code, sub, _t in sub_pages(ipage, code):
             if run.out_of_time("proposiciones pages", len(pages)):
                 break
@@ -260,6 +405,7 @@ def read_proposiciones(run, client, issues, wl=None):
                 pages.append((BASE + sub, mxa.decode(client.get_bytes(
                     BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
             except FetchError as exc:
+                missed += 1
                 run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
         n = matched = chars = 0
         for purl, p in pages:
@@ -275,15 +421,32 @@ def read_proposiciones(run, client, issues, wl=None):
                               "kind": "proposicion", "date": iso, "title": prop["title"],
                               "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
                               "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
-        status = "partial" if run.stopped else "read"
-        run.read(doc_id, "questions", iso, "Anexo III", n, matched, chars, status)
+        # A group page that would not download leaves the day 'partial', still
+        # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
+        # III-7 missing). A whole read says so in its version.
+        status = "partial" if run.stopped or missed else "read"
+        run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
 
 
-def read_backlog(run, client, budget, floor=HISTORY_FROM):
+# Days marked read (version "Anexo III") before a missing group page kept a
+# day owed; asked once more, until a whole read replaces the version.
+REREAD = {"prop/2023-09-19"}
+
+
+def done_day(conn, doc_id):
+    """True when a day's proposiciones need no more reading (both the backlog
+    and read_proposiciones ask this, so a REREAD day gets through both)."""
+    version, status = cs.read_state(conn, CC, doc_id)
+    return status == "read" and not (doc_id in REREAD and version == "Anexo III")
+
+
+def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
     """Proposiciones of the day issues older than the walk, newest first, back
-    to floor, until budget runs out. Returns the days asked."""
+    to floor, until budget runs out. Returns the days asked. shard (k, n):
+    only the days whose ordinal is k mod n (the history backfill side by side,
+    10 December 2026)."""
     if run.stopped:
         return 0
     main_budget, run.budget = run.budget, budget
@@ -294,7 +457,9 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM):
             iso = day.isoformat()
             day -= datetime.timedelta(days=1)
             doc_id = "prop/{0}".format(iso)
-            if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            if shard and (day + datetime.timedelta(days=1)).toordinal() % shard[1] != shard[0]:
+                continue
+            if done_day(run.conn, doc_id):
                 continue
             if run.out_of_time("older Gaceta issues", asked):
                 break
@@ -494,7 +659,17 @@ def main(argv=None):
     ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
                     help="for the older issues' proposiciones, back to {0} (0: none)".format(HISTORY_FROM))
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
+    ap.add_argument("--backlog-only", action="store_true",
+                    help="the older issues' proposiciones only (the history backfill): no "
+                         "agenda, no recent walk, no seat changes, no profiles")
+    ap.add_argument("--shard", help="K/N with --backlog-only: the days whose ordinal is K mod N")
     args = ap.parse_args(argv)
+    shard = None
+    if args.shard:
+        m = re.fullmatch(r"(\d+)/(\d+)", args.shard.strip())
+        if not m or not int(m.group(1)) < int(m.group(2)):
+            ap.error("--shard is K/N with K < N")
+        shard = (int(m.group(1)), int(m.group(2)))
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     mx_store.ensure_schema(conn)
@@ -502,6 +677,15 @@ def main(argv=None):
     client = make_client(args.raw_dir)
     run = cs.Run(CC, conn, client, today, today, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
+    if args.backlog_only:
+        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds), shard=shard)
+        if not args.dry_run:
+            conn.commit()
+        print("mx-gaceta: backlog only{0}: {1} older day(s) asked back to {2}, {3} proposición(es) "
+              "on our ground, {4} gap(s)".format(" (shard {0}/{1})".format(*shard) if shard else "",
+                                                 asked, HISTORY_FROM, run.questions, run.gaps))
+        conn.close()
+        return 3 if run.gaps else 0
     # 1. The agenda (and the walk every other reader uses).
     if args.dry_run:
         got = mxa.fetch(client, today, agenda.FETCH_DAYS)

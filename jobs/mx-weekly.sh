@@ -29,8 +29,25 @@ if [ $((10#$week % 2)) -eq 0 ] && [ "${MX_FORCE:-}" != "true" ]; then
   exit 0
 fi
 UA="CitizenGO-ParlMonitor/1.0 (contact: cjoyce@citizengo.net)"
-if curl -sS -m 20 -o /dev/null -A "$UA" https://gaceta.diputados.gob.mx/gp_indice.html 2>/dev/null; then
-  echo "mx-weekly: gaceta.diputados.gob.mx ANSWERS this host; the collector could run here (see docs/mexico-scope.md). Dispatching to GitHub as designed."
+# IN-COUNTRY ROUTE (Chris, 10 December 2026; docs/geo-routes.md): the
+# Chamber's block is geographic, so with the Mexican route up (GEO_PROXY_MX,
+# tools/geo_tor.sh) the Mini does the work itself: this queues
+# `tools/mini_run.sh mx-collect` behind it (the store pulled and published by
+# the wrapper and the job, under the writers' lock, as pe-weekly does) and
+# GitHub's minutes are spared. Route down, or MX_ON_MINI=0: GitHub as before.
+source tools/geo_curl.sh
+if [ "${MX_ON_MINI:-1}" = 1 ] && [ -n "${MINI_JOB:-}" ] && [ -z "${GITHUB_ACTIONS:-}" ] \
+   && geo_curl -fsS -m 45 -o /dev/null -A "$UA" https://gaceta.diputados.gob.mx/gp_indice.html 2>/dev/null \
+   && geo_curl -fsS -m 45 -o /dev/null -A "$UA" https://sitl.diputados.gob.mx/ 2>/dev/null; then
+  RUNNER="${RUNNER_HOME:-$HOME/runner}"
+  mkdir -p "$RUNNER/logs"
+  JOB_TIMEOUT="${MX_JOB_TIMEOUT:-5400}" nohup perl -MPOSIX -e 'POSIX::setsid(); exec(@ARGV) or die "exec: $!"' \
+    bash "$PWD/tools/mini_run.sh" mx-collect >> "$RUNNER/logs/mx-collect.log" 2>&1 < /dev/null &
+  echo "mx-weekly: the Chamber answers through the Mexican route; mx-collect queued on the Mini (pid $!; log $RUNNER/logs/mx-collect.log)"
+  exit 0
+fi
+if geo_curl -sS -m 20 -o /dev/null -A "$UA" https://gaceta.diputados.gob.mx/gp_indice.html 2>/dev/null; then
+  echo "mx-weekly: gaceta.diputados.gob.mx ANSWERS this host but the Mini route is off or SITL failed. Dispatching to GitHub."
 else
   echo "mx-weekly: gaceta.diputados.gob.mx does not answer this host (expected from the UK); dispatching to GitHub"
 fi

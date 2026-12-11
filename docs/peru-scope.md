@@ -531,6 +531,19 @@ Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of
 - **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
 - **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).
 
+## The virtual sessions' votes, 2020-21, and three fixes to the SICR reader (11 December 2026)
+
+From April 2020 to February 2021 the plenary sat by video and its votes are typed, ruled sheets ('VOTACIÓN NOMINAL', surnames only, a tick under SI, NO or ABST.), which the reader of the board's printouts read as nothing: about 100 files, 0 votes. `src/pe_nominal.py` finds the table's rules in the pixels, takes each row's tick from its cells, and reads names and totals with Tesseract; the guard is the same (every total must agree). The two sittings tried first read 14 of 14 votes. The member in the chair has no mark (stored as PRES); a President of the Congress with no mark while another chairs is left out.
+
+- CCITT scans at 200 dpi (much of 2021) were never enlarged: pypdf's TIFF lacks a tag macOS needs (`src/ocr._whole_tiff`).
+- A vote that does not add up is read at other sizes and the readings put together (`pe_sicr.combine`); the totals still decide.
+- One misread total passed whatever the count of cells; it now needs the Congress's full count, or to be one member out. The total is then stored as the cells count it, and impossible ones already stored are mended (`mend_totals`).
+- A re-read of a vote that already added up added a member again when it spelt the name another way: 1,015 votes of 2021-26 hold 3,080 such second rows, never with a different position. It no longer does; the rows stand, since vote records are never deleted without Chris's word.
+
+## Speeches, 2006 to July 2017 (10 December 2026, branch `pe-diario`)
+
+`tools/pe_chamber.py` (shared chamber layer, tables `pe_speeches`, `pe_record_reads`) reads the Diario de los Debates on www2.congreso.gob.pe: one list of 882 sittings (plenary and Comisión Permanente), each page its whole transcript in HTML. A contribution opens "El señor MULDER BEDOYA (GPCP).—"; the chair and the relator are never stored, and a paragraph opening on a dash is the record's own note. A speaker is joined to the roster of the Congress sitting that day when one member alone bears those surnames. The Diario heads no debates, so a speech is classified on its own words. Chris ruled on 7 December that robots.txt may be ignored; the host answers plainly, with no bot check. By hand only: `HB_COUNTRY=pe HB_KIND=speeches` with jobs/history-backfill.sh. After July 2017 no transcript is published there: a gap. The section below is how it stood before.
+
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
 The Diario de los Debates sits on www2.congreso.gob.pe, whose robots.txt is `User-Agent: * / Disallow: /` (only Google is let in), and its view stops at the 2011-2016 period; the bicameral Congress's own transcripts were not found on www.congreso.gob.pe. A gap; a written request to diariodebates@congreso.gob.pe would be the route.
@@ -573,3 +586,117 @@ archived; a file read is listed in `pe_vote_files` and skipped next time.
 cd ~ && PERIOD=2021 JOB_TIMEOUT=14400 nohup ~/runner/parl-monitor/tools/mini_run.sh \
   pe-votes-backfill >> ~/runner/logs/pe-votes-backfill.log 2>&1 &
 ```
+
+### The 2021-2026 Congress's members (10 December 2026, branch `pe-congress-roster`)
+
+The SICR records print names only, and the store held no member of the
+single-chamber Congress, so the first 2021-26 run linked none of its 1,296
+printed names. `tools/pe_congress_roster.py` takes the period's members from
+the Congress's own bill register: every author of a congressional proposal
+('NNNN/YYYY-CR') in SPLey for perParId 2021 (14,864 proposals, 140 members,
+replacements included). They are stored in pe_members (chamber 'congreso',
+period '2021-2026'). Then `--relink` links each stored vote's printed name to
+exactly one of them, or leaves it as printed (a gap). The rule:
+accent-folded surnames, the printed given names among the member's in order
+(the last possibly cut short or an initial), V/W and I/T read alike on both
+sides (Tesseract's two confusions here), and a stray leading bancada code
+dropped. Measured on the first run's 136,578 positions: 98.9% link, and every
+linked variant checked belongs to its member. SPLey holds 2021 onward only;
+2016-21 needs another official list before its votes can be linked.
+`jobs/pe-votes-backfill.sh` runs it after each 2021 read.
+
+SPLey now answers 400 to pages over 100 rows; `tools/pe_rollcalls.py` pages
+by 100 (it asked for 1,000).
+
+### Why two thirds of the 2021-26 votes did not add up (10 December 2026)
+
+A sample of 41 vote pages and 30 attendance pages, from four sessions
+(2022-2025), was read again with the failures sorted by cause. Almost every
+failure was one or two cells whose mark could not be read. The printed
+totals were read well. The marks were misread like this:
+
+- the tail misread: 'SIT +++', 'SI+2+', 'Si HH', 'SE ++';
+- only the marks left: 'i++', '+44';
+- NO's dashes run on: 'Ny-===', 'MO. --=', 'NI =>';
+- AUS's first letter lost: 'us';
+- 'AbDSst.' for Abst.
+
+Groups were also printed in lower case ('sP', 'pp'), and the seal's words
+were read as a cell ('ARE DE LA REGA,'). With those read, the sample adds up
+in 25 of 41 votes (12 before) and 23 of 30 attendance pages (22 before). The
+rest are a single illegible mark ('aer', 'Qs', '2.'). They stay flagged:
+the guard never fills a cell from what the totals leave over.
+
+### 2016-2021: two Congresses, two rosters (10 December 2026)
+
+SICR's 2016 files hold the votes of two Congresses. The one elected in 2016
+was dissolved on 30 September 2019, and the one elected in January 2020 sat
+until July 2021. Both rosters come from the 2016-2021 bill register
+(CLProLey2016.nsf), which prints a name as "SURNAMES  GIVEN" with two spaces
+between, so the split is the Congress's own:
+
+- **2020:** the register's search form lists its 137 authors.
+- **2016:** each of the 4,849 proposals presented before 1 October 2019 is
+  read for its authors. The register answers each in about 25 s, so the
+  roster fills over several runs of pe-votes-backfill (ROSTER_MINUTES), with
+  pe_roster_docs remembering what has been read.
+
+A vote is linked against the roster of the Congress sitting on its date.
+
+### Sideways scans, 2022-2023 (10 December 2026)
+
+The 2021 run read many 2022 and 2023 files and found no vote in them: 43 of
+45 files dated 2022 and 39 of 78 dated 2023. Their pages are landscape
+records scanned on their side, so Tesseract reads only noise. Turned 270
+degrees, the 21 December 2022 record's vote page reads 130 cells that add up.
+`read_pdf` now turns a page it reads as nothing, 270 degrees first and then
+90 (`ocr.rotated`, macOS sips). REDO=1 also reads again every file that gave
+no vote.
+
+### One covered cell, proven from the totals (10 December 2026)
+
+From 2025, the seal or the signature often covers the bottom-right cells: the
+last names of the list (ZEGARRA SABOYA, ZETA CHUNGA). Their marks read as
+noise, and the vote stays flagged even when every other cell adds up.
+
+Chris's rulings cover this. A vote one name short of the Clerk's count is
+trusted, with that member flagged. For the Dominican actas: "positions proven
+from attendance + totals are scored, flagged; merely probable ones are not
+scored". So `pe_sicr.infer_one` proves the one unread cell when all of these
+hold:
+
+- exactly one cell is unread;
+- every printed total was read;
+- the cells number the totals' sum;
+- the read positions fall short by exactly one in exactly one category and
+  match in every other.
+
+The vote is then trusted (counts_match 1). That member's position is stored
+with `pe_votes.inferred = 1`, shown as derived (an asterisk) in member
+profiles, and each file's inferred cells are listed in the gaps. Two unread
+cells, a lost total, or any other difference stays flagged.
+
+On the 16 April 2025 record, 8 of 36 votes are now trusted (2 before), 7 of
+them with one inferred position. ZETA CHUNGA is inferred AUS each time, which
+agrees with the attendance page. The other 28 have two to six covered cells
+and stay flagged.
+
+### 2006-2016: the older form (10 December 2026)
+
+The 2011-16 (262 files) and 2006-11 (38 files, November 2010 on) records read
+very well, but the reader stored nothing from them. Four differences:
+
+- The header is "VOTACION Fecha: ..." with no colon after the word.
+- The totals have a "Representación (Rep)" row, and no personal leave.
+- The totals leave the presiding member out; later forms count them in SinRes.
+  When every other member is read and adds up, and nobody reads as presiding,
+  the one mark left unread (often under the seal) is theirs, stored flagged.
+- Long names run past their column ('MARÍA SOL PRE', 'FREDDY FERNAN NO---').
+
+On nine sampled vote pages, none was read before and seven now add up.
+
+The rosters come from each Congress's own bill register, as for 2020. The
+2006-11 register prints no mark between surnames and given names, so a name is
+cut where the vote records print their comma; one they never print stays a gap.
+
+`ORDER=oldest` reads the oldest files first, for a redo's tail.

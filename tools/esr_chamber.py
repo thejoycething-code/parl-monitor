@@ -1,0 +1,708 @@
+#!/usr/bin/env python3
+"""Spain's regional parliaments: plenary speeches on our ground, from each parliament's own Diario de
+Sesiones (11 December 2026; Chris, 10 December: "Do all local legislatures too"). Scoped from the Air the
+same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions"):
+
+    cn  Canarias       www.parcan.es/api/pub/<leg>/ds/texto/?format=json: every plenary Diario of the
+                       legislature in one JSON reply (about 50 MB), each with its paragraphs
+    an  Andalucía      plenos.do lists the plenary Diarios; each is pdf.do?tipodoc=diario&id=N
+    ar  Aragón         Diario-de-Sesiones.2244.0.html lists the plenary PDFs (bases.cortesaragon.es)
+    cm  Castilla-La M. the plenary list links /web2/paginas/publicaciones/diario/pleno/pleno<leg>/pdf/NNN.pdf
+    ga  Galicia        the parliament refuses us (Akamai 403 on every host); the Wayback Machine's copies of
+                       its Diarios (BibliotecaDiarioSesions/D12NNNN.pdf) are read instead, never a Galician host
+    cl, ri, cb, ex     Castilla y León, La Rioja, Cantabria, Extremadura (PR 1066)
+    as  Asturias       agoranet.jgpa.es/documentos/Diarios/PDF/12JNNN.pdf, numbered, on the Junta General's open
+                       document host (www.jgpa.es shows a browser check, which is never answered)
+    ib  Illes Balears  the parliament does not answer; the Wayback Machine's copies of
+                       repositori/PUBLICACIONS/11/ple/PL-11-NNN.pdf (Catalan forms read by src/esr_diario.py)
+    ct  Catalonia      the plenary Diaris (DSPC-P) by document id: the XV's from config/esr-ct-diaris.json, newer
+                       ones from transcripcions-ple; the speaker's name stands alone on a line, so heads are
+                       recognised by the roster (esr_members) and the chair's and government's offices
+    md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
+                       copies only (WAYBACK_ONLY), thin (68 and 9 files)
+    vc                 the Corts Valencianes time out to us: the 5 Diaris of the XI the archive holds
+
+Each transcript is cut into speaker turns (src/esr_diario.py); a turn of the chair is never stored. A turn
+is classified on its own words, passage by passage (src/chamber_store.classify_speech, the Spanish list),
+and kept in esr_speeches only when on our ground; every transcript read is noted in esr_record_reads,
+matched or not, so it is never read twice.
+
+    python3 tools/esr_chamber.py [--only cn,an] [--max-docs N] [--budget-seconds S] [--dry-run]
+
+Exit 0 all read, 3 stored what it could with gaps or documents left, 1 nothing read. The Mac Mini only:
+the cloud proxy reaches none of these hosts.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import html as htmlmod
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import chamber_store as cs, db, drain, es_regions_store, esr_diario  # noqa: E402
+from src import filter as filt  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.pq_answers_es import pdf_text  # noqa: E402
+
+CC = "esr"
+FEED = "esr-chamber"
+TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
+MAX_DOCS = 40
+CDX = "https://web.archive.org/cdx/search/cdx"
+RAW = "https://web.archive.org/web/{ts}id_/{url}"
+
+CN_API = "https://www.parcan.es/api/pub/{leg}/ds/texto/?format=json"
+CN_LEG = 11
+AN_BASE = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/recursosdeinformacion/diariosdesesiones/"
+AN_LIST = AN_BASE + "plenos.do"
+# the list's own pdf.do links sit at the portal's root, not under AN_BASE (11 December 2026: AN_BASE gave the
+# site's error page for every Diario)
+AN_PDF = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id="
+AR_LIST = "https://www.cortesaragon.es/Diario-de-Sesiones.2244.0.html?&no_cache=1"
+CM_BASE = "https://www.cortesclm.es/web2/paginas/"
+CM_LEG = 11
+CL_LIST = "https://www.ccyl.es/RecursosInformacion/DiarioDeSesiones?SeriePublicacion=DS(P)"
+RI_BASE = "https://www.parlamento-larioja.org/recursos-de-informacion/publicaciones-oficiales/diarios-de-sesiones/"
+RI_LEG = 11
+CB_HOST = "https://parlamento-cantabria.es"
+CB_LIST = CB_HOST + "/actividad/publicaciones/diarios-de-sesiones?page={0}"
+CB_PAGES = 6
+EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
+EX_LIST = EX_BASE + "?cat=21&paged={0}"
+EX_PAGES = 5
+AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
+AS_LEG = 12
+IB_PREFIX = "web.parlamentib.es/repositori/PUBLICACIONS/{leg}/ple/PL-{leg:02d}-"
+IB_LEG = 11
+CT_HOST = "https://www.parlament.cat"
+CT_DOC = CT_HOST + "/api/siapcerca/v1/document?id_document={id}"
+CT_RECENT = CT_HOST + "/web/actualitat/transcripcions-ple/index.html"
+CT_SEED = os.path.join(ROOT, "config", "esr-ct-diaris.json")
+GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
+GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
+            "www.es.parlamentodegalicia.es")
+
+
+def taxonomies():
+    return [filt.load_taxonomy(TAXONOMY_ES, country="es")]
+
+
+# Regions whose transcripts and questions are in Catalan or Valencian (11 December 2026): their text is also
+# classified with config/taxonomy-ca.yaml (Chris's approved list of 12 October 2026, as tools/es_regions.py
+# uses it), since the Spanish list misses "avortament", "gestació subrogada" and the like.
+CATALAN_REGIONS = ("ct", "ib", "vc")
+CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used the Catalan list
+TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
+_CA = []
+
+
+def taxes_for(taxes, region):
+    if region not in CATALAN_REGIONS:
+        return taxes
+    if not _CA:
+        _CA.append(filt.load_taxonomy(TAXONOMY_CA, country="es") if os.path.exists(TAXONOMY_CA) else None)
+    return list(taxes) + ([_CA[0]] if _CA[0] else [])
+
+
+class Ctx:
+    def __init__(self, conn, client, taxes, today, budget, max_docs, dry_run=False, log=print):
+        self.conn, self.client, self.taxes, self.today = conn, client, taxes, today
+        self.budget, self.max_docs, self.dry_run, self.log = budget, max_docs, dry_run, log
+        self.docs = self.turns = self.speeches = self.gaps = self.left = 0
+
+    def gap(self, detail):
+        self.gaps += 1
+        self.log("  [gap] esr-chamber: " + detail)
+        if not self.dry_run:
+            self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                              (self.today, FEED, detail[:300]))
+
+    def done(self, doc_id):
+        row = self.conn.execute("SELECT version FROM esr_record_reads WHERE doc_id=? AND status='read'",
+                                (doc_id,)).fetchone()
+        if row is None:
+            return False
+        # a Catalan-language transcript read before the Catalan list joined is read once more
+        return doc_id.split(":", 1)[0] not in CATALAN_REGIONS or row[0] == CA_VERSION
+
+
+def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
+    """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
+    turns = esr_diario.turns(lines) if turns is None else turns
+    kept, title_cache = 0, {}
+    taxes = taxes_for(ctx.taxes, region)
+    if region in CATALAN_REGIONS and version is None:
+        version = CA_VERSION
+    chars = sum(len(t["text"]) for t in turns)
+    for n, t in enumerate(turns, 1):
+        if t["role"] == "chair":
+            continue
+        debate = t["debate"]
+        if debate not in title_cache:
+            title_cache[debate] = cs.classify_title(taxes, debate or "")
+        match = cs.classify_speech(taxes, t["text"], title_cache[debate])
+        if not match.areas:
+            continue
+        kept += 1
+        if ctx.dry_run:
+            continue
+        cs.store_speech(ctx.conn, CC, {
+            "speech_id": "{0}#{1}".format(doc_id, n), "doc_id": doc_id, "date": date, "chamber": region,
+            "debate_id": cs.short_id(doc_id, debate), "debate": debate, "speaker": t["speaker"], "party": None,
+            "role": t["role"], "person_id": None, "text": t["text"], "url": url,
+            "title_areas": sorted(title_cache[debate].areas or [])}, match, ctx.today)
+    if not ctx.dry_run:
+        cs.mark_read(ctx.conn, CC, doc_id, "speeches", date, version, len(turns), kept, chars, ctx.today)
+        ctx.conn.commit()
+    ctx.docs += 1
+    ctx.turns += len(turns)
+    ctx.speeches += kept
+    return kept
+
+
+def _pdf_lines(raw):
+    return pdf_text(raw).splitlines()
+
+
+def read_pdfs(ctx, region, items):
+    """items: [(doc_id, url)], newest first. Each unread one fetched, read, noted."""
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            raw = ctx.client.get_bytes(url, FEED, re.sub(r"[^A-Za-z0-9.-]+", "-", doc_id)[:80])
+        except FetchError as e:
+            ctx.gap("{0} {1}: {2}".format(region, doc_id, str(e)[:120]))
+            continue
+        lines = _pdf_lines(raw)
+        if not lines:
+            ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
+            continue
+        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+    ctx.left += max(0, len([d for d, _ in todo if not ctx.done(d)]))
+
+
+# --- the parliaments ---------------------------------------------------------------------------------
+
+def canarias(ctx, leg=CN_LEG):
+    url = CN_API.format(leg=leg)
+    try:
+        data = ctx.client.get_json(url, FEED, "cn-ds-{0}".format(leg), timeout=600)
+    except (FetchError, ValueError) as e:
+        ctx.gap("cn: the Diarios' API did not answer ({0})".format(str(e)[:120]))
+        return
+    docs = data if isinstance(data, list) else (data or {}).get("results") or []
+    for d in sorted(docs, key=lambda x: x.get("f_publicacion") or "", reverse=True):
+        doc_id = "cn:ds-{0}-{1}".format(d.get("legislatura") or leg, d.get("n_ds") or d.get("id_ds"))
+        if ctx.done(doc_id):
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            continue
+        paras = [p.get("texto") or "" for p in sorted(d.get("parrafos") or [],
+                                                      key=lambda p: (p.get("n_linea") or 0))]
+        store_doc(ctx, "cn", doc_id, d.get("f_publicacion"), url, paras)
+
+
+def parse_an_list(page):
+    """[(doc_id, url)] from plenos.do: each Diario's pdf.do?tipodoc=diario&id=N, newest first."""
+    out, seen = [], set()
+    for m in re.finditer(r"pdf\.do\?tipodoc=diario&(?:amp;)?id=(\d+)", page or ""):
+        if m.group(1) not in seen:
+            seen.add(m.group(1))
+            out.append(("an:diario-" + m.group(1), AN_PDF + m.group(1)))
+    return out
+
+
+def andalucia(ctx):
+    try:
+        page = ctx.client.get_text(AN_LIST, FEED, "an-plenos")
+    except FetchError as e:
+        ctx.gap("an: the plenary Diarios list did not answer ({0})".format(str(e)[:120]))
+        return
+    read_pdfs(ctx, "an", parse_an_list(page))
+
+
+def parse_ar_list(page):
+    """[(doc_id, url)] of the plenary Diarios (DSCA_<n>_Pleno_<date>.pdf) on Diario-de-Sesiones.2244."""
+    out, seen = [], set()
+    for m in re.finditer(r'href="(https://bases\.cortesaragon\.es/[^"]+?/\$File/([^"]+?\.pdf))"', page or ""):
+        url, name = htmlmod.unescape(m.group(1)).replace("\\", "/"), htmlmod.unescape(m.group(2))
+        if not re.search(r"pleno|plenaria", name, re.I) or name in seen:
+            continue
+        seen.add(name)
+        out.append(("ar:" + name, urllib.parse.quote(url, safe=":/$()?&=%")))
+    return out
+
+
+def aragon(ctx):
+    try:
+        page = ctx.client.get_text(AR_LIST, FEED, "ar-diarios")
+    except FetchError as e:
+        ctx.gap("ar: the Diarios list did not answer ({0})".format(str(e)[:120]))
+        return
+    read_pdfs(ctx, "ar", parse_ar_list(page))
+
+
+def parse_cl_list(page):
+    """[(doc_id, url)] of the plenary Diarios (DS(P)) in the JSON the Cortes de Castilla y León's
+    Diario page carries; the PDFs are on sirdoc.ccyl.es. Newest first."""
+    out, seen = [], set()
+    for m in re.finditer(r'\{"PublicacionId":.*?"Sumario":"[^"]*"\}', page or ""):
+        try:
+            item = json.loads(m.group(0))
+        except ValueError:
+            continue
+        ref, link = item.get("Referencia") or "", item.get("EnlacePDF") or ""
+        if item.get("SeriePublicacion") != "DS(P)" or not ref or not link or ref in seen:
+            continue
+        seen.add(ref)
+        url = link.split("#")[0].replace("\\", "/")
+        out.append(("cl:" + ref, url, int(item.get("NumeroPublicacion") or 0),
+                    int(item.get("Legislatura") or 0)))
+    out.sort(key=lambda x: (x[3], x[2]), reverse=True)
+    return [(d, u) for d, u, _, _ in out]
+
+
+def castilla_leon(ctx):
+    try:
+        page = ctx.client.get_text(CL_LIST, FEED, "cl-diarios")
+    except FetchError as e:
+        ctx.gap("cl: the Diarios list did not answer ({0})".format(str(e)[:120]))
+        return
+    read_pdfs(ctx, "cl", parse_cl_list(page))
+
+
+def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3):
+    """Diarios numbered from `first`, with no list page: each unread number is asked in turn, and
+    `misses_end` missing in a row end the legislature."""
+    misses, fetched = 0, 0
+    for n in range(first, last + 1):
+        doc_id, url = doc_id_of(n), url_of(n)
+        if ctx.done(doc_id):
+            misses = 0
+            continue
+        if fetched >= ctx.max_docs or ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            raw = ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-"))
+        except FetchError as e:
+            if cs.not_found(e):
+                misses += 1
+                if misses >= misses_end:
+                    return
+                continue
+            ctx.gap("{0} {1}: {2}".format(region, doc_id, str(e)[:120]))
+            continue
+        if not raw.lstrip()[:5].startswith(b"%PDF"):
+            # past the last Diario Castilla-La Mancha answers 200 with its home page (11 December 2026):
+            # a reply that isn't a PDF is a missing number, not a gap
+            misses += 1
+            if misses >= misses_end:
+                return
+            continue
+        misses, fetched = 0, fetched + 1
+        lines = _pdf_lines(raw)
+        if not lines:
+            ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
+            continue
+        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+
+
+def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
+    """The plenary Diarios are numbered from 001 (the list page's own address was not found by the
+    scoping): each unread number is asked in turn, and three missing in a row end the legislature."""
+    numbered(ctx, "cm", lambda n: "cm:{0}-{1:03d}".format(leg, n),
+             lambda n: CM_BASE + "publicaciones/diario/pleno/pleno{0}/pdf/{1:03d}.pdf".format(leg, n), first, last)
+
+
+def asturias(ctx, leg=AS_LEG, first=1, last=400):
+    """The Junta General's plenary Diarios on its document host (agoranet.jgpa.es, open; www.jgpa.es
+    puts a browser check in front of its pages, which we never answer): 12J001.pdf upwards."""
+    numbered(ctx, "as", lambda n: "as:{0}J{1:03d}".format(leg, n),
+             lambda n: AS_BASE + "{0}J{1:03d}.pdf".format(leg, n), first, last)
+
+
+def pdf_link(page, base):
+    """The PDF a landing page offers: a link ending .pdf, or a Plone @@download/file link."""
+    m = re.search(r'href="([^"]+?(?:\.pdf|@@download/file[^"]*|@@display-file/file[^"]*))"', page or "", re.I)
+    return urllib.parse.urljoin(base, htmlmod.unescape(m.group(1))) if m else None
+
+
+def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
+    """The plenary Diarios are pages dspr-<leg>-<n> numbered from 1 (scoped 11 December 2026): each
+    answers with the PDF itself or a page that links it. Three missing in a row end the legislature."""
+    misses, fetched = 0, 0
+    for n in range(first, last + 1):
+        doc_id = "ri:dspr-{0}-{1}".format(leg, n)
+        url = RI_BASE + "dspr-{0}-{1}".format(leg, n)
+        if ctx.done(doc_id):
+            misses = 0
+            continue
+        if fetched >= ctx.max_docs or ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            raw = ctx.client.get_bytes(url, FEED, "ri-dspr-{0}-{1}".format(leg, n))
+            if not raw[:5].startswith(b"%PDF"):
+                link = pdf_link(raw.decode("utf-8", "replace"), url)
+                if not link:
+                    ctx.gap("ri {0}: no PDF on the page".format(doc_id))
+                    continue
+                url = link
+                raw = ctx.client.get_bytes(url, FEED, "ri-dspr-{0}-{1}-pdf".format(leg, n))
+        except FetchError as e:
+            if cs.not_found(e):
+                misses += 1
+                if misses >= 3:
+                    return
+                continue
+            ctx.gap("ri {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        if not raw.lstrip()[:5].startswith(b"%PDF"):
+            # past the last Diario Castilla-La Mancha answers 200 with its home page (11 December 2026):
+            # a reply that isn't a PDF is a missing number, not a gap
+            misses += 1
+            if misses >= misses_end:
+                return
+            continue
+        misses, fetched = 0, fetched + 1
+        lines = _pdf_lines(raw)
+        if not lines:
+            ctx.gap("ri {0}: no text in the PDF".format(doc_id))
+            continue
+        store_doc(ctx, "ri", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+
+
+def parse_cb_list(page):
+    """[(doc_id, url)] of the plenary Diarios (Serie A) on the Parlamento de Cantabria's list; the
+    committee series (Serie B, "-b11") is left out. Newest first, as listed."""
+    out, seen = [], set()
+    for m in re.finditer(r'href="(/publicaciones/diariodesesion/(diario-de-sesion-no-[^"/?#]+))"', page or ""):
+        slug = m.group(2)
+        if re.search(r"-b\d+$", slug) or slug in seen:
+            continue
+        seen.add(slug)
+        out.append(("cb:" + slug, CB_HOST + m.group(1)))
+    return out
+
+
+def pdf_links(page, base):
+    out = []
+    for m in re.finditer(r'href="([^"]+?\.pdf)(?:[?#][^"]*)?"', page or "", re.I):
+        u = urllib.parse.urljoin(base, htmlmod.unescape(m.group(1)))
+        if u not in out:
+            out.append(u)
+    return out
+
+
+def cantabria(ctx, pages=CB_PAGES):
+    """Each Diario's page links one PDF per item of business: all are read as one document."""
+    items = []
+    for n in range(pages):
+        try:
+            got = parse_cb_list(ctx.client.get_text(CB_LIST.format(n), FEED, "cb-diarios-{0}".format(n)))
+        except FetchError as e:
+            ctx.gap("cb: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
+            break
+        if not got:
+            break
+        items += [i for i in got if i not in items]
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            links = pdf_links(ctx.client.get_text(url, FEED, doc_id.replace(":", "-")[:80]), url)
+            lines = []
+            for i, link in enumerate(links):
+                lines += _pdf_lines(ctx.client.get_bytes(link, FEED, "{0}-{1}".format(doc_id.replace(":", "-")[:70], i)))
+        except FetchError as e:
+            ctx.gap("cb {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        if not lines:
+            ctx.gap("cb {0}: no text in its PDFs".format(doc_id))
+            continue
+        store_doc(ctx, "cb", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+    ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
+def html_lines(page):
+    """A page's text, one line per block, scripts and styles dropped."""
+    body = re.sub(r"(?is)<(script|style)\b.*?</\1>", "", page or "")
+    body = re.sub(r"(?i)<br\s*/?>|</(p|div|h\d|li|tr)>", "\n", body)
+    text = htmlmod.unescape(re.sub(r"<[^>]+>", "\n", body))
+    return [ln.strip() for ln in text.split("\n") if ln.strip()]
+
+
+def parse_ex_list(page):
+    """[(doc_id, url)] of the posts (?p=N) on the Asamblea de Extremadura's plenary Diario list."""
+    out = []
+    for m in re.finditer(r'href="(?:https://www\.asambleaex\.es)?/publicacionesxii/\?p=(\d+)"', page or ""):
+        item = ("ex:p-" + m.group(1), EX_BASE + "?p=" + m.group(1))
+        if item not in out:
+            out.append(item)
+    return out
+
+
+def extremadura(ctx, pages=EX_PAGES):
+    """The XII's plenary Diarios (cat=21) are posts whose body is the whole Diario as HTML."""
+    items = []
+    for n in range(1, pages + 1):
+        try:
+            got = parse_ex_list(ctx.client.get_text(EX_LIST.format(n), FEED, "ex-diarios-{0}".format(n)))
+        except FetchError as e:
+            if n == 1 or not cs.not_found(e):
+                ctx.gap("ex: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
+            break
+        new = [i for i in got if i not in items]
+        if not new:
+            break
+        items += new
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            lines = html_lines(ctx.client.get_text(url, FEED, doc_id.replace(":", "-")))
+        except FetchError as e:
+            ctx.gap("ex {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        if not lines:
+            ctx.gap("ex {0}: no text".format(doc_id))
+            continue
+        head = next((i for i, ln in enumerate(lines) if re.match(r"DSAE\b|Sesi[oó]n plenaria", ln, re.I)), 0)
+        lines = lines[head:]
+        store_doc(ctx, "ex", doc_id, esr_diario.first_date("\n".join(lines[:300])), url, lines)
+    ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
+def parse_cdx(text):
+    out = []
+    for line in (text or "").splitlines():
+        parts = line.split()
+        if len(parts) >= 2 and re.match(r"^\d{14}$", parts[0]):
+            out.append((parts[0], parts[1]))
+    return out
+
+
+def ga_items(rows):
+    """[(doc_id, wayback raw url)] of Galicia's Diarios D12NNNN.pdf, the newest capture of each, newest issue first."""
+    best = {}
+    for ts, url in rows:
+        m = re.search(r"/BibliotecaDiarioSesions/(D12\d{3,5})\.pdf$", url, re.I)
+        if not m:
+            continue
+        key = m.group(1).upper()
+        if key not in best or ts > best[key][0]:
+            best[key] = (ts, url)
+    return [("ga:" + k, RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+
+
+def galicia(ctx):
+    rows = []
+    for host in GA_HOSTS:
+        q = urllib.parse.urlencode([("url", host + "/sitios/web/BibliotecaDiarioSesions/D12"), ("matchType", "prefix"),
+                                    ("filter", "statuscode:200"), ("fl", "timestamp,original")])
+        try:
+            rows += parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ga-wayback-cdx-" + host, timeout=180))
+        except FetchError as e:
+            ctx.gap("ga: Wayback index for {0}: {1}".format(host, str(e)[:120]))
+    read_pdfs(ctx, "ga", ga_items(rows))
+
+
+def ib_items(rows):
+    """[(doc_id, wayback raw url)] of the Illes Balears' plenary Diarios PL-11-NNN.pdf, the newest capture
+    of each, newest issue first."""
+    best = {}
+    for ts, url in rows:
+        m = re.search(r"/ple/(PL-\d{2}-\d{3,4})\.pdf$", url, re.I)
+        if not m:
+            continue
+        key = m.group(1).upper()
+        if key not in best or ts > best[key][0]:
+            best[key] = (ts, url)
+    return [("ib:" + k, RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+
+
+def balears(ctx, leg=IB_LEG):
+    """The Parlament de les Illes Balears does not answer us (timeouts on every host, 11 December 2026):
+    its plenary Diarios are read from the Wayback Machine's copies. Mostly in Catalan."""
+    q = urllib.parse.urlencode([("url", IB_PREFIX.format(leg=leg)), ("matchType", "prefix"),
+                                ("filter", "statuscode:200"), ("fl", "timestamp,original")])
+    try:
+        rows = parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ib-wayback-cdx-{0}".format(leg), timeout=180))
+    except FetchError as e:
+        ctx.gap("ib: Wayback index: {0}".format(str(e)[:120]))
+        return
+    read_pdfs(ctx, "ib", ib_items(rows))
+
+
+# Parliaments that refuse us (a browser check, which is never answered) but whose Diarios the Wayback
+# Machine holds (counted 11 December 2026): (CDX url, matchType, file-name pattern, CDX original filter).
+WAYBACK_ONLY = {
+    "md": ("asambleamadrid.es", "domain", r"/(XIII-DS-\d{1,4})\.pdf$", r".*XIII-DS-[0-9]+\.pdf"),  # 68 of the XIII
+    "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/", "prefix",
+           r"/(Plen11\d{3,4})\.pdf$", None),                                       # 9 plenary files of the 11th
+    # 11 December 2026: the Corts Valencianes time out to us; the archive holds 5 Diaris of the XI (020, 460,
+    # 510, 720, 780), in Valencian or Spanish (one kept per number). obtenerPdfDSC (committees) is left out.
+    "vc": ("www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?", "prefix",
+           r"f_clave_dscv=XI(?:%20|\+|\s)+0*(\d{1,4})(?:&|$)", None),
+}
+
+
+def wayback_items(rows, pattern, region):
+    best = {}
+    for ts, url in rows:
+        m = re.search(pattern, url, re.I)
+        if not m:
+            continue
+        key = m.group(1)
+        if key not in best or ts > best[key][0]:
+            best[key] = (ts, url)
+    return [("{0}:{1}".format(region, k), RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+
+
+def wayback_only(ctx, region):
+    url, match, pattern, original = WAYBACK_ONLY[region]
+    q = [("url", url), ("matchType", match), ("filter", "statuscode:200"), ("fl", "timestamp,original")]
+    if original:
+        q.append(("filter", "original:" + original))
+    try:
+        rows = parse_cdx(ctx.client.get_text(CDX + "?" + urllib.parse.urlencode(q), FEED,
+                                             "{0}-wayback-cdx".format(region), timeout=180))
+    except FetchError as e:
+        ctx.gap("{0}: Wayback index: {1}".format(region, str(e)[:120]))
+        return
+    read_pdfs(ctx, region, wayback_items(rows, pattern, region))
+
+
+# --- Catalonia: the Diari prints each speaker's name alone on a line ---------------------------------
+
+CT_CHAIR = re.compile(r"^(?:El|La) (?:president|presidenta|vicepresident|vicepresidenta|secretari|secretària)"
+                      r"(?: (?:primer|primera|segon|segona|tercer|tercera|quart|quarta))?$", re.I)
+CT_GOV = re.compile(r"^(?:El|La) (?:president de la Generalitat|presidenta de la Generalitat|"
+                    r"(?:conseller|consellera) (?:de la |de l['’]|de |d['’]|del |dels )[A-ZÀÁÈÉÍÏÒÓÚÜÇ][^.:;]{0,80})$")
+
+
+def _ct_key(name):
+    return " ".join(w for w in esr_diario.fold(name).replace("’", "'").split() if w not in ("I",))
+
+
+def catalan_turns(lines, names):
+    """Turns of a Parlament de Catalunya Diari: a head is a line that is a deputy's name (the roster's,
+    'i' between surnames ignored), or the chair's or a government member's office on its own."""
+    known = {_ct_key(n): n for n in names}
+    out, cur = [], None
+    for raw in lines:
+        line = raw.strip()
+        if not line or re.match(r"^(DSPC-P \d+|Sessió [\d.]+\s+\d+|\d{1,2} d['’e].* de \d{4})$", line):
+            continue
+        role, speaker = None, None
+        if len(line) < 120 and CT_CHAIR.match(line):
+            role, speaker = "chair", line
+        elif len(line) < 120 and CT_GOV.match(line) and not line.endswith((".", ",")):
+            role, speaker = "government", line
+        elif len(line) < 70 and _ct_key(line) in known:
+            role, speaker = "member", known[_ct_key(line)]
+        if role:
+            cur = {"speaker": speaker, "role": role, "debate": None, "text": ""}
+            out.append(cur)
+        elif cur is not None:
+            cur["text"] = (cur["text"] + " " + line).strip() if not cur["text"].endswith("-") else cur["text"][:-1] + line
+    return out
+
+
+def ct_recent(page):
+    return ["{0}/document/trancripcio/{1}.pdf".format(CT_HOST, m)
+            for m in dict.fromkeys(re.findall(r'href="/document/trancripcio/(\d+)\.pdf"', page or ""))]
+
+
+def catalonia(ctx):
+    names = [r[0] for r in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-ct' AND current=1")]
+    if not names:
+        ctx.gap("ct: no Catalan deputies in esr_members to recognise the speakers by")
+        return
+    items = []
+    try:
+        items += [("ct:trancripcio-" + re.search(r"(\d+)\.pdf$", u).group(1), u)
+                  for u in ct_recent(ctx.client.get_text(CT_RECENT, FEED, "ct-transcripcions"))]
+    except FetchError as e:
+        ctx.gap("ct: transcripcions-ple did not answer ({0})".format(str(e)[:120]))
+    with open(CT_SEED, encoding="utf-8") as fh:
+        items += [("ct:" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in json.load(fh)["diaris"]]
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            raw = ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-"))
+        except FetchError as e:
+            ctx.gap("ct {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        lines = _pdf_lines(raw)
+        if not lines:
+            ctx.gap("ct {0}: no text in the PDF".format(doc_id))
+            continue
+        store_doc(ctx, "ct", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+                  turns=catalan_turns(lines, names))
+    ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
+READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
+           "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc"),
+           "vc": lambda ctx: wayback_only(ctx, "vc"),
+           "ct": catalonia}
+
+
+def make_client(raw_dir=None):
+    client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=2.0)
+    client.set_host_throttle("www.parcan.es", 3.0)            # its robots.txt asks Crawl-delay 3
+    client.set_host_throttle("web.archive.org", 5.0)
+    return client
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--only", help="comma-separated regions: " + ",".join(READERS))
+    ap.add_argument("--max-docs", type=int, default=MAX_DOCS, help="transcripts per region per run")
+    ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args(argv)
+    conn = es_regions_store.ensure_schema(db.init_db(db.connect(args.db)))
+    ctx = Ctx(conn, make_client(args.raw_dir), taxonomies(), datetime.date.today().isoformat(),
+              drain.Budget(args.budget_seconds), args.max_docs, dry_run=args.dry_run)
+    for region, fn in READERS.items():
+        if args.only and region not in args.only.split(","):
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            ctx.log("  esr-chamber: no time left for {0}; next run".format(region))
+            continue
+        try:
+            fn(ctx)
+        except Exception as e:                       # noqa: BLE001
+            ctx.gap("{0} failed: {1}: {2}".format(region, type(e).__name__, str(e)[:160]))
+        conn.commit()
+    conn.close()
+    print("esr-chamber: {docs} transcript(s) read, {turns} turns, {speeches} speech(es) on our ground; "
+          "{gaps} gap(s); {left} left{dry}".format(dry=" (dry run)" if args.dry_run else "", **vars(ctx)))
+    if ctx.gaps or ctx.left:
+        return 3 if ctx.docs else 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

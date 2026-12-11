@@ -1,0 +1,175 @@
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link href="../estilo.css" rel="stylesheet" type="text/css">
+<title>CORTES DE CASTILLA LA MANCHA</title>
+<style type="text/css">
+<!--
+.Estilo3 {color: #003B72}
+-->
+</style>
+<script language="JavaScript">
+/*function abrirventanaNew(id) {
+     popupwindow("detalle_diputado.php?id="+id, "printViewer", "750", "700");
+     window.open("detalle_diputado.php?id="+id,"_self");
+     
+}*/
+
+/*function abrirventanaOld(id){
+url="detalle_diputadoOld.php?id="+id;
+ window.open(url, "lista", "toolbar=no, dependent=yes, location=no, directories=no, menubar=no, status=no, scrollbars=YES, width=675, height=450");
+}*/
+
+function abrirventana(valor,legislatura)
+{
+	if (legislatura>=9) {
+	window.open("detalle_diputado.php?id="+valor,"_self");
+	} else {
+	
+   url="detalle_diputadoOld.php?id="+valor;
+   window.open(url, "lista", "toolbar=no, dependent=yes, location=no, directories=no, menubar=no, status=no, scrollbars=YES, width=675, height=450");
+   }
+}
+
+
+function mostrar(valor)
+{
+	/*window.open("detalle_diputado.php?id="+valor,"_self");*/
+	window.open("detalle_diputado.php?id="+valor,"_self");
+}
+
+function popupwindow(url, title, w, h) {
+    var left = Math.round((screen.width/2)-(w/2));
+    var top = Math.round((screen.height/2)-(h/2));
+    return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, '
+            + 'menubar=no, scrollbars=yes, resizable=no, copyhistory=no, width=' + w 
+            + ', height=' + h + ', top=' + top + ', left=' + left);
+}
+</script>
+</head>
+<body>
+
+<table width="100%"  border="0" cellpadding="3" cellspacing="3" class="TABLE-left-right-top">
+  <tr>
+    <td>
+      <table width="100%" border=0 cellpadding="1" cellspacing="1">
+        <tr>
+          <TD width="92%"><div align="left">
+              <h1>DIPUTADOS. 
+               Resultados de la consulta
+                                </h1>
+            </div></td>
+          <TD width="4%"><div align="right"></div></td>
+          <TD><div align="right"><a href="javascript:window.print();"><img src="../imagenes/imprimir.gif" alt="Imprimir" class="imagen-imp"></a><a href="javascript:window.history.back()"><img src="../imagenes/atras.gif" alt="Atr&aacute;s" class="imagen-atras" ></a></div></td>
+        </tr>
+        <tr>
+          <TD colspan="3"><img src="../imagenes/a_morado.gif" class="linea-titulo" ></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td><table width="95%" border="0" align="center" class="TABLE-entera">
+                <tr>
+                  <td width="35%" height="32" class="TABLE-titulo" ><h2 style="text-align:left">Nombre</h2></td>
+          <td width="20%" class="TABLE-titulo"><h2 style="text-align:left">Provincia</h2></td>
+          <td width="15%" class="TABLE-titulo"><h2 style="text-align:left">Legislatura</h2></td>
+          <td width="10%" align="center" class="TABLE-titulo" ><h2 style="text-align:left">Grupo</h2></td>
+        </tr>
+
+  <tr><td><p><a href="javascript:abrirventana(578,11);">Abengózar Castillo, Ana Isabel</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(586,11);">Agudo Alonso, Carolina</a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(587,11);">Andicoberry Esparcia, Tania María</a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(588,11);">Asenjo Domínguez, Itziar</a></p></td><td><p>Guadalajara</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(607,11);">Barato Perona, Francisco José </a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(608,11);">Bellido Acevedo, Pablo </a></p></td><td><p>Guadalajara</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(597,11);">Blázquez García-Valenzuela, Luis Juan</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPV</p></td></tr><tr><td><p><a href="javascript:abrirventana(577,11);">Caballero Serrano, José Manuel</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(612,11);">Camacho Fernández Medina, Pablo</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(618,11);">Cantarero Fresneda, Ana María</a></p></td><td><p>Cuenca</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(596,11);">Cobo Navarro, Francisco José </a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPV</p></td></tr><tr><td><p><a href="javascript:abrirventana(579,11);">Contreras Nieves, José Antonio </a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(616,11);">Fernández García, Silvia</a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(580,11);">García Saco, María del Rosario </a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(600,11);">García-Page Sánchez, Emiliano</a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(589,11);">Gil Martínez, María José </a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(605,11);">Godoy Martínez, Ángel Tomás</a></p></td><td><p>Cuenca</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(606,11);">Jiménez Gómez, Paloma</a></p></td><td><p>Cuenca</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(590,11);">Lucas-Torres López-Casero, Santiago</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(591,11);">Martín-Buro Mañas, José Antonio</a></p></td><td><p>Cuenca</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(576,11);">Martínez Guijarro, José Luis</a></p></td><td><p>Cuenca</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(592,11);">Merino Chacón, María Dolores</a></p></td><td><p>Ciudad Real</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(609,11);">Merino Poyo, María Jesús </a></p></td><td><p>Guadalajara</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(593,11);">Moreno Moya, Juan Antonio</a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(598,11);">Moreno Ramos, David </a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPV</p></td></tr><tr><td><p><a href="javascript:abrirventana(603,11);">Navarrete Pérez, Josefa</a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(585,11);">Núñez Núñez, Francisco Javier </a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(594,11);">Redondo Alba, Ignacio Manuel</a></p></td><td><p>Guadalajara</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(583,11);">Sánchez Cerro, María Isabel </a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(614,11);">Sánchez Requena, Antonio</a></p></td><td><p>Albacete</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr><tr><td><p><a href="javascript:abrirventana(599,11);">Sánchez Serrano, Iván</a></p></td><td><p>Guadalajara</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPV</p></td></tr><tr><td><p><a href="javascript:abrirventana(595,11);">Serrano Godoy, Santiago</a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPP</p></td></tr><tr><td><p><a href="javascript:abrirventana(617,11);">Toconar Calleja, Álvaro</a></p></td><td><p>Toledo</p></td><td><p>XI Legislatura [2023-2027]<br></p></td><td><p style="text-align:left">  &nbsp;&nbsp;GPS</p></td></tr>      </table></td>
+  </tr>
+  <td><p><b>Altas y Bajas:</b></p></td>  
+  <tr>
+    <td>
+    -     <a  href="javascript:abrirventana('614','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D. Antonio Sánchez Requena   	</a>
+  	Sustituye a     <a  href="javascript:abrirventana('581','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D. Julián  Martínez Lizán  	</a>
+  	<br>
+D. Julián  Martínez Lizán causa baja el 11-07-2023. <br>
+D. Antonio Sánchez Requena causa alta el 20-07-2023  	</td>
+  </tr>
+  
+    
+  <tr>
+    <td>
+    -     <a  href="javascript:abrirventana('612','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D. Pablo Camacho Fernández Medina   	</a>
+  	Sustituye a     <a  href="javascript:abrirventana('602','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D&ntilde;a. Blanca Pilar Fernández Morena  	</a>
+  	<br>
+D&ntilde;a. Blanca Pilar Fernández Morena causa baja el 11-07-2023. <br>
+D. Pablo Camacho Fernández Medina causa alta el 20-07-2023  	</td>
+  </tr>
+  
+    
+  <tr>
+    <td>
+    -     <a  href="javascript:abrirventana('616','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D&ntilde;a. Silvia Fernández García   	</a>
+  	Sustituye a     <a  href="javascript:abrirventana('582','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D. Fernando Mora Rodríguez  	</a>
+  	<br>
+D. Fernando Mora Rodríguez causa baja el 28-02-2025. <br>
+D&ntilde;a. Silvia Fernández García causa alta el 06-03-2025  	</td>
+  </tr>
+  
+    
+  <tr>
+    <td>
+    -     <a  href="javascript:abrirventana('617','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D. Álvaro Toconar Calleja   	</a>
+  	Sustituye a     <a  href="javascript:abrirventana('584','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D&ntilde;a. María Paloma Sánchez Garrido  	</a>
+  	<br>
+D&ntilde;a. María Paloma Sánchez Garrido causa baja el 25-03-2025. <br>
+D. Álvaro Toconar Calleja causa alta el 09-04-2025  	</td>
+  </tr>
+  
+    
+  <tr>
+    <td>
+    -     <a  href="javascript:abrirventana('618','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D&ntilde;a. Ana María Cantarero Fresneda   	</a>
+  	Sustituye a     <a  href="javascript:abrirventana('611','11')">
+    
+    <!-- <a  href="javascript:abrirventana('','')">-->
+    D&ntilde;a. María  Roldán García  	</a>
+  	<br>
+D&ntilde;a. María  Roldán García causa baja el 15-01-2026. <br>
+D&ntilde;a. Ana María Cantarero Fresneda causa alta el 22-01-2026  	</td>
+  </tr>
+  
+    <tr>
+  <td>
+  </td>
+</tr>
+   <tr valign="top">
+    <td width="97%"><div align="right">  <img src="../imagenes/a_morado.gif" class="linea-titulo" >  <br></div></td>
+  </tr>
+
+  </table>
+</body>
+</html>

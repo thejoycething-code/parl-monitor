@@ -4,6 +4,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 
 | Member | Party | Electoral division | Status | Placements | Votes | Debates |
 |---|---|---|---|---|---|---|
+| [Marcos Archambault](marcos-archambault-20471.md) | PCQ | Louis-Hébert | sitting | 0 | 0 | 1 |
 | [Joël Arseneau](joel-arseneau-17947.md) | PQ | Îles-de-la-Madeleine | sitting | 5 | 89 | 26 |
 | [Frédéric Beauchemin](frederic-beauchemin-19307.md) | PLQ | Brome-Missisquoi | sitting | 1 | 45 | 3 |
 | [Frantz Benjamin](frantz-benjamin-17909.md) | PLQ | Viau | sitting | 6 | 43 | 8 |
@@ -14,28 +15,33 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Enrico Ciccone](enrico-ciccone-17943.md) | PLQ | Marquette | sitting | 7 | 82 | 5 |
 | [Monsef Derraji](monsef-derraji-17923.md) | PLQ | Nelligan | sitting | 7 | 87 | 35 |
 | [Virginie Dufour](virginie-dufour-19287.md) | PLQ | Mille-Îles | sitting | 2 | 46 | 3 |
+| [Éric Duhaime](eric-duhaime-20345.md) | PCQ | Bellechasse | sitting | 0 | 0 | 1 |
 | [Andrés Fontecilla](andres-fontecilla-17953.md) | QS | Laurier-Dorion | sitting | 5 | 90 | 25 |
 | [André Fortin](andre-fortin-15383.md) | PLQ | Pontiac | sitting | 9 | 111 | 54 |
 | [Brigitte B. Garceau](brigitte-b-garceau-19271.md) | PLQ | Robert-Baldwin | sitting | 1 | 50 | 21 |
 | [Catherine Gentilcore](catherine-gentilcore-20131.md) | PQ | Terrebonne | sitting | 0 | 15 | 3 |
 | [Ruba Ghazal](ruba-ghazal-17933.md) | QS | Mercier | sitting | 5 | 77 | 36 |
 | [Nicolas Girard](nicolas-girard-1253.md) | PQ | Repentigny | sitting | 0 | 4 | 3 |
-| [Etienne Grandmont](etienne-grandmont-19267.md) | QS | Taschereau | sitting | 2 | 48 | 5 |
+| [Etienne Grandmont](etienne-grandmont-19267.md) | QS | Taschereau | sitting | 2 | 48 | 6 |
 | [Gregory Kelley](gregory-kelley-17951.md) | PLQ | Jacques-Cartier | sitting | 7 | 70 | 8 |
 | [Marie-Karlynn Laflamme](marie-karlynn-laflamme-20193.md) | PQ | Chicoutimi | sitting | 1 | 5 | 0 |
 | [Alexandre Leduc](alexandre-leduc-17935.md) | QS | Hochelaga-Maisonneuve | sitting | 5 | 91 | 33 |
 | [Jennifer Maccarone](jennifer-maccarone-17911.md) | PLQ | Westmount-Saint-Louis | sitting | 7 | 90 | 49 |
 | [Nicolas Marceau](nicolas-marceau-7289.md) | PQ | Marie-Victorin | sitting | 3 | 26 | 8 |
 | [Désirée McGraw](desiree-mcgraw-19283.md) | PLQ | Notre-Dame-de-Grâce | sitting | 1 | 47 | 5 |
+| [Roxane Milot](roxane-milot-20385.md) | QS | Sainte-Marie-Saint-Jacques | sitting | 0 | 0 | 1 |
 | [André Albert Morin](andre-albert-morin-19253.md) | PLQ | Acadie | sitting | 0 | 47 | 25 |
 | [Méganne Perry Mélançon](meganne-perry-melancon-18217.md) | PQ | Gaspé | sitting | 4 | 42 | 13 |
-| [Elisabeth Prass](elisabeth-prass-19301.md) | PLQ | D'Arcy-McGee | sitting | 1 | 38 | 10 |
+| [Elisabeth Prass](elisabeth-prass-19301.md) | PLQ | D'Arcy-McGee | sitting | 1 | 38 | 11 |
+| [Félix Rhéaume](felix-rheaume-20375.md) | PLQ | Châteauguay | sitting | 0 | 0 | 1 |
 | [Filomena Rotiroti](filomena-rotiroti-1171.md) | PLQ | Jeanne-Mance-Viger | sitting | 9 | 121 | 6 |
+| [Marie-Claude Sarrazin](marie-claude-sarrazin-20419.md) | PQ | Groulx | sitting | 0 | 0 | 2 |
 | [Michelle Setlakwe](michelle-setlakwe-19285.md) | PLQ | Mont-Royal-Outremont | sitting | 1 | 49 | 22 |
 | [Caroline Simard](caroline-simard-15367.md) | PCQ | Charlevoix-Côte-de-Beaupré | sitting | 4 | 14 | 1 |
-| [Paul St-Pierre Plamondon](paul-st-pierre-plamondon-19289.md) | PQ | Camille-Laurin | sitting | 1 | 26 | 10 |
+| [Paul St-Pierre Plamondon](paul-st-pierre-plamondon-19289.md) | PQ | Camille-Laurin | sitting | 1 | 26 | 11 |
 | [Marc Tanguay](marc-tanguay-11789.md) | PLQ | LaFontaine | sitting | 8 | 111 | 92 |
 | [Alain Therrien](alain-therrien-12189.md) | PQ | Sanguinet | sitting | 3 | 23 | 4 |
+| [Stéphanie Vachon](stephanie-vachon-20519.md) | QS | Sherbrooke | sitting | 0 | 0 | 1 |
 | [Sol Zanetti](sol-zanetti-17955.md) | QS | Jean-Lesage | sitting | 5 | 75 | 25 |
 | [Alice Abou-Khalil](alice-abou-khalil-19315.md) | CAQ | Fabre | former | 2 | 37 | 3 |
 | [Simon Allaire](simon-allaire-17941.md) | CAQ | Maskinongé | former | 8 | 91 | 1 |

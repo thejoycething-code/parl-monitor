@@ -51,6 +51,7 @@ FEED = "ch-chamber"
 ODATA = "https://ws.parlament.ch/odata.svc/"
 COUNCILS = {"N": "Nationalrat", "S": "Ständerat", "V": "Vereinigte Bundesversammlung"}
 PAGE = 1000
+MAX_PAGES = 50
 SUBJECT_BATCH = 20
 BULLETIN = ("https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/"
             "amtliches-bulletin-die-verhandlungen?SubjectId={0}")
@@ -69,7 +70,12 @@ def rows(run, first, slug):
     """Every row behind a query: $top pages walked with $skip (the service
     gives no __next link once $top is set), and any __next it does give."""
     out, i = [], 0
-    while i < 50:
+    while True:
+        if i >= MAX_PAGES:
+            # Said, never silent: the first backfill "since 2010" stopped here
+            # in 2015 and was recorded as done.
+            run.gap("{0}: more than {1} rows; the rest not listed".format(slug, MAX_PAGES * PAGE))
+            break
         page = first + "&$skip={0}".format(i * PAGE) if i else first
         d = run.client.get_json(page, FEED, "{0}-p{1}".format(slug, i)).get("d") or {}
         got = d.get("results") if isinstance(d, dict) else d
@@ -186,9 +192,12 @@ def subject_titles(run, ids):
 def speeches(run):
     by_file = cs.load_taxonomies(CC, by_file=True)
     since = run.since.replace("-", "")
-    listing = rows(run, url("Transcript", "Language eq 'DE' and Type eq 1 and MeetingDate gt "
-                            "'{0}'".format(since), LIST_FIELDS),
-                   "transcripts-{0}".format(since))
+    flt = "Language eq 'DE' and Type eq 1 and MeetingDate gt '{0}'".format(since)
+    until = (getattr(run, "until", None) or "").replace("-", "")
+    if until:                                   # a past period (the history backfill)
+        flt += " and MeetingDate le '{0}'".format(until)
+    listing = rows(run, url("Transcript", flt, LIST_FIELDS),
+                   "transcripts-{0}{1}".format(since, "-" + until if until else ""))
     days = {}
     for r in listing:
         k = (r["MeetingDate"], r["MeetingCouncilAbbreviation"] or "")
@@ -202,6 +211,7 @@ def speeches(run):
         if old == version and status == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                run.conn.commit()   # never hold the write lock across the next request
             continue
         if run.out_of_time("sitting days", n):
             return

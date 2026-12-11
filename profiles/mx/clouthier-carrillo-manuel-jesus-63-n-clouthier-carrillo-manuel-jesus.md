@@ -21,6 +21,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 Recorded positions (18): “A favor” 17, “Ausente” 1.
 By area (every vote): abortion: “A favor” 2; sex-based rights: “A favor” 15; marriage and family: “A favor” 1; prostitution and trafficking: “Ausente” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -41,7 +42,7 @@ Every vote:
 | 13 Oct 2016 | A favor | IND (at the vote) | De las Comisiones Unidas de Asuntos Indígenas, y de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposicio… | sex-based rights, tier 2 |
 | 27 Apr 2016 | A favor | IND (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
 | 27 Apr 2016 | A favor | IND (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se adicionan diversas disposiciones a la Ley General para la Igual… | sex-based rights, tier 2 |
-| 10 Mar 2016 | A favor | IND (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… | sex-based rights, tier 2 |
+| 10 Mar 2016 | A favor | IND (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley General d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, tier 2 |
 | 8 Mar 2016 | A favor | IND (at the vote) | De las Comisiones Unidas de Igualdad de Género, y de Cultura y Cinematografía, con proyecto de decreto por el que se reforman y adicionan d… | sex-based rights, tier 2 |
 | 14 Dec 2015 | Ausente | IND (at the vote) | De la Comisión de Derechos de la Niñez, con proyecto de decreto por el que se declara el 19 de noviembre de cada año, Día Nacional contra e… | prostitution and trafficking, tier 2 |
 

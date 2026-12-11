@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Canadian names it cannot read added by key (config/watchlist-ca.yaml); its Canadian terms have not yet been reviewed by anyone who campaigns in Canada. Bills are matched on their long and short titles. A division can take its bill's areas, so every division says whether its **own** text matched or only its **bill** did. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines on petitions and Supreme Court judgments come from the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and written questions from the free session judge (tools/edition_judge.py). Testimony, committee reports and the Gazette are unscored.
 
-*Sitting this week:* House sitting (plenary Tue 8, Wed 9, Thu 10 and Fri 11 Dec) · Senate sitting (plenary Tue 8 Dec)
+*Sitting this week:* House sitting (plenary Tue 8, Wed 9, Thu 10 and Fri 11 Dec) · Senate sitting (plenary Tue 8 Dec) · Ontario Legislature: on its agenda Tue 8, Wed 9 and Thu 10 Dec
 
 ## This week · Tue 8 to Sun 20 December
 
@@ -12,6 +12,7 @@
 | Tue 8 Dec | HOUSE | [Bill S-209; Subject Matter of Supplementary Estimates (B), 2026-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-61/notice), Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA) | free speech and civil liberties |
 | Tue 8 Dec | HOUSE | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-59/notice), Canadian Heritage (CHPC). *Watched: Government online-harms bill, successor to C-63 (44th).* | parental rights and education · free speech and civil liberties |
 | Tue 8 Dec | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/111op_2026-12-08-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter. *Watched: Senate MAID bill.* | assisted dying · parental rights and education |
+| Wed 9 Dec | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-09/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
 
 ## Further afield · Mon 21 December to 14 February
 
@@ -21,8 +22,8 @@
 
 *Presented to the House this week, or opened for signature. One line per text: a drive presented by many members is one line. The takeaway is the judge's why-line where scored. Presenting a petition does not mean a member endorses it.*
 
-- · [e-7937](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937), e-petition, 74 signature(s): *Unscored.* Whereas: Since 2024, the Canada Revenue Agency (CRA) has given full and immediate access to My Account to people who verify a photo ID online through its docum… *Presented by Jean-Denis Garon. Areas: Free speech, privacy and civil liberties.*
-- *1 text(s) held back: judged below 2, or unjudged and matched only on a tier-2 term.*
+*None this week at the bar (judged 2+, or unjudged on a tier-1 term).*
+- *2 text(s) held back: judged below 2, or unjudged and matched only on a tier-2 term.*
 
 ## Secondary legislation
 
@@ -55,7 +56,6 @@
 - **House recorded division** on 2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious proper…: negatived 129-194.
 - [S-235](https://www.parl.ca/legisinfo/en/bill/45-1/s-235) National Strategy to Combat Human Trafficking Act: third reading in the Senate.
 - [S-252](https://www.parl.ca/legisinfo/en/bill/45-1/s-252) Stopping Internet Sexual Exploitation Act (the Protect Act): second reading in the Senate.
-- **Petitions:** 1 text(s) at the bar this week. The most presented, [e-7937](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937), came 1 time(s) from 1 member(s), 74 signature(s) in all.
 - **5CA:** 1 of this week's recorded division line(s) have no signed reading, so they place nobody yet: House recorded division No. 233.
 
 ### Dates that matter
@@ -180,12 +180,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 3 row(s) on our ground or watched to Sun 14 Feb; agenda read Tue 8 Dec (agenda run 2026-12-08), 94 point(s), 4 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 4 row(s) on our ground or watched to Sun 14 Feb; agenda read Tue 8 Dec (agenda run 2026-12-08), 94 point(s), 4 on our ground or watched.
 - The agenda's own state: House committees: 15 meeting(s) noticed to 2026-12-10; the House's Projected Order of Business covers sitting 181 (2026-12-08) only; the House sits on 4 day(s) to 2027-02-09; Senate committees: 20 meeting(s) scheduled; the Senate's Order Paper for 2026-12-08: 51 bill item(s) that may be called.
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-08, 543 in the window, 14 on our ground.
-- **Collected:** 4191 House and 561 Senate divisions (161 on our ground, members' votes with their caucus at the vote), 2916 bills (207 this session), 1834 House and 1187 Senate sittings read, 4081 committee meetings read, House and Senate (7617 witness testimonies on our ground; 108 committee reports), 6516 petitions (1699 judged), 1534 Gazette issues, 1024 Supreme Court judgments and 189 leave decisions. Last pull: 2026-12-01.
+- **Collected:** 4191 House and 561 Senate divisions (161 on our ground, members' votes with their caucus at the vote), 2916 bills (207 this session), 1834 House and 1187 Senate sittings read, 4081 committee meetings read, House and Senate (7617 witness testimonies on our ground; 108 committee reports), 6516 petitions (1702 judged), 1534 Gazette issues, 1024 Supreme Court judgments and 189 leave decisions. Last pull: 2026-12-08.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

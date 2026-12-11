@@ -141,10 +141,15 @@ def _audio(source, wav, ffmpeg):
         if not got:
             raise OSError("yt-dlp fetched no sound for %s" % source["youtube"])
         url = got[0]
+    elif url:
+        from src import us_relay
+        if us_relay.carries(url):       # New Jersey's: only a GitHub runner reaches it
+            url = us_relay.sound(url, os.path.join(os.path.dirname(wav), "source.ogg"))
     ua = ["-user_agent", _ua()] if re.match(r"https?://", url) else []   # a local file takes no user agent
-    from src.http import ffmpeg_env       # intermediates a host leaves out (config/tls): BC's video archive
+    from src.http import ffmpeg_env       # intermediates a host leaves out (config/tls): BC's video archive;
+    #                                       and a routed host's in-country proxy (config/geo_routes.yaml): Ohio
     subprocess.run([ffmpeg, "-v", "error", "-y"] + ua + ["-i", url, "-vn", "-ac", "1", "-ar", "16000", wav],
-                   check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL, env=ffmpeg_env())
+                   check=True, timeout=4 * 3600, stdin=subprocess.DEVNULL, env=ffmpeg_env(url=url))
 
 
 def _ua():

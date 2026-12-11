@@ -48,7 +48,7 @@ from src import amendtext, hu_store
 FEED = "hu-amendment-text"
 HOST_THROTTLE_S = 1.0
 PURPOSE_CHARS = amendtext.OPERATIVE_CHARS
-TERM_DIR = "https://www.parlament.hu/irom43/{0:0>5}/{0:0>5}"
+TERM_DIR = "https://www.parlament.hu/irom{1}/{0:0>5}/{0:0>5}"      # the term's own folder
 
 _NUMBER = re.compile(r"Iromány\s*száma\s*:\s*([A-Z])\s*/\s*(\d+)\s*/\s*(\d+)", re.I)
 _HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s+előtti|Részletes\s+vitát\s+"
@@ -57,6 +57,11 @@ _REASONS = re.compile(r"^\s*Indokolás\s*$", re.M)
 _TITLE = re.compile(r"javaslat\s+címe\s*:\s*(.+?)(?:\n[A-ZÁÉÍÓÖŐÚÜŰ][^\n]{0,60}:|\n\s*Önálló|\n\s*A módosító|"
                     r"\n\s*(?:Összegző|Túlterjeszkedő)?\s*[Mm]ódosító)", re.S)
 _MOVER = re.compile(r"Benyújtók?\s*:\s*([^\n]+)")
+# Before 2014 an amendment is a letter to the Speaker: the House's number is a
+# rubber stamp the text layer garbles, the body names the bill ("a T/6391.
+# számú törvényjavaslathoz az alábbi módosító javaslatot terjesztem elő:").
+_LETTER = re.compile(r"(?:terjeszt\w*|ny[úu]jt\w*|beny[úu]jt\w*|tesz\w*|javaso\w*)\s*(?:el[őöo]|be)?\s*:", re.I)
+_LETTER_REASONS = re.compile(r"^\s*I\s*N\s*D\s*O\s*K\s*O\s*L\s*[ÁA]\s*S\s*:?\s*$", re.M | re.I)
 _MOTION = re.compile(r"^(\d+)/(\d+)$")
 
 
@@ -64,10 +69,15 @@ def _fold(text):
     return re.sub(r"\s+", "", hu_store.norm(text or "")).lower()
 
 
-def pdf_url(paper_url, izon, sub):
-    """The sub-document's PDF beside the paper's own (the W-API's link)."""
+def pdf_url(paper_url, izon, sub, date=None):
+    """The sub-document's PDF beside the paper's own (the W-API's link); an
+    earlier term's vote in that term's folder (the papers stored are the
+    current term's). Until 11 December 2026 every vote since 2006 was asked
+    of irom43, and 17,700 were not found."""
+    if hu_store.past_term(date):
+        paper_url = None
     m = re.match(r"^(https://www\.parlament\.hu/irom\d+/\d+/\d+)\.pdf$", paper_url or "")
-    base = m.group(1) if m else TERM_DIR.format(int(izon))
+    base = m.group(1) if m else TERM_DIR.format(int(izon), hu_store.term_of(date) or max(hu_store.TERM_STARTS))
     return "{0}-{1:0>4}.pdf".format(base, int(sub))
 
 
@@ -92,6 +102,23 @@ def purpose(text):
     return t[h.end():r.start() if r else len(t)].strip()
 
 
+def names_paper(text, izon):
+    """True when the letter names the bill it amends by the House's number."""
+    return bool(re.search(r"(?<![\w/])[A-Z]\s*/\s*{0}(?!\s*\d)\s*[./]?".format(int(izon)), text or ""))
+
+
+def letter_purpose(text):
+    """What a letter's amendment changes: after "... terjesztem elő:" to
+    "Indokolás". The sentence before it carries the bill's title, which is
+    the vote's already and not what the amendment does."""
+    t = text or ""
+    h = _LETTER.search(t)
+    if not h:
+        return ""
+    r = _LETTER_REASONS.search(t, h.end())
+    return t[h.end():r.start() if r else len(t)].strip()
+
+
 class HungaryReader(amendtext.Reader):
     cc, table, key_col = "hu", "hu_divisions", "vote_ts"
     version = "1"
@@ -110,8 +137,9 @@ class HungaryReader(amendtext.Reader):
     def candidates(self, conn):
         rows = conn.execute(
             "SELECT d.vote_ts, d.date, COALESCE(d.outcome, '') || ': ' || COALESCE(d.title, ''), "
-            "d.motion, d.paper_key, d.areas, p.url, p.title FROM hu_divisions d LEFT JOIN hu_papers p "
-            "USING (paper_key) WHERE d.motion_kind = 'amendment' AND d.outcome LIKE '%módosító%' "
+            "d.motion, d.paper_key, d.areas, p.url, COALESCE(p.title, d.title) FROM hu_divisions d "
+            "LEFT JOIN hu_papers p ON p.paper_key = d.paper_key AND d.date >= '" +
+            hu_store.CURRENT_FROM + "' WHERE d.motion_kind = 'amendment' AND d.outcome LIKE '%módosító%' "
             "ORDER BY d.date DESC, d.vote_ts DESC")
         return [dict(zip(("key", "date", "title", "motion", "paper_key", "areas", "paper_url",
                           "paper_title"), r)) for r in rows]
@@ -125,9 +153,10 @@ class HungaryReader(amendtext.Reader):
 
     def fetch(self, row, refs):
         izon, sub = _MOTION.match(hu_store.norm(row["motion"])).groups()
-        url = pdf_url(row.get("paper_url"), izon, sub)
+        url = pdf_url(row.get("paper_url"), izon, sub, row.get("date"))
         try:
-            raw = self.client.get_bytes(url, FEED, "irom43-{0}-{1}".format(izon, sub), archive=False)
+            raw = self.client.get_bytes(url, FEED, "irom{0}-{1}-{2}".format(
+                hu_store.term_of(row.get("date")) or "", izon, sub), archive=False)
         except Exception as exc:                        # noqa: BLE001 - a gap, never fatal
             return amendtext.unreadable(refs, "{0}: {1}".format(url, str(getattr(exc, "cause", exc))[:120]))
         if raw[:5] != b"%PDF-":
@@ -144,12 +173,15 @@ class HungaryReader(amendtext.Reader):
             if (num[1], num[2]) != (izon, sub):
                 return amendtext.unreadable(refs, "{0} names itself {1}/{2}/{3}, not {4}/{5}".format(
                     url, num[0], num[1], num[2], izon, sub))
+        elif hu_store.past_term(row.get("date")) and names_paper(text, izon):
+            pass        # the House's own file for that number, and the bill it names
         else:
             title = own_title(text)
             if not title or not row.get("paper_title") or _fold(title) != _fold(row["paper_title"]):
                 return amendtext.unreadable(refs, "{0}: its own number could not be read (a scan?) "
                                                   "and its title does not confirm it".format(url))
-        what = purpose(text)
+        what = purpose(text) if num or not hu_store.past_term(row.get("date")) else ""
+        what = what or (letter_purpose(text) if hu_store.past_term(row.get("date")) else "")
         if not what:
             return amendtext.unreadable(refs, "{0}: no 'Módosító javaslat' heading found".format(url))
         mover = _MOVER.search(text)

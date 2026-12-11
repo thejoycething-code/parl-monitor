@@ -76,7 +76,7 @@ WRITTEN_QUESTION = "184"
 PAGE = 25
 ES_PACE_S = 3.0
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
-ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV"}
+ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI"}
 
 
 def iso(dmy):
@@ -145,12 +145,12 @@ def questions(conn, search, tax, legislature, today, budget_s, log=print):
                 "runs -- disclosed, not silent".format(budget_s, pages))
             return pages, kept, 0, False
         try:
-            got = search.post(QUESTIONS, {"_iniciativas_legislatura": str(legislature),
-                                          "_iniciativas_tipo": WRITTEN_QUESTION,
-                                          "_iniciativas_paginaActual": str(page)},
-                              "preguntas-{0}-p{1}".format(legislature, page))
+            got = post_retrying(search, QUESTIONS, {"_iniciativas_legislatura": str(legislature),
+                                                    "_iniciativas_tipo": WRITTEN_QUESTION,
+                                                    "_iniciativas_paginaActual": str(page)},
+                                "preguntas-{0}-p{1}".format(legislature, page), log)
         except (FetchError, ValueError) as exc:
-            log("  [gap] {0}: questions {1} page {2}: {3}".format(FEED, leg, page, str(exc)[:120]))
+            log("  [gap] {0}: questions {1} page {2}: {3}".format(FEED, leg, page, describe(exc)))
             return pages, kept, 1, False
         total = int(got.get("iniciativas_encontradas") or 0)
         rows = rows_of(got, "lista_iniciativas")
@@ -193,12 +193,12 @@ def recent_questions(conn, search, tax, legislature, since, today, budget_s, log
             log("  time budget ({0:.0f}s) reached after {1} page(s); the rest next run".format(budget_s, pages))
             return pages, kept, 0, False
         try:
-            got = search.post(QUESTIONS, {"_iniciativas_legislatura": str(legislature),
-                                          "_iniciativas_tipo": WRITTEN_QUESTION,
-                                          "_iniciativas_paginaActual": str(page)},
-                              "preguntas-{0}-recent-p{1}".format(legislature, page))
+            got = post_retrying(search, QUESTIONS, {"_iniciativas_legislatura": str(legislature),
+                                                    "_iniciativas_tipo": WRITTEN_QUESTION,
+                                                    "_iniciativas_paginaActual": str(page)},
+                                "preguntas-{0}-recent-p{1}".format(legislature, page), log)
         except (FetchError, ValueError) as exc:
-            log("  [gap] {0}: questions {1} page {2}: {3}".format(FEED, leg, page, str(exc)[:120]))
+            log("  [gap] {0}: questions {1} page {2}: {3}".format(FEED, leg, page, describe(exc)))
             return pages, kept, 1, False
         rows = rows_of(got, "lista_iniciativas")
         pages += 1
@@ -234,9 +234,38 @@ def upsert_question(conn, leg, r, res, today):
          json.dumps(res.matched_terms), res.tier, today, today))
 
 
-def interventions(conn, search, tax, since, until, today, budget_s, log=print):
-    """(days read, kept, gaps, finished). One day at a time, newest first."""
-    started, days, kept = time.monotonic(), 0, 0
+RETRY_PAUSES = (20, 60)          # a failed page is asked again after these pauses (seconds)
+FAILED_DAYS_STOP = 3             # this many days failing in a row end the run
+
+
+def describe(exc):
+    """A failed request in one line, its cause first: the message's start is only the URL."""
+    cause = getattr(exc, "cause", None)
+    if cause is not None:
+        return "{0} (after {1} attempt(s), {2})".format(str(cause)[:200], getattr(exc, "attempts", "?"),
+                                                       getattr(exc, "slug", ""))
+    text = str(exc)
+    return text if len(text) <= 200 else "..." + text[-200:]
+
+
+def post_retrying(search, url, fields, slug, log, sleep=time.sleep, pauses=RETRY_PAUSES):
+    """One page, asked again after each pause in `pauses` (11 December 2026: one bad reply in 1,197
+    ended a whole year, and a year failing on its first page ended the plan)."""
+    for i in range(len(pauses) + 1):
+        try:
+            return search.post(url, fields, slug)
+        except (FetchError, ValueError) as exc:
+            if i == len(pauses):
+                raise
+            log("  {0}: {1} failed ({2}); again in {3}s".format(FEED, slug, describe(exc)[:160], pauses[i]))
+            sleep(pauses[i])
+
+
+def interventions(conn, search, tax, since, until, today, budget_s, log=print, sleep=time.sleep):
+    """(days read, kept, gaps, finished). One day at a time, newest first. A page that still fails
+    after its retries leaves that day unread (a gap, read next run) and the run goes on to the next
+    day; FAILED_DAYS_STOP days failing in a row end it."""
+    started, days, kept, gaps, failing = time.monotonic(), 0, 0, 0, 0
     d = datetime.date.fromisoformat(until)
     lo = datetime.date.fromisoformat(since)
     while d >= lo:
@@ -247,19 +276,19 @@ def interventions(conn, search, tax, since, until, today, budget_s, log=print):
         if time.monotonic() - started > budget_s:
             log("  time budget ({0:.0f}s) reached after {1} day(s); the rest drains on later "
                 "runs -- disclosed, not silent".format(budget_s, days))
-            return days, kept, 0, False
-        page, n, ours = 1, 0, 0
+            return days, kept, gaps, False
+        page, n, ours, failed = 1, 0, 0, False
         while True:
             try:
-                got = search.post(INTERVENTIONS, {"_intervenciones_fechaDesde": dmy(day),
-                                                  "_intervenciones_fechaHasta": dmy(day),
-                                                  "_intervenciones_paginaActual": str(page),
-                                                  "_intervenciones_modoListado": "0"},
-                                  "intervenciones-{0}-p{1}".format(day, page))
+                got = post_retrying(search, INTERVENTIONS, {"_intervenciones_fechaDesde": dmy(day),
+                                                            "_intervenciones_fechaHasta": dmy(day),
+                                                            "_intervenciones_paginaActual": str(page),
+                                                            "_intervenciones_modoListado": "0"},
+                                    "intervenciones-{0}-p{1}".format(day, page), log, sleep)
             except (FetchError, ValueError) as exc:
-                log("  [gap] {0}: interventions {1} page {2}: {3}".format(FEED, day, page,
-                                                                         str(exc)[:120]))
-                return days, kept, 1, False
+                log("  [gap] {0}: interventions {1} page {2}: {3}".format(FEED, day, page, describe(exc)))
+                failed = True
+                break
             rows = rows_of(got, "lista_intervenciones")
             total = int(got.get("intervenciones_encontradas") or 0)
             for r in rows:
@@ -292,11 +321,19 @@ def interventions(conn, search, tax, since, until, today, budget_s, log=print):
             if not rows or page * PAGE >= total:
                 break
             page += 1
+        kept += ours
+        if failed:
+            gaps += 1
+            failing += 1
+            if failing >= FAILED_DAYS_STOP:
+                log("  {0}: {1} days failed in a row; stopping, the rest next run".format(FEED, failing))
+                return days, kept, gaps, False
+            continue
+        failing = 0
         read_mark(conn, "interventions", day, n, ours, today)
         conn.commit()
         days += 1
-        kept += ours
-    return days, kept, 0, True
+    return days, kept, gaps, gaps == 0
 
 
 def main(argv=None):

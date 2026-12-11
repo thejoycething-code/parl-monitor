@@ -7,13 +7,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 29 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (54)
 
 Recorded positions (54): “Afirmativo” 43, “En Contra” 11.
 By area (every vote): abortion: “Afirmativo” 6; sex-based rights: “Afirmativo” 4; parental rights and education: “Afirmativo” 2; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 13, “En Contra” 8; marriage and family: “Afirmativo” 19, “En Contra” 10; prostitution and trafficking: “Afirmativo” 12, “En Contra” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,8 +37,8 @@ The latest 20:
 | 12 Nov 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7226-05 Indicación N° 79 B De los señores Ortiz, Jaramillo, Meza, González, Montes, Venegas y Robles, y señoras Saa, Pacheco, Go… | abortion, tier 2 |
 | 12 Nov 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7226-05 Indicación N° 94 De los señores Ortiz, Jaramillo, Meza, González, Montes, Venegas y Robles, y señoras Saa, Pacheco, Goic… | abortion, tier 2 |
 | 11 Nov 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7226-05 Indicación N°29 A. De los señores Ortiz, Jaramillo, Meza, González, Montes, Díaz, Venegas y Robles, y señoras Saa, Pache… | abortion, tier 2 |
-| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 | marriage and family |
-| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 artículo 3° e inciso primero del artículo primero transitorio, conjuntamente con las indicaciones de la Comisión de Haci… | marriage and family |
+| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 6 Oct 2010 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7074-05 artículo 3° e inciso primero del artículo primero transitorio, conjuntamente con las indicaciones de la Comisión de Haci… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

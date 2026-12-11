@@ -181,6 +181,17 @@ class PullTests(unittest.TestCase):
         self.assertGreater(n("SELECT COUNT(*) FROM br_orientations"), 0)
         self.assertEqual(n("SELECT COUNT(*) FROM br_members WHERE in_office=1"), 6)
 
+    def test_a_held_senate_vote_is_re_dated_and_nothing_else_added(self):
+        old = [dict(v, dataSessao="1998-11-04") for v in fx("senado_votacao-2026.json")]
+        self.conn.execute("DELETE FROM br_divisions WHERE division_key != 'senado-7101' "
+                          "AND chamber='senado'")
+        client = FakeClient({brr.SENADO + "/votacao?dataInicio=1998-01-01&dataFim=1998-12-31": old})
+        self.assertEqual(brr.pull_senado_year(self.conn, client, TODAY, 1998, log=quiet,
+                                              held_only=True), (1, 0))
+        self.assertEqual(self.conn.execute("SELECT division_key, date FROM br_divisions WHERE "
+                                           "chamber='senado'").fetchall(),
+                         [("senado-7101", "1998-11-04")])
+
     def test_the_symbolic_vote_costs_no_request(self):
         self.assertFalse(any("2611313-34" in u for u in self.client.asked))
 

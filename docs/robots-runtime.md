@@ -904,6 +904,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/es | www.parlament.cat (/web/actualitat/agenda/, /web/actualitat/ordre-dia/, /web/composicio/ple-parlament/calendari-anual/) | scraper | yes | allows /web; /apl, /ext, /pls disallowed (never read) |
 | regional_agendas/es | www.cortsvalencianes.es (/es/actividad/actualidad/agenda) | scraper | yes | Drupal default; agenda paths allowed |
 | regional_agendas/es | www.ccyl.es (/Agenda/Semana, /Agenda/Evento, /Actividad/PlenosPrevistos) | scraper | yes | disallows /*agenda.do*, /*agenda.html*, /*.rss$; these paths allowed |
+| regional_agendas/es, es_regions | www.legebiltzarra.eus (/agenda/..., /portal/es/transparencia/open-data), through the Spanish in-country route | scraper + XML | yes | `Disallow: /` but for five named crawlers (10 Dec 2026); read under the 7 December switch |
 | regional_agendas/es | www.parcan.es (/actividad/calendario/, /reuniones/futuras.py, /reuniones/asuntos.py) | scraper | yes | Crawl-delay 3 honoured; /api/, /api2/ disallowed (never read) |
 | regional_agendas/es | www.cortesaragon.es (/Semana-actual.2237.0.html, /Proxima-semana.2335.0.html, /Acto-programado.2319.0.html, /fileadmin/_DMZMedia/comunicacion/web/varios/calendario.csv) | scraper + CSV | yes | /*?id=* disallowed (index.php?id= never used; realurl paths instead) |
 | regional_agendas/es | parlamento-cantabria.es (/agenda-semana) | scraper | yes | Drupal default; allowed |
@@ -941,7 +942,15 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it | www.consiglio.marche.it (/attivita/assemblea/sedute/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/it | www.consiglio.provincia.tn.it (/attivita/convocazioni/Pages/Convocazioni-per-data.aspx) | scraper | yes | allowed; /opendata/ and /normattiva/ disallowed, not used |
 | regional_agendas/it | www.consiglioregionale.calabria.it (/, /portale/Istituzione/Commissioni/VisualizzaOdG) | scraper | yes | allowed |
-| regional_agendas/it | Lombardia, Puglia (robots.txt Disallow: /), Basilicata (/consiglio-api disallowed), Veneto (Akamai 403) | - | yes | blocked, never bypassed |
+| it_regions | arianna.cr.piemonte.it (/iterlegfo/indiceCronoProgetti.do, /iterlegfo/elencoProgetti.do) | scraper | yes | allowed (/allegati/ and /dwd/ disallowed, not read) |
+| regional_agendas/it, it_regions | www.consregsardegna.it (/xvii-legislatura/lavori/.../convocazioni/, /convocazione/..., /wp-json/wp/v2/posts) | scraper + JSON API | yes | only /wp-admin/ disallowed (10 Dec 2026) |
+| regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
+| regional_agendas/it, it_regions | giac.consiglio.puglia.it (/web/progetti-legge, /web/mozioni, /web/timeline/N, /web/odg, /web/comm/odg) | scraper | yes | robots.txt not obeyed since 7 Dec 2026 (it is the project's switch, config/robots.yaml) |
+| regional_agendas/it, it_regions | atticonsiglio.consiglio.basilicata.it (/AD_Elenco_Atti_Segreteria_Commissioni) | ASP.NET form | yes | robots.txt not obeyed since 7 Dec 2026; www.consiglio.basilicata.it's /consiglio-api is not read |
+| it_regions | demetra.regione.emilia-romagna.it (/al/form/, /al/hit-page) | scraper | yes | robots.txt answers a web page, so no rules |
+| regional_agendas/it, it_regions | www.consiglio.regione.fvg.it (/pagineinterne/Portale/IterLeggi/*, /pagineinterne/Portale/Attivita/*, /consreg/documenti/agenda/*.pdf) | ASP.NET form + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
+| regional_agendas/it | www.consiglio.regione.lombardia.it (the agenda page, its meeting search, /wps/wcm/connect/*.pdf) | JSON + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
+| regional_agendas/it | Veneto (Akamai 403) | - | yes | blocked, never bypassed |
 | regional_agendas/ca | www.ola.org (/en/legislative-business/house-documents/..., /en/ajax/calendar-month/<date>) | scraper | yes | only /*? disallowed; path URLs only |
 | regional_agendas/ca | www.assnat.qc.ca (/fr/travaux-parlementaires/calendrier-travaux.html[?Date=]) | scraper | yes | allowed; /json/ and /scripts/ disallowed and not used (so the calendar JSON is not read) |
 | regional_agendas/ca | www.leg.bc.ca (/parliamentary-business/parliamentary-calendar) | scraper | yes | Drupal standard; allowed |
@@ -986,7 +995,8 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/mx | www.congresochihuahua.gob.mx (/sesiones.php, /ordenDia.php) | scraper | yes | names search engines and AI bots only; others allowed |
 | regional_agendas/mx | www.congresoqroo.gob.mx (/agenda/, /ordenesdia/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/mx | www.cbcs.gob.mx (/, the Orden del Día category) | scraper | yes | robots.txt 404 (no rules) |
-| regional_agendas/mx | Puebla (Cloudflare), San Luis Potosí (Sucuri), Durango (Wordfence geo block), Campeche (robots.txt Disallow: /) | - | - | blocked, never bypassed; CDMX's certificate names another host (robots.txt unreadable, nothing fetched) |
+| regional_agendas/mx | congresodurango.gob.mx (/gacetas-de-la-lxx-legislatura/, /comision-permanente/, /Archivos/LXX/GACETAS/*.pdf), through the Mexican in-country route | scraper + PDF | yes | CONTRALORIA paths only disallowed |
+| regional_agendas/mx | Puebla (Cloudflare), San Luis Potosí (Sucuri), Campeche (robots.txt Disallow: /) | - | - | blocked, never bypassed; CDMX's certificate names another host (robots.txt unreadable, nothing fetched) |
 | regional_agendas/pl | bip.mazovia.pl (/pl/bip/sejmik/sesje-sejmiku/, /komisje-sejmiku/planowane-posiedzenia.html) | scraper | yes | allowed |
 | regional_agendas/pl | bip.slaskie.pl (/sejmik_wojewodztwa/sesje_sejmiku/projekty_uchwal/) | scraper | yes | allowed; slow host, 3 s |
 | regional_agendas/pl | bip.malopolska.pl (/api/menu/437636/articles, /api/articles/<id>) | the BIP app's JSON | yes | allowed (only admin and listed article pages disallowed) |

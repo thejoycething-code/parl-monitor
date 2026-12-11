@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-11-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -28,9 +29,9 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 Feb 2015 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma la fracción V del artículo 9o. y adiciona la fracción XII al artí… | sex-based rights, tier 2 |
-| 3 Dec 2014 | A favor | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 3 Dec 2014 | En contra | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: against approving those articles (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 3 Dec 2014 | A favor | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 3 Dec 2014 | A favor | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: approving reserved articles 84 and 86 of the anti-trafficking law reform decree, as set out in the committee report (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 3 Dec 2014 | En contra | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: voting against those 16 reserved articles of the anti-trafficking law reform decree, so they are not approved as the committee proposed (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 3 Dec 2014 | A favor | PRD (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: approving the decree amending the general law on human trafficking and victim protection, in general and in its unreserved articles (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Nov 2014 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma la fracción XI del artículo 40 de la Ley General para la Igualdad… | abortion, sex-based rights, marriage and family, tier 2 |
 | 30 Oct 2014 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma las fracciones VI, VII y XXIII del artículo 7 y I del artículo 26… | sex-based rights, tier 2 |
 | 9 Oct 2014 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma los artículos 14 de la Ley de Adquisiciones, Arrendamientos y Ser… | sex-based rights, tier 2 |

@@ -140,7 +140,7 @@ asked from the runner each run), **blocked** (robots.txt or a bot check).
 | 21 | Yucatán | 2.3 | congresoyucatan.gob.mx/gaceta/iniciativas | one HTML table since 2015, 1.5 MB | date, presenter (group), turn date, committee; no number | none (acta PDFs) | allows all | **read** |
 | 22 | Morelos | 2.0 | congresomorelos.gob.mx documentos-legislativos | Gaceta DOCX/PDF, about four months late | | | /wp-admin/ only | not built; **adopted decrees read through the SCJN** (29 Oct) |
 | 23 | Quintana Roo | 1.9 | congresoqroo.gob.mx/iniciativas/?legislatura=XVIII&page=N | paged HTML, newest first | sitting date, status, title, committee, promoters | per-item PDFs, not read | none (404) | **read** |
-| 24 | Durango | 1.8 | congresodurango.gob.mx | Wordfence geo block (503); PDFs only (reported) | | | CONTRALORIA paths only | blocked (from the UK); **decrees read from the gazette** |
+| 24 | Durango | 1.8 | congresodurango.gob.mx | Wordfence geo block (503) from the UK; answers through the Mexican in-country route (10 December 2026); Gaceta Parlamentaria PDFs | | | CONTRALORIA paths only | bills not built; **decrees read from the gazette**; **forward agenda read through the route** (10 December 2026) |
 | 25 | Tabasco | 2.4 | congresotabasco.gob.mx/iniciativas/ | one WordPress table | number, title, committee, presenter, date | per-member PDFs (monthly VOTACIONES files), not read | /wp-admin/ and a cache path | **read** |
 | 26 | Aguascalientes | 1.4 | congresoags.gob.mx/LegislativeAgenda/GetPagedData | JSON, paged | agenda number, text, date, committees, resolution | none found | none (404) | **read** |
 | 27 | Zacatecas | 1.6 | www.congresozac.gob.mx | unknown | | | could not be read | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
@@ -275,7 +275,9 @@ gains one line when there are state items. A watched item is keyed in
    prepare alternative routes: San Luis Potosí and Campeche now come from
    their gazettes (adopted decrees), and Puebla (13 October) from the
    SCJN's compilation of its gazette (below).
-   Durango's block is by region; its gazette is read meanwhile.
+   Durango's block is by region; its gazette is read meanwhile, and since
+   10 December 2026 its Congress's gacetas through the Mexican in-country
+   route (docs/geo-routes.md; "Forward agenda" below).
 5. **Campeche's legislation portal.** legislacion.congresocam.gob.mx is a
    separate Joomla host of the Congress whose robots.txt allows everything
    but /administrator/, /bin/, /cache/ ... (read once, 12 October). It was
@@ -411,6 +413,7 @@ calendar. Expect a handful of rows a week.
 | Chihuahua | `www.congresochihuahua.gob.mx/sesiones.php` ("Próxima Sesión": date, time, title) and `ordenDia.php` | HTML | the next sesión | names AI and search bots only; others allowed | 1 booked sesión (20 October, 11:00); its orden del día holds only the standard headings, so it is "to be announced" |
 | Quintana Roo | `www.congresoqroo.gob.mx/agenda/` (weekly committee agenda: date, time, committees, subjects) and the newest `/ordenesdia/<id>` linked from the home page | HTML | the current week; the orden del día on the day | none found (404) | nothing after 13 October |
 | Baja California Sur | `www.cbcs.gob.mx`: the period's "Orden del Día" category (linked from the home page; one Joomla article a sesión) and each article in the window | HTML | the article is posted before the sesión | none found (404) | nothing after 15 October |
+| Durango (10 December 2026, through the Mexican in-country route) | `congresodurango.gob.mx/gacetas-de-la-lxx-legislatura/` and `/comision-permanente/` (TablePress tables: number, date, PDF), then each gaceta in the window: its "CONTENIDO" page (the orden del día's points with their pages; the orden del día page itself is an image) | HTML + PDF (pypdf) | a gaceta is posted on the day of its sesión, so a sesión shows from that day only | CONTRALORIA paths only | 10 December: nothing from that day (newest gacetas 259 to 262, 9 December); read as on 8 December, five gacetas (258 to 262), 59 points (gaceta 258: 21, among them a children's protection bill; 262: 4) |
 
 Not read, and what was tried (each region's note says it every run):
 
@@ -426,8 +429,12 @@ Not read, and what was tried (each region's note says it every run):
   answer, but no capture could be obtained legitimately to verify a parser,
   so no reader.
 - **Puebla** (Cloudflare challenge), **San Luis Potosí** (Sucuri challenge),
-  **Durango** (Wordfence geo block), **Campeche** (robots.txt Disallow: /):
-  blocked, never bypassed.
+  **Campeche** (robots.txt Disallow: /): blocked, never bypassed. **Durango**
+  (Wordfence's country block) is read through the Mexican in-country route
+  since 10 December 2026 (table above): a geographic block may be routed;
+  a challenge never is. No page read through the route showed one. Its
+  `calendario-de-actividades` is the legislative years only, and the
+  Congress's `events/?ical=1` feed answered empty.
 - **Querétaro**: plain HTTP only.
 - **Sinaloa**: `/orden-del-dia/` is an iframe of the gaceta app
   (`gaceta.congresosinaloa.gob.mx/#/hoy`, AngularJS with socket.io); its

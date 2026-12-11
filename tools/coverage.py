@@ -1311,6 +1311,7 @@ AWAITING_FIRST_RUN.update({
                                      else "23 October 2026" if cc == "mx"
                                      else "13 November 2026" if cc == "do"
                                      else "19 November 2026" if cc == "gt"
+                                     else "10 December 2026" if cc == "pe"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 
@@ -1320,6 +1321,9 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 11 December 2026 (src/votes_set_aside.py): nothing reads a source into it.
+    "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
+                                     "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
     # 25 November 2026: past state legislators, read by hand on the Mini
     # (jobs/us-states-voter-link-backfill.sh, ON_DEMAND "US states voter links").
     "uss_people_past": "past state legislators from Open States' people repository "
@@ -1409,6 +1413,13 @@ EXEMPT = {
                          "(tools/es_history.py) keep only questions on our ground; no cadence",
     "es_hist_interventions": "written only by the by-hand history backfill (tools/es_history.py); "
                              "no cadence",
+    "esr_speeches": "the regional parliaments' speeches on our ground, written only by "
+                    "tools/esr_chamber.py (by hand on the Mini until a weekly step is added); no cadence",
+    "esr_record_reads": "the regional transcripts tools/esr_chamber.py has read; no cadence",
+    "esr_questions": "the regional parliaments' questions on our ground, written by tools/esr_questions.py "
+                     "(the Spanish weekly's step and its Mini backfill); a week may add none",
+    "es_senators": "the Senado's senators, written only by tools/es_senado.py (the Wayback "
+                   "Machine's copies of its vote files, by hand on the Mini); no cadence",
     "es_hist_reads": "what tools/es_history.py has read (by-hand history backfill); no cadence",
     "uk_committee_pubs_history": "written only by the by-hand history backfill "
                                  "(tools/uk_committees_history.py); no cadence",
@@ -1486,6 +1497,14 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
+                       "moved to their side tables (src/votes_set_aside.py), or put back",
+    "Spain regional speeches backfill": "Mac Mini only, by hand (jobs/esr-chamber-backfill.sh, 11 December "
+                                        "2026): the regional parliaments' Diarios of the current legislatures "
+                                        "(tools/esr_chamber.py), which the Spain weekly then reads each week",
+    "Spain regional questions backfill": "Mac Mini only, by hand (jobs/esr-questions-backfill.sh, 11 December "
+                                         "2026): every list page of the regional parliaments' questions "
+                                         "(tools/esr_questions.py), which the Spain weekly then reads each week",
     "Spain regional deputies backfill": "Mac Mini only, by hand (jobs/esr-members-backfill.sh, 4 December "
                                         "2026): the first read of Spain's regional deputies and parties "
                                         "(tools/esr_members.py), which the Spain weekly then reads each week",
@@ -1498,9 +1517,15 @@ ON_DEMAND = {
     "Argentina Diputados backfill": "Mac Mini only, by hand (jobs/ar-argdatos-backfill.sh, "
                                     "27 November 2026): the Diputados roll calls from "
                                     "ArgentinaDatos, the read the Argentina weekly also runs",
+    "Panama tallies backfill": "Mac Mini only, by hand (jobs/pa-tallies-backfill.sh, 11 December 2026): "
+                               "Panama's plenary and committee vote totals back to 2010 from Legispan's "
+                               "actas (tools/pa_tallies.py --back-to)",
     "Peru SICR votes backfill": "Mac Mini only, by hand (jobs/pe-votes-backfill.sh, 9 December 2026): "
                                 "Peru's plenary votes 2006-2026 read from the SICR's scanned PDFs "
                                 "(tools/pe_sicr_votes.py, Tesseract)",
+    "Dominican Senate vote boards backfill": "Mac Mini only, by hand (jobs/do-senate-boards.sh, "
+                                             "10 December 2026): per-senator positions read from the "
+                                             "Senate's broadcast vote board, every sitting since April 2022",
     "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
                                         "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
                                         "Machine's copies of the Chamber's vote pages",

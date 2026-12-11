@@ -121,6 +121,27 @@ class AmendTextTests(unittest.TestCase):
         rows = self.conn.execute("SELECT edition FROM gaps WHERE feed='xx-amendment-text'").fetchall()
         self.assertEqual([r[0] for r in rows], ["2026-11-14"])  # but not recorded again
 
+    def test_votes_never_asked_come_before_the_unreadable(self):
+        from unittest import mock
+        conn = store()
+        r = FakeReader({})
+        keys = [str(x["key"]) for x in r.candidates(conn) if r.refs(x)]
+        asked, bad = [], keys[0]
+
+        def fetch(row, refs):
+            asked.append(str(row["key"]))
+            return at.unreadable(refs, "a scan")
+        with mock.patch.object(r, "fetch", side_effect=fetch):
+            at.run(conn, r, limit=1, log=lambda *_: None)
+            self.assertEqual(asked, [bad])
+            asked.clear()
+            at.run(conn, r, log=lambda *_: None)
+        self.assertEqual(asked[-1], bad)                 # asked again, but last
+        self.assertEqual(sorted(asked), sorted(keys))
+        self.assertIn(bad, at.tries(conn, r.cc))
+        at.note_try(conn, r.cc, bad, True)               # read at last
+        self.assertNotIn(bad, at.tries(conn, r.cc))
+
     def test_reapply_after_collector_reset(self):
         self.run_once()
         self.conn.execute("UPDATE xx_divisions SET areas='[]', matched_terms='[]', tier=NULL "

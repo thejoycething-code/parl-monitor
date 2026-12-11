@@ -17,6 +17,9 @@
 #                          ie au us; the last four added 19 October 2026: Canada's
 #                          1,729 Commons and Senate votes at about 2 s each, an
 #                          hour; Ireland, Australia and the US minutes)
+#     AMENDTEXT_SECONDS=N  seconds at most for each country (default 3300);
+#                          keep JOB_TIMEOUT above it (11 December 2026: 30,106
+#                          Dutch and 24,588 Swiss votes were still unread)
 #
 # Then the raw archive and the store are published, with every gated match
 # applied to its vote (the weekly's step does the same each week).
@@ -34,7 +37,7 @@ rc=0
 for cc in ${AMENDTEXT_CC:-nl fr it de pt es ca ie au us}; do
   r=0
   python3 tools/amendment_text.py --cc "$cc" \
-    --budget-seconds "$(bash tools/collector_budget.sh 3300 "$SECONDS")" || r=$?
+    --budget-seconds "$(bash tools/collector_budget.sh "${AMENDTEXT_SECONDS:-3300}" "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] amendment text for $cc failed (exit $r)"
     rc=1

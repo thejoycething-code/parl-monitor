@@ -405,6 +405,15 @@ CREATE TABLE IF NOT EXISTS amendment_text (
   matched_at TEXT,
   PRIMARY KEY (cc, division_key)
 ) WITHOUT ROWID;
+-- A vote whose amendment text was asked for and could not be read (11 December
+-- 2026): when it was last tried, so a run reads the votes never asked before it
+-- asks these again. A row goes when its text is read. Never a reading.
+CREATE TABLE IF NOT EXISTS amendment_text_tries (
+  cc TEXT NOT NULL,
+  division_key TEXT NOT NULL,
+  tried_at TEXT NOT NULL,         -- ISO timestamp, UTC
+  PRIMARY KEY (cc, division_key)
+) WITHOUT ROWID;
 -- The government's answer to a COUNTRY's parliamentary question
 -- (src/pq_answers.py, src/pq_answers_<cc>.py, 19 October 2026): the country
 -- analogue of the UK's question text and answer (tools/backfill_pq_text.py).
@@ -2552,6 +2561,7 @@ TABLES = (
     "cv_votes",
     "clause_text",
     "amendment_text",
+    "amendment_text_tries",
     "pq_answers",
     "mp_alignment",
     "mp_defiance",
@@ -2836,6 +2846,7 @@ TABLES = (
     "ch_canton_divisions",
     # 13 October 2026: members' votes in Basel-Stadt and Thurgau (written permissions).
     "ch_canton_votes",
+    "ch_canton_divisions_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # 29 October 2026: the committees' press releases (tools/ch_committee_releases.py).
     "ch_committee_releases",
     "ch_committee_decisions",
@@ -2923,6 +2934,7 @@ TABLES = (
     "es_divisions",
     "es_votes",
     "es_vote_days",
+    "es_senators",                # the Senado's senators, tools/es_senado.py (11 December 2026)
     # Spain's regional layer (tools/es_regions.py, 12 October 2026): the
     # communities' laws from the BOE and the regional parliaments' bills in
     # passage, created by src/es_regions_store.ensure_schema.
@@ -2930,6 +2942,9 @@ TABLES = (
     "esr_bills",
     "esr_reads",
     "esr_members",                # regional deputies and parties, tools/esr_members.py (4 December 2026)
+    "esr_speeches",               # regional speeches on our ground, tools/esr_chamber.py (11 December 2026)
+    "esr_questions",              # regional questions on our ground, tools/esr_questions.py (11 December 2026)
+    "esr_record_reads",           # the regional transcripts read, tools/esr_chamber.py
     # Poland's regional layer (tools/pl_regions.py, 13 October 2026): the
     # sixteen sejmiki's acts from the voivodeship journals and the sejmiki's
     # own registers, created by src/pl_regions_store.ensure_schema.
@@ -2960,6 +2975,7 @@ TABLES = (
     "cl_divisions",
     "cl_votes",
     "cl_resolutions",            # 23 October 2026: the Cámara's proyectos de resolución
+    "cl_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # Dominican Republic Congress (tools/do_rollcalls.py), created by
     # src/do_store.ensure_schema -- declared from day one.
     "do_members",
@@ -2988,6 +3004,8 @@ TABLES = (
     "pe_vote_ocr",
     "pe_regional_norms",
     "pe_questions",                 # tools/pe_questions.py (20 October 2026)
+    "pe_roster_docs",               # tools/pe_congress_roster.py (10 December 2026)
+    "pe_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
     # 29 October 2026), created by src/latam_ministers.ensure_schema.
     "latam_gov_posts",
@@ -3150,6 +3168,10 @@ TABLES = (
     "do_record_reads",
     # Guatemala's plenary speeches from the Diario de Sesiones (19 November
     # 2026, tools/gt_chamber.py).
+    # Peru's plenary speeches from the Diario de los Debates (10 December
+    # 2026, tools/pe_chamber.py).
+    "pe_speeches",
+    "pe_record_reads",
     "gt_speeches",
     "gt_record_reads",
     "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)

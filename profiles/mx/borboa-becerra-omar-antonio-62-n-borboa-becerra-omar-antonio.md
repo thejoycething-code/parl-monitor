@@ -22,17 +22,18 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (8): “A favor” 6, “Ausente” 1, “En contra” 1.
 By area (every vote): sex-based rights: “A favor” 5, “Ausente” 1; marriage and family: “A favor” 1; prostitution and trafficking: “En contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 22 Apr 2014 | A favor | PAN (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Igualdad de Género, con proyecto de decreto que reforma las fracciones IV del artículo 1… | sex-based rights, tier 2 |
-| 19 Mar 2014 | A favor | PAN (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… | marriage and family, tier 2 |
+| 19 Mar 2014 | A favor | PAN (at the vote) | De la Comisión de Trabajo y Previsión Social, con proyecto de decreto que adiciona un segundo párrafo al artículo 28 de la Ley Federal de l… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Mar 2014 | Ausente | PAN (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma el artículo 11 de la Ley General de Acceso de las Mujeres a una V… | sex-based rights, tier 2 |
 | 4 Dec 2013 | A favor | PAN (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que adiciona la fracción XII al artículo 17 de la Ley General para la Igualda… | sex-based rights, tier 2 |
 | 8 Oct 2013 | A favor | PAN (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para la Igual… | sex-based rights, tier 2 |
-| 20 Mar 2013 | En contra | PAN (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Mar 2013 | En contra | PAN (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: a No vote opposed approving the human rights committee's decree adding a second paragraph to article 62 of the General Law on trafficking in persons (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Mar 2013 | A favor | PAN (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma diversas disposiciones de las Leyes para la Protección de los Derec… | sex-based rights, tier 2 |
 | 12 Mar 2013 | A favor | PAN (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona diversas disposiciones a la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
 

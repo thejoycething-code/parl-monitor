@@ -83,7 +83,7 @@ _NUMS = re.compile(r"^\s*(?:poprawk[aiy]|wniose?k[ai]?\s+mniejszości)\s*(?:nr\.
 _SENAT_VOTE = re.compile(r"uchwa\w*\s+Senatu", re.I)
 
 # The end of a voted item: its mover, or the committee's recommendation.
-_MOVER = re.compile(r"^\s*[–-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KP\b|KKP\b|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
+_MOVER = re.compile(r"^\s*[–-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
                     r"przyj[ąa][ćc]|odrzuci[ćc]|Komisj\w*|senator\w*|Prezydium|wnioskodaw\w*|Rz[ąa]d\w*)", re.I)
 _UWAGA = re.compile(r"^\s*Uwaga\s*:?\s*$|^\s*Uwaga\s*:", re.I)
 # a mover and recommendation on one line, with no leading dash: "KP Razem – odrzucić"
@@ -123,6 +123,38 @@ def kind_of(row):
     return None
 
 
+# A number the print's own OCR read as letters: "l)" for 1), "ll)" for 11).
+_ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
+# In such a print the margin's marks fall out of place among the lines, so a
+# number inside the quoted wording can look like the next item ("7) zawiera w
+# imieniu gminy umowę"): there an item must open as a change to the text does.
+_INSTRUCTS = re.compile(r"(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
+                        r"u[żz]yt|w\s+ca[łl]|nada[ćj]", re.I)
+_LONG_LINE = 400             # longer: the page's lines ran together in the text layer
+
+
+def unrun(line):
+    """The lines of a page the text layer gives as one: its old line ends are
+    runs of spaces, and an item follows a recommendation or a joint-vote note
+    ("– KP Konfederacja – odrzucić 2) w art. 3 ...")."""
+    if len(line) <= _LONG_LINE:
+        return [line]
+    line = re.sub(r"((?:przyj[ąa][ćc]|odrzuci[ćc]))\s+(?=\d{1,3}\)\s)", r"\1\n", line)
+    line = re.sub(r"\s+(?=[–-]\s*(?:KP|KKP|KK|pos\.|pose[łl]|senator\w*)\s)", "\n", line)
+    return [x for x in re.split(r"\n|\s{2,}", line) if x.strip()]
+
+
+def item_number(line, expect):
+    """The match when a line opens item `expect`, else None."""
+    m = _ITEM.match(line)
+    if m:
+        return m if int(m.group(1)) == expect else None
+    m = _ITEM_OCR.match(line)
+    if m and m.group(1).translate(str.maketrans("lIO", "110")) == str(expect):
+        return m
+    return None
+
+
 def items(text, start=None):
     """{n: item text} of a report's numbered list: an item opens with "n)" at
     a line's start, n the next number, when the previous item has closed
@@ -130,7 +162,7 @@ def items(text, start=None):
     start); its text runs to that closing line. Numbers inside the quoted
     wording ("5) numer telefonu ...") are never taken for an item, because
     the item before has not closed. Stops at the signature."""
-    lines = (text or "").replace("\r", "").split("\n")
+    lines = [x for l in (text or "").replace("\r", "").split("\n") for x in unrun(l)]
     i0 = 0
     if start is not None:
         joined, pos = "", None
@@ -141,15 +173,17 @@ def items(text, start=None):
         if pos is None:
             return {}
         i0 = pos + 1
-    out, cur, buf, closed, expect = {}, None, [], True, 1
+    out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, False
     for l in lines[i0:]:
         s = l.strip()
         if not s or s.startswith("=====PAGE"):
             continue
         if _SECTION_END.match(s):
             break
-        m = _ITEM.match(s)
-        if closed and m and int(m.group(1)) == expect:
+        m = item_number(s, expect) if closed else None
+        if m:
+            ocr = ocr or not m.group(1).isdigit()
+        if m and (not ocr or _INSTRUCTS.match(s[m.end():])):
             if cur is not None:
                 out[cur] = " ".join(buf).strip()
             cur, buf, closed, expect = expect, [s[m.end():]], False, expect + 1
@@ -215,6 +249,7 @@ class PolandReader(amendtext.Reader):
         self._prints = {}
         self._items = {}
         self._titles = {}
+        self._past = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -241,7 +276,11 @@ class PolandReader(amendtext.Reader):
     def _choose(self, row, kind):
         """(print number, how) the vote's items are printed in, or (None, reason)."""
         prints = row.get("prints") or []
-        titles = {p: (self._titles.get(p) or "") for p in prints}
+        term = int(row.get("term") or 10)
+        # The stored titles are the 10th term's; prints are numbered afresh
+        # each term, so an earlier one's come from its own record (fetch).
+        titles = {p: ((self._titles.get(p) if term == 10 else self._past.get((term, p))) or "")
+                  for p in prints}
         if kind == "senat":
             hit = [p for p in prints if re.match(r"\s*Uchwała\s+Senatu", titles[p], re.I)]
             return (hit[0], "senat") if len(hit) == 1 else (None, "{0} Senate resolution prints among {1}".format(
@@ -297,14 +336,23 @@ class PolandReader(amendtext.Reader):
         kind = kind_of(row)
         nums = numbers(row.get("topic"))
         term = row.get("term") or 10
+        if int(term) != 10:
+            try:
+                for q in row.get("prints") or []:
+                    if not q.endswith("-A") and (int(term), q) not in self._past:
+                        self._past[(int(term), q)] = self._record(term, q).get("title") or ""
+            except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
+                return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
+            q, how = self._choose(row, kind)
+            refs = [refs[0], "druk {0}".format(q) if q else "?" + how]
         if refs[1].startswith("?"):
             return amendtext.unreadable(refs, refs[1][1:])
         num = refs[1].split(" ", 1)[1]
         p, how = self._choose(row, kind)
         try:
-            if (num, how) not in self._items:
-                self._items[(num, how)] = self._read(term, num, how)
-            found, src_print, url = self._items[(num, how)]
+            if (term, num, how) not in self._items:
+                self._items[(term, num, how)] = self._read(term, num, how)
+            found, src_print, url = self._items[(term, num, how)]
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "print {0}: {1}".format(num, str(exc)[:140]))
         missing = [n for n in nums if not found.get(n)]

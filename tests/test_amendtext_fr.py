@@ -145,6 +145,28 @@ class FranceReaderTests(unittest.TestCase):
         self.assertIn("2 seance amendement(s) n° 16", o.gap)
         self.assertNotIn("an-17-9999", self.out)
 
+    def test_an_earlier_legislature_reads_its_own_archive(self):
+        import json, tempfile, zipfile
+        from unittest import mock
+        from src import amendtext_fr as F
+        doc = {"amendement": {"uid": "U", "identification": {"numeroLong": "5"},
+                              "corps": {"contenuAuteur": {"dispositif": "Supprimer cet article.",
+                                                          "exposeSommaire": "Amendement de suppression."}},
+                              "cycleDeVie": {"dateSort": "2023-03-23", "sort": "Rejeté"}}}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(F, "PAST_DIR", d):
+            row = {"key": "an-16-1282", "date": "2023-03-23", "title": "l'amendement n° 5 de M. X",
+                   "dossier_ref": "DLR5L16N46918"}
+            r = F.FranceReader(None, zip_reader=object())
+            out = r.fetch(row, ["amendement 5"])
+            self.assertEqual(out.status, "unreadable")
+            self.assertIn("16th legislature", out.gap)
+            with zipfile.ZipFile(os.path.join(d, "an16.zip"), "w") as z:
+                z.writestr("json/DLR5L16N46918/PRJLANR5L16B0/AMANR5L16PO791932B0P0D1N000005.json", json.dumps(doc))
+                z.writestr("json/DLR5L16N46918/PRJLANR5L16B0/AMANR5L16PO59048B0P0D1N000005.json", json.dumps(doc))
+            out = r.fetch(row, ["amendement 5"])
+            self.assertEqual(out.status, "ok", out.gap)
+            self.assertIn("/dyn/16/", json.dumps(out.texts))
+
     def test_cdn_builds_are_never_mixed(self):
         # the CDN alternates two builds whose bytes differ (offsets shifted by 7)
         rd, client = reader(builds=[RangeClient.BUILD, '"other-build"'])

@@ -143,7 +143,9 @@ def list_days(ctx, session=None):
     since = ctx.since or (datetime.date.fromisoformat(until)
                           - datetime.timedelta(days=base.DEFAULT_WINDOW_DAYS)).isoformat()
     days = [{"key": "pe-{0}".format(d["date"]), "date": d["date"], "url": d["url"], "document": d["url"],
-             "legislature": None, "session": None, "kind": "hansard"} for d in base.listed_days(since, until)]
+             "legislature": None, "session": None, "kind": "hansard",
+             # A Common Crawl entry is read from its WARC record (prov_pe.get_pdf).
+             **({"cc": d["cc"]} if d.get("cc") else {})} for d in base.listed_days(since, until)]
     have = {d["date"] for d in days}
     if not ctx.dry_run:
         for d in days:

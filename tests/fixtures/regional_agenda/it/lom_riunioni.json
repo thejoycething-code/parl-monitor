@@ -1,0 +1,88 @@
+{
+ "availableResults": 4,
+ "risultati": [
+  {
+   "date": 1796381096000,
+   "odgcorrelati": [
+    {
+     "DataDa": 1796817600000,
+     "Titolo": "Ordine del giorno",
+     "Size": 84657,
+     "FileName": "ODG_II Commissione permanente - Affari istituzionali ed Enti locali_9_12_2026.pdf",
+     "CampoAccessibile": "Ordine del giorno - file pdf scaricabile",
+     "DataA": 1796943600000,
+     "File": "/wps/wcm/connect/6250a275-990c-49ec-84b3-6e688d8c4ef5/ODG_II+Commissione+permanente+-+Affari+istituzionali+ed+Enti+locali_9_12_2026.pdf?MOD=AJPERES",
+     "MimeType": "application/pdf"
+    }
+   ],
+   "data": 1796817600000,
+   "tipologiariunioneparentcustom": "02-Commissioni permanenti",
+   "startofday": "1796770800000",
+   "tipologiacommissione": "0c7361a8-6374-4347-bbb4-469737b534b3:TipologiaCommissione:TipologiaCommissione;e32242f3-27cd-477a-ad26-149c2371eb8b:02-Commissioni permanenti:Commissioni permanenti;3b4251bd-aa7d-4de2-92e0-38b758126588:02- II Affari istituzionali:02 Affari istituzionali",
+   "link": "/wps/portal/crl/home/istituzione/le-commissioni/II-commissione-affari-istituzionali/GDL-Milano-del-9-dicembre2026",
+   "authoringtemplate": "RiunioneCommissione",
+   "tipologiariunione": "Gruppo di lavoro congiunto con la Commissione Speciale Autonomia in merito al rafforzamento dei poteri di Milano",
+   "id": "c32756ab-9f46-43f3-9cce-b0b19e722840",
+   "tipologiariunionecustom": "02- II Affari istituzionali"
+  },
+  {
+   "date": 1796374833000,
+   "odgcorrelati": [
+    {
+     "DataDa": 1796378400000,
+     "Titolo": "Ordine del giorno seduta n. 20 del 9 dicembre 2026 - VI Commissione",
+     "Size": 56078,
+     "FileName": "2026-12-09_sed20.pdf",
+     "CampoAccessibile": "Ordine del giorno seduta numero 20 del 9 dicembre 2026 VI Commissione allegato pdf",
+     "DataA": 1796943600000,
+     "File": "/wps/wcm/connect/e382c255-068d-4477-9b49-3cd6fafe4262/2026-12-09_sed20.pdf?MOD=AJPERES",
+     "MimeType": "application/pdf"
+    }
+   ],
+   "data": 1796806800000,
+   "tipologiariunioneparentcustom": "02-Commissioni permanenti",
+   "startofday": "1796770800000",
+   "tipologiacommissione": "0c7361a8-6374-4347-bbb4-469737b534b3:TipologiaCommissione:TipologiaCommissione;e32242f3-27cd-477a-ad26-149c2371eb8b:02-Commissioni permanenti:Commissioni permanenti;142ebefd-5bc7-463a-a051-8b119b849337:06- VI Ambiente Energia Protezione civile:06 Ambiente Energia clima e Protezione civile",
+   "link": "/wps/portal/crl/home/istituzione/le-commissioni/VI-commissione-ambiente-e-protezione-civile/rco-2026-12-09-sed20",
+   "authoringtemplate": "RiunioneCommissione",
+   "tipologiariunione": "Seduta",
+   "id": "b590a9f5-3ee7-4356-9363-a19d4f572b16",
+   "tipologiariunionecustom": "06- VI Ambiente Energia Protezione civile"
+  },
+  {
+   "date": 1796373432000,
+   "odgcorrelati": [
+    {
+     "DataDa": 1796374800000,
+     "Titolo": "Ordine del 9 dicembre 2026",
+     "Size": 114826,
+     "FileName": "18_odg_comm_8_09_dicembre_2026.pdf",
+     "CampoAccessibile": "ordine del giorno del 9 dicembre 2026 ottava commissione pdf allegato",
+     "DataA": 1796972400000,
+     "File": "/wps/wcm/connect/84d96f55-8ccc-4f1a-82a0-35be50e36c8a/18_odg_comm_8_09_dicembre_2026.pdf?MOD=AJPERES",
+     "MimeType": "application/pdf"
+    }
+   ],
+   "data": 1796826600000,
+   "tipologiariunioneparentcustom": "02-Commissioni permanenti",
+   "startofday": "1796770800000",
+   "tipologiacommissione": "0c7361a8-6374-4347-bbb4-469737b534b3:TipologiaCommissione:TipologiaCommissione;e32242f3-27cd-477a-ad26-149c2371eb8b:02-Commissioni permanenti:Commissioni permanenti;1521d3fe-f990-4c73-b6e9-866a435cdcd5:08- VIII Agricoltura montagna foreste e parchi:08 Agricoltura, montagna, foreste e parchi",
+   "link": "/wps/portal/crl/home/istituzione/le-commissioni/VIII-commissione-agricoltura-montagna-foreste-parchi/rco-audizione-del-09-dicembre-2026",
+   "authoringtemplate": "RiunioneCommissione",
+   "tipologiariunione": "Audizione del 9 dicembre 2026",
+   "id": "5c1b09f1-6ba0-4b0c-8ab1-c9bc9c37dda9",
+   "tipologiariunionecustom": "08- VIII Agricoltura montagna foreste e parchi"
+  },
+  {
+   "date": 1796391366000,
+   "data": 1797325200000,
+   "tipologiariunioneparentcustom": "01-Assemblea",
+   "tipologiaorgano": "0242fb11-47ce-40f8-a4cf-488cd173a36b:TipologiaOrgano:TipologiaOrgano;9289649b-843b-4fdf-b381-cf330f96b085:01-Assemblea:Assemblea",
+   "startofday": "1797289200000",
+   "link": "/wps/portal/crl/home/DettaglioRedazionale/Attivita/lavori-dellAssemblea/ordine-del-giorno-aula",
+   "authoringtemplate": "Riunione",
+   "tipologiariunione": "Assemblea",
+   "id": "29253bf0-8fd2-4a31-920f-1af61881c3db"
+  }
+ ]
+}

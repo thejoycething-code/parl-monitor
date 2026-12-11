@@ -42,6 +42,15 @@ import json
 import os
 
 SCHEMA = (
+    # The 2016-2021 bill register's proposals read for the 2016 Congress's
+    # roster (tools/pe_congress_roster.py, 10 December 2026): one row each.
+    """CREATE TABLE IF NOT EXISTS pe_roster_docs (
+        period    TEXT NOT NULL,      -- '2016-2019'
+        number    TEXT NOT NULL,      -- '00051'
+        proponent TEXT,               -- 'Congreso', 'Poder Ejecutivo', ...
+        authors   INTEGER,
+        read_on   TEXT,
+        PRIMARY KEY (period, number))""",
     """CREATE TABLE IF NOT EXISTS pe_members (
         member_key   TEXT PRIMARY KEY,   -- 'senado/velasquez-garcia-miguel-angel'
         chamber      TEXT NOT NULL,      -- 'senado' / 'diputados'
@@ -102,6 +111,7 @@ SCHEMA = (
         member_key   TEXT,               -- NULL unless exactly one member matches
         bancada      TEXT,               -- AT THE VOTE: 'FP', 'JP', ...
         position     TEXT,               -- 'SI' / 'NO' / 'ABST' / 'AUS' / 'LO' / 'LE' / 'LP' / 'LV' / 'SUS' / 'PRES' / 'SR'
+        inferred     INTEGER,            -- 1: not read, proven from the printed totals (flagged)
         PRIMARY KEY (division_key, name_raw)
     ) WITHOUT ROWID""",
     """CREATE TABLE IF NOT EXISTS pe_vote_files (
@@ -209,12 +219,17 @@ SCHEMA = SCHEMA + (
 )
 
 TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files", "pe_rulings",
-          "pe_vote_ocr", "pe_questions")
+          "pe_vote_ocr", "pe_questions", "pe_roster_docs")
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     for stmt in SCHEMA:
         conn.execute(stmt)
+    # pe_votes gained `inferred` on 10 December 2026, after rows existed.
+    if "inferred" not in {r[1] for r in conn.execute("PRAGMA table_info(pe_votes)")}:
+        conn.execute("ALTER TABLE pe_votes ADD COLUMN inferred INTEGER")
+    votes_set_aside.ensure_schema(conn, 'pe')
     conn.commit()
     return conn
 

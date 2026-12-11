@@ -1,0 +1,55 @@
+# country	url	note (where the refusal is recorded)
+us	https://lso.legislature.idaho.gov/	clip-options: TCP timeout from UK
+us	https://www.ilga.gov/	clip-options: TCP timeout from UK
+us	https://malegislature.gov/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
+us	https://pub.njleg.gov/	clip-options: TCP timeout from UK
+us	https://www.njleg.state.nj.us/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
+us	https://www.ohiochannel.org/	clip-options: TCP timeout from UK
+us	https://ohiohouse.gov/	clip-options: TCP timeout from UK
+us	https://ohiosenate.gov/	clip-options: TCP timeout from UK
+us	https://nebraskalegislature.gov/	clip-options: TCP timeout from UK
+us	https://video.legislature.ne.gov/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
+us	https://olis.oregonlegislature.gov/	clip-options: TCP timeout from UK
+us	https://wapp.capitol.tn.gov/	clip-options: TCP timeout from UK
+us	https://www.capitol.tn.gov/	us-states-scope: no answer from UK
+us	https://www.ncleg.gov/	us-states-scope: 403 from UK
+us	https://www.legislature.mi.gov/	us-states-scope: answers only GitHub
+us	https://www.flsenate.gov/	us-states-scope: no answer from UK
+us	https://legislation.nysenate.gov/	us-states-scope: US networks only (key also needed)
+us	https://webservices.legis.ga.gov/GGAServices/	us-states-scope: times out from UK and GitHub
+us	https://www.senate.gov/	clip-options: 403 to the Mini, answers GitHub
+mx	https://gaceta.diputados.gob.mx/	mexico-scope X9: refuses UK
+mx	https://sitl.diputados.gob.mx/	mexico-scope X9: refuses UK
+mx	https://www.diputados.gob.mx/	mexico-scope X9: refuses UK
+mx	https://www.senado.gob.mx/	country-parity: 403
+mx	https://congresodurango.gob.mx/	mexico-regions: Wordfence geo block 503
+mx	https://periodicooficial.puebla.gob.mx/	mexico-regions: gazette refuses UK
+it	https://www.cr.piemonte.it/	italy-regions: timed out
+it	https://consiglio.regione.sardegna.it/	italy-regions: timed out
+it	https://www.consiglio.regione.abruzzo.it/	italy-regions: timed out
+it	https://www.alumbria.it/	italy-regions: timed out
+it	https://www.consiglio.vda.it/	italy-regions: timed out
+es	https://www.legebiltzarra.eus/	spain-regions + clip-options: no answer
+es	https://www.parlamentib.es/	spain-regions: no answer
+es	https://bases.cortesaragon.es/	spain-regions: no answer
+au	https://www.aph.gov.au/	clip-sources: refuses the Mini
+au	https://www.parliament.wa.gov.au/	clip-options: Azure WAF 403 (check geo vs WAF)
+au	https://www.parliament.act.gov.au/	clip-options: Azure WAF 403 (check geo vs WAF)
+au	https://parliament.nt.gov.au/	clip-options: Azure WAF 403 (check geo vs WAF)
+ve	https://www.asambleanacional.gob.ve/	clip-options: timed out
+ve	http://www.tsj.gob.ve/	venezuela-scope: timed out
+ni	https://www.asamblea.gob.ni/	clip-options: blocked / timed out
+ar	https://votaciones.hcdn.gob.ar/	hcdn: Argentina-only (other thread owns collection)
+es	https://www.senado.es/web/index.html	spain-scope: Akamai 403 from the UK and GitHub (10 Dec 2026 thread "Bring Spain and its regions up to date")
+es	https://www.asambleamadrid.es/	spain-regions: Sucuri 403
+es	https://www.parlamentodegalicia.gal/	spain-regions: Akamai 403
+es	https://parlamentodenavarra.es/	spain-regions: Cloudflare challenge
+es	https://www.jgpa.es/	spain-regions: bot test since 16 Oct 2026
+es	https://www.asambleamurcia.es/	esr_members: firewall 400
+es	https://www.asambleaex.es/	spain-regions: robots only (now ignored, 7 Dec)
+es	https://www.cortesclm.es/	spain-regions: robots only
+es	https://www.legebiltzarra.eus/portal/es/web/eusko-legebiltzarra	geo: read through the Spanish exit (11 Dec 2026)
+it	https://www.consregsardegna.it/	answers the UK (10 Dec 2026)
+it	https://arianna.cr.piemonte.it/	answers the UK when requests are spaced (11 Dec 2026)
+it	https://giac.consiglio.puglia.it/	answers the UK (11 Dec 2026)
+it	https://atticonsiglio.consiglio.basilicata.it/	answers the UK over https (11 Dec 2026)

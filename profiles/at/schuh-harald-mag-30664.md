@@ -67,7 +67,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 6 Oct 2026 | [Bilanz über Eheschließungen und Verpartnerungen - Frist für die Beantwortung 06.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7143) | XXVIII/J/7143 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 6 Oct 2026 | [Bilanz über Eheschließungen und Verpartnerungen - beantwortet durch 6532/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7143) | XXVIII/J/7143 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 2 Sep 2026 | [Angekündigte Folgestudie "Moscheeunterricht in Österreich" - beantwortet durch 6227/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6844) | XXVIII/J/6844 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 1 Apr 2026 | [ALIF und der Moscheebau in Freistadt - beantwortet durch 5031/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5581) | XXVIII/J/5581 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 1 Apr 2026 | [ALIF und der Moscheebau in Freistadt - beantwortet durch 5014/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/5580) | XXVIII/J/5580 | named on the item (Schriftliche Anfrage) | religious freedom |

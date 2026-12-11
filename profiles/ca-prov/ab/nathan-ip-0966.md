@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Assisted dying (Alberta): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Alberta): **--**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Alberta): **-**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Alberta): **-**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (Alberta): **-**: a vote, 12 months ago; strong (recorded vote, human-confirmed reading).

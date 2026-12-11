@@ -9,8 +9,8 @@
 - **Also at that sitting, on our issues:** Pierwsze czytanie rządowego projektu ustawy o zmianie niektórych ustaw w związku z
 - **Bill or item:** 10/2697
 - **Issues:** parental rights and education, free speech and civil liberties
-- **Why this pack:** a watched bill on the agenda, not yet read by the session judge.
-- **Why it matters** (the watchlist): Government bill on protecting minors from online pornography: age verification by digital service providers.
+- **Why this pack:** a watched bill on the agenda, which the session judge scored 2.
+- **Why it matters** (the session judge's why-line): Sejm plenary sitting 72 on 17 December takes up the committees' report on a government bill to protect minors from access to pornographic content online, which provides for age verification by digital service providers.
 - **Source:** https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697
 
 ## What the pack holds
@@ -24,6 +24,6 @@
 
 Work through the checklist (checklist.md): write yes or no on each ONSIDE line. Blank is not agreement. Add the speakers once the list is published (tools/country_debate_pack.py --speakers).
 
-Built 2026-12-06 by the Poland weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
+Built 2026-12-10 by the Poland weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
 
 On the staff site: /pl/debate-packs/pl-2026-12-17-rzadowy-projekt-ustawy-o-ochronie-maloletnic.html
