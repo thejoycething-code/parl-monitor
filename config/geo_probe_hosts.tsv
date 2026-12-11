@@ -1,13 +1,14 @@
 # country	url	note (where the refusal is recorded)
 us	https://lso.legislature.idaho.gov/	clip-options: TCP timeout from UK
 us	https://www.ilga.gov/	clip-options: TCP timeout from UK
-us	https://malegislature.gov/	clip-options + us-states-scope: answers only GitHub
+us	https://malegislature.gov/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
 us	https://pub.njleg.gov/	clip-options: TCP timeout from UK
 us	https://www.njleg.state.nj.us/	us-states-scope: answers only GitHub
 us	https://www.ohiochannel.org/	clip-options: TCP timeout from UK
 us	https://ohiohouse.gov/	clip-options: TCP timeout from UK
 us	https://ohiosenate.gov/	clip-options: TCP timeout from UK
 us	https://nebraskalegislature.gov/	clip-options: TCP timeout from UK
+us	https://video.legislature.ne.gov/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
 us	https://olis.oregonlegislature.gov/	clip-options: TCP timeout from UK
 us	https://wapp.capitol.tn.gov/	clip-options: TCP timeout from UK
 us	https://www.capitol.tn.gov/	us-states-scope: no answer from UK

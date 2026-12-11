@@ -68,8 +68,8 @@ Open from the UK now (old notes out of date): Florida Senate, NY Open
 Legislation (key still needed), bases.cortesaragon.es, alumbria.it (refuses
 Tor exits), asambleanacional.gob.ve.
 
-Down from every route, a retry included: Idaho (US exit: Apache 403), Massachusetts,
-New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both), Georgia web
+Down from the UK and every Tor exit, a retry included: Idaho (US exit: Apache 403), Massachusetts,
+New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both; next section for these), Georgia web
 services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
 and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
 exits themselves. They stay gaps: no paid routes or VPNs for now.
@@ -78,6 +78,22 @@ No Tor exits: Argentina, Venezuela, Nicaragua.
 
 Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
 verdicts above rest on the pages the sites served.
+
+## US-only sites that answer GitHub (11 December 2026)
+
+Massachusetts, Nebraska, New Jersey, Idaho and Oregon's OLIS refuse the UK and Tor's US exits and
+answer GitHub's US runners. One short GitHub run per clip request reads the day's session list
+(`src/us_relay.py`, `.github/workflows/us-relay.yml`; only the hosts under `github:` in
+config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
+
+- **Massachusetts, Nebraska**: wired (`src/us_floor_video.py`). Their recordings answer the UK.
+- **New Jersey**: the list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so the
+  sound and the cut would have to be made on the runner too.
+- **Idaho**: lso.legislature.idaho.gov/MediaArchive, GitHub only; not read yet.
+- **Oregon**: the list is on Invintus, which wants its player's key. The safety check refused using it;
+  Chris approved that key for Washington (TVW) only. Left until he says.
+- **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as
+  for the New York Assembly. Left.
 
 ## What uses the routes
 

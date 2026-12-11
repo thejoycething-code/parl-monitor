@@ -267,5 +267,53 @@ class ConnecticutRhodeIslandArkansasHouse(unittest.TestCase):
             self.assertIn(cc, uv.HOUSES)
 
 
+class MassachusettsNebraska(unittest.TestCase):
+    """Session lists read through a GitHub runner (src/us_relay.py); pages of 10 December 2026."""
+
+    def ma(self, url):
+        if url.startswith("https://malegislature.gov/Events/Sessions/List/"):
+            return read("ma-list-excerpt.html")
+        if url.endswith("/Detail/7751"):
+            return read("ma-session-7751.html")
+        raise OSError("404 " + url)
+
+    def test_ma_sessions_by_chamber(self):
+        page = read("ma-list-excerpt.html")
+        self.assertEqual(["/Events/Sessions/Detail/7751"], uv.ma_events(page, "us-ma-sen"))
+        self.assertEqual(["/Events/Sessions/Detail/7752", "/Events/Sessions/Detail/7753"],
+                         uv.ma_events(page, "us-ma-house"))
+
+    def test_ma_parts_in_order(self):
+        got = uv.sitting("us-ma-sen", datetime.date(2026, 7, 23), get=self.ma)
+        self.assertEqual(["Senate Session of July 23, 2026 (Part %d)" % n for n in range(1, 6)], [t for _u, _s, t in got])
+        self.assertTrue(got[0][0].endswith("/Senate/July/23Session%20072326%20%28Caption%29%20PT-1.mp4"))
+        self.assertEqual(5671.0, got[0][1])
+
+    def test_ma_a_day_on_a_later_days_page(self):
+        self.assertIn("/07-22-2026/07-24-2026", uv.ma_list_url(datetime.date(2026, 7, 22)))
+        self.assertEqual(["Senate Session of July 22, 2026"],
+                         [t for _u, _s, t in uv.sitting("us-ma-sen", datetime.date(2026, 7, 22), get=self.ma)])
+
+    def test_nebraska(self):
+        got = uv.sitting("us-ne", datetime.date(2026, 4, 9), get=lambda u: read("ne-20260409.json"))
+        self.assertEqual(["Legislative Morning Session", "Legislative Afternoon Session"], [t for _u, _s, t in got])
+        self.assertTrue(got[0][0].endswith("/50030201/master.m3u8"))
+        self.assertEqual([], uv.sitting("us-ne", datetime.date(2026, 4, 8), get=lambda u: read("ne-20260409.json")))
+
+    def test_listed_through_the_relay(self):
+        from unittest import mock
+        from src import us_relay
+        url = uv.ne_day_url(datetime.date(2026, 4, 9))
+        with mock.patch.object(us_relay, "fetch", return_value={url: read("ne-20260409.json")}) as f:
+            self.assertEqual(2, len(uv.sitting("us-ne", datetime.date(2026, 4, 9))))
+        f.assert_called_once_with([url], "")
+
+    def test_named_and_warned(self):
+        self.assertEqual("us-ma-sen", fc.named_country("clip Cindy Friedman in the Massachusetts Senate on 23 July"))
+        self.assertEqual("us-ma-house", fc.named_country("clip Aaron Michlewitz in the Massachusetts House on 29 July"))
+        self.assertEqual("us-ne", fc.named_country("clip John Cavanaugh in the Nebraska Legislature on 9 April"))
+        self.assertIn("political", fc.terms_warning(fc.sources()["us-ne"]))
+
+
 if __name__ == "__main__":
     unittest.main()
