@@ -233,3 +233,82 @@ class CatalanWording(unittest.TestCase):
         title = "Pregunta al Govern a respondre per escrit sobre l'avortament als hospitals públics"
         self.assertFalse(cs.classify_question(esr_chamber.taxes_for(taxes, "md"), title, None).areas)
         self.assertTrue(cs.classify_question(esr_chamber.taxes_for(taxes, "ct"), title, None).areas)
+
+
+class ListsThatStoppedEarly(unittest.TestCase):
+    """11 December 2026: Asturias' session ended at page 163 of 461 and its error page read as the end;
+    in Catalonia one timed-out POST ended each type."""
+
+    def ctx(self, client, pages):
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=pages,
+                  max_items=5, log=lambda *a: None)
+        c.sleep = lambda s: None
+        return c
+
+    def asturias_client(self, dead_after):
+        class Client:
+            last_set_cookies = ["JSESSIONID=x; Path=/"]
+            sessions = asked = 0
+            pages = []
+
+            def get_text(self, url, feed, slug, **kw):
+                if "SInicial" in url:
+                    self.sessions += 1
+                    self.asked = 0
+                    return ""
+                self.asked += 1
+                if self.asked > dead_after:
+                    return "<title>JGPA - Error</title>"
+                m = int(url.rsplit("M=", 1)[1]) if "?M=" in url else 0
+                self.pages.append(m // 20)
+                return "<p>95 resultados - Mostrando del {0} al {1}.</p>".format(m + 1, min(m + 20, 95))
+        return Client()
+
+    def test_asturias_opens_a_new_session_and_goes_on(self):
+        client = self.asturias_client(dead_after=3)
+        c = self.ctx(client, pages=100)
+        q.asturias(c)
+        self.assertEqual(sorted(set(client.pages)), [0, 1, 2, 3, 4])
+        self.assertGreater(client.sessions, 1)
+        self.assertEqual((c.gaps, c.left), (0, 0))
+
+    def test_asturias_that_never_recovers_is_a_gap(self):
+        c = self.ctx(self.asturias_client(dead_after=1), pages=100)
+        q.asturias(c)
+        self.assertEqual(c.gaps, 1)
+
+    def catalonia_client(self, fails):
+        search = text("ct-search-page.html", where=FIX3)
+
+        class Client:
+            last_set_cookies = []
+            slugs = []
+
+            def get_text(self, url, feed, slug, **kw):
+                return search
+
+            def post_form(self, url, fields, feed, slug, **kw):
+                self.slugs.append(slug)
+                if slug in fails:
+                    raise q.FetchError(url, feed, slug, 1, "timed out")
+                if slug.startswith("ct-q-314") and int(slug[len("ct-q-314"):]) < 3:
+                    return "".join('<tr><td headers="NUM_EXPEDIENT">314-{0:05d}/15</td></tr>'.format(i)
+                                   for i in range(q.CT_LIMIT))
+                return ""
+        return Client()
+
+    def test_catalonia_page_missed_is_a_gap_not_the_end(self):
+        client = self.catalonia_client({"ct-q-3141"})
+        c = self.ctx(client, pages=20)
+        q.catalonia(c)
+        self.assertEqual(client.slugs.count("ct-q-3141"), len(q.CT_WAITS) + 1)
+        self.assertIn("ct-q-3142", client.slugs)
+        self.assertEqual((c.gaps, c.listed), (1, 2 * q.CT_LIMIT))
+
+    def test_catalonia_dead_form_is_not_an_empty_list(self):
+        client = self.catalonia_client(set())
+        client.post_form = lambda *a, **k: "<!DOCTYPE html><html>"
+        c = self.ctx(client, pages=20)
+        q.catalonia(c)
+        self.assertEqual((c.gaps, c.left), (3 * q.CT_MISSES, 3))
