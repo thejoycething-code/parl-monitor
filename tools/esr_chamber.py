@@ -10,6 +10,11 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
     cm  Castilla-La M. the plenary list links /web2/paginas/publicaciones/diario/pleno/pleno<leg>/pdf/NNN.pdf
     ga  Galicia        the parliament refuses us (Akamai 403 on every host); the Wayback Machine's copies of
                        its Diarios (BibliotecaDiarioSesions/D12NNNN.pdf) are read instead, never a Galician host
+    cl, ri, cb, ex     Castilla y León, La Rioja, Cantabria, Extremadura (PR 1066)
+    as  Asturias       agoranet.jgpa.es/documentos/Diarios/PDF/12JNNN.pdf, numbered, on the Junta General's open
+                       document host (www.jgpa.es shows a browser check, which is never answered)
+    ib  Illes Balears  the parliament does not answer; the Wayback Machine's copies of
+                       repositori/PUBLICACIONS/11/ple/PL-11-NNN.pdf (Catalan forms read by src/esr_diario.py)
 
 Each transcript is cut into speaker turns (src/esr_diario.py); a turn of the chair is never stored. A turn
 is classified on its own words, passage by passage (src/chamber_store.classify_speech, the Spanish list),
@@ -64,6 +69,10 @@ CB_PAGES = 6
 EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
 EX_LIST = EX_BASE + "?cat=21&paged={0}"
 EX_PAGES = 5
+AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
+AS_LEG = 12
+IB_PREFIX = "web.parlamentib.es/repositori/PUBLICACIONS/{leg}/ple/PL-{leg:02d}-"
+IB_LEG = 11
 GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
 GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
             "www.es.parlamentodegalicia.es")
@@ -236,13 +245,12 @@ def castilla_leon(ctx):
     read_pdfs(ctx, "cl", parse_cl_list(page))
 
 
-def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
-    """The plenary Diarios are numbered from 001 (the list page's own address was not found by the
-    scoping): each unread number is asked in turn, and three missing in a row end the legislature."""
+def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3):
+    """Diarios numbered from `first`, with no list page: each unread number is asked in turn, and
+    `misses_end` missing in a row end the legislature."""
     misses, fetched = 0, 0
     for n in range(first, last + 1):
-        doc_id = "cm:{0}-{1:03d}".format(leg, n)
-        url = CM_BASE + "publicaciones/diario/pleno/pleno{0}/pdf/{1:03d}.pdf".format(leg, n)
+        doc_id, url = doc_id_of(n), url_of(n)
         if ctx.done(doc_id):
             misses = 0
             continue
@@ -250,21 +258,35 @@ def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
             ctx.left += 1
             return
         try:
-            raw = ctx.client.get_bytes(url, FEED, "cm-ds-{0}-{1:03d}".format(leg, n))
+            raw = ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-"))
         except FetchError as e:
             if cs.not_found(e):
                 misses += 1
-                if misses >= 3:
+                if misses >= misses_end:
                     return
                 continue
-            ctx.gap("cm {0}: {1}".format(doc_id, str(e)[:120]))
+            ctx.gap("{0} {1}: {2}".format(region, doc_id, str(e)[:120]))
             continue
         misses, fetched = 0, fetched + 1
         lines = _pdf_lines(raw)
         if not lines:
-            ctx.gap("cm {0}: no text in the PDF".format(doc_id))
+            ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
-        store_doc(ctx, "cm", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+
+
+def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
+    """The plenary Diarios are numbered from 001 (the list page's own address was not found by the
+    scoping): each unread number is asked in turn, and three missing in a row end the legislature."""
+    numbered(ctx, "cm", lambda n: "cm:{0}-{1:03d}".format(leg, n),
+             lambda n: CM_BASE + "publicaciones/diario/pleno/pleno{0}/pdf/{1:03d}.pdf".format(leg, n), first, last)
+
+
+def asturias(ctx, leg=AS_LEG, first=1, last=400):
+    """The Junta General's plenary Diarios on its document host (agoranet.jgpa.es, open; www.jgpa.es
+    puts a browser check in front of its pages, which we never answer): 12J001.pdf upwards."""
+    numbered(ctx, "as", lambda n: "as:{0}J{1:03d}".format(leg, n),
+             lambda n: AS_BASE + "{0}J{1:03d}.pdf".format(leg, n), first, last)
 
 
 def pdf_link(page, base):
@@ -448,7 +470,34 @@ def galicia(ctx):
     read_pdfs(ctx, "ga", ga_items(rows))
 
 
-READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia}
+def ib_items(rows):
+    """[(doc_id, wayback raw url)] of the Illes Balears' plenary Diarios PL-11-NNN.pdf, the newest capture
+    of each, newest issue first."""
+    best = {}
+    for ts, url in rows:
+        m = re.search(r"/ple/(PL-\d{2}-\d{3,4})\.pdf$", url, re.I)
+        if not m:
+            continue
+        key = m.group(1).upper()
+        if key not in best or ts > best[key][0]:
+            best[key] = (ts, url)
+    return [("ib:" + k, RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
+
+
+def balears(ctx, leg=IB_LEG):
+    """The Parlament de les Illes Balears does not answer us (timeouts on every host, 11 December 2026):
+    its plenary Diarios are read from the Wayback Machine's copies. Mostly in Catalan."""
+    q = urllib.parse.urlencode([("url", IB_PREFIX.format(leg=leg)), ("matchType", "prefix"),
+                                ("filter", "statuscode:200"), ("fl", "timestamp,original")])
+    try:
+        rows = parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ib-wayback-cdx-{0}".format(leg), timeout=180))
+    except FetchError as e:
+        ctx.gap("ib: Wayback index: {0}".format(str(e)[:120]))
+        return
+    read_pdfs(ctx, "ib", ib_items(rows))
+
+
+READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears}
 
 
 def make_client(raw_dir=None):
