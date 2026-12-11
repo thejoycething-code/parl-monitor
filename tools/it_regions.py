@@ -65,6 +65,14 @@ search forms only).
        the chamber, each dated. Some 2024
        posts carry an injected third-party script: it is stripped and never
        run.
+  pie  Piemonte (11 December 2026). Arianna, the council's public database
+       (arianna.cr.piemonte.it): the bills of the XII legislature by year,
+       fifty a page, with the number, date, title, present stage and the law
+       a bill became; seven requests. The stage carries no date. Its network
+       drops connections made close together, so requests are eight seconds
+       apart, and a page that never answers leaves the older bills for the
+       next run. Motions live only in the council's script-driven document
+       search, which did not answer.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -125,8 +133,9 @@ REGIONS = {
     "tos": "Toscana",
     "abr": "Abruzzo",
     "sar": "Sardegna",
+    "pie": "Piemonte",
 }
-ORDER = ("lom", "laz", "cam", "tos", "sar", "mar", "abr", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "tos", "sar", "mar", "abr", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -135,6 +144,15 @@ LOM_KINDS = {"Pdl": "Progetto di legge", "Plp": "Proposta di legge al Parlamento
              "Pda": "Proposta di atto amministrativo",
              "Inp": "Atto di iniziativa popolare"}
 LOM_LIMIT = 5000
+
+# --- Piemonte ----------------------------------------------------------------
+PIE_LEGISLATURE, PIE_LEG = "XII", 12
+PIE_HOST = "https://arianna.cr.piemonte.it"
+PIE_INDEX = PIE_HOST + "/iterlegfo/indiceCronoProgetti.do?numLegislatura={0}".format(PIE_LEG)
+PIE_ITER = PIE_HOST + "/iterlegfo/datiiter.do?numProgettoDiLegge={0}&numLegislatura=" + str(PIE_LEG)
+PIE_MAX_PAGES = 15
+PIE_TIMEOUT = 25.0      # its network drops connections; a dropped one never answers
+PIE_INTERVAL = 8.0
 
 # --- Trento ------------------------------------------------------------------
 TN_BASE = "https://www.consiglio.provincia.tn.it/open_data/{0}_opendata.xml"
@@ -930,7 +948,71 @@ def fetch_sardegna(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Piemonte ----------------------------------------------------------------
+
+def pie_pages(index):
+    """The list pages the index links, one for each fifty bills of a year,
+    newest year and highest numbers first."""
+    seen = {}
+    for href in re.findall(r'href="(elencoProgetti\.do\?[^"]+)"', index or ""):
+        q = dict(urllib.parse.parse_qsl(html.unescape(href).partition("?")[2]))
+        if q.get("numLegislatura") == str(PIE_LEG) and q.get("anno") and q.get("progettoIniziale"):
+            seen[(int(q["anno"]), int(q["progettoIniziale"]))] = (
+                PIE_HOST + "/iterlegfo/elencoProgetti.do?" + urllib.parse.urlencode(
+                    [(k, q[k]) for k in ("numLegislatura", "progettoIniziale", "progettoFinale",
+                                         "anno", "pagina") if k in q]))
+    return [seen[k] for k in sorted(seen, reverse=True)]
+
+
+def parse_piemonte(page):
+    acts = []
+    for row in re.findall(r"<tr>\s*<td class=\"atto\">(.*?)</tr>", page or "", re.S):
+        cells = re.split(r"</td>\s*<td[^>]*>", row)
+        head = text(cells[0])
+        m = re.match(r"(Progetto|Disegno) di Legge n\. ?(\d+) del (\d\d)/(\d\d)/(\d{4})\s*(.*)$", head)
+        title = text(cells[1]) if len(cells) > 1 else ""
+        if not m or not title:
+            continue
+        kind, n = ("DDL" if m.group(1) == "Disegno" else "PDL"), m.group(2)
+        law = re.search(r"diventata L\.R\. (\d+)/(\d{4})", m.group(6))
+        status = ("Approvata: diventata legge regionale n. {0}/{1}".format(*law.groups()) if law
+                  else m.group(6).strip() or None)
+        acts.append({
+            # The two kinds share one run of numbers, as the site's own ids do.
+            "key": "pie/{0}/pdl-{1}".format(PIE_LEGISLATURE, n), "region": "pie", "kind": kind,
+            "legislature": PIE_LEGISLATURE, "number": n,
+            "label": "{0} di legge n. {1}".format("Disegno" if kind == "DDL" else "Progetto", n),
+            "title": title, "presented": "{0}-{1}-{2}".format(m.group(5), m.group(4), m.group(3)),
+            "status": status, "status_date": None,
+            "initiative": "Giunta regionale" if kind == "DDL" else None, "committee": None,
+            "law": "l.r. {0}/{1}".format(*law.groups()) if law else None, "subject": None,
+            "url": PIE_ITER.format(n)})
+    return acts
+
+
+def fetch_piemonte(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle("arianna.cr.piemonte.it", PIE_INTERVAL)
+    pages = pie_pages(client.get_text(PIE_INDEX, FEED, "piemonte-index", timeout=PIE_TIMEOUT))
+    acts = []
+    for i, url in enumerate(pages[:PIE_MAX_PAGES]):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Piemonte pages", i))
+            return acts, 1
+        try:
+            page = client.get_text(url, FEED, "piemonte-p{0}".format(i + 1), timeout=PIE_TIMEOUT)
+        except FetchError:
+            # A dropped connection costs the older pages, never the newest
+            # ones already in hand.
+            if not acts:
+                raise
+            return acts, 1
+        acts += parse_piemonte(page)
+    return acts, 0
+
+
+FETCH = {"pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 
@@ -1020,7 +1102,7 @@ def main(argv=None):
             gaps += 1
             continue
         if g:
-            _gap(conn, today, "{0}: read in part (time budget)".format(REGIONS[region]))
+            _gap(conn, today, "{0}: read in part (time budget, or a page that did not answer)".format(REGIONS[region]))
         gaps += g
         if not acts:
             _gap(conn, today, "{0}: the source answered with no acts".format(REGIONS[region]))

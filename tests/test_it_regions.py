@@ -454,6 +454,46 @@ class AbruzzoTests(unittest.TestCase):
                          ("2026-07-09", "Quinta Commissione"))
 
 
+class PiemonteTests(unittest.TestCase):
+    def test_the_index_lists_pages_newest_first(self):
+        pages = R.pie_pages(fixture("piemonte_index.html"))
+        self.assertEqual(len(pages), 6)
+        self.assertEqual(pages[0], R.PIE_HOST + "/iterlegfo/elencoProgetti.do?numLegislatura=12&"
+                         "progettoIniziale=171&progettoFinale=220&anno=2026&pagina=2")
+        self.assertIn("progettoIniziale=1&", pages[-1])
+
+    def test_a_bill_list(self):
+        acts = by_key(R.parse_piemonte(fixture("piemonte_list.html")))
+        self.assertEqual(len(acts), 6)
+        law = acts["pie/XII/pdl-174"]
+        self.assertEqual((law["kind"], law["label"], law["initiative"]),
+                         ("DDL", "Disegno di legge n. 174", "Giunta regionale"))
+        self.assertEqual((law["presented"], law["status"], law["law"]),
+                         ("2026-10-14", "Approvata: diventata legge regionale n. 19/2026", "l.r. 19/2026"))
+        live = acts["pie/XII/pdl-176"]
+        self.assertEqual((live["kind"], live["status"], live["law"], live["initiative"]),
+                         ("PDL", "Presentato", None, None))
+        self.assertTrue(live["title"].endswith("n. 242 del 2019 e n. 135 del 2024"))
+        self.assertEqual(live["url"], "https://arianna.cr.piemonte.it/iterlegfo/datiiter.do"
+                                      "?numProgettoDiLegge=176&numLegislatura=12")
+
+    def test_a_withdrawn_bill_is_closed(self):
+        from src import country_home as ch
+        acts = by_key(R.parse_piemonte(fixture("piemonte_list.html")))
+        for n, closed in ((113, True), (174, True), (176, False)):
+            self.assertEqual(bool(ch._CLOSED.search(acts["pie/XII/pdl-%d" % n]["status"])), closed)
+
+    def test_a_page_that_never_answers_keeps_the_newer_ones(self):
+        index, page = fixture("piemonte_index.html"), fixture("piemonte_list.html")
+        pages = R.pie_pages(index)
+        acts, gaps = R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index), (pages[0], page)]))
+        self.assertEqual((len(acts), gaps), (6, 1))
+        with self.assertRaises(R.FetchError):
+            R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)]))
+        acts, gaps = R.fetch_piemonte(FakeClient([(R.PIE_INDEX, index)] + [(u, page) for u in pages]))
+        self.assertEqual((len(acts), gaps), (36, 0))
+
+
 class SardegnaTests(unittest.TestCase):
     def acts(self):
         return by_key(R.parse_sardegna(json.loads(fixture("sardegna_posts.json"))))

@@ -941,6 +941,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it | www.consiglio.marche.it (/attivita/assemblea/sedute/) | scraper | yes | robots.txt 404 (no rules) |
 | regional_agendas/it | www.consiglio.provincia.tn.it (/attivita/convocazioni/Pages/Convocazioni-per-data.aspx) | scraper | yes | allowed; /opendata/ and /normattiva/ disallowed, not used |
 | regional_agendas/it | www.consiglioregionale.calabria.it (/, /portale/Istituzione/Commissioni/VisualizzaOdG) | scraper | yes | allowed |
+| it_regions | arianna.cr.piemonte.it (/iterlegfo/indiceCronoProgetti.do, /iterlegfo/elencoProgetti.do) | scraper | yes | allowed (/allegati/ and /dwd/ disallowed, not read) |
 | regional_agendas/it, it_regions | www.consregsardegna.it (/xvii-legislatura/lavori/.../convocazioni/, /convocazione/..., /wp-json/wp/v2/posts) | scraper + JSON API | yes | only /wp-admin/ disallowed (10 Dec 2026) |
 | regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
 | regional_agendas/it | Lombardia, Puglia (robots.txt Disallow: /), Basilicata (/consiglio-api disallowed), Veneto (Akamai 403) | - | yes | blocked, never bypassed |

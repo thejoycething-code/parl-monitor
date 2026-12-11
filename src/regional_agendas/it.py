@@ -1044,9 +1044,10 @@ REGIONS = {
                           "robots.txt included (16 October 2026); never bypassed"),
     "emr": ra.region("Emilia-Romagna", reader=read_emr),
     "pie": ra.region("Piemonte", status="no-route",
-                     note="cr.piemonte.it did not answer from the UK (timeout, 16 October "
-                          "2026, as on 12 October; robots.txt timed out three times again on 23 "
-                          "October)"),
+                     note="www.cr.piemonte.it/cms/prossime-sedute lists the sittings, but the "
+                          "host leaves most connections unanswered (it served five requests on "
+                          "10 December 2026, then almost none) and drops the Italian route's. "
+                          "Its bills are read from arianna.cr.piemonte.it (tools/it_regions.py)"),
     "pug": ra.region("Puglia", status="blocked",
                      note="consiglio.puglia.it robots.txt: 'User-agent: *' 'Disallow: /'"),
     "tos": ra.region("Toscana", reader=read_tos),
@@ -1088,6 +1089,7 @@ REGIONS = {
                      note="consiglio.regione.molise.it answers HTTP 500 (16 October 2026; a "
                           "self-signed certificate on 12 October)"),
     "vda": ra.region("Valle d'Aosta", status="no-route",
-                     note="consiglio.vda.it timed out from the UK (16 October 2026; robots.txt "
-                          "again on 23 October)"),
+                     note="consiglio.vda.it times out from the UK and through the Italian route "
+                          "(10 December 2026, as in October); no other official source carries "
+                          "the council's agenda"),
 }

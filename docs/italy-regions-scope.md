@@ -7,7 +7,8 @@ Toscana" below), so six councils are read.
 from the council's bill app, which answers the UK, and its forward agenda
 through the Italian in-country route (docs/geo-routes.md), so seven
 councils are read. Later the same day: Sardegna too (section "Sardegna"
-below), whose real site answers the UK, so eight.
+below), whose real site answers the UK; and on 11 December Piemonte's bills
+(section "Piemonte"), so nine.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -64,7 +65,7 @@ and then by source quality.
 | 4 | Sicilia (ARS) | 4.8 | dati.ars.sicilia.it "Disegni di Legge" search | HTML form | the search backend `/icaro/` is **disallowed** | yes | Blocked by robots.txt. The Aula sitting pages on www.ars.sicilia.it are allowed (an agenda, later) |
 | 5 | Veneto | 4.85 | consiglioveneto.it | | robots.txt itself refused | **403 Access Denied** (Akamai), laptop and Mini | Blocked: a bot refusal is never worked around |
 | 6 | Emilia-Romagna | 4.45 | assemblea.emr.it (Plone/Volto); Demetra laws DB | HTML/JS | disallows `/search` and `/@@search` | yes | Not built: the acts database was not found without the disallowed search; worth a look at the site's REST API with the council's agreement |
-| 7 | Piemonte | 4.25 | cr.piemonte.it; Arianna laws CSV (smartdatanet.it) | | not readable | timed out from the laptop; answered once from the Mini, then nothing | Unreachable |
+| 7 | **Piemonte** | 4.25 | arianna.cr.piemonte.it, the council's database of laws and bills (linked from cr.piemonte.it): bills of the legislature by year, 50 a page | HTML | Arianna disallows `/allegati/`, `/dwd/` and a few style files; the bill lists are allowed | yes, with connections well apart (11 December 2026); www.cr.piemonte.it mostly does not answer | **BUILT 11 December 2026**, bills only (below) |
 | 8 | Puglia | 3.9 | consiglio.puglia.it | | **`User-agent: *` / `Disallow: /`** | yes | Blocked by robots.txt |
 | 9 | **Toscana** | 3.65 | iterlegis.consiglio.regione.toscana.it ("Iter legis", linked from the council's "Leggi atti documenti"), public JSON API | JSON API | iterlegis disallows only account, audits, logs, users, management and api-docs paths; the council site has none (404) | yes | **BUILT 28 October 2026** (below). High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025, legislature XI, before this reader's window) |
 | 10 | Calabria | 1.84 | consiglioregionale.calabria.it/portale/BancheDati/PL (bill search forms), OpenData CSVs (members, organs) | HTML forms, CSV | allows these paths | yes | Not built: forms; feasible later (members CSV now) |
@@ -79,7 +80,7 @@ and then by source quality.
 | 17 | Umbria | 0.85 | alumbria.it | | | timed out, laptop and Mini | Unreachable |
 | 18 | Basilicata | 0.53 | consiglio.basilicata.it (a JavaScript shell over `/consiglio-api`) | | **disallows `/consiglio-api`** | yes | Blocked by robots.txt |
 | 19 | Molise | 0.29 | consiglio.regione.molise.it | | | self-signed certificate | Not read: TLS verification is never switched off |
-| 20 | Valle d'Aosta | 0.12 | consiglio.vda.it | | | timed out, laptop and Mini | Unreachable |
+| 20 | Valle d'Aosta | 0.12 | consiglio.vda.it | | | timed out, laptop, Mini and the Italian route (10 December 2026) | Unreachable. regione.vda.it answers, but it is the government's site and publishes the Bollettino (laws made), not bills; dati.gov.it holds nothing of the council's |
 
 Votes: none of the four built sources carries a roll call. Lombardia links
 each Aula vote's PDF verbale (`link_testo_votazione_aula`, e.g.
@@ -227,6 +228,36 @@ HTTPS (the site links it over plain HTTP; the reader asks HTTPS only).
   them.
 - Committees: no dated agenda found.
 
+## Piemonte (built 11 December 2026, bills only)
+
+- **Source**: Arianna, `arianna.cr.piemonte.it`.
+  `/iterlegfo/indiceCronoProgetti.do?numLegislatura=12` links the bill lists
+  of each year (`elencoProgetti.do`, fifty bills a page); each bill has its
+  number, kind (progetto or disegno), date, title, present stage
+  ("Presentato", "Assegnato in Commissione", "Licenziato in Commissione",
+  "Approvato dall'Aula", "Fine anomala per ritiro"...) and, where it became
+  one, the law. Seven requests. The stage has no date, so a move is dated
+  the day a run first sees it. The link is the bill's own "Iter" page,
+  which adds the committee; it is not read.
+- **The network is the trouble, not a refusal.** Both hosts (CSI Piemonte's)
+  simply leave some connections unanswered, more of them when requests come
+  close together: no page, no challenge, no status. Eight seconds apart the
+  lists all answered. A page that never answers costs only the older pages:
+  they are read newest first. The Italian route does worse (the connection
+  is dropped), so it is not used.
+- **Not read**: the sittings (`www.cr.piemonte.it/cms/prossime-sedute`, a
+  list of dates with a PDF of each convocation, server-rendered and allowed)
+  because that host answered five requests on 10 December and almost none
+  after; and motions, which live in its script-driven document search
+  (`/indattiwebfo/`), which never answered. Worth another look from the Mini.
+- Live read of 11 December 2026 (laptop, no store written, 58 seconds): 185
+  bills, 54 of them laws by now, newest of 1 December 2026. On our ground
+  under taxonomy-it: PdL 113 (assisted dying, withdrawn), two on gambling,
+  two on economic violence against women, one on pensions for newborns.
+  **PdL 176** of 22 September 2026, the popular initiative on assisted
+  dying now in committee, names only the two Constitutional Court rulings
+  (242/2019 and 135/2024), so no term matches its title.
+
 ## Sardegna (built 10 December 2026)
 
 Listed as unreachable, then blocked, until 10 December 2026 because the
@@ -308,7 +339,7 @@ store and on the 958 acts of the 12 October regional archive:
    reader in `tools/it_regions.py`.
 2. **The blocked six** (Veneto's Akamai refusal; Puglia's, Basilicata's and
    ARS's robots.txt; Molise's certificate) and **the unreachable four**
-   (Abruzzo, Piemonte, Umbria, Valle d'Aosta: no answer from UK
+   (Piemonte's main site, Umbria, Valle d'Aosta: no answer from UK
    addresses): ask the councils' open-data offices, or accept the gap. A
    runner on an Italian address would probably reach the unreachable five;
    that is a new service, so only on your say-so. (10 December 2026: the
@@ -354,7 +385,7 @@ Not read, with what was tried:
 - **pug Puglia: blocked.** robots.txt `User-agent: *` `Disallow: /`.
 - **bas Basilicata: blocked.** JavaScript shell over `/consiglio-api`, which
   robots.txt disallows.
-- **pie, vda, lig: no route.** No answer from the UK (timeouts or
+- **pie, vda, lig: no route** (pie: see "Piemonte" above). No answer from the UK (timeouts or
   refused connections on 16 October, as on 12 October). Abruzzo, in this
   list until 10 December 2026, is read through the Italian route (table
   above); its committees publish no dated agenda (the 'Calendario dei
