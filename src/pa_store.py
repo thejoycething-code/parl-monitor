@@ -126,6 +126,19 @@ SCHEMA = SCHEMA + (
     )""",
 )
 
+# Where tools/pa_tallies.py --back-to has read to (11 December 2026): the last
+# search page of each kind (PLENARY / COMMISSION), so a history run resumes
+# there; counting stored tallies could not (most committee actas hold none).
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS pa_tallies_read (
+        kind        TEXT PRIMARY KEY,     -- 'PLENARY' or 'COMMISSION'
+        page        INTEGER NOT NULL,     -- the last search page read
+        oldest      TEXT,                 -- the oldest acta date on it
+        ended       INTEGER DEFAULT 0,    -- 1: the list ended (nothing older)
+        read_at     TEXT
+    )""",
+)
+
 # 13 November 2026: committee actas too (Legispan type COMMISSION). The
 # committees vote by show of hands and the Secretaria reads the count ("Con 7
 # votos a favor, 0 en contra, 0 abstenciones"); tools/pa_tallies.py keeps the

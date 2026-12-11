@@ -247,12 +247,24 @@ def pull(conn, client, today, days=DAYS, log=print, kinds=KINDS, back_to=None,
 
 
 def history_start(conn, kind):
-    """The search page a history read resumes on: the stored actas of this
-    kind are the newest ones, LIMIT a page, so start a page under their count
-    (one page of overlap; the upsert is idempotent)."""
+    """The search page a history read resumes on: one under the last page an
+    earlier history run read (pa_tallies_read; one page of overlap, as new
+    actas push the list down; the upsert is idempotent). With none recorded,
+    a page under the count of stored actas of this kind, which are the newest."""
+    row = conn.execute("SELECT page FROM pa_tallies_read WHERE kind=?", (kind,)).fetchone()
+    if row:
+        return max(1, row[0] - 1)
     n = conn.execute("SELECT COUNT(DISTINCT acta_id) FROM pa_tallies WHERE body IS {0} NULL".format(
         "" if kind == "PLENARY" else "NOT")).fetchone()[0]
     return max(1, n // LIMIT)
+
+
+def mark_read(conn, kind, page, oldest, today, ended=False):
+    conn.execute("INSERT INTO pa_tallies_read (kind, page, oldest, ended, read_at) VALUES (?,?,?,?,?) "
+                 "ON CONFLICT(kind) DO UPDATE SET page=excluded.page, oldest=excluded.oldest, "
+                 "ended=excluded.ended, read_at=excluded.read_at",
+                 (kind, page, oldest, 1 if ended else 0, today))
+    conn.commit()
 
 
 def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print, back_to=None,
@@ -284,6 +296,8 @@ def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print, back_to
             return read, stored, gaps + 1
         recs = records(reply, kind)
         if not recs:
+            if back_to and page > 1:
+                mark_read(conn, kind, page, None, today, ended=True)
             if page == 1:
                 db.record_gap(conn, FEED, "Legispan answered with no {0} acta".format(label), today)
                 gaps += 1
@@ -296,7 +310,10 @@ def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print, back_to
             stored += len(got)
             if got:
                 log("  [tallies] {0} {1}: {2} tally(ies)".format(rec[1], rec[2], len(got)))
-        if min((r[2] or "") for r in recs) < stop:
+        oldest = min((r[2] or "") for r in recs)
+        if back_to:
+            mark_read(conn, kind, page, oldest or None, today, ended=oldest < stop)
+        if oldest < stop:
             break
     else:
         if back_to:

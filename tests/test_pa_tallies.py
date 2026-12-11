@@ -165,6 +165,26 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(len(client.asked), 1)  # page 2 empty: the list ended
         self.assertEqual(gaps, 0)
 
+    def test_history_resumes_where_the_last_run_stopped(self):
+        # 11 December 2026: the second run re-read the same 150 committee pages,
+        # because most committee actas hold no tally to count.
+        conn = db.init_db(db.connect(":memory:"))
+        pa_store.ensure_schema(conn)
+
+        class Always(Client):
+            def get_json(self, url, feed, slug, **kw):
+                self.asked.append(url)
+                return COMMITTEE if "type=COMMISSION" in url else PAGE
+        first = Always()
+        pt.pull_kind(conn, first, "2026-12-11", "COMMISSION", log=lambda *a: None,
+                     back_to="2010-01-01", max_pages=3)
+        self.assertEqual(pt.history_start(conn, "COMMISSION"), 2)
+        second = Always()
+        pt.pull_kind(conn, second, "2026-12-11", "COMMISSION", log=lambda *a: None,
+                     back_to="2010-01-01", max_pages=3)
+        self.assertIn("page=2&", second.asked[0])
+        self.assertEqual(pt.history_start(conn, "COMMISSION"), 3)
+
     def test_history_page_cap_is_a_gap(self):
         conn = db.init_db(db.connect(":memory:"))
         pa_store.ensure_schema(conn)
