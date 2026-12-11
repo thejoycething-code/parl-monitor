@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 2168854715,
+      "bytes": 2168957691,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6224,6 +6224,7 @@
         "br-rollcalls",
         "ch-chamber",
         "cl-senate-wayback",
+        "co-rollcalls",
         "committees",
         "consultation",
         "division",
@@ -6287,11 +6288,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 38901,
-      "parts": 15,
+      "files": 38902,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-11T19:30:05Z",
-      "sha256": "6be6aeaed7524aacc8dd1831c0b336089f5b1571354cf2b638d79d35d0aefbe2"
+      "published_utc": "2026-12-11T20:48:03Z",
+      "sha256": "de857b70b60993c6785f36d9423c4dc9f292179818ed59eecfbf673a3cc7cca4"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
