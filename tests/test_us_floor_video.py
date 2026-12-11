@@ -344,6 +344,20 @@ class MassachusettsNebraska(unittest.TestCase):
             for name in no:
                 self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
 
+    def test_new_mexico_house(self):        # heard 11 December 2026 (the House of 12 February)
+        from src import es_youtube as yt
+        rest = "Mr. Speaker, gentlelady, it helps the small communities. Thank you, Mr. Speaker. " * 12
+        ws = said("Let's go next, the gentleman from Bernalillo, Representative De La Cruz. Are you ready on item number 22? "
+                  "Thank you, Mr. Speaker. Would you get me to that point? The gentleman to explain the bill. " + rest
+                  + "The gentleman from Otero, Representative Block. Thank you, Mr. Speaker. Would the kind gentle lady from "
+                  "Bernalillo please yield? " + rest + "House Bill 285 has duly passed this House. Gentlemen from Dona Ana, "
+                  "are you ready on item number 11? " + rest)
+        mk = uv.marker("us-nm-house")
+        cruz, block = [yt.turns_en(ws, n, marker=mk) for n in ("Art De La Cruz", "John Block")]
+        self.assertEqual((1, 1), (len(cruz), len(block)))
+        self.assertLess(cruz[0][1], block[0][0])
+        self.assertLess(block[0][1], ws[-1][0] * 0.75)
+
     def test_pennsylvania_house_names_the_member_last(self):     # heard 11 December 2026 (the House of 9 June)
         from src import es_youtube as yt
         rest = "Over the past few years many have asked. " * 20
