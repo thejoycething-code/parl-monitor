@@ -340,12 +340,14 @@ def pull(conn, client, today, since=None, tax=None, wl=None, log=print, budget=N
             log(budget.disclose("Eerste Kamer vote pages", page))
             _gap(conn, today, "Eerste Kamer: budget spent at page {0}".format(page + 1), log)
             gaps += 1
+            conn.commit()   # no write held across a request (src/write_hold_scan.py)
             break
         try:
             text = client.get_text(url, FEED, "stemmingen-p{0}".format(page + 1))
         except FetchError as exc:
             _gap(conn, today, "Eerste Kamer page {0}: {1}".format(page + 1, exc), log)
             gaps += 1
+            conn.commit()   # no write held across a request (src/write_hold_scan.py)
             break
         page += 1
         votes, nxt = parse_page(text)

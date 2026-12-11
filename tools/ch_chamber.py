@@ -211,6 +211,7 @@ def speeches(run):
         if old == version and status == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                run.conn.commit()   # never hold the write lock across the next request
             continue
         if run.out_of_time("sitting days", n):
             return
