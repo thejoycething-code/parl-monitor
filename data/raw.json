@@ -6184,7 +6184,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1652110366,
+      "bytes": 1710796904,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6206,6 +6206,7 @@
         "cl-senate-wayback",
         "committees",
         "ec-rollcalls",
+        "edm",
         "es-pq-answers",
         "es-senado",
         "es-senado-speakers",
@@ -6230,23 +6231,26 @@
         "nl-chamber",
         "nl-eerstekamer",
         "nl-rollcalls",
+        "pe-chamber",
         "pe-pq-answers",
         "pl-chamber",
         "pl-pq-answers",
+        "pq",
         "prov-pe",
         "prov-sk",
         "pt-rollcalls",
         "uk-bills-history",
         "us-division-brief",
+        "us-federal-register",
         "us-record",
         "us-senate-record",
         "whatson"
       ],
-      "files": 22496,
-      "parts": 24,
+      "files": 25257,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-11T09:34:36Z",
-      "sha256": "c1108c8e26fbba4fd6e72a2aa76e2729c9290f6ab5e78b0c5046bb4a2e61176f"
+      "published_utc": "2026-12-11T12:22:35Z",
+      "sha256": "c21c1fd6d657d0287ec6ff7c082e3b36002334598c0b7774e8ecc748c0e3943f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
