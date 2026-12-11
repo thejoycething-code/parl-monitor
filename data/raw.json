@@ -6178,6 +6178,16 @@
       "published_utc": "2026-12-11T00:04:35Z",
       "sha256": "6e3806588dbf565d9e801a7b65809cb2b9fbce104f087ebd8ece1abdebe57df1"
     },
+    "2026-12-11": {
+      "bytes": 15719,
+      "feeds": [
+        "mx-gaceta"
+      ],
+      "files": 1,
+      "published_by": "local",
+      "published_utc": "2026-12-11T00:29:08Z",
+      "sha256": "b7a15231d3fff9c05e15ce1d50e5f549a6d9e6d87114b949cd0f0b66a035261a"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
