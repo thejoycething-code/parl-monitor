@@ -41,6 +41,12 @@ THE SOURCES, all keyless, all probed live and robots.txt read first:
        (config/taxonomy-ca.yaml, an unmeasured draft Chris approved on 12
        October 2026). Before that list they were stored unclassified and
        counted as a gap: the Spanish taxonomy is blind to Valencian.
+  pv  Parlamento Vasco (11 December 2026), its own Open Data page: one XML
+       file per type of initiative of the XIII legislature (proyectos de
+       ley, the budget bills, proposiciones de ley, popular initiatives),
+       each bill with its dates, every step and the law it became, titles in
+       Spanish. www.legebiltzarra.eus answers only from inside Spain, so it
+       goes through the Spanish in-country route (src/geo_routes.py).
 
 CLASSIFICATION BY LANGUAGE (12 October 2026). A row is classified with the
 list of the language its title is published in: 'es' (every BOE item, and
@@ -53,7 +59,7 @@ list existed are classified by one offline run.
 
 Not read, and why (the scope doc has the detail): Madrid (Sucuri JavaScript
 challenge), Navarra (Cloudflare challenge), Galicia (Akamai 403), Murcia
-and Extremadura (robots.txt disallows everything), País Vasco, Illes Balears
+and Extremadura (robots.txt disallows everything), Illes Balears
 and the Aragón tramitación database (no answer from the laptop), Cataluña
 (Catalan only, open-data page 500), Castilla y León, Castilla-La Mancha and
 Asturias (no machine-readable list of bills in passage). Their laws still
@@ -117,7 +123,16 @@ SOURCES = {
     "cb": "https://parlamento-cantabria.es/actividad/dossieres-legislativos",
     "vc": "https://www.cortsvalencianes.es/ca-va/activitat/iniciative",
 }
-SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "vc")
+# The Parlamento Vasco's Open Data downloads, as its page links them: one file
+# per type (02 proyectos de ley, 03 budgets, 04 proposiciones, 06 popular
+# initiatives) of the legislature (13).
+PV_PORTLET = "legebiltzarraopendatatransparenciaportlet_INSTANCE_8PUdhCCruCue"
+SOURCES["pv"] = tuple(
+    "https://www.legebiltzarra.eus/portal/es/transparencia/open-data?p_p_id={0}&p_p_lifecycle=2"
+    "&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fopendata%2Fdescargar"
+    "&p_p_cacheability=cacheLevelPage&_{0}_fileName=c_iniciativas_open_data_13_{1}.xml".format(
+        PV_PORTLET, n) for n in ("02", "03", "04", "06"))
+SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "vc", "pv")
 # robots.txt Crawl-delay where a site sets one (parcan.es: 3).
 HOST_THROTTLE = {"www.parcan.es": 3.0, "www.boe.es": 1.0}
 
@@ -502,7 +517,54 @@ def parse_vc(text):
     return out
 
 
-PARSERS = {"an": parse_an, "cn": parse_cn, "ri": parse_ri, "cb": parse_cb, "vc": parse_vc}
+_PV_LOST = re.compile(r"se rechaza la toma en consideraci|no (?:se )?tomada? en consideraci|"
+                      r"no toma en consideraci|no se aprueba la iniciativa", re.I)
+
+
+def _dotted(text):
+    """'06.11.2024' -> '2024-11-06'."""
+    return iso((text or "").replace(".", "/"))
+
+
+def parse_pv(text):
+    """The Parlamento Vasco's open-data file of one type of initiative."""
+    out = []
+    # Declared ISO-8859-1, with a few Windows-1252 quotation marks in it.
+    text = re.sub("[\x80-\x9f]", "", text)
+    for rec in text.split("<iniciativas_expediente>")[1:]:
+        def tags(name):
+            return [fold(re.sub(r"<!\[CDATA\[|\]\]>", " ", x)) for x in
+                    re.findall(r"<iniciativas_{0}>(.*?)</iniciativas_{0}>".format(name), rec, re.S)]
+        exp = re.search(r'clave="(\d+(?:\\\d+){4})"', rec)
+        title = (tags("titulo") or [""])[0]
+        if not exp or not title:
+            continue
+        page = re.search(r"P18_ID:Y,\\?(\d+)", rec)
+        kind = kind_of((tags("tipo_expediente") or [""])[0])
+        if kind == "proposición de ley" and "popular" in plain((tags("tipo_expediente") or [""])[0]):
+            kind = "ilp"
+        state, law = (tags("situacion") or [""])[0], (tags("ley_titulo") or [""])[0]
+        steps = tags("tramite_descripcion")
+        if law:
+            status = "cerrado: " + (re.findall(r"Ley \d+/\d{4}, de \d{1,2} de \w+", law) or [law])[0]
+        elif plain(state) == "en curso":
+            where = tags("pendiente")
+            status = "en tramitación" + (" ({0})".format(", ".join(where)) if where else "")
+        elif plain(state) == "rechazado" or any(_PV_LOST.search(s) for s in steps):
+            status = "cerrado: rechazada"
+        else:
+            status = state.lower() or None
+        groups = list(dict.fromkeys(tags("proponente_grupo")))
+        out.append({"expediente": exp.group(1).replace("\\", "/"), "title": title,
+                    "presented": _dotted((tags("alta_fecha") or [""])[0]),
+                    "url": "https://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:"
+                           "RESETBRCRMB,P18_ID:Y,{0}&p_lang=es".format(page.group(1)) if page else None,
+                    "kind": kind, "status": status,
+                    "proponent": ", ".join(g for g in groups if g) or None, "lang": "es"})
+    return out
+
+
+PARSERS = {"pv": parse_pv, "an": parse_an, "cn": parse_cn, "ri": parse_ri, "cb": parse_cb, "vc": parse_vc}
 
 
 def store_bill(conn, tax, region, b, today, seed):
@@ -525,17 +587,27 @@ def store_bill(conn, tax, region, b, today, seed):
 
 def pull_list(conn, client, today, tax, region):
     """(rows listed, on our ground, gaps) for one parliament's list."""
-    url = SOURCES[region]
+    urls = SOURCES[region]
+    urls = (urls,) if isinstance(urls, str) else urls
     seed = conn.execute("SELECT 1 FROM esr_reads WHERE source=? AND status='ok'",
                         (region,)).fetchone() is None
-    try:
-        raw = client.get_bytes(url, FEED, "list-" + region)
-    except FetchError as e:
-        _gap(conn, today, "{0}: {1}".format(esr.PARLIAMENTS[region], str(e.cause)[:120]))
-        _read(conn, region, today, 0, "failed: " + str(e.cause)[:80])
+    bills, failed = [], None
+    for i, url in enumerate(urls):
+        try:
+            raw = client.get_bytes(url, FEED, "list-" + region + ("-{0}".format(i + 1) if i else ""))
+        except FetchError as e:
+            failed = e
+            break
+        bills += PARSERS[region](decode(raw))
+    if failed is not None:
+        # One file of several may already be in hand: it is stored, and the
+        # gap says the rest was not read.
+        _gap(conn, today, "{0}: {1}".format(esr.PARLIAMENTS[region], str(failed.cause)[:120]))
+        for b in bills:
+            store_bill(conn, tax, region, b, today, seed)
+        _read(conn, region, today, len(bills), "failed: " + str(failed.cause)[:80])
         conn.commit()
-        return 0, 0, 1
-    bills = PARSERS[region](decode(raw))
+        return len(bills), 0, 1
     if not bills:
         _gap(conn, today, "{0}: the list parsed to no bills (page changed shape?)".format(
             esr.PARLIAMENTS[region]))

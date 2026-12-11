@@ -23,6 +23,8 @@ routes:
   - {host: web.diputados.gob.mx, country: mx}     # Chamber site: geo, 10 Dec 2026 recheck
   - {host: congresodurango.gob.mx, country: mx}   # Wordfence geo block
   - {host: periodicooficial.puebla.gob.mx, country: mx}
+  # Spain
+  - {host: legebiltzarra.eus, country: es}        # Parlamento Vasco: no answer from the UK, real pages from a Spanish exit (10 Dec 2026)
   # Italy
   - {host: consiglio.regione.abruzzo.it, country: it}
 

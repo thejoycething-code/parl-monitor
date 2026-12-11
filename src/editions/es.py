@@ -431,7 +431,7 @@ def regional_coverage(conn, since, until):
                          sum(r[1] for r in other),
                          ", ".join("{0} {1}".format(r[1], esr.PARLIAMENTS.get(r[0], r[0])) for r in other)))
     lines.append("No list of bills is read for Madrid, Navarra and Galicia (bot checks), Murcia and "
-                 "Extremadura (robots.txt), País Vasco, Illes Balears and Aragón (no answer), "
+                 "Extremadura (robots.txt), Illes Balears and Aragón (no answer), "
                  "Cataluña (its open-data page fails) or Castilla y León, Castilla-La Mancha and Asturias (no "
                  "list to read): their laws arrive through the BOE "
                  "([scope]({0}docs/spain-regions-scope.md)).".format(ce.REPO))

@@ -61,12 +61,12 @@ what we can read. "Bills" means a machine-readable list of bills in passage.
 | 4 | Comunitat Valenciana, Corts Valencianes | 5.3 | `/ca-va/activitat/iniciative` (newest first, BOC number and date) | HTML (Drupal), titles in **Valencian** only; `/es/` paths 404 | allows | 200; 10 bills on page 1 | **yes** (`vc`, lang `ca`, classified with taxonomy-ca since 12 October 2026) |
 | 5 | Galicia, Parlamento de Galicia | 2.7 | none reachable | | 403 | **Akamai 403** on every path | no |
 | 6 | Castilla y León, Cortes de Castilla y León | 2.4 | `/Participa/ParticipaIniciativasLegislativas` (bills open to comment) | HTML; entries are HTML comments while none are open | allows (except agendas, RSS) | 200; "no hay ningún Proyecto de Ley en tramitación" | no: no list while none are open (XII legislature new) |
-| 7 | País Vasco, Parlamento Vasco (legebiltzarra.eus) | 2.2 | | bilingual site | unknown | **no answer** (connect timeout, both hosts) | no |
+| 7 | País Vasco, Parlamento Vasco (legebiltzarra.eus) | 2.2 | its Open Data page, `/portal/es/transparencia/open-data`: one XML file per type of initiative of the legislature | XML (ISO-8859-1), titles in Spanish | `Disallow: /` but for five named crawlers (read 10 December 2026; robots.txt is not obeyed in this project since 7 December, docs/robots-runtime.md) | **no answer**; full pages through the Spanish in-country route | **yes** (`pv`, 11 December 2026) |
 | 8 | Canarias, Parlamento de Canarias | 2.3 | `/leyes/` ("Leyes en tramitación"), one list per type | HTML | **Crawl-delay 3**; disallows `/api/`, `/api2/` | 200; 12 bills (1 decree-law, 4 government, 7 members') | **yes** (`cn`), 3 s apart |
 | 9 | Castilla-La Mancha, Cortes de Castilla-La Mancha | 2.1 | `/index.php/iniciativas` | HTML, no bill list found | allows | 200 | no: no list to read |
 | 10 | Murcia, Asamblea Regional | 1.6 | | | **`Disallow: /`** ("bloqueo total de rastreadores") | 200 | no: robots.txt |
 | 11 | Aragón, Cortes de Aragón | 1.35 | `bases.cortesaragon.es/bases/tramitacion.nsf` (Domino views) | HTML | main site allows; bases host unknown | main 200, **bases host no answer** | no |
-| 12 | Illes Balears, Parlament | 1.2 | | Catalan and Spanish | unknown | **no answer** | no |
+| 12 | Illes Balears, Parlament | 1.2 | | Catalan and Spanish | unknown | **no answer**, nor through the Spanish route (10 December 2026) | no. The Govern's catalogue (opendatacataleg) has only election tables; the BOIB publishes laws made, which the BOE layer already has |
 | 13 | Extremadura, Asamblea | 1.05 | | | **`Disallow: /`**, Crawl-delay 60 | 200 | no: robots.txt |
 | 14 | Asturias, Junta General | 1.0 | "Leyes en trámite" (rendered by script, empty in the HTML); `WSAgora.xml` (6.4 MB, members and groups only); bulletins RSS (PDFs) | | allows (blocks ClaudeBot, not us; we never use that agent) | 200 | no: no bill list in the HTML |
 | 15 | Navarra, Parlamento de Navarra | 0.68 | none reachable | | 403 | **Cloudflare challenge** ("Just a moment...") | no: bot check |
@@ -74,12 +74,32 @@ what we can read. "Bills" means a machine-readable list of bills in passage.
 | 17 | La Rioja, Parlamento de La Rioja | 0.32 | `/actividad-parlamentaria/proyectos-de-ley` (government bills, status and entry date) | HTML (Plone) | allows | 200; 20 bills (2 in passage); the proposiciones page is empty and `/iniciativas/ppl` is 404 | **yes** (`ri`), government bills only |
 
 **All seventeen** get their laws and decree-laws from the BOE layer.
-**Five** add bills in passage (four classified in Spanish, the Corts
+**Six** add bills in passage (five classified in Spanish, the Corts
 Valencianes in Catalan/Valencian with `config/taxonomy-ca.yaml`). Votes: Andalucía offers a "Sentido del voto" RSS, which
 answered with an HTML page, not a feed; no regional parliament reached gives
 per-member roll calls in a machine-readable form. Members: Asturias'
 `WSAgora.xml` and Canarias' open-data portal list deputies (not collected:
 no vote to join them to).
+
+### The Parlamento Vasco (11 December 2026)
+
+www.legebiltzarra.eus gives the UK no answer at all; through a Spanish exit
+it serves ordinary pages with no challenge, so it is in
+`config/geo_routes.yaml`. Some exits are dropped mid-handshake (three of nine
+tries), which the usual retries mostly absorb (one read of the four files on 11
+December needed several); a run without `GEO_PROXY_ES` set
+gets its gap line as before.
+
+- **Bills:** four XML files (proyectos de ley, the budgets, proposiciones de
+  ley, popular initiatives), 28 bills since 2024: 6 in passage, 17 laws, 5
+  rejected. None is on our ground by title today.
+- **Agenda:** `/agenda/c_agenda_enadelante.html` lists every sitting
+  convened and the plenary days programmed to March, with a page per sitting
+  that has an order of the day. On 11 December: 11 sittings and 22 items to 4
+  February, read in two and a half minutes. A few points are written in Basque
+  only and cannot be classified.
+- The same Open Data page has proposiciones no de ley, questions and the
+  plenary and committee records. Not read.
 
 ### Canarias' open data (not read)
 
@@ -109,7 +129,7 @@ opendata@parcan.es (Waiting on Chris).
   twice, budgets, fiscal measures, tourism taxes twice, a Down syndrome care
   unit, cultural heritage): all 10 classified, 0 on our ground.
 - **Not reached at all:** Cataluña (Catalan; site reachable, list in Catalan
-  and the open-data page failing), the País Vasco and the Illes Balears (no
+  and the open-data page failing), the Illes Balears (no
   answer), Galicia (Akamai). Their laws arrive in Spanish through the BOE.
 - The Catalan/Valencian term list (proposal below, applied 12 October 2026)
   will serve Cataluña's and the Illes Balears' lists too once they can be
@@ -243,7 +263,7 @@ Shared files touched: `src/db.py` (three table names and one
 4. Castilla y León's open-comment list when bills open; Asturias' bulletins
    (PDF) if a list never appears.
 5. Re-probe from GitHub's runners the hosts that did not answer the laptop
-   (País Vasco, Illes Balears, Aragón's tramitación base): a `probe-hosts`
+   (Illes Balears, Aragón's tramitación base): a `probe-hosts`
    run, not a collector.
 
 ## Waiting on Chris
@@ -259,7 +279,7 @@ Shared files touched: `src/db.py` (three table names and one
   bills in passage there matter before their laws reach the BOE.
 - **Murcia, Extremadura:** robots.txt disallows everything; a request to each
   parliament would be needed.
-- **País Vasco, Illes Balears, Aragón's base:** no answer from the laptop; a
+- **Illes Balears, Aragón's base:** no answer from the laptop; a
   GitHub probe run would tell whether they refuse UK connections.
 
 ## Forward agenda (regional_agenda, 16 October 2026)
@@ -293,7 +313,7 @@ gaps, 56 requests, 83 seconds** (Canarias' 3 s crawl delay is a third of it).
 | cm | Castilla-La Mancha | the agenda tab is an iframe of `/web2/paginas/calendario.php` | | | `Disallow: /web2/paginas/` | blocked |
 | mc | Murcia | | | | `Disallow: /` | blocked |
 | ex | Extremadura | | | | `Disallow: /` (Crawl-delay 60) | blocked |
-| pv | País Vasco | | | | no answer (connect timeout, 12 and 16 October) | no route |
+| pv | País Vasco (11 December 2026) | `/agenda/c_agenda_enadelante.html` and each sitting's page, through the Spanish route | HTML | the sittings convened, plenary days to March | `Disallow: /` (not obeyed since 7 December) | 11 sittings, 22 items |
 | ib | Illes Balears | | | | no answer (connect timeout, 12 and 16 October) | no route |
 | ri | La Rioja | plenary calendar `.../calendario-de-sesiones-plenarias-...-2026` is an encrypted PDF; the sessions iCal export (`ics_view`) answers 500; session pages list attendance only; `/agenda/RSS` mixes past sessions and institutional events | | | allows | no route |
 
@@ -332,8 +352,8 @@ What was tried for the regions not read:
   which robots.txt disallows. The BOCCLM bulletins publish convocations
   only after the fact.
 - **Murcia, Extremadura:** robots.txt disallows everything.
-- **País Vasco, Illes Balears:** no TCP answer from the laptop on either day,
-  `www.` and bare hosts. Same re-probe from GitHub as for the past layer
+- **Illes Balears:** no TCP answer from the laptop on either day, `www.` and
+  bare hosts, nor through the Spanish route on 10 December. Same re-probe from GitHub as for the past layer
   (phase list, item 5).
 - **La Rioja:** routes above; worth a re-check of `ics_view` (a 500 may be
   transient) and of whether future sittings ever appear in the sessions
