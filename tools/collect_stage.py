@@ -103,6 +103,16 @@ def clone_copy(src, dest):
     shutil.copy2(src, dest)
 
 
+def same_file(a, b):
+    """The same size and, to the nanosecond, the same time of writing: a clone
+    (cp -c) keeps both, so `b` is the copy of `a` an earlier save made."""
+    try:
+        x, y = os.stat(a), os.stat(b)
+    except OSError:
+        return False
+    return x.st_size == y.st_size and x.st_mtime_ns == y.st_mtime_ns
+
+
 # --- collect phase -------------------------------------------------------------
 
 def begin(db=None, mark=None, log=print):
@@ -327,6 +337,8 @@ def save(folder=None, db=None, log=print):
                 src = os.path.join(folder, sid + ".raw", rel)
                 if os.path.exists(src):
                     dest = os.path.join(RAW, rel)
+                    if same_file(src, dest):
+                        continue        # a save cut short put it there already
                     if os.path.exists(dest):
                         os.remove(dest)
                     clone_copy(src, dest)

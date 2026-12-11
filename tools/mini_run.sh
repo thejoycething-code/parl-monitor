@@ -230,7 +230,7 @@ fi
 #     files) is staged in ~/runner/collect-stage/<job>/. Nothing is
 #     committed or published from the lane.
 #   SAVE: then this run carries on as a writer with COLLECT_PHASE=save and
-#     JOB_TIMEOUT=COLLECT_SAVE_TIMEOUT (2700 s): the lock, the latest store,
+#     JOB_TIMEOUT=COLLECT_SAVE_TIMEOUT (5400 s): the lock, the latest store,
 #     and tools/collect_save.sh in place of the job: merge every staged
 #     change, publish the raw archive and the store, commit. Minutes under
 #     the lock instead of hours.
@@ -321,7 +321,10 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         export COLLECT_RC
         export COLLECT_PHASE=save
         export COLLECT_JOB_TIMEOUT="$JOB_TIMEOUT"
-        JOB_TIMEOUT="${COLLECT_SAVE_TIMEOUT:-2700}"
+        # Ninety minutes, not 45 (11 December 2026): a save with tens of thousands
+        # of raw files to place was killed at 2,700 s as its store uploaded, and
+        # the next, with the same files and more, would have been too.
+        JOB_TIMEOUT="${COLLECT_SAVE_TIMEOUT:-5400}"
         export JOB_TIMEOUT
         echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) mini_run $JOB: save phase (JOB_TIMEOUT ${JOB_TIMEOUT}s)" ;;
     esac
