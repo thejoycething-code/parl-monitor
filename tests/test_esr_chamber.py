@@ -81,6 +81,37 @@ class Reader(unittest.TestCase):
         ch.store_doc(c, "ct", "ct:1", "2026-01-01", "u", ["El senyor X: res."])
         self.assertTrue(c.done("ct:1"))
 
+    def test_galician_heads_and_months(self):
+        from src import esr_diario
+        turns = esr_diario.turns(["O señor PRESIDENTE: Bos días.", "A señora PRESAS BERGANTIÑOS: Falamos do aborto."])
+        self.assertEqual([(t["speaker"], t["role"]) for t in turns],
+                         [("PRESIDENTE", "chair"), ("PRESAS BERGANTIÑOS", "member")])
+        self.assertEqual(esr_diario.first_date("Sesión do 6 de maio de 2025"), "2025-05-06")
+
+    def test_cantabria_sidebar_pdfs_are_not_the_diario(self):
+        page = ('<a href="/sites/default/files/Subsidiariedad.pdf">s</a><a href="/sites/default/files/Guia%20SBAD.pdf">g'
+                '</a><a href="/sites/default/files/DSPC-11-050-1.pdf">d</a>')
+        self.assertEqual(ch.pdf_links(page, "https://parlamento-cantabria.es/x"),
+                         ["https://parlamento-cantabria.es/sites/default/files/DSPC-11-050-1.pdf"])
+
+    def test_galicia_falls_back_to_an_older_capture(self):
+        base = "https://www.parlamentodeagalicia.es/sitios/web/BibliotecaDiarioSesions/D120002.pdf"
+        caps = ch.ga_captures([("20250101000000", base), ("20240422085538", base)])
+        self.assertEqual(len(caps["ga:D120002"]), 2)
+        self.assertIn("20250101000000id_", caps["ga:D120002"][0])
+
+    def test_a_reread_corrects_old_dates(self):
+        from src import chamber_store as cs
+        c = self.ctx(None)
+        self.conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, date, chamber, text) VALUES "
+                          "('cb:1#9','cb:1','2013-04-29','cb','x')")
+        cs.mark_read(self.conn, ch.CC, "cb:1", "speeches", "2013-04-29", None, 1, 1, 10, "2026-12-10")
+        self.assertFalse(c.done("cb:1"))
+        ch.store_doc(c, "cb", "cb:1", "2026-11-03", "u", ["nada"])
+        self.assertEqual(self.conn.execute("SELECT date FROM esr_speeches WHERE speech_id='cb:1#9'").fetchone()[0],
+                         "2026-11-03")
+        self.assertTrue(c.done("cb:1"))
+
     def test_canarias_stores_on_our_ground_only_and_never_twice(self):
         doc = json.loads(text("cn-transcripts.json"))[0]
         doc["parrafos"].append({"orden": 9, "n_linea": 9999, "texto": "La señora GONZÁLEZ PÉREZ: Pedimos "
