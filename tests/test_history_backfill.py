@@ -660,6 +660,30 @@ class AutoDrainTests(unittest.TestCase):
         hb.record(conn, it, it.periods[0], "partial", 3, 1, "[breaker] host closed for this run")
         self.assertNotIn(("it", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
 
+    def test_a_stuck_period_no_longer_holds_back_its_plan(self):
+        # 11 December 2026: Belgium's leg-55-od2 waited from 14 November
+        # behind leg-55, refused every night, which closed the host first.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        pl = plans[("pl", "votes")]
+        for _ in range(3):
+            hb.record(conn, pl, pl.periods[0], "failed", 1, 1, "[gap] host x closed for this run")
+        hb.record(conn, pl, pl.periods[1], "partial", 0, 1, "stopped by the time budget")
+        for _ in range(2):
+            hb.record(conn, pl, pl.periods[1], "partial", 0, 1, "stopped by the time budget")
+        self.assertIn(("pl", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
+        rows = hb.progress(conn)
+        left = hb.due(pl, "2010-01-01", rows)
+        self.assertEqual([p.label for p in left], ["a", "b"])
+        self.assertEqual([p.label for p in hb.without_stuck(left, pl, rows, env={"HB_SKIP_STUCK": "3"})], ["b"])
+        self.assertEqual([p.label for p in hb.without_stuck(left, pl, rows, env={})], ["a", "b"])
+        # Every owed period stuck: the plan is left out.
+        for _ in range(3):
+            hb.record(conn, pl, pl.periods[1], "failed", 1, 1, "[breaker] host closed")
+        self.assertNotIn(("pl", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
+
     def test_a_yield_stops_the_plan_and_is_not_counted(self):
         conn = sqlite3.connect(":memory:")
         hb.ensure_schema(conn)

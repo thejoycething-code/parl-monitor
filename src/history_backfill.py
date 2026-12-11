@@ -316,6 +316,28 @@ def record(conn, plan, period, status, exit_code, seconds, note, now=None, count
         base_s=RECORD_BACKOFF_S, log=print)
 
 
+SKIP_STUCK_ENV = "HB_SKIP_STUCK"
+
+
+def stuck(row, max_runs):
+    """A period the nightly drain stops asking: its last run failed or a host
+    refused it, and it has run max_runs times already."""
+    if not row or (row.get("runs") or 0) < max_runs:
+        return False
+    return row.get("status") == "failed" or bool(REFUSED.search(row.get("note") or ""))
+
+
+def without_stuck(periods, plan, rows, env=None):
+    """HB_SKIP_STUCK=<n> (set by HB_PLANS=auto, 11 December 2026): leave out
+    the periods stuck after n runs, so a refused period no longer closes the
+    host before the plan's other periods are reached (Belgium's questions
+    leg-55-od2 waited from 14 November behind leg-55, refused each night)."""
+    n = (os.environ if env is None else env).get(SKIP_STUCK_ENV, "").strip()
+    if not n.isdigit():
+        return periods
+    return [p for p in periods if not stuck(rows.get((plan.cc, plan.kind, p.label)), int(n))]
+
+
 def due(plan, since, done_rows):
     """The plan's periods still to do: those reaching back to `since` or later
     and not done, in the plan's order (newest first)."""
@@ -479,7 +501,7 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
                                                  plan.quiet_hours[1], plan.note))
         return EXIT_OK
     before = progress(conn, plan.cc, plan.kind)
-    todo = only_periods(redo_periods(plan, since) or due(plan, since, before))
+    todo = only_periods(redo_periods(plan, since) or without_stuck(due(plan, since, before), plan, before))
     log("{0} {1}: {2} period(s) due back to {3} ({4}); {5} min, {6:.1f} s between requests "
         "to a host at least".format(plan.cc, plan.kind, len(todo), since, plan.source, minutes,
                                     plan.interval()))
