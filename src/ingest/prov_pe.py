@@ -163,7 +163,9 @@ def get_pdf(ctx, entry, slug):
     except (Unreadable, OSError, ValueError) as exc:
         ctx.gap("{0} (Common Crawl): {1}".format(entry["url"], exc))
         return None
-    if hashlib.sha256(body).hexdigest() != cc["sha256"]:
+    # The listed sums were taken of the files without the line end after %%EOF
+    # (11 December 2026: 24 of the 32 were refused for that alone).
+    if cc["sha256"] not in (hashlib.sha256(body).hexdigest(), hashlib.sha256(body.rstrip(b"\r\n")).hexdigest()):
         ctx.gap("{0} (Common Crawl): body does not match the listed sha256".format(entry["url"]))
         return None
     ctx.client.archive(body, ctx.raw_feed, slug)

@@ -50,7 +50,9 @@ from src import prov_names as pn
 ROLES = os.path.join(os.path.dirname(__file__), "..", "..", "config", "prov_pe_roles.yaml")
 
 _HEAD = re.compile(r"^[ \t]*(Yeas|Nays)[ \t]*\((\d{1,2})\)[ \t]*$", re.M | re.I)
-_PAGE_LINE = re.compile(r"^(?:JOURNAL\s+OF\s+THE\s+LEGISLATIVE\s+ASSEMBLY|\d{1,4}|"
+# "=====PAGE" is what prov_fetch.pdf_text puts between pages: a list of names
+# runs on over it ("Yeas (18)" at the foot of a page, 22 November 2018).
+_PAGE_LINE = re.compile(r"^(?:=====PAGE|JOURNAL\s+OF\s+THE\s+LEGISLATIVE\s+ASSEMBLY|\d{1,4}|"
                         r"(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+\d{1,2}\s+[A-Z]+,?\s+\d{4})$", re.I)
 _ENTRY = re.compile(r"^(?:Hon\.\s+)?(?:Dr\.\s+|Mr\.\s+|Mrs\.\s+|Ms\.\s+)?"
                     r"(?:(?:Hon\.\s+)?(?:Premier|Leader\s+of\s+the\s+(?:Opposition|Third\s+Party)|"
@@ -279,21 +281,22 @@ class JournalResolver:
 
 
 def parse_date(text):
+    # "LEDNESDAY, 10 JULY 2019" is the Journal's own misprint.
     head = (text or "")[:600]
-    m = re.search(r"\b(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+(\d{1,2})\s+([A-Z]+),?\s+(\d{4})",
+    m = re.search(r"\b(?:MONDAY|TUESDAY|[WL]EDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+(\d{1,2})\s+([A-Z]+),?\s+(\d{4})",
                   head, re.I)
-    if not m:
-        # "TUESDAY, NOVEMBER 17 2015"
-        m2 = re.search(r"\b(?:MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+([A-Z]+)\s+(\d{1,2}),?\s+(\d{4})",
-                       head, re.I)
-        if not m2:
-            return None
-        class _M:
-            def group(self, i, _g=(None, m2.group(2), m2.group(1), m2.group(3))):
-                return _g[i]
-        m = _M()
+    # "TUESDAY, NOVEMBER 17 2015". Whichever form the page prints first is the
+    # sitting's: "Journals for Friday, 27 November, 2015 were adopted" follows it.
+    m2 = re.search(r"\b(?:MONDAY|TUESDAY|[WL]EDNESDAY|THURSDAY|FRIDAY|SATURDAY),?\s+([A-Z]+)\s+(\d{1,2}),?\s+(\d{4})",
+                   head, re.I)
+    if m2 and (not m or m2.start() < m.start()):
+        day, month, year = m2.group(2), m2.group(1), m2.group(3)
+    elif m:
+        day, month, year = m.group(1), m.group(2), m.group(3)
+    else:
+        return None
     months = ("january", "february", "march", "april", "may", "june", "july", "august", "september",
               "october", "november", "december")
-    if m.group(2).lower() not in months:
+    if month.lower() not in months:
         return None
-    return datetime.date(int(m.group(3)), months.index(m.group(2).lower()) + 1, int(m.group(1))).isoformat()
+    return datetime.date(int(year), months.index(month.lower()) + 1, int(day)).isoformat()
