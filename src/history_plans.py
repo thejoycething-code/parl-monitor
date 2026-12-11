@@ -169,7 +169,13 @@ VOTES = [
          periods=terms("fr_rollcalls.py", "--legislature", [(16, "2022-06-22", "2024-06-09", 6),
                                                             (15, "2017-06-21", "2022-06-21", 4),
                                                             (14, "2012-06-20", "2017-06-20", 4)],
-                       budget=False),
+                       budget=False)
+         # The Senate's database dump holds 5,015 scrutins from October 2006; the weekly
+         # keeps the 2024-25 session on, and the store had none before October 2023 (11
+         # December 2026). One 16 MB download, so no time budget.
+         + (Period("senat-2006", "2006-10-04", "2023-10-01",
+                   ("tools/fr_senat.py", "--force", "--first-session", "2006"), 5,
+                   hosts=("data.senat.fr",)),),
          hosts=("data.assemblee-nationale.fr",)),
     Plan("nl", "votes", "ready", "Tweede Kamer OData: Besluit/Stemming from a date",
          "2008-09-09",
