@@ -155,7 +155,8 @@ def parse_mandates(doc):
         if not v("sen") or not v("start"):
             continue
         given, s1, s2 = v("given"), v("s1"), v("s2")
-        out.append({"member_key": "S-" + v("sen"), "source_id": v("sen"),
+        sen = cl_store.senate_id(v("sen"))
+        out.append({"member_key": "S-" + sen, "source_id": sen,
                     "name": " ".join(x for x in (given, s1, s2) if x) or v("name"),
                     "given": given, "surname1": s1, "surname2": s2,
                     "start": v("start")[:10], "end": v("end")[:10]})
@@ -373,6 +374,8 @@ def main(argv=None):
         read = read_mandates(conn, GuardedClient(client, FEED), datetime.date.today().isoformat())
         if read is not None:
             moved, held, left = relink(conn, *read)
+            print("cl-senate-wayback: {0} vote(s) given a senator's one id".format(
+                cl_store.one_senate_id(conn)))
             print("cl-senate-wayback: {0} vote(s) moved from a printed name to the senator; {1} "
                   "left, the vote holding that senator already; {2} name(s) matched to none{3}"
                   .format(moved, held, len(left), ": " + "; ".join(left) if left else ""))

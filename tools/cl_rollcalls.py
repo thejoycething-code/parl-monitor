@@ -424,6 +424,7 @@ def parse_senadores_vigentes(raw):
         pid = _s(s, "PARLID")
         if not pid:
             continue
+        pid = cl_store.senate_id(pid)
         given, s1, s2 = _s(s, "PARLNOMBRE"), _s(s, "PARLAPELLIDOPATERNO"), \
             _s(s, "PARLAPELLIDOMATERNO")
         out.append({"member_key": "S-" + pid, "source_id": pid,
@@ -664,7 +665,7 @@ def parse_bcn_senators(doc):
     for b in (doc.get("results") or {}).get("bindings") or []:
         def v(k):
             return squash((b.get(k) or {}).get("value") or "")
-        pid = v("sen")
+        pid = cl_store.senate_id(v("sen")) if v("sen") else None
         if not pid or pid in seen:
             continue
         seen.add(pid)
@@ -1039,6 +1040,7 @@ def main(argv=None):
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
     senators = []
+    cl_store.one_senate_id(conn)
     if not args.no_members:
         nd, ns, senators, g = pull_members(conn, client, today)
         gaps += g

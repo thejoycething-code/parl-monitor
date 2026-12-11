@@ -40,7 +40,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db  # noqa: E402
+from src import cl_store, db  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "cl-bcn"
@@ -81,6 +81,7 @@ def parse(doc):
         start = _iso((b.get("start") or {}).get("value"))
         if not sen or not party:
             continue
+        sen = cl_store.senate_id(str(sen).strip())
         if not start:
             undated += 1
             continue

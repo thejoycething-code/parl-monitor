@@ -81,6 +81,29 @@ class RelinkTests(unittest.TestCase):
             ("senado-2", "S-1219"), ("senado-2", "S-?aravena a., carmen gloria")])
 
 
+class OneIdTests(unittest.TestCase):
+    def test_a_senator_with_two_ids_is_read_under_the_senates(self):
+        row = {k: {"value": v} for k, v in (("sen", "1264"), ("start", "2026-03-11"),
+                                            ("given", "Andrés"), ("s1", "Longton"), ("s2", "Herrera"))}
+        doc = {"results": {"bindings": [row]}}
+        self.assertEqual(w.parse_mandates(doc)[0]["member_key"], "S-1512")
+        self.assertEqual(clr.parse_bcn_senators(doc)[0]["member_key"], "S-1512")
+
+    def test_votes_under_the_other_id_move_unless_the_vote_holds_both(self):
+        conn = cl_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        for k in ("S-1264", "S-1512"):
+            clr.store_member(conn, {"member_key": k, "name": "Andrés Longton Herrera"}, "senado",
+                             "2026-11-19")
+        for div, k in (("d1", "S-1264"), ("d1", "S-1512"), ("d2", "S-1264")):
+            conn.execute("INSERT INTO cl_votes (division_key, member_key, position) "
+                         "VALUES (?,?,'Si')", (div, k))
+        self.assertEqual(cl_store.one_senate_id(conn), 1)
+        self.assertEqual(cl_store.one_senate_id(conn), 0)
+        self.assertEqual(sorted(tuple(r) for r in conn.execute(
+            "SELECT division_key, member_key FROM cl_votes")),
+            [("d1", "S-1264"), ("d1", "S-1512"), ("d2", "S-1512")])
+
+
 class StoreTests(unittest.TestCase):
     def setUp(self):
         self.conn = cl_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
