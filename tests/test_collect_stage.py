@@ -135,8 +135,12 @@ class RoundTripTests(unittest.TestCase):
         # What the merge wrote, for the publish (only those shards export).
         names = json.load(open(os.path.join(self.stage_dir, ".tables")))
         self.assertTrue({"br_speeches", "source_runs", "_delta_applied"} <= set(names), names)
+        # And the raw folders it wrote into: all the publish looks at.
+        raw_folders = os.path.join(self.stage_dir, ".raw-folders")
+        self.assertEqual(open(raw_folders).read(), "2026-11-14")
         # Saving twice (a publish that failed, then a retry) changes nothing.
         self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertEqual(open(raw_folders).read(), "2026-11-14")
         conn = sqlite3.connect(self.writers.db)
         self.assertEqual(conn.execute("SELECT count(*) FROM br_speeches").fetchone()[0], 3)
         conn.close()

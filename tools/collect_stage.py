@@ -373,6 +373,10 @@ def save(folder=None, db=None, log=print):
     # (skipped) wrote nothing now.
     with open(os.path.join(folder, ".tables"), "w", encoding="utf-8") as handle:
         json.dump(sorted(names), handle)
+    # The raw folders these stages wrote into: all the publish need look at.
+    raw = {rel.split("/")[0] for r in stages for rel in r.get("raw", []) if "/" in rel}
+    with open(os.path.join(folder, ".raw-folders"), "w", encoding="utf-8") as handle:
+        handle.write(",".join(sorted(raw)))
     workflows = [r.get("workflow") for r in stages if r["id"] in applied and r.get("workflow")]
     with open(os.path.join(folder, ".workflow"), "w", encoding="utf-8") as handle:
         handle.write((workflows[-1] if workflows else "") + "\n")
