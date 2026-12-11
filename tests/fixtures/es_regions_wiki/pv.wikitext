@@ -1,0 +1,873 @@
+A continuación se detalla una relación de los '''parlamentarios de la {{versalita|xiii}} legislatura del [[Parlamento Vasco]]''', que se inició tras las [[elecciones al Parlamento Vasco de 2024]].
+
+Una vez celebradas, el reparto quedó de la siguiente manera:<center>
+{| class="wikitable  col4cen col5cen sortable mw-collapsible mw-collapsed"
+! colspan="2" |Grupo parlamentario
+!Electos/as
+!Fecha de constitución
+!{{Abreviatura|Esc.|Escaños}}
+|-
+| bgcolor="00D0B6" |
+|'''{{Abreviatura|EH Bildu|Grupo Parlamentario Euskal Herria Bildu}}'''
+|'''[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]''': 27
+|{{Fecha|14|5|2024}}
+|27
+|-
+| bgcolor="008000" |
+|'''{{Abreviatura|EA-NV|Grupo Parlamentario Euzko Abertzaleak-Nacionalistas Vascos}}'''
+|'''[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]''': 27
+|{{Fecha|14|5|2024}}
+|27
+|-
+| bgcolor="FF0000" |
+|'''{{Abreviatura|SV-ES|Grupo Parlamentario Socialistas Vascos-Euskal Sozialistak}}'''
+|'''[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]''': 12
+|{{Fecha|14|5|2024}}
+|12
+|-
+| bgcolor="#1e4b8f" |
+|'''{{Abreviatura|PV-ETP|Grupo Parlamentario Popular Vasco-Euskal Talde Popularra}}'''
+|'''[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]''': 7
+|{{Fecha|14|5|2024}}
+|7
+|-
+| bgcolor="000000" |
+|'''{{Abreviatura|Mixto-Sumar|Grupo Parlamentario Mixto-Sumar}}'''
+|[[Archivo:Logo Elkarrekin Sumar.svg|alt=Logo de Sumar|sinmarco|16x16px]] [[Sumar Euskadi|'''Sumar''']]: 1
+|{{Fecha|16|5|2024}}
+|1
+|-
+| bgcolor="000000" |
+|'''{{Abreviatura|Mixto-Vox|Grupo Parlamentario Mixto-Vox}}'''
+|[[Archivo:VOX logo.svg|alt=Logo de Vox|sinmarco|31x31px]] [[Vox (partido político)|'''Vox''']]: 1
+|{{Fecha|16|5|2024}}
+|1
+|}
+</center>
+Se nombran por orden alfabético y se especifica su grupo parlamentario, candidatura electoral, [[Circunscripción electoral|circunscripción]] por la que son parlamentarios y fecha de alta.<ref>{{Cita web|url=https://www.legebiltzarra.eus/comparla/c_comparla_alf_ACT.html|título=Parlamentarios y Órganos actuales|fechaacceso=2024-05-14|sitioweb=https://www.legebiltzarra.eus}}</ref>
+<center>
+{| class="wikitable col6cen col7cen sortable" style="font-size:83%; line-height:18px;"
+|+Parlamentarios/as activos/as de la {{versalita|xiii}} legislatura del [[Parlamento Vasco]]
+! align="center" |Nombre y apellidos
+! colspan="2" |Grupo parlamentario
+! colspan="2" align="center" |Candidatura
+! align="center" |[[Circunscripción electoral|Circunscripción]]
+!Alta
+!Observaciones
+|-
+|[[Aritz Abaroa Cantuariense|Abaroa Cantuariense, Aritz]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Jon Aiartza Zallo|Aiartza Zallo, Jon]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Eneko Andueza Lorenzo|Andueza Lorenzo, Eneko]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Alazne Arana Oyarbide|Arana Oyarbide, Alazne]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Markel Aranburu Bartau|Aranburu Bartau, Markel]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Lamia Arcas Nogales|Arcas Nogales, Lamia]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ikoitz Arrese Otegi|Arrese Otegi, Ikoitz]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Mikel Arruabarrena Azpitarte|Arruabarrena Azpitarte, Mikel]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Itxaso Asensio Curiel|Asensio Curiel, Itxaso]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|26|6|2024}}
+|''Sustituye a: [[Denis Itxaso Gonzalez|Itxaso Gonzalez, Denis]]''
+|-
+|[[Xabier Astigarraga Luque|Astigarraga Luque, Xabier]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Jon Andoni Atutxa Sainz|Atutxa Sainz, Jon Andoni]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Josu Aztiria Urtaran|Aztiria Urtaran, Josu]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ander Añibarro Maestre|Añibarro Maestre, Ander]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Xabier Barandiaran Irastorza|Barandiaran Irastorza, Xabier]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Naiara Bedialauneta Bilbao|Bedialauneta Bilbao, Naiara]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Edurne Benito Del Valle Fernandez|Benito Del Valle Fernandez, Edurne]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Lorea Bilbao Ibarra|Bilbao Ibarra, Lorea]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Eba Blanco De Angulo|Blanco De Angulo, Eba]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Pau Blasi Uribarri|Blasi Uribarri, Pau]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|11|9|2024}}
+|''Sustituye a: [[Nélida Santos Díaz|Santos Díaz, Nélida]]''
+|-
+|[[Estíbaliz Canto Llorente|Canto Llorente, Estíbaliz]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|25|6|2024}}
+|''Sustituye a: [[Javier Hurtado Domínguez|Hurtado Domínguez, Javier]]''
+|-
+|[[Patricia Campelo Martinez|Campelo Martinez, Patricia]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Susana Corcuera Leunda|Corcuera Leunda, Susana]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Javier De Andrés Guerra|de Andrés Guerra, Javier]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Joseba Díez Antxustegi|Díez Antxustegi, Joseba]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ainhoa Domaica Goñi|Domaica Goñi, Ainhoa]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Josune Escota Bisbal|Escota Bisbal, Josune]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Itxaso Etxebarria Astondoa|Etxebarria Astondoa, Itxaso]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Oihana Etxebarrieta Legrand|Etxebarrieta Legrand, Oihana]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Marijo Etxegoien Arzuaga|Etxegoien Arzuaga, Marijo]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1100.html|título=Etxegoien Arzuaga, Marijo|fechaacceso=2024-10-14|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|11|10|2024}}
+|''Sustituye a: [[María Eugenia Arrizabalaga Olaizola|Arrizabalaga Olaizola, María Eugenia]]''
+|-
+|[[Naiara Fernandez Madariaga|Fernandez Madariaga, Naiara]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Adrián Fernández Rivas|Fernández Rivas, Adrián]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|25|6|2024}}
+|''Sustituye a: [[María Jesús San José López|San José López, María Jesús]]''
+|-
+|[[Maria Arrate Gallastegui Oyarzabal|Gallastegui Oyarzabal, Maria Arrate]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Pazis García Ortega|García Ortega, Pazis]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|2|12|2024}}
+|''Sustituye a: [[Julen Arzuaga Gumuzio|Arzuaga Gumuzio, Julen]]''
+|-
+|[[Ima Garrastatxu Urbaneja|Garrastatxu Urbaneja, Ima]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Laura Garrido Knörr|Garrido Knörr, Laura]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ander Goikoetxea Arana|Goikoetxea Arana, Ander]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Xabier Goikuria Oiarbide|Goikuria Oiarbide, Xabier]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1108.html|título=Goikuria Oiarbide, Xabier|fechaacceso=2025-2-17|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|17|2|2025}}
+|''Sustituye a: [[Mikel Otero Gabirondo|Otero Gabirondo, Mikel]]''
+|-
+|[[Álvaro Gotxi García|Gotxi García, Álvaro]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Jon Hernández Hidalgo|Hernández Hidalgo, Jon]]
+| bgcolor="000000" |
+|Mixto-Sumar
+| bgcolor="E51C55" |
+|[[Archivo:Logo Elkarrekin Sumar.svg|alt=Logo de Sumar|sinmarco|16x16px]] [[Sumar Euskadi|Sumar]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Maitane Ipiñazar Miranda|Ipiñazar Miranda, Maitane]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Aroa Jilete González|Jilete González, Aroa]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Jorge Juez Ortiz|Juez Ortiz, Jorge]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|17|7|2024}}
+|''Sustituye a: [[Alberto Alonso Martín|Alonso Martín, Alberto]]''
+|-
+|[[Nerea Kortajarena Ibañez|Kortajarena Ibañez, Nerea]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Maider Lainez Lazcoz|Lainez Lazcoz, Maider]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|4|7|2024}}
+|''Sustituye a: [[Miguel Ángel Páez Escamendi|Páez Escamendi, Miguel Ángel]]''
+|-
+|[[Muriel Larrea Laso|Larrea Laso, Muriel]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Elena Lete Garcia|Lete Garcia, Elena]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Santiago López Céspedes|López Céspedes, Santiago]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1101.html|título=López Céspedes, Santiago|fechaacceso=2024-10-14|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|10|2024}}
+|''Sustituye a: [[Esther Martínez Fernández|Martínez Fernández, Esther]]''
+|-
+|[[Lore Martínez Axpe|Martínez Axpe, Lore]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[María Amaya Martínez Grisaleña|Martínez Grisaleña, María Amaya]]
+| bgcolor="000000" |
+|Mixto-Vox
+| bgcolor="#63BE21" |
+|[[Archivo:VOX logo.svg|alt=Logo de Vox|sinmarco|31x31px]] [[Vox (partido político)|Vox]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Garikoitz Mendizabal Etxeberria|Mendizabal Etxeberria, Garikoitz]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ana Morales Peral|Morales Peral, Ana]]
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Jonatan Moreno Carranza|Moreno Carranza, Jonatan]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Garikoitz Mujika Iriondo|Mujika Iriondo, Garikoitz]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Itziar Murua Uria|Murua Uria, Itziar]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Markel Olano Arrese|Olano Arrese, Markel]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Gorka Ortiz De Guinea Vea Murguia|Ortiz De Guinea Vea Murguia, Gorka]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ayem Oskoz Urrutikoetxea|Oskoz Urrutikoetxea, Ayem]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Pello Ochandiano|Otxandiano Kanpo, Pello]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Olatz Peon Ormazabal|Peon Ormazabal, Olatz]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Imanol Pradales Gil|Pradales Gil, Imanol]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Irina Rabalo Navarro|Rabalo Navarro, Irina]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ekain Rico Lezama|Rico Lezama, Ekain]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Arkaitz Rodríguez Torres|Rodriguez Torres, Arkaitz]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Pedro Sáez de Castillo García|Sáez de Castillo García, Pedro]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|2|7|2024}}
+|''Sustituye a: [[Nerea Melgosa Vega|Melgosa Vega, Nerea]]''
+|-
+|[[Eraitz Saez de Egilaz Ramos|Saez De Egilaz Ramos, Eraitz]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ibon San Saturnino Murua|San Saturnino Murua, Ibon]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Bakartxo Tejeria Otermin|Tejeria Otermin, Bakartxo]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Rebeka Ubera Aranzeta|Ubera Aranzeta, Rebeka]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Diana Urrea Herrera|Urrea Herrera, Diana]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Aitor Urrutia Oianguren|Urrutia Oianguren, Aitor]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Amancay Amets Villalba Eguiluz|Villalba Eguiluz, Amancay Amets]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Alaitz Zabala Zarate|Zabala Zarate, Alaitz]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Ainara Zelaia Markaida|Zelaia Markaida, Ainara]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1012_SM.html|título=Zelaia Markaida, Ainara|fechaacceso=2024-04-07|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|7|4|2025}}
+|''Sustituye a: [[Gorka Álvarez Martínez|Álvarez Martinez, Gorka]]''
+|-
+|[[Igor Zulaika Zurimendi|Zulaika Zurimendi, Igor]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|
+|-
+|[[Irune Zuluaga Zamalloa|Zuluaga Zamalloa, Irune]]
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|}
+</center><center>
+{| class="wikitable col6cen col7cen col8cen sortable" style="font-size:83%; line-height:18px;"
+|+Parlamentarios/as que causaron baja durante la {{versalita|xiii}} legislatura del [[Parlamento Vasco]]
+!Nombre y apellidos
+! colspan="2" |Grupo Parlamentario
+! colspan="2" |Candidatura
+![[Circunscripción electoral|Circunscripción]]
+!Alta
+!Baja
+!Observaciones
+|-
+|[[Alberto Alonso Martín|Alonso Martín, Alberto]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_971.html|título=Alonso Martín, Alberto|fechaacceso=2024-07-13|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|12|7|2024}}
+|''Sustituido por: [[Jorge Juez Ortiz|Juez Ortiz, Jorge]]''
+|-
+|[[Gorka Álvarez Martínez|Álvarez Martinez, Gorka]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_868_SM.html|título=Álvarez Martinez, Gorka|fechaacceso=2025-04-03|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|3|4|2025}}
+|''Sustituido por: [[Ainara Zelaia Markaida|Zelaia Markaida, Ainara]]''
+|-
+|[[Maria Eugenia Arrizabalaga Olaizola|Arrizabalaga Olaizola, Maria Eugenia]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_666.html|título=Arrizabalaga Olaizola, Maria Eugenia|fechaacceso=2024-10-11|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|10|10|2024}}
+|Sustituida por: [[Marijo Etxegoien Arzuaga|Etxegoien Arzuaga, Marijo]]
+|-
+|[[Julen Arzuaga Gumuzio|Arzuaga Gumuzio, Julen]]
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|30|11|2024}}
+|''Sustituido por: [[Pazis García Ortega|García Ortega, Pazis]]''
+|-
+|[[Javier Hurtado Domínguez|Hurtado Domínguez, Javier]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|25|6|2024}}
+|''Sustituido por: [[Estíbaliz Canto Llorente|Canto Llorente, Estíbaliz]]''
+|-
+|[[Denis Itxaso Gonzalez|Itxaso Gonzalez, Denis]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|25|6|2024}}
+|''Sustituido por: [[Itxaso Asensio Curiel|Asensio Curiel, Itxaso]]''
+|-
+|[[Esther Martínez Fernández|Martínez Fernández, Esther]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_576.html|título=Martínez Fernández, Esther|fechaacceso=2024-10-14|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="#1e4b8f" |
+|PV-ETP
+| bgcolor="#1e4b8f" |
+|[[Archivo:Logo_del_PP_(2022).svg|alt=Logo del Partido Popular. Versión 2022|24x24px]] [[Partido Popular|PP]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|11|10|2024}}
+|''Sustituida por: [[Santiago López Céspedes|López Céspedes, Santiago]]''
+|-
+|[[Nerea Melgosa Vega|Melgosa Vega, Nerea]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1030.html|título=Melgosa Vega, Nerea|fechaacceso=2024-07-01|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="008000" |
+|EA-NV
+| bgcolor="008000" |
+|[[Archivo:Logo_EAJ-PNV_(2012).png|alt=Logo EAJ-PNV|sinmarco|20x20px]] [[Partido Nacionalista Vasco|EAJ-PNV]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|1|7|2024}}
+|''Sustituida por: [[Pedro Sáez de Castillo García|Sáez de Castillo García, Pedro]]''
+|-
+|[[Mikel Otero Gabirondo|Otero Gabirondo, Mikel]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_840.html|título=Otero Gabirondo, Mikel|fechaacceso=2025-02-17|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="00D0B6" |
+|EH Bildu
+| bgcolor="00D0B6" |
+|[[Archivo:Icono_de_EH_Bildu_(2023).svg|alt=Logo de EH Bildu. Versión 2023|19x19px]] [[Euskal Herria Bildu|EH Bildu]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|16|2|2025}}
+|''Sustituido por: [[Xabier Goikuria Oiarbide|Goikuria Oiarbide, Xabier]]''
+|-
+|[[Miguel Ángel Páez Escamendi|Páez Escamendi, Miguel Ángel]]<ref>{{Cita web|url=https://www.legebiltzarra.eus/fichas/c_1059.html|título=Paez Escamendi, Miguel Angel|fechaacceso=2024-07-02|sitioweb=https://www.legebiltzarra.eus}}</ref>
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Guipúzcoa|Guipúzcoa]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|2|7|2024}}
+|''Sustituido por: [[Maider Lainez Lazcoz|Lainez Lazcoz, Maider]]''
+|-
+|[[María Jesús San José López|San José López, María Jesús]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Álava|Álava]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|25|6|2024}}
+|''Sustituida por: [[Adrián Fernández Rivas|Fernández Rivas, Adrián]]''
+|-
+|[[Nelida Santos Diaz|Santos Diaz, Nelida]]
+| bgcolor="FF0000" |
+|SV-ES
+| bgcolor="FF0000" |
+|[[Archivo:Logotipo_PSE-EE.svg|alt=Logotipo del Partido Socialista de Euskadi-Euskadiko Ezkerra|16x16px]] [[Partido Socialista de Euskadi-Euskadiko Ezkerra|PSE-EE]]
+|[[Circunscripción electoral de Vizcaya|Vizcaya]]
+|{{Fecha|14|5|2024}}
+|{{Fecha|10|9|2024}}
+|''Sustituida por: [[Pau Blasi Uribarri|Blasi Uribarri, Pau]]''
+|}
+{{Sucesión
+| título = [[Archivo:{{Wikidata|P94|crudo=sí|entidad=Q1253965}}|40px]]<br />Miembros [[Parlamento Vasco]]
+| período = XIII legislatura (2024-actualidad)
+| anterior = [[Anexo:Miembros Parlamento Vasco XII legislatura|XII legislatura]] <br /><small>(2020-2024)</small>
+| siguiente = [[Anexo:Miembros Parlamento Vasco XIV legislatura|XIV legislatura]]
+}}</center>
+== Referencias ==
+<references responsive="" />
+
+{{Control de autoridades}}
+[[Categoría:Diputados del Parlamento Vasco por legislatura]]

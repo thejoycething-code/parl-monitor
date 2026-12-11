@@ -1,0 +1,124 @@
+A continuación amósase a '''lista de deputados da [[XII Lexislatura do Parlamento de Galicia|XII Lexislatura]] do [[Parlamento de Galicia]]''', o conxunto de cargos electos que constitúen o Parlamento de Galicia logo dos resultados das [[eleccións ao Parlamento de Galicia de 2024]].<ref>{{Cita publicación periódica|url=https://www.xunta.gal/dog/Publicados/2024/20240117/AnuncioG0690-160124-0006_gl.html|título=RESOLUCIÓN do 16 de xaneiro de 2024 pola que se fan públicas as candidaturas presentadas nas xuntas electorais provinciais da Coruña, Lugo, Ourense e Pontevedra para as eleccións ao Parlamento de Galicia de 2024|data=17 de xaneiro de 2024|publicación=Diario Oficial de Galicia|número=12|páxinas=3836-3886|dataacceso=18-02-2024|issn=1130-9229}}</ref>
+
+== Deputados elixidos ==
+{| class="wikitable center" align=center border="0" width=100% cellspacing="5" cellpadding="5"
+|-
+| align="center" bgcolor="#bfcfff" colspan="5" | [[Eleccións ao Parlamento de Galicia de 2020|←]] '''Eleccións ao Parlamento de Galicia de 2024''' [[Eleccións ao Parlamento de Galicia de 2028|→]]<br>[[Ficheiro:Parlamento de Galicia.svg|alt=|100px]]<br><small>Deputados elixidos</small>
+|- bgcolor="#e6ecff"
+| align="center" width="12%"|
+| align="center" width="22%"|'''[[Circunscrición electoral da Coruña|A Coruña]]'''
+| align="center" width="22%"|'''[[Circunscrición electoral de Lugo|Lugo]]'''
+| align="center" width="22%"|'''[[Circunscrición electoral de Ourense|Ourense]]'''
+| align="center" width="22%"|'''[[Circunscrición electoral de Pontevedra|Pontevedra]]'''
+|-
+| align="center" bgcolor="#e6ecff" | [[Ficheiro:Logo PP Galicia 2019.png|centrado|50px]] <br />'''[[Partido Popular de Galicia|PP]]'''<br />(40 deputados)
+|
+* [[Diego Calvo]]
+* [[Paula Prado del Río]]
+* [[Ángeles Vázquez]]
+* [[Martina Aneiros Barros]]
+* [[Borja Verea]]
+* [[Ethel Vázquez]]
+* [[Fabiola García]]
+* [[Miguel Corgos]]
+* [[María Xesús Lorenzana]]
+* [[Gonzalo Trenor]]
+* [[Roberto Rodríguez Martínez]]
+* [[Carmen Pomar]]
+* [[Rubén Lorenzo Gómez]]
+|
+* [[Elena Candia]]
+* [[Javier Arias Fouz]]
+* [[Alfonso Villares Bermúdez]]
+* [[Cristina Sanz Arias]]
+* [[José Manuel Mato Díaz]]
+* [[Raquel Arias]]
+* [[José Manuel Balseiro]]
+* [[Enrique Barreiro Sánchez]]
+|
+* [[Elena Rivo|Elena Rivo López]]
+* [[Victoria Núñez López]]
+* [[José González Vázquez]]
+* [[Miguel Santalices]]
+* [[Gabriel Alén]]
+* [[Noelia Pérez López]]
+* [[Antonio Rodríguez Miranda]]
+* [[Marisol Díaz Mouteira]]
+|
+* '''[[Alfonso Rueda]]'''
+* [[Patricia García González]]
+* [[María Martínez Allegue]]
+* [[Román Rodríguez González]]
+* [[Julio García Comesaña]]
+* [[Alberto Pazos Couñago]]
+* [[Raúl Santamaría González]]
+* [[Marta Mariño Regueiro]]
+* [[Dolores Hermelo Piñeiro]]
+* [[María Deza Martínez]]
+* [[José Balseiros]]
+|-
+| align="center" bgcolor="#e6ecff" |[[Ficheiro:Bloque Nacionalista Galego.svg|40px|centrado]] <br />'''[[Bloque Nacionalista Galego|BNG]]'''<br />(25 deputados)
+|
+* '''[[Ana Pontón]]'''
+* [[Mercedes Queixas]]
+* [[Rosana Pérez]]
+* [[Ramón Fernández Alfonzo]]
+* [[Daniel Pérez López]]
+* [[Iria Carreira Pazos]]
+* [[Óscar Ínsua]]
+* [[Iria Taibo]]
+* [[Xosé Manuel Golpe]]
+|
+* [[Olalla Rodil]]
+* [[Daniel Castro García]]
+* [[Montserrat Valcárcel]]
+* [[Iago Suárez]]
+|
+* [[Noa Presas]]
+* [[Iago Tabarés]]
+* [[Sonia Vidal Lamas]]
+* [[Secundino Fernández]]
+|
+* [[Luís Bará]]
+* [[Montse Prado Cores]]
+* [[Alexandra Fernández Gómez]]
+* [[Paulo Ríos Santomé]]
+* [[Carmela González Iglesias]]
+* [[Cristina Fernández Davila]]
+* [[Brais Ruanova]]
+* [[Ariadna Fernández González]]
+|-
+| align="center" bgcolor="#e6ecff" | [[Ficheiro:Logo PSdeG.svg|50x50px|centrado]] <br />'''[[Partido dos Socialistas de Galicia|PSdeG-PSOE]]'''<br />(9 deputados)
+|
+* [[Patricia Iglesias Rey]]
+* [[Xulio Abalde]]
+* [[Silvia Longueira Castro]]
+|
+* '''[[Xosé Ramón Gómez Besteiro]]'''
+* [[Lara Méndez]]
+|
+* [[Carmen Rodríguez Dacosta]]
+|
+* [[Elena Espinosa]]
+* [[Carlos López Font]]
+* [[Paloma Castro Rey]]
+|-
+| align="center" bgcolor="#e6ecff" | [[Ficheiro:Logo Democracia Ourensana.png|50x50px|centrado]] <br />'''[[Democracia Ourensana]]'''<br />(1 deputado)
+|
+|
+|
+* [[Armando Ojea]]
+|}
+
+== Notas ==
+{{Listaref}}
+
+== Véxase tamén ==
+=== Outros artigos ===
+* [[Eleccións ao Parlamento de Galicia de 2024]]
+
+{{Xunta de Galicia}}
+{{Control de autoridades}}
+
+[[Categoría:Deputados da XII Lexislatura do Parlamento de Galicia| ]]
+[[Categoría:Listas de políticos de Galicia|Deputados]]

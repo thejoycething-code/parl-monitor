@@ -314,3 +314,54 @@ class OwnLists(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WikiRosters(unittest.TestCase):
+    """11 December 2026: the regions Wikidata left thin, from their Wikipedia articles (fixtures as fetched)."""
+
+    @staticmethod
+    def text(region):
+        import os
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "es_regions_wiki",
+                               region + ".wikitext"), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_asturias_drops_those_who_left(self):
+        rows = esm.parse_wiki_asturias(self.text("as"))
+        self.assertEqual(len(rows), 42)
+        names = {r["name"] for r in rows}
+        self.assertIn("Adrián Barbón", names)
+        self.assertNotIn("Concepción Saavedra", names)      # left 9 August 2023
+        self.assertEqual({r["party"] for r in rows if r["name"] == "Ovidio Zapico González"}, {"IU"})
+
+    def test_pais_vasco_active_table_given_name_first(self):
+        rows = esm.parse_wiki_pais_vasco(self.text("pv"))
+        self.assertEqual(len(rows), 75)
+        self.assertTrue(all(r["party"] for r in rows))
+        self.assertIn("Aritz Abaroa Cantuariense", {r["name"] for r in rows})
+
+    def test_galicia_and_navarra_elected_lists(self):
+        ga = esm.parse_wiki_galicia(self.text("ga"))
+        nc = esm.parse_wiki_navarra(self.text("nc"))
+        self.assertEqual((len(ga), len(nc)), (75, 50))
+        self.assertEqual(sum(1 for r in ga if r["party"] == "PP"), 40)
+        self.assertEqual(sum(1 for r in nc if r["party"] == "UPN"), 15)
+        self.assertIn("Marta Álvarez Alonso", {r["name"] for r in nc})
+
+    def test_short_article_falls_back_to_wikidata(self):
+        import tools.esr_members as tem
+
+        class Client:
+            def __init__(self):
+                self.asked = []
+
+            def get_json(self, url, feed, slug):
+                self.asked.append(slug)
+                if "wikidata" in slug:
+                    return {"results": {"bindings": []}}
+                return {"parse": {"wikitext": "== Diputados ==\n"}}
+
+        c = Client()
+        rows, source, _url, _floor = tem.read(c, "es-as")
+        self.assertEqual(source, "wikidata")
+        self.assertEqual(c.asked, ["es-as-eswiki", "es-as-wikidata"])

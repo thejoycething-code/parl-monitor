@@ -1,0 +1,650 @@
+{{Ficha de elección
+|lugar=[[Navarra]]
+|nombre_elección=Elecciones al Parlamento de Navarra de 2023
+|ancho = 53
+|tipo=[[Elecciones al Parlamento de Navarra|Autonómicas]]
+|fecha_elección=28 de mayo de 2023
+|endisputa=<small>'''[[Parlamento de Navarra]] para su [[XI legislatura de Navarra|XI legislatura]]'''</small>
+|endisputa2=50 [[Parlamento de Navarra|diputados]]
+|elección_anterior=Elecciones al Parlamento de Navarra de 2019
+|fecha_anterior=2019
+|siguiente_elección=Elecciones al Parlamento de Navarra de 2027
+|siguiente_fecha=2027
+|habitantes        = 664117<ref name="padron">{{cita publicación|autor1=Ministerio de Asuntos Económicos y Transformación Digital|autor2=Instituto Nacional de Estadística|título=Real Decreto 1037/2022, de 20 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2022.|publicación=[[Boletín Oficial del Estado]]|fecha=21 de diciembre de 2022|volumen=BOE-A-2022-21724|número=305|páginas=178928-178933|url=https://www.boe.es/boe/dias/2022/12/21/pdfs/BOE-A-2022-21724.pdf|fechaacceso=26 de febrero de 2023}}</ref>
+|registrados       = 518998
+|votantes          = 334493
+|participación     = 64.45
+|participación_ant = 72.18
+|nulos=4632
+|blancos=5860
+|válidos=329861
+|cargo=[[Archivo:Escudo de Navarra (Institucinal).svg|25px]]<br />[[Presidente del Gobierno de Navarra]]
+|predecesor=[[María Chivite]]
+|partido_predecesor=[[Archivo:Logo PSN-PSOE.svg|25px]] <small>[[Partido Socialista de Navarra|PSN-PSOE]]</small>
+|sucesor=[[María Chivite]]
+|partido_sucesor=[[Archivo:Logo PSN-PSOE.svg|25px]] <small>[[Partido Socialista de Navarra|PSN-PSOE]]</small>
+
+|imagen1=File:Logo_vertical_UPN_2017.png
+|color1=#2A52BE
+|líder1=[[José Javier Esparza Abaurrea|Javier Esparza]]
+|partido1=[[Unión del Pueblo Navarro|UPN]]
+|votos1=92392
+|escaños1_ant=15
+|porcentaje1=28.01
+|escaños1=15
+
+|imagen2=File:Logo PSN-PSOE.svg
+|color2=#FF0000
+|líder2=[[María Chivite]]
+|partido2=[[Partido Socialista de Navarra|PSN-PSOE]]
+|votos2=68247
+|votos2_ant=71838
+|porcentaje2=20.69
+|escaños2=11
+|escaños2_ant=11
+
+|imagen3=File:Icono de EH Bildu (2023).svg
+|color3={{Color político|EH Bildu}}
+|líder3=[[Laura Aznal Sagasti|Laura Aznal]]
+|partido3=[[Euskal Herria Bildu|EH Bildu]]
+|votos3=56535
+|votos3_ant=50631
+|porcentaje3=17.14
+|escaños3=9
+|escaños3_ant=7
+
+|imagen4=File:Geroa Bai (current isotype).svg
+|color4=#f75e42
+|líder4=[[Uxue Barkos]]
+|partido4=[[Geroa Bai|GBai]]<ref name="geroa bai" />
+|votos4=43660
+|votos4_ant=60323
+|porcentaje4=13.24
+|escaños4=7
+|escaños4_ant=9
+|partido1_coalición4=[[Geroa Socialverdes]]
+|partido2_coalición4=[[Partido Nacionalista Vasco]]
+|partido3_coalición4=[[Atarrabia Taldea]]
+
+|imagen5=Archivo:Logo PP Navarra 2022.svg|30x30px
+|color5 = {{Color político|PP}}
+|líder5=[[Javier García Jiménez|Javier García]]
+|partido5=[[Partido Popular de Navarra|PP]]
+|votos5=24019
+|votos5_ant=
+|porcentaje5=7.28
+|escaños5=3
+|escaños5_ant=2
+
+|imagen6=File:Imagotipo Contigo Navarra - Zurekin Nafarroa.png
+|color6=#9a568f
+|líder6=[[Begoña Alfaro García|Begoña Alfaro]]
+|partido6=[[Contigo Navarra-Zurekin Nafarroa|CN-ZN]]<ref name="contigo zurekin" />
+|votos6=20095
+|porcentaje6=6.09
+|escaños6=3
+|escaños6_ant=3
+|partido1_coalición6=[[Podemos Navarra|Podemos]]
+|partido2_coalición6=[[Izquierda Unida de Navarra|Izquierda Unida]]
+|partido3_coalición6=[[Batzarre]]
+|partido4_coalición6=[[Alianza Verde (España)|Alianza Verde]]
+|partido5_coalición6=[[Verdes Equo]]
+
+|imagen7=Archivo:VOX logo.svg
+|color7=#63BE21
+|líder7=[[Maite Nosti]]
+|partido7=[[Vox (partido político)|Vox]]
+|votos7=14197
+|votos7_ant=4546
+|porcentaje7=4.30
+|escaños7=2
+|escaños7_ant=0
+
+|diagrama_título=Reparto de escaños
+|diagrama_tamaño=300px
+|diagrama=File:NavarreParliamentDiagram2023.svg
+|leyenda1 = {{columnas}}{{leyenda|#2A52BE|color2=white|texto2=15|[[Unión del Pueblo Navarro|UPN]]}}{{leyenda|#FF0000|color2=white|texto2=11|[[Partido Socialista de Navarra|PSN-PSOE]]}}{{leyenda|#00AD8F|color2=white|texto2=9|[[EH Bildu]]}}{{leyenda|#F75E42|color2=white|texto2=7|[[Geroa Bai|GBai]]<small>  {{refn|group="nota"|{{Color box|#568203}} [[Geroa Socialverdes|GSB-GSV]] (3)<br>{{Color box|{{Color político|PNV}}}} [[Partido Nacionalista Vasco|EAJ-PNV]] (3)<br>{{Color box|#FFAA01}} [[Atarrabia Taldea|AA-AT]] (1)}}</small>}}{{nueva columna}}{{leyenda|{{Color político|PP}}|color2=white|texto2=3|[[Partido Popular de Navarra|PP]]}}{{leyenda|#9b5590|color2=white|texto2=3|[[Contigo Navarra-Zurekin Nafarroa|CN-ZN]]<small> {{refn|group="nota"|{{Color box|{{Color político|Podemos}}}} [[Podemos Navarra|Podemos]] (2)<br>{{Color box|{{Color político|IU}}}} [[Izquierda Unida de Navarra|IU]] (1)}}</small>}}{{leyenda|#63BE21|color2=white|texto2=2|[[Vox (partido político)|Vox]]<small> {{efn|group="nota"|{{Color box|{{Color político|Vox}}}} [[Vox (partido político)|Vox]] (1)<ref name="noadscritos1">{{cita noticia|url=https://parlamentodenavarra.es/es/noticias/la-mesa-designa-maite-nosti-parlamentaria-no-adscrita-y-declara-la-disoluci%C3%B3n-de-la-apf-de|título=La Mesa designa a Maite Nosti Parlamentaria no adscrita y declara la disolución de la A.P.F. de Vox|periódico=Parlamento de Navarra|fecha=13 de marzo de 2025|fechaacceso=10 de marzo de 2026}}</ref><br>{{Color box|{{Color político|Independiente}}}} [[Candidato independiente|Ind.]] (1)}}</small>}}{{final columnas}}
+
+|mapa_título = Mapa del resultado
+|mapa=|sinmarco
+|país=Navarra
+|mapa_subtítulo=
+
+|votos6_ant=16518|leyenda_mapa1=<center>{{Switcher
+| [[File:Elecciones Navarra 2023 por municipios.svg|250px]]
+| Mostrar resultados por municipio
+| [[File:Navarre foral election 2023 - results by region.svg|250px]]
+| Mostrar resultados por comarca
+| [[File:Navarre foral election 2023 - results by merindade.svg|250px]]
+| Mostrar resultados por merindad}}</center>}}
+
+Las '''elecciones al Parlamento de Navarra de 2023''' se celebraron el domingo 28 de mayo, durante las [[Elecciones autonómicas de España de 2023|elecciones autonómicas de dicho año]], de acuerdo con el decreto de convocatoria de elecciones dispuesto que se publicó en el ''[[Boletín Oficial de Navarra]]''. Se eligieron los 50 diputados de la XI legislatura del [[Parlamento de Navarra]] mediante un sistema proporcional ([[Sistema D'Hondt|método D'Hondt]]), sustituyendo los resultados de las [[Elecciones al Parlamento de Navarra de 2019|elecciones de 2019]].
+
+== Candidaturas ==
+{{AP|Anexo:Candidaturas para las elecciones al Parlamento de Navarra de 2023}}
+A continuación se muestra una lista de los partidos y alianzas electorales que obtuvieron representación en las [[Elecciones al Parlamento de Navarra de 2019|últimas elecciones al Parlamento de Navarra]]. Las candidaturas aparecen enumeradas en orden descendente de escaños obtenidos en las anteriores elecciones. A su vez, los partidos, federaciones, coaliciones y agrupaciones que conforman el gobierno en el momento de las elecciones están sombreados en verde claro.<ref>{{Versalita|Junta Electoral Provincial de Navarra}} {{Cita publicación|título=Candidaturas proclamadas|publicación=[[Boletín Oficial de Navarra]]|número=91|fecha=2 de mayo de 2023|url=https://bon.navarra.es/es/anuncio/-/texto/2023/91/0}}</ref>
+{| class="wikitable col2cen col4cen col5cen" style="font-size:90%; margin:auto; "
+! style="height:40px" colspan="2" |Candidatura
+! Integrantes
+! Candidato
+! Escaños
+|-style="height:45px"
+| bgcolor="#2A52BE " |
+| '''[[Unión del Pueblo Navarro]]'''
+| [[Unión del Pueblo Navarro|UPN]]
+| [[José Javier Esparza Abaurrea|Javier Esparza]]
+| '''15'''<br><small>[[Navarra Suma|NA+]]<ref name="navarrasuma">{{cita noticia|autor = Junta Electoral Provincial de Navarra|url = https://www.juntaelectoralcentral.es/cs/jec/documentos/NAVARRA_2019_Candidaturas%20proclamadas.pdf |periódico = Boletín Oficial de Navarra |título = Candidaturas proclamadas para las elecciones forales de Navarra de 2019|fecha = 29 de abril de 2019 |fechaacceso = 26 de abril de 2024}}</ref></small>
+|-style="height:45px"
+| bgcolor="#FF0000 " |
+| bgcolor="#DAFADA" |'''[[Partido Socialista de Navarra]]'''
+| bgcolor="#DAFADA" |[[Partido Socialista de Navarra|PSN-PSOE]]
+| bgcolor="#DAFADA" |[[María Chivite]]
+| bgcolor="#DAFADA" |'''11'''
+|-style="height:45px"
+| bgcolor="#f75e42 " |
+| bgcolor="#DAFADA" |'''[[Geroa Bai]]'''<ref name="geroa bai">{{cita noticia|autor = Junta Electoral Provincial de Navarra|url = https://www.juntaelectoralcentral.es/cs/jec/documentos/JEP%20Navarra_c2_geroabai.pdf |periódico = Junta Electoral Central |título = Documento oficial de constitución de la coalición "Geroa Bai" para las elecciones al Parlamento de Navarra de 2023|fecha = 18 de abril de 2023 |fechaacceso = 26 de abril de 2024}}</ref>
+| bgcolor="#DAFADA" |[[Geroa Socialverdes|GSB-GSV]]<br>[[Partido Nacionalista Vasco|EAJ-PNV]]<br>[[Atarrabia Taldea|Atarrabia]]
+| bgcolor="#DAFADA" |[[Uxue Barkos]]
+| bgcolor="#DAFADA" |'''9'''
+|-style="height:45px"
+| bgcolor="{{Color político|EH Bildu}} " |
+| '''[[Euskal Herria Bildu]]'''
+| [[Euskal Herria Bildu|EH Bildu]]
+| [[Laura Aznal Sagasti|Laura Aznal]]
+| '''7'''
+|-style="height:45px"
+| bgcolor="#9a568f " |
+| bgcolor="#DAFADA" |'''[[Contigo Navarra-Zurekin Nafarroa]]'''<ref name="contigo zurekin">{{cita noticia|autor = Junta Electoral Provincial de Navarra|url = https://www.juntaelectoralcentral.es/cs/jec/documentos/JEP%20Navarra_c1_contigozurekin.pdf |periódico = Junta Electoral Central |título = Documento oficial de constitución de la coalición "Contigo Zurekin" para las elecciones al Parlamento de Navarra de 2023|fecha = 18 de abril de 2023 |fechaacceso = 26 de abril de 2024}}</ref>
+| bgcolor="#DAFADA" |[[Podemos Navarra|Podemos]]<br>[[Izquierda Unida de Navarra|IUN-NEB]]<br>[[Batzarre]]<br>[[Alianza Verde (España)|AV]]<br>[[Verdes Equo|VQ]]
+| bgcolor="#DAFADA" |[[Begoña Alfaro García|Begoña Alfaro]]
+| bgcolor="#DAFADA" |'''3'''
+|-style="height:45px"
+| bgcolor="#EB6109 " |
+| '''[[Ciudadanos (España)|Ciudadanos-Partido de la Ciudadanía]]'''
+| [[Ciudadanos (España)|Cs]]
+| [[Carlos Pérez-Nievas]]
+| '''3'''<br><small>[[Navarra Suma|NA+]]<ref name="navarrasuma" />
+|-style="height:45px"
+| bgcolor="{{Color político|PP}} " |
+| '''[[Partido Popular de Navarra]]'''
+| [[Partido Popular de Navarra|PP]]
+| [[Javier García Jiménez|Javier García]]
+| '''2'''<br><small>[[Navarra Suma|NA+]]<ref name="navarrasuma" />
+|}
+
+== Encuestas ==
+[[Archivo:OpinionPollingNavarreRegionalElection2023.svg|centro|650x650px]]
+{| class="wikitable mw-collapsible mw-collapsed collapsible" style="text-align:center; font-size:85%; margin:auto;"
+|-style="height:40px"
+! style="width:200px;" rowspan="2" |Encuestadora
+! style="width:100px;" rowspan="2" |Fecha
+! style="width:50px;"|[[Navarra Suma|NA+]]
+! style="width:50px;"|[[Unión del Pueblo Navarro|UPN]]
+! style="width:50px;"|[[Partido Socialista de Navarra|PSN-PSOE]]
+! style="width:50px;"|[[Geroa Bai|GBai]]
+! style="width:50px;"|[[Euskal Herria Bildu|EH Bildu]]
+! style="width:50px;"|[[Podemos Navarra|Podemos]]
+! style="width:50px;"|[[Izquierda-Ezquerra|I-E]]
+! style="width:50px;"|[[Contigo Navarra-Zurekin Nafarroa|CN-ZN]]
+! style="width:50px;"|[[Partido Popular de Navarra|PP]]
+! style="width:50px;"|[[Vox (partido político)|Vox]]
+! style="width:50px;"|[[Ciudadanos (España)|Cs]]
+! style="width:30px;" rowspan="2" |{{Abreviatura|Dis.|Distancia}}
+|-
+! style="background:#CED8DD;" |
+! style="background:#2A52BE;" |
+! style="background:#FF0000;" |
+! style="background:#f75e42;" |
+! style="background:#00B59D;" |
+! style="background:#612d62;" |
+! style="background:#b7274d;" |
+! style="background:#9a568f;" |
+! style="background:#1D84CE;" |
+! style="background:#63BE21;" |
+! style="background:#EB6109;" |
+|-
+|RTVE/DatosRTVE<ref>{{Cita web|url=https://www.rtve.es/noticias/20230522/elecciones-navarra-2023-encuestas-sondeos/2434162.shtml|título=Elecciones en Navarra 2023: encuestas y sondeos|fechaacceso=2023-05-26|apellido=DatosRTVE|fecha=2023-05-22|sitioweb=RTVE.es|idioma=es}}</ref>
+|22 de mayo de 2023
+| -
+| bgcolor="#AFCFFF" |'''26.0'''
+{{font|size=75%|font=Verdana|text=13}}
+|20.7
+{{font|size=75%|font=Verdana|text=11}}
+|15.5
+{{font|size=75%|font=Verdana|text=8}}
+|16.1
+{{font|size=75%|font=Verdana|text=8}}
+| -
+| -
+|6.5
+{{font|size=75%|font=Verdana|text=3}}
+|8.9
+{{font|size=75%|font=Verdana|text=5}}
+|3.6
+{{font|size=75%|font=Verdana|text=2}}
+|1.2
+{{font|size=75%|font=Verdana|text=0}}
+| style="background:#172D67; color:white;" |5.3
+|-
+|Simple Lógica<ref>{{Cita web|url=https://www.eldiario.es/navarra/division-derecha-facilita-reedicion-gobierno-progresista-chivite-navarra_1_10157665.html|título=La división de la derecha facilita la reedición del Gobierno progresista de Chivite en Navarra |fechaacceso=3 de mayo de 2023|autor1=Rodrigo Saiz|autor2=Ana Ordaz|fecha=28 de abril de 2023|sitioweb=eldiario.es}}</ref>
+|28 de abril de 2023
+| -
+| bgcolor="#AFCFFF" |'''21.8'''
+{{font|size=75%|font=Verdana|text=11/12}}
+|20.1
+{{font|size=75%|font=Verdana|text=10/11}}
+|15.6
+{{font|size=75%|font=Verdana|text=8/9}}
+|16.7
+{{font|size=75%|font=Verdana|text=9}}
+| -
+| -
+| 6.6
+{{font|size=75%|font=Verdana|text=3}}
+|11.9
+{{font|size=75%|font=Verdana|text=6}}
+|3.3
+{{font|size=75%|font=Verdana|text=1/2}}
+|2.0
+{{font|size=75%|font=Verdana|text=0}}
+| style="background:#172D67; color:white;" |1.7
+|-
+|RTVE/DatosRTVE<ref>{{Cita web|url=https://www.rtve.es/noticias/20230412/elecciones-navarra-2023-encuestas-sondeos/2434162.shtml|título=Elecciones en Navarra 2023: encuestas y sondeos|fechaacceso=2023-04-16|fecha=2023-04-12|sitioweb=RTVE.es|idioma=es}}</ref>
+|12 de abril de 2023
+| -
+| bgcolor="#AFCFFF" |'''27.3'''
+{{font|size=75%|font=Verdana|text=15}}
+|18.9
+{{font|size=75%|font=Verdana|text=10}}
+|16.4
+{{font|size=75%|font=Verdana|text=8}}
+|16.2
+{{font|size=75%|font=Verdana|text=8}}
+| -
+| -
+| 8.0
+{{font|size=75%|font=Verdana|text=3}}
+|7.0
+{{font|size=75%|font=Verdana|text=4}}
+|3.3
+{{font|size=75%|font=Verdana|text=2}}
+|0.1
+{{font|size=75%|font=Verdana|text=0}}
+| style="background:#172D67; color:white;" |8.4
+|-
+|electografica/GAD3<ref>{{Cita web|url=https://www.electografica.com/2023/03/navarra-encuesta-gad3-230327.html|título=[AUT] NAVARRA · Encuesta GAD3 27/03/2023: EH BILDU 15,1% (8) {{!}} GBAI 16,7% (8/9) {{!}} CONTIGO-ZUREKIN 6,3% (3) {{!}} PSOE 18,9% (10/11) {{!}} UPN 23,1% (12) {{!}} PP 11,9% (6) {{!}} VOX 4,4% (2)|fechaacceso=2023-04-14|sitioweb=Electográfica {{!}} Encuestas y punto (antes Electograph)|idioma=es}}</ref>
+|27 de marzo de 2023
+| -
+| bgcolor="#AFCFFF" |'''23.1'''
+{{font|size=75%|font=Verdana|text=11/12}}
+|18.9
+{{font|size=75%|font=Verdana|text=10/11}}
+|16.7
+{{font|size=75%|font=Verdana|text=8/9}}
+|15.1
+{{font|size=75%|font=Verdana|text=8/9}}
+| -
+| -
+| 6.3
+{{font|size=75%|font=Verdana|text=3/4}}
+|11.9
+{{font|size=75%|font=Verdana|text=5/6}}
+|4.4
+{{font|size=75%|font=Verdana|text=1/2}}
+| -
+| style="background:#172D67; color:white;" |4.2
+|-
+|Cadena Ser<ref>{{Cita web|url=https://cadenaser.com/navarra/2023/03/31/la-ruptura-con-el-pp-llevaria-a-upn-a-su-peor-resultado-en-casi-40-anos-segun-la-encuesta-encargada-por-el-psn-radio-pamplona/|título=La ruptura con el PP llevaría a UPN a su peor resultado en casi 40 años según la encuesta encargada por el PSN|fechaacceso=2023-04-01|apellido=Doria|nombre=Javier Lorente|fecha=2023-03-31|sitioweb=cadena SER|idioma=es-ES}}</ref>
+|17 de marzo de 2023
+| -
+| bgcolor="#AFCFFF" |'''25.0'''
+{{font|size=75%|font=Verdana|text=13/14}}
+|23.0
+{{font|size=75%|font=Verdana|text=12/13}}
+|14.0
+{{font|size=75%|font=Verdana|text=7/8}}
+|16.0
+{{font|size=75%|font=Verdana|text=8/9}}
+| -
+| -
+| 6.0
+{{font|size=75%|font=Verdana|text=3/4}}
+|9.0
+{{font|size=75%|font=Verdana|text=3/4}}
+|6.0
+{{font|size=75%|font=Verdana|text=1/2}}
+|1.0
+{{font|size=75%|font=Verdana|text=0}}
+| style="background:#172D67; color:white;" |2.0
+|-
+|CIS
+|2 de diciembre de 2022
+| -
+|21.4
+{{font|size=75%|font=Verdana|text=10/17}}
+| bgcolor="#FCCBCD" |'''26.0'''
+{{font|size=75%|font=Verdana|text=12/19}}
+|7.8
+{{font|size=75%|font=Verdana|text=2/5}}
+|14.5
+{{font|size=75%|font=Verdana|text=8/11}}
+| -
+| -
+| 7.9
+{{font|size=75%|font=Verdana|text=3/7}}
+|5.9
+{{font|size=75%|font=Verdana|text=2/4}}
+|3.2
+{{font|size=75%|font=Verdana|text=0/3}}
+|2.9
+{{font|size=75%|font=Verdana|text=0}}
+| style="background:{{Color político|PSC}}; color:white;" |4.6
+|-
+! colspan="19" |
+|-
+|[[Elecciones al Parlamento de Navarra de 2019|Elecciones al Parlamento<br>de Navarra de 2019]]
+|26 de mayo de 2019
+| bgcolor="#E4F3FF" |'''36.5'''
+{{font|size=75%|font=Verdana|text=20}}
+| -
+|20.6
+{{font|size=75%|font=Verdana|text=11}}
+|17.3
+{{font|size=75%|font=Verdana|text=9}}
+|14.5
+{{font|size=75%|font=Verdana|text=7}}
+|4.7
+{{font|size=75%|font=Verdana|text=2}}
+|3.0
+{{font|size=75%|font=Verdana|text=1}}
+| -
+| -
+|1.3
+{{font|size=75%|font=Verdana|text=0}}
+| -
+| style="background:#5F6267; color:white;" |15.9
+|}
+
+== Resultados ==
+Los resultados completos se detallan a continuación:<ref name="resultadosoficiales">{{cita noticia |nombre = Departamento de Presidencia, Igualdad, Función Pública e Interior del Gobierno de Navarra|url = https://www.juntaelectoralcentral.es/cs/jec/documentos/Navarra%20resultados%202023.pdf|título = Resultados de las elecciones al Parlamento de Navarra de 2023|periódico = Boletín Oficial de Navarra|fecha = 14 de julio de 2023|fechaacceso = 27 de abril de 2024}}</ref>
+{{Resultados electorales
+|título=[[Archivo:NavarreParliamentDiagram2023.svg|200px]]<br>Elecciones al Parlamento de Navarra de 2023
+|mostrar_escaños=si
+|mostrar_nombres=no
+|mostrar_imágenes=no
+|partido1=[[Unión del Pueblo Navarro]] (UPN)
+|color1=#2A52BE
+|votos1=92392
+|porcentaje1=28.01
+|escaños1=15
+|partido2=[[Partido Socialista de Navarra]] (PSN-PSOE)
+|color2=#FF0000
+|votos2=68247
+|porcentaje2=20.69
+|escaños2=11
+|partido3=[[Euskal Herria Bildu]] (EH Bildu)
+|color3={{Color político|EH Bildu}}
+|votos3=56535
+|porcentaje3=17.14
+|escaños3=9
+|partido4=[[Geroa Bai]] (GBai)
+|color4=#f75e42
+|votos4=43660
+|porcentaje4=13.23
+|escaños4=7
+|partido5=[[Partido Popular de Navarra]] (PP)
+|color5={{Color político|PP}}
+|votos5=24019
+|porcentaje5=7.28
+|escaños5=3
+|partido6=[[Contigo Navarra-Zurekin Nafarroa]] (CN-ZN)
+|color6=#9a568f
+|votos6=20095
+|porcentaje6=6.09
+|escaños6=3
+|partido7=[[Vox (partido político)|Vox]] (Vox)
+|color7=#63BE21
+|votos7=14197
+|porcentaje7=4.30
+|escaños7=2
+|partido8=[[Por un Mundo Más Justo]] (M+J)
+|color8=#4BBCED
+|votos8=1740
+|porcentaje8=0.53
+|escaños8=0
+|partido9=[[Ciudadanos (España)|Ciudadanos-Partido de la Ciudadanía]] (Cs)
+|color9=#EB6109
+|votos9=1273
+|porcentaje9=0.39
+|escaños9=0
+|partido10=Eguzkilore
+|color10=#506952
+|votos10=1261
+|porcentaje10=0.38
+|escaños10=0
+|partido11=Voluntad Foral
+|color11=#8B1313
+|votos11=582
+|porcentaje11=0.18
+|escaños11=0
+|escaños_totales=50
+|votos_válidos=324001
+|porcentaje_votos_válidos=96,86
+|votos_en_blanco=5860
+|porcentaje_votos_en_blanco=1,75
+|votos_nulos=4632
+|porcentaje_votos_nulos=1,39
+|votos_emitidos=334493
+|porcentaje_participación=64,45
+|abstención=184505
+|porcentaje_abstención=35,55
+}}
+­
+{| class="wikitable" style=" margin:auto; font-size:85%; text-align:center;"
+|+
+! colspan="4" |Resultado por partido político
+|-
+|[[Archivo:2023 Navarrese regional election votes UPN.svg|sinmarco|250x250px]]
+|[[Archivo:2023 Navarrese regional election votes PSN-PSOE.svg|sinmarco|250x250px]]
+|[[Archivo:2023 Navarrese regional election votes EHB.svg|sinmarco|250x250px]]
+|[[Archivo:2023 Navarrese regional election votes GBAI.svg|sinmarco|250x250px]]
+|-
+|[[Archivo:2023 Navarrese regional election votes PPN.svg|sinmarco|250x250px]]
+|[[Archivo:2023 Navarrese regional election votes CN-ZN.svg|sinmarco|250x250px]]
+|[[Archivo:2023 Navarrese regional election votes VOX.svg|sinmarco|250x250px]]
+
+|-
+
+|}
+
+== Diputados electos ==
+{| class="wikitable" style="text-align:center; font-size:75%; margin:auto; "
+! align="center" colspan="6" | [[Archivo:Escudo de Navarra (oficial).svg|50px|link=Parlamento de Navarra]]<br>'''Elecciones al Parlamento de Navarra de 2023'''<br><small>Diputados electos</small>
+|-
+! colspan="2" |'''Candidatura'''
+! '''[[Circunscripción electoral de Navarra|Navarra]]'''
+|-
+| bgcolor="{{Color político|UPN}}" |
+| '''[[Unión del Pueblo Navarro|UPN]]'''
+|<small>
+# Marta Álvarez Alonso
+# [[Ángel Ansa Echegaray]]
+# Miguel Bujanda Cirauqui
+# [[Ana Elizalde Urmeneta|Ana María Elizalde Urmeneta]]
+# [[José Javier Esparza Abaurrea]]
+# [[Raquel Garbayo|Raquel Garbayo Berdonces]]
+# Pedro José González Felipe
+# Yolanda Ibáñez Pérez
+# [[Iñaki Iriarte López]]
+# Cristina López Mañero
+# [[Leticia San Martín|Leticia San Martín Rodríguez]]
+# [[Juan Sánchez de Muniáin|Juan Luis Sánchez de Muniáin Lacasia]]
+# Francisco Javier Trigo Oubiña
+# María Jesús Valdemoros Erro
+# Félix Zapatero Soria
+|-
+| bgcolor="{{Color político|PSOE}}" |
+| '''[[Partido Socialista de Navarra|PSN-PSOE]]'''
+|<small>
+# Jorge Aguirre Oviedo
+# [[Ramón Alzórriz|Ramón Alzórriz Goñi]]
+# María Aranzazu Biurrun Urpegui
+# [[María Chivite|María Victoria Chivite Navascués]]
+# María Olga Chueca Chueca
+# [[Maite Esporrín|María Teresa Esporrín Las Heras]]
+# María Inmaculada Jurío Macaya
+# Antonio Javier Lecumberri Urabayen
+# Kevin Lucero Domingues
+# Jesús María Rodríguez Gómez
+# Ainhoa Unzu Garate
+|-
+| bgcolor="#00B59D" |
+| '''[[Euskal Herria Bildu|EH Bildu]]'''
+|<small>
+# [[Adolfo Araiz|Adolfo Araiz Flamarique]]
+# Javier Arza Porras
+# [[Laura Aznal Sagasti]]
+# Domingo González Martínez
+# Aranzazu Izurdiaga Osinaga
+# Irati Jiménez Aragón
+# Eneka Maiz Ulaiar
+# Severiano Txoperena Matxikote
+# Mikel Zabaleta Aramendia
+|-
+| bgcolor="{{Color político|Geroa Bai}}" |
+| '''[[Geroa Bai|GBai]]'''
+|<small>
+# Javier Arakama Urtiaga
+# [[Mikel Asiain|Mikel Asiain Torres]]
+# [[Pablo Azcona|Pablo Azcona Molinet]]
+# [[Uxue Barkos|Uxue Barcos Berruezo]]
+# [[Unai Hualde|Unai Hualde Iglesias]]
+# Blanca Isabel Regúlez Álvarez
+# [[María Solana|María Roncesvalles Solana Arana]]
+|-
+| bgcolor="{{Color político|PP}}" |
+| '''[[Partido Popular de Navarra|PP]]'''
+|<small>
+# [[Javier García Jiménez]]
+# [[Irene Royo|María Irene Royo Ortín]]
+# María Isabel García Malo
+|-
+|  bgcolor="#9a568f" |
+| '''[[Contigo Navarra-Zurekin Nafarroa|CN-ZN]]'''
+|<small>
+# [[Begoña Alfaro García]]
+# Carlos Guzmán Pérez
+# Daniel López Córdoba
+|-
+| bgcolor="{{Color político|Vox}}" |
+| '''[[Vox (partido político)|Vox]]'''
+|<small>
+# [[Emilio Jiménez Román]]
+# [[Maite Nosti|María Teresa Nosti Izquierdo]]
+|-
+! colspan="2" |'''Total'''
+! '''50'''
+|}
+
+== Elección e investidura de la Presidencia del Gobierno de Navarra==
+
+<center>
+{| class="wikitable" style="text-align:center; font-size:85%; margin:auto;"
+|-
+! style="width:120px;" rowspan="2" | '''Candidata'''
+! style="width:140px;" rowspan="2" | '''Fecha'''
+! style="width:50px;" rowspan="2" | '''Voto'''
+! style="width:40px;" | [[Archivo:Logo_vertical_UPN_2017.png|30px|link=Unión del Pueblo Navarro]]
+! style="width:40px;" |  [[Archivo:Logo PSN-PSOE.svg|30px|link=Partido Socialista de Navarra]]
+! style="width:40px;" | [[Archivo:Icono de EH Bildu (2023).svg|30px|link=Euskal Herria Bildu]]
+! style="width:40px;" | [[Archivo:Geroa Bai (current logo).svg|50px|link=Geroa Bai]]
+! style="width:40px;" | [[Archivo:Logo PP Navarra 2022.svg|30x30px|link=Partido Popular de Navarra]]
+! style="width:40px;" | [[Archivo:Imagotipo Contigo Navarra - Zurekin Nafarroa.png|40px|link=Contigo Navarra-Zurekin Nafarroa|CN-ZN]]
+! style="width:40px;" | [[Archivo:VOX logo.svg|30x30px|link=Vox (partido político)|Vox]]
+! style="width:80px;" rowspan="2" | Total
+|-
+! style="background:{{Color político|UPN}}" |
+! style="background:{{Color político|PSOE}}" |
+! style="background:{{Color político|EH Bildu}}" |
+! style="background:#f75e42;" |
+! style="background:{{Color político|PP}}" |
+! style="background:#9a568f;" |
+! style="background:#63BE21;" |
+|-
+| rowspan="7" |[[Archivo:La_candidata_del_PSN_a_la_presidencia_del_Gobierno_de_Navarra,_María_Chivite_(Infobox_election).jpg|centro|80px]]'''[[María Chivite]]'''<br /><small>([[PSN-PSOE]])</small>
+| rowspan="3" | '''14 de agosto de 2023'''<br /><small>Mayoría requerida:<br />absoluta (26/50)</small>
+| align="center" |Sí
+|
+| style="background:#A9F5BC" |11
+| 
+|style="background:#A9F5BC" |7
+| 
+| style="background:#A9F5BC" |3
+|
+| {{Ficha de partido político/escaños|21|50|hex=green}}
+|-
+| align="center" | {{No}}
+| style="background:#F6CECE |15
+|
+|
+| 
+|style="background:#F6CECE |3
+|
+|style="background:#F6CECE |2
+| {{Ficha de partido político/escaños|20|50|hex=red}}
+|-
+| align="center" |{{Abreviatura|Abst.|Abstención}}
+|
+|
+|style="background:#FFFF99" |9
+|
+|
+|
+|
+| {{Ficha de partido político/escaños|9|50|hex=yellow}}
+|-
+| colspan="10" |
+|-
+| rowspan="3" |'''15 de agosto de 2023'''<br /><small>Mayoría requerida:<br />simple</small>
+|{{Sí|Sí}}
+|
+| style="background:#A9F5BC" |11
+| 
+|style="background:#A9F5BC" |7
+| 
+| style="background:#A9F5BC" |3
+|
+|{{Ficha de partido político/escaños|21|50|hex=green}}
+|-
+|No
+| style="background:#F6CECE |15
+|
+|
+| 
+|style="background:#F6CECE |3
+|
+|style="background:#F6CECE |2
+|{{Ficha de partido político/escaños|20|50|hex=red}}
+|-
+|{{Abreviatura|Abst.|Abstención}}
+|
+|
+|style="background:#FFFF99" |9
+|
+|
+|
+|
+|{{Ficha de partido político/escaños|9|50|hex=yellow}}
+|}</center>
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+{{control de autoridades}}
+
+[[Categoría:Elecciones al Parlamento de Navarra de 2023]]
