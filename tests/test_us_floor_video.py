@@ -344,6 +344,15 @@ class MassachusettsNebraska(unittest.TestCase):
             for name in no:
                 self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
 
+    def test_pennsylvania_house_names_the_member_last(self):     # heard 11 December 2026 (the House of 9 June)
+        from src import es_youtube as yt
+        rest = "Over the past few years many have asked. " * 20
+        ws = said("On that question, Chair recognizes the maker of the bill, the gentle lady from Delaware County, "
+                  "Representative O'Mara. Thank you, Madam Speaker. " + rest + "Chair, thanks to the maker of the bill. On that "
+                  "question, Chair recognizes the gentlelady from Fayette, Representative Krupa. Thank you. " + rest)
+        for name in ("Jennifer O'Mara", "Charity Grimm Krupa"):
+            self.assertEqual(1, len(yt.turns_en(ws, name, marker=uv.marker("us-pa-house"))), name)
+
     def test_the_member_thanked_is_not_the_one_called(self):
         from src import es_youtube as yt
         rest = "This bill is a good one. " * 20

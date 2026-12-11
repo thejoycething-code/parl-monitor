@@ -391,6 +391,8 @@ def marker(cc):
     from src import es_youtube as yt
     if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
         return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
+    if cc == "us-pa-house":     # "recognizes the maker of the bill, the gentlelady from Delaware County, Representative O'Mara"
+        return lambda ws, k: (8, 14) if yt.mark_recognised(ws, k) else None
     if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR or cc in THANKED_FLOOR:
         return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
