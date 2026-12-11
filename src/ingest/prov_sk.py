@@ -73,6 +73,7 @@ Bills (28 October 2026). No per-bill page exists. Three sources, in order:
 from __future__ import annotations
 
 import datetime
+import io
 import html as _html
 import json
 import re
@@ -448,6 +449,71 @@ def blocks_from_pdf(text, vocab):
     return out
 
 
+def _layout_cells(line):
+    """[[offset, text]] of one layout-mode line: two spaces or more part cells."""
+    return [[m.start(), m.group(0)] for m in re.finditer(r"\S+(?: \S+)*", line)]
+
+
+def unwrap_layout(text):
+    """pypdf's layout-mode text with each riding wrapped onto the next line
+    put back beside its name. The default text keeps a column's wrap next to
+    it; layout mode prints a whole row and then its wraps ("Kaeding  Ross
+    (Regina  Harrison (Meadow" over "Rochdale)  Lake)"), which read across
+    would give Ross both. A line is a row's wrap when every cell on it stands
+    under a cell of that row whose bracket is open, or opens one itself."""
+    out, row = [], None          # row: the cells of the last line written
+    for line in (text or "").splitlines():
+        cells = _layout_cells(line)
+        if not cells:
+            out.append("")
+            row = None
+            continue
+        pairs = []
+        for off, words in cells:
+            above = next((c for c in row or [] if abs(c[0] - off) <= 3), None)
+            is_open = above is not None and above[1].count("(") > above[1].count(")")
+            if (is_open and ")" in words) or (above is not None and words.startswith("(")):
+                pairs.append((above, words))
+        if len(pairs) == len(cells):
+            for above, words in pairs:
+                above[1] += " " + words
+            out[-1] = "  ".join(c[1] for c in row)
+            continue
+        row = cells
+        out.append("  ".join(c[1] for c in cells))
+    return "\n".join(out)
+
+
+def pdf_layout_text(raw):
+    """A PDF's text in pypdf's layout mode, wraps put back, or None."""
+    try:
+        import pypdf
+        pages = pypdf.PdfReader(io.BytesIO(raw)).pages
+        return "\n=====PAGE\n".join(unwrap_layout(p.extract_text(extraction_mode="layout") or "") for p in pages)
+    except Exception:  # the default text stands
+        return None
+
+
+def names_short(divisions):
+    """Does a division read fewer names than its header prints?"""
+    return any(len(d[names]) < (d[total] or 0) for d in divisions
+               for names, total in (("yea_labels", "yeas"), ("nay_labels", "nays")))
+
+
+def better_parse(parsed, layout, tallies):
+    """`layout` (a parse_minutes result) only when it makes the same number of
+    divisions, MORE of them tally, and none that tallied stops; else `parsed`.
+    tallies(divisions) -> [bool]. On 28 March 2024 pypdf's default text puts
+    the 16 names at the top of page 3 after the Speaker's signature, and the
+    first NAYS list read 25 of 41."""
+    if len(layout[0]) != len(parsed[0]):
+        return parsed
+    before, after = tallies(parsed[0]), tallies(layout[0])
+    if sum(after) > sum(before) and all(a for a, b in zip(after, before) if b):
+        return layout
+    return parsed
+
+
 def parse_minutes(blocks):
     """(divisions, voices) from blocks. Names unresolved."""
     divisions, voices = [], []
@@ -613,7 +679,24 @@ def read_sitting(ctx, rec, wl):
     resolver = resolver_for(ctx.conn)
     vocab = _vocab(resolver.base)
     blocks = blocks_from_html(raw) if rec["minutes_html"] else blocks_from_pdf(raw, vocab)
-    divisions, voices, titles = parse_minutes(blocks)
+    reviewed = getattr(ctx, "sk_reviewed", None)
+    if reviewed is None:
+        reviewed = ctx.sk_reviewed = pn.ReviewedDivisions.load(PROV)
+
+    def division_seq(d):
+        return "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
+
+    def read_division(d):
+        dkey = ps.division_key(PROV, leg, sess, date, division_seq(d))
+        return (dkey,) + resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed, division_key=dkey)
+
+    parsed = parse_minutes(blocks)
+    if not rec["minutes_html"] and names_short(parsed[0]):
+        layout = pdf_layout_text(data)
+        if layout:
+            parsed = better_parse(parsed, parse_minutes(blocks_from_pdf(layout, vocab)),
+                                  lambda ds: [read_division(d)[2] for d in ds])
+    divisions, voices, titles = parsed
     for number, title in titles.items():
         key = ps.bill_key(PROV, leg, sess, number)
         res = pc.classify(ctx.tax, wl, PROV, title=title, bill_key=key)
@@ -622,14 +705,9 @@ def read_sitting(ctx, rec, wl):
                                  "matched_terms": res.terms, "tier": res.tier, "excerpt": res.excerpt})
     gaps = 0
     kept = set()
-    reviewed = getattr(ctx, "sk_reviewed", None)
-    if reviewed is None:
-        reviewed = ctx.sk_reviewed = pn.ReviewedDivisions.load(PROV)
     for d in divisions:
-        seq = "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
-        dkey = ps.division_key(PROV, leg, sess, date, seq)
-        votes, ok, note = resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed,
-                                           division_key=dkey)
+        seq = division_seq(d)
+        dkey, votes, ok, note = read_division(d)
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
         b_areas, b_terms, b_tier = ps.bill_areas(ctx.conn, bkey)
         res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey,
