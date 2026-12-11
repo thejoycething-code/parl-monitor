@@ -60,6 +60,7 @@ import datetime
 import os
 import re
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -189,11 +190,24 @@ def records(reply, kind="PLENARY"):
     return out
 
 
-def _ficha(conn, column, number):
+def term_of(date):
+    """The Asamblea's five-year term an acta of this date sits in ("2024-2029"):
+    each term opens on 1 July of 2004, 2009, 2014, 2019, 2024 ... A bill's
+    number restarts each term, so a tally joins only a bill of its own term."""
+    if not date:
+        return TERM
+    y, md = int(date[:4]), date[5:10]
+    start = y - ((y - 2004) % 5)
+    if start == y and md < "07-01":
+        start -= 5
+    return "{0}-{1}".format(start, start + 5)
+
+
+def _ficha(conn, column, number, term=TERM):
     if not number:
         return None
     hit = conn.execute("SELECT ficha FROM pa_bills WHERE term=? AND {0}=?".format(column),
-                       (TERM, number)).fetchall()
+                       (term, number)).fetchall()
     return hit[0][0] if len(hit) == 1 else None
 
 
@@ -201,7 +215,9 @@ def store(conn, rec, today):
     acta_id, title, date, pdf, content, body = rec
     got = committee_tallies(content) if body else tallies(content)
     for i, t in enumerate(got, 1):
-        ficha = _ficha(conn, "proyecto", t["proyecto"]) or _ficha(conn, "anteproyecto", t.get("anteproyecto"))
+        term = term_of(date)
+        ficha = (_ficha(conn, "proyecto", t["proyecto"], term)
+                 or _ficha(conn, "anteproyecto", t.get("anteproyecto"), term))
         conn.execute(
             "INSERT INTO pa_tallies (acta_id, seq, acta, date, favor, contra, abstencion, proyecto, stage, "
             "ficha, snippet, url, first_seen, last_seen, body, anteproyecto, motion, bill_title) "
@@ -218,17 +234,29 @@ def store(conn, rec, today):
     return got
 
 
-def pull(conn, client, today, days=DAYS, log=print, kinds=KINDS):
+def pull(conn, client, today, days=DAYS, log=print, kinds=KINDS, back_to=None,
+         max_pages=MAX_PAGES, deadline=None):
     """(actas read, tallies stored, gaps), over the plenary's actas and then
-    the committees'."""
+    the committees'. back_to: a history read down to that date instead of
+    the month under the newest stored acta (11 December 2026)."""
     read = stored = gaps = 0
     for kind in kinds:
-        r, s, g = pull_kind(conn, client, today, kind, days, log)
+        r, s, g = pull_kind(conn, client, today, kind, days, log, back_to, max_pages, deadline)
         read, stored, gaps = read + r, stored + s, gaps + g
     return read, stored, gaps
 
 
-def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print):
+def history_start(conn, kind):
+    """The search page a history read resumes on: the stored actas of this
+    kind are the newest ones, LIMIT a page, so start a page under their count
+    (one page of overlap; the upsert is idempotent)."""
+    n = conn.execute("SELECT COUNT(DISTINCT acta_id) FROM pa_tallies WHERE body IS {0} NULL".format(
+        "" if kind == "PLENARY" else "NOT")).fetchone()[0]
+    return max(1, n // LIMIT)
+
+
+def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print, back_to=None,
+              max_pages=MAX_PAGES, deadline=None):
     label = "plenary" if kind == "PLENARY" else "committee"
     # Re-read a month under the newest stored acta of this kind: an acta
     # published late for an earlier sitting is still met (the upsert is
@@ -238,8 +266,15 @@ def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print):
         "" if kind == "PLENARY" else "NOT")).fetchone()[0]
     stop = ((datetime.date.fromisoformat(newest) - datetime.timedelta(days=OVERLAP)).isoformat() if newest
             else (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat())
+    first = 1
+    if back_to:
+        stop, first = back_to, history_start(conn, kind)
     read = stored = gaps = 0
-    for page in range(1, MAX_PAGES + 1):
+    for page in range(first, first + max_pages):
+        if deadline and time.time() > deadline:
+            log("  [tallies] {0}: clock ran out before page {1}; the next run resumes".format(label, page))
+            db.record_gap(conn, FEED, "Legispan {0} history: clock ran out at page {1}".format(label, page), today)
+            return read, stored, gaps + 1
         try:
             reply = client.get_json(API.format(page, LIMIT, kind), FEED, "{0}-p{1}".format(label, page),
                                     archive=False, timeout=TIMEOUT)
@@ -263,6 +298,12 @@ def pull_kind(conn, client, today, kind="PLENARY", days=DAYS, log=print):
                 log("  [tallies] {0} {1}: {2} tally(ies)".format(rec[1], rec[2], len(got)))
         if min((r[2] or "") for r in recs) < stop:
             break
+    else:
+        if back_to:
+            log("  [tallies] {0}: {1} pages read, older actas remain; the next run resumes".format(
+                label, max_pages))
+            db.record_gap(conn, FEED, "Legispan {0} history: page cap reached".format(label), today)
+            gaps += 1
     return read, stored, gaps
 
 
@@ -271,12 +312,18 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--days", type=int, default=DAYS, help="first read: actas this many days back")
+    ap.add_argument("--back-to", help="history: read the actas down to this date (YYYY-MM-DD), "
+                    "resuming under those already stored")
+    ap.add_argument("--max-pages", type=int, default=MAX_PAGES, help="search pages per kind (default %(default)s)")
+    ap.add_argument("--budget-seconds", type=int, default=0, help="stop asking after this long (0: no clock)")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     pa_store.ensure_schema(conn)
     client = guard(HttpClient(raw_dir=args.raw_dir), FEED)
-    read, stored, gaps = pull(conn, client, today, args.days)
+    deadline = time.time() + args.budget_seconds if args.budget_seconds else None
+    read, stored, gaps = pull(conn, client, today, args.days, back_to=args.back_to,
+                              max_pages=args.max_pages, deadline=deadline)
     print("pa-tallies: {0} acta(s) read, {1} tally(ies) stored, {2} gap(s).".format(read, stored, gaps))
     conn.close()
     return 3 if gaps else 0

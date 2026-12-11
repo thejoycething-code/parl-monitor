@@ -510,3 +510,16 @@ committed ledger (`data/gov-docs-state/pa.json`, seed 30637 of 19 October
 lettered extras; `src/secondary_leg_sources/pa.py` mirrors the regulations
 on our ground. Live on 20 October 2026, walked from issue 30630: 22 issues
 (30631 to 30637D, 10 to 19 October), 97 instruments, 40 probes, no gaps.
+
+## Tallies back to 2010 (11 December 2026)
+
+The weekly reads Legispan's actas only down to a month under the newest
+stored one, so the store held tallies from September 2025 on. `tools/pa_tallies.py
+--back-to DATE` reads older actas, plenary then committees, resuming each run
+a page under the actas already stored (they are the newest, 20 a page), with a
+page cap and a clock; a cap or clock reached is a gap and the next run goes on.
+A tally joins a bill only of its own term (`term_of`: terms open 1 July 2004,
+2009, 2014, 2019, 2024; bill numbers restart), so an old tally never ties to a
+current bill. On the Mini: `jobs/pa-tallies-backfill.sh` (BACK_TO, MINUTES,
+PAGES). How far back Legispan's actas go was not measured from the cloud (its
+proxy refuses the host): the first run's log says.
