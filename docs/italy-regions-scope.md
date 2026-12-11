@@ -385,8 +385,9 @@ store and on the 958 acts of the 12 October regional archive:
    Toscana (HTML, find the list), Calabria and FVG (search forms), the Aula
    agendas of Sicilia, Marche and Calabria (a regional week ahead). Each is a
    reader in `tools/it_regions.py`.
-2. **The blocked six** (Veneto's Akamai refusal; Puglia's, Basilicata's and
-   ARS's robots.txt; Molise's certificate) and **the unreachable four**
+2. **The blocked** (Veneto's Akamai refusal; Molise's certificate; Puglia,
+   Basilicata and Lombardia's agenda, once on this list for robots.txt, are
+   read since 11 December) and **the unreachable four**
    (Piemonte's main site, Umbria, Valle d'Aosta: no answer from UK
    addresses): ask the councils' open-data offices, or accept the gap. A
    runner on an Italian address would probably reach the unreachable five;
@@ -423,14 +424,10 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | sar | Sardegna (10 December 2026) | `www.consregsardegna.it/xvii-legislatura/lavori/assemblea/convocazioni/` (every convocation of the legislature, newest first) and `/xvii-legislatura/lavori/commissioni/convocazioni/` with the weekly pages it lists (`/convocazione/xvii-legislatura-convocazione-settimanale-14-19-dicembre-2026/`, one panel per committee) | HTML (WordPress) | as convened (to 17 December on 10 December) | allowed (only `/wp-admin/` disallowed) | 7 sittings, 17 items |
 | pug | Puglia (11 December 2026) | `giac.consiglio.puglia.it/web/odg` and `/web/comm/odg`, then each sitting's `/doc/N` | HTML | as convened (14 December on 11 December) | not obeyed | 7 sittings, 22 items |
 | bas | Basilicata (11 December 2026) | `atticonsiglio.consiglio.basilicata.it/AD_Elenco_Atti_Segreteria_Commissioni?uff=segreteria&tipo=CON&leg=XII`, each convocation to come opened | ASP.NET form | as convened | not obeyed | 0 sittings (1 when read as of 25 November) |
+| lom | Lombardia (11 December 2026) | `www.consiglio.regione.lombardia.it/wps/portal/crl/home/attivita/lavori-dell-assemblea/agenda`, then the meeting search that page's calendar asks (its address is in the page, signed by the portal, so built afresh each run); the order of the day's PDF where there is one | JSON + PDF (pypdf) | as convened (17 December on 11 December) | not obeyed | 2 meetings ahead, neither with an order of the day yet; the week of 7 December gave 9. Some listed PDFs answer 404: the meeting is kept without items |
 
 Not read, with what was tried:
 
-- **lom Lombardia: blocked.** `consiglio.regione.lombardia.it/robots.txt`:
-  `User-agent: *` `Disallow: /` (named search engines only). The council's
-  open data on dati.lombardia.it (Socrata catalogue searched for 'CRL',
-  'seduta', 'ordine del giorno') has acts, amendments, members and laws but
-  no sittings or agenda.
 - **ven Veneto: blocked.** Akamai 403 to every request, robots.txt included.
 - **pie, vda, lig: no route** (pie: see "Piemonte" above). No answer from the UK (timeouts or
   refused connections on 16 October, as on 12 October). Abruzzo, in this

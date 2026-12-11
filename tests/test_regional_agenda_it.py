@@ -255,9 +255,9 @@ class CollectTest(unittest.TestCase):
         conn = store()
         with mock.patch.object(it, "pdf_text", return_value=fx("cam_conv_36095.txt")):
             s = ra.collect(conn, "it", client, "2026-10-16", days=56,
-                           regions=["laz", "tos", "emr", "cam", "lom"], log=lambda *a: None)
+                           regions=["laz", "tos", "emr", "cam", "ven"], log=lambda *a: None)
         self.assertEqual(s["read"], ["laz", "tos", "emr", "cam"])
-        self.assertEqual(s["blocked"], ["lom"])
+        self.assertEqual(s["blocked"], ["ven"])
         rows = {}
         for r in conn.execute("SELECT * FROM regional_agenda"):
             rows.setdefault(r["region"], []).append(r)
@@ -277,6 +277,43 @@ class CollectTest(unittest.TestCase):
                          .fetchone()[0], n_tos)
         gaps = [r[0] for r in conn.execute("SELECT detail FROM gaps WHERE feed='it-regional-agenda'")]
         self.assertTrue(any("Toscana" in g and "stored rows kept" in g for g in gaps))
+
+    def test_lombardia(self):
+        agenda = fx("lom_agenda.html")
+        url = it.lom_search(agenda, "2026-12-07", "2027-02-01")
+        # seven weeks in Rome's time: midnight of the 7th to the end of 1 February
+        self.assertTrue(url.startswith("https://www.consiglio.regione.lombardia.it/wps/portal/crl/home/attivita/"
+                                       "lavori-dell-assemblea/agenda/!ut/p/z1/"))
+        self.assertIn("/p0/IZ7_", url)
+        self.assertIn("&data_inizio=1796598000000&data_fine=1801522799999&calendar=true", url)
+        self.assertIsNone(it.lom_search("<html></html>", "2026-12-07", "2027-02-01"))
+        found = json.loads(fx("lom_riunioni.json"))["risultati"]
+        pdfs = [it.lom_meeting(r)["pdfs"] for r in found]
+        client = FakeClient({it.LOM_AGENDA: agenda, url: fx("lom_riunioni.json"),
+                             pdfs[1][0]: b"six", pdfs[2][0]: b"eight"})
+        texts = {b"six": fx("lom_odg_vi.txt"), b"eight": fx("lom_odg_viii.txt")}
+        with mock.patch.object(it, "pdf_text", texts.get):
+            r = it.read_lom(client, ra.Ctx("2026-12-07", "2027-02-01"))
+        self.assertEqual((r.gaps, r.units), ([], [ra.window("2026-12-07", "2027-02-01")]))
+        self.assertEqual([(i["dated"], i["item_time"], i["body"], i["reference"]) for i in r.items], [
+            ("2026-12-09", "13:00", "Commissione II Affari istituzionali", None),
+            ("2026-12-09", "10:00", "Commissione VI Ambiente Energia Protezione civile", "PAR n. 100"),
+            ("2026-12-09", "10:00", "Commissione VI Ambiente Energia Protezione civile", "PAR n. 101"),
+            ("2026-12-09", "15:30", "Commissione VIII Agricoltura montagna foreste e parchi", None),
+            ("2026-12-15", "10:00", "Consiglio regionale", None)])
+        # a PDF that is listed and gone leaves the meeting, under its committee's page
+        self.assertEqual(r.items[0]["business"], "")
+        self.assertTrue(r.items[0]["url"].endswith("/II-commissione-affari-istituzionali"))
+        self.assertTrue(r.items[1]["business"].startswith("Regolamento regionale di definizione"))
+        self.assertTrue(r.items[3]["business"].startswith("Audizione in merito al Pdl n. 143"))
+        self.assertEqual(r.items[4]["detail"], "Assemblea")
+
+    def test_lombardia_a_part_answer_prunes_nothing(self):
+        agenda = fx("lom_agenda.html")
+        url = it.lom_search(agenda, "2026-12-14", "2027-02-01")
+        reply = fx("lom_riunioni.json").replace('"availableResults": 4', '"availableResults": 40')
+        r = it.read_lom(FakeClient({it.LOM_AGENDA: agenda, url: reply}), ra.Ctx("2026-12-14", "2027-02-01"))
+        self.assertEqual((len(r.gaps), r.units), (1, [ra.meeting(r.items[0]["meeting_id"])]))
 
     def test_basilicata(self):
         page, opened = fx("bas_convocazioni.html"), fx("bas_convocazione_91.html")
@@ -328,7 +365,7 @@ class CollectTest(unittest.TestCase):
 
     def test_every_region_declared(self):
         self.assertEqual(len(it.REGIONS), 22)
-        for code in ("lom", "ven"):
+        for code in ("ven", "bz"):
             self.assertEqual(it.REGIONS[code].status, "blocked")
         self.assertIsNotNone(it.REGIONS["sar"].reader)
 

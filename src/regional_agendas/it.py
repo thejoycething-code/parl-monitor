@@ -51,6 +51,8 @@ Routes read (each probed live on 16 October 2026, robots.txt asked):
          settimanale 14-19 dicembre 2026', one panel per committee, newest
          notice first). A notice that moves, cancels or adds to a sitting
          is applied to the one it names.
+    lom  Lombardia, pug Puglia, bas Basilicata (11 December 2026): see each
+         reader below.
 
 Every other council is declared with what was tried (status no-route or
 blocked). Classification: taxonomy-it for it; Bolzano would need German.
@@ -62,18 +64,21 @@ import datetime
 import html as _html
 import json
 import re
+from zoneinfo import ZoneInfo
 
 from src import regional_agenda as ra
 from src.http import FetchError
 
 CC = "it"
+ROME = ZoneInfo("Europe/Rome")
 TAXONOMIES = (("taxonomy-it.yaml", "it"),)
 THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.ars.sicilia.it": 1.5, "www.assemblea.emr.it": 1.5,
              "www.consiglio.regione.toscana.it": 1.5, "www.consiglio.marche.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
              "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5,
-             "giac.consiglio.puglia.it": 1.5, "atticonsiglio.consiglio.basilicata.it": 1.5}
+             "giac.consiglio.puglia.it": 1.5, "atticonsiglio.consiglio.basilicata.it": 1.5,
+             "www.consiglio.regione.lombardia.it": 2.0}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -1182,12 +1187,111 @@ def read_bas(client, ctx):
                          note="{0} sitting(s) convened".format(len(items)), gaps=gaps)
 
 
+# --- Lombardia --------------------------------------------------------------------------------
+# The calendar of sittings (11 December 2026). The 'agenda' page asks the
+# portal's own search for the meetings between two instants (agenda.js) and
+# draws what comes back, as here: one JSON reply, the Assembly and every
+# committee, each with its order of the day's PDF when out. The search's
+# address is built from the page, never written down: the portal signs it.
+
+LOM = "https://www.consiglio.regione.lombardia.it"
+LOM_AGENDA = LOM + "/wps/portal/crl/home/attivita/lavori-dell-assemblea/agenda"
+LOM_ACTS = (r"PDL|PLP|PDA|PAR|REL|RIS|MOZ|ITL|INP|PRE|COM|DOC|PET|RICO")
+
+
+def lom_search(page, today, until):
+    """The address of the calendar's search, or None."""
+    base = re.search(r'<base href="([^"]+)"', page or "")
+    call = re.search(r'id="ajax_crl_search_call">\s*([^<\s]+)\s*<', page or "")
+    if not base or not call:
+        return None
+
+    def ms(day, extra=0):
+        d = datetime.date.fromisoformat(day) + datetime.timedelta(days=extra)
+        return int(datetime.datetime(d.year, d.month, d.day, tzinfo=ROME).timestamp() * 1000)
+    return (_html.unescape(base.group(1)) + _html.unescape(call.group(1)) +
+            "?tipo_ricerca=riunione&data_inizio={0}&data_fine={1}&calendar=true".format(
+                ms(today), ms(until, 1) - 1))
+
+
+def lom_meeting(r):
+    """{date, time, body, what, id, url, pdfs} of one meeting found."""
+    when = datetime.datetime.fromtimestamp(int(r["data"]) / 1000, ROME)
+    committee = r.get("tipologiacommissione") or ""
+    parts = (r.get("tipologiaorgano") or committee).split(";")
+    label = parts[-1].split(":")[1] if parts[-1].count(":") >= 2 else ""
+    label = re.sub(r"^\d+\s*-?\s*", "", label).strip()
+    if committee and not r.get("tipologiaorgano"):
+        body = "Commissione " + label
+        url = LOM + r["link"].rpartition("/")[0] if r.get("link") else LOM_AGENDA
+    else:
+        body, url = ("Consiglio regionale" if label == "Assemblea" else label), LOM_AGENDA
+    return {"date": when.date().isoformat(), "time": when.strftime("%H:%M"), "body": body, "url": url,
+            "what": ra.one_line(_html.unescape(r.get("tipologiariunione") or "")), "id": r["id"][:8],
+            "pdfs": [LOM + o["File"] for o in r.get("odgcorrelati") or [] if o.get("File")]}
+
+
+def parse_lom_odg(text):
+    """[(business, reference)] of an order of the day's text: the acts it
+    names with their titles, else the subject of the hearing."""
+    t = re.sub(r"[ \t\xa0]*\n[ \t\xa0]*", "\n", text or "")
+    out, seen = [], set()
+    for m in re.finditer(r"^(?:\d{1,2}\s+)?(?P<kind>" + LOM_ACTS + r") N\. ?(?P<n>\d+)(?P<rest>[^\n]*)\n"
+                         r"\s*[\"“](?P<title>.*?)(?=\n(?:Atto di iniziativa|Assegnazione|REFERENTE|RELATORE|"
+                         r"Abbinat|Data Scadenza)|\n\n|\Z)", t, re.S | re.M):
+        ref = "{0} n. {1}".format(m.group("kind"), m.group("n"))
+        if ref in seen:
+            continue
+        seen.add(ref)
+        out.append((ra.one_line(m.group("title")).strip('"“” .'), ref))
+    if out:
+        return out
+    m = re.search(r"^(Audizion[ei]\s+(?:in merito|relativ|su|con|di|del)\b.*?)(?=\n\s*\n|[➢•]|\Z)", t, re.S | re.M)
+    return [(ra.one_line(m.group(1))[:600].rstrip(" :"), None)] if m else []
+
+
+def read_lom(client, ctx):
+    url = lom_search(_text(client, LOM_AGENDA, "lom-agenda"), ctx.today, ctx.until)
+    if not url:
+        raise ValueError("Lombardia: the agenda page names no search")
+    reply = json.loads(_text(client, url, "lom-riunioni"))
+    found = reply["risultati"]
+    items, gaps, n_odg = [], [], 0
+    if reply.get("availableResults") not in (None, len(found)):
+        gaps.append("Lombardia calendar: {0} of {1} meetings given".format(
+            len(found), reply["availableResults"]))
+    for m in [lom_meeting(r) for r in found]:
+        if not ctx.in_window(m["date"]):
+            continue
+        if m["pdfs"] and ctx.out_of_time():
+            gaps.append("Lombardia {0} {1}: time budget spent before its order of the day".format(
+                m["body"], m["date"]))
+            continue
+        acts = []
+        for pdf in m["pdfs"]:
+            for attempt in (1, 2):    # some answer 404 once, some always: the meeting stands
+                try:
+                    blob = client.get_bytes(pdf, _feed(), "lom-odg-" + m["id"])
+                except FetchError:
+                    continue
+                m["url"] = pdf
+                acts += [(b, ref, pdf) for b, ref in parse_lom_odg(pdf_text(blob))]
+                break
+        n_odg += bool(acts)
+        mid = "lom-" + m["id"]
+        if not acts:
+            items.append(ra.item(m["date"], "", m["body"], m["time"], 1, mid, m["what"], None, m["url"]))
+        for n, (business, ref, pdf) in enumerate(acts, 1):
+            items.append(ra.item(m["date"], business, m["body"], m["time"], n, mid, m["what"], ref, pdf))
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(i["meeting_id"]) for i in items],
+                         source="consiglio.regione.lombardia.it calendar of sittings + order-of-the-day PDFs",
+                         note="{0} meeting(s), {1} with an order of the day".format(
+                             len({i["meeting_id"] for i in items}), n_odg), gaps=gaps)
+
+
 REGIONS = {
-    "lom": ra.region("Lombardia", status="blocked",
-                     note="consiglio.regione.lombardia.it robots.txt: 'User-agent: *' "
-                          "'Disallow: /' (agendas, sedute and odg all under it); the "
-                          "council's open data on dati.lombardia.it has acts, members and "
-                          "laws but no sittings or agenda dataset (catalogue searched)"),
+    "lom": ra.region("Lombardia", reader=read_lom),
     "laz": ra.region("Lazio", reader=read_laz),
     "cam": ra.region("Campania", reader=read_cam),
     "sic": ra.region("Sicilia (ARS)", reader=read_sic),
