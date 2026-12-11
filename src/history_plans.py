@@ -195,7 +195,13 @@ VOTES = [
          periods=terms("pt_rollcalls.py", "--legislature",
                        [("XVI", "2024-03-26", "2025-06-02", 10), ("XV", "2022-03-29", "2024-03-25", 10),
                         ("XIV", "2019-10-25", "2022-03-28", 10), ("XIII", "2015-10-23", "2019-10-24", 10),
-                        ("XII", "2011-06-20", "2015-10-22", 10), ("XI", "2009-10-15", "2011-06-19", 10)]),
+                        ("XII", "2011-06-20", "2015-10-22", 10), ("XI", "2009-10-15", "2011-06-19", 10)])
+         # 11 December 2026: the XIII's and XIV's files leave out their first session;
+         # the bills on our ground from their own pages (some 40 s each).
+         + tuple(Period("pages-" + leg, s0, e0, ("tools/pt_bill_pages.py", "--legislature", leg,
+                                                 "--budget-seconds", B), 60)
+                 for leg, s0, e0 in (("XIV", "2019-10-25", "2020-09-14"),
+                                     ("XIII", "2015-10-23", "2016-09-14"))),
          hosts=("www.parlamento.pt", "app.parlamento.pt")),
     Plan("at", "votes", "ready",
          "Parliament Filter API items by Gesetzgebungsperiode; history pages for votes",
