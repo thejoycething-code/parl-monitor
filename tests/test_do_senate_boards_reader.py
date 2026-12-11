@@ -305,6 +305,40 @@ class RunTest(StoreBase):
         self.assertTrue(any("no board found" in g for g in self.gaps()))
 
 
+class BotCheckTest(StoreBase):
+    def test_the_run_stops_at_youtube_s_bot_check(self):
+        saved, B.MAPS = B.MAPS, os.path.join(self.tmp, "maps.json")
+        with open(saved, encoding="utf-8") as src, open(B.MAPS, "w", encoding="utf-8") as dst:
+            dst.write(src.read())
+
+        class Budget:
+            def exhausted(self):
+                return False
+        tried = []
+
+        def refuse(vid):
+            tried.append(vid)
+            raise OSError("ERROR: [youtube] x: Sign in to confirm you\u2019re not a bot.")
+        try:
+            st = B.run(self.conn, self.today, Budget(), 5, log=lambda *_: None, download_=refuse,
+                       lister=lambda: [("a", "Sesión No. 0126, Miércoles 22 de julio del 2026"),
+                                       ("b", "Sesión No. 0127, Miércoles 29 de julio del 2026"),
+                                       ("c", "Sesión No. 0128, Miércoles 5 de agosto del 2026")])
+        finally:
+            B.MAPS = saved
+        self.assertEqual((len(tried), st["read"]), (1, 0))
+
+
+class RematchTest(StoreBase):
+    def test_a_read_matched_to_the_wrong_vote_is_put_right(self):
+        r = self.read("2026-07-22")
+        want = [(b.get("vote"), b.get("fit")) for b in r["boards"]]
+        for b in r["boards"]:
+            b.update({"acta": "999", "vote": "999", "fit": 2})
+        B.rematch(self.conn, {"2026-07-22": r})
+        self.assertEqual([(b.get("vote"), b.get("fit")) for b in r["boards"]], want)
+
+
 class ApplyTest(StoreBase):
     DATES = ("2026-07-22", "2026-07-29", "2026-08-05")
 

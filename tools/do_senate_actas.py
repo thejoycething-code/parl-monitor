@@ -363,6 +363,16 @@ def store_board(conn, acta, key, date, board, today):
         if old and old[0] == "SI" and old[1] not in sheet_labels:
             _gap(conn, today, "vote board {0}: {1} had not voted when the board closed, but the store "
                               "says {2}".format(key, name, old[1]))
+    # A board first matched to the wrong vote leaves rows for senators this
+    # vote's own board does not show: reported, never deleted.
+    shown = {senator_key(rolled[k]) for k in (sa.member_key(p["name"]) for p in board.get("positions") or [])
+             if k in rolled}
+    stray = [m for m, lab in conn.execute("SELECT name, label FROM do_votes WHERE division_key=? "
+                                          "AND member_key NOT IN (%s)" % ",".join("?" * len(shown)),
+                                          [key] + sorted(shown)) if lab in LABEL_BOARD.values()]
+    if stray:
+        _gap(conn, today, "vote board {0}: {1} row(s) from an earlier reading are not on this vote's board: {2}".format(
+            key, len(stray), ", ".join(sorted(stray))))
     count = conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0]
     conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (count, key))
     return n

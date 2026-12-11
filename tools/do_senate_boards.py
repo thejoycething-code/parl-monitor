@@ -89,6 +89,7 @@ VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or (
     os.path.join(SSD, "do-senate-boards-video") if os.path.isdir(SSD)
     else os.path.expanduser("~/runner/do-senate-boards-video"))
 GAPS_EXIT = 3
+BOT_CHECK = "not a bot"                       # YouTube: "Sign in to confirm you're not a bot"
 
 W, H = 480, 270                               # frames are read at this size
 REF_W = 1920
@@ -707,12 +708,29 @@ def gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)", (today, FEED, detail))
 
 
+def rematch(conn, reads):
+    """Match every read's boards to the votes the store holds NOW: an acta read
+    again by a newer parser gains votes and corrects totals (11 December 2026,
+    two boards had been matched to the vote before their own). Nothing is
+    fetched."""
+    for d, r in reads.items():
+        votes = day_votes(conn, d)[0]
+        pairs = match([(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]], votes)
+        for i, b in enumerate(r["boards"]):
+            for k in ("acta", "vote", "fit"):
+                b.pop(k, None)
+            if i in pairs:
+                j, f = pairs[i]
+                b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
+
+
 def apply(conn, today, reads=None, maps=None, log=print, write=True):
     """Name tiles, check each day, write the board files of the clean days of
     verified maps and re-store their actas. Returns stats."""
     from tools import do_senate_actas as tool
     reads = load_reads() if reads is None else reads
     maps = load_maps() if maps is None else maps
+    rematch(conn, reads)
     known = known_positions(conn)
     add_names(maps)
     stats = {"named": 0, "verified": [], "days_written": 0, "broken": 0}
@@ -830,6 +848,10 @@ def run(conn, today, budget, max_days, lister=None, log=print, **kw):
                          portraits=p.setdefault("portraits", []) if p else None, **kw)
         except (OSError, subprocess.SubprocessError, ValueError) as e:
             gap(conn, today, "vote board %s: video not read (%s)" % (d, str(e)[:160]))
+            if BOT_CHECK in str(e):
+                # YouTube asks for proof of a person: stop, never work round it
+                log("do-senate-boards: YouTube's bot check; stopping here, run again another day")
+                break
             continue
         with open(os.path.join(READS, d + ".json"), "w", encoding="utf-8") as fh:
             fh.write(json.dumps(r, ensure_ascii=False, indent=1) + "\n")
