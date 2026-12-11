@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1664788292,
+      "bytes": 1664983855,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6237,10 +6237,12 @@
         "fr-pq-answers",
         "fr-senat",
         "fr-senat-amendment-text",
+        "holyrood",
         "hu-felicitas",
         "hu-wapi",
         "ie-amendment-text",
         "it-probe",
+        "legislation-gov-uk",
         "mx-agenda",
         "mx-chamber",
         "mx-gaceta",
@@ -6270,11 +6272,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 32173,
-      "parts": 2,
+      "files": 32185,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-11T13:23:52Z",
-      "sha256": "c0192d0ee024eab3f4818999c2d8c81527b4cb3857e29a74a17e0ab591e65a98"
+      "published_utc": "2026-12-11T13:42:02Z",
+      "sha256": "3691a606a6b22b980f650c50855229bdb10af973f5f5095e9158ba8a5932c185"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
