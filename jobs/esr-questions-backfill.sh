@@ -7,6 +7,10 @@
 #   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh esr-questions-backfill \
 #     >> ~/runner/logs/esr-questions-backfill.log 2>&1 &
 #
+# ESRQ_ONLY="ct,an,cm,as,cl" reads only those regions. The regions share one
+# three-hour clock, in READERS' order: on 11 December 2026 it ran out in Castilla
+# y Leon, and the three after it were never asked.
+#
 # The raw archive, then the store.
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -19,7 +23,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Spain regional questions backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/esr_questions.py --pages 1500 --max-items 600 --budget-seconds 10800
+python3 tools/esr_questions.py --pages 1500 --max-items 600 --budget-seconds 10800 ${ESRQ_ONLY:+--only "$ESRQ_ONLY"}
 case $? in
   0) ;;
   3) echo "  [gap] some question lists or items were not read or are left (lines above); run it again. Not a failure." ;;
