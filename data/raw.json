@@ -6179,8 +6179,9 @@
       "sha256": "6e3806588dbf565d9e801a7b65809cb2b9fbce104f087ebd8ece1abdebe57df1"
     },
     "2026-12-11": {
-      "bytes": 24776039,
+      "bytes": 25250183,
       "feeds": [
+        "esr-members",
         "mx-agenda",
         "mx-chamber",
         "mx-gaceta",
@@ -6194,11 +6195,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 979,
-      "parts": 5,
+      "files": 1004,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-11T02:11:53Z",
-      "sha256": "8fba3306a7382c13c86255758745b9baed0d3c7d591f3ca5b933859f1c0b8b27"
+      "published_utc": "2026-12-11T02:29:54Z",
+      "sha256": "3d9fffd723e2e0cf527fc3ab04b3972151a4bf046c4ebd1237bc606a84b91482"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
