@@ -242,9 +242,203 @@
    "name": "2020-2024",
    "from": "2022-04-01",
    "to": "2024-08-15",
-   "tiles": {},
-   "portraits": [],
-   "store": false
+   "tiles": {
+    "0": {
+     "name": "Rafael Eduardo Estrella Virella",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "1": {
+     "name": "Santiago José Zorrilla",
+     "confidence": "high",
+     "how": "the same picture as his in the 2024-2028 set"
+    },
+    "2": {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "3": {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "4": {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "5": {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "6": {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "7": {
+     "name": "Ricardo de los Santos Polanco",
+     "confidence": "medium",
+     "how": "the only senator of the 32 left; present all day on 5 July 2023, as his tile is"
+    },
+    "8": {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "9": {
+     "name": "Carlos Manuel Gómez Ureña",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "10": {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "11": {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "12": {
+     "name": "Faride Virginia Raful Soriano",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "13": {
+     "name": "Franklin Martín Romero Morillo",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "14": {
+     "name": "Melania Salvador Jiménez",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "15": {
+     "name": "Iván José Silva Fernández",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "16": {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "17": {
+     "name": "Lenin Valdez López",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "18": {
+     "name": "Alexis Victoria Yeb",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "19": {
+     "name": "José Antonio Castillo Casado",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "20": {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "21": {
+     "name": "Félix Ramón Bautista Rosario",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "22": {
+     "name": "Franklin Ysaías Peña Villalona",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "23": {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "24": {
+     "name": "Virgilio Cedano Cedano",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "25": {
+     "name": "Bautista Antonio Rojas Gómez",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "26": {
+     "name": "David Rafael Sosa Cerda",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "27": {
+     "name": "José Manuel del Castillo Saviñón",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "28": {
+     "name": "Aris Yván Lorenzo Suero",
+     "confidence": "high",
+     "how": "5 July 2023: at the opening and gone by the final roll; the only such senator left"
+    },
+    "29": {
+     "name": "Valentín Medrano Pérez",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "30": {
+     "name": "Ramón Rogelio Genao Durán",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "31": {
+     "name": "Casimiro Antonio Marte Familia",
+     "confidence": "high",
+     "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    }
+   },
+   "portraits": [
+    "2419194cbccbb4784e1c1b1a2b1b2398c2c6b69d80471c1c461b419dbcc1bcaea0731c1ea9207cb2b5bab6a8a27c1d1eba3782abafb3b49b937d1e1fbc5a8d9a74859e787a852320c1739d9bababa79d96692121c8855f9dae9d9c899d622223d08e2d8bad9293809e3a2525d1462858a9a9a59785282828973944c4aca8a3829866292aa76fdae6e8a6909fcbc98f55",
+    "7c1b19182c4337251d191717bb271b426c6d4e3b33241a18bb36257893917b66503a1b19ba48338196958870594e1f1bbc574d789a9c8e736154251cba684a76788d6e535b59321cb77c4b9b928883816b55271db46d498f93847e81695422208b425c878f81767c666e27209fe8f1948080747d6f966521f2f4f5d7908d85708db1b457f4f4f3eba48a98adbac7d3c3",
+    "591d141f579574473517151557211f62988e5b39684b161659273e6a6d6d57526d5f16175f2c4159949e907f6d58181867463c5b9bbbaf89694b1a197aa8306992b59377594c1a1acfba587883a9a0947b6e241cdfbc7b93b0ac9dad854e1c1de5ba5c92a59b8ba08144201fe9b76360998b79966d2b2121e9b57b288da0a1956f4d2424eea95859a09b9c8293b74c25",
+    "221b1c1d232c2814151c1b1b251b192862614219111d1d1c271d155e969c88491421211e5e1e1d7da2a496762b141d1f861e236a8998696844171d209f202d5d7b937c6666232c21ae2637939592998e74513420b8312c8e92878e8c74752123b8422f87827d758c6f351d25b4562a4f8a8d8e885c111526b4652d2d629b8c7a65193c6597432f3790877c8599b0b8b3",
+    "b0a8a5a8b4bab8b4aca6a6a6b2a9a8c8d4d6cfc5b7aea6a7b4b8b5d5dbdcd5ccc5b8a7a7cad0bad5ddddd6ccc4b9a7a8edd9b8ccdad7cbc9c5b8aca8efdfb7c0ced2c8cac9bfbea8f0e1c2d6d6d5d7d4cdc4b5aaefe1c7d6d2d0d4d4cbc5abaaf1e0c8cfccccccd1c9c5b5aaf1dbb9c7caced2ccc7d5e1acf1bbaeb1ccd3cdc8ceecf2bfe4bfd8eadcc3c7d7f1f5f4f0",
+    "2f1c1a1c2d322d28201d1c1d341d1a256b8c907a3d1e1f1f3b241c5eadbbb2a07f2b1f1f903b1f7cb2b8b09d8d3f221fbd5021829fa2a379794d2221c2623f75748b7a716f6c5623c5799896a3a28f9996895124c7837891897a6c789d8c3728c98c3c8d9084817c9c79282abc462a759aa49d919a852e2d6e3c2a68969a998897aeaa60747eb9c08c918e9ab0d4dfe7",
+    "393d1b1b64a8947a331b1b1b59851c4e9aac9b8475271c1bc99a26889cada08a7a691b1bd6aa358da3b2a994868d371cdab85e899098907a74855f1ddeba718b87998b8d85894d1fe1b86f8ba79b8d9a877d5222e5b9708b9f96878f86773525e4aa446c9a7776738e795a27e5613a39979c968f8997a62fc2364985a194938c96c5ccc2d0bdeee1cf9781afd4dedbe1",
+    "3b372b8bc3d2d6c8d75d421f3d383caeb8cbbfa8caa34521403a407391bab5a4bdbb46204539407298b0b3a5a2b04520483a3a6a6776698c9b9b5724503b435260988393918d7a23633b427d7aa08aa492966325763b3863507193838a8748288839375a5d6791898d9c4b2e9f3a3d4c5b858d87c5f1a437b3393f4a545784d8f6f2f488bb384684b3a0edf0f3f4f5f5",
+    "36221b1d2b34392a1e1d1d1d3b3d1c3c4558473323221e1e8c5e2e85a8af9d743b341f20bb7652a5bebdac955d431f20be8865a9b8b9948379512121c2966383799c867e89694a23c7a97ca9aea297a69b783d26c8b25aa8a59d7fa4987d2828ceba4aa199a0908c9c63292acea03282a3a8a1979a95482cc579c2dfa8a29f99a6b9c179d8f2f2f0dc9093a9cce3e8ef",
+    "301e1d1c292f2d27221d1d1a35201e394437322928221e1c61232a7c92947c694d292120b433408c9ca4917c6b3e2720b947488c9ea38e796c4f2b21b95d5d6578997768645e3b22ba7163888697755a5f684025b783529b939b87947d663027b6a575818e8e7d8a79703327d4f1eb8a8aa47c8175757627f1f1f3c88f958a7f71b8c575eff1f3ee9f938870b6d4d7d3",
+    "4e291b222e2d292c231e1c1d532e2442494d3f2f32231e1e5a3c357595978669332b1f1f6696478b9e9f927c4e3d2020aeb45979969374727d411f23dcba636e7086727380612e25dfb97296918b8a9382743225e2ba79978980868e84743028e2b67c8d79917188827f7733e5b57d71889192867c97c67ae5b26f367b948d7d85cbd6d4e97e3e337a83878fcee0dedd",
+    "331f1a22657c6840221c1b1b35201f7099947c5f38221c1b38254a8d9d96857245341e1d3d4d69929989706e59421e1e9c726b8c937f67615e43281fcc8550607f726c6360525120d599567a81828a7a615f3824daab517d8475807d65713a24dbb546757689767c6d69aaa0dfba366d6b7d78777085c0dde06d4f98728c80727abee6e6c595e2e2a16f6e76bceaefec",
+    "3f1f1e1c22241f27271d1c1c41221f1c1d272415231f1e1d472720134d90884e1b251e1d4c29212a8da79c7f3d291e1e512f204f9baaa1896e2c1f1e687822627091865168422720c5a1456b5a87886e70543123dab139809e958c9186572223ddb9376f86837f707f422524e1b848438580857a772b2625e2b45c2b5b929675542a2828e4aa4a2a3c7b795664462a35",
+    "9e221a245c73765f321b1b1bba301f5e5f575a454f341c1cbb40437e99a08f70584f1c1ebc515589a1aa97795e5e1d1ebb5f588fa7ac9b80665a361eb97f7e7e7e9e846459584f21b864758382947881756534248b3d4d98999c7c897f75412741404782889470727873a54ddaecf8af87837c627788aab1f3f4f6e68c8c7d7776a49ec6f3f3f2e8d8968d838dabc3e2",
+    "311f1c2021221d201a1a191b3022202225130c101a0f151b30241a21182a351918110e193527161c3f867851190f0b124b6111166d8f74693d0f0c10b97b123262827b656227100dcb91115d80807788693d1c0fd2a41551786f74746e48280ed7b02638717e797c714e1011d8b73522688186746b524837ddbc3f2c3d7c786a6354b3c1db813042727862656fb3e6e4",
+    "552e1a1a20282b221e1717185c341924261f1f221e1e1819657d1a366e7e7c8163211a1b93a21c7398a59c8a7d301e1cd3b01e709ea89e8f843a1e1ddeb82b648c9f9d7575563f1ee2bc5273657883646d79501fe4ba5b86949394888d815b21e5b5607d9687838188722623e6b766358882897481622524e89c3f2c66959c8c7c7c5726ef59392e5589918065a0b762",
+    "2f1c208aa6a79f9971211d1b33204ba4adafa391ac551e1d36248ba8b9b5a6938e821e1f394294aab8b2a1928c8c1e208f658a8da59d7982878d2821c878897b909c98978e793623d18785a4a69ca59d8b772926d59b5598928c8e9e8b772627d6a8349879837d9d917b2929dcb72b6f989b9a9a88a88d36db7831799e969495a9dfdce5cb88d7e7ca9395bdebecdbef",
+    "1e1e1e2377a186763c1f1f1e1d1e22769da38d7a783c21201e1e44859fa5917c6e8220201e1e568ba1a59681709822231f2b7c7d96a0827672803f2422257f6977856e65767a572622247e9d95848f877b683e282628698e8f828e9278743e292b2b5c888c8c7c8b7a7b6c2b2e4a9b8b94958d8d83a3c493cdeff3bd8e928f89a6d6e4e1f0f2eedb9096aed4e5ececef",
+    "a2191b2a6d73665956291919b11e1d799ea18d7e6f511b1abb2e2e8da6aca28c7657221bba42418da4aea289725e2a1cba5e58798faa967d72742a1eb04c657b6b8c6a526671402065394c9f9d8c8e887b6b2e217999a4979488809480753023f5f3ec978a847a8d7c8fa43af5f5f2b69085838980a7adb0f5f4f2de94988b8396bec9cff4f4f2e9b8919398c9dad6d4",
+    "aba4a3abcedcd6d6c4a2a4a4afa4a3ccd4d7d5cdd2b8a4a4d3a5add5d7dad7d0d1d2a3a4e2aabed5dde0dbd3cfd7a8a4e0b2c0d5dee0dbd2cdd5b0a5e2bab8cac6d4bfc5cccdbea5e2c1b5d0d4d4d7d9d0cdbba6e2c7abd5d7d4ced8d0cdb4a7e1d0a9cdd2d4d3d3d0caada8dfc0aac3d0cfcfd1d0cbc3a9c5b2abc6d3d8d6d3cedde6bcc2dff0f6e6d5d6d3e5eef0ee",
+    "baaba5a4a4a3a4a7a7a2a3a3bcb3a4a5a7a9a8a4a2a5a3a3c5d9a5afc9cfcabfaca1a4a4e9e0a8b8d3d9d2c7b6a2a5a5f2e2aebeced9ccbdb7a5a5a6f4e2b7babccabdb6b8b7ada6f5e0bfc8cecfcacec3beaea7f6e0c2cbd1d0c9cfc8c5aaa8f7d1b1c7c9d3d0c3c8c6aaa8f5c6d3d7cbcfcfc9c7cbd7b2f9fafbf8d7d1d1c8c7dce6e1f8fafbf7f1cecccbe1eff2f0",
+    "35211b305a5d4d4a522d1f1e3826215549474638464d1e1e52582c50596f70504147251fbf6f376c748b92866b582d20d3813b707897998e726e3722d8943d6b6a788c745c6d3222dca343676c6a856c65622425deb336688d8f917d806c2627e0982c5e7f7f836b78612928da4a2e507d799d7b764e2b2b9f3950c3867c7d73778e5c32bdafefe4d5807874a2acccd0",
+    "bca6a4a9b5b6b5bbb0a2a2a1bca7a7b9b1afaeabb4b3a3a3bea9acbbcfd0c8c0aebaa6a3bfabb2cdd4d6cfc7b4aea5a4c3b2b3d1d8d8c9c2b8aaa5a4cad5acc6d0cecabfbeaeb1a4ede0b5bfc6c9cac7c1bab5a5f4e5b4cbcdd2cfd2c3bbada6f6e4b5c4c9c6c8ccc6bcaca7f7e5bdb7c6c6c8cbc6bed2aaf8e0b3b3cecbcec8c6d9eee1f9d2e7f6edc9c9c3d7f0f3f1",
+    "a3a2a2a2a6b1a8a6aba4a3a2a3a2a2a8b3cac6bdb5aca4a3a5a2a3b1c9d1d1c7beada2a3a7a3a4b9c9d2d3cac1baa2a3baa4a8bcc9d2d2c6c0bfa7a4c4a5b3c2c1c3ccc0bcbda8a4c9a6aec4d0d1d2cacac0a6a5cda7a6bbcccecec4cabca6a5d4a8a8aecacad1c3c9b5a7a7dba9aaaac5d1d1cbc7b7a7a9e0aaababcfcfd1cac4daaca8c9acb5daf0d4cec8ddece5cb",
+    "3d221d39636e7261431e1c1b4025276a757b826769461c1d4929557496a2937e746b1f1d54347794aaab9f8c7a752f1d60687798afad9a8a7d744120ba9e5d878e9b818c816f4623e4b33f8a999da39a88703923e9bd3984968f9896876f2b26ecbc54668e8d8f9682843c28edbc723d8d98988f83a3b430eca94b2c76908f87aed5d1aff36a65b5d18f84cce6e3e0e1",
+    "181a1b23879f9580391c1c1c1a1b1b6392aaa68d741f1d1f1c1d20729cb1a79687311f1f1c1d2e797a90a378744c21211c1f527878808e7273742422242156769b9194808b7023243524417b8c9690878a6825254d25297c8d7f7e77894c28283f2929628a9f978b7f5c292a35347ccd8690908188b9a67ca9e7efedd1987f94c6d9dde6f1f3f2f2edf47ed7e7e4e5e6",
+    "a6a4a5a5a6b1b5aaa6a6a6a6aea5a5a9bec7cabfb6a6a6a7b9a6a7b6ced6d6cec9b1a7a7c1a7a8bfd1d9d7d1cbbca7a7c6a7a7bdd2dcd8d5cdbfa7a7ceaac3c8cccbd7c8c2c1aca9d5aacccdd8d6d4cecec9aeabdda9c7cbd8d3d1c8d1c6adabccacbfced1cacac1cdbdaaaab1b9ecd1d2d5d2c9cab3ababb5e9f5e5cfd3d2c6d2e5dbcbf0f8f8f9e3c9c4c1d7e3e7ec",
+    "141516183b6e7838171715141516153c95b5aa91411616161f17196faeb8b09c7426171643181f88a8b5aea18b3417166d172f888ca0a5907d5119189d196f8d878c9c787a681a19b5276598aca79d918a581a1bb7462d88a097918f8e3e1d1cb64f2270a2848a788c251f1e6e3a26579da29a8f701f201f3b3a2cac9f9ea08e74222321519cd8e2b9a29990ba8b4a21",
+    "34201b1b24333324241d1e1e4c341b23354541281f201e1e9c521f59919e7c472b281f1ec26d39889f9f9182542c231fc6834382a1a49582683f2520cd9e556878906e5b654f3c22cfb15896998890826f5d4423d2c164989982918b6f602d26cd7a4c868a908c81715e2929bb6f6e8b83827b7f798e382becefeed98c8d817d90bfaa3feef2f3ecb37173a7dee0e2c3",
+    "342e202251857e64362622234966234f9695836f3f352424b48025789697846e4b302926ce9135899d9a846e5a322e28d5a13c819b8f7765655d372adab239667e75755f65605f2bdcb8457b938187736758482edeba48767b68887c6b693431dd7536616673647b6f736a33cd43355b737b7a79739ac141a38dcadb8585817795d4dfb4f4f5f8efa97068b4e4eaeceb",
+    "1b1e1f1d202727211f1e20211d1e1f23507c725a2b1b2121221f1f62acb5b09c681c212434202493afb8b2a0812123264c232d949fae907e822c242668264b797ba491838f5e5b2884274fa5a8a996aa9971432b9a28429a8c816d7d8e62492dac2b378a677f73605e5e4930bd352f507284786f4c549d4f943432366d9a8666559fcbdc445698c99877696faedce6e5",
+    "aba2a2a2a4abb2afa8a2a3a3bca2a2a8c8d6d7d0c8aaa4a4d6a2a3bed0d8d7d4ccbaa4a4dea5a5c3cfd8dbcfc9c0a3a6e0aba4bfc6cdd4cdc6c2a7a5e2b5b4c4d0d0d6cececcb6a6e3c1b9c5d2cfd1c9d3ccb5a5e0caaac7cbc6ccc5d0c9afa6e1d7a7bdccd1d2cdcdc4a7a7e0d2a8b1cad0d2cccbbda8a9cdb5a9b4cecdcdc9c9c9aaa9b5c2d7efeccec9c6c7e4d9ba"
+   ],
+   "store": true
   }
  ]
 }
