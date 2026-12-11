@@ -30,6 +30,13 @@ class Parsers(unittest.TestCase):
         self.assertEqual((r["date"], r["asker"], r["party"]),
                          ("2026-12-02", "Pedro José Hernando García", "Grupo Parlamentario Regionalista"))
 
+    def test_cantabria_unattached_deputy(self):
+        row = ('<tr><td class="views-field views-field-field-numexp"><a href="/a/b">11L/5300-9</a></td>'
+               '<td class="views-field views-field-field-extracto">Pregunta relativa a X, presentada por '
+               'D. Cristóbal Palacio Ruiz, Diputado no adscrito</td></tr>')
+        r = q.parse_cb_list(row, "written")[0]
+        self.assertEqual((r["asker"], r["party"]), ("Cristóbal Palacio Ruiz", "Diputado no adscrito"))
+
     def test_andalucia_pairs_askers_with_their_own_number(self):
         rows = q.parse_an_list(text("an-q-list.html", "latin-1"))
         self.assertEqual(len(rows), 5)

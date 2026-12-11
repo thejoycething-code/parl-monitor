@@ -9,9 +9,12 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     cb  Cantabria    the list by type carries number, date and "presentada por D. X, del Grupo Y"
     an  Andalucía    decontrol.do, five a page: askers with groups, title, number, date (in progress)
     ri  La Rioja     the initiatives list by type (number, date, title); the asker from the item page
-    cn  Canarias     the year's JSON (number, date, title); the asker from tramites.py
+    cn  Canarias     the year's JSON (number, date, title); the asker from tramites.py. Written
+                     questions only: PO/P and PO/C answer 404 and PO an empty list (11 December 2026)
     ar  Aragón       the Domino view (number, title); asker from the item, date from its BOCA page
-    ex  Extremadura  the list by type (title, number); asker and date from the item
+    ex  Extremadura  the list by type (title, number); asker and date from the item. Like Andalucía's,
+                     these lists hold only questions still in progress ("gtodos", the whole
+                     legislature, not yet read)
 
     cl  Castilla y León  no list: one page per number (POP, PE, POC), read upwards from where the
                          last run stopped (a cursor row in esr_record_reads); five missing in a row end it
@@ -148,9 +151,10 @@ def parse_cb_list(page, kind):
         ext = re.search(r'views-field-field-extracto">(.*?)</td>', row, re.S)
         title = _text(ext.group(1)) if ext else ""
         asker, party = None, None
-        m = re.search(r",? presentada por (?:D\.ª|Dña\.|D\.|Dª)?\s*(.+?), del (Grupo Parlamentario [^,.]+)", title)
+        m = re.search(r",? presentada por (?:D\.ª|Dña\.|D\.|Dª)?\s*(.+?),\s*(?:del (Grupo Parlamentario [^,.]+)|"
+                      r"(Diputad[oa] no adscrit[oa]))", title)
         if m:
-            asker, party = m.group(1).strip(), m.group(2).strip()
+            asker, party = m.group(1).strip(), (m.group(2) or m.group(3)).strip()
         out.append({"question_id": "cb:" + num.group(2).strip(), "kind": kind,
                     "date": _dmy(date.group(1) if date else ""), "title": title, "asker": asker,
                     "party": party, "url": CB_HOST + num.group(1)})
@@ -173,6 +177,8 @@ def cantabria(ctx):
                 break
             for r in rows:
                 consider(ctx, r)
+            if p == ctx.pages - 1:
+                ctx.left += 1             # the list goes on past this run's pages
 
 
 # --- Andalucía ---------------------------------------------------------------------------------------
@@ -209,6 +215,8 @@ def andalucia(ctx, per_page=5):
             return
         if not rows:
             return
+        if p == ctx.pages * 4 - 1:
+            ctx.left += 1
         for r in rows:
             if r["kind"] != "other" or "pregunta" in r["title"].lower():
                 consider(ctx, r)
@@ -256,6 +264,8 @@ def la_rioja(ctx):
                 break
             for r in rows:
                 consider(ctx, r, detail)
+            if p == ctx.pages - 1 and len(rows) >= 10:
+                ctx.left += 1             # the list goes on past this run's pages
 
 
 # --- Canarias ----------------------------------------------------------------------------------------
@@ -349,8 +359,9 @@ def aragon(ctx):
             try:
                 rec["date"] = ar_dates(ctx.client.get_text(boca, FEED, rec["question_id"].replace(":", "-")
                                                            .replace("/", "-") + "-boca"))
-            except FetchError:
-                pass
+            except FetchError as e:
+                ctx.log("  esr-questions: {0}: its BOCA page did not answer ({1}); no date".format(
+                    rec["question_id"], str(e)[:80]))
     for e, yy in AR_YEARS:
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
@@ -411,6 +422,8 @@ def extremadura(ctx):
                 break
             for r in rows:
                 consider(ctx, r, detail)
+            if p == ctx.pages - 1 and len(rows) >= 10:
+                ctx.left += 1             # the list goes on past this run's pages
             if len(rows) < 20:
                 break
 
