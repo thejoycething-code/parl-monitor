@@ -1,0 +1,33 @@
+import re,json,sys,time,html,urllib.request,urllib.parse,http.cookiejar
+UA="CitizenGO-ParlMonitor/1.0"
+def rd(op,u,d=None):
+    for k in range(4):
+        try: return op.open(u,d,timeout=60).read().decode()
+        except Exception as e: print("retry",k,str(e)[:80],file=sys.stderr); time.sleep(8)
+def fetch(num,offset=0,limit=100):
+    op=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())); op.addheaders=[("User-Agent",UA)]
+    U="https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/cerca-expedients?clear=10,RR&p10_legislatura=15&p10_num_expedient=%s&p10_ordenacio=DATA_OBERTURA_DESC&p10_cerca_executada=S"%num
+    t=rd(op,U); open("out/ctq1.html","w").write(t)
+    def inp(id):
+        m=re.search(r'<input[^>]*id="%s"[^>]*>'%re.escape(id),t)
+        if not m: return ""
+        v=re.search(r'value="([^"]*)"',m.group()); return html.unescape(v.group(1)) if v else ""
+    ms=re.findall(r'"?([\w-]*)"?,"(UkVH[^"]+)",\{"pageItems":"([^"]+)"',t)
+    print([(a,len(b),c[:150]) for a,b,c in ms], re.findall(r'report_(\d{10,})',t)[:4],file=sys.stderr)
+    if not ms: return t
+    ms=[m for m in ms if 'result' in m[0]] or ms
+    ident=json.loads('"%s"'%ms[0][1]); items=[x[1:] for x in ms[0][2].split(',')]
+    rid=re.search(r'report_(\d{10,})',t)
+    cks=dict((a,html.unescape(b)) for a,b in re.findall(r'data-for="([^"]+)" value="([^"]+)"',t))
+    vals={"P10_CERCA_EXECUTADA":"S","P10_NUM_EXPEDIENT":num,"P10_LEGISLATURA":"15","P10_PAGE_OFFSET":str(offset),"P10_ORDENACIO":"DATA_OBERTURA_DESC","P10_PAGE_LIMIT":str(limit)}
+    L=[]
+    for n in items:
+        d={"n":n,"v":vals.get(n, inp(n) if n in cks else "")}
+        if n in cks: d["ck"]=cks[n]
+        L.append(d)
+    pj={"pageItems":{"itemsToSubmit":L,"protected":inp("pPageItemsProtected"),"rowVersion":"","formRegionChecksums":[]},"salt":inp("pSalt")}
+    body={"p_flow_id":"300","p_flow_step_id":"10","p_instance":inp("pInstance"),"p_debug":"","p_request":"PLUGIN="+ident,"p_widget_action":"reset","x01":rid.group(1) if rid else "","p_json":json.dumps(pj)}
+    time.sleep(3)
+    return rd(op,"https://www.parlament.cat/ext/wwv_flow.ajax?p_context="+inp("pContext"),urllib.parse.urlencode(body).encode())
+r=fetch(sys.argv[1],int(sys.argv[2]) if len(sys.argv)>2 else 0,int(sys.argv[3]) if len(sys.argv)>3 else 100); open("out/ctq-%s.html"%sys.argv[1].replace('/','_'),"w").write(r or "")
+print(len(r or "")); print(re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',r))[:1500])

@@ -1,0 +1,550 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<?xml version="1.0" encoding="iso-8859-1"?>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+<head>
+<title>JGPA - Búsqueda de Expedientes (Sencilla)</title>
+<meta http-equiv="imagetoolbar" content="no" />
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/portal.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/general.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/estructura.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/plantillas.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/plantillasPerso.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/formularios/formularios.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/aplicaciones/listados.css" media="all" type="text/css" rel="stylesheet" />
+
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/formularios/calendario.css" media="screen" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/impresion.css" media="print" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/pda.css" media="handheld" type="text/css" rel="stylesheet" />
+<script type="text/javascript" src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/js/portal/portal.js" ></script>
+<script type="text/javascript" src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/tiles/validacion.jsp" ></script>
+<script type="text/javascript" src="/appAst/r/js/wbc_calendario.js" ></script>
+<script type="text/javascript">
+function abrirCalendarioFormulario(control, formulario, campo, tipo, compara, x, y) {
+    Calendario(control, formulario, document.getElementById(campo), tipo, compara, 'dd.mm.yyyy', 'es', 1, 0);
+}
+
+function validateDescargaForm(form) {                                                                   
+   	var formValidationResult;
+       formValidationResult = validateRequired(form); 
+   if (formValidationResult==1)
+   		formValidationResult = validateMask(form); 
+   return (formValidationResult == 1);
+} 
+
+function formulario_mask () { 
+     this.a0 = new Array("EF_FECCRE", "Fecha desde no es válido.", new Function ("varName", "this.mask=/^(0[1-9]|[12][0-9]|3[01])[- /.](0[1-9]|1[012])[- /.](19|20|21)\\d{2}$/;  return this[varName];"));
+     this.a1 = new Array("EF_FECCRE2", "Fecha hasta no es válido.", new Function ("varName", "this.mask=/^(0[1-9]|[12][0-9]|3[01])[- /.](0[1-9]|1[012])[- /.](19|20|21)\\d{2}$/;  return this[varName];"));
+} 
+function formulario_required () { 
+     this.a0 = new Array("LB_RLEGIS", "Es obligatorio seleccionar alguna legislatura.", new Function ("varName", " return this[varName];"));
+} 
+
+</script>
+</head>
+
+<body>
+
+
+
+
+
+
+
+ 
+
+
+		<!-- ENCABEZADO -->
+		<!-- 2014-11-25: Con la nueva web esta pÃ¡gina se integra en un frame, y ya no tiene sentido poner direcciones y demÃ¡s. 
+
+		<div id="encabezado">
+			
+			<h1><a href="/portal.do"  title="Junta General del Principado de Asturias"><span>Junta General del Principado de Asturias</span><img src="/pages/img/comunes/encabezado/logo.gif" alt="Junta General del Principado de Asturias" /></a></h1>
+
+			<ul id="menuauxiliar">
+			<li>
+				<a href="/portal.do" accesskey="1" title="inicio (Tecla de acceso 1)"><img src="/pages/img/comunes/botones/home.gif" alt="inicio (Tecla de acceso 1)" /></a>
+			</li>	
+			<li>
+				<input type="image" name="" src="/pages/img/comunes/botones/imprimir.gif" value="" accesskey="5" onclick="imprimir();" onkeypress="imprimir();" id="menuAuxiliarImprimir" title="imprimir (Tecla de acceso 5)" alt="imprimir (Tecla de acceso 5)" />
+			</li>
+			</ul>
+			<div id="imgfondo">&nbsp;</div>
+			
+		</div>
+		-->
+	
+		
+		<!-- FIN ENCABEZADO -->
+
+
+
+
+		<!-- ENVOLTURA -->	
+		<div id="envoltura"><a name="arriba"></a>
+				
+
+
+
+
+ 
+
+				<!-- NAVEGACIÓN -->
+				<div id="navegacion">
+
+					<ul class="n1">
+								
+							<li class="pmactivosin">
+								<a href="/appAst/SInicial?HC=0">Búsqueda de Expedientes (Sencilla)</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=1">Búsqueda de Expedientes (Avanzada)</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=3">Agenda de Sesiones</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=5">Cuadros Estadísticos de Expedientes</a>	
+
+						 	</li>
+
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=6">Cuadros Estadísticos de Sesiones</a>	
+
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=4">Cuadros de Plazos</a>	
+						 	</li>
+				 	</ul>
+	
+	
+				</div>
+				<!-- FIN NAVEGACIÓN -->
+				
+				<hr />
+
+
+
+
+
+
+
+				<!-- SITUACIÓN -->
+				<div id="situacion">
+					
+					<div id="compas">
+						<span>Está usted en:</span>
+						<ul>
+							<li class="pmcompasactivo"><a href="/appAst/SInicial?HC=0">Búsqueda de Expedientes (Sencilla)</a></li>
+						</ul>
+					</div>
+					<div id="puntoactivo">
+						<h2>Búsqueda de Expedientes (Sencilla)</h2>	
+					</div>
+					
+				</div>
+				<!-- FIN SITUACIÓN -->
+				
+				<!-- RECURSO -->
+				<div id="recurso">
+					
+					<!-- ZONA DE CONTENIDO -->
+					<div class="cajaint">
+						<div class="divideint">
+							<div class="divideintdcha">
+								<div class="cajacontenido">
+
+		
+
+									<!-- LISTADO DE RESULTADOS -->
+									<dl>
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4448/27387&amp;M=20&amp;PO=20&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4448/27387</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión de la diputada del Grupo Parlamentario Popular doña Sandra María Camino Rodríguez a la consejera de Presidencia, Reto Demográfico, Igualdad y Turismo sobre si coincide con la afirmación del consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos en la que señala que no se perderá ni un solo céntimo de fondos europeos en materia de vivienda</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0189/0588/27358&amp;M=20&amp;PO=21&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0189/0588/27358</a>	
+</dt>
+<dd>Pregunta a responder por escrito de la diputada del Grupo Parlamentario Mixto doña Covadonga Tomé Nestal al Consejo de Gobierno sobre qué medidas urgentes piensa adoptar para garantizar la recuperación total de los servicios, el mantenimiento de las instalaciones y la continuidad de las actividades, mantenimiento, pilates, hipopresivos y tonificación en el complejo deportivo de El Cristo, de Uviéu</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0187/0217/27339&amp;M=20&amp;PO=22&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0187/0217/27339</a>	
+</dt>
+<dd>Pregunta urgente a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Vox doña Sara Concepción Álvarez Rouco al Consejo de Gobierno sobre si, hoy en día, UGT y CC. OO. son verdaderamente representativos de los trabajadores asturianos</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0187/0214/27325&amp;M=20&amp;PO=23&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0187/0214/27325</a>	
+</dt>
+<dd>Pregunta urgente a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Popular doña Beatriz Polledo Enríquez al Consejo de Gobierno sobre si va a cumplir, antes del 31 de diciembre de 2026, el plazo legal en materia de dependencia que el presidente Barbón ha prometido reiteradamente</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0187/0215/27326&amp;M=20&amp;PO=24&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0187/0215/27326</a>	
+</dt>
+<dd>Pregunta urgente a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Popular doña María Gloria García Fernández a la consejera de Educación sobre si está adoptando las medidas necesarias para evitar que el conflicto laboral de las educadoras de las escuelas 0-3 se perpetúe en el tiempo</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0187/0216/27330&amp;M=20&amp;PO=25&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0187/0216/27330</a>	
+</dt>
+<dd>Pregunta urgente a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Mixto doña Covadonga Tomé Nestal al Consejo de Gobierno sobre cómo valora el desastre de la ITV de Granda y el derroche de millones de las arcas públicas</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3599/27264&amp;M=20&amp;PO=26&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3599/27264</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Popular doña María Gloria García Fernández a la consejera de Educación sobre si considera satisfactorio el grado de ejecución presupuestaria de su consejería en el capítulo de inversiones en el año 2025</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3600/27265&amp;M=20&amp;PO=27&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3600/27265</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Hacienda, Justicia y Asuntos Europeos sobre si prevé algún nuevo retraso en el derribo de las edificaciones del antiguo HUCA, en el barrio de El Cristo Buenavista, de Oviedo</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3601/27266&amp;M=20&amp;PO=28&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3601/27266</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre de qué ha servido el protocolo firmado con la ministra de Vivienda y Agenda Urbana y la directora de la empresa pública Casa 47, y en qué situación se encuentra la firma del convenio que contemplaba</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3602/27267&amp;M=20&amp;PO=29&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3602/27267</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre cuál es el retraso en cada promoción de vivienda pública promovida por el Principado de Asturias</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3603/27268&amp;M=20&amp;PO=30&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3603/27268</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre si sigue pensando en no vender ninguna vivienda pública</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3604/27269&amp;M=20&amp;PO=31&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3604/27269</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre qué entiende por alquiler asequible</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3605/27270&amp;M=20&amp;PO=32&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3605/27270</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre por qué no cumple lo acordado por el Pleno de esta Junta General del Principado en materia de vivienda el 10 de septiembre de 2026</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3606/27271&amp;M=20&amp;PO=33&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3606/27271</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre en qué situación se encuentra el proceso de conversión en medio propio de la Administración de la empresa pública SEDES</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3607/27272&amp;M=20&amp;PO=34&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3607/27272</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre cuántos edificios y viviendas públicas propiedad del Principado necesitan reparaciones y cuál es la cuantía necesaria para proceder a su arreglo</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3608/27273&amp;M=20&amp;PO=35&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3608/27273</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don José Agustín Cuervas-Mons García-Braga al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre si conoce cuántos activos posee la empresa pública Casa 47 en el Principado de Asturias y cuándo se pondrán a disposición de los asturianos</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3609/27278&amp;M=20&amp;PO=36&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3609/27278</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don Rafael Alonso Alonso al consejero de Ciencia, Industria y Empleo sobre qué exigencias le ha trasladado al Ministerio para la Transición Ecológica y el Reto Demográfico para que Asturias no quede excluida del desarrollo de la red troncal de hidrógeno</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3610/27279&amp;M=20&amp;PO=37&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3610/27279</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don Rafael Alonso Alonso al consejero de Ciencia, Industria y Empleo sobre si no cree que la exclusión de Asturias en el desarrollo de la red troncal de hidrógeno nos aísla y limita nuestras posibilidades de crecimiento</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3611/27280&amp;M=20&amp;PO=38&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3611/27280</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don Rafael Alonso Alonso al consejero de Ciencia, Industria y Empleo sobre si no cree que transformar suelo industrial en dominio público portuario supone incrementar las exigencias para el desarrollo industrial de Asturias</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3612/27281&amp;M=20&amp;PO=39&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3612/27281</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Popular don Rafael Alonso Alonso al consejero de Ciencia, Industria y Empleo sobre por qué insisten en la falta de transparencia con la implantación de Indra en Barros</dd>
+							
+									
+									</dl>
+									<!-- FIN LISTADO DE RESULTADOS -->
+									
+									<!-- PAGINACIÓN DE LOS RESULTADOS -->
+									<div class="paginacion">
+										<span class="total">9219 resultados - Mostrando del 21 al 40.</span>
+										<ul><li class="anteriorpag"><a href="/appAst/SConsIniciat?M=0" title="Anterior">Anterior</a></li><li class="numeropag"><a href="/appAst/SConsIniciat?M=0" title="Pág 1">1</a> |</li><li class="numeropag"> <span class="pagactiva">2</span> |</li><li class="numeropag"><a href="/appAst/SConsIniciat?M=40" title="Pág 3">3</a> |</li><li class="numeropag"><a href="/appAst/SConsIniciat?M=60" title="Pág 4">4</a> |</li><li class="siguientepag"><a href="/appAst/SConsIniciat?M=40" title="Siguiente">Siguiente</a></li></ul>
+									</div>
+									<!-- FIN PAGINACIÓN DE LOS RESULTADOS -->
+									
+
+
+
+									<!-- FORMULARIO DE BÚSQUEDA -->
+									Utilice el formulario para buscar los Expedientes según los siguientes criterios: 
+									<form id="formulario" action="/appAst/SConsIniciat" method="post" class="cajabuscador" onsubmit="return validateDescargaForm(this);">
+										<div class="cuerpoformulario">
+
+		
+<input type="hidden" name="L" id="L" value="20" />
+
+
+
+
+
+			<div class="td100">
+					<span class="etiqueta">Legislatura</span>
+				<label for="LB_RLEGIS">
+				   <select multiple="multiple" name="LB_RLEGIS" id="LB_RLEGIS" size="4" tabindex="100">
+
+    <option value="12" selected="selected">XII Legislatura (2023)</option>
+
+    <option value="11" >XI Legislatura (2019 - 2023)</option>
+
+    <option value="10" >X Legislatura (2015 - 2019)</option>
+
+    <option value="09" >IX Legislatura (2012 - 2015)</option>
+
+    <option value="08" >VIII Legislatura (2011 - 2012)</option>
+
+    <option value="07" >VII Legislatura (2007 - 2011)</option>
+
+    <option value="06" >VI Legislatura (2003 - 2007)</option>
+
+    <option value="05" >V Legislatura (1999 - 2003)</option>
+
+    <option value="04" >IV Legislatura (1995 - 1999)</option>
+
+    <option value="03" >III Legislatura (1991 - 1995)</option>
+
+    <option value="02" >II Legislatura (1987 - 1991)</option>
+
+    <option value="01" >I Legislatura (1983 - 1987)</option>
+
+    <option value="00" >Legislatura P (1982 - 1983)</option>
+
+				   </select>
+				</label>
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Tipo de Expediente</span>
+				<label for="EF_TIPEXP">
+					<input type="text" name="EF_TIPEXP" size="35" tabindex="101" value="" id="EF_TIPEXP" class="no_alfanumerico"  title="Tipo de Expediente"  />
+				</label>
+				<label for="I_TIPEXP">
+  				<input type="submit" name="I_TIPEXP" id="I_TIPEXP" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+
+			<div class="td100">
+				<span class="etiqueta">Número de Expediente</span>
+				<label for="EF_NUMEXP">
+					<input type="text" name="EF_NUMEXP" size="35" tabindex="102" value="" id="EF_NUMEXP" class="no_alfanumerico"  title="Número de Expediente" />
+				</label>
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Fecha de Creación</span>
+				<label for="EF_FECCRE">
+				<span class="fdesde">de</span>
+					<a onclick="javascript:abrirCalendarioFormulario(this,'formulario','EF_FECCRE','desde','EF_FECCRE2',0,0)" onkeypress="javascript:abrirCalendarioFormulario(this,'descargaForm','EF_FECCRE','desde','EF_FECCRE2',0,0)" title="Seleccione la fecha" >
+						<img src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/img/comunes/formulario/calendario.gif" id="CalendarioFechaBusquedaInicio" class="calendario" alt="Calendario"  />
+					</a>
+					<input type="text" name="EF_FECCRE" maxlength="10" size="10" tabindex="103" value="" id="EF_FECCRE" class="no_fecha" title="de" />
+				</label>
+				<label for="EF_FECCRE2">
+				<span class="fhasta">hasta</span>
+					<a onclick="javascript:abrirCalendarioFormulario(this,'formulario','EF_FECCRE2','hasta','EF_FECCRE',0,0)" onkeypress="javascript:abrirCalendarioFormulario(this,'descargaForm','EF_FECCRE','hasta','EF_FECCRE2',0,0)" title="Seleccione la fecha" >
+						<img src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/img/comunes/formulario/calendario.gif" id="CalendarioFechaBusquedaFinal" class="calendario" alt="Calendario" />
+					</a>
+					<input type="text" name="EF_FECCRE2" maxlength="10" size="10" tabindex="104" value="" id="EF_FECCRE2" class="no_fecha" title="hasta" />
+				</label>
+			</div>
+
+
+			<div class="td100">
+				<span class="etiqueta">Órgano Proponente</span>
+				<label for="EF_ORGPRO">
+					<input type="text" name="EF_ORGPRO" size="35" tabindex="105" value="" id="EF_ORGPRO" class="no_alfanumerico"  title="Órgano Proponente"  />
+				</label>
+				<label for="I_ORGPRO">
+  				<input type="submit" name="I_ORGPRO" id="I_ORGPRO" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+			
+			
+			<div class="td100">
+				<span class="etiqueta">Autor Proponente</span>
+				<label for="EF_RNOMBR">
+					<input type="text" name="EF_RNOMBR" size="35" tabindex="106" value="" id="EF_RNOMBR" class="no_alfanumerico"  title="Autor Proponente"  />
+				</label>
+				<label for="I_RNOMBR">
+  				<input type="submit" name="I_RNOMBR" id="I_RNOMBR" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Extracto del Expediente</span>
+				<label for="EF_EXTRAC">
+					<input type="text" name="EF_EXTRAC" size="35" tabindex="107" value="PREGUNTA" id="EF_EXTRAC" class="no_alfanumerico"  title="Extracto del Expediente"  />
+				</label>
+				<label for="I_EXTRAC">
+  				<input type="submit" name="I_EXTRAC" id="I_EXTRAC" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+
+
+			<div class="td100">
+				<label for="CB_ORDER">
+				<span class="etiqueta">Ordenado por</span>
+				<select title="Ordenado por" name="CB_ORDER" id="CB_ORDER" tabindex="108" class="" >
+					<option value="EXP_FECCRE" selected="selected" >Cronológico</option>
+					<option value="EXP_NUMEXP"   >Número de Expediente</option>
+				</select>
+				</label>
+				
+				<label for="RB_ASC"><span class="etiquetaradio">Asc</span><input name="RB_ASC" id="RB_ASC" tabindex="109" type="radio" value="" class="tiporadio" checked="checked" /></label>
+				<label for="RB_DESC"><span class="etiquetaradio">Des</span><input name="RB_ASC" id="RB_DESC"  tabindex="110" type="radio" value="/DESC" class="tiporadio" checked="checked" /></label>
+				
+			</div>	
+
+			<div class="td100">
+  				<span class="etiqueta">Conector</span>
+				
+				<label for="RB_CONEC1"><span class="etiquetaradio">Y</span>
+				<input type="radio" name="RB_CONEC" id="RB_CONEC1" class="tiporadio" value="AND" tabindex="111" checked="checked" /></label>
+				<label for="RB_CONEC2"><span class="etiquetaradio">O</span>
+				<input type="radio" name="RB_CONEC" id="RB_CONEC2" class="tiporadio" value="OR" tabindex="112"  /></label>			
+    			
+			</div>
+
+
+ 			<div class="tdBoton">
+				<input type="submit" name="PB_CONSULTAR" tabindex="113" value="Buscar" class="boton buscar" title="Buscar" alt="Buscar" />
+				<input type="submit" name="PB_LIMPIAR" tabindex="114" value="Limpiar" class="boton reset" title="Limpiar" alt="Limpiar" />
+			</div>
+
+
+
+
+									</div>
+									</form>
+									<!-- FIN FORMULARIO DE BÚSQUEDA -->									
+
+									
+									
+									
+									
+									
+									
+									
+
+																		
+								</div>
+							</div>
+						</div>
+					</div>
+						<!-- UTILIDADES -->
+<!-- 2014-11-25: Con la nueva web esta página se integra en un frame, y ya no tienen sentido algunas cosas de la navegación. 			
+<div id="atajo">
+	<ul>
+		<li><a href="#arriba" id="atajoArriba" title=""></a></li>
+	</ul>
+</div>
+-->
+			<div class="clear">&nbsp;</div>
+				<!-- FIN UTILIDADES -->
+					<!-- FIN ZONA DE CONTENIDO -->
+	
+
+
+
+
+ 
+
+<div id="barrautilidades">
+De lunes a viernes a partir de las 22:00 se procederá a la actualización de datos
+</div>
+
+
+
+
+
+
+
+
+					
+				</div>
+				<!-- FIN RECURSO -->
+				
+		</div>
+		<!-- FIN ENVOLTURA -->
+	
+	
+
+
+
+
+ 
+
+		<!-- PIE -->
+		<!-- 2014-11-25: Con la nueva web esta página se integra en un frame, y ya no tiene sentido poner direcciones y demás. 
+		<div id="pie">
+			<div id="seccion1">
+				<ul>
+					<li>© Junta General del Principado de Asturias</li>
+					<li><address>C Fruela s/n 33071 Oviedo - Asturias</address></li>
+					<li>CIF: S8300003D</li>
+				</ul>
+				<ul>
+					<li>Teléfono: (34) 985 10 75 00</li>
+					<li>Fax: (34) 985 10 75 34</li>
+				</ul>
+				<ul>
+					<li>
+						<a href="/portal.do?IDM=1&amp;NM=1" accesskey="8">Documento legal</a>
+					</li>
+				</ul>
+			</div>
+		</div>		
+		-->
+		<!--FIN PIE -->		
+
+
+
+</body>
+
+</html>

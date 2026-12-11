@@ -16,6 +16,7 @@ from src import db, drain, es_regions_store  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "es_regions_q")
 FIX2 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q2")
+FIX3 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q3")
 
 
 def text(name, enc="utf-8", where=FIX):
@@ -103,6 +104,25 @@ class WholeLegislature(unittest.TestCase):
         self.assertTrue(rows[0]["title"].startswith("El planteamiento del Gobierno"))
         self.assertNotIn("Creada", rows[0]["title"])
         self.assertTrue(q.parse_cn_search(text("cn-q-oral-comision-trimmed.html", where=FIX2), "oral-committee"))
+
+
+class CastillaLaManchaAsturias(unittest.TestCase):
+    """11 December 2026: kiniciativas (no asker in the list) and agoranet (newest first, in a session)."""
+
+    def test_castilla_la_mancha_list_and_item(self):
+        rows = q.parse_cm_list(text("cm-list-p1.html", where=FIX3))
+        self.assertEqual(len(rows), 25)
+        self.assertEqual((rows[0]["question_id"], rows[0]["kind"]), ("cm:11/PE-00234", "written"))
+        self.assertEqual(q.parse_cm_item(text("cm-item.html", where=FIX3)),
+                         ("María José Gil Martínez", "Grupo Parlamentario Popular", "2025-01-29", "2025-02-21"))
+
+    def test_asturias_list_and_item(self):
+        rows = q.parse_as_list(text("as-list-p1.html", "latin-1", FIX3))
+        self.assertEqual(len(rows), 20)
+        self.assertEqual([r["kind"] for r in rows[:3]], ["oral", "oral-committee", "written"])
+        self.assertEqual(rows[2]["question_id"], "as:12/0189/0590")
+        self.assertEqual(q.parse_as_item(text("as-item.html", "latin-1", FIX3)),
+                         ("Javier González Vegas", "Grupo Parlamentario Convocatoria por Asturies", "2026-11-17"))
 
 
 class CastillaLeon(unittest.TestCase):
