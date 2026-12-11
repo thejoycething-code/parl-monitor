@@ -48,7 +48,7 @@ from src import amendtext, hu_store
 FEED = "hu-amendment-text"
 HOST_THROTTLE_S = 1.0
 PURPOSE_CHARS = amendtext.OPERATIVE_CHARS
-TERM_DIR = "https://www.parlament.hu/irom43/{0:0>5}/{0:0>5}"
+TERM_DIR = "https://www.parlament.hu/irom{1}/{0:0>5}/{0:0>5}"      # the term's own folder
 
 _NUMBER = re.compile(r"Iromány\s*száma\s*:\s*([A-Z])\s*/\s*(\d+)\s*/\s*(\d+)", re.I)
 _HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s+előtti|Részletes\s+vitát\s+"
@@ -64,10 +64,15 @@ def _fold(text):
     return re.sub(r"\s+", "", hu_store.norm(text or "")).lower()
 
 
-def pdf_url(paper_url, izon, sub):
-    """The sub-document's PDF beside the paper's own (the W-API's link)."""
+def pdf_url(paper_url, izon, sub, date=None):
+    """The sub-document's PDF beside the paper's own (the W-API's link); an
+    earlier term's vote in that term's folder (the papers stored are the
+    current term's). Until 11 December 2026 every vote since 2006 was asked
+    of irom43, and 17,700 were not found."""
+    if hu_store.past_term(date):
+        paper_url = None
     m = re.match(r"^(https://www\.parlament\.hu/irom\d+/\d+/\d+)\.pdf$", paper_url or "")
-    base = m.group(1) if m else TERM_DIR.format(int(izon))
+    base = m.group(1) if m else TERM_DIR.format(int(izon), hu_store.term_of(date) or max(hu_store.TERM_STARTS))
     return "{0}-{1:0>4}.pdf".format(base, int(sub))
 
 
@@ -110,8 +115,9 @@ class HungaryReader(amendtext.Reader):
     def candidates(self, conn):
         rows = conn.execute(
             "SELECT d.vote_ts, d.date, COALESCE(d.outcome, '') || ': ' || COALESCE(d.title, ''), "
-            "d.motion, d.paper_key, d.areas, p.url, p.title FROM hu_divisions d LEFT JOIN hu_papers p "
-            "USING (paper_key) WHERE d.motion_kind = 'amendment' AND d.outcome LIKE '%módosító%' "
+            "d.motion, d.paper_key, d.areas, p.url, COALESCE(p.title, d.title) FROM hu_divisions d "
+            "LEFT JOIN hu_papers p ON p.paper_key = d.paper_key AND d.date >= '" +
+            hu_store.CURRENT_FROM + "' WHERE d.motion_kind = 'amendment' AND d.outcome LIKE '%módosító%' "
             "ORDER BY d.date DESC, d.vote_ts DESC")
         return [dict(zip(("key", "date", "title", "motion", "paper_key", "areas", "paper_url",
                           "paper_title"), r)) for r in rows]
@@ -125,9 +131,10 @@ class HungaryReader(amendtext.Reader):
 
     def fetch(self, row, refs):
         izon, sub = _MOTION.match(hu_store.norm(row["motion"])).groups()
-        url = pdf_url(row.get("paper_url"), izon, sub)
+        url = pdf_url(row.get("paper_url"), izon, sub, row.get("date"))
         try:
-            raw = self.client.get_bytes(url, FEED, "irom43-{0}-{1}".format(izon, sub), archive=False)
+            raw = self.client.get_bytes(url, FEED, "irom{0}-{1}-{2}".format(
+                hu_store.term_of(row.get("date")) or "", izon, sub), archive=False)
         except Exception as exc:                        # noqa: BLE001 - a gap, never fatal
             return amendtext.unreadable(refs, "{0}: {1}".format(url, str(getattr(exc, "cause", exc))[:120]))
         if raw[:5] != b"%PDF-":
