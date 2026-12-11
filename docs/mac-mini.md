@@ -993,7 +993,8 @@ same shape as the judges above:
    archive and then the store, and the wrapper commits as for any job.
    Minutes under the lock, not hours.
    A save's ticket reads `<job> (save)` and goes ahead of every other
-   waiter (judges' saves too), and a backfill holding the lock yields to it:
+   waiter (judges' saves too) except a scheduled job that has waited
+   `QUEUE_AGED` seconds (1800), and a backfill holding the lock yields to it:
    on its first run ni-weekly's save queued behind ten whole jobs.
 
 How the merge treats a table (src/store_delta.py):

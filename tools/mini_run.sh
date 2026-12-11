@@ -368,14 +368,21 @@ queue_live() {   # the live tickets, oldest first; dead ones are removed
 # (JUDGE_PHASE / COLLECT_PHASE=save, ticket "<job> (save)") holds the lock
 # for minutes, so it goes ahead of jobs that hold it for an hour. That
 # morning ni-weekly's save, the first, queued behind ten whole jobs.
-queue_ranked() {   # the live tickets on stdin: saves, scheduled jobs, backfills; each kind oldest first
+# But not for ever (11 December 2026): with fifteen backfill lanes there is
+# always another save, and the 06:31 edition-publish and vote-briefs-daily
+# were still waiting at 08:10. A scheduled job that has waited QUEUE_AGED
+# seconds takes its turn among the saves, by arrival.
+QUEUE_AGED="${QUEUE_AGED:-1800}"
+queue_ranked() {   # the live tickets on stdin: saves and long-waiting jobs, scheduled jobs, backfills; each kind oldest first
   tickets=$(cat)
+  aged_before=$(printf '%017d' $(( ($(date +%s) - QUEUE_AGED) * 1000000 )))
   for want in save other backfill; do
     for qt in $tickets; do
       case "$(cat "$QUEUE/$qt" 2>/dev/null)" in
         *" (save)") [ "$want" = save ] && echo "$qt" ;;
         *-backfill) [ "$want" = backfill ] && echo "$qt" ;;
-        *) [ "$want" = other ] && echo "$qt" ;;
+        *) kind=other; [[ "${qt%%-*}" < "$aged_before" ]] && kind=save
+           [ "$want" = "$kind" ] && echo "$qt" ;;
       esac
     done
   done

@@ -166,6 +166,22 @@ class LockQueueTests(unittest.TestCase):
                                         "vote-verdicts-judge", "br-weekly",
                                         "history-backfill"])
 
+    def test_a_scheduled_job_that_has_waited_long_takes_its_turn_among_the_saves(self):
+        # 11 December 2026: edition-publish waited behind save after save.
+        first = self.start("hr-weekly", hold=HOLDER)
+        self.until(lambda: self.holder() == "hr-weekly", "the holder")
+        procs = []
+        waiters = [("history-backfill", {}), ("edition-publish", {}),
+                   ("ni-weekly", {"COLLECT_PHASE": "save"})]
+        for n, (job, extra) in enumerate(waiters, 1):
+            procs.append(self.start(job, hold=0.2, extra={**extra, "QUEUE_AGED": "0"}))
+            self.until(lambda n=n: len(self.tickets()) == n, job + "'s ticket")
+            time.sleep(1.1)     # the age is counted in whole seconds
+        for p in [first] + procs:
+            rc, out = self.finish(p)
+            self.assertEqual(rc, 0, out)
+        self.assertEqual(self.order(), ["hr-weekly", "edition-publish", "ni-weekly", "history-backfill"])
+
     def test_a_backfill_already_queued_with_the_same_settings_steps_aside(self):
         # 14 November 2026: four extra history-backfill tickets waited at once.
         first = self.start("co-gaceta-backfill", hold=1.5)
