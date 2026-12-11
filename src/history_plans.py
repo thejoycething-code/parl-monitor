@@ -177,7 +177,12 @@ VOTES = [
          "no end date) that resumes by itself; members: the current roster only, so earlier "
          "voters are added as the weekly adds absent ones.",
          periods=once("since-2010", "2010-01-01", ["tools/nl_rollcalls.py", "--since",
-                                                   "2010-01-01", "--budget-seconds", B], 9000),
+                                                   "2010-01-01", "--budget-seconds", B], 9000)
+         # The Eerste Kamer's vote pages reach back to 2015; only the Senate of June 2023
+         # on had been read (11 December 2026). Some 150 pages, newest first.
+         + (Period("eerste-kamer", "2010-01-01", "2023-06-13",
+                   ("tools/nl_eerstekamer.py", "--since", "2010-01-01", "--budget-seconds", B),
+                   160, hosts=("www.eerstekamer.nl",)),),
          hosts=("gegevensmagazijn.tweedekamer.nl",)),
     Plan("pl", "votes", "ready", "Sejm API: sittings and votings by term",
          "2007-11-05",
