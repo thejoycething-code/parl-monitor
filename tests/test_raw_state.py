@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import datetime
 import os
 import re
 import shutil
@@ -1131,7 +1132,9 @@ class RetentionTests(RawReleaseFixture):
         self.assertEqual(rs.keep_days_env({"RAW_KEEP_DAYS": "30"}), 30)
 
     def test_push_trims_old_published_folders_and_pull_leaves_them(self):
-        os.environ["RAW_KEEP_DAYS"] = "30"
+        # Counted from 10 November, the folder that must stay: a fixed 30 days
+        # passed it on 11 December 2026 and the suite failed by the calendar.
+        os.environ["RAW_KEEP_DAYS"] = str((datetime.date.today() - datetime.date(2026, 11, 10)).days + 5)
         self.assertEqual(rs.push(log=lambda *a: None), 0)
         published = dict(self.store)
         self.assertIn("raw-2026-09-20.tar", published)                      # sent whole first
