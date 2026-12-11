@@ -230,6 +230,11 @@ def resolve_once(members, name_raw):
     initial ('ERNESTO' for 'Carlos Ernesto', 'JUAN C' for 'Juan Carlos'). A name
     with no comma must be the member's whole name. Two or more candidates: None."""
     name = (name_raw or "").strip()
+    if "," not in name and len(name.split()) > 1:
+        # The nominal sheets of 2020-21 print surnames alone (src/pe_nominal.py).
+        alone = [m[0] for m in members if _key(m[1]) == _key(name)]
+        if len(alone) == 1:
+            return alone[0]
     if "," in name:
         s_raw, g_raw = name.split(",", 1)
     else:
