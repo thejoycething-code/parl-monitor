@@ -185,6 +185,27 @@ class Reader(unittest.TestCase):
         ch.READERS["md"](c)
         self.assertIn("original%3A.%2AXIII-DS", asked[1])
 
+    def test_catalonia_heads_by_roster(self):
+        from src.pq_answers_es import pdf_text
+        with open(os.path.join(ROOT, "tests", "fixtures", "es_regions_r3", "ct-dspcp-122.pdf"), "rb") as fh:
+            lines = pdf_text(fh.read()).splitlines()
+        turns = ch.catalan_turns(lines, ["Andrés Garcia Berrio", "Juan Fernández Benítez"])
+        who = [(t["speaker"], t["role"]) for t in turns]
+        self.assertIn(("Andrés Garcia Berrio", "member"), who)
+        self.assertIn(("El president", "chair"), who)
+        self.assertFalse([w for w, r in who if r == "government" and " va " in w])
+        garcia = [t for t in turns if t["speaker"] == "Andrés Garcia Berrio"][0]
+        self.assertTrue(garcia["text"].startswith("Gràcies, vicepresidenta. Avui tenim una moció"))
+        self.assertIn("absolutament previsible", garcia["text"])
+        self.assertEqual(ch.catalan_turns(["La consellera de Drets Socials i Inclusió", "Gràcies."], [])[0]["role"],
+                         "government")
+        with open(os.path.join(ROOT, "tests", "fixtures", "es_regions_r3", "ct-transcripcions-ple.html"),
+                  encoding="utf-8") as fh:
+            self.assertEqual(ch.ct_recent(fh.read())[0], "https://www.parlament.cat/document/trancripcio/458240643.pdf")
+        import json
+        with open(ch.CT_SEED, encoding="utf-8") as fh:
+            self.assertEqual(len(json.load(fh)["diaris"]), 122)
+
     def test_castilla_la_mancha_stops_after_three_missing(self):
         class Client:
             asked = []

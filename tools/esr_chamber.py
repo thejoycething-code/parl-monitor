@@ -15,6 +15,9 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
                        document host (www.jgpa.es shows a browser check, which is never answered)
     ib  Illes Balears  the parliament does not answer; the Wayback Machine's copies of
                        repositori/PUBLICACIONS/11/ple/PL-11-NNN.pdf (Catalan forms read by src/esr_diario.py)
+    ct  Catalonia      the plenary Diaris (DSPC-P) by document id: the XV's from config/esr-ct-diaris.json, newer
+                       ones from transcripcions-ple; the speaker's name stands alone on a line, so heads are
+                       recognised by the roster (esr_members) and the chair's and government's offices
     md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
                        copies only (WAYBACK_ONLY), thin (68 and 9 files)
 
@@ -75,6 +78,10 @@ AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
 AS_LEG = 12
 IB_PREFIX = "web.parlamentib.es/repositori/PUBLICACIONS/{leg}/ple/PL-{leg:02d}-"
 IB_LEG = 11
+CT_HOST = "https://www.parlament.cat"
+CT_DOC = CT_HOST + "/api/siapcerca/v1/document?id_document={id}"
+CT_RECENT = CT_HOST + "/web/actualitat/transcripcions-ple/index.html"
+CT_SEED = os.path.join(ROOT, "config", "esr-ct-diaris.json")
 GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
 GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
             "www.es.parlamentodegalicia.es")
@@ -102,9 +109,9 @@ class Ctx:
                                  (doc_id,)).fetchone() is not None
 
 
-def store_doc(ctx, region, doc_id, date, url, lines, version=None):
+def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
-    turns = esr_diario.turns(lines)
+    turns = esr_diario.turns(lines) if turns is None else turns
     kept, title_cache = 0, {}
     chars = sum(len(t["text"]) for t in turns)
     for n, t in enumerate(turns, 1):
@@ -534,8 +541,81 @@ def wayback_only(ctx, region):
     read_pdfs(ctx, region, wayback_items(rows, pattern, region))
 
 
+# --- Catalonia: the Diari prints each speaker's name alone on a line ---------------------------------
+
+CT_CHAIR = re.compile(r"^(?:El|La) (?:president|presidenta|vicepresident|vicepresidenta|secretari|secretària)"
+                      r"(?: (?:primer|primera|segon|segona|tercer|tercera|quart|quarta))?$", re.I)
+CT_GOV = re.compile(r"^(?:El|La) (?:president de la Generalitat|presidenta de la Generalitat|"
+                    r"(?:conseller|consellera) (?:de la |de l['’]|de |d['’]|del |dels )[A-ZÀÁÈÉÍÏÒÓÚÜÇ][^.:;]{0,80})$")
+
+
+def _ct_key(name):
+    return " ".join(w for w in esr_diario.fold(name).replace("’", "'").split() if w not in ("I",))
+
+
+def catalan_turns(lines, names):
+    """Turns of a Parlament de Catalunya Diari: a head is a line that is a deputy's name (the roster's,
+    'i' between surnames ignored), or the chair's or a government member's office on its own."""
+    known = {_ct_key(n): n for n in names}
+    out, cur = [], None
+    for raw in lines:
+        line = raw.strip()
+        if not line or re.match(r"^(DSPC-P \d+|Sessió [\d.]+\s+\d+|\d{1,2} d['’e].* de \d{4})$", line):
+            continue
+        role, speaker = None, None
+        if len(line) < 120 and CT_CHAIR.match(line):
+            role, speaker = "chair", line
+        elif len(line) < 120 and CT_GOV.match(line) and not line.endswith((".", ",")):
+            role, speaker = "government", line
+        elif len(line) < 70 and _ct_key(line) in known:
+            role, speaker = "member", known[_ct_key(line)]
+        if role:
+            cur = {"speaker": speaker, "role": role, "debate": None, "text": ""}
+            out.append(cur)
+        elif cur is not None:
+            cur["text"] = (cur["text"] + " " + line).strip() if not cur["text"].endswith("-") else cur["text"][:-1] + line
+    return out
+
+
+def ct_recent(page):
+    return ["{0}/document/trancripcio/{1}.pdf".format(CT_HOST, m)
+            for m in dict.fromkeys(re.findall(r'href="/document/trancripcio/(\d+)\.pdf"', page or ""))]
+
+
+def catalonia(ctx):
+    names = [r[0] for r in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-ct' AND current=1")]
+    if not names:
+        ctx.gap("ct: no Catalan deputies in esr_members to recognise the speakers by")
+        return
+    items = []
+    try:
+        items += [("ct:trancripcio-" + re.search(r"(\d+)\.pdf$", u).group(1), u)
+                  for u in ct_recent(ctx.client.get_text(CT_RECENT, FEED, "ct-transcripcions"))]
+    except FetchError as e:
+        ctx.gap("ct: transcripcions-ple did not answer ({0})".format(str(e)[:120]))
+    with open(CT_SEED, encoding="utf-8") as fh:
+        items += [("ct:" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in json.load(fh)["diaris"]]
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            raw = ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-"))
+        except FetchError as e:
+            ctx.gap("ct {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        lines = _pdf_lines(raw)
+        if not lines:
+            ctx.gap("ct {0}: no text in the PDF".format(doc_id))
+            continue
+        store_doc(ctx, "ct", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+                  turns=catalan_turns(lines, names))
+    ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
 READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
-           "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc")}
+           "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc"),
+           "ct": catalonia}
 
 
 def make_client(raw_dir=None):

@@ -1,0 +1,738 @@
+{
+ "_note": "Parlament de Catalunya, XV legislature: plenary Diaris (DSPC-P) and their document ids, from the public search (siap-cerca) on 11 December 2026. tools/esr_chamber.py reads newer ones from transcripcions-ple.",
+ "legislature": 15,
+ "diaris": [
+  {
+   "number": "DSPC-P 122",
+   "date": "05/11/2026",
+   "sitting": "56.2, ordinària",
+   "id": "3914485"
+  },
+  {
+   "number": "DSPC-P 121",
+   "date": "04/11/2026",
+   "sitting": "56.1, ordinària",
+   "id": "3914468"
+  },
+  {
+   "number": "DSPC-P 120",
+   "date": "22/10/2026",
+   "sitting": "55.3, ordinària",
+   "id": "3847408"
+  },
+  {
+   "number": "DSPC-P 119",
+   "date": "21/10/2026",
+   "sitting": "55.2, ordinària",
+   "id": "3847406"
+  },
+  {
+   "number": "DSPC-P 118",
+   "date": "20/10/2026",
+   "sitting": "55.1, ordinària",
+   "id": "3847404"
+  },
+  {
+   "number": "DSPC-P 117",
+   "date": "08/10/2026",
+   "sitting": "54.3, ordinària",
+   "id": "3799562"
+  },
+  {
+   "number": "DSPC-P 116",
+   "date": "07/10/2026",
+   "sitting": "54.2, ordinària",
+   "id": "3799560"
+  },
+  {
+   "number": "DSPC-P 115",
+   "date": "06/10/2026",
+   "sitting": "54.1, ordinària",
+   "id": "3799551"
+  },
+  {
+   "number": "DSPC-P 114",
+   "date": "01/10/2026",
+   "sitting": "53.3, específica",
+   "id": "3799538"
+  },
+  {
+   "number": "DSPC-P 113",
+   "date": "30/09/2026",
+   "sitting": "53.2, específica",
+   "id": "3696737"
+  },
+  {
+   "number": "DSPC-P 112",
+   "date": "29/09/2026",
+   "sitting": "53.1, específica",
+   "id": "3696575"
+  },
+  {
+   "number": "DSPC-P 111",
+   "date": "23/09/2026",
+   "sitting": "52.1, ordinària",
+   "id": "3696114"
+  },
+  {
+   "number": "DSPC-P 110",
+   "date": "23/07/2026",
+   "sitting": "50.3, ordinària 51.1, específica",
+   "id": "3508751"
+  },
+  {
+   "number": "DSPC-P 109",
+   "date": "22/07/2026",
+   "sitting": "50.2, ordinària",
+   "id": "3508745"
+  },
+  {
+   "number": "DSPC-P 108",
+   "date": "21/07/2026",
+   "sitting": "50.1, ordinària",
+   "id": "3508747"
+  },
+  {
+   "number": "DSPC-P 107",
+   "date": "09/07/2026",
+   "sitting": "49.2, ordinària",
+   "id": "3469717"
+  },
+  {
+   "number": "DSPC-P 106",
+   "date": "08/07/2026",
+   "sitting": "49.1, ordinària",
+   "id": "3424663"
+  },
+  {
+   "number": "DSPC-P 105",
+   "date": "02/07/2026",
+   "sitting": "48.3, ordinària",
+   "id": "3424655"
+  },
+  {
+   "number": "DSPC-P 104",
+   "date": "01/07/2026",
+   "sitting": "48.2, ordinària",
+   "id": "3417639"
+  },
+  {
+   "number": "DSPC-P 103",
+   "date": "30/06/2026",
+   "sitting": "48.1, ordinària",
+   "id": "3417447"
+  },
+  {
+   "number": "DSPC-P 102",
+   "date": "18/06/2026",
+   "sitting": "47.2, ordinària",
+   "id": "3341206"
+  },
+  {
+   "number": "DSPC-P 101",
+   "date": "17/06/2026",
+   "sitting": "47.1, ordinària",
+   "id": "3334531"
+  },
+  {
+   "number": "DSPC-P 100",
+   "date": "04/06/2026",
+   "sitting": "46.3, ordinària",
+   "id": "3291220"
+  },
+  {
+   "number": "DSPC-P 099",
+   "date": "03/06/2026",
+   "sitting": "46.2, ordinària",
+   "id": "3290320"
+  },
+  {
+   "number": "DSPC-P 098",
+   "date": "02/06/2026",
+   "sitting": "46.1, ordinària",
+   "id": "3286532"
+  },
+  {
+   "number": "DSPC-P 097",
+   "date": "21/05/2026",
+   "sitting": "45.3, ordinària",
+   "id": "3286236"
+  },
+  {
+   "number": "DSPC-P 096",
+   "date": "20/05/2026",
+   "sitting": "45.2, ordinària",
+   "id": "3291362"
+  },
+  {
+   "number": "DSPC-P 095",
+   "date": "19/05/2026",
+   "sitting": "45.1, ordinària",
+   "id": "3286184"
+  },
+  {
+   "number": "DSPC-P 094",
+   "date": "30/04/2026",
+   "sitting": "44.3, ordinària",
+   "id": "3290358"
+  },
+  {
+   "number": "DSPC-P 093",
+   "date": "29/04/2026",
+   "sitting": "44.2, ordinària",
+   "id": "3285738"
+  },
+  {
+   "number": "DSPC-P 092",
+   "date": "28/04/2026",
+   "sitting": "44.1, ordinària",
+   "id": "3290318"
+  },
+  {
+   "number": "DSPC-P 091",
+   "date": "16/04/2026",
+   "sitting": "43.3, ordinària",
+   "id": "3285712"
+  },
+  {
+   "number": "DSPC-P 090",
+   "date": "15/04/2026",
+   "sitting": "43.2, ordinària",
+   "id": "3290356"
+  },
+  {
+   "number": "DSPC-P 089",
+   "date": "14/04/2026",
+   "sitting": "43.1, ordinària",
+   "id": "3286158"
+  },
+  {
+   "number": "DSPC-P 088",
+   "date": "19/03/2026",
+   "sitting": "42.3, ordinària",
+   "id": "3290504"
+  },
+  {
+   "number": "DSPC-P 087",
+   "date": "18/03/2026",
+   "sitting": "42.2, ordinària",
+   "id": "3291520"
+  },
+  {
+   "number": "DSPC-P 086",
+   "date": "17/03/2026",
+   "sitting": "42.1, ordinària",
+   "id": "3286642"
+  },
+  {
+   "number": "DSPC-P 085",
+   "date": "12/03/2026",
+   "sitting": "41.2, ordinària",
+   "id": "3291128"
+  },
+  {
+   "number": "DSPC-P 084",
+   "date": "11/03/2026",
+   "sitting": "41.1, ordinària",
+   "id": "3286370"
+  },
+  {
+   "number": "DSPC-P 083",
+   "date": "26/02/2026",
+   "sitting": "40.3, ordinària",
+   "id": "3286912"
+  },
+  {
+   "number": "DSPC-P 082",
+   "date": "25/02/2026",
+   "sitting": "40.2, ordinària",
+   "id": "3290500"
+  },
+  {
+   "number": "DSPC-P 081",
+   "date": "24/02/2026",
+   "sitting": "40.1, ordinària",
+   "id": "3286906"
+  },
+  {
+   "number": "DSPC-P 080",
+   "date": "12/02/2026",
+   "sitting": "39.3, ordinària",
+   "id": "3287834"
+  },
+  {
+   "number": "DSPC-P 079",
+   "date": "11/02/2026",
+   "sitting": "39.2, ordinària",
+   "id": "3290938"
+  },
+  {
+   "number": "DSPC-P 078",
+   "date": "10/02/2026",
+   "sitting": "39.1, ordinària",
+   "id": "3287832"
+  },
+  {
+   "number": "DSPC-P 077",
+   "date": "29/01/2026",
+   "sitting": "38.3, ordinària",
+   "id": "3286334"
+  },
+  {
+   "number": "DSPC-P 076",
+   "date": "28/01/2026",
+   "sitting": "38.2, ordinària",
+   "id": "3287878"
+  },
+  {
+   "number": "DSPC-P 075",
+   "date": "27/01/2026",
+   "sitting": "38.1, ordinària",
+   "id": "3290746"
+  },
+  {
+   "number": "DSPC-P 074",
+   "date": "18/12/2025",
+   "sitting": "37.3, ordinària",
+   "id": "3286410"
+  },
+  {
+   "number": "DSPC-P 073",
+   "date": "17/12/2025",
+   "sitting": "37.2, ordinària",
+   "id": "3286712"
+  },
+  {
+   "number": "DSPC-P 072",
+   "date": "16/12/2025",
+   "sitting": "37.1, ordinària",
+   "id": "3286736"
+  },
+  {
+   "number": "DSPC-P 071",
+   "date": "05/12/2025",
+   "sitting": "36.3, ordinària",
+   "id": "3286710"
+  },
+  {
+   "number": "DSPC-P 070",
+   "date": "04/12/2025",
+   "sitting": "36.2, ordinària",
+   "id": "3290890"
+  },
+  {
+   "number": "DSPC-P 069",
+   "date": "03/12/2025",
+   "sitting": "36.1, ordinària",
+   "id": "3290496"
+  },
+  {
+   "number": "DSPC-P 068",
+   "date": "20/11/2025",
+   "sitting": "35.3, ordinària",
+   "id": "3290658"
+  },
+  {
+   "number": "DSPC-P 067",
+   "date": "19/11/2025",
+   "sitting": "35.2, ordinària",
+   "id": "3290560"
+  },
+  {
+   "number": "DSPC-P 066",
+   "date": "18/11/2025",
+   "sitting": "35.1, ordinària",
+   "id": "3286624"
+  },
+  {
+   "number": "DSPC-P 065",
+   "date": "06/11/2025",
+   "sitting": "34.2, ordinària",
+   "id": "3285706"
+  },
+  {
+   "number": "DSPC-P 064",
+   "date": "05/11/2025",
+   "sitting": "34.1, ordinària",
+   "id": "3291084"
+  },
+  {
+   "number": "DSPC-P 063",
+   "date": "23/10/2025",
+   "sitting": "33.2, ordinària",
+   "id": "3291218"
+  },
+  {
+   "number": "DSPC-P 062",
+   "date": "22/10/2025",
+   "sitting": "33.1, ordinària",
+   "id": "3286964"
+  },
+  {
+   "number": "DSPC-P 061",
+   "date": "09/10/2025",
+   "sitting": "31.2, ordinària 32.3, ordinària",
+   "id": "3291464"
+  },
+  {
+   "number": "DSPC-P 060",
+   "date": "08/10/2025",
+   "sitting": "32.2, ordinària",
+   "id": "3291124"
+  },
+  {
+   "number": "DSPC-P 059",
+   "date": "07/10/2025",
+   "sitting": "30.1, específica 31.1, ordinària 32.1, ordinària",
+   "id": "3286730"
+  },
+  {
+   "number": "DSPC-P 058",
+   "date": "01/10/2025",
+   "sitting": "29.2, ordinària",
+   "id": "3290522"
+  },
+  {
+   "number": "DSPC-P 057",
+   "date": "30/09/2025",
+   "sitting": "29.1, ordinària",
+   "id": "3291404"
+  },
+  {
+   "number": "DSPC-P 056",
+   "date": "24/07/2025",
+   "sitting": "28.3, ordinària",
+   "id": "3291110"
+  },
+  {
+   "number": "DSPC-P 055",
+   "date": "23/07/2025",
+   "sitting": "28.2, ordinària",
+   "id": "3286128"
+  },
+  {
+   "number": "DSPC-P 054",
+   "date": "22/07/2025",
+   "sitting": "28.1, ordinària",
+   "id": "3286856"
+  },
+  {
+   "number": "DSPC-P 053",
+   "date": "17/07/2025",
+   "sitting": "27.3, ordinària",
+   "id": "3286230"
+  },
+  {
+   "number": "DSPC-P 052",
+   "date": "16/07/2025",
+   "sitting": "27.2, ordinària",
+   "id": "3290436"
+  },
+  {
+   "number": "DSPC-P 051",
+   "date": "15/07/2025",
+   "sitting": "27.1, ordinària",
+   "id": "3286618"
+  },
+  {
+   "number": "DSPC-P 050",
+   "date": "03/07/2025",
+   "sitting": "26.3, ordinària",
+   "id": "3285688"
+  },
+  {
+   "number": "DSPC-P 049",
+   "date": "02/07/2025",
+   "sitting": "26.2, ordinària",
+   "id": "3290462"
+  },
+  {
+   "number": "DSPC-P 048",
+   "date": "01/07/2025",
+   "sitting": "26.1, ordinària",
+   "id": "3285858"
+  },
+  {
+   "number": "DSPC-P 047",
+   "date": "19/06/2025",
+   "sitting": "25.2, ordinària",
+   "id": "3291294"
+  },
+  {
+   "number": "DSPC-P 046",
+   "date": "18/06/2025",
+   "sitting": "25.1, ordinària",
+   "id": "3286144"
+  },
+  {
+   "number": "DSPC-P 045",
+   "date": "05/06/2025",
+   "sitting": "24.2, ordinària",
+   "id": "3291544"
+  },
+  {
+   "number": "DSPC-P 044",
+   "date": "04/06/2025",
+   "sitting": "24.1, ordinària",
+   "id": "3286366"
+  },
+  {
+   "number": "DSPC-P 043",
+   "date": "22/05/2025",
+   "sitting": "23.3, ordinària",
+   "id": "3290978"
+  },
+  {
+   "number": "DSPC-P 042",
+   "date": "21/05/2025",
+   "sitting": "23.2, ordinària",
+   "id": "3286382"
+  },
+  {
+   "number": "DSPC-P 041",
+   "date": "20/05/2025",
+   "sitting": "23.1, ordinària",
+   "id": "3285856"
+  },
+  {
+   "number": "DSPC-P 040",
+   "date": "08/05/2025",
+   "sitting": "22.3, ordinària",
+   "id": "3286570"
+  },
+  {
+   "number": "DSPC-P 039",
+   "date": "07/05/2025",
+   "sitting": "22.2, ordinària",
+   "id": "3285974"
+  },
+  {
+   "number": "DSPC-P 038",
+   "date": "06/05/2025",
+   "sitting": "22.1, ordinària",
+   "id": "3285876"
+  },
+  {
+   "number": "DSPC-P 037",
+   "date": "10/04/2025",
+   "sitting": "21.2, ordinària",
+   "id": "3290974"
+  },
+  {
+   "number": "DSPC-P 036",
+   "date": "09/04/2025",
+   "sitting": "21.1, ordinària",
+   "id": "3290820"
+  },
+  {
+   "number": "DSPC-P 035",
+   "date": "27/03/2025",
+   "sitting": "20.3, ordinària",
+   "id": "3291140"
+  },
+  {
+   "number": "DSPC-P 034",
+   "date": "26/03/2025",
+   "sitting": "20.2, ordinària",
+   "id": "3290392"
+  },
+  {
+   "number": "DSPC-P 033",
+   "date": "25/03/2025",
+   "sitting": "20.1, ordinària",
+   "id": "3291098"
+  },
+  {
+   "number": "DSPC-P 032",
+   "date": "13/03/2025",
+   "sitting": "19.2, ordinària",
+   "id": "3286872"
+  },
+  {
+   "number": "DSPC-P 031",
+   "date": "12/03/2025",
+   "sitting": "19.1, ordinària",
+   "id": "3286786"
+  },
+  {
+   "number": "DSPC-P 030",
+   "date": "27/02/2025",
+   "sitting": "18.2, ordinària",
+   "id": "3286784"
+  },
+  {
+   "number": "DSPC-P 029",
+   "date": "26/02/2025",
+   "sitting": "18.1, ordinària",
+   "id": "3286526"
+  },
+  {
+   "number": "DSPC-P 028",
+   "date": "13/02/2025",
+   "sitting": "17.2, ordinària",
+   "id": "3290672"
+  },
+  {
+   "number": "DSPC-P 027",
+   "date": "12/02/2025",
+   "sitting": "17.1, ordinària",
+   "id": "3286512"
+  },
+  {
+   "number": "DSPC-P 026",
+   "date": "30/01/2025",
+   "sitting": "16.3, ordinària",
+   "id": "3290922"
+  },
+  {
+   "number": "DSPC-P 025",
+   "date": "29/01/2025",
+   "sitting": "16.2, ordinària",
+   "id": "3286902"
+  },
+  {
+   "number": "DSPC-P 024",
+   "date": "28/01/2025",
+   "sitting": "16.1, ordinària",
+   "id": "3286048"
+  },
+  {
+   "number": "DSPC-P 023",
+   "date": "19/12/2024",
+   "sitting": "15.3, ordinària",
+   "id": "3291046"
+  },
+  {
+   "number": "DSPC-P 022",
+   "date": "18/12/2024",
+   "sitting": "15.2, ordinària",
+   "id": "3291074"
+  },
+  {
+   "number": "DSPC-P 021",
+   "date": "17/12/2024",
+   "sitting": "15.1, ordinària",
+   "id": "3286868"
+  },
+  {
+   "number": "DSPC-P 020",
+   "date": "12/12/2024",
+   "sitting": "14.2, ordinària",
+   "id": "3291044"
+  },
+  {
+   "number": "DSPC-P 019",
+   "date": "11/12/2024",
+   "sitting": "14.1, ordinària",
+   "id": "3291380"
+  },
+  {
+   "number": "DSPC-P 018",
+   "date": "28/11/2024",
+   "sitting": "13.3, ordinària",
+   "id": "3285830"
+  },
+  {
+   "number": "DSPC-P 017",
+   "date": "27/11/2024",
+   "sitting": "13.2, ordinària",
+   "id": "3286304"
+  },
+  {
+   "number": "DSPC-P 016",
+   "date": "26/11/2024",
+   "sitting": "13.1, ordinària",
+   "id": "3291118"
+  },
+  {
+   "number": "DSPC-P 015",
+   "date": "14/11/2024",
+   "sitting": "12.2, ordinària",
+   "id": "3291492"
+  },
+  {
+   "number": "DSPC-P 014",
+   "date": "13/11/2024",
+   "sitting": "12.1, ordinària",
+   "id": "3286834"
+  },
+  {
+   "number": "DSPC-P 013",
+   "date": "07/11/2024",
+   "sitting": "11.3, ordinària",
+   "id": "3290328"
+  },
+  {
+   "number": "DSPC-P 012",
+   "date": "06/11/2024",
+   "sitting": "11.2, ordinària",
+   "id": "3291138"
+  },
+  {
+   "number": "DSPC-P 011",
+   "date": "30/10/2024",
+   "sitting": "11.1, ordinària",
+   "id": "3285828"
+  },
+  {
+   "number": "DSPC-P 010",
+   "date": "16/10/2024",
+   "sitting": "9.2, específica 10.1, ordinària",
+   "id": "3286122"
+  },
+  {
+   "number": "DSPC-P 009",
+   "date": "10/10/2024",
+   "sitting": "8.3, específica",
+   "id": "3290818"
+  },
+  {
+   "number": "DSPC-P 008",
+   "date": "09/10/2024",
+   "sitting": "8.2, específica",
+   "id": "3291456"
+  },
+  {
+   "number": "DSPC-P 007",
+   "date": "08/10/2024",
+   "sitting": "8.1, específica",
+   "id": "3286154"
+  },
+  {
+   "number": "DSPC-P 006",
+   "date": "05/09/2024",
+   "sitting": "7.1, ordinària",
+   "id": "3290598"
+  },
+  {
+   "number": "DSPC-P 005",
+   "date": "08/08/2024",
+   "sitting": "6.1, extraordinària",
+   "id": "3286832"
+  },
+  {
+   "number": "DSPC-P 004",
+   "date": "25/07/2024",
+   "sitting": "4.1, ordinària 5.1, específica",
+   "id": "3286772"
+  },
+  {
+   "number": "DSPC-P 003",
+   "date": "11/07/2024",
+   "sitting": "3.1, ordinària",
+   "id": "3286018"
+  },
+  {
+   "number": "DSPC-P 002",
+   "date": "26/06/2024",
+   "sitting": "2.1, ordinària",
+   "id": "3286562"
+  },
+  {
+   "number": "DSPC-P 001",
+   "date": "10/06/2024",
+   "sitting": "1.1, constitutiva",
+   "id": "3291512"
+  }
+ ]
+}
