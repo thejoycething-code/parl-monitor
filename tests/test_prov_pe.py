@@ -320,6 +320,60 @@ class JournalLayouts(unittest.TestCase):
         self.assertEqual(r.resolve("Hon. Alan McIssac (Agriculture and Fisheries)")[0], "alan-mcisaac")
 
 
+class Leftovers(unittest.TestCase):
+    """The second half of a division an older read split at a page break."""
+    URL = "https://web.archive.org/web/2019id_/http://www.assembly.pe.ca/sittings/2018spring/journal/2018-05-02-journal.pdf"
+
+    def setUp(self):
+        import sqlite3
+        from src import prov_store as ps
+        self.ps = ps
+        self.conn = sqlite3.connect(":memory:")
+        ps.ensure_schema(self.conn)
+
+    def div(self, seq, yeas, nays, yea, nay, url=None):
+        key = self.ps.division_key("pe", 65, 3, "2018-05-02", seq)
+        self.ps.store_division(self.conn, {
+            "division_key": key, "prov": "pe", "legislature": 65, "session": 3, "date": "2018-05-02", "seq": seq,
+            "kind": "recorded", "yeas": yeas, "nays": nays, "source_url": url or self.URL, "positions_ok": 1,
+            "tally_note": "names and printed totals from the Journal",
+            "votes": [{"position": p, "ordinal": i, "raw_label": l, "member_key": l.lower()}
+                      for p, ls in (("Yea", yea), ("Nay", nay)) for i, l in enumerate(ls, 1)]})
+        return key
+
+    def day(self, n):
+        self.ps.store_sitting(self.conn, "pe", self.ps.sitting_key("pe", 65, 3, "2018-05-02"), "2018-05-02", "u", divisions=n)
+
+    def marked(self):
+        return [r[0] for r in self.conn.execute("SELECT division_key FROM prov_divisions WHERE positions_ok=0 ORDER BY 1")]
+
+    def test_the_old_half_is_marked_and_the_like_votes_are_not(self):
+        self.div(1, 2, 1, ["A", "B"], ["C"])
+        two = self.div(2, 2, 1, ["A", "B"], ["C"])
+        three = self.div(3, 2, 0, ["A", "B"], [])
+        self.day(2)
+        self.assertEqual(pe.mark_leftovers(self.conn), [(three, two)])
+        self.assertEqual(self.marked(), [three])
+        note = self.conn.execute("SELECT tally_note FROM prov_divisions WHERE division_key=?", (three,)).fetchone()[0]
+        self.assertEqual(note, "duplicate: leftover of a page-split Journal list; the full vote is stored as " + two)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM prov_votes WHERE division_key=?", (three,)).fetchone()[0], 2)
+        self.assertEqual(pe.mark_leftovers(self.conn), [])
+
+    def test_a_vote_the_day_still_counts_is_left(self):
+        self.div(1, 2, 1, ["A", "B"], ["C"])
+        self.div(2, 2, 0, ["A", "B"], [])
+        self.day(2)
+        self.assertEqual(pe.mark_leftovers(self.conn), [])
+
+    def test_other_names_totals_or_source_are_left(self):
+        self.div(1, 2, 1, ["A", "B"], ["C"])
+        self.div(2, 2, 0, ["A", "D"], [])
+        self.div(3, 1, 0, ["A"], [])
+        self.div(4, 2, 1, ["A", "B"], ["C"], url="https://docs.assembly.pe.ca/hansard.pdf")
+        self.day(1)
+        self.assertEqual(pe.mark_leftovers(self.conn), [])
+
+
 class FormerMembers(unittest.TestCase):
     """2024 Hansards print no member list; King and Jameson left in February
     2025, before any stored cover named them."""
