@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<fichaExpediente>
+<datosCabecera>
+<titulo><![CDATA[Proposición de Reforma del artículo 49 de la Constitución Española. ]]></titulo>
+<situacion><![CDATA[Sin modificaciones en el Senado]]></situacion>
+<tipo><![CDATA[Reforma Constitucional.]]></tipo>
+<fechaPresentacion><![CDATA[18-ENE-2024]]></fechaPresentacion>
+<fechaCalificacion><![CDATA[18-ENE-2024]]></fechaCalificacion>
+<legislatura><![CDATA[15]]></legislatura>
+<numero><![CDATA[600/000001]]></numero>
+<expRelacionados><![CDATA[SI]]></expRelacionados>
+<procedimiento><![CDATA[Urgente]]></procedimiento>
+<observaciones><![CDATA[ ]]></observaciones>
+<autores>
+<autor>
+<autorTratam><![CDATA[CONGRESO DE LOS DIPUTADOS]]></autorTratam>
+<autorNombre><![CDATA[1]]></autorNombre>
+<autorCargo><![CDATA[]]></autorCargo>
+</autor>
+</autores>
+<organosCompetentes>
+<organoCompetente><![CDATA[Comisión Constitucional]]></organoCompetente>
+</organosCompetentes>
+<areasTematicas>
+<areaTematica><![CDATA[Derecho constitucional]]></areaTematica>
+</areasTematicas>
+</datosCabecera>
+<publicaciones>
+<boletines>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-1]]></bolNumero>
+<bolFecha><![CDATA[12-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Iniciativa]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-1.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-2]]></bolNumero>
+<bolFecha><![CDATA[18-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Acuerdo de tramitación directa y en lectura única]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-2.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-2]]></bolNumero>
+<bolFecha><![CDATA[18-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Acuerdo de la Mesa de la Cámara]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-2.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-2]]></bolNumero>
+<bolFecha><![CDATA[18-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Toma en consideración]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-2.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-3]]></bolNumero>
+<bolFecha><![CDATA[22-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-3.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-4]]></bolNumero>
+<bolFecha><![CDATA[23-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Aprobación por el Pleno]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-4.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-5]]></bolNumero>
+<bolFecha><![CDATA[26-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Apertura del plazo previsto en el artículo 167.3 de la Constitución Española]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-5.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[B]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[56-6]]></bolNumero>
+<bolFecha><![CDATA[16-FEB-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Texto definitivo]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-56-6.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_51_844]]></bolNumero>
+<bolFecha><![CDATA[19-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Texto remitido por el Congreso de los Diputados]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_51_844.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_51_845]]></bolNumero>
+<bolFecha><![CDATA[19-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Calendario de tramitación]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_51_845.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_53_855]]></bolNumero>
+<bolFecha><![CDATA[24-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_53_855.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_54_857]]></bolNumero>
+<bolFecha><![CDATA[25-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas no admitidas a trámite]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_54_857.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_54_858]]></bolNumero>
+<bolFecha><![CDATA[25-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Dictamen de la Comisión]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_54_858.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_55_859]]></bolNumero>
+<bolFecha><![CDATA[26-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Texto aprobado por el Senado]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_55_859.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_55_860]]></bolNumero>
+<bolFecha><![CDATA[26-ENE-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Apertura del plazo previsto en el artículo 167.3 de la Constitución Española]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_55_860.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_62_889]]></bolNumero>
+<bolFecha><![CDATA[14-FEB-2024]]></bolFecha>
+<bolDescripcion><![CDATA[No solicitud de referéndum para la ratificación]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_62_889.PDF]]></bolURL>
+</boletin>
+</boletines>
+<diariosSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[3]]></dsNumpag>
+<dsNumero><![CDATA[17]]></dsNumero>
+<dsFecha><![CDATA[16-ENE-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Toma en consideración. Acuerdo de tramitación directa y en lectura única.]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-17.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[2]]></dsNumpag>
+<dsNumero><![CDATA[18]]></dsNumero>
+<dsFecha><![CDATA[18-ENE-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Aprobación en lectura única. Votación de conjunto]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-18.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[S]]></dsCamara>
+<dsOrgano><![CDATA[Pleno]]></dsOrgano>
+<dsNumpag><![CDATA[4]]></dsNumpag>
+<dsNumero><![CDATA[13]]></dsNumero>
+<dsFecha><![CDATA[25-ENE-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Aprobación del Dictamen de la Comisión]]></dsDescripcion>
+<dsURL><![CDATA[/legis15/publicaciones/pdf/senado/ds/DS_P_15_13.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[S]]></dsCamara>
+<dsOrgano><![CDATA[Comisión Constitucional]]></dsOrgano>
+<dsNumpag><![CDATA[2]]></dsNumpag>
+<dsNumero><![CDATA[45]]></dsNumero>
+<dsFecha><![CDATA[24-ENE-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Dictamen]]></dsDescripcion>
+<dsURL><![CDATA[/legis15/publicaciones/pdf/senado/ds/DS_C_15_45.PDF]]></dsURL>
+</diarioSesiones>
+</diariosSesiones>
+<boes>
+<boe>
+<boeAnnio><![CDATA[17-FEB-2024]]></boeAnnio>
+<boeNumero><![CDATA[43]]></boeNumero>
+<boeNumeroLey><![CDATA[]]></boeNumeroLey>
+<boeFecha><![CDATA[]]></boeFecha>
+<boeNumpag><![CDATA[]]></boeNumpag>
+<boeTipoLey><![CDATA[]]></boeTipoLey>
+<boeTipoPub><![CDATA[]]></boeTipoPub>
+<boeCorreccionErrores><![CDATA[]]></boeCorreccionErrores>
+<boeURL><![CDATA[http://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099]]></boeURL>
+</boe>
+</boes>
+</publicaciones>
+<plazos>
+</plazos>
+<tramitaciones>
+<tramitacion>
+<tramFecha><![CDATA[18-ENE-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Entrada en registro]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[18-ENE-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Calificación de la Mesa]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[24-ENE-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Reunión de la Comisión para dictaminar]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[24-ENE-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Dictamen sin modificaciones]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[25-ENE-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Aprobación por el Pleno sin modificaciones]]></tramDescripcion>
+</tramitacion>
+</tramitaciones>
+<ponentes>
+</ponentes>
+<enmiendas>
+<enmienda>
+<enmLiteral><![CDATA[Enmiendas]]></enmLiteral>
+<enmCantidad><![CDATA[3]]></enmCantidad>
+<enmURL><![CDATA[/web/actividadparlamentaria/iniciativas/enmiendas/index.html?legis=15=600=000001]]></enmURL>
+</enmienda>
+</enmiendas>
+<votaciones>
+<votacion>
+<votCod><![CDATA[52]]></votCod>
+<votTitSeccion><![CDATA[Votación final sobre el conjunto]]></votTitSeccion>
+<votURL><![CDATA[/web/actividadparlamentaria/sesionesplenarias/pleno/rwdsesionespleno/detalle/votaciones/index.html?legis=15=10=52]]></votURL>
+</votacion>
+</votaciones>
+<sesiones>
+<sesion>
+<sesNombreOrgano><![CDATA[Comisión Constitucional]]></sesNombreOrgano>
+<sesCodOrgano><![CDATA[S011003]]></sesCodOrgano>
+<sesNumero><![CDATA[3]]></sesNumero>
+<sesNumeroConv><![CDATA[1]]></sesNumeroConv>
+<sesTipo><![CDATA[Reunión de Comisión]]></sesTipo>
+<sesFecha><![CDATA[24-ENE-2024]]></sesFecha>
+<sesEstado><![CDATA[Celebrada]]></sesEstado>
+</sesion>
+</sesiones>
+<intervenciones>
+<intervencion>
+<intCodAutor><![CDATA[58925]]></intCodAutor>
+<intNombre><![CDATA[AMORES GARCÍA, JUAN RAMÓN (GPS)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58861]]></intCodAutor>
+<intNombre><![CDATA[ARMAS GONZÁLEZ, ANICETO JAVIER (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59256]]></intCodAutor>
+<intNombre><![CDATA[BARCOS BERRUEZO, MIREN UXUE (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58869]]></intCodAutor>
+<intNombre><![CDATA[BELTRÁN DE HEREDIA ARRONIZ, ESTEFANÍA (GPV)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58117]]></intCodAutor>
+<intNombre><![CDATA[BIDEGUREN GABANTXO, IDURRE (GPERB)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58901]]></intCodAutor>
+<intNombre><![CDATA[CABALLERO MARTÍNEZ, MARÍA MAR (GPMX)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59253]]></intCodAutor>
+<intNombre><![CDATA[CHINEA CORREA, FABIÁN (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58858]]></intCodAutor>
+<intNombre><![CDATA[CLERIES I GONZÀLEZ, JOSEP LLUÍS (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58863]]></intCodAutor>
+<intNombre><![CDATA[DA SILVA MÉNDEZ, MARÍA CARMEN (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59252]]></intCodAutor>
+<intNombre><![CDATA[DELGADO GÓMEZ, CARLA (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59254]]></intCodAutor>
+<intNombre><![CDATA[FERRER MARTÍNEZ, JUANJO (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[57964]]></intCodAutor>
+<intNombre><![CDATA[GARCÍA RODRÍGUEZ, ALICIA (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59769]]></intCodAutor>
+<intNombre><![CDATA[GARCÍA-ESCUDERO MÁRQUEZ, PÍO]]></intNombre>
+<intCargo><![CDATA[PRESIDENTE DE LA COMISIÓN CONSTITUCIONAL]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58903]]></intCodAutor>
+<intNombre><![CDATA[GÓMEZ ENRÍQUEZ, PALOMA (GPMX)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[57979]]></intCodAutor>
+<intNombre><![CDATA[JEREZ JUAN, MIGUEL ÁNGEL (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58931]]></intCodAutor>
+<intNombre><![CDATA[MAGDALENO ALEGRÍA, ANTONIO (GPS)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58005]]></intCodAutor>
+<intNombre><![CDATA[MARTÍN GARCÍA, MARÍA DEL LIRIO (GPS)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59255]]></intCodAutor>
+<intNombre><![CDATA[MORERA CATALÀ, ENRIC XAVIER (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58112]]></intCodAutor>
+<intNombre><![CDATA[RENIU VILAMALA, JOSEP MARIA (GPERB)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58118]]></intCodAutor>
+<intNombre><![CDATA[ZUBIAGA GARATE, MARIO (GPERB)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+</intervenciones>
+</fichaExpediente>
+

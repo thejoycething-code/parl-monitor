@@ -15,10 +15,11 @@ import esr_questions as q  # noqa: E402
 from src import db, drain, es_regions_store  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "es_regions_q")
+FIX2 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q2")
 
 
-def text(name, enc="utf-8"):
-    with open(os.path.join(FIX, name), encoding=enc, errors="replace") as fh:
+def text(name, enc="utf-8", where=FIX):
+    with open(os.path.join(where, name), encoding=enc, errors="replace") as fh:
         return fh.read()
 
 
@@ -75,6 +76,33 @@ class Parsers(unittest.TestCase):
         self.assertEqual(rows[0]["url"], q.EX_HOST + "gdocparlamentario-MTJ8UFJFRS03OTg=-GP")
         self.assertEqual(q.parse_ex_item(text("ex-q-item.html", "cp1252")),
                          ("Bibiano Serrano Calurano", "Grupo Parlamentario Popular", "2026-10-29"))
+
+
+class WholeLegislature(unittest.TestCase):
+    def test_andalucia_by_type(self):
+        rows = q.parse_an_list(text("an-q-todos-pe-onepage-trimmed.html", "latin-1", FIX2))
+        self.assertEqual(rows[0]["question_id"], "an:13-26/PE-000819")
+        self.assertEqual(rows[0]["date"], "2026-12-03")
+        self.assertTrue(rows[0]["asker"].startswith("Ángeles Díaz de la Torre; "))
+        self.assertGreater(len(rows), 10)
+        self.assertIn("tipoespecifico=PE", q.AN_ALL.format(leg=13, t="PE"))
+        self.assertIn("situacion=&", q.AN_ALL)
+
+    def test_extremadura_todos(self):
+        rows = q.parse_ex_list(text("ex-q-todos-list.html", "cp1252", FIX2), "written")
+        self.assertEqual(len(rows), 20)
+        page = text("ex-q-todos-item-answered.html", "cp1252", FIX2)
+        self.assertEqual(q.parse_ex_item(page), ("David Araujo Gomez", "G.P. Unidas Por Extremadura", "2026-01-23"))
+        self.assertEqual(q.ex_answered(page), "2026-03-02")
+
+    def test_canarias_oral_search(self):
+        rows = q.parse_cn_search(text("cn-q-oral-pleno-trimmed.html", where=FIX2), "oral")
+        self.assertEqual(len(rows), 25)
+        self.assertEqual(rows[0]["question_id"], "cn:11L/PO/P-0001")
+        self.assertEqual(rows[0]["date"], "2023-07-28")
+        self.assertTrue(rows[0]["title"].startswith("El planteamiento del Gobierno"))
+        self.assertNotIn("Creada", rows[0]["title"])
+        self.assertTrue(q.parse_cn_search(text("cn-q-oral-comision-trimmed.html", where=FIX2), "oral-committee"))
 
 
 class CastillaLeon(unittest.TestCase):

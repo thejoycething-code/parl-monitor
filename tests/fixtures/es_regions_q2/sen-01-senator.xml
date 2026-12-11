@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<fichaSenador>
+<datosPersonales>
+<idweb><![CDATA[18249]]></idweb>
+<nombre><![CDATA[GORKA]]></nombre>
+<apellidos><![CDATA[ELEJABARRIETA DÍAZ]]></apellidos>
+<sexo><![CDATA[V]]></sexo>
+<estadoCivil><![CDATA[]]></estadoCivil>
+<fechaNacimiento><![CDATA[]]></fechaNacimiento>
+<lugarNacimiento><![CDATA[]]></lugarNacimiento>
+<hijos><![CDATA[]]></hijos>
+<fallecido><![CDATA[NO]]></fallecido>
+<fallecidoFecha></fallecidoFecha>
+<biografia><![CDATA[Senador electo por Gipuzkoa]]></biografia>
+</datosPersonales>
+<legislaturas>
+<legislatura>
+<numLeg><![CDATA[13]]></numLeg>
+<numLegRomano><![CDATA[XIII Legislatura]]></numLegRomano>
+<legislaturaActual><![CDATA[NO]]></legislaturaActual>
+<credenciales>
+<credencial>
+<numCred><![CDATA[194]]></numCred>
+<procedTipo><![CDATA[E]]></procedTipo>
+<procedCod><![CDATA[20]]></procedCod>
+<procedLiteral><![CDATA[Electo:  Gipuzkoa<meta name="Tipo Procedencia" content = "ELECTO"><meta name="Procedencia" content = "GIPUZKOA"><meta name="Legislatura" content = "13">.]]></procedLiteral>
+<procedFecha><![CDATA[Fecha: 28/04/2019]]></procedFecha>
+<procedAntFecha><![CDATA[Fecha anterior elección: 28/04/2019]]></procedAntFecha>
+<sustitucionLiteral><![CDATA[]]></sustitucionLiteral>
+<sustitucionIdweb><![CDATA[]]></sustitucionIdweb>
+<bajaLiteral><![CDATA[Baja (extinción de la Diputación Permanente): 02/12/2019]]></bajaLiteral>
+<posicionHemiciclo><![CDATA[]]></posicionHemiciclo>
+<formElecSiglas><![CDATA[EH Bildu]]></formElecSiglas>
+<formElecNombre><![CDATA[EUSKAL HERRIA BILDU (EH Bildu)]]></formElecNombre>
+<formElecUrl><![CDATA[]]></formElecUrl>
+<partidoSiglas><![CDATA[EH Bildu]]></partidoSiglas>
+<partidoNombre><![CDATA[EUSKAL HERRIA BILDU (EH Bildu)<meta name="Partido politico" content = "EUSKAL HERRIA BILDU">]]></partidoNombre>
+<partidoUrl><![CDATA[]]></partidoUrl>
+<partidoUrlLogo><![CDATA[www.senado.es/legis13/partidos/EH_Bildu_log.gif]]></partidoUrlLogo>
+</credencial>
+</credenciales>
+<gruposParlamentarios>
+<grupoParlamentario>
+<grupoCod><![CDATA[805]]></grupoCod>
+<grupoSiglas><![CDATA[GPERB]]></grupoSiglas>
+<grupoNombre><![CDATA[GRUPO PARLAMENTARIO ESQUERRA REPUBLICANA-EH BILDU]]></grupoNombre>
+<grupoAltaFec><![CDATA[21/05/2019]]></grupoAltaFec>
+<grupoBajaFec><![CDATA[02/12/2019]]></grupoBajaFec>
+</grupoParlamentario>
+</gruposParlamentarios>
+<gruposTerritoriales>
+</gruposTerritoriales>
+<mandatos>
+<mandato>
+<mandatoTipoEx><![CDATA[500]]></mandatoTipoEx>
+<mandatoNumEx><![CDATA[000194]]></mandatoNumEx>
+<mandatoTitEx><![CDATA[Credencial acreditativa de su condición de Senador electo por la circunscripción de Gipuzkoa. ]]></mandatoTitEx>
+</mandato>
+</mandatos>
+<cargos>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S011001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS EXTERIORES]]></cargoOrganoNombre>
+<cargoCod><![CDATA[11]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[31/07/2019]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[23/09/2019]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[G013001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN MIXTA PARA LA UNIÓN EUROPEA]]></cargoOrganoNombre>
+<cargoCod><![CDATA[13]]></cargoCod>
+<cargoNombre><![CDATA[ADSCRITO]]></cargoNombre>
+<cargoAltaFec><![CDATA[30/07/2019]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[23/09/2019]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[DIPPERM]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S000060]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[DIPUTACIÓN PERMANENTE DEL SENADO]]></cargoOrganoNombre>
+<cargoCod><![CDATA[17]]></cargoCod>
+<cargoNombre><![CDATA[MIEMBRO SUPLENTE]]></cargoNombre>
+<cargoAltaFec><![CDATA[24/07/2019]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[02/12/2019]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[GRUPO]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[805]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[GRUPO PARLAMENTARIO ESQUERRA REPUBLICANA-EH BILDU]]></cargoOrganoNombre>
+<cargoCod><![CDATA[22]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ ADJUNTO]]></cargoNombre>
+<cargoAltaFec><![CDATA[21/05/2019]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[02/12/2019]]></cargoBajaFec>
+</cargo>
+</cargos>
+<ponencias>
+</ponencias>
+<iniciativas>
+<iniciativa>
+<iniciativaTipo><![CDATA[680]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta oral en Pleno]]></iniciativaDescr>
+<iniciativatotal><![CDATA[1]]></iniciativatotal>
+</iniciativa>
+</iniciativas>
+<intervenciones>
+<intervencionTipo><![CDATA[intervIniControl]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[680]]></intervTipoex>
+<intervDescr><![CDATA[Pregunta oral en Pleno]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+<intervencionTipo><![CDATA[intervIniLegislativas]]></intervencionTipo>
+<intervencionTipo><![CDATA[intervIniOtras]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[500]]></intervTipoex>
+<intervDescr><![CDATA[Mandato]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+</intervenciones>
+</legislatura>
+<legislatura>
+<numLeg><![CDATA[14]]></numLeg>
+<numLegRomano><![CDATA[XIV Legislatura]]></numLegRomano>
+<legislaturaActual><![CDATA[NO]]></legislaturaActual>
+<credenciales>
+<credencial>
+<numCred><![CDATA[241]]></numCred>
+<procedTipo><![CDATA[E]]></procedTipo>
+<procedCod><![CDATA[20]]></procedCod>
+<procedLiteral><![CDATA[Electo:  Gipuzkoa<meta name="Tipo Procedencia" content = "ELECTO"><meta name="Procedencia" content = "GIPUZKOA"><meta name="Legislatura" content = "14">.]]></procedLiteral>
+<procedFecha><![CDATA[Fecha: 10/11/2019]]></procedFecha>
+<procedAntFecha><![CDATA[Fecha anterior elección: 10/11/2019]]></procedAntFecha>
+<sustitucionLiteral><![CDATA[]]></sustitucionLiteral>
+<sustitucionIdweb><![CDATA[]]></sustitucionIdweb>
+<bajaLiteral><![CDATA[Baja (extinción de la Diputación Permanente): 16/08/2023]]></bajaLiteral>
+<posicionHemiciclo><![CDATA[]]></posicionHemiciclo>
+<formElecSiglas><![CDATA[EH Bildu]]></formElecSiglas>
+<formElecNombre><![CDATA[EUSKAL HERRIA BILDU (EH Bildu)]]></formElecNombre>
+<formElecUrl><![CDATA[]]></formElecUrl>
+<partidoSiglas><![CDATA[EH Bildu]]></partidoSiglas>
+<partidoNombre><![CDATA[EUSKAL HERRIA BILDU (EH Bildu)<meta name="Partido politico" content = "EUSKAL HERRIA BILDU">]]></partidoNombre>
+<partidoUrl><![CDATA[]]></partidoUrl>
+<partidoUrlLogo><![CDATA[www.senado.es/legis14/partidos/EH_Bildu_log.gif]]></partidoUrlLogo>
+</credencial>
+</credenciales>
+<gruposParlamentarios>
+<grupoParlamentario>
+<grupoCod><![CDATA[805]]></grupoCod>
+<grupoSiglas><![CDATA[GPERB]]></grupoSiglas>
+<grupoNombre><![CDATA[GRUPO PARLAMENTARIO ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU]]></grupoNombre>
+<grupoAltaFec><![CDATA[03/12/2019]]></grupoAltaFec>
+<grupoBajaFec><![CDATA[16/08/2023]]></grupoBajaFec>
+</grupoParlamentario>
+</gruposParlamentarios>
+<gruposTerritoriales>
+</gruposTerritoriales>
+<mandatos>
+<mandato>
+<mandatoTipoEx><![CDATA[500]]></mandatoTipoEx>
+<mandatoNumEx><![CDATA[000241]]></mandatoNumEx>
+<mandatoTitEx><![CDATA[Credencial acreditativa de su condición de Senador electo por la circunscripción de Gipuzkoa. ]]></mandatoTitEx>
+</mandato>
+</mandatos>
+<cargos>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S011001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS EXTERIORES]]></cargoOrganoNombre>
+<cargoCod><![CDATA[11]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[04/02/2020]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[29/05/2023]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[G013001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN MIXTA PARA LA UNIÓN EUROPEA]]></cargoOrganoNombre>
+<cargoCod><![CDATA[11]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[13/02/2020]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[29/05/2023]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S012001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS IBEROAMERICANOS]]></cargoOrganoNombre>
+<cargoCod><![CDATA[12]]></cargoCod>
+<cargoNombre><![CDATA[VICEPORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[21/02/2022]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[29/05/2023]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S012001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS IBEROAMERICANOS]]></cargoOrganoNombre>
+<cargoCod><![CDATA[13]]></cargoCod>
+<cargoNombre><![CDATA[ADSCRITO]]></cargoNombre>
+<cargoAltaFec><![CDATA[05/02/2020]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[21/02/2022]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[DIPPERM]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S000060]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[DIPUTACIÓN PERMANENTE DEL SENADO]]></cargoOrganoNombre>
+<cargoCod><![CDATA[17]]></cargoCod>
+<cargoNombre><![CDATA[MIEMBRO SUPLENTE]]></cargoNombre>
+<cargoAltaFec><![CDATA[08/01/2020]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[16/08/2023]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[GRUPO]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[805]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[GRUPO PARLAMENTARIO ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU]]></cargoOrganoNombre>
+<cargoCod><![CDATA[22]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ ADJUNTO]]></cargoNombre>
+<cargoAltaFec><![CDATA[03/12/2019]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[29/05/2023]]></cargoBajaFec>
+</cargo>
+</cargos>
+<ponencias>
+<ponencia>
+<ponenciaTipo><![CDATA[PONEN]]></ponenciaTipo>
+<ponenciaCod><![CDATA[G013001]]></ponenciaCod>
+<ponenciaNombre><![CDATA[Ponencia para participar en la preparación de la Presidencia española del Consejo de la Unión Europea durante el segundo semestre de 2023, creada en el seno de la Comisión Mixta para la Unión Europea.]]></ponenciaNombre>
+<ponenciaTipoex><![CDATA[573]]></ponenciaTipoex>
+<ponenciaNumex><![CDATA[000007]]></ponenciaNumex>
+<ponenciaOrganoPadre><![CDATA[Comisión Mixta para la Unión Europea]]></ponenciaOrganoPadre>
+<ponenciaAltaFec><![CDATA[20/09/2022]]></ponenciaAltaFec>
+<ponenciaBajaFec><![CDATA[29/05/2023]]></ponenciaBajaFec>
+</ponencia>
+<ponencia>
+<ponenciaTipo><![CDATA[PONEN]]></ponenciaTipo>
+<ponenciaCod><![CDATA[G013001]]></ponenciaCod>
+<ponenciaNombre><![CDATA[Ponencia relativa a la Conferencia sobre el Futuro de Europa]]></ponenciaNombre>
+<ponenciaTipoex><![CDATA[573]]></ponenciaTipoex>
+<ponenciaNumex><![CDATA[000003]]></ponenciaNumex>
+<ponenciaOrganoPadre><![CDATA[Comisión Mixta para la Unión Europea]]></ponenciaOrganoPadre>
+<ponenciaAltaFec><![CDATA[04/05/2021]]></ponenciaAltaFec>
+<ponenciaBajaFec><![CDATA[18/05/2021]]></ponenciaBajaFec>
+</ponencia>
+<ponencia>
+<ponenciaTipo><![CDATA[PONEN]]></ponenciaTipo>
+<ponenciaCod><![CDATA[G013001]]></ponenciaCod>
+<ponenciaNombre><![CDATA[Ponencia relativa a la Conferencia sobre el Futuro de Europa]]></ponenciaNombre>
+<ponenciaTipoex><![CDATA[573]]></ponenciaTipoex>
+<ponenciaNumex><![CDATA[000003]]></ponenciaNumex>
+<ponenciaOrganoPadre><![CDATA[Comisión Mixta para la Unión Europea]]></ponenciaOrganoPadre>
+<ponenciaAltaFec><![CDATA[18/05/2021]]></ponenciaAltaFec>
+<ponenciaBajaFec><![CDATA[29/11/2022]]></ponenciaBajaFec>
+</ponencia>
+<ponencia>
+<ponenciaTipo><![CDATA[PONEN]]></ponenciaTipo>
+<ponenciaCod><![CDATA[G013001]]></ponenciaCod>
+<ponenciaNombre><![CDATA[Ponencia para el estudio de las consecuencias derivadas de la salida del Reino Unido de la Unión Europea el 1 de febrero de 2020 y la futura relación con dicho Estado]]></ponenciaNombre>
+<ponenciaTipoex><![CDATA[573]]></ponenciaTipoex>
+<ponenciaNumex><![CDATA[000001]]></ponenciaNumex>
+<ponenciaOrganoPadre><![CDATA[Comisión Mixta para la Unión Europea]]></ponenciaOrganoPadre>
+<ponenciaAltaFec><![CDATA[08/09/2020]]></ponenciaAltaFec>
+<ponenciaBajaFec><![CDATA[16/11/2021]]></ponenciaBajaFec>
+</ponencia>
+</ponencias>
+<iniciativas>
+<iniciativa>
+<iniciativaTipo><![CDATA[550]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Asuntos relativos al Pleno]]></iniciativaDescr>
+<iniciativatotal><![CDATA[1]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[670]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Interpelación]]></iniciativaDescr>
+<iniciativatotal><![CDATA[1]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[680]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta oral en Pleno]]></iniciativaDescr>
+<iniciativatotal><![CDATA[13]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[681]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta oral en Comisión]]></iniciativaDescr>
+<iniciativatotal><![CDATA[6]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[684]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta con respuesta escrita]]></iniciativaDescr>
+<iniciativatotal><![CDATA[139]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[689]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Solicitud de informe al amparo del artículo 202 del Reglamento del Senado]]></iniciativaDescr>
+<iniciativatotal><![CDATA[10]]></iniciativatotal>
+</iniciativa>
+</iniciativas>
+<intervenciones>
+<intervencionTipo><![CDATA[intervIniControl]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[661]]></intervTipoex>
+<intervDescr><![CDATA[Moción en Comisión]]></intervDescr>
+<intervTotal><![CDATA[6]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[662]]></intervTipoex>
+<intervDescr><![CDATA[Moción ante el Pleno]]></intervDescr>
+<intervTotal><![CDATA[4]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[670]]></intervTipoex>
+<intervDescr><![CDATA[Interpelación]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[671]]></intervTipoex>
+<intervDescr><![CDATA[Moción consecuencia de interpelación]]></intervDescr>
+<intervTotal><![CDATA[5]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[680]]></intervTipoex>
+<intervDescr><![CDATA[Pregunta oral en Pleno]]></intervDescr>
+<intervTotal><![CDATA[10]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[710]]></intervTipoex>
+<intervDescr><![CDATA[Comparecencia del Gobierno ante el Pleno]]></intervDescr>
+<intervTotal><![CDATA[4]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[711]]></intervTipoex>
+<intervDescr><![CDATA[Comparecencia de miembros del Gobierno en alguna Comisión]]></intervDescr>
+<intervTotal><![CDATA[31]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[713]]></intervTipoex>
+<intervDescr><![CDATA[Comparecencia de autoridades y funcionarios en alguna Comisión]]></intervDescr>
+<intervTotal><![CDATA[10]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[715]]></intervTipoex>
+<intervDescr><![CDATA[Otras comparecencias en alguna Comisión]]></intervDescr>
+<intervTotal><![CDATA[6]]></intervTotal>
+</intervencion>
+<intervencionTipo><![CDATA[intervIniLegislativas]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[610]]></intervTipoex>
+<intervDescr><![CDATA[Autorización de Convenios Internacionales (artículo 941 de la Constitución)]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[621]]></intervTipoex>
+<intervDescr><![CDATA[Proyecto de Ley]]></intervDescr>
+<intervTotal><![CDATA[2]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[622]]></intervTipoex>
+<intervDescr><![CDATA[Proposición de ley de Grupos Parlamentarios del Senado]]></intervDescr>
+<intervTotal><![CDATA[2]]></intervTotal>
+</intervencion>
+<intervencionTipo><![CDATA[intervIniOtras]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[500]]></intervTipoex>
+<intervDescr><![CDATA[Mandato]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[573]]></intervTipoex>
+<intervDescr><![CDATA[Ponencias y Subcomisiones de estudio constituidas en el seno de las Comisiones Mixtas]]></intervDescr>
+<intervTotal><![CDATA[2]]></intervTotal>
+</intervencion>
+</intervenciones>
+</legislatura>
+<legislatura>
+<numLeg><![CDATA[15]]></numLeg>
+<numLegRomano><![CDATA[XV Legislatura]]></numLegRomano>
+<legislaturaActual><![CDATA[SI]]></legislaturaActual>
+<credenciales>
+<credencial>
+<numCred><![CDATA[245]]></numCred>
+<procedTipo><![CDATA[E]]></procedTipo>
+<procedCod><![CDATA[20]]></procedCod>
+<procedLiteral><![CDATA[Electo:  Gipuzkoa<meta name="Tipo Procedencia" content = "ELECTO"><meta name="Procedencia" content = "GIPUZKOA"><meta name="Legislatura" content = "15">.]]></procedLiteral>
+<procedFecha><![CDATA[Fecha: 23/07/2023]]></procedFecha>
+<procedAntFecha><![CDATA[Fecha anterior elección: 23/07/2023]]></procedAntFecha>
+<sustitucionLiteral><![CDATA[]]></sustitucionLiteral>
+<sustitucionIdweb><![CDATA[]]></sustitucionIdweb>
+<bajaLiteral><![CDATA[]]></bajaLiteral>
+<posicionHemiciclo><![CDATA[127]]></posicionHemiciclo>
+<formElecSiglas><![CDATA[ERC-ESQUERRES PER LA INDEPENDÈNCIA]]></formElecSiglas>
+<formElecNombre><![CDATA[ESQUERRA REPUBLICANA DE CATALUNYA-ESQUERRES PER LA INDEPENDÈNCIA (ERC-ESQUERRES PER LA INDEPENDÈNCIA)]]></formElecNombre>
+<formElecUrl><![CDATA[]]></formElecUrl>
+<partidoSiglas><![CDATA[EH Bildu]]></partidoSiglas>
+<partidoNombre><![CDATA[EUSKAL HERRIA BILDU (EH Bildu)<meta name="Partido politico" content = "EUSKAL HERRIA BILDU">]]></partidoNombre>
+<partidoUrl><![CDATA[ehbildu.eus/es/]]></partidoUrl>
+<partidoUrlLogo><![CDATA[www.senado.es/legis15/partidos/EH_Bildu_log.gif]]></partidoUrlLogo>
+</credencial>
+</credenciales>
+<gruposParlamentarios>
+<grupoParlamentario>
+<grupoCod><![CDATA[805]]></grupoCod>
+<grupoSiglas><![CDATA[GPERB]]></grupoSiglas>
+<grupoNombre><![CDATA[GRUPO PARLAMENTARIO IZQUIERDAS POR LA INDEPENDENCIA (ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU)]]></grupoNombre>
+<grupoAltaFec><![CDATA[17/08/2023]]></grupoAltaFec>
+<grupoBajaFec><![CDATA[]]></grupoBajaFec>
+</grupoParlamentario>
+</gruposParlamentarios>
+<gruposTerritoriales>
+</gruposTerritoriales>
+<mandatos>
+<mandato>
+<mandatoTipoEx><![CDATA[500]]></mandatoTipoEx>
+<mandatoNumEx><![CDATA[000245]]></mandatoNumEx>
+<mandatoTitEx><![CDATA[Credencial acreditativa de su condición de senador electo por la circunscripción de Gipuzkoa. ]]></mandatoTitEx>
+</mandato>
+</mandatos>
+<cargos>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S011001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS EXTERIORES]]></cargoOrganoNombre>
+<cargoCod><![CDATA[11]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[05/12/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[G013001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN MIXTA PARA LA UNIÓN EUROPEA]]></cargoOrganoNombre>
+<cargoCod><![CDATA[11]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[12/12/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S012001]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE ASUNTOS IBEROAMERICANOS]]></cargoOrganoNombre>
+<cargoCod><![CDATA[12]]></cargoCod>
+<cargoNombre><![CDATA[VICEPORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[05/12/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S011014]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN GENERAL DE LAS COMUNIDADES AUTÓNOMAS]]></cargoOrganoNombre>
+<cargoCod><![CDATA[10]]></cargoCod>
+<cargoNombre><![CDATA[VOCAL]]></cargoNombre>
+<cargoAltaFec><![CDATA[03/10/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[COMIS]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S012007]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[COMISIÓN DE NOMBRAMIENTOS]]></cargoOrganoNombre>
+<cargoCod><![CDATA[10]]></cargoCod>
+<cargoNombre><![CDATA[VOCAL]]></cargoNombre>
+<cargoAltaFec><![CDATA[01/11/2024]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[DIPPERM]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[S000060]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[DIPUTACIÓN PERMANENTE DEL SENADO]]></cargoOrganoNombre>
+<cargoCod><![CDATA[17]]></cargoCod>
+<cargoNombre><![CDATA[MIEMBRO SUPLENTE]]></cargoNombre>
+<cargoAltaFec><![CDATA[03/10/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[GRUPO]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[805]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[GRUPO PARLAMENTARIO IZQUIERDAS POR LA INDEPENDENCIA (ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU)]]></cargoOrganoNombre>
+<cargoCod><![CDATA[21]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ]]></cargoNombre>
+<cargoAltaFec><![CDATA[01/11/2024]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[]]></cargoBajaFec>
+</cargo>
+<cargo>
+<cargoOrganoTipo><![CDATA[GRUPO]]></cargoOrganoTipo>
+<cargoOrganoCod><![CDATA[805]]></cargoOrganoCod>
+<cargoOrganoNombre><![CDATA[GRUPO PARLAMENTARIO IZQUIERDAS POR LA INDEPENDENCIA (ESQUERRA REPUBLICANA-EUSKAL HERRIA BILDU)]]></cargoOrganoNombre>
+<cargoCod><![CDATA[22]]></cargoCod>
+<cargoNombre><![CDATA[PORTAVOZ ADJUNTO]]></cargoNombre>
+<cargoAltaFec><![CDATA[17/08/2023]]></cargoAltaFec>
+<cargoBajaFec><![CDATA[31/10/2024]]></cargoBajaFec>
+</cargo>
+</cargos>
+<ponencias>
+</ponencias>
+<iniciativas>
+<iniciativa>
+<iniciativaTipo><![CDATA[550]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Asuntos relativos al Pleno]]></iniciativaDescr>
+<iniciativatotal><![CDATA[1]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[680]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta oral en Pleno]]></iniciativaDescr>
+<iniciativatotal><![CDATA[6]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[681]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta oral en Comisión]]></iniciativaDescr>
+<iniciativatotal><![CDATA[1]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[684]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Pregunta con respuesta escrita]]></iniciativaDescr>
+<iniciativatotal><![CDATA[102]]></iniciativatotal>
+</iniciativa>
+<iniciativa>
+<iniciativaTipo><![CDATA[689]]></iniciativaTipo>
+<iniciativaDescr><![CDATA[Solicitud de informe al amparo del artículo 202 del Reglamento del Senado]]></iniciativaDescr>
+<iniciativatotal><![CDATA[8]]></iniciativatotal>
+</iniciativa>
+</iniciativas>
+<intervenciones>
+<intervencionTipo><![CDATA[intervIniControl]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[661]]></intervTipoex>
+<intervDescr><![CDATA[Moción en Comisión]]></intervDescr>
+<intervTotal><![CDATA[5]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[662]]></intervTipoex>
+<intervDescr><![CDATA[Moción ante el Pleno]]></intervDescr>
+<intervTotal><![CDATA[2]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[680]]></intervTipoex>
+<intervDescr><![CDATA[Pregunta oral en Pleno]]></intervDescr>
+<intervTotal><![CDATA[5]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[711]]></intervTipoex>
+<intervDescr><![CDATA[Comparecencia de miembros del Gobierno en alguna Comisión]]></intervDescr>
+<intervTotal><![CDATA[14]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[713]]></intervTipoex>
+<intervDescr><![CDATA[Comparecencia de autoridades y funcionarios en alguna Comisión]]></intervDescr>
+<intervTotal><![CDATA[7]]></intervTotal>
+</intervencion>
+<intervencionTipo><![CDATA[intervIniLegislativas]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[621]]></intervTipoex>
+<intervDescr><![CDATA[Proyecto de Ley]]></intervDescr>
+<intervTotal><![CDATA[2]]></intervTotal>
+</intervencion>
+<intervencion>
+<intervTipoex><![CDATA[624]]></intervTipoex>
+<intervDescr><![CDATA[Proposición de ley del Congreso de los Diputados]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+<intervencionTipo><![CDATA[intervIniOtras]]></intervencionTipo>
+<intervencion>
+<intervTipoex><![CDATA[500]]></intervTipoex>
+<intervDescr><![CDATA[Mandato]]></intervDescr>
+<intervTotal><![CDATA[1]]></intervTotal>
+</intervencion>
+</intervenciones>
+</legislatura>
+</legislaturas>
+<legislaturasSenado>
+<legislaturaSenado>
+<legantsenLegislatura><![CDATA[13]]></legantsenLegislatura>
+<legantsenLegRomano><![CDATA[XIII Legislatura]]></legantsenLegRomano>
+<legantsenFechaAlta><![CDATA[21/05/2019]]></legantsenFechaAlta>
+<legantsenFechaBaja><![CDATA[24/09/2019]]></legantsenFechaBaja>
+</legislaturaSenado>
+<legislaturaSenado>
+<legantsenLegislatura><![CDATA[14]]></legantsenLegislatura>
+<legantsenLegRomano><![CDATA[XIV Legislatura]]></legantsenLegRomano>
+<legantsenFechaAlta><![CDATA[03/12/2019]]></legantsenFechaAlta>
+<legantsenFechaBaja><![CDATA[30/05/2023]]></legantsenFechaBaja>
+</legislaturaSenado>
+</legislaturasSenado>
+<legislaturasCongreso>
+</legislaturasCongreso>
+<asambleasLegislativas>
+</asambleasLegislativas>
+<corporacionesLocales>
+</corporacionesLocales>
+<otrosCargos>
+</otrosCargos>
+</fichaSenador>
+
