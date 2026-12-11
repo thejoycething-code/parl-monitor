@@ -310,6 +310,24 @@ class MassachusettsNebraska(unittest.TestCase):
         self.assertEqual(1, len(yt.turns_en(ws, "Kathleen Kauth", marker=mark)))
         self.assertEqual(1, len(yt.turns_en(ws, "Brad von Gillern", marker=mark)))
 
+    def test_massachusetts_and_new_jersey_chairs(self):       # heard 11 December 2026
+        from src import es_youtube as yt
+        for cc, text, yes, no in (
+                ("us-ma-house", "Court officers will clear the aisles. Mr. Cusack of Braintree. Thank you, Madam "
+                 "Speaker, and through you. " + "This measure recognizes the need. " * 20 + "Thank you, Madam Speaker. "
+                 "Thank you, Mr. Cusack. The chair recognizes Ms. Gregoire of Marlboro. Thank you, Madam Speaker. "
+                 + "This is a good bill. " * 20, ("Mark Cusack", "Danielle Gregoire"), ("Anne Need",)),
+                ("us-ma-sen", "Thank you, Senator Brady. Senator Fattman. Thank you, Madam President. "
+                 + "I rise to oppose it. " * 20, ("Ryan Fattman",), ("Michael Brady",)),
+                ("us-nj-sen", "Senator Stack, why do you rise? Thank you, Senate President. " + "On the desk is a list. "
+                 * 20 + "Thank you, Senator Stack. Senator Johnson. Thank you, Senate President. " + "It is good. " * 20,
+                 ("Brian Stack", "Gordon Johnson"), ("Nicholas Scutari",))):
+            ws, mark = said(text), uv.marker(cc)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name, marker=mark)), name)
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
+
     def test_new_jersey(self):
         asked = []
 
