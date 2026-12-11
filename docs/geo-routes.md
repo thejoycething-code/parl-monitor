@@ -98,9 +98,11 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
 - **Massachusetts, Nebraska**: wired (`src/us_floor_video.py`). Their recordings answer the UK.
 - **New Jersey**: wired. The list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so
   the runner also makes the sound the Mini hears (a few minutes) and the cut. It sits about ten days a year.
-- **Idaho**: tried and left (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
-  (insession.idaho.gov) to GitHub, but an hour's sitting took 13 minutes to read there, and the House's chair
-  calls members by seat ("Good Lady from 18"), so a speech can't be found by name.
+- **Idaho's House**: wired (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
+  (insession.idaho.gov) to GitHub. An hour's sitting takes the runner 13 minutes, so one hour is heard per request:
+  the first, or the one asked for ("hour 2"). Keep it to one or two requests a day (60 Actions minutes in all).
+  The chair calls members by seat ("Good lady from 18"): src/us_places.py. The archive asks not to be used for
+  political purposes: the clip carries that warning. The Senate isn't wired.
 - **Oregon**: wired without the relay. Chris approved the Invintus player's key on 11 December 2026, as for
   Washington; the Legislature's event list and recordings there answer the UK (`src/us_floor_video.py`).
 - **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as

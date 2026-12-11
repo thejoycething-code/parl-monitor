@@ -35,7 +35,7 @@ WORKFLOW = "us-relay.yml"
 MOST = 15                 # pages in one run
 KEEP_S = 6 * 3600         # a request repeated after the sitting is heard is answered from here
 WAIT_S = 300
-MEDIA_WAIT_S = 1200       # a queued start, then the workflow's own 15 minutes
+MEDIA_WAIT_S = 1800       # a queued start, then the workflow's own 25 minutes
 LONGEST_CUT = 3600
 CHALLENGE = re.compile(r"captcha|cf-challenge|challenge-platform|_Incapsula_|Just a moment|validate\.perfdrive", re.I)
 
@@ -118,13 +118,18 @@ def run(urls, follow, out, listed=None, get=None, pause=1.0):
 
 
 def run_media(mode, url, lo, hi, out, listed=None, sh=subprocess.run):
-    """One recording's whole sound, or [lo, hi] of it, made here into `out`."""
+    """One recording's sound (all of it, or [lo, hi]), or the cut [lo, hi], made here into `out`."""
     if not allowed(url, hosts(media=True) if listed is None else listed):
         raise ValueError("%s is not a listed recording" % url)
     os.makedirs(out, exist_ok=True)
     if mode == "sound":
         from src.es_video import user_agent
-        sh(["ffmpeg", "-v", "error", "-y", "-user_agent", user_agent(), "-i", url, "-vn", "-ac", "1", "-ar", "16000",
+        part = []
+        if lo and hi:
+            if not 0 <= float(lo) < float(hi) <= float(lo) + LONGEST_CUT:
+                raise ValueError("a sound runs from lo to hi, an hour at most")
+            part = ["-ss", "%.3f" % float(lo), "-t", "%.3f" % (float(hi) - float(lo))]
+        sh(["ffmpeg", "-v", "error", "-y", "-user_agent", user_agent()] + part + ["-i", url, "-vn", "-ac", "1", "-ar", "16000",
             "-c:a", "libopus", "-b:a", "24k", os.path.join(out, "sound.ogg")], check=True, stdin=subprocess.DEVNULL)
         return
     lo, hi = float(lo), float(hi)
@@ -199,11 +204,12 @@ def _file(name, out_path):
     return use
 
 
-def sound(url, out_path, **kw):
-    """The whole recording's sound, made on a runner, at `out_path` (Opus in Ogg)."""
+def sound(url, out_path, span=None, **kw):
+    """The recording's sound, or the `span` (lo, hi) seconds of it, made on a runner, at `out_path` (Opus in Ogg)."""
     if not carries(url):
         raise ValueError("%s is not a recording the GitHub relay reads" % url)
-    return _ask({"mode": "sound", "urls": url}, _file("sound.ogg", out_path), MEDIA_WAIT_S, **kw)
+    part = {"lo": "%.3f" % span[0], "hi": "%.3f" % span[1]} if span else {}
+    return _ask(dict({"mode": "sound", "urls": url}, **part), _file("sound.ogg", out_path), MEDIA_WAIT_S, **kw)
 
 
 def cut(url, lo, hi, out_path, **kw):

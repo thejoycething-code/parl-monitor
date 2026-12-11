@@ -25,7 +25,7 @@ class OnTheRunner(unittest.TestCase):
                     "https://malegislature.gov@evil.example/", "file:///etc/passwd"):
             self.assertFalse(ur.allowed(url, LISTED), url)
         self.assertLessEqual({"malegislature.gov", "video.legislature.ne.gov"}, ur.hosts())
-        self.assertEqual({"5b73e41adb3b9.streamlock.net"}, ur.hosts(media=True))
+        self.assertEqual({"5b73e41adb3b9.streamlock.net", "insession.idaho.gov"}, ur.hosts(media=True))
 
     def test_follows_listed_links_from_the_seeds_only(self):
         pages = {LIST: '<a href="/D/1">x</a><a href="/D/1">x</a><a href="https://evil.example/D/2">y</a><a href="/z">',
@@ -142,7 +142,7 @@ class TheWorkflow(unittest.TestCase):
             text = fh.read()
         doc = yaml.safe_load(text)
         self.assertEqual({"contents": "read"}, doc["permissions"])
-        self.assertLessEqual(doc["jobs"]["fetch"]["timeout-minutes"], 15)
+        self.assertLessEqual(doc["jobs"]["fetch"]["timeout-minutes"], 25)
         self.assertNotIn("${{ secrets", text)
         for step in doc["jobs"]["fetch"]["steps"]:      # the inputs reach the shell as environment only
             self.assertNotIn("inputs.", step.get("run", ""))

@@ -2066,6 +2066,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import es_youtube as yt
     from src import heard
     from src import us_floor_video as uv
+    from src import us_places as up
     text = tag.get("text") or ""
     cc = named_country(text)
     if cc not in uv.HOUSES and cc not in av.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
@@ -2087,23 +2088,48 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     if not parts:
         raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
     label = "the %s's %s of %s" % (house, "sitting" if mod is av else "floor session", last.strftime("%-d %B"))
+    given = _times_given(text, len(parts))      # "from 1:02:10 to 1:05:00": cut without hearing the session
+    hour = uv.hour_asked(text) if mod is uv and cc in uv.BY_HOUR else None     # Idaho: an hour at a time
+    if hour:
+        label += " (hour %d)" % hour
     heard_all, queued = [], None
-    for n, (url, secs, _title) in enumerate(parts):
-        k = mod.key(cc, last, n)
+    for n, (url, secs, _title) in enumerate([] if given else parts):
+        k = mod.key(cc, last, n) + ("-h%d" % hour if hour else "")
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
-                (ask or heard.ask)(k, {"url": getattr(mod, "hear_url", str)(url), "lang": lang},
+                span = {"span": [(hour - 1) * 3600, hour * 3600]} if hour else {}
+                secs = 3600.0 if hour else secs
+                (ask or heard.ask)(k, dict({"url": getattr(mod, "hear_url", str)(url), "lang": lang}, **span),
                                    label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
             except heard.Queued as e:       # every unheard part queued at once; the first message answers
                 queued = queued or e
             continue
-        heard_all.append((n, url, words))
+        heard_all.append((n, url, [(t + (hour - 1) * 3600, w) for t, w in words] if hour else words))
     if queued:
         raise queued
+    if mod is uv and cc in up.HOUSES:       # the chair calls members by place ("Lady from Jackson")
+        member = up.find(up.members(cc, last), name)
+        if not member:
+            raise ValueError("I couldn't find %s among the members of the %s on %s. Give their full name." % (
+                name, house, last.strftime("%-d %B %Y")))
+        name, perhaps, turns = member["name"], [], []
+        for n, url, words in heard_all:
+            sure, maybe = up.turns(words, cc, member, last)
+            turns += [(n, url, words, t) for t in sure]
+            perhaps += [(n, t) for t in maybe]
+        if not given and not turns and perhaps:
+            at = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+            raise ValueError("The %s's chair calls members by place, and each call that fits %s fits others too. Send "
+                             "the times of the one you want: %s." % (house, name, "; ".join(
+                                 "%s%s to %s" % ("part %d, " % (n + 1) if len(parts) > 1 else "", at(a), at(b))
+                                 for n, (a, b) in perhaps[:12])))
     marker = yt.mark_facolta if mod is av else getattr(mod, "marker", lambda _cc: None)(cc)
-    turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
-    if mod is av:      # ended at the chair's thanks, before the Assessore answers
+    if given:
+        turns = [(given[0], parts[given[0]][0], [], given[1:])]
+    elif not (mod is uv and cc in up.HOUSES):
+        turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
+    if mod is av and not given:      # ended at the chair's thanks, before the Assessore answers
         turns = [(n, url, words, (lo_, av.thanked(words, name, lo_, hi_))) for n, url, words, (lo_, hi_) in turns]
     got = [(t[1] - t[0], t, n, url) for n, url, _w, t in turns]
     if not got:
@@ -2128,6 +2154,23 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         else "%s's part %d" % ("sitting" if mod is av else "session", part + 1),
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
     return req
+
+
+def _times_given(text, parts):
+    """(part, from, to) when the message gives the stretch's times into the session ("part 2 from 1:02:10 to
+    1:05:00"), else None."""
+    from src import es_video as ev
+    times = [ev.offset(t) for t in re.findall(r"(?<![\d:])(\d{1,2}:\d\d(?::\d\d)?)(?![\d:])", text)]
+    if len(times) < 2:
+        return None
+    lo, hi = times[:2]
+    if not 0 < hi - lo <= 1800:
+        raise ValueError("The end has to come after the start, and within half an hour of it.")
+    m = re.search(r"\bpart (\d)\b", text, re.I)
+    part = int(m.group(1)) if m else 1
+    if not 1 <= part <= parts:
+        raise ValueError("That session has %d part%s." % (parts, "" if parts == 1 else "s"))
+    return part - 1, lo, hi
 
 
 def _ars_party(day, name, get):
