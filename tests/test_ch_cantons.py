@@ -156,6 +156,27 @@ class BernTests(unittest.TestCase):
                    and v["act_key"] == "be/2023.RRGR.210"][0]
         self.assertTrue(casting["result"].startswith("Annahme mit Stichentscheid"))
 
+    def test_a_vote_keeps_its_key_when_the_export_renames_it(self):
+        row = {"abstimmung_datum_uhrzeit": "2026-09-01 10:00", "abstimmung_resultat_anzahl_ja": 77,
+               "abstimmung_resultat_anzahl_nein": 63, "abstimmung_resultat_anzahl_enthalten": 4,
+               "abstimmung_beschreibung": "2026.GRPARL.151 Ziff. 3 Annahme / Adoption Ja / Oui 77"}
+        export = lambda uid: {"data": [  # noqa: E731
+            dict(row, abstimmung_uid=uid + "1", abstimmung_url="https://t/s?agendaItemUid=a&segmentUid=s-1"),
+            dict(row, abstimmung_uid=uid + "2", abstimmung_url="https://t/s?agendaItemUid=a&segmentUid=s-2",
+                 abstimmung_datum_uhrzeit="None")]}
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        votes = C.parse_bern_votes(export("x"))
+        self.assertEqual([(v["key"], v["date"]) for v in votes],
+                         [("be/v/s-1", "2026-09-01"), ("be/v/s-2", None)])
+        votes[0]["key"] = "be/v/old"            # as stored before the keys were mended
+        C.store_vote(conn, votes[0], "2026-10-17")
+        for uid, day in (("y", "2026-12-16"), ("z", "2026-12-19")):
+            for v in C.keep_bern_keys(conn, C.parse_bern_votes(export(uid))):
+                C.store_vote(conn, v, day)
+        self.assertEqual(sorted(tuple(r) for r in conn.execute(
+            "SELECT vote_key, last_seen FROM ch_canton_divisions")),
+            [("be/v/old", "2026-12-19"), ("be/v/s-2", "2026-12-19")])
+
 
 class GenevaTests(unittest.TestCase):
     def setUp(self):
