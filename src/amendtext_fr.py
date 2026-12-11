@@ -79,7 +79,8 @@ SEANCE = "PO838901"          # the Assemblee's seance publique (17th legislature
 # (the Assemblee's CDN drops partial reads of a file it does not hold warm):
 #   16  repository/16/loi/amendements_div_legis/Amendements.json.zip     363 MB
 #   15  repository/15/loi/amendements_legis/Amendements_XV.json.zip      649 MB
-SEANCES = {17: SEANCE, 16: "PO791932", 15: "PO717460"}
+#   14  made by tools/fr_amendments_xiv.py from that legislature's one document
+SEANCES = {17: SEANCE, 16: "PO791932", 15: "PO717460", 14: "PO644420"}
 PAST_DIR = os.path.join(os.path.expanduser("~"), "runner", "cache", "fr-amendments")
 FEED = "fr-amendment-text"
 PAUSE = 0.15                 # seconds between ranged reads (they bypass the client's throttle)
@@ -369,6 +370,23 @@ def loose_index(index):
     return {k: v for k, v in out.items() if len(v) == 1 and len(k) >= 3}
 
 
+_BY = re.compile(r"\bn[°o]\s*\d+(?P<who>.*?)(?:\s(?:à|après|avant|et|visant|tendant|portant)\s|,|\sà\s*l['’]|$)", re.I)
+
+
+def author_agrees(title, authors):
+    """True or False as the first author a scrutin's title names is among the
+    amendment's; None when the title names none. A surname is enough, near
+    enough spelt ('Fromentin', 'Fromantin')."""
+    import difflib
+    m = _BY.search(title or "")
+    said = re.sub(r"\(?rect(?:ifi\w+)?\.?\)?", " ", _fold(m.group("who")) if m else "")
+    if not re.search(r"\b(?:m\.|mme|gouvernement|commission)", said):
+        return None
+    words = [w for w in re.findall(r"[a-z]{3,}", said) if w not in ("mme", "les", "des", "par", "son")]
+    names = re.findall(r"[a-z]{3,}", _fold(authors))
+    return any(difflib.SequenceMatcher(None, w, n).ratio() >= 0.8 for w in words for n in names)
+
+
 class FranceReader(amendtext.Reader):
     cc, table, key_col = "fr", "fr_divisions", "division_key"
 
@@ -477,6 +495,12 @@ class FranceReader(amendtext.Reader):
             return amendtext.unreadable(refs, "{0} seance {1}(s) n° {2} in {3} {4} {5}".format(
                 len(hits), kind, num, where, how, date))
         m = hits[0]
+        # The 14th's archive has no second readings apart and some fates missing:
+        # of 761 votes whose title names the author, 4 drew another's amendment.
+        agrees = author_agrees(row.get("title"), m["authors"]) if leg == 14 else True
+        if agrees is False or (agrees is None and not m["date_sort"]):
+            return amendtext.unreadable(refs, "the one {0} n° {1} found is by {2}, not who the scrutin "
+                                              "names".format(kind, num, (m["authors"] or "no one")[:60]))
         url = PUBLIC_URL.format(leg=leg, texte=_texte_number(m["texte"]) or "", numero=m["numero"])
         purpose = " ".join(x for x in (_opening(m["expose"], PURPOSE_EXPOSE),
                                        _opening(m["dispositif"], PURPOSE_DISPOSITIF)) if x)
