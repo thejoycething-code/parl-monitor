@@ -79,6 +79,13 @@ search forms only).
        is the only place a list says it). A long title is cut short in the
        list. Only an act's own page is dated, so the fifteen newest bills'
        pages are read; an older act is stored without a date.
+  bas  Basilicata (11 December 2026). The council's acts database
+       (atticonsiglio.consiglio.basilicata.it), one ASP.NET form: pressing a
+       type's link with "Tutti" results lists every bill or motion of the
+       legislature, with number, day received, title and stage. The list
+       cuts a title at some 100 characters, so the ten newest of each type
+       are opened for the whole one, which store_all then keeps. An act has
+       no address of its own: the link is the database's.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -141,8 +148,9 @@ REGIONS = {
     "sar": "Sardegna",
     "pie": "Piemonte",
     "pug": "Puglia",
+    "bas": "Basilicata",
 }
-ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "bas", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -248,6 +256,25 @@ PUG_STATES = {1: "In itinere", 2: "Esaminabile", 3: "Concluso"}
 PUG_MAX_PAGES = 30
 PUG_DETAILS = 15         # newest bills whose own page is read for their date
 PUG_INTERVAL = 1.5
+
+
+# Basilicata (11 December 2026): the council's acts database, one ASP.NET
+# form. button -> (the key's kind, kind, label).
+BAS_LEGISLATURE, BAS_YEARS = "XII", "2024 - 2029"
+BAS_HOST = "atticonsiglio.consiglio.basilicata.it"
+BAS_URL = "https://" + BAS_HOST + "/AD_Elenco_Atti_Segreteria_Commissioni"
+BAS_FIELD = "ctl00$MainContent$"
+BAS_TYPES = (("PdL - PROPOSTA DI LEGGE", "pdl", "PDL", "Proposta di legge"),
+             ("DdL - DISEGNO DI LEGGE", "ddl", "DDL", "Disegno di legge"),
+             ("MO - MOZIONE", "moz", "MOZ", "Mozione"))
+# The council's own words for where an act is (C.C.P.: a standing committee).
+BAS_STATES = {"TRASMESSO A C.C.P.": "Trasmesso alla commissione",
+              "IN ATTESA TRASMISSIONE C.C.P.": "In attesa di trasmissione alla commissione",
+              "IN ATTESA IMMISSIONE O.D.G.": "In attesa di iscrizione all'ordine del giorno",
+              "TRASMESSO/A": "Trasmesso",
+              "FINE ATTO": "Concluso (fine atto)"}
+BAS_DETAILS = 10         # newest acts of each type opened for their full title
+BAS_INTERVAL = 1.5
 
 
 # --- small helpers -------------------------------------------------------------
@@ -806,10 +833,22 @@ def store_act(conn, a, res, today):
     return state
 
 
+def keep_full_title(conn, a):
+    """A list that cuts a long title short ('... a tempo ...') never
+    overwrites the whole one an earlier run read from the act itself."""
+    t = re.sub(r"\s*\.\.\.$", "", a.get("title") or "")
+    if t == (a.get("title") or ""):
+        return
+    old = conn.execute("SELECT title FROM it_reg_acts WHERE act_key=?", (a["key"],)).fetchone()
+    if old and old[0] and len(old[0]) > len(t) and old[0].lstrip('“"').startswith(t.lstrip('“"')):
+        a["title"] = old[0]
+
+
 def store_all(conn, acts, tax, wl, today):
     """(read, on our ground, new, moved)."""
     n = ours = new = moved = 0
     for a in acts:
+        keep_full_title(conn, a)
         res = classify(tax, wl, a)
         state = store_act(conn, a, res, today)
         n += 1
@@ -1102,7 +1141,102 @@ def fetch_puglia(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Basilicata --------------------------------------------------------------
+
+def bas_form(page, target, argument=""):
+    """The page's own form, filled as it stands, with one of its links pressed."""
+    out = {}
+    for tag in re.findall(r'<input type="hidden"[^>]*>', page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name:
+            out[html.unescape(name.group(1))] = html.unescape(value.group(1)) if value else ""
+    out.update({BAS_FIELD + "DDLRisultati": "Tutti", BAS_FIELD + "DDLLegislatura": BAS_YEARS,
+                BAS_FIELD + "DDLStato": "", BAS_FIELD + "TxtRicerca": "",
+                "__EVENTTARGET": BAS_FIELD + target, "__EVENTARGUMENT": argument})
+    return out
+
+
+def bas_button(page, label):
+    """(the link's id, how many acts it says it holds) or (None, 0)."""
+    m = re.search(r'id="MainContent_(LnkTipoAtto\d+)"[^>]*>\s*' + re.escape(label) + r"\s*\[(\d+)\]",
+                  page or "")
+    return (m.group(1), int(m.group(2))) if m else (None, 0)
+
+
+def parse_basilicata(page):
+    """[(row, number, received, title, stage)] of the results table."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", (page or "").partition("indice_elenco")[2], re.S):
+        pick = re.search(r"Select\$(\d+)", row)
+        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if pick and len(cells) >= 8 and cells[3]:
+            out.append((pick.group(1), cells[3], iso(cells[5]), cells[6], cells[7]))
+    return out
+
+
+def bas_title(s):
+    """The heading without 'P.D.L.:' before it and its wrapping quotes."""
+    s = re.sub(r"^(?:P\.D\.L\.|D\.D\.L\.|MOZIONE|Mozione)\s*[:.]*\s*", "", s or "").strip()
+    s = re.sub(r"^avente ad oggetto\s*:\s*", "", s, flags=re.I)
+    m = re.match(r'^[“"]([^“”"]*)[”"][\s.]*$', s)
+    return (m.group(1) if m else s).strip()
+
+
+def parse_basilicata_detail(page):
+    """{field: text} of an opened act ('Oggetto', 'Proponente', 'LRN'...)."""
+    return {m.group(1): text(m.group(2)) for m in
+            re.finditer(r'id="MainContent_LblDettaglio(\w+)"[^>]*>(.*?)</span>', page or "", re.S)}
+
+
+def fetch_basilicata(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(BAS_HOST, BAS_INTERVAL)
+    start = client.get_text(BAS_URL, FEED, "basilicata-index", headers={"Accept": "text/html"})
+    acts = []
+    for label, prefix, kind, name in BAS_TYPES:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Basilicata lists", len(acts)))
+            return acts, 1
+        button, said = bas_button(start, label)
+        if not button:
+            raise ValueError("Basilicata: no '{0}' in the form".format(label))
+        page = client.post_form(BAS_URL, bas_form(start, button), FEED,
+                                "basilicata-" + prefix, archive=True) if said else ""
+        rows = parse_basilicata(page)
+        if len(rows) != said:
+            raise ValueError("Basilicata: {0} of {1} {2}".format(len(rows), said, label))
+        got = {}
+        for pick, n, received, title, stage in rows:
+            key = "bas/{0}/{1}-{2}".format(BAS_LEGISLATURE, prefix, n.lower().replace("/", "-"))
+            # A number used twice stays two acts.
+            key = key if key not in got else "{0}-{1}".format(key, received)
+            got[key] = (pick, {
+                "key": key, "region": "bas", "kind": kind, "legislature": BAS_LEGISLATURE,
+                "number": n, "label": "{0} n. {1}".format(name, n), "title": bas_title(title),
+                "presented": received, "status": BAS_STATES.get(stage, stage.capitalize() or None),
+                "status_date": None, "initiative": "Giunta regionale" if kind == "DDL" else None,
+                "committee": None, "law": None, "subject": None, "url": BAS_URL})
+        acts += [a for _, a in got.values()]
+        newest = sorted(got.values(), key=lambda pa: pa[1]["presented"] or "", reverse=True)[:BAS_DETAILS]
+        for pick, a in newest:
+            if budget is not None and budget.exhausted():
+                log(budget.disclose("Basilicata acts opened", len(acts)))
+                return acts, 1
+            d = parse_basilicata_detail(client.post_form(
+                BAS_URL, bas_form(page, "GVElenco", "Select$" + pick), FEED,
+                a["key"].replace("/", "-"), archive=True))
+            if d.get("AttoNumero") != a["number"]:
+                continue
+            a["title"] = bas_title(d.get("Oggetto")) or a["title"]
+            a["initiative"] = "; ".join(x.strip() for x in (d.get("Proponente") or "").split(";")
+                                        if x.strip()) or a["initiative"]
+            a["committee"] = ", ".join("Commissione " + roman(i) for i in range(1, 6)
+                                       if d.get("Commissione%d" % i) == "SI") or None
+    return acts, 0
+
+
+FETCH = {"bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

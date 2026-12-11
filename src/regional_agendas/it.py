@@ -73,7 +73,7 @@ THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.consiglio.regione.toscana.it": 1.5, "www.consiglio.marche.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
              "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5,
-             "giac.consiglio.puglia.it": 1.5}
+             "giac.consiglio.puglia.it": 1.5, "atticonsiglio.consiglio.basilicata.it": 1.5}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -1114,6 +1114,74 @@ def read_pug(client, ctx):
                          note="{0} sitting(s) convened".format(len(read)), gaps=gaps)
 
 
+# --- Basilicata -------------------------------------------------------------------------------
+# The Assembly's convocations in the council's acts database (11 December
+# 2026). The list cuts each one short before the hour, so the sittings still
+# to come are opened. The order of the day is an attached PDF behind another
+# press of the form, and committees' convocations are not in the database:
+# neither is read.
+
+BAS_CONV = ("https://atticonsiglio.consiglio.basilicata.it/AD_Elenco_Atti_Segreteria_Commissioni"
+            "?uff=segreteria&tipo=CON&leg=XII")
+
+
+def parse_bas_list(page):
+    """[(row, number, date, text)] of the convocations, newest first."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", (page or "").partition("indice_elenco")[2], re.S):
+        pick = re.search(r"Select\$(\d+)", row)
+        cells = [ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", c)))
+                 for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if pick and len(cells) >= 8:
+            out.append((pick.group(1), cells[3], ra.find_date(cells[6].replace("°", "")), cells[6]))
+    return out
+
+
+def bas_form(page, pick):
+    """The page's own form with one row's arrow pressed."""
+    out = {}
+    for tag in re.findall(r'<input type="hidden"[^>]*>', page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name:
+            out[_html.unescape(name.group(1))] = _html.unescape(value.group(1)) if value else ""
+    field = "ctl00$MainContent$"
+    out.update({field + "DDLRisultati": "30", field + "DDLLegislatura": "2024 - 2029",
+                field + "DDLStato": "", field + "TxtRicerca": "",
+                "__EVENTTARGET": field + "GVElenco", "__EVENTARGUMENT": "Select$" + pick})
+    return out
+
+
+def parse_bas_detail(page):
+    """(date, time, the notice's text) of an opened convocation."""
+    m = re.search(r'id="MainContent_LblDettaglioOggetto"[^>]*>(.*?)</span>', page or "", re.S)
+    text = ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))) if m else ""
+    tm = re.search(r"\bore\s+(\d{1,2})[:.,](\d\d)", text)
+    return (ra.find_date(text.replace("°", "")), "{0}:{1}".format(*tm.groups()) if tm else None, text)
+
+
+def read_bas(client, ctx):
+    items, gaps = [], []
+    page = _text(client, BAS_CONV, "bas-convocazioni")
+    rows = parse_bas_list(page)
+    if not rows:
+        gaps.append("Basilicata convocations: no row on the page")
+    for pick, n, date, text in rows:
+        if not date or not ctx.in_window(date):
+            continue
+        time = None
+        try:
+            d, time, full = parse_bas_detail(client.post_form(
+                BAS_CONV, bas_form(page, pick), _feed(), "bas-convocazione-" + n))
+            date, text = d or date, full or text
+        except FetchError as e:
+            gaps.append("Basilicata convocation {0} not opened: {1}".format(n, str(e)[:120]))
+        items.append(ra.item(date, "", "Consiglio regionale", time, 1, "bas-" + n, text, None, BAS_CONV))
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(i["meeting_id"]) for i in items],
+                         source="atticonsiglio.consiglio.basilicata.it convocazioni (Assembly)",
+                         note="{0} sitting(s) convened".format(len(items)), gaps=gaps)
+
+
 REGIONS = {
     "lom": ra.region("Lombardia", status="blocked",
                      note="consiglio.regione.lombardia.it robots.txt: 'User-agent: *' "
@@ -1165,9 +1233,7 @@ REGIONS = {
                           "'odg-assemblea' and 'convocazioni-assemblea' are an Angular app "
                           "(acta.alumbria.it) with no server-rendered list; the home page "
                           "shows only the next four days' events"),
-    "bas": ra.region("Basilicata", status="blocked",
-                     note="consiglio.basilicata.it is a JavaScript shell over /consiglio-api, "
-                          "which robots.txt disallows"),
+    "bas": ra.region("Basilicata", reader=read_bas),
     "mol": ra.region("Molise", status="no-route",
                      note="consiglio.regione.molise.it answers HTTP 500 (16 October 2026; a "
                           "self-signed certificate on 12 October)"),

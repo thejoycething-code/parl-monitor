@@ -946,7 +946,8 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it, it_regions | www.consregsardegna.it (/xvii-legislatura/lavori/.../convocazioni/, /convocazione/..., /wp-json/wp/v2/posts) | scraper + JSON API | yes | only /wp-admin/ disallowed (10 Dec 2026) |
 | regional_agendas/it | www.consiglio.regione.abruzzo.it (/agenda-sedute-consiliari, /sites/default/files/seduta_consiliare/documenti/*.pdf), through the Italian in-country route | scraper + PDF | yes | Crawl-delay 10 honoured; paths allowed |
 | regional_agendas/it, it_regions | giac.consiglio.puglia.it (/web/progetti-legge, /web/mozioni, /web/timeline/N, /web/odg, /web/comm/odg) | scraper | yes | robots.txt not obeyed since 7 Dec 2026 (it is the project's switch, config/robots.yaml) |
-| regional_agendas/it | Lombardia (robots.txt Disallow: /), Basilicata (/consiglio-api disallowed), Veneto (Akamai 403) | - | yes | blocked, never bypassed |
+| regional_agendas/it, it_regions | atticonsiglio.consiglio.basilicata.it (/AD_Elenco_Atti_Segreteria_Commissioni) | ASP.NET form | yes | robots.txt not obeyed since 7 Dec 2026; www.consiglio.basilicata.it's /consiglio-api is not read |
+| regional_agendas/it | Lombardia (robots.txt Disallow: /), Veneto (Akamai 403) | - | yes | blocked, never bypassed |
 | regional_agendas/ca | www.ola.org (/en/legislative-business/house-documents/..., /en/ajax/calendar-month/<date>) | scraper | yes | only /*? disallowed; path URLs only |
 | regional_agendas/ca | www.assnat.qc.ca (/fr/travaux-parlementaires/calendrier-travaux.html[?Date=]) | scraper | yes | allowed; /json/ and /scripts/ disallowed and not used (so the calendar JSON is not read) |
 | regional_agendas/ca | www.leg.bc.ca (/parliamentary-business/parliamentary-calendar) | scraper | yes | Drupal standard; allowed |

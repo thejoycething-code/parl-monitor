@@ -278,6 +278,29 @@ class CollectTest(unittest.TestCase):
         gaps = [r[0] for r in conn.execute("SELECT detail FROM gaps WHERE feed='it-regional-agenda'")]
         self.assertTrue(any("Toscana" in g and "stored rows kept" in g for g in gaps))
 
+    def test_basilicata(self):
+        page, opened = fx("bas_convocazioni.html"), fx("bas_convocazione_91.html")
+        rows = it.parse_bas_list(page)
+        self.assertEqual([(r[0], r[1], r[2]) for r in rows[:2]],
+                         [("0", "91", "2026-12-01"), ("1", "90", "2026-11-24")])
+        form = it.bas_form(page, "0")
+        self.assertEqual((form["__VIEWSTATE"], form["__EVENTARGUMENT"]), ("abc=", "Select$0"))
+
+        class Opens(FakeClient):
+            def post_form(self, url, fields, feed, slug, **kw):
+                return opened
+        r = it.read_bas(Opens({it.BAS_CONV: page}), ra.Ctx("2026-11-25", "2027-01-20"))
+        self.assertEqual((len(r.items), r.gaps), (1, []))
+        i = r.items[0]
+        self.assertEqual((i["dated"], i["item_time"], i["business"], i["meeting_id"]),
+                         ("2026-12-01", "9:30", "", "bas-91"))
+        self.assertIn("Aula Dinardo", i["detail"])
+        # none to come is an answer, not a gap
+        r = it.read_bas(Opens({it.BAS_CONV: page}), ra.Ctx("2026-12-11", "2027-01-20"))
+        self.assertEqual((r.items, r.gaps, len(r.units)), ([], [], 1))
+        r = it.read_bas(FakeClient({it.BAS_CONV: ""}), ra.Ctx("2026-12-11", "2027-01-20"))
+        self.assertEqual((len(r.gaps), r.units), (1, []))
+
     def test_puglia(self):
         base = it.PUG
         pages = {base + "odg": fx("pug_odg.html"), base + "comm/odg": fx("pug_comm.html"),
@@ -305,7 +328,7 @@ class CollectTest(unittest.TestCase):
 
     def test_every_region_declared(self):
         self.assertEqual(len(it.REGIONS), 22)
-        for code in ("lom", "ven", "bas"):
+        for code in ("lom", "ven"):
             self.assertEqual(it.REGIONS[code].status, "blocked")
         self.assertIsNotNone(it.REGIONS["sar"].reader)
 

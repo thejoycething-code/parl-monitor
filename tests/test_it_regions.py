@@ -526,6 +526,50 @@ class PugliaTests(unittest.TestCase):
         self.assertEqual({a["presented"] for a in acts}, {"2026-11-11"})
 
 
+class BasilicataTests(unittest.TestCase):
+    class Client(FakeClient):
+        def post_form(self, url, fields, feed, slug, **kw):
+            self.posts = getattr(self, "posts", []) + [(fields["__EVENTTARGET"], fields["__EVENTARGUMENT"])]
+            return fixture("basilicata_detail.html" if "GVElenco" in fields["__EVENTTARGET"]
+                           else "basilicata_pdl.html")
+
+    def test_the_bills_and_their_whole_titles(self):
+        client = self.Client([(R.BAS_URL, fixture("basilicata_index.html"))])
+        acts, gaps = R.fetch_basilicata(client)
+        self.assertEqual(gaps, 0)
+        self.assertEqual(client.posts[0], ("ctl00$MainContent$LnkTipoAtto12", ""))
+        acts = by_key(acts)
+        self.assertEqual(sorted(acts), ["bas/XII/pdl-%d" % n for n in (181, 182, 183)])
+        a = acts["bas/XII/pdl-182"]
+        self.assertEqual(a["title"], "Nuovo sistema della mobilità della Basilicata per l’accessibilità, "
+                                     "la sostenibilità e la coesione territoriale")
+        self.assertEqual((a["label"], a["presented"], a["status"], a["committee"]),
+                         ("Proposta di legge n. 182", "2026-12-02", "Trasmesso alla commissione",
+                          "Commissione II, Commissione III"))
+        self.assertTrue(a["initiative"].startswith("CIFARELLI R.; LACORAZZA P."))
+        # the opened page is another act's: its words are not borrowed
+        self.assertTrue(acts["bas/XII/pdl-183"]["title"].startswith("Istituzione del Servizio di Psicologo"))
+
+    def test_a_short_list_is_an_error_not_a_reading(self):
+        index = fixture("basilicata_index.html").replace("[3]", "[182]")
+        with self.assertRaises(ValueError):
+            R.fetch_basilicata(self.Client([(R.BAS_URL, index)]))
+
+    def test_an_ended_act_is_closed(self):
+        from src import country_home as ch
+        self.assertTrue(ch._CLOSED.search(R.BAS_STATES["FINE ATTO"]))
+
+    def test_a_cut_title_never_replaces_the_whole_one(self):
+        conn = db.init_db(db.connect(":memory:"))
+        tax = R.filt.load_taxonomy(R.TAXONOMY_IT, country="it")
+        act = dict(R.parse_puglia(fixture("puglia_pdl.html"), "pdl", 1)[0], title="Nuovo sistema della mobilità")
+        for title, kept in (("Nuovo sistema della mobilità", "Nuovo sistema della mobilità"),
+                            ("“Nuovo sistema della mob ...", "Nuovo sistema della mobilità"),
+                            ("Un altro titolo ...", "Un altro titolo ...")):
+            R.store_all(conn, [dict(act, title=title)], tax, R.empty_watchlist(), "2026-12-11")
+            self.assertEqual(conn.execute("SELECT title FROM it_reg_acts").fetchone()[0], kept)
+
+
 class SardegnaTests(unittest.TestCase):
     def acts(self):
         return by_key(R.parse_sardegna(json.loads(fixture("sardegna_posts.json"))))
