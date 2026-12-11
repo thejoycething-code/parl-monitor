@@ -86,7 +86,7 @@ class Request(unittest.TestCase):
             self.assertFalse(req["settings"]["logo"])
             self.assertEqual(len(req["paths"]), 2)                # back to back
             # the states under fair dealing since 5 December 2026 (Chris), still as broadcast
-            req = fc.request({"text": "clip this from the Parliament of Victoria", "files": [video(tmp)]}, store(),
+            req = fc.request({"text": "clip this from the Tasmanian Parliament", "files": [video(tmp)]}, store(),
                              today=TODAY, src=src)
             self.assertEqual((req["country"], req["settings"]["edits"]), ("au-states", "playback"))
             self.assertFalse(req["settings"]["logo"])

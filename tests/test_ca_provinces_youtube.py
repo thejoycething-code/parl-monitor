@@ -95,7 +95,8 @@ class NewSouthWales(unittest.TestCase):
 
     def test_named(self):
         self.assertEqual("au-nsw", fc.named_country("clip Mark Hodges in the NSW Parliament on 19 November"))
-        self.assertEqual("au-states", fc.named_country("clip Brad Battin in the Parliament of Victoria on 1 May"))
+        self.assertEqual("au-vic", fc.named_country("clip Brad Battin in the Parliament of Victoria on 1 May"))
+        self.assertEqual("au-states", fc.named_country("clip Jeremy Rockliff in the Tasmanian Parliament on 1 May"))
 
 
 class FirstSpeeches(unittest.TestCase):
@@ -139,3 +140,25 @@ class NorthernTerritory(unittest.TestCase):
                 '<td>Nightcliff</td><td>2024–present</td></tr><tr><td>Old Member</td><td>CLP</td><td>Daly</td>'
                 '<td>2016–2020</td></tr></table>')
         self.assertEqual([("Ed Smelt", "Nightcliff", "Labor")], au_qld.parse_nt(page))
+
+
+class Victoria(unittest.TestCase):
+    """Question Time heard (no captions); the words are those heard on the Mini from 24 September 2026's."""
+    RIDINGS = ["Ringwood", "Brighton", "Eildon", "Footscray", "Hastings"]
+
+    def test_the_question_not_the_thanks_nor_a_point_of_order(self):
+        w = words("On a question, the member for Ringwood. Well, thank you, Speaker. My question is to the Premier. "
+                  "What steps is the Government taking to end rough sleeping in Victoria? Thank you, Speaker. I thank "
+                  "the member for Ringwood for his question. One of the things we have done is build homes. "
+                  "On a point of order, Member for Ringwood. Speaker, on relevance, this question was simple.")
+        got = yt.turns_riding(w, "Ringwood", self.RIDINGS, asked_only=True)
+        self.assertEqual(1, len(got), got)
+        self.assertTrue(got[0][0] < 8, got)
+
+    def test_wired(self):
+        self.assertIn("au-vic", yt.HEAR_ON_REQUEST)
+        self.assertTrue(yt.on_day([("Y11DArVbCpo", "Question Time: Legislative Assembly - 24 September 2026")],
+                                  datetime.date(2026, 9, 24), "au-vic"))
+        import re
+        self.assertIsNone(re.search(yt.SITTING["au-vic"], "Question Time: Legislative Council - 24 September 2026",
+                                    re.I))
