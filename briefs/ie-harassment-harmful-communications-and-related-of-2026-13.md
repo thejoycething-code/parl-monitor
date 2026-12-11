@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Second Stage (last recorded event: 2026-02-04). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Second Stage (last recorded event: 2026-11-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026 (2026/13)
 - Who: [CAMPAIGNER: who brought it]; Houses of the Oireachtas
-- Stage: Second Stage (2026-02-04)
+- Stage: Second Stage (2026-11-06)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/ie-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Houses of the Oireachtas (TDs and senators).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-02-04: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026, stage 'Second Stage'.
+2026-11-06: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026, stage 'Second Stage'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the IE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `2026/13`, https://data.oireachtas.ie/ie/oireachtas/bill/2026/13, areas 7 (free speech and civil liberties).
 - Watchlist note: Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026 (PMB): computer-generated intimate images (sexual deepfakes).
-- Key dates: introduced 2026-02-04; last recorded event 2026-02-04; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-11-06; last recorded event 2026-11-06; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-11-04; delivery 2026-11-25 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `2026/13`. Add a `bill_directions` line (direction with/against, why) to config/ie_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ie --confirm-direction 2026/13 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/ie-5ca-*.csv, signed readings only); not copied into this brief.
@@ -174,3 +174,4 @@ Changelog:
 
 - 2026-10-30 tools/country_briefs.py drafted every cell
 - 2026-11-06 tools/country_briefs.py refreshed by the builder
+- 2026-12-11 tools/country_briefs.py refreshed by the builder

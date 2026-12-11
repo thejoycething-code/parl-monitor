@@ -4,11 +4,6 @@
   "last": "2026-12-08",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://about.hse.ie": {
-  "first": "2026-12-11",
-  "last": "2026-12-11",
-  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
- },
  "https://bip.sejmik.kielce.pl": {
   "first": "2026-11-15",
   "last": "2026-12-10",
@@ -28,11 +23,6 @@
   "first": "2026-11-15",
   "last": "2026-12-09",
   "reason": "502"
- },
- "https://enterprise.gov.ie": {
-  "first": "2026-12-11",
-  "last": "2026-12-11",
-  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
  },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
@@ -79,20 +69,10 @@
   "last": "2026-12-08",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://www.bailii.org": {
-  "first": "2026-12-11",
-  "last": "2026-12-11",
-  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
- },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
   "last": "2026-12-08",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
- },
- "https://www.cnam.ie": {
-  "first": "2026-12-11",
-  "last": "2026-12-11",
-  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
  },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
@@ -108,11 +88,6 @@
   "first": "2026-11-22",
   "last": "2026-12-08",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
- },
- "https://www.irishstatutebook.ie": {
-  "first": "2026-12-11",
-  "last": "2026-12-11",
-  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
