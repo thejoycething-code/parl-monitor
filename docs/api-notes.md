@@ -2381,8 +2381,8 @@ duplicate, and a pair whose positions differ is never touched.
     cd ~ && CC=be,pe ~/runner/parl-monitor/tools/mini_run.sh votes-set-aside
 
 `APPROVED` there holds the most rows Chris agreed to, and a run that finds more
-moves none: 26,375 for Bern and 3,080 for Peru. Chile's is 48, but its Senate
-holds some 400 such rows, so it waits for Chris's word.
+moves none: 26,375 for Bern, 3,080 for Peru and 412 for Chile's Senate (38
+votes; Chris first approved 48 there, and then all 412).
 
 Where the repeats came from: Bern's export gives each vote a new
 `abstimmung_uid` each time it is made (nine weeklies stored it nine times);

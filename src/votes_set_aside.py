@@ -28,7 +28,7 @@ import difflib
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 48}
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
