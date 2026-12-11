@@ -86,8 +86,9 @@ MONTHS = {"januari": 1, "februari": 2, "maart": 3, "april": 4, "mei": 5, "juni":
 _DAY = re.compile(r'<h2><a id="p\d+"></a>\s*(\d{1,2})\s+([a-z]+)\s+(\d{4})')
 _ITEM = '<li class="opsomitem met_image image_breed">'
 _RESULT_IMG = re.compile(r'<div class="opsomteken">\s*<img[^>]*alt="([^"]*)"')
-_REF = re.compile(r'\(<a href="(/(?:wetsvoorstel|motiedossier|kamerstukdossier|behandeling)/'
-                  r'[^"]+)">([^<]+)</a>\)')
+# '/motie/' and '/raming/' are how votes before 2019 or so link (11 December 2026).
+_REF = re.compile(r'\(<a href="(/(?:wetsvoorstel|motiedossier|motie|raming|kamerstukdossier|'
+                  r'behandeling)/[^"]+)">([^<]+)</a>\)')
 # The decision line: 'Stemming bij zitten en opstaan, aangenomen' (a show of
 # hands, its sides folded under it), 'Hoofdelijke stemming, verworpen' (a roll
 # call), 'Algemene stemmen, aangenomen' (unanimous, no sides) or 'Hamerstuk'.
@@ -156,7 +157,7 @@ def reference(link_text):
 
 
 def kind_of(path):
-    return {"wetsvoorstel": "bill", "motiedossier": "motion", "kamerstukdossier": "other",
+    return {"wetsvoorstel": "bill", "motiedossier": "motion", "motie": "motion", "kamerstukdossier": "other",
             "behandeling": "amendment"}.get((path or "/").split("/")[1], "other")
 
 
