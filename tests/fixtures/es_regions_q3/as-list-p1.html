@@ -1,0 +1,550 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<?xml version="1.0" encoding="iso-8859-1"?>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+<head>
+<title>JGPA - Búsqueda de Expedientes (Sencilla)</title>
+<meta http-equiv="imagetoolbar" content="no" />
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/portal.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/general.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/estructura.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/plantillas.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/plantillasPerso.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/formularios/formularios.css" media="all" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/aplicaciones/listados.css" media="all" type="text/css" rel="stylesheet" />
+
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/formularios/calendario.css" media="screen" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/impresion.css" media="print" type="text/css" rel="stylesheet" />
+<link href="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/css/portal/pda.css" media="handheld" type="text/css" rel="stylesheet" />
+<script type="text/javascript" src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/js/portal/portal.js" ></script>
+<script type="text/javascript" src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/tiles/validacion.jsp" ></script>
+<script type="text/javascript" src="/appAst/r/js/wbc_calendario.js" ></script>
+<script type="text/javascript">
+function abrirCalendarioFormulario(control, formulario, campo, tipo, compara, x, y) {
+    Calendario(control, formulario, document.getElementById(campo), tipo, compara, 'dd.mm.yyyy', 'es', 1, 0);
+}
+
+function validateDescargaForm(form) {                                                                   
+   	var formValidationResult;
+       formValidationResult = validateRequired(form); 
+   if (formValidationResult==1)
+   		formValidationResult = validateMask(form); 
+   return (formValidationResult == 1);
+} 
+
+function formulario_mask () { 
+     this.a0 = new Array("EF_FECCRE", "Fecha desde no es válido.", new Function ("varName", "this.mask=/^(0[1-9]|[12][0-9]|3[01])[- /.](0[1-9]|1[012])[- /.](19|20|21)\\d{2}$/;  return this[varName];"));
+     this.a1 = new Array("EF_FECCRE2", "Fecha hasta no es válido.", new Function ("varName", "this.mask=/^(0[1-9]|[12][0-9]|3[01])[- /.](0[1-9]|1[012])[- /.](19|20|21)\\d{2}$/;  return this[varName];"));
+} 
+function formulario_required () { 
+     this.a0 = new Array("LB_RLEGIS", "Es obligatorio seleccionar alguna legislatura.", new Function ("varName", " return this[varName];"));
+} 
+
+</script>
+</head>
+
+<body>
+
+
+
+
+
+
+
+ 
+
+
+		<!-- ENCABEZADO -->
+		<!-- 2014-11-25: Con la nueva web esta pÃ¡gina se integra en un frame, y ya no tiene sentido poner direcciones y demÃ¡s. 
+
+		<div id="encabezado">
+			
+			<h1><a href="/portal.do"  title="Junta General del Principado de Asturias"><span>Junta General del Principado de Asturias</span><img src="/pages/img/comunes/encabezado/logo.gif" alt="Junta General del Principado de Asturias" /></a></h1>
+
+			<ul id="menuauxiliar">
+			<li>
+				<a href="/portal.do" accesskey="1" title="inicio (Tecla de acceso 1)"><img src="/pages/img/comunes/botones/home.gif" alt="inicio (Tecla de acceso 1)" /></a>
+			</li>	
+			<li>
+				<input type="image" name="" src="/pages/img/comunes/botones/imprimir.gif" value="" accesskey="5" onclick="imprimir();" onkeypress="imprimir();" id="menuAuxiliarImprimir" title="imprimir (Tecla de acceso 5)" alt="imprimir (Tecla de acceso 5)" />
+			</li>
+			</ul>
+			<div id="imgfondo">&nbsp;</div>
+			
+		</div>
+		-->
+	
+		
+		<!-- FIN ENCABEZADO -->
+
+
+
+
+		<!-- ENVOLTURA -->	
+		<div id="envoltura"><a name="arriba"></a>
+				
+
+
+
+
+ 
+
+				<!-- NAVEGACIÓN -->
+				<div id="navegacion">
+
+					<ul class="n1">
+								
+							<li class="pmactivosin">
+								<a href="/appAst/SInicial?HC=0">Búsqueda de Expedientes (Sencilla)</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=1">Búsqueda de Expedientes (Avanzada)</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=3">Agenda de Sesiones</a>	
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=5">Cuadros Estadísticos de Expedientes</a>	
+
+						 	</li>
+
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=6">Cuadros Estadísticos de Sesiones</a>	
+
+						 	</li>
+							<li class="pmcon">
+								<a href="/appAst/SInicial?HC=4">Cuadros de Plazos</a>	
+						 	</li>
+				 	</ul>
+	
+	
+				</div>
+				<!-- FIN NAVEGACIÓN -->
+				
+				<hr />
+
+
+
+
+
+
+
+				<!-- SITUACIÓN -->
+				<div id="situacion">
+					
+					<div id="compas">
+						<span>Está usted en:</span>
+						<ul>
+							<li class="pmcompasactivo"><a href="/appAst/SInicial?HC=0">Búsqueda de Expedientes (Sencilla)</a></li>
+						</ul>
+					</div>
+					<div id="puntoactivo">
+						<h2>Búsqueda de Expedientes (Sencilla)</h2>	
+					</div>
+					
+				</div>
+				<!-- FIN SITUACIÓN -->
+				
+				<!-- RECURSO -->
+				<div id="recurso">
+					
+					<!-- ZONA DE CONTENIDO -->
+					<div class="cajaint">
+						<div class="divideint">
+							<div class="divideintdcha">
+								<div class="cajacontenido">
+
+		
+
+									<!-- LISTADO DE RESULTADOS -->
+									<dl>
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3621/27934&amp;M=0&amp;PO=0&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3621/27934</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Javier Jové Sandoval al consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos sobre cómo va a impactar presupuestariamente el nuevo real decreto que baja las ratios en la primera etapa de Infantil en las asturcholas</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4451/27933&amp;M=0&amp;PO=1&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4451/27933</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Javier Jové Sandoval a la consejera de Educación sobre cómo va a impactar presupuestariamente el nuevo real decreto que baja las ratios en la primera etapa de Infantil en las asturcholas</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0189/0590/27440&amp;M=0&amp;PO=2&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0189/0590/27440</a>	
+</dt>
+<dd>Pregunta a responder por escrito del diputado del Grupo Parlamentario Convocatoria por Asturies IU-Más País-IAS don Javier González Vegas a la consejera de Educación sobre si es conocedora del malestar generado por los criterios de gestión y aplicación de los programas de cooperación territorial de Refuerzo de la Competencia Matemática y de Refuerzo de la Competencia Lectora en numerosos centros educativos participantes</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0189/0591/27441&amp;M=0&amp;PO=3&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0189/0591/27441</a>	
+</dt>
+<dd>Pregunta a responder por escrito del diputado del Grupo Parlamentario Convocatoria por Asturies IU-Más País-IAS don Javier González Vegas a la consejera de Educación sobre qué centros educativos, de los 61 participantes en los programas de cooperación territorial de Refuerzo de la Competencia Matemática y de Refuerzo de la Competencia Lectora, han solicitado flexibilidad en la determinación del curso en el que desarrollarlos o en la designación de la persona encargada de su coordinación</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0189/0592/27442&amp;M=0&amp;PO=4&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0189/0592/27442</a>	
+</dt>
+<dd>Pregunta a responder por escrito del diputado del Grupo Parlamentario Convocatoria por Asturies IU-Más País-IAS don Javier González Vegas a la consejera de Educación sobre si considera que la sustitución de coordinadores y coordinadoras que llevan dos años desarrollando satisfactoriamente los programas de cooperación territorial de Refuerzo de la Competencia Matemática y de Refuerzo de la Competencia Lectora supone un desaprovechamiento de los recursos públicos invertidos al sustituir a personas ya formadas por otras que todavía no cuentan con esa formación</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0189/0589/27433&amp;M=0&amp;PO=5&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0189/0589/27433</a>	
+</dt>
+<dd>Pregunta a responder por escrito de la diputada del Grupo Parlamentario Mixto doña Covadonga Tomé Nestal sobre cuándo tiene previsto autorizar la oferta de empleo público de 2025 de la Universidad de Oviedo, los motivos de su retraso y la disponibilidad para promover medidas excepcionales de compensación o adaptación de los criterios de reconocimiento de los complementos autonómicos</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3620/27406&amp;M=0&amp;PO=6&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3620/27406</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Popular doña Sandra María Camino Rodríguez al consejero de Hacienda, Justicia y Asuntos Europeos sobre si coincide con la afirmación del consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos en la que señala que no se perderá ni un solo céntimo de fondos europeos en materia de vivienda</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4449/27394&amp;M=0&amp;PO=7&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4449/27394</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Mixto-Foro Asturias don Adrián Pumares Suárez al Consejo de Gobierno sobre qué indicaciones y condiciones técnicas se han establecido en relación con el proyecto de rehabilitación de la Torre del Reloj de Llastres, en el concejo de Colunga</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4450/27405&amp;M=0&amp;PO=8&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4450/27405</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión de la diputada del Grupo Parlamentario Popular doña Sandra María Camino Rodríguez al consejero de Hacienda, Justicia y Asuntos Europeos sobre si coincide con la afirmación del consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos en la que señala que no se perderá ni un solo céntimo de fondos europeos en materia de vivienda</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3614/27361&amp;M=0&amp;PO=9&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3614/27361</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre cuándo volverá a estar operativo el vehículo de altura del parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3615/27362&amp;M=0&amp;PO=10&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3615/27362</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre si considera que es adecuada la dotación de medios del parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3616/27363&amp;M=0&amp;PO=11&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3616/27363</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre cuál es el estado actual del vehículo de altura (camión escalera) adscrito al parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3617/27367&amp;M=0&amp;PO=12&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3617/27367</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre si se ha evaluado el impacto de las posibles carencias del vehículo de altura sobre la capacidad de respuesta ante incendios en edificios de varias plantas, rescates en fachada o situaciones similares en el ámbito territorial del parque de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3618/27369&amp;M=0&amp;PO=13&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3618/27369</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre qué medidas inmediatas va a adoptar para garantizar que el valle del Nalón cuente en todo momento con un vehículo de altura operativo y con tiempos de respuesta adecuados</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0186/3619/27388&amp;M=0&amp;PO=14&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0186/3619/27388</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante el Pleno de la diputada del Grupo Parlamentario Popular doña Sandra María Camino Rodríguez a la consejera de Presidencia, Reto Demográfico, Igualdad y Turismo sobre si coincide con la afirmación del consejero de Ordenación de Territorio, Urbanismo, Vivienda y Derechos Ciudadanos en la que señala que no se perderá ni un solo céntimo de fondos europeos en materia de vivienda</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4443/27364&amp;M=0&amp;PO=15&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4443/27364</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre cuándo volverá a estar operativo el vehículo de altura del parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4444/27365&amp;M=0&amp;PO=16&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4444/27365</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre si considera que es adecuada la dotación de medios del parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4445/27366&amp;M=0&amp;PO=17&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4445/27366</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre cuál es el estado actual del vehículo de altura (camión escalera) adscrito al parque de bomberos de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4446/27368&amp;M=0&amp;PO=18&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4446/27368</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre si se ha evaluado el impacto de las posibles carencias del vehículo de altura sobre la capacidad de respuesta ante incendios en edificios de varias plantas, rescates en fachada o situaciones similares en el ámbito territorial del parque de San Martín del Rey Aurelio</dd>
+							
+	
+<dt>
+	<a href="/appAst/SConsDetallIniciat?C=12/0188/4447/27370&amp;M=0&amp;PO=19&amp;TT=9219&amp;L=1" title="Ver Ficha del Expediente" >12/0188/4447/27370</a>	
+</dt>
+<dd>Pregunta a responder oralmente ante Comisión del diputado del Grupo Parlamentario Vox don Gonzalo Centeno Martín al consejero de Movilidad, Medio Ambiente y Gestión de Emergencias sobre qué medidas inmediatas va a adoptar para garantizar que el valle del Nalón cuente en todo momento con un vehículo de altura operativo y con tiempos de respuesta adecuados</dd>
+							
+									
+									</dl>
+									<!-- FIN LISTADO DE RESULTADOS -->
+									
+									<!-- PAGINACIÓN DE LOS RESULTADOS -->
+									<div class="paginacion">
+										<span class="total">9219 resultados - Mostrando del 1 al 20.</span>
+										<ul><li class="anteriorpag">Anterior</li><li class="numeropag"> <span class="pagactiva">1</span> |</li><li class="numeropag"><a href="/appAst/SConsIniciat?M=20" title="Pág 2">2</a> |</li><li class="numeropag"><a href="/appAst/SConsIniciat?M=40" title="Pág 3">3</a> |</li><li class="numeropag"><a href="/appAst/SConsIniciat?M=60" title="Pág 4">4</a> |</li><li class="siguientepag"><a href="/appAst/SConsIniciat?M=20" title="Siguiente">Siguiente</a></li></ul>
+									</div>
+									<!-- FIN PAGINACIÓN DE LOS RESULTADOS -->
+									
+
+
+
+									<!-- FORMULARIO DE BÚSQUEDA -->
+									Utilice el formulario para buscar los Expedientes según los siguientes criterios: 
+									<form id="formulario" action="/appAst/SConsIniciat" method="post" class="cajabuscador" onsubmit="return validateDescargaForm(this);">
+										<div class="cuerpoformulario">
+
+		
+<input type="hidden" name="L" id="L" value="0" />
+
+
+
+
+
+			<div class="td100">
+					<span class="etiqueta">Legislatura</span>
+				<label for="LB_RLEGIS">
+				   <select multiple="multiple" name="LB_RLEGIS" id="LB_RLEGIS" size="4" tabindex="100">
+
+    <option value="12" selected="selected">XII Legislatura (2023)</option>
+
+    <option value="11" >XI Legislatura (2019 - 2023)</option>
+
+    <option value="10" >X Legislatura (2015 - 2019)</option>
+
+    <option value="09" >IX Legislatura (2012 - 2015)</option>
+
+    <option value="08" >VIII Legislatura (2011 - 2012)</option>
+
+    <option value="07" >VII Legislatura (2007 - 2011)</option>
+
+    <option value="06" >VI Legislatura (2003 - 2007)</option>
+
+    <option value="05" >V Legislatura (1999 - 2003)</option>
+
+    <option value="04" >IV Legislatura (1995 - 1999)</option>
+
+    <option value="03" >III Legislatura (1991 - 1995)</option>
+
+    <option value="02" >II Legislatura (1987 - 1991)</option>
+
+    <option value="01" >I Legislatura (1983 - 1987)</option>
+
+    <option value="00" >Legislatura P (1982 - 1983)</option>
+
+				   </select>
+				</label>
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Tipo de Expediente</span>
+				<label for="EF_TIPEXP">
+					<input type="text" name="EF_TIPEXP" size="35" tabindex="101" value="" id="EF_TIPEXP" class="no_alfanumerico"  title="Tipo de Expediente"  />
+				</label>
+				<label for="I_TIPEXP">
+  				<input type="submit" name="I_TIPEXP" id="I_TIPEXP" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+
+			<div class="td100">
+				<span class="etiqueta">Número de Expediente</span>
+				<label for="EF_NUMEXP">
+					<input type="text" name="EF_NUMEXP" size="35" tabindex="102" value="" id="EF_NUMEXP" class="no_alfanumerico"  title="Número de Expediente" />
+				</label>
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Fecha de Creación</span>
+				<label for="EF_FECCRE">
+				<span class="fdesde">de</span>
+					<a onclick="javascript:abrirCalendarioFormulario(this,'formulario','EF_FECCRE','desde','EF_FECCRE2',0,0)" onkeypress="javascript:abrirCalendarioFormulario(this,'descargaForm','EF_FECCRE','desde','EF_FECCRE2',0,0)" title="Seleccione la fecha" >
+						<img src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/img/comunes/formulario/calendario.gif" id="CalendarioFechaBusquedaInicio" class="calendario" alt="Calendario"  />
+					</a>
+					<input type="text" name="EF_FECCRE" maxlength="10" size="10" tabindex="103" value="" id="EF_FECCRE" class="no_fecha" title="de" />
+				</label>
+				<label for="EF_FECCRE2">
+				<span class="fhasta">hasta</span>
+					<a onclick="javascript:abrirCalendarioFormulario(this,'formulario','EF_FECCRE2','hasta','EF_FECCRE',0,0)" onkeypress="javascript:abrirCalendarioFormulario(this,'descargaForm','EF_FECCRE','hasta','EF_FECCRE2',0,0)" title="Seleccione la fecha" >
+						<img src="https://agoranet.jgpa.es/portalOldStyle/jsp/include/pages/img/comunes/formulario/calendario.gif" id="CalendarioFechaBusquedaFinal" class="calendario" alt="Calendario" />
+					</a>
+					<input type="text" name="EF_FECCRE2" maxlength="10" size="10" tabindex="104" value="" id="EF_FECCRE2" class="no_fecha" title="hasta" />
+				</label>
+			</div>
+
+
+			<div class="td100">
+				<span class="etiqueta">Órgano Proponente</span>
+				<label for="EF_ORGPRO">
+					<input type="text" name="EF_ORGPRO" size="35" tabindex="105" value="" id="EF_ORGPRO" class="no_alfanumerico"  title="Órgano Proponente"  />
+				</label>
+				<label for="I_ORGPRO">
+  				<input type="submit" name="I_ORGPRO" id="I_ORGPRO" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+			
+			
+			<div class="td100">
+				<span class="etiqueta">Autor Proponente</span>
+				<label for="EF_RNOMBR">
+					<input type="text" name="EF_RNOMBR" size="35" tabindex="106" value="" id="EF_RNOMBR" class="no_alfanumerico"  title="Autor Proponente"  />
+				</label>
+				<label for="I_RNOMBR">
+  				<input type="submit" name="I_RNOMBR" id="I_RNOMBR" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+			
+			<div class="td100">
+				<span class="etiqueta">Extracto del Expediente</span>
+				<label for="EF_EXTRAC">
+					<input type="text" name="EF_EXTRAC" size="35" tabindex="107" value="PREGUNTA" id="EF_EXTRAC" class="no_alfanumerico"  title="Extracto del Expediente"  />
+				</label>
+				<label for="I_EXTRAC">
+  				<input type="submit" name="I_EXTRAC" id="I_EXTRAC" alt="Indice de Valores" title="Indice de Valores" value="i)" class="boton especial" />
+				</label>		
+			</div>
+
+
+			<div class="td100">
+				<label for="CB_ORDER">
+				<span class="etiqueta">Ordenado por</span>
+				<select title="Ordenado por" name="CB_ORDER" id="CB_ORDER" tabindex="108" class="" >
+					<option value="EXP_FECCRE" selected="selected" >Cronológico</option>
+					<option value="EXP_NUMEXP"   >Número de Expediente</option>
+				</select>
+				</label>
+				
+				<label for="RB_ASC"><span class="etiquetaradio">Asc</span><input name="RB_ASC" id="RB_ASC" tabindex="109" type="radio" value="" class="tiporadio" checked="checked" /></label>
+				<label for="RB_DESC"><span class="etiquetaradio">Des</span><input name="RB_ASC" id="RB_DESC"  tabindex="110" type="radio" value="/DESC" class="tiporadio" checked="checked" /></label>
+				
+			</div>	
+
+			<div class="td100">
+  				<span class="etiqueta">Conector</span>
+				
+				<label for="RB_CONEC1"><span class="etiquetaradio">Y</span>
+				<input type="radio" name="RB_CONEC" id="RB_CONEC1" class="tiporadio" value="AND" tabindex="111" checked="checked" /></label>
+				<label for="RB_CONEC2"><span class="etiquetaradio">O</span>
+				<input type="radio" name="RB_CONEC" id="RB_CONEC2" class="tiporadio" value="OR" tabindex="112"  /></label>			
+    			
+			</div>
+
+
+ 			<div class="tdBoton">
+				<input type="submit" name="PB_CONSULTAR" tabindex="113" value="Buscar" class="boton buscar" title="Buscar" alt="Buscar" />
+				<input type="submit" name="PB_LIMPIAR" tabindex="114" value="Limpiar" class="boton reset" title="Limpiar" alt="Limpiar" />
+			</div>
+
+
+
+
+									</div>
+									</form>
+									<!-- FIN FORMULARIO DE BÚSQUEDA -->									
+
+									
+									
+									
+									
+									
+									
+									
+
+																		
+								</div>
+							</div>
+						</div>
+					</div>
+						<!-- UTILIDADES -->
+<!-- 2014-11-25: Con la nueva web esta página se integra en un frame, y ya no tienen sentido algunas cosas de la navegación. 			
+<div id="atajo">
+	<ul>
+		<li><a href="#arriba" id="atajoArriba" title=""></a></li>
+	</ul>
+</div>
+-->
+			<div class="clear">&nbsp;</div>
+				<!-- FIN UTILIDADES -->
+					<!-- FIN ZONA DE CONTENIDO -->
+	
+
+
+
+
+ 
+
+<div id="barrautilidades">
+De lunes a viernes a partir de las 22:00 se procederá a la actualización de datos
+</div>
+
+
+
+
+
+
+
+
+					
+				</div>
+				<!-- FIN RECURSO -->
+				
+		</div>
+		<!-- FIN ENVOLTURA -->
+	
+	
+
+
+
+
+ 
+
+		<!-- PIE -->
+		<!-- 2014-11-25: Con la nueva web esta página se integra en un frame, y ya no tiene sentido poner direcciones y demás. 
+		<div id="pie">
+			<div id="seccion1">
+				<ul>
+					<li>© Junta General del Principado de Asturias</li>
+					<li><address>C Fruela s/n 33071 Oviedo - Asturias</address></li>
+					<li>CIF: S8300003D</li>
+				</ul>
+				<ul>
+					<li>Teléfono: (34) 985 10 75 00</li>
+					<li>Fax: (34) 985 10 75 34</li>
+				</ul>
+				<ul>
+					<li>
+						<a href="/portal.do?IDM=1&amp;NM=1" accesskey="8">Documento legal</a>
+					</li>
+				</ul>
+			</div>
+		</div>		
+		-->
+		<!--FIN PIE -->		
+
+
+
+</body>
+
+</html>

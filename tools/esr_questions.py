@@ -39,6 +39,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import chamber_store as cs, db, drain, es_regions_store, esr_diario  # noqa: E402
 from src.http import FetchError  # noqa: E402
+from src.pq_answers_ca import cookie_header  # noqa: E402
 import esr_chamber  # noqa: E402
 
 CC = "esr"
@@ -83,6 +84,19 @@ CL_KINDS = {"POP": "oral", "PE": "written", "POC": "oral-committee"}
 EX_HOST = "https://www.asambleaex.es/"
 EX_TYPES = {"MTJ8MTE=": "written", "MTJ8MTI=": "oral", "MTJ8MTM=": "oral-committee",
             "MTJ8MTQ=": "oral-president"}
+
+# 11 December 2026 (fixtures in tests/fixtures/es_regions_q3): Castilla-La Mancha's kiniciativas search
+# (25 a page, the whole XI, not newest first) and Asturias's agoranet (20 a page, newest first, in an
+# anonymous session: SInicial sets the cookie the search needs)
+CM_LIST = ("https://www.cortesclm.es/kiniciativas/do/search?BBDD_alias=INICIATIVAS&domain=2&NMCMP_2=LEGISLATURA"
+           "&VLCMP_2=11+.O+XI&OPCMP_2=.Y&NMCMP_3=INICIATIVA&VLCMP_3=pregunta&page={p}")
+CM_ITEM = ("https://www.cortesclm.es/kiniciativas/do/view?doc={doc}&qry=.EN+LEGISLATURA+%2811%29&order="
+           "&BBDD_alias=INICIATIVAS&domain=2")
+AS_HOST = "https://agoranet.jgpa.es"
+AS_LEG = 12
+AS_SEARCH = (AS_HOST + "/appAst/SConsIniciat?LB_RLEGIS={leg}&EF_TIPEXP=&EF_NUMEXP=&EF_FECCRE=&EF_FECCRE2="
+             "&EF_ORGPRO=&EF_RNOMBR=&EF_EXTRAC=PREGUNTA&CB_ORDER=EXP_FECCRE&RB_ASC=%2FDESC&RB_CONEC=AND"
+             "&PB_CONSULTAR=Buscar")
 
 MONTHS = esr_diario.MONTHS
 
@@ -532,7 +546,130 @@ def castilla_leon(ctx, leg=CL_LEG, misses_end=5):
             cs.mark_read(ctx.conn, CC, cursor, "questions", ctx.today, None, last_found, 0, 0, ctx.today)
 
 
-READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon}
+# --- Castilla-La Mancha ------------------------------------------------------------------------------
+
+def parse_cm_list(page):
+    """The kiniciativas search's rows: doc id, kind and title (no asker or date in the list)."""
+    out = []
+    for doc, body in re.findall(r'(?s)<dl id="n(\d+)".*?<dd[^>]*>(.*?)</dd>', page or ""):
+        parts = [_text(p) for p in re.split(r"<br\s*/?>", body)]
+        parts = [p for p in parts if p]
+        if len(parts) < 3 or not parts[1].lower().startswith("pregunta"):
+            continue
+        typ, title = parts[1], " ".join(parts[2:])
+        num = re.search(r"expediente (\d+/P[A-Z]+-\d+)", title)
+        low = typ.lower()
+        kind = "written" if "escrita" in low else "oral-committee" if "comisi" in low else "oral"
+        out.append({"question_id": "cm:" + (num.group(1) if num else "doc-" + doc), "kind": kind,
+                    "title": title, "url": CM_ITEM.format(doc=doc)})
+    return out
+
+
+def parse_cm_item(page):
+    """(asker, party, date, answered) from a kiniciativas document."""
+    def field(cls):
+        return [_text(x) for x in re.findall(r'(?s)<p class="%s"[^>]*>(.*?)</p>' % cls, page or "")]
+    prop = (field("PROPONENTE") or [None])[0]
+    asker = None
+    if prop:
+        name = re.sub(r"\s*\([^)]*\)\s*$", "", prop)
+        if "," in name:
+            sur, given = [x.strip() for x in name.split(",", 1)]
+            name = "{0} {1}".format(given, sur)
+        asker = name or None
+    party = (field("GRUPOCONSEJERIA") or [None])[0] or None
+    tram = " ".join(field("TRAMITACION"))
+    dates = re.findall(r"\((\d{2}/\d{2}/\d{4})\)", tram)
+    ans = re.search(r"[Rr]espuesta\s+(\d{2}/\d{2}/\d{4})", tram)
+    return asker, party, _dmy(dates[0]) if dates else None, _dmy(ans.group(1)) if ans else None
+
+
+def castilla_la_mancha(ctx):
+    """The whole XI by pages (the search isn't newest first: the backfill reads every page)."""
+    def detail(rec):
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"))
+        rec["asker"], rec["party"], rec["date"], rec["answered"] = parse_cm_item(page)
+    for p in range(1, ctx.pages + 1):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p), FEED, "cm-q-{0}".format(p)))
+        except FetchError as e:
+            ctx.gap("cm list page {0}: {1}".format(p, str(e)[:120]))
+            return
+        if not rows:
+            return
+        for r in rows:
+            consider(ctx, r, detail)
+        if p == ctx.pages and len(rows) >= 20:
+            ctx.left += 1
+
+
+# --- Asturias ----------------------------------------------------------------------------------------
+
+AS_KINDS = {"0186": "oral", "0188": "oral-committee", "0189": "written"}
+
+
+def parse_as_list(page):
+    out = []
+    for code, title in re.findall(r'(?s)SConsDetallIniciat\?C=([0-9/]+)[^"]*"[^>]*>[^<]*</a>\s*</dt>\s*<dd>(.*?)</dd>',
+                                  page or ""):
+        parts = code.split("/")
+        if len(parts) < 3 or parts[1] not in AS_KINDS:
+            continue
+        out.append({"question_id": "as:" + "/".join(parts[:3]), "kind": AS_KINDS[parts[1]],
+                    "title": _text(title), "url": AS_HOST + "/appAst/SConsDetallIniciat?C=" + code})
+    return out
+
+
+def parse_as_item(page):
+    """(asker, party, date) from an expediente: 'Proponentes: Grupo ... - Surname, Given' and the first
+    trámite's date ('entrada de la iniciativa dd.mm.yyyy')."""
+    t = _text(page)
+    asker = party = None
+    m = re.search(r"Proponentes:\s*(Grupo Parlamentario[^-]+?|Diputad[oa][^-]*?)\s+-\s+([^,]+),\s*(.+?)\s+"
+                  r"(?:Procedimiento|Situaci|Trámites|Tr.mites)", t)
+    if m:
+        party, asker = m.group(1).strip(), "{0} {1}".format(m.group(3).strip(), m.group(2).strip())
+    d = re.search(r"entrada de la iniciativa\s+(\d{2})\.(\d{2})\.(\d{4})", t)
+    return asker, party, "{0}-{1}-{2}".format(d.group(3), d.group(2), d.group(1)) if d else None
+
+
+def asturias(ctx, leg=AS_LEG):
+    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie)."""
+    try:
+        ctx.client.get_text(AS_HOST + "/appAst/SInicial?HC=0", FEED, "as-q-session", fallback_encoding="latin-1")
+        cookie = {"Cookie": cookie_header(getattr(ctx.client, "last_set_cookies", None))}
+    except FetchError as e:
+        ctx.gap("as: no session ({0})".format(str(e)[:120]))
+        return
+
+    def detail(rec):
+        page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"),
+                                   fallback_encoding="latin-1", headers=cookie)
+        rec["asker"], rec["party"], rec["date"] = parse_as_item(page)
+    for p in range(ctx.pages):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        url = AS_SEARCH.format(leg=leg) if p == 0 else AS_HOST + "/appAst/SConsIniciat?M={0}".format(p * 20)
+        try:
+            rows = parse_as_list(ctx.client.get_text(url, FEED, "as-q-{0}".format(p), fallback_encoding="latin-1",
+                                                     headers=cookie))
+        except FetchError as e:
+            ctx.gap("as list page {0}: {1}".format(p, str(e)[:120]))
+            return
+        if not rows:
+            return
+        for r in rows:
+            consider(ctx, r, detail)
+        if p == ctx.pages - 1:
+            ctx.left += 1
+
+
+READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
+           "cm": castilla_la_mancha, "as": asturias}
 
 
 def main(argv=None):
