@@ -95,7 +95,7 @@ class Reader(unittest.TestCase):
 
     def test_lists(self):
         an = ch.parse_an_list(text("an-transcripts.html"))
-        self.assertEqual(an[0], ("an:diario-207994", ch.AN_BASE + "pdf.do?tipodoc=diario&id=207994"))
+        self.assertEqual(an[0], ("an:diario-207994", "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id=207994"))
         ar = ch.parse_ar_list(text("ar-transcripts.html"))
         self.assertTrue(ar[0][0].startswith("ar:DSCA_7_Pleno_2026-06-11"))
         self.assertNotIn("\\\\", ar[0][1])
@@ -213,6 +213,18 @@ class Reader(unittest.TestCase):
             def get_bytes(self, url, feed, slug):
                 Client.asked.append(url)
                 raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        c = self.ctx(Client())
+        ch.castilla_la_mancha(c)
+        self.assertEqual(len(Client.asked), 3)
+        self.assertEqual(c.gaps, 0)
+
+    def test_a_home_page_instead_of_a_pdf_is_missing(self):
+        class Client:
+            asked = []
+
+            def get_bytes(self, url, feed, slug):
+                Client.asked.append(url)
+                return b"<!DOCTYPE html><html><title>Cortes de Castilla-La Mancha</title></html>"
         c = self.ctx(Client())
         ch.castilla_la_mancha(c)
         self.assertEqual(len(Client.asked), 3)
