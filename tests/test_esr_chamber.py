@@ -88,6 +88,15 @@ class Reader(unittest.TestCase):
                          [("PRESIDENTE", "chair"), ("PRESAS BERGANTIÑOS", "member")])
         self.assertEqual(esr_diario.first_date("Sesión do 6 de maio de 2025"), "2025-05-06")
 
+    def test_galicia_new_style_heads(self):
+        from src import esr_diario
+        lines = ["O PRESIDENTE: Bos días.", "JOSÉ RAMÓN GÓMEZ BESTEIRO: Falamos do aborto.",
+                 "O PRESIDENTE DA XUNTA DE GALICIA (Alfonso Rueda Valenzuela): Grazas.", "1. PROPOSICIÓN: x"]
+        got = [(t["role"], t["speaker"]) for t in esr_diario.turns(ch.ga_lines(lines))]
+        self.assertEqual(got, [("chair", "PRESIDENTE"), ("member", "JOSÉ RAMÓN GÓMEZ BESTEIRO"),
+                               ("government", "Alfonso Rueda Valenzuela")])
+        self.assertEqual(esr_diario.first_date("9 de setembro de 2026"), "2026-09-09")
+
     def test_cantabria_sidebar_pdfs_are_not_the_diario(self):
         page = ('<a href="/sites/default/files/Subsidiariedad.pdf">s</a><a href="/sites/default/files/Guia%20SBAD.pdf">g'
                 '</a><a href="/sites/default/files/DSPC-11-050-1.pdf">d</a>')

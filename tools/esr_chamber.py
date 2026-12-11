@@ -103,7 +103,7 @@ CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used
 # region -> the esr_record_reads.version its reads must carry; an older read is read once more. 11 December
 # 2026: the Catalan list (ct, ib, vc); Cantabria's sidebar PDFs (dated 2013) were read into every Diario;
 # Galicia's "O señor"/"A señora" heads and Galician months were not recognised.
-REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": CA_VERSION, "cb": "cb-2026-12-11", "ga": "ga-2026-12-11"}
+REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": CA_VERSION, "cb": "cb-2026-12-11", "ga": "ga-2026-12-11b"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 _CA = []
 
@@ -508,6 +508,24 @@ def parse_cdx(text):
     return out
 
 
+# Galicia's Diarios since about September 2025 write a head without señor/señora ("O PRESIDENTE:",
+# "JOSÉ RAMÓN GÓMEZ BESTEIRO:", "A CONSELLEIRA DO MEDIO RURAL (María José Gómez Rodríguez):"). Galicia only:
+# such a line is rewritten to the older form the shared splitter reads.
+_GA_CAPS = "A-ZÁÉÍÓÚÑÜÇ"
+GA_NEW_HEAD = re.compile(r"^\s*(?:(?:O|A)\s+)?(?P<name>[" + _GA_CAPS + r"][" + _GA_CAPS + r" .'’\-]{2,78}[" + _GA_CAPS
+                         + r".])\s*(?P<paren>\([^)]{2,80}\))?\s*:\s*(?P<rest>.*)$")
+
+
+def ga_lines(lines):
+    out = []
+    for line in lines:
+        m = GA_NEW_HEAD.match(line or "")
+        if m and not re.search(r"\d", m.group("name")) and not esr_diario.HEAD.match(line):
+            line = "O señor {0} {1}: {2}".format(m.group("name"), m.group("paren") or "", m.group("rest")).replace("  ", " ")
+        out.append(line)
+    return out
+
+
 def ga_captures(rows):
     """{doc_id: [wayback raw url, newest capture first]} of Galicia's Diarios D12NNNN.pdf."""
     caps = {}
@@ -550,7 +568,7 @@ def galicia(ctx):
         if not lines:
             ctx.gap("ga {0}: {1}".format(doc_id, str(err)[:120] if err else "no text in any capture"))
             continue
-        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, ga_lines(lines))
     ctx.left += len([d for d in todo if not ctx.done(d)])
 
 

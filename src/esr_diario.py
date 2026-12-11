@@ -44,7 +44,7 @@ MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 
           "gener": 1, "febrer": 2, "març": 3, "maig": 5, "juny": 6, "juliol": 7, "agost": 8, "setembre": 9,
           "novembre": 11, "desembre": 12,
           # Galician (11 December 2026)
-          "xaneiro": 1, "febreiro": 2, "maio": 5, "xuño": 6, "xullo": 7, "outubro": 10, "decembro": 12}
+          "xaneiro": 1, "febreiro": 2, "maio": 5, "setembro": 9, "novembro": 11, "xuño": 6, "xullo": 7, "outubro": 10, "decembro": 12}
 DATE = re.compile(r"\b(\d{1,2}) (?:de |d['’])(" + "|".join(MONTHS) + r") de (\d{4})\b", re.I)
 
 
