@@ -73,6 +73,14 @@ ZIP_URL = ("https://data.assemblee-nationale.fr/static/openData/repository/{0}/l
            "amendements_div_legis/Amendements.json.zip")
 PUBLIC_URL = "https://www.assemblee-nationale.fr/dyn/{leg}/amendements/{texte}/AN/{numero}"
 SEANCE = "PO838901"          # the Assemblee's seance publique (17th legislature)
+# Earlier legislatures' seances publiques and their archives (11 December 2026:
+# 5,400 votes of 2017-24 were all asked of the 17th's zip). Finished, so each is
+# read from a copy held on the Mac Mini, ~/runner/cache/fr-amendments/an<N>.zip
+# (the Assemblee's CDN drops partial reads of a file it does not hold warm):
+#   16  repository/16/loi/amendements_div_legis/Amendements.json.zip     363 MB
+#   15  repository/15/loi/amendements_legis/Amendements_XV.json.zip      649 MB
+SEANCES = {17: SEANCE, 16: "PO791932", 15: "PO717460"}
+PAST_DIR = os.path.join(os.path.expanduser("~"), "runner", "cache", "fr-amendments")
 FEED = "fr-amendment-text"
 PAUSE = 0.15                 # seconds between ranged reads (they bypass the client's throttle)
 PURPOSE_EXPOSE = 400         # characters of the expose sommaire the gate reads
@@ -259,7 +267,7 @@ def index_names(entries):
     out = {}
     for name, loc, csize in entries:
         m = _MEMBER.match(name)
-        if not m or m.group("organe") != SEANCE:
+        if not m or m.group("organe") not in SEANCES.values():
             continue
         num = str(int(m.group("numero")))
         hit = (name, loc, csize)
@@ -367,6 +375,7 @@ class FranceReader(amendtext.Reader):
     def __init__(self, client, zip_reader=None):
         self.client = client
         self.zip = zip_reader or AmendementsZip(client)
+        self._past = {}
         self._tax = None
 
     def _fr(self):
@@ -417,9 +426,24 @@ class FranceReader(amendtext.Reader):
     def refs(self, row):
         return refs_of(row.get("title"))
 
+    def _zip_of(self, leg):
+        """The archive of a vote's legislature: the 17th's as ever, an earlier
+        one's from its copy on this machine (ValueError when it holds none)."""
+        if leg == LEGISLATURE:
+            return self.zip
+        if leg not in self._past:
+            path = os.path.join(PAST_DIR, "an{0}.zip".format(leg))
+            if leg not in SEANCES or not os.path.exists(path):
+                raise ValueError("no copy of the {0}th legislature's archive on this machine".format(leg))
+            self._past[leg] = AmendementsZip(self.client, local=path)
+        return self._past[leg]
+
     def fetch(self, row, refs):
+        m = re.match(r"an-(\d+)-", str(row.get("key") or ""))
+        leg = int(m.group(1)) if m else LEGISLATURE
         try:
-            index = self.zip.index()
+            archive = self._zip_of(leg)
+            index = archive.index()
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "the Assemblee's amendment zip unavailable: {0}".format(str(exc)[:140]))
         kind, num = refs[0].split(" ", 1)
@@ -439,13 +463,13 @@ class FranceReader(amendtext.Reader):
             pool, where = index.get((None, num), []), "any dossier (the scrutin names none)"
         if not pool:
             return amendtext.unreadable(refs, "no seance {0} n° {1} in {2}".format(kind, num, where))
-        if len(pool) > (MAX_POOL_LOCAL if self.zip.local else MAX_POOL):
+        if len(pool) > (MAX_POOL_LOCAL if archive.local else MAX_POOL):
             return amendtext.unreadable(refs, "{0} seance amendments numbered {1} in {2}: too many to "
                                               "read for one vote".format(len(pool), num, where))
         members = []
         for name, off, csize in pool:
             try:
-                members.append(self.zip.member(name, off, csize))
+                members.append(archive.member(name, off, csize))
             except Exception as exc:                    # noqa: BLE001
                 return amendtext.unreadable(refs, "{0}: {1}".format(name.rsplit("/", 1)[-1], str(exc)[:120]))
         hits, how = choose(members, row.get("title"), date)
@@ -453,7 +477,7 @@ class FranceReader(amendtext.Reader):
             return amendtext.unreadable(refs, "{0} seance {1}(s) n° {2} in {3} {4} {5}".format(
                 len(hits), kind, num, where, how, date))
         m = hits[0]
-        url = PUBLIC_URL.format(leg=LEGISLATURE, texte=_texte_number(m["texte"]) or "", numero=m["numero"])
+        url = PUBLIC_URL.format(leg=leg, texte=_texte_number(m["texte"]) or "", numero=m["numero"])
         purpose = " ".join(x for x in (_opening(m["expose"], PURPOSE_EXPOSE),
                                        _opening(m["dispositif"], PURPOSE_DISPOSITIF)) if x)
         text = "{0}\n{1}\nExposé sommaire: {2}".format(m["article"] or "", m["dispositif"], m["expose"]).strip()
