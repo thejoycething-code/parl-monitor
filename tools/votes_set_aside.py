@@ -17,15 +17,15 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import ch_store, cl_store, db, pe_store, votes_set_aside  # noqa: E402
+from src import ch_store, cl_store, db, pe_store, prov_store, votes_set_aside  # noqa: E402
 
-STORES = {"be": ch_store, "pe": pe_store, "cl": cl_store}
+STORES = {"be": ch_store, "pe": pe_store, "cl": cl_store, "ca": prov_store}
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
-    ap.add_argument("--cc", required=True, help="be, pe, cl, comma-separated")
+    ap.add_argument("--cc", required=True, help="be, pe, cl, ca, comma-separated")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--restore", action="store_true")
     args = ap.parse_args(argv)

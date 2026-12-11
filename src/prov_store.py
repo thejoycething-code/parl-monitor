@@ -284,6 +284,7 @@ RENAMED_COLUMNS = (("prov_members", "last_read", "last_seen"),
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     for table, old, new in RENAMED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if old in have and new not in have:
@@ -294,6 +295,7 @@ def ensure_schema(conn):
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:
             conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
+    votes_set_aside.ensure_schema(conn, "ca")
     conn.commit()
     return conn
 

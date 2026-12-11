@@ -3228,6 +3228,10 @@ TABLES = (
     "prov_divisions",
     "prov_votes",
     "prov_division_bills",
+    # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
+    "prov_divisions_set_aside",
+    "prov_votes_set_aside",
+    "prov_division_bills_set_aside",
     "prov_bills",
     "prov_sittings",
     "prov_speeches",

@@ -160,5 +160,47 @@ class DeclaredTests(unittest.TestCase):
             self.assertIn(t, db.TABLES)
 
 
+class PrinceEdwardIslandTests(unittest.TestCase):
+    """A page-split division's old half, moved with its members' votes and bills."""
+
+    def setUp(self):
+        from src import prov_store as ps
+        self.conn = db.init_db(db.connect(":memory:"))
+        ps.ensure_schema(self.conn)
+        self.addCleanup(self.conn.close)
+        for seq, yeas, nays, ok, note in ((1, 2, 1, 1, "t"), (2, 2, 0, 0, vsa.LEFTOVER + "pe-65-3-2018-06-07-1"),
+                                          (3, 1, 0, 0, vsa.LEFTOVER + "pe-65-3-2018-06-07-9")):
+            ps.store_division(self.conn, {
+                "division_key": "pe-65-3-2018-06-07-{0}".format(seq), "prov": "pe", "legislature": 65, "session": 3,
+                "date": "2018-06-07", "seq": seq, "kind": "recorded", "yeas": yeas, "nays": nays,
+                "bill_key": "pe-65-3/114", "positions_ok": ok, "tally_note": note,
+                "votes": [{"position": "Yea", "ordinal": i, "raw_label": l, "member_key": l}
+                          for i, l in enumerate("AB"[:yeas], 1)]})
+
+    def everything(self):
+        return [rows(self.conn, "SELECT * FROM {0} ORDER BY 1, 2, 3".format(t))
+                for t in ("prov_divisions", "prov_votes", "prov_division_bills")]
+
+    def test_moved_whole_and_back(self):
+        was = self.everything()
+        st = vsa.move(self.conn, "ca", TODAY)
+        # Not no. 3: the full vote it names is not stored.
+        self.assertEqual((st["found"], st["moved"], st["aside"]), (1, 1, 1))
+        self.assertEqual(rows(self.conn, "SELECT division_key, kept FROM prov_divisions_set_aside"),
+                         [("pe-65-3-2018-06-07-2", "pe-65-3-2018-06-07-1")])
+        self.assertEqual(rows(self.conn, "SELECT raw_label FROM prov_votes_set_aside ORDER BY ordinal"), [("A",), ("B",)])
+        self.assertEqual(len(rows(self.conn, "SELECT 1 FROM prov_division_bills_set_aside")), 1)
+        for t in ("prov_divisions", "prov_votes", "prov_division_bills"):
+            self.assertEqual(rows(self.conn, "SELECT 1 FROM {0} WHERE division_key='pe-65-3-2018-06-07-2'".format(t)), [])
+        self.assertEqual(vsa.restore(self.conn, "ca"), (1, 0))
+        self.assertEqual(self.everything(), was)
+        self.assertEqual(rows(self.conn, "SELECT 1 FROM prov_votes_set_aside"), [])
+
+    def test_over_the_cap_nothing_moves(self):
+        was = self.everything()
+        self.assertTrue(vsa.move(self.conn, "ca", TODAY, cap=0)["over"])
+        self.assertEqual(self.everything(), was)
+
+
 if __name__ == "__main__":
     unittest.main()

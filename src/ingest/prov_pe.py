@@ -45,6 +45,7 @@ import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.ingest import prov_pe_journal as pj
+from src.votes_set_aside import LEFTOVER
 from src.http import FetchError
 from src.prov_fetch import Unreadable, pdf_text
 
@@ -645,8 +646,7 @@ def mark_leftovers(conn):
                     or yeas not in (0, full[5]) or nays not in (0, full[6])):
                 continue
             if mine and mine <= names(full[0]):
-                want = ("duplicate: leftover of a page-split Journal list; the full vote is stored as "
-                        "{0}".format(full[0]))
+                want = LEFTOVER + full[0]
                 if note != want:
                     conn.execute("UPDATE prov_divisions SET positions_ok=0, tally_note=? WHERE division_key=?",
                                  (want, key))

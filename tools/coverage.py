@@ -1322,6 +1322,9 @@ AWAITING_FIRST_RUN.update({
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
     # 11 December 2026 (src/votes_set_aside.py): nothing reads a source into it.
+    "prov_divisions_set_aside": "Prince Edward Island's leftover halves of page-split divisions, moved out of the "
+                                "live table by hand (jobs/votes-set-aside.sh) and kept; their dates are those of "
+                                "the stored rows",
     "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
                                      "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
     # 25 November 2026: past state legislators, read by hand on the Mini
