@@ -315,7 +315,8 @@ REGIONAL_RANKS = ("ley", "decreto-ley", "decreto legislativo")
 RANK_NAMES = {"ley": "Law", "decreto-ley": "Decree-law", "decreto legislativo": "Legislative decree",
               "decreto": "Decree", "correction": "Correction", "other": "Act"}
 BILL_KINDS = {"proyecto de ley": "Government bill", "proposición de ley": "Members' bill",
-              "decreto-ley": "Decree-law for validation", "ilp": "Popular legislative initiative"}
+              "decreto-ley": "Decree-law for validation", "ilp": "Popular legislative initiative",
+              "proposición no de ley": "Motion"}
 MAX_REGIONAL = 12
 
 
@@ -433,7 +434,8 @@ def regional_coverage(conn, since, until):
     lines.append("No list of bills is read for Madrid, Navarra and Galicia (bot checks), Murcia and "
                  "Extremadura (robots.txt), Illes Balears and Aragón (no answer), "
                  "Cataluña (its open-data page fails) or Castilla y León, Castilla-La Mancha and Asturias (no "
-                 "list to read): their laws arrive through the BOE "
+                 "list to read): their laws arrive through the BOE, and a selection of their bills and motions "
+                 "once a month through the bulletin of the Centro de Estudios Políticos y Constitucionales "
                  "([scope]({0}docs/spain-regions-scope.md)).".format(ce.REPO))
     return lines
 

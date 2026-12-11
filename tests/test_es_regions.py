@@ -9,6 +9,7 @@ import sqlite3
 import sys
 import unittest
 import urllib.error
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -195,6 +196,70 @@ class ParlamentoVasco(unittest.TestCase):
         got, rows, gaps = self.pull([fixture("pv-iniciativas.xml", "rb"), None, None, None])
         self.assertEqual((got, rows, len(gaps)), ((6, 0, 1), 6, 1))
         self.assertIn("timed out", gaps[0][0])
+
+
+class Boparl(unittest.TestCase):
+    """The seventeen parliaments' monthly bulletin: six pages of November 2026's."""
+
+    PAGE = ('<a href="/sites/default/files/2026-12/BOPARL_noviembre_2026.pdf">'
+            '<a href="/sites/default/files/2026-09/BOPARL_julio_agosto_2026.pdf">'
+            '<a href="/sites/default/files/2023-01/BOPARL_dic._2022.pdf">'
+            '<a href="/sites/default/files/2024-03/BOPARL_febrero_2024_1.pdf">')
+    URL = "https://www.cepc.gob.es/sites/default/files/2026-12/BOPARL_noviembre_2026.pdf"
+
+    def pages(self):
+        return fixture("boparl-noviembre-2026.txt").split("\f")
+
+    def test_the_issues(self):
+        self.assertEqual([m for m, _ in R.boparl_issues(self.PAGE)], ["2026-11", "2026-08", "2024-02", "2022-12"])
+        self.assertEqual(R.boparl_issues(self.PAGE)[0][1], self.URL)
+
+    def test_acts_by_parliament_and_kind(self):
+        acts = R.parse_boparl(self.pages())
+        self.assertEqual({a[0] for a in acts}, {"as", "ib", "cb"})
+        tax = [a for a in acts if "Estancias" in a[2]][0]
+        # a title's own wrapped lines, "Asturias" among them, are kept whole
+        self.assertTrue(tax[2].endswith("Estancias Turísticas del Principado de Asturias."))
+        self.assertEqual((tax[0], tax[1], tax[3]), ("as", "proyecto de ley", [("2026-11-27", "Enmiendas a la totalidad")]))
+        housing = [a for a in acts if a[2].endswith("Asturias de Vivienda.")][0]
+        self.assertEqual(len(housing[3]), 5)
+        cuba = [a for a in acts if "Cuba" in a[2]][0]          # a page on, still Asturias' motions
+        self.assertEqual((cuba[0], cuba[1], cuba[4]), ("as", R.MOTION, 3))
+
+    def test_a_parliament_with_its_own_list_gives_motions_only(self):
+        bills = R.boparl_bills(self.pages(), self.URL)
+        self.assertEqual({b["kind"] for r, b in bills if r == "cb"}, {R.MOTION})
+        coast = [b for r, b in bills if "litoral" in b["title"]][0]
+        self.assertEqual((coast["status"], coast["url"], coast["presented"], coast["lang"]),
+                         ("Rechazo de enmiendas (27/11/2026)", self.URL + "#page=4", None, "es"))
+
+    def pull(self, conn, floor=2, **kw):
+        test = self
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                return test.PAGE.split("<a")[0] + "<a" + test.PAGE.split("<a")[1]
+
+            def get_bytes(self, url, *a, **k):
+                return b"%PDF"
+        with mock.patch.object(R, "boparl_pages", lambda blob: test.pages()), \
+                mock.patch.object(R, "BOPARL_FLOOR", floor):
+            return R.pull_boparl(conn, Client(), TODAY, {"es": R.load_taxonomy(), "ca": None}, **kw)
+
+    def test_read_once(self):
+        conn = store()
+        n, ours, gaps = self.pull(conn)
+        self.assertEqual((n > 20, ours >= 1, gaps), (True, True, 0))
+        self.assertEqual(tuple(conn.execute("SELECT last_day, status FROM esr_reads WHERE source='boparl'").fetchone()),
+                         ("2026-11-01", "ok"))
+        row = conn.execute("SELECT areas, seed FROM esr_bills WHERE title LIKE '%matrimonio igualitario%'").fetchone()
+        self.assertEqual((5 in json.loads(row[0]), row[1]), (True, 1))
+        self.assertEqual(self.pull(conn), (0, 0, 0))
+
+    def test_an_issue_not_understood_is_a_gap_and_not_counted_read(self):
+        conn = store()
+        self.assertEqual(self.pull(conn, floor=10), (0, 0, 1))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM esr_reads WHERE last_day IS NOT NULL").fetchone()[0], 0)
 
 
 class Collect(unittest.TestCase):
