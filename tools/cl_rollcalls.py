@@ -829,6 +829,13 @@ def store_senate_votes(conn, tax, boletin, votes, index, today, unresolved):
     seen = {}
     for v in votes or ():
         key = senate_division_key(boletin, v, seen)
+        # Already held from the archive, under the Senate's own vote number
+        # (tools/cl_senate_wayback.py, 11 December 2026).
+        if conn.execute("SELECT 1 FROM cl_divisions WHERE division_key LIKE 'senado-v%' AND "
+                        "date=? AND COALESCE(source_id, '')=? AND yes=? AND no=? AND abstain=? "
+                        "AND paired=?", (v["date"], v["session"] or "", v["yes"], v["no"],
+                                         v["abstain"], v["paired"])).fetchone():
+            continue
         positions = []
         for p in v["positions"]:
             s = index.resolve(p["name"])

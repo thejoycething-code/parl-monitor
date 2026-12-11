@@ -580,7 +580,10 @@ SPECS = {
         "FROM cl_divisions d LEFT JOIN cl_bills b USING (boletin)",
         "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, v.party, "
         "v.position FROM cl_votes v LEFT JOIN cl_members m USING (member_key) WHERE v.division_key=?",
-        "SELECT member_key AS member_id, name, party, chamber, 1 AS sitting FROM cl_members",
+        # A senator last seen before the Congress of March 2026 is a former one, known only
+        # from an archived vote (tools/cl_senate_wayback.py).
+        "SELECT member_key AS member_id, name, party, chamber, CASE WHEN last_seen < '2026-03-11' "
+        "THEN 0 ELSE 1 END AS sitting FROM cl_members",
         ("Afirmativo", "Si", "Sí"), ("En Contra", "No"), ("Abstención", "Abstencion"),
         refs=lambda r: [r["boletin"]] if r["boletin"] else [], labels=("Afirmativo", "En contra"),
         watchlist=_latam_watchlist("cl"), chambers={"camara": "Cámara", "senado": "Senado"}),

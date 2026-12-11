@@ -324,7 +324,12 @@ VOTES = [
          "both rosters anyway.",
          periods=once("since-2010-camara", "2010-01-01",
                       ["tools/cl_rollcalls.py", "--since", "2010-01-01", "--no-senate",
-                       "--no-members", "--budget-seconds", B], 8000),
+                       "--no-members", "--budget-seconds", B], 8000)
+         # The Senate's hosts answer us with a bot check, so the Internet Archive's
+         # copies of its vote pages, 2009 to 2024 (11 December 2026; some 2,600).
+         + (Period("senado-archive", "2009-01-01", "",
+                   ("tools/cl_senate_wayback.py", "--budget-seconds", B), 2700,
+                   hosts=("web.archive.org", "datos.bcn.cl")),),
          hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",
