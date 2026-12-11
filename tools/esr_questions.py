@@ -590,9 +590,11 @@ def parse_cm_item(page):
             name = "{0} {1}".format(given, sur)
         asker = name or None
     party = (field("GRUPOCONSEJERIA") or [None])[0] or None
+    if asker and not party and asker.lower().startswith("grupo parlamentario"):
+        party, asker = asker, None            # a group's question: no one deputy asks it
     tram = " ".join(field("TRAMITACION"))
     dates = re.findall(r"\((\d{2}/\d{2}/\d{4})\)", tram)
-    ans = re.search(r"[Rr]espuesta\s+(\d{2}/\d{2}/\d{4})", tram)
+    ans = re.search(r"[Rr]espuesta:?\s+(?:BOCCLM[^(]*\()?(\d{2}/\d{2}/\d{4})", tram)
     return asker, party, _dmy(dates[0]) if dates else None, _dmy(ans.group(1)) if ans else None
 
 
@@ -620,7 +622,8 @@ def castilla_la_mancha(ctx):
 
 # --- Asturias ----------------------------------------------------------------------------------------
 
-AS_KINDS = {"0186": "oral", "0188": "oral-committee", "0189": "written"}
+AS_KINDS = {"0186": "oral", "0187": "oral-urgent", "0188": "oral-committee", "0252": "oral-committee-urgent",
+            "0189": "written"}
 
 
 def parse_as_list(page):

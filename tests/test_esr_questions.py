@@ -116,6 +116,17 @@ class CastillaLaManchaAsturias(unittest.TestCase):
         self.assertEqual(q.parse_cm_item(text("cm-item.html", where=FIX3)),
                          ("María José Gil Martínez", "Grupo Parlamentario Popular", "2025-01-29", "2025-02-21"))
 
+    def test_castilla_la_mancha_group_question_and_answer_bulletin(self):
+        page = ('<p class="PROPONENTE">Grupo Parlamentario Vox</p><p class="TRAMITACION">Formulaci&oacute;n:</p>'
+                '<p class="TRAMITACION"><a>BOCCLM n&ordm; 60 (01/07/2024) p&aacute;g. 1</a></p>'
+                '<p class="TRAMITACION">Respuesta:</p><p class="TRAMITACION"><a>BOCCLM n&ordm; 72 (16/09/2024)</a></p>')
+        self.assertEqual(q.parse_cm_item(page), (None, "Grupo Parlamentario Vox", "2024-07-01", "2024-09-16"))
+
+    def test_asturias_urgent_kinds(self):
+        page = ('<dt><a href="/appAst/SConsDetallIniciat?C=12/0187/0100/1&amp;M=0">12/0187/0100/1</a></dt><dd>x</dd>'
+                '<dt><a href="/appAst/SConsDetallIniciat?C=12/0252/0001/2&amp;M=0">12/0252/0001/2</a></dt><dd>y</dd>')
+        self.assertEqual([r["kind"] for r in q.parse_as_list(page)], ["oral-urgent", "oral-committee-urgent"])
+
     def test_asturias_list_and_item(self):
         rows = q.parse_as_list(text("as-list-p1.html", "latin-1", FIX3))
         self.assertEqual(len(rows), 20)
