@@ -57,6 +57,11 @@ _REASONS = re.compile(r"^\s*Indokolás\s*$", re.M)
 _TITLE = re.compile(r"javaslat\s+címe\s*:\s*(.+?)(?:\n[A-ZÁÉÍÓÖŐÚÜŰ][^\n]{0,60}:|\n\s*Önálló|\n\s*A módosító|"
                     r"\n\s*(?:Összegző|Túlterjeszkedő)?\s*[Mm]ódosító)", re.S)
 _MOVER = re.compile(r"Benyújtók?\s*:\s*([^\n]+)")
+# Before 2014 an amendment is a letter to the Speaker: the House's number is a
+# rubber stamp the text layer garbles, the body names the bill ("a T/6391.
+# számú törvényjavaslathoz az alábbi módosító javaslatot terjesztem elő:").
+_LETTER = re.compile(r"(?:terjeszt\w*|ny[úu]jt\w*|beny[úu]jt\w*|tesz\w*|javaso\w*)\s*(?:el[őöo]|be)?\s*:", re.I)
+_LETTER_REASONS = re.compile(r"^\s*I\s*N\s*D\s*O\s*K\s*O\s*L\s*[ÁA]\s*S\s*:?\s*$", re.M | re.I)
 _MOTION = re.compile(r"^(\d+)/(\d+)$")
 
 
@@ -94,6 +99,23 @@ def purpose(text):
     if not h:
         return ""
     r = _REASONS.search(t, h.end())
+    return t[h.end():r.start() if r else len(t)].strip()
+
+
+def names_paper(text, izon):
+    """True when the letter names the bill it amends by the House's number."""
+    return bool(re.search(r"(?<![\w/])[A-Z]\s*/\s*{0}(?!\s*\d)\s*[./]?".format(int(izon)), text or ""))
+
+
+def letter_purpose(text):
+    """What a letter's amendment changes: after "... terjesztem elő:" to
+    "Indokolás". The sentence before it carries the bill's title, which is
+    the vote's already and not what the amendment does."""
+    t = text or ""
+    h = _LETTER.search(t)
+    if not h:
+        return ""
+    r = _LETTER_REASONS.search(t, h.end())
     return t[h.end():r.start() if r else len(t)].strip()
 
 
@@ -151,12 +173,15 @@ class HungaryReader(amendtext.Reader):
             if (num[1], num[2]) != (izon, sub):
                 return amendtext.unreadable(refs, "{0} names itself {1}/{2}/{3}, not {4}/{5}".format(
                     url, num[0], num[1], num[2], izon, sub))
+        elif hu_store.past_term(row.get("date")) and names_paper(text, izon):
+            pass        # the House's own file for that number, and the bill it names
         else:
             title = own_title(text)
             if not title or not row.get("paper_title") or _fold(title) != _fold(row["paper_title"]):
                 return amendtext.unreadable(refs, "{0}: its own number could not be read (a scan?) "
                                                   "and its title does not confirm it".format(url))
-        what = purpose(text)
+        what = purpose(text) if num or not hu_store.past_term(row.get("date")) else ""
+        what = what or (letter_purpose(text) if hu_store.past_term(row.get("date")) else "")
         if not what:
             return amendtext.unreadable(refs, "{0}: no 'Módosító javaslat' heading found".format(url))
         mover = _MOVER.search(text)

@@ -215,6 +215,7 @@ class PolandReader(amendtext.Reader):
         self._prints = {}
         self._items = {}
         self._titles = {}
+        self._past = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -241,7 +242,11 @@ class PolandReader(amendtext.Reader):
     def _choose(self, row, kind):
         """(print number, how) the vote's items are printed in, or (None, reason)."""
         prints = row.get("prints") or []
-        titles = {p: (self._titles.get(p) or "") for p in prints}
+        term = int(row.get("term") or 10)
+        # The stored titles are the 10th term's; prints are numbered afresh
+        # each term, so an earlier one's come from its own record (fetch).
+        titles = {p: ((self._titles.get(p) if term == 10 else self._past.get((term, p))) or "")
+                  for p in prints}
         if kind == "senat":
             hit = [p for p in prints if re.match(r"\s*Uchwała\s+Senatu", titles[p], re.I)]
             return (hit[0], "senat") if len(hit) == 1 else (None, "{0} Senate resolution prints among {1}".format(
@@ -297,14 +302,23 @@ class PolandReader(amendtext.Reader):
         kind = kind_of(row)
         nums = numbers(row.get("topic"))
         term = row.get("term") or 10
+        if int(term) != 10:
+            try:
+                for q in row.get("prints") or []:
+                    if not q.endswith("-A") and (int(term), q) not in self._past:
+                        self._past[(int(term), q)] = self._record(term, q).get("title") or ""
+            except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
+                return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
+            q, how = self._choose(row, kind)
+            refs = [refs[0], "druk {0}".format(q) if q else "?" + how]
         if refs[1].startswith("?"):
             return amendtext.unreadable(refs, refs[1][1:])
         num = refs[1].split(" ", 1)[1]
         p, how = self._choose(row, kind)
         try:
-            if (num, how) not in self._items:
-                self._items[(num, how)] = self._read(term, num, how)
-            found, src_print, url = self._items[(num, how)]
+            if (term, num, how) not in self._items:
+                self._items[(term, num, how)] = self._read(term, num, how)
+            found, src_print, url = self._items[(term, num, how)]
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "print {0}: {1}".format(num, str(exc)[:140]))
         missing = [n for n in nums if not found.get(n)]
