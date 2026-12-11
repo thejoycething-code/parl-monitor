@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 1664786780,
+      "bytes": 1664788292,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6270,11 +6270,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 32171,
-      "parts": 32,
+      "files": 32173,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-11T13:06:45Z",
-      "sha256": "0b2e8f8336579ae70bdd8bf88cd0781aa55c5ad07835a27f15edcc745da09d4b"
+      "published_utc": "2026-12-11T13:23:52Z",
+      "sha256": "c0192d0ee024eab3f4818999c2d8c81527b4cb3857e29a74a17e0ab591e65a98"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
