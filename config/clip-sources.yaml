@@ -3625,7 +3625,9 @@ us-nj-sen:
   name: New Jersey Senate
   status: manual
   route: attached-file
-  host: as Assembly
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey Senate'
   post_credit: 'Video: New Jersey Senate'
   logo: true
@@ -3635,7 +3637,9 @@ us-nj-house:
   name: New Jersey House
   status: manual
   route: attached-file
-  host: its own site
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey House'
   post_credit: 'Video: New Jersey House'
   logo: true
@@ -3645,7 +3649,9 @@ us-nj-asm:
   name: New Jersey General Assembly
   status: manual
   route: attached-file
-  host: njleg.state.nj.us media archive (unverified)
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey General Assembly'
   post_credit: 'Video: New Jersey General Assembly'
   logo: true

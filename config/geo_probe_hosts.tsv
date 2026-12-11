@@ -3,7 +3,7 @@ us	https://lso.legislature.idaho.gov/	clip-options: TCP timeout from UK
 us	https://www.ilga.gov/	clip-options: TCP timeout from UK
 us	https://malegislature.gov/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
 us	https://pub.njleg.gov/	clip-options: TCP timeout from UK
-us	https://www.njleg.state.nj.us/	us-states-scope: answers only GitHub
+us	https://www.njleg.state.nj.us/	answers GitHub only; clips read it through src/us_relay.py (11 Dec 2026)
 us	https://www.ohiochannel.org/	clip-options: TCP timeout from UK
 us	https://ohiohouse.gov/	clip-options: TCP timeout from UK
 us	https://ohiosenate.gov/	clip-options: TCP timeout from UK

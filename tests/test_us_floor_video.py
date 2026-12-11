@@ -300,6 +300,30 @@ class MassachusettsNebraska(unittest.TestCase):
         self.assertTrue(got[0][0].endswith("/50030201/master.m3u8"))
         self.assertEqual([], uv.sitting("us-ne", datetime.date(2026, 4, 8), get=lambda u: read("ne-20260409.json")))
 
+    def test_nebraska_the_thanked_senator_is_not_the_one_called(self):      # 9 April 2026
+        from src import es_youtube as yt
+        ws = said("Thank you, Mr. President. Thank you, Senator Storm. Senator Kauth, you're recognized to speak. "
+                  + "I rise in support of this bill. " * 20 + "Thank you, Senator Kauth. Senator Von Gillern, "
+                  + "you are recognized to speak. " + "I do too. " * 20)
+        mark = uv.marker("us-ne")
+        self.assertEqual([], yt.turns_en(ws, "Jared Storm", marker=mark))
+        self.assertEqual(1, len(yt.turns_en(ws, "Kathleen Kauth", marker=mark)))
+        self.assertEqual(1, len(yt.turns_en(ws, "Brad von Gillern", marker=mark)))
+
+    def test_new_jersey(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return read("nj-assembly-2026.json")
+        got = uv.sitting("us-nj-asm", datetime.date(2026, 10, 29), get=get)
+        self.assertEqual([uv.NJ_MEDIA + "2026/A/1029-0100PM-S0-1.mp4/playlist.m3u8"], [u for u, _s, _t in got])
+        self.assertTrue(asked[0].endswith("/getCommitteeParams/A/2026"))
+        self.assertTrue(uv.nj_list_url("us-nj-sen", datetime.date(2027, 1, 9)).endswith("/S/2026"))
+        self.assertEqual([], uv.sitting("us-nj-asm", datetime.date(2026, 2, 24), get=get))     # sound only that day
+        self.assertIn("S0-1_360p.mp4/", uv.hear_url(got[0][0]))
+        self.assertEqual("us-nj-asm", fc.named_country("clip Jo Smith in the New Jersey Assembly on 29 October"))
+
     def test_listed_through_the_relay(self):
         from unittest import mock
         from src import us_relay

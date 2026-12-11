@@ -87,8 +87,8 @@ answer GitHub's US runners. One short GitHub run per clip request reads the day'
 config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
 
 - **Massachusetts, Nebraska**: wired (`src/us_floor_video.py`). Their recordings answer the UK.
-- **New Jersey**: the list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so the
-  sound and the cut would have to be made on the runner too.
+- **New Jersey**: wired. The list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so
+  the runner also makes the sound the Mini hears (a few minutes) and the cut. It sits about ten days a year.
 - **Idaho**: lso.legislature.idaho.gov/MediaArchive, GitHub only; not read yet.
 - **Oregon**: the list is on Invintus, which wants its player's key. The safety check refused using it;
   Chris approved that key for Washington (TVW) only. Left until he says.

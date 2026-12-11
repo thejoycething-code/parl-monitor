@@ -33,3 +33,5 @@ routes:
 github:
   - {host: malegislature.gov, via: github}          # Massachusetts: the recordings (Azure) answer the UK
   - {host: video.legislature.ne.gov, via: github}   # Nebraska: the recordings (CloudFront) answer the UK
+  - {host: www.njleg.state.nj.us, via: github}      # New Jersey's session lists
+  - {host: 5b73e41adb3b9.streamlock.net, via: github, media: true}  # and its recordings: they refuse the UK
