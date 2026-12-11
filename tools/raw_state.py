@@ -1279,6 +1279,19 @@ def push(log=print, only=None):
                     os.remove(t)
                 oversized += 1
                 continue
+            # LOOK AGAIN BEFORE REPLACING ANYTHING (11 December 2026). Packing
+            # and the uploads before this one can take many minutes, and jobs
+            # with lanes of their own publish meanwhile. A whole upload then
+            # deleted the parts a concurrent add-on had counted on: 10 parts
+            # each of 2026-11-26 and 2026-12-07 went missing that way.
+            latest = origin_sidecar()
+            if latest is not None and theirs and \
+                    (latest.get(folder) or {}).get("sha256") != remote:
+                log("  [gap] {0}: another job published it while this one was packing; left "
+                    "for the next push".format(folder))
+                for t in tars:
+                    os.remove(t)
+                continue
             first = have + 1 if addon else 1
             for i, t in enumerate(tars, first):
                 if i == 1:
@@ -1331,6 +1344,61 @@ def push(log=print, only=None):
             "published.".format(oversized))
         return 1
     return 0
+
+
+def fill_parts(folder, log=print):
+    """Publish the parts a folder's sidecar entry counts and the release lost,
+    from this copy, which must hold exactly the published content. Nothing
+    published is replaced or deleted: the files no surviving part holds go
+    into the missing numbers (a file already there stands in where there are
+    more numbers than files). Returns 0 when the folder is whole again."""
+    meta = (origin_sidecar() or {}).get(folder)
+    path = os.path.join(RAW, folder)
+    if not meta or not os.path.isdir(path):
+        log("  {0}: not published, or not here".format(folder))
+        return 1
+    files = file_shas(path)
+    if digest_of(files, path)[0] != meta["sha256"]:
+        log("  {0}: this copy is not the published content; nothing sent".format(folder))
+        return 1
+    tmp = tempfile.mkdtemp(prefix="raw-fill-")
+    try:
+        have, lost = {}, []
+        for part in range(1, parts_of(meta) + 1):
+            dest = os.path.join(tmp, asset_name(folder, part))
+            got = download_asset(folder, dest) if part == 1 else download_asset(folder, dest, part=part)
+            if got:
+                have[part] = tar_files(dest)
+                os.remove(dest)
+            else:
+                lost.append(part)
+        if not lost:
+            log("  {0}: every part is published".format(folder))
+            return 0
+        if 1 in lost:
+            log("  {0}: part 1 is missing; nothing sent".format(folder))
+            return 1
+        union = {}
+        for part in sorted(have):
+            union.update(have[part])
+        need = sorted(rel for rel in files if union.get(rel) != files[rel])
+        # A missing part comes before the surviving ones, which win on a pull.
+        late = [rel for rel in need if any(rel in have[p] for p in have if p > lost[0])]
+        if late or set(union) - set(files) or len(plan_parts(path, None, need)) > 1:
+            log("  {0}: {1} file(s) a later part would hide, {2} not here; nothing sent".format(
+                folder, len(late), len(set(union) - set(files))))
+            return 1
+        for i, part in enumerate(lost):
+            rels = need if i == 0 and need else [sorted(files)[0]]
+            dest = os.path.join(tmp, asset_name(folder, part))
+            make_tar(path, dest, rels)
+            upload_asset(folder, dest, part=part)
+            os.remove(dest)
+        log("  {0}: {1} lost part(s) published again, holding {2} file(s)".format(
+            folder, len(lost), len(need)))
+        return 0
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def keep_days_env(environ=None):
@@ -1433,6 +1501,9 @@ def main():
         seed = list_arg(sys.argv, "--seed")
         return pull(since_days=since_days, include=include, feeds=feeds,
                     seed=seed[0] if seed else None)
+    if "--fill-parts" in sys.argv:
+        with publish_guard():
+            return max([fill_parts(f) for f in list_arg(sys.argv, "--fill-parts")])
     if "--push" in sys.argv:
         with publish_guard():
             return push(only=list_arg(sys.argv, "--only"))
