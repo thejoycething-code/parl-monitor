@@ -1,6 +1,7 @@
 """The 2021-2026 Congress's roster from SPLey's authors, and the linking of
 printed SICR vote names to it (tools/pe_congress_roster.py)."""
 import os
+import sqlite3
 import sys
 import unittest
 
@@ -80,6 +81,37 @@ class RosterTests(unittest.TestCase):
         self.assertEqual(got[("congreso/1", "BAZÁN NARRO, SIGRID")], "kept/as-is")
         self.assertIsNone(got[("congreso/2", "LUQUE IBARRA, RUTH")])    # 2019: another Congress
 
+
+
+class NearTests(unittest.TestCase):
+    M = [("k/heidinger", "Heidinger Ballesteros", "Nelcy Lidia", None),
+         ("k/alva", "Alva Rojas", "Carlos Enrique", None),
+         ("k/cavero", "Cavero Alva", "Alejandro Enrique", None),
+         ("k/echaiz", "Echaíz de Núñez Izaga", "Gladys Margot", None)]
+
+    def test_a_misread_name_goes_to_the_one_member_it_can_be(self):
+        near = lambda n: roster.resolve_near(self.M, n)  # noqa: E731
+        self.assertEqual(near("HETIDINGER BALLESTEROS, MNELCY"), "k/heidinger")
+        self.assertEqual(near("CAWVERO ALWA, ALEJANDRO ENRIQUE"), "k/cavero")
+        self.assertIsNone(near("NADIE NINGUNO, PEDRO"))
+        self.assertIsNone(near("ALVA, CARLOS"))             # too short to be sure
+        self.assertIsNone(roster.resolve_near(self.M + [("k/b", "Cavero Alma", "Alejandro Enrique", None)],
+                                              "CAWVERO ALWA, ALEJANDRO ENRIQUE"))   # two it could be
+
+    def test_never_a_second_row_for_the_same_member(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES "
+                     "('k/heidinger', 'congreso', 'Heidinger Ballesteros, Nelcy Lidia', '2021-2026')")
+        conn.execute("INSERT INTO pe_divisions (division_key, chamber, date) VALUES ('congreso/1', "
+                     "'congreso', '2023-10-19'), ('congreso/2', 'congreso', '2023-10-19')")
+        for k, n, m in (("congreso/1", "HEIDINGER BALLESTEROS, NELCY LIDIA", "k/heidinger"),
+                        ("congreso/1", "HETIDINGER BALLESTEROS, MNELCY", None),
+                        ("congreso/2", "HETIDINGER BALLESTEROS, MNELCY", None)):
+            conn.execute("INSERT INTO pe_votes (division_key, name_raw, member_key, position) "
+                         "VALUES (?,?,?,'SI')", (k, n, m))
+        self.assertEqual(roster.relink(conn, 2021), (1, {"HETIDINGER BALLESTEROS, MNELCY"}))
+        self.assertEqual(conn.execute("SELECT division_key FROM pe_votes WHERE member_key IS NULL"
+                                      ).fetchall(), [("congreso/1",)])
 
 
 class Register2016Tests(unittest.TestCase):
