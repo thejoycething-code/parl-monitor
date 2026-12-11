@@ -905,6 +905,8 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/es | www.cortsvalencianes.es (/es/actividad/actualidad/agenda) | scraper | yes | Drupal default; agenda paths allowed |
 | regional_agendas/es | www.ccyl.es (/Agenda/Semana, /Agenda/Evento, /Actividad/PlenosPrevistos) | scraper | yes | disallows /*agenda.do*, /*agenda.html*, /*.rss$; these paths allowed |
 | regional_agendas/es, es_regions | www.legebiltzarra.eus (/agenda/..., /portal/es/transparencia/open-data), through the Spanish in-country route | scraper + XML | yes | `Disallow: /` but for five named crawlers (10 Dec 2026); read under the 7 December switch |
+| regional_agendas/es | www.youtube.com (/feeds/videos.xml, the Parlament de les Illes Balears' own channel) | Atom feed | yes | robots.txt disallows the feed path; not obeyed since 7 Dec 2026 (the feed is published for readers) |
+| es_regions | www.cepc.gob.es (the BOPARL page, /sites/default/files/*/BOPARL_*.pdf) | scraper + PDF | yes | Drupal default; these paths allowed (11 Dec 2026) |
 | regional_agendas/es | www.parcan.es (/actividad/calendario/, /reuniones/futuras.py, /reuniones/asuntos.py) | scraper | yes | Crawl-delay 3 honoured; /api/, /api2/ disallowed (never read) |
 | regional_agendas/es | www.cortesaragon.es (/Semana-actual.2237.0.html, /Proxima-semana.2335.0.html, /Acto-programado.2319.0.html, /fileadmin/_DMZMedia/comunicacion/web/varios/calendario.csv) | scraper + CSV | yes | /*?id=* disallowed (index.php?id= never used; realurl paths instead) |
 | regional_agendas/es | parlamento-cantabria.es (/agenda-semana) | scraper | yes | Drupal default; allowed |
@@ -948,6 +950,7 @@ scope doc's "Forward agenda (regional_agenda, 16 October 2026)" section.
 | regional_agendas/it, it_regions | giac.consiglio.puglia.it (/web/progetti-legge, /web/mozioni, /web/timeline/N, /web/odg, /web/comm/odg) | scraper | yes | robots.txt not obeyed since 7 Dec 2026 (it is the project's switch, config/robots.yaml) |
 | regional_agendas/it, it_regions | atticonsiglio.consiglio.basilicata.it (/AD_Elenco_Atti_Segreteria_Commissioni) | ASP.NET form | yes | robots.txt not obeyed since 7 Dec 2026; www.consiglio.basilicata.it's /consiglio-api is not read |
 | it_regions | demetra.regione.emilia-romagna.it (/al/form/, /al/hit-page) | scraper | yes | robots.txt answers a web page, so no rules |
+| regional_agendas/it, it_regions | wdd.consiglio.vda.it (/consiglio/ilaweb20.nsf/Atti.xsp, Atto.xsp, Convocazioni.xsp, Convocazione.xsp) | XPages form | yes | robots.txt not obeyed since 7 Dec 2026 |
 | regional_agendas/it, it_regions | www.consiglio.regione.fvg.it (/pagineinterne/Portale/IterLeggi/*, /pagineinterne/Portale/Attivita/*, /consreg/documenti/agenda/*.pdf) | ASP.NET form + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
 | regional_agendas/it | www.consiglio.regione.lombardia.it (the agenda page, its meeting search, /wps/wcm/connect/*.pdf) | JSON + PDF | yes | robots.txt not obeyed since 7 Dec 2026 |
 | regional_agendas/it | Veneto (Akamai 403) | - | yes | blocked, never bypassed |

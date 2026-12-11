@@ -66,7 +66,7 @@ what we can read. "Bills" means a machine-readable list of bills in passage.
 | 9 | Castilla-La Mancha, Cortes de Castilla-La Mancha | 2.1 | `/index.php/iniciativas` | HTML, no bill list found | allows | 200 | no: no list to read |
 | 10 | Murcia, Asamblea Regional | 1.6 | | | **`Disallow: /`** ("bloqueo total de rastreadores") | 200 | no: robots.txt |
 | 11 | Aragón, Cortes de Aragón | 1.35 | `bases.cortesaragon.es/bases/tramitacion.nsf` (Domino views) | HTML | main site allows; bases host unknown | main 200, **bases host no answer** | no |
-| 12 | Illes Balears, Parlament | 1.2 | | Catalan and Spanish | unknown | **no answer**, nor through the Spanish route (10 December 2026) | no. The Govern's catalogue (opendatacataleg) has only election tables; the BOIB publishes laws made, which the BOE layer already has |
+| 12 | Illes Balears, Parlament | 1.2 | CEPC's monthly bulletin (BOPARL); the agenda from its own YouTube channel | PDF; Atom XML | unknown | parlamentib.es: **no answer**, nor through the Spanish route (10 and 11 December 2026) | **Built 11 December 2026** through BOPARL (section below) |
 | 13 | Extremadura, Asamblea | 1.05 | | | **`Disallow: /`**, Crawl-delay 60 | 200 | no: robots.txt |
 | 14 | Asturias, Junta General | 1.0 | "Leyes en trámite" (rendered by script, empty in the HTML); `WSAgora.xml` (6.4 MB, members and groups only); bulletins RSS (PDFs) | | allows (blocks ClaudeBot, not us; we never use that agent) | 200 | no: no bill list in the HTML |
 | 15 | Navarra, Parlamento de Navarra | 0.68 | none reachable | | 403 | **Cloudflare challenge** ("Just a moment...") | no: bot check |
@@ -282,6 +282,46 @@ Shared files touched: `src/db.py` (three table names and one
 - **Illes Balears, Aragón's base:** no answer from the laptop; a
   GitHub probe run would tell whether they refuse UK connections.
 
+## BOPARL: all seventeen, monthly (built 11 December 2026)
+
+**"Actividad Parlamentaria de las Comunidades Autónomas"**, the monthly
+bulletin of the Centro de Estudios Políticos y Constitucionales, a state
+body: the bills, and a selection of the motions, of every regional
+parliament, in Spanish, with each step and its date. Found while looking for
+a way round parlamentib.es; it also covers the parliaments whose own sites
+refuse us (Madrid, Galicia, Navarra, Murcia, Extremadura, Asturias) or give
+no list (Cataluña, both Castillas, Aragón), without going near those sites.
+
+- **Route:** `www.cepc.gob.es/biblioteca-y-documentacion/documentacion/boletines/actividad-parlamentaria-de-las-comunidades-autonomas`
+  lists the PDFs (`BOPARL_noviembre_2026.pdf`, about 45 pages, 1.5 MB, in the
+  first days of the next month). The host is slow (20 to 60 seconds a file).
+- **Collector:** `tools/es_regions.py`, source `boparl`, each weekly run; an
+  issue is read once. Acts go in `esr_bills` keyed on their title
+  (`ib:boparl-d72632138c`: the bulletin prints no expediente), so a title
+  reworded from one month to the next shows twice. Motions carry the new
+  kind `proposición no de ley`. Where a parliament's own list is read (an,
+  cn, ri, cb, vc, pv) only its motions are taken. An act counts as new the
+  week its issue is read; its link is the issue's page.
+- **History, once:** `tools/es_regions.py --sources boparl --boparl-months 24`
+  (about half a minute each; January 2025 reads, but May 2023 and May 2024
+  print the parliaments' names as pictures, so those issues are logged gaps; rows marked `seed`, dated
+  by their own steps, so never new to an edition).
+- **Limits:** a selection, above all of motions; "Otros" (agreements,
+  declarations, questions) is not read; up to a month behind.
+- Read of 11 December 2026 (scratch store): November 2026, 211 acts, 17 on
+  our ground. Checked against the Balearic bulletin for October 2025: all
+  five bills it published are in the issue.
+
+**Illes Balears.** `parlamentib.es`, `web.` and `contingutsweb.` time out from
+the UK and through the Spanish route; BOPARL reads its bulletin for us, to
+27 November 2026 on 11 December. Also tried that day: `seu.parlamentib.es`
+answers but is the administrative seat, `rtcpa.` refuses (403); the Govern's
+catalogue, the BOIB and datos.gob.es hold no bills; Common Crawl last reached
+the site in July 2026 (five bulletins). The Wayback Machine has every BOPIB
+of the legislature, 2023 to no. 141 of 5 June 2026 (Catalan PDFs): old, so a
+fill only, and not built: BOPARL's back issues cover 2025 on, leaving the
+Balearic bills of 2023 and 2024 unread.
+
 ## Forward agenda (regional_agenda, 16 October 2026)
 
 What each parliament has booked, from today as far ahead as it publishes:
@@ -314,7 +354,7 @@ gaps, 56 requests, 83 seconds** (Canarias' 3 s crawl delay is a third of it).
 | mc | Murcia | | | | `Disallow: /` | blocked |
 | ex | Extremadura | | | | `Disallow: /` (Crawl-delay 60) | blocked |
 | pv | País Vasco (11 December 2026) | `/agenda/c_agenda_enadelante.html` and each sitting's page, through the Spanish route | HTML | the sittings convened, plenary days to March | `Disallow: /` (not obeyed since 7 December) | 11 sittings, 22 items |
-| ib | Illes Balears | | | | no answer (connect timeout, 12 and 16 October) | no route |
+| ib | Illes Balears (11 December 2026) | the public feed of the Parlament's own YouTube channel, `/feeds/videos.xml?channel_id=UCpLm25L3R1VVOQDFiSCCmDA` | Atom XML, Catalan | the sittings booked, about a week, each with its order of the day as the description; the fifteen latest entries only | not obeyed since 7 December 2026 | 10 items, to 16 Dec; classified with `taxonomy-ca.yaml` |
 | ri | La Rioja | plenary calendar `.../calendario-de-sesiones-plenarias-...-2026` is an encrypted PDF; the sessions iCal export (`ics_view`) answers 500; session pages list attendance only; `/agenda/RSS` mixes past sessions and institutional events | | | allows | no route |
 
 How the readers work. One item per point of an order of the day, with the
@@ -352,9 +392,7 @@ What was tried for the regions not read:
   which robots.txt disallows. The BOCCLM bulletins publish convocations
   only after the fact.
 - **Murcia, Extremadura:** robots.txt disallows everything.
-- **Illes Balears:** no TCP answer from the laptop on either day, `www.` and
-  bare hosts, nor through the Spanish route on 10 December. Same re-probe from GitHub as for the past layer
-  (phase list, item 5).
+- **Illes Balears:** the agenda is read (above); their bills, below.
 - **La Rioja:** routes above; worth a re-check of `ics_view` (a 500 may be
   transient) and of whether future sittings ever appear in the sessions
   list before the day.

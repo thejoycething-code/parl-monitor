@@ -47,6 +47,14 @@ THE SOURCES, all keyless, all probed live and robots.txt read first:
        each bill with its dates, every step and the law it became, titles in
        Spanish. www.legebiltzarra.eus answers only from inside Spain, so it
        goes through the Spanish in-country route (src/geo_routes.py).
+  boparl  "Actividad Parlamentaria de las Comunidades Autónomas", the monthly
+       bulletin of the Centro de Estudios Políticos y Constitucionales (11
+       December 2026): bills and motions of ALL SEVENTEEN parliaments, in
+       Spanish, with each step and its date, chosen by the centre's
+       documentalists (so a selection, above all of motions). The one source
+       for the parliaments whose own sites refuse us. A PDF about the fifth
+       of the next month, read once; --boparl-months 24 reads further back.
+       From a parliament with a list of its own above, only the motions.
 
 CLASSIFICATION BY LANGUAGE (12 October 2026). A row is classified with the
 list of the language its title is published in: 'es' (every BOE item, and
@@ -63,7 +71,8 @@ and Extremadura (robots.txt disallows everything), Illes Balears
 and the Aragón tramitación database (no answer from the laptop), Cataluña
 (Catalan only, open-data page 500), Castilla y León, Castilla-La Mancha and
 Asturias (no machine-readable list of bills in passage). Their laws still
-arrive through the BOE.
+arrive through the BOE, and since 11 December 2026 a selection of their bills
+and motions monthly, through boparl.
 
 A dissolution, a new legislature or a list that changes shape shows as a
 source with zero rows: that is a [gap] line and a gaps row, never silence.
@@ -85,6 +94,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -132,9 +142,14 @@ SOURCES["pv"] = tuple(
     "&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fopendata%2Fdescargar"
     "&p_p_cacheability=cacheLevelPage&_{0}_fileName=c_iniciativas_open_data_13_{1}.xml".format(
         PV_PORTLET, n) for n in ("02", "03", "04", "06"))
-SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "vc", "pv")
+SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "vc", "pv", "boparl")
+CEPC = "https://www.cepc.gob.es"
+BOPARL = (CEPC + "/biblioteca-y-documentacion/documentacion/boletines/"
+          "actividad-parlamentaria-de-las-comunidades-autonomas")
+MOTION = "proposición no de ley"
+BOPARL_FLOOR = 10     # fewer parliaments than this in an issue is a page not understood
 # robots.txt Crawl-delay where a site sets one (parcan.es: 3).
-HOST_THROTTLE = {"www.parcan.es": 3.0, "www.boe.es": 1.0}
+HOST_THROTTLE = {"www.parcan.es": 3.0, "www.boe.es": 1.0, "www.cepc.gob.es": 3.0}
 
 
 # --- small helpers ------------------------------------------------------------
@@ -622,6 +637,169 @@ def pull_list(conn, client, today, tax, region):
     return len(bills), ours, 0
 
 
+# --- the seventeen parliaments' monthly bulletin ---------------------------------
+
+BOPARL_MONTHS = {m: i + 1 for i, m in enumerate(
+    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
+BOPARL_MONTHS["dic."] = 12
+# A parliament's heading, by the word that tells it, as the bulletin prints it.
+BOPARL_PARLIAMENTS = (("andaluc", "an"), ("aragon", "ar"), ("principado", "as"), ("balears", "ib"), ("canarias", "cn"),
+                      ("cantabria", "cb"), ("mancha", "cm"), ("castilla y leon", "cl"), ("catalunya", "ct"),
+                      ("valencian", "vc"), ("extremadura", "ex"), ("galicia", "ga"), ("madrid", "md"),
+                      ("murcia", "mc"), ("navarra", "nc"), ("vasco", "pv"), ("rioja", "ri"))
+_BOPARL_HEAD = re.compile(r"(?:Parlamento?|Cortes|Corts|Asamblea|Junta General)\b[^.,:0-9]{3,60}$")
+_BOPARL_SECTION = re.compile(r"[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ() ,/-]{4,90}$")
+_BOPARL_FURNITURE = re.compile(
+    r"ACTIVIDAD PARLAMENTARIA DE LAS|SERVICIO DE DOCUMENTACI|\d{{1,3}}$|"
+    r"(?:{0})(?: ?[-y/] ?(?:{0}))? \d{{4}}$".format("|".join(BOPARL_MONTHS)), re.I)
+_BOPARL_STEP = re.compile(r"[A-ZÁÉÍÓÚ][\w. ]{1,30}?\s*[-–]\s*[^:]{1,24}:\s*(\d{1,2})/(\d{1,2})/(\d{4})\s*[.,:]?\s*(.*)$")
+
+
+def boparl_issues(page):
+    """[(month as 'YYYY-MM', address)] of the bulletin's own page, newest
+    first; the issues named otherwise (before July 2022) are left out."""
+    out = {}
+    for href in re.findall(r'href="([^"]+/BOPARL_[^"]+\.pdf)"', page or ""):
+        m = re.search(r"BOPARL_(?:[a-z]+_)?([a-z]+\.?)_(\d{4})", href)
+        if m and m.group(1) in BOPARL_MONTHS:
+            out.setdefault("{0}-{1:02d}".format(m.group(2), BOPARL_MONTHS[m.group(1)]),
+                           href if href.startswith("http") else CEPC + href)
+    return sorted(out.items(), reverse=True)
+
+
+def boparl_pages(blob):
+    """The text of each page; None without pypdf or for a bad file."""
+    try:
+        import io
+        import pypdf
+        return [p.extract_text() or "" for p in pypdf.PdfReader(io.BytesIO(blob)).pages]
+    except Exception:                                   # noqa: BLE001 - a bad PDF is a gap
+        return None
+
+
+def boparl_kind(section):
+    s = plain(section)
+    if re.match(r"proyectos? de ley", s):
+        return "proyecto de ley"
+    if re.match(r"proposicion(?:es)? de ley", s):
+        return "proposición de ley"
+    if re.match(r"(proposicion(?:es)? no de ley|mocion|propuestas? de (?:resolucion|impulso|pronunciamiento))", s):
+        return MOTION
+    return None
+
+
+def parse_boparl(pages):
+    """[(region, kind, title, [(date, step)], page number)] of an issue."""
+    lines = []
+    for n, page in enumerate(pages, 1):
+        if "...." in page:                              # the index
+            continue
+        for line in page.splitlines():
+            line = fold(line)
+            if line == "Asturias" and lines and lines[-1][0].endswith("Junta General del Principado de"):
+                continue                                # the name's second line
+            if line and not _BOPARL_FURNITURE.match(line):
+                lines.append((line, n))
+    out, region, section, words, act, wrapped = [], None, None, [], None, False
+    for k, (line, n) in enumerate(lines):
+        step = _BOPARL_STEP.match(line)
+        if step:
+            d, m, y, said = step.groups()
+            if words and region:
+                act = (region, boparl_kind(section or ""), " ".join(words), [], n)
+                out.append(act)
+                words = []
+            if act:
+                act[3].append(("{0}-{1:02d}-{2:02d}".format(y, int(m), int(d)), said.strip(" .")))
+            wrapped = not said.endswith(".")
+            continue
+        caps = bool(_BOPARL_SECTION.match(line))
+        # A parliament's name opens its part only when a section follows it:
+        # a title can end a line with one too.
+        if _BOPARL_HEAD.match(line) and k + 1 < len(lines) and _BOPARL_SECTION.match(lines[k + 1][0]):
+            region = next((c for w, c in BOPARL_PARLIAMENTS if w in plain(line)), None)
+            section, words, act = None, [], None
+        elif caps:
+            section, words, act = line, [], None
+        elif line.startswith("No se ha"):
+            act = None
+        elif act and wrapped and not words and len(line) < 60 and line.endswith(".") \
+                and not re.match(r"Pro(?:p|y)|Moci", line):
+            act[3][-1] = (act[3][-1][0], (act[3][-1][1] + " " + line).strip(" ."))
+            wrapped = False
+        elif region and section:
+            words.append(line)
+    return [a for a in out if a[1]]
+
+
+def boparl_bills(pages, url):
+    """[(region, bill)] for store_bill; a bill of a parliament with a list of
+    its own is left to that list."""
+    out = {}
+    for region, kind, title, steps, n in parse_boparl(pages):
+        if region in SOURCES and kind != MOTION:
+            continue
+        mark = hashlib.sha1("".join(re.findall(r"\w+", plain(title))).encode("utf-8")).hexdigest()[:10]
+        day, said = max(reversed(steps), key=lambda s: s[0]) if steps else (None, None)
+        last = [s for s in steps if s[0] == day]
+        said = last[0][1] if last else said             # printed newest first
+        out[(region, mark)] = (region, {
+            "expediente": "boparl-" + mark, "kind": kind, "title": title, "lang": "es", "proponent": None,
+            "status": "{0} ({1})".format(said, "/".join(reversed(day.split("-")))) if said else None,
+            # No date of presentation: by the time the bulletin is out the week
+            # it fell in is past, so an act is new the week it is first read.
+            "presented": None, "url": "{0}#page={1}".format(url, n), "day": day})
+    return list(out.values())
+
+
+def pull_boparl(conn, client, today, tax, months=None):
+    """(acts, on our ground, gaps). The newest issue, when it has not been
+    read; with `months`, that many issues, oldest first, dated by their own
+    steps and marked `seed`, so never new to an edition."""
+    def gap(detail, status):
+        _gap(conn, today, "BOPARL: " + detail)
+        print("  [gap] es-regions boparl: " + detail)
+        conn.execute("UPDATE esr_reads SET last_seen=?, status=? WHERE source='boparl'", (today, status[:80]))
+        conn.commit()
+    held = conn.execute("SELECT last_day FROM esr_reads WHERE source='boparl'").fetchone()
+    held = (held[0] or "")[:7] if held else ""
+    try:
+        issues = boparl_issues(client.get_text(BOPARL, FEED, "boparl-index", timeout=120))
+    except FetchError as e:
+        gap("index: " + str(e.cause)[:120], "failed: " + str(e.cause))
+        return 0, 0, 1
+    if not issues:
+        gap("no issue on the bulletin's page (page changed shape?)", "empty")
+        return 0, 0, 1
+    wanted = issues[:months] if months else [i for i in issues[:3] if i[0] > held] if held else issues[:1]
+    n = ours = gaps = 0
+    for month, url in reversed(wanted):
+        try:
+            pages = boparl_pages(client.get_bytes(url, FEED, "boparl-" + month, timeout=120))
+        except FetchError as e:
+            gaps += 1
+            gap("{0}: {1}".format(month, str(e.cause)[:120]), "failed: " + str(e.cause))
+            continue
+        bills = boparl_bills(pages or [], url)
+        if len({r for r, _ in bills}) < BOPARL_FLOOR:             # a shape that changed, not a quiet month
+            gaps += 1
+            gap("{0}: acts of {1} parliament(s) parsed".format(month, len({r for r, _ in bills})), "empty")
+            continue
+        past = bool(months) and month != issues[0][0]
+        for region, b in bills:
+            stamp = (b["day"] or month + "-28") if past else today
+            ours += on_our_ground(store_bill(conn, tax, region, b, stamp, bool(months) or not held))
+        n += len(bills)
+        if month > held:
+            held = month
+            _read(conn, "boparl", today, len(bills), "ok", month + "-01")
+        conn.commit()
+    if not wanted:
+        conn.execute("UPDATE esr_reads SET last_seen=?, status='ok' WHERE source='boparl'", (today,))
+        conn.commit()
+    return n, ours, gaps
+
+
 # --- reclassify -------------------------------------------------------------------
 
 def reclassify(conn, tax):
@@ -661,6 +839,8 @@ def main(argv=None):
                     help="store path (default: the shared store)")
     ap.add_argument("--sources", help="comma-separated: " + ",".join(SOURCE_ORDER))
     ap.add_argument("--boe-days", type=int, help="read this many days back from today")
+    ap.add_argument("--boparl-months", type=int,
+                    help="with --sources boparl: this many of its monthly issues, not the newest alone")
     ap.add_argument("--taxonomy", help="a taxonomy file (default config/taxonomy-es.yaml)")
     ap.add_argument("--taxonomy-ca", help="the Catalan/Valencian list "
                                           "(default config/taxonomy-ca.yaml)")
@@ -699,6 +879,9 @@ def main(argv=None):
             r, s, o, g = pull_boe(conn, client, today, tax, budget, args.boe_days)
             print("es-regions boe: {0} issue(s) read, {1} regional act(s), {2} on our ground, "
                   "{3} gap(s)".format(r, s, o, g))
+        elif src == "boparl":
+            n, o, g = pull_boparl(conn, client, today, tax, args.boparl_months)
+            print("es-regions boparl: {0} act(s), {1} on our ground, {2} gap(s)".format(n, o, g))
         else:
             n, o, g = pull_list(conn, client, today, tax, src)
             print("es-regions {0}: {1} bill(s) listed, {2} on our ground, {3} gap(s)".format(

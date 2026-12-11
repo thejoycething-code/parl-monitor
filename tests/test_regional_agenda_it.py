@@ -398,6 +398,28 @@ class CollectTest(unittest.TestCase):
                                     base + "comm/odg?page=2": ""}), ra.Ctx("2026-12-11", "2027-02-05"))
         self.assertEqual((r.items, len(r.gaps), r.units), ([], 1, []))
 
+    def test_valle_daosta(self):
+        page = fx("vda_mese_202612.html")
+        rows = it.parse_vda_month(page, "202612")
+        self.assertEqual([(r[0], r[1], r[2]) for r in rows][:3],
+                         [("2026-12-09", "9:00", "XVII-2026-0000028"), ("2026-12-10", "9:00", "XVII-2026-0000028"),
+                          ("2026-12-14", "15:00", "XVII-2026-0000029")])
+        empty = '<span class="xspTextLabel">1</span>'
+        pages = {it.VDA_MONTH.format("202612"): page, it.VDA_MONTH.format("202701"): empty,
+                 it.VDA_MONTH.format("202702"): empty, rows[2][3]: fx("vda_odg.html")}
+        r = it.read_vda(FakeClient(pages), ra.Ctx("2026-12-11", "2027-02-05"))
+        self.assertEqual((r.gaps, r.units), ([], [ra.window("2026-12-11", "2027-02-05")]))
+        # the sitting's whole order of the day on its first day, its later days bare
+        self.assertEqual([i["dated"][-2:] for i in r.items], ["14"] * 6 + ["15", "16", "17"])
+        self.assertEqual([i["business"] for i in r.items[6:]], ["", "", ""])
+        camper = r.items[4]
+        self.assertEqual((camper["business"], camper["reference"], camper["item_time"]),
+                         ("Camper prevenzione.", "Interrogazione con risposta scritta - 104/XVII: Manfrin Andrea", "15:00"))
+        # an order of the day that does not open leaves the sitting, and a gap
+        del pages[rows[2][3]]
+        r = it.read_vda(FakeClient(pages), ra.Ctx("2026-12-11", "2027-02-05"))
+        self.assertEqual((len(r.items), len(r.gaps)), (4, 1))
+
     def test_every_region_declared(self):
         self.assertEqual(len(it.REGIONS), 22)
         for code in ("ven", "bz"):

@@ -11,7 +11,7 @@ sys.path.insert(0, ROOT)
 
 from src import regional_agenda as ra  # noqa: E402
 from src.regional_agendas import es  # noqa: E402
-from tests.test_regional_agenda import FIX, FakeClient, store  # noqa: E402
+from tests.test_regional_agenda import FIX, FakeClient, load_fixture, store  # noqa: E402
 
 TODAY = "2026-10-16"
 
@@ -276,6 +276,34 @@ class PaisVascoTest(unittest.TestCase):
     def test_it_goes_through_the_spanish_route(self):
         from src import geo_routes
         self.assertEqual(geo_routes.country_for(es.PV_LIST), "es")
+
+
+class BalearsTest(unittest.TestCase):
+    def test_sittings_booked_on_the_parliaments_channel(self):
+        feed = load_fixture("es", "ib_canal.xml")
+        r = es.read_ib(FakeClient({es.IB_FEED: feed}), ra.Ctx("2026-12-11", "2027-02-05"))
+        ple = [i for i in r.items if i["body"] == "Pleno"]
+        self.assertEqual((len(r.items), len(ple), {i["dated"] for i in ple}), (9, 8, {"2026-12-15"}))
+        self.assertEqual((ple[4]["item_time"], ple[4]["reference"], ple[4]["url"]),
+                         ("9:00", "RGE núm. 13528/26", "https://www.youtube.com/watch?v=kRigFh60cNg"))
+        self.assertIn("Projecte de llei RGE núm. 13528/26, agrària", ple[4]["business"])
+        self.assertTrue(all(u[0] == "meeting" for u in r.units))      # fifteen entries are not the whole diary
+        self.assertEqual(es.REGIONS["ib"].langs, (es.CATALAN,))
+
+    def test_past_sittings_and_committees_parse(self):
+        got = {s["url"][-11:]: s for s in es.parse_ib(load_fixture("es", "ib_canal.xml"))}
+        self.assertNotIn("9cy1tuwnugw", got)                          # a press conference
+        social = got["sibbB4ieeO8"]
+        self.assertEqual((social["dated"], social["time"], social["body"]),
+                         ("2026-12-10", "15:00", "Comissió d'assumptes socials"))
+        self.assertEqual(len(social["points"]), 2)
+        self.assertTrue(social["points"][0].startswith("Adopció d'acord amb relació als escrits següents: RGE núm. 8202/26"))
+        self.assertEqual((got["84RdZwJAfNI"]["time"], len(got["84RdZwJAfNI"]["points"])), ("16:00", 1))
+        self.assertEqual(got["uZkWKoum71E"]["dated"], "2026-12-03")
+
+    def test_an_empty_feed_is_an_error(self):
+        with self.assertRaises(ValueError):
+            es.read_ib(FakeClient({es.IB_FEED: "<html>"}), ra.Ctx("2026-12-11", "2027-02-05"))
 
 
 class CollectTest(unittest.TestCase):

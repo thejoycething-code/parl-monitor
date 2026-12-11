@@ -51,7 +51,8 @@ Routes read (each probed live on 16 October 2026, robots.txt asked):
          settimanale 14-19 dicembre 2026', one panel per committee, newest
          notice first). A notice that moves, cancels or adds to a sitting
          is applied to the one it names.
-    lom  Lombardia, pug Puglia, bas Basilicata, fvg Friuli Venezia Giulia
+    lom  Lombardia, pug Puglia, bas Basilicata, fvg Friuli Venezia Giulia,
+         vda Valle d'Aosta
          (11 December 2026): see each reader below.
 
 Every other council is declared with what was tried (status no-route or
@@ -78,7 +79,8 @@ THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
              "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5,
              "giac.consiglio.puglia.it": 1.5, "atticonsiglio.consiglio.basilicata.it": 1.5,
-             "www.consiglio.regione.lombardia.it": 2.0, "www.consiglio.regione.fvg.it": 1.5}
+             "www.consiglio.regione.lombardia.it": 2.0, "www.consiglio.regione.fvg.it": 1.5,
+             "wdd.consiglio.vda.it": 1.5}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -1187,6 +1189,75 @@ def read_bas(client, ctx):
                          note="{0} sitting(s) convened".format(len(items)), gaps=gaps)
 
 
+# --- Valle d'Aosta -----------------------------------------------------------------------------
+# The council's acts database (11 December 2026), on another host than its
+# site, which answers nobody here. A month's calendar names each day's
+# meeting; the meeting's page has the whole order of the day, once.
+
+VDA = "https://wdd.consiglio.vda.it/consiglio/ilaweb20.nsf/"
+VDA_MONTH = VDA + "Convocazioni.xsp/l:XVII/t:c/m:{0}"
+
+
+def parse_vda_month(page, month):
+    """[(date, time, meeting number, its address, what the calendar calls it)]."""
+    out, day = [], None
+    label = re.compile(r'<span style="display: inline-block; (?:width: (25|35)px; text-align: right|padding-left: 10px; )"'
+                       r' class="xspTextLabel">([^<]*)</span>')
+    for line in re.findall(r'<div style="width: 250px(.*?)</div>', page or "", re.S):
+        spans = label.findall(line)
+        if spans and spans[0][0] == "25":
+            day = "{0}-{1}-{2:02d}".format(month[:4], month[4:], int(spans[0][1]))
+        meeting = re.search(r'href="([^"]*/Convocazione\.xsp/([^"?]+)\?lang=it)"', line)
+        if day and meeting:
+            times = [t for w, t in spans if w == "35"]
+            what = [t for w, t in spans if not w]
+            out.append((day, times[0].lstrip("0") if times else None, meeting.group(2).replace("/", "-"),
+                        meeting.group(1), _html.unescape(what[0]) if what else ""))
+    return out
+
+
+def parse_vda_odg(page):
+    """[(business, reference or None)] of a meeting's order of the day."""
+    out = []
+    for row in re.findall(r"<tr>(.*?)</tr>", page or "", re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        if len(cells) != 3 or "descrizione-pto-odg" not in cells[1]:
+            continue
+        title, _, said = cells[1].partition('<div class="descrizione-pto-odg">')
+        title, said = [ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", x))) for x in (title, said)]
+        if title:
+            out.append((title, said.strip("()") or None))
+    return out
+
+
+def read_vda(client, ctx):
+    items, gaps, seen = [], [], set()
+    first, last = [int(d[:4]) * 12 + int(d[5:7]) - 1 for d in (ctx.today, ctx.until)]
+    for month in ["{0}{1:02d}".format(m // 12, m % 12 + 1) for m in range(first, last + 1)]:
+        page = _text(client, VDA_MONTH.format(month), "vda-calendario-" + month)
+        if "xspTextLabel" not in (page or ""):
+            gaps.append("Valle d'Aosta calendar {0}: no day on the page".format(month))
+        for date, time, n, url, what in parse_vda_month(page, month):
+            if not ctx.in_window(date):
+                continue
+            mid, rows = "vda-" + n, []
+            if mid not in seen:
+                try:
+                    rows = parse_vda_odg(_text(client, url, "vda-convocazione-" + n))
+                except FetchError as e:
+                    gaps.append("Valle d'Aosta meeting {0} not opened: {1}".format(n, str(e)[:120]))
+            else:                   # a later day of a sitting whose points are on its first
+                mid += "-" + date
+            seen.add("vda-" + n)
+            for k, (business, ref) in enumerate(rows or [("", None)], 1):
+                items.append(ra.item(date, business, "Consiglio regionale", time, k, mid, what, ref, url))
+    meetings = sorted({i["meeting_id"] for i in items})
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(m) for m in meetings],
+                         source="wdd.consiglio.vda.it calendar of convocations (Assembly)",
+                         note="{0} sitting day(s) convened".format(len(meetings)), gaps=gaps)
+
+
 # --- Friuli Venezia Giulia ---------------------------------------------------------------------
 # Two pages of convocations (11 December 2026), each row with its order of
 # the day's PDF: the Assembly's, a form that answers a year at a time, and
@@ -1447,8 +1518,5 @@ REGIONS = {
     "mol": ra.region("Molise", status="no-route",
                      note="consiglio.regione.molise.it answers HTTP 500 (16 October 2026; a "
                           "self-signed certificate on 12 October)"),
-    "vda": ra.region("Valle d'Aosta", status="no-route",
-                     note="consiglio.vda.it times out from the UK and through the Italian route "
-                          "(10 December 2026, as in October); no other official source carries "
-                          "the council's agenda"),
+    "vda": ra.region("Valle d'Aosta", reader=read_vda),
 }

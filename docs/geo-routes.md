@@ -88,6 +88,12 @@ No Tor exits: Argentina, Venezuela, Nicaragua.
 Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
 verdicts above rest on the pages the sites served.
 
+No route is needed for these any more (11 December 2026): Valle d'Aosta's acts database is at
+wdd.consiglio.vda.it, which answers the UK; the Balearic parliament's agenda comes from its own YouTube channel
+and its bills from the monthly bulletin at www.cepc.gob.es (src: tools/es_regions.py, `boparl`), which also covers
+Madrid, Galicia, Navarra, Murcia, Extremadura, Asturias, Aragón, Cataluña and both Castillas a month at a time.
+Sicilia's dati.ars.sicilia.it answers, but its database is stopped: a fault, not a block.
+
 ## US-only sites that answer GitHub (11 December 2026)
 
 Massachusetts, Nebraska, New Jersey, Idaho and Oregon's OLIS refuse the UK and Tor's US exits and
