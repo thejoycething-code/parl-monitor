@@ -31,14 +31,19 @@ HEAD = re.compile(
 AGENDA = re.compile(r"^\s*(?:\d{1,2}L?[-/][A-Z0-9/\-]+[\.\s]|\d{2}-\d{2}/[A-Z]+-\d+\.|[" + _UP + r"][" + _UP
                     + r" ,()\-]{30,}$)")
 NOISE = re.compile(r"^\s*(?:cve:|Núm\.\s*\d|DIARIO DE SESIONES|Página \d|\d{1,4}\s*$|Pág\. \d)", re.I)
-CHAIR = re.compile(r"\b(PRESIDENT[AE]|VICEPRESIDENT[AE]|SECRETARI[AO])\b")
-CHAIR_OF_HOUSE = re.compile(r"\b(PARLAMENTO|CORTES|ASAMBLEA|C[AÁ]MARA|JUNTA GENERAL)\b")
-GOVERNMENT = re.compile(r"\b(CONSEJER[AO]|PRESIDENT[AE] DE LA JUNTA|PRESIDENT[AE] DEL GOBIERNO|"
+# Catalan forms too (the Illes Balears, 11 December 2026): PRESIDENT, SECRETÀRIA, CONSELLER, GOVERN.
+CHAIR = re.compile(r"\b(PRESIDENT[AE]?|VICEPRESIDENT[AE]?|SECRETARI[AO]?)\b")
+CHAIR_OF_HOUSE = re.compile(r"\b(PARLAMENTO?|CORTES|ASAMBLEA|C[AÁ]MARA|JUNTA GENERAL)\b")
+GOVERNMENT = re.compile(r"\b(CONSEJER[AO]|CONSELLER[A]?|PRESIDENT[AE]? DEL GOVERN|PRESIDENT[AE] DE LA JUNTA|"
+                        r"PRESIDENT[AE] DEL GOBIERNO|PRESIDENT[AE] DEL CONSEJO DE GOBIERNO|PRESIDENT[AE] DEL PRINCIPADO|"
                         r"PRESIDENT[AE] DE (?:LA )?(?:COMUNIDAD|REGI[OÓ]N|CANARIAS|CANTABRIA|ARAG[OÓ]N|"
                         r"EXTREMADURA|LA RIOJA|CASTILLA)|VICEPRESIDENT[AE] DEL GOBIERNO|MINISTR[AO])\b")
 MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
-          "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
-DATE = re.compile(r"\b(\d{1,2}) de (" + "|".join(MONTHS) + r") de (\d{4})\b", re.I)
+          "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12,
+          # Catalan
+          "gener": 1, "febrer": 2, "març": 3, "maig": 5, "juny": 6, "juliol": 7, "agost": 8, "setembre": 9,
+          "novembre": 11, "desembre": 12}
+DATE = re.compile(r"\b(\d{1,2}) (?:de |d['’])(" + "|".join(MONTHS) + r") de (\d{4})\b", re.I)
 
 
 def fold(text):
@@ -59,7 +64,7 @@ def _role_and_name(name, paren):
     core, tail = core.strip(" ."), tail.strip()
     paren = re.sub(r"^(?i:don|doña|d\.|dña\.)\s+", "", (paren or "").strip())
     whole = fold(core + " " + tail)
-    role_only = bool(CHAIR.match(fold(core)) or re.match(r"CONSEJER|MINISTR", fold(core)))
+    role_only = bool(CHAIR.match(fold(core)) or re.match(r"CONSEJER|CONSELLER|MINISTR", fold(core)))
     if GOVERNMENT.search(whole):
         role = "government"
     elif CHAIR.search(whole) and (role_only or CHAIR_OF_HOUSE.search(whole) or not tail):

@@ -141,6 +141,27 @@ class Reader(unittest.TestCase):
                                           '<a href="/publicacionesxii/?p=812">y</a>'),
                          [("ex:p-812", "https://www.asambleaex.es/publicacionesxii/?p=812")])
 
+    def test_asturias_and_balears(self):
+        from src.pq_answers_es import pdf_text
+        r3 = os.path.join(ROOT, "tests", "fixtures", "es_regions_r3")
+        with open(os.path.join(r3, "as-12J129.pdf"), "rb") as fh:
+            turns = d.turns(pdf_text(fh.read()).splitlines())
+        self.assertIn(("Barbón Rodríguez", "government"), [(t["speaker"], t["role"]) for t in turns])
+        self.assertIn("TOMÉ NESTAL", [t["speaker"] for t in turns if t["role"] == "member"])
+        with open(os.path.join(r3, "ib-pl-11-114.pdf"), "rb") as fh:
+            text_ib = pdf_text(fh.read())
+        turns = d.turns(text_ib.splitlines())
+        roles = dict(((t["speaker"], t["role"]) for t in turns))
+        self.assertEqual(roles["PRESIDENT"], "chair")
+        self.assertEqual(roles["CONSELLER D’HABITATGE"], "government")
+        self.assertEqual(roles["PONS I PONS"], "member")
+        self.assertEqual(d.first_date(text_ib[:6000]), "2026-06-02")
+        with open(os.path.join(r3, "ib-wayback-ple.txt"), encoding="utf-8") as fh:
+            items = ch.ib_items(ch.parse_cdx(fh.read()))
+        self.assertTrue(items[0][0].startswith("ib:PL-"))
+        self.assertIn("id_/https://web.parlamentib.es/repositori/PUBLICACIONS/", items[0][1])
+        self.assertEqual(ch.asturias.__defaults__[0], 12)
+
     def test_castilla_la_mancha_stops_after_three_missing(self):
         class Client:
             asked = []
