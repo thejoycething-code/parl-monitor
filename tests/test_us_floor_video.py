@@ -329,6 +329,41 @@ class MassachusettsNebraska(unittest.TestCase):
             for name in no:
                 self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
 
+    def test_colorado_and_new_mexico_chairs(self):       # heard 11 December 2026
+        from src import es_youtube as yt
+        for cc, text, yes, no in (
+                ("us-co-sen", "The ayes have it. Senator Bridges. Thank you, Madam Chair. " + "The bill says no loans. " * 20
+                 + "Senator Wallace. Thank you Mr. President. " + "The committee had a bill. " * 20,
+                 ("Jeff Bridges", "Angela Wallace"), ()),
+                ("us-nm-sen", "Thank you, Senator Pope. Senator Figueroa. Thank you, Mr. President. " + "I also rise. " * 20
+                 + "Let's please welcome them. Senator Padilla. I thank you very much, Mr. President. " + "It is good. " * 20,
+                 ("Natalie Figueroa", "Michael Padilla"), ("Harold Pope",))):
+            ws, mark = said(text), uv.marker(cc)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name, marker=mark)), name)
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name, marker=mark), name)
+
+    def test_the_member_thanked_is_not_the_one_called(self):
+        from src import es_youtube as yt
+        rest = "This bill is a good one. " * 20
+        for text, yes, no in (
+                ("Thank you, Senator Storm. Senator Kauth, you're recognized. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("thank you senator storm senator kauth you're recognized " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("Thank you. Senator Kauth, you're recognized. " + rest, ("Kathleen Kauth",), ()),
+                ("thank you senator kauth you're recognized " + rest, ("Kathleen Kauth",), ()),
+                ("Thank you, Senator Storm. The chair recognizes Senator Kauth. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                ("Senator Kauth, you're recognized. Thank you, Senator Storm. " + rest, ("Kathleen Kauth",), ("Jared Storm",)),
+                # Arkansas and Iowa, as heard
+                ("Representative Shad Pierce, what purpose? Announcement. You're recognized. " + rest, ("Shad Pierce",), ()),
+                ("Welcome to the Senate, Calla. Chair recognizes the Senator from Hardin, Senator Sweeney. " + rest,
+                 ("Annette Sweeney",), ())):
+            ws = said(text)
+            for name in yes:
+                self.assertEqual(1, len(yt.turns_en(ws, name)), text[:60])
+            for name in no:
+                self.assertEqual([], yt.turns_en(ws, name), text[:60])
+
     def test_oregon(self):
         from src import es_youtube as yt
         rows = [{"title": t, "startDateTime": "2026-02-18 " + h, "status": st, "videoDownload": "https://m/%s.mp4" % n}

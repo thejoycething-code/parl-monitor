@@ -96,6 +96,7 @@ NJ_FLOOR = {"us-nj-sen": "S", "us-nj-asm": "A", "us-nj-house": "A"}
 OR_CLIENT = "4879615486"
 OR_SEARCH = "https://api.v3.invintus.com/v2/Search/general"
 OR_FLOOR = {"us-or-house": "House Chamber", "us-or-sen": "Senate Chamber"}
+THANKED_FLOOR = {"us-co-house", "us-co-sen", "us-nm-house", "us-nm-sen"}     # "Senator Pope. Thank you, Mr. President"
 NE = "https://video.legislature.ne.gov/api"
 HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
           "us-or-house": "Oregon House of Representatives", "us-or-sen": "Oregon Senate",
@@ -362,7 +363,7 @@ def ri_shows(page, cc, day):
 
 
 def mark_thanks(words, i):
-    """Massachusetts, New Jersey and Oregon (heard 11 December 2026): the chair says little more than the name, and the
+    """Massachusetts, New Jersey, Oregon, Colorado and New Mexico (heard 11 December 2026): the chair says little more than the name, and the
     member thanks the chair. "Mr. Cusack of Braintree. Thank you, Madam Speaker", "Senator Johnson. Thank you,
     Senate President", "Senator Stack, why do you rise? Thank you, ...": the name is looked for in the sentence
     before the thanks only. "The chair recognizes Ms. Gregoire of Marlboro" too. A member's closing thanks, which
@@ -370,11 +371,12 @@ def mark_thanks(words, i):
     w = lambda k: re.sub(r"[^a-z']", "", words[k][1].lower()) if 0 <= k < len(words) else ""
     if w(i).startswith("recogni") and (w(i - 1) == "chair" or w(i - 1) in ("are", "you're")):
         return (3, 0) if w(i).endswith("ed") else (0, 5)
-    if not (w(i) == "thank" and w(i + 1) == "you" and w(i + 2) in ("mr", "madam", "senate")
-            and w(i + 3) in ("speaker", "president")):
+    n = i + 4 if w(i + 2) == "very" and w(i + 3) == "much" else i + 2
+    if not (w(i) == "thank" and w(i + 1) == "you" and w(n) in ("mr", "madam", "senate")
+            and w(n + 1) in ("speaker", "president", "chair", "chairman")):
         return None
     b = 1                               # "Senator Weber. Good morning and thank you, Mr. President"
-    while b <= 4 and w(i - b) in ("well", "good", "morning", "afternoon", "evening", "and"):
+    while b <= 4 and w(i - b) in ("well", "good", "morning", "afternoon", "evening", "and", "i"):
         b += 1
     while b < 8 and i - b - 1 >= 0 and not (words[i - b - 1][1][-1:] in ".?!" and
                                             w(i - b - 1) not in ("mr", "ms", "mrs", "rep", "sen")):
@@ -388,7 +390,7 @@ def marker(cc):
     from src import es_youtube as yt
     if cc == "us-ne":       # "Thank you, Senator Storm. Senator Kauth, you're recognized": only the last named is
         return lambda ws, k: (3, 0) if yt.mark_recognised(ws, k) else None
-    if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR:
+    if cc in MA_FLOOR or cc in NJ_FLOOR or cc in OR_FLOOR or cc in THANKED_FLOOR:
         return mark_thanks
     return yt.mark_recognised_or_bare if cc in CT_FLOOR or cc in RI_FLOOR else None
 
