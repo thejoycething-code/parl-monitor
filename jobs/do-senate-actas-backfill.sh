@@ -22,6 +22,11 @@ r=0
 python3 tools/do_senate_actas.py --budget-seconds 4500 || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] do-senate-actas: actas remain or gaps; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
+# The boards already read, matched again to the votes just stored. Nothing is
+# downloaded (--apply-only).
+r=0
+python3 tools/do_senate_boards.py --apply-only || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=$r; fi
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
