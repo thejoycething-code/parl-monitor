@@ -1321,6 +1321,9 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 11 December 2026 (src/votes_set_aside.py): nothing reads a source into it.
+    "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
+                                     "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
     # 25 November 2026: past state legislators, read by hand on the Mini
     # (jobs/us-states-voter-link-backfill.sh, ON_DEMAND "US states voter links").
     "uss_people_past": "past state legislators from Open States' people repository "
@@ -1494,6 +1497,8 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
+                       "moved to their side tables (src/votes_set_aside.py), or put back",
     "Spain regional speeches backfill": "Mac Mini only, by hand (jobs/esr-chamber-backfill.sh, 11 December "
                                         "2026): the regional parliaments' Diarios of the current legislatures "
                                         "(tools/esr_chamber.py), which the Spain weekly then reads each week",
