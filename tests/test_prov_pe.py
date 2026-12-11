@@ -296,8 +296,25 @@ class JournalLayouts(unittest.TestCase):
         self.assertEqual(pj.split_entry("Robert Henderson (Health and Wellness)")[1], None)
         self.assertEqual(pj.split_entry("Kathleen Casey (Charlottetown – Lewis Point)")[1], "Charlottetown-Lewis Point")
 
+    def test_a_list_of_names_runs_on_over_the_page(self):
+        """22 November 2018, 4 December 2018, 12 July 2019: prov_fetch.pdf_text
+        puts =====PAGE between pages, and the list does not end there."""
+        from src.ingest import prov_pe_journal as pj
+        page = "\n=====PAGE\nJOURNAL OF THE LEGISLATIVE ASSEMBLY \n \n"
+        ds = pj.parse("the names were recorded by the Clerk as follows: \n \nNays (2) \n \n"
+                      "Steven Myers (Georgetown-St. Peters)" + page + "Sidney MacEwen (Morell-Mermaid) \n \n"
+                      "Yeas (3) \n" + page + "Hon. Premier \nHal Perry (Tignish-Palmer Road)" + page +
+                      "Brad Trivers (Rustico-Emerald) \n \nORDERED, that the Report be adopted. \n")
+        self.assertEqual(len(ds), 1)
+        self.assertEqual((ds[0]["nays"], len(ds[0]["nay_labels"])), (2, 2))
+        self.assertEqual((ds[0]["yeas"], len(ds[0]["yea_labels"])), (3, 3))
+
     def test_dates_and_misprints(self):
         from src.ingest import prov_pe_journal as pj
+        self.assertEqual(pj.parse_date("JOURNAL\n\nWEDNESDAY, DECEMBER 2 2015\n\nJournals for Friday, 27 November, 2015 "
+                                       "were adopted"), "2015-12-02")
+        self.assertEqual(pj.parse_date("JOURNAL\n\nLEDNESDAY, 10 JULY 2019 \n\nJournals for Friday, 5 July, 2019 "
+                                       "were adopted"), "2019-07-10")
         self.assertEqual(pj.parse_date("JOURNAL\n  TUESDAY, NOVEMBER 17 2015\n"), "2015-11-17")
         r = pj.JournalResolver([("alan-mcisaac", "Alan", "McIsaac")], {}, "2017-12-20", pe.slug)
         self.assertEqual(r.resolve("Hon. Alan McIssac (Agriculture and Fisheries)")[0], "alan-mcisaac")
@@ -386,6 +403,10 @@ class CommonCrawl(unittest.TestCase):
         ctx = Ctx()
         self.assertEqual(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"), body)
         self.assertEqual(ctx.client.archived, ["journal-pe-2016-11-17"])
+        # The listed sum was taken without the file's last line end.
+        rec = self.record(body + b"\r\n")
+        entry["cc"]["length"] = len(rec)
+        self.assertEqual(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"), body + b"\r\n")
         entry["cc"]["sha256"] = "0" * 64
         self.assertIsNone(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"))
         self.assertIn("sha256", ctx.gaps[-1])
