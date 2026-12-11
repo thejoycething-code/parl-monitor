@@ -607,6 +607,28 @@ route (thread "Find another route to Dominican Senate votes"):
   writes 702 positions, 450 new and 252 confirming deduced rows, with none
   contradicted (487, 307 and 180 before the last 8 tiles were named). A contradiction, or a name off the day's roll calls, would
   be a gap.
+- **Every sitting's vote board** (10 December 2026; Chris: "keep going
+  across all threads to solve gaps"). tools/do_senate_boards.py, run by hand
+  on the Mini (jobs/do-senate-boards.sh), scales the 22 July read to every
+  sitting since April 2022. The Senate's channel (UC5wG3-R0EpUwbbgqLERXQyQ)
+  carries a sitting video for 247 of the 262 DSpace actas from 2022 on (210
+  by session number and date, 37 by date only; the 15 without are mostly the
+  27 February and 16 August ceremonial sittings). Per day: the video (at most
+  480p, the read being exact at 480x270 on the 22 July boards) is downloaded
+  to the SSD, its keyframes scanned for the board, each run of board frames
+  read again at 2 a second and its last frame kept, the boards matched in
+  order to the day's acta votes (green = the acta's yes, live tiles = its
+  present), the read saved under data/do/senate-boards/reads/ and the video
+  deleted. Seats move: on 29
+  April 2025 Taveras sat at tile 22 and the nine after him one place on from
+  22 July 2026, so a tile is known by its picture (a 12x12 grey fingerprint
+  against the known portraits in data/do/senate-tile-maps.json, one set per
+  Senate), never by its number. Read that way, the dark tiles of 29 April
+  2025 are exactly the acta's absentees, all day and at the final roll. That
+  sitting also showed Tineo Núñez and Lama Pérez had been taken for each
+  other on 22 July 2026; they voted differently only on 126/001, corrected.
+  A Senate's map stores once a second sitting has been checked ("store" in
+  that file): 2024-2028 does, 2020-2024 does not yet.
 - **The vote-sheet watch** (27 November 2026; Chris: "create a job that
   will automatically look for those sheets and do the desired work when it
   first comes up"). A step of the Dominican weekly, in

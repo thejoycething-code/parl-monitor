@@ -1,0 +1,323 @@
+"""The Dominican Senate's vote board read from sitting videos
+(tools/do_senate_boards.py, 10 December 2026). Fixtures: bar strips of three
+22 July 2026 boards, a mid-vote board and a non-board frame, at 480x270
+(tests/fixtures/do/senate/boards/), and the 28 boards of that day as read for
+PR 956. No network, no video."""
+import copy
+import gzip
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, do_store  # noqa: E402
+from src import do_senate_actas as sa  # noqa: E402
+from tools import do_senate_actas as tool  # noqa: E402
+from tools import do_senate_boards as B  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "do", "senate")
+BFX = os.path.join(FIX, "boards")
+
+
+def frame(name):
+    """A 480x270 frame holding the fixture's bar strips (black elsewhere)."""
+    with gzip.open(os.path.join(BFX, name + ".strips.gz")) as fh:
+        strips = fh.read()
+    raw = bytearray(B.W * B.H * 3)
+    row = B.W * 3
+    for k, y in enumerate(B.YS):
+        y0 = round(y * B.W / B.REF_W) - 2
+        raw[y0 * row:(y0 + 5) * row] = strips[k * 5 * row:(k + 1) * 5 * row]
+    return bytes(raw)
+
+
+def july_boards():
+    with open(os.path.join(BFX, "2026-07-22-tiles.json"), encoding="utf-8") as fh:
+        return [(b["t"], b["tiles"]) for b in json.load(fh)["boards"]]
+
+
+def acta(stem):
+    with open(os.path.join(FIX, stem + ".txt"), encoding="utf-8") as fh:
+        return sa.parse(fh.read())
+
+
+class FrameTest(unittest.TestCase):
+    def test_the_bars_read_as_on_22_july(self):
+        self.assertEqual(B.tiles(frame("0127-002")), "G.GG..GGG.GGGGGGGGGGGGGGGGGGRRRG")
+        self.assertEqual(B.tiles(frame("0126-001")), "G.G...GG..GG.R.GGGGG..GGG..GRGR.")
+        # the interpreter's box covers the last tile: unreadable, never a position
+        self.assertEqual(B.tiles(frame("0126-002")), "G.G...GG..GG.G.GGGGG..GGG..GYYR?")
+
+    def test_a_board_is_told_from_any_other_frame(self):
+        self.assertTrue(B.is_grid(B.tiles(frame("0127-002"))))
+        self.assertTrue(B.is_grid(B.tiles(frame("0127-002-mid-vote"))))
+        self.assertIn("Y", B.tiles(frame("0127-002-mid-vote")))
+        self.assertFalse(B.is_grid(B.tiles(frame("not-a-board"))))
+
+    def test_the_board_as_it_closed_is_the_last_grid_frame_of_a_run(self):
+        mid, done, other = frame("0127-002-mid-vote"), frame("0127-002"), frame("not-a-board")
+
+        def source(path, start=None, length=None, fps=None, keyframes=False):
+            seq = [(100, other), (110, mid), (112, mid), (114, done), (116, other), (900, other)]
+            if keyframes:
+                return iter(seq)
+            return iter([(t, f) for t, f in seq if start <= t <= start + length])
+        got = B.read_video("x.mp4", frame_source=source)
+        self.assertEqual([g[:2] for g in got], [(114, B.tiles(done))])
+
+
+class PortraitTest(unittest.TestCase):
+    """Seats move between sittings, so a tile is known by its picture."""
+
+    def setUp(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            self.portraits = json.load(fh)["periods"][0]["portraits"][:32]
+
+    def test_a_moved_and_greyed_portrait_is_found(self):
+        def grey(hx):
+            return bytes(round(255 - (255 - q) * 0.3) for q in bytes.fromhex(hx)).hex()
+        order = [(i * 5 + 3) % 32 for i in range(32)]
+        board = [grey(self.portraits[k]) if i % 3 == 0 else self.portraits[k] for i, k in enumerate(order)]
+        seats = B.seating([board], self.portraits)
+        self.assertEqual([seats.get(i) for i in range(32)], order)
+        tl = "".join("R" if k == 13 else "G" for k in order)
+        self.assertEqual(B.by_portrait(tl, seats, 32).index("R"), 13)
+
+    def test_a_covered_tile_is_not_identified_nor_learned(self):
+        covered = list(self.portraits)
+        covered[31] = bytes((i * 37) % 251 for i in range(144)).hex()
+        self.assertNotIn(31, B.seating([covered], self.portraits))
+        known = list(self.portraits)
+        B.learn([covered, self.portraits], known)
+        self.assertEqual(len(known), 32)
+
+    def test_two_tiles_claiming_one_portrait_are_both_left_out(self):
+        twin = list(self.portraits)
+        twin[4] = twin[7]
+        seats = B.seating([twin], self.portraits)
+        self.assertNotIn(4, seats)
+        self.assertNotIn(7, seats)
+
+    def test_a_new_senate_s_portraits_are_learned(self):
+        known = []
+        B.learn([self.portraits, self.portraits], known)
+        self.assertEqual(len(known), 32)
+
+    def test_the_29_april_2025_board_is_read_by_picture(self):
+        """Taveras sat at tile 22 that day, and the dark tiles are exactly the
+        senators the acta lists absent, all day and at the final roll."""
+        with open(B.MAPS, encoding="utf-8") as fh:
+            p = json.load(fh)["periods"][0]
+        with open(os.path.join(BFX, "2025-04-29.json"), encoding="utf-8") as fh:
+            fx = json.load(fh)
+        seats = B.seating(fx["fingerprints"], p["portraits"])
+        self.assertEqual(len(seats), 32)
+        who = {i: p["tiles"][str(k)]["name"] for i, k in seats.items()}
+        self.assertEqual(who[22], "Antonio Manuel Taveras Guzmán")
+        mk = sa.member_key
+        dark = {mk(who[i]) for i in range(32) if fx["boards"][-1][i] == "."}
+        self.assertEqual(dark, {mk(n) for n in fx["final_absent"]})
+        dark = {mk(who[i]) for i in range(32) if all(b[i] == "." for b in fx["boards"])}
+        self.assertEqual(dark, {mk(n) for n in fx["opening_absent"]})
+
+    def test_only_a_checked_senate_s_map_stores(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            got = {p["name"]: p["store"] for p in json.load(fh)["periods"]}
+        self.assertEqual(got, {"2024-2028": True, "2020-2024": False})
+
+
+class TitleTest(unittest.TestCase):
+    def test_sitting_titles(self):
+        self.assertEqual(B.title_sitting("Transmision en vivo de la sesión No. 0126, Miércoles 22 de julio del 2026"),
+                         ("2026-07-22", 126))
+        self.assertEqual(B.title_sitting("Live stream of session No. 0150, Friday, December 4, 2026"),
+                         ("2026-12-04", 150))
+        self.assertEqual(B.title_sitting("Transmisión en vivo de la sesión No. 088 | Martes 30 de Noviembre de 2021"),
+                         ("2021-11-30", 88))
+        self.assertIsNone(B.title_sitting("Reconocimiento a la Abogada y arqueóloga Kathleen Martínez"))
+
+    def test_the_channel_listing_keeps_sittings_from_april_2022(self):
+        got = B.channel_videos(lambda: [
+            ("WPAKY8C2yNg", "Transmision en vivo de la sesión No. 0126, Miércoles 22 de julio del 2026"),
+            ("old", "Sesión Ordinaria 002 - 20 de agosto de 2020"),
+            ("x", "Recognition of Monsignor Jesús Castro Marte")])
+        self.assertEqual(got, {"2026-07-22": [(126, "WPAKY8C2yNg")]})
+
+
+class StoreBase(unittest.TestCase):
+    DATES = ("2026-07-22",)
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.patches = [(B, "BOARDS", os.path.join(self.tmp, "boards")), (B, "READS", os.path.join(self.tmp, "reads")),
+                        (tool, "BOARDS", os.path.join(self.tmp, "boards"))]
+        self.saved = [(m, a, getattr(m, a)) for m, a, _ in self.patches]
+        for m, a, v in self.patches:
+            setattr(m, a, v)
+        os.makedirs(B.BOARDS)
+        self.today = "2026-12-10"
+        self.conn = db.connect(":memory:")
+        self.template().backup(self.conn)
+
+    TEMPLATES = {}
+
+    @classmethod
+    def template(cls):
+        """The store with the day's actas, built once per set of dates."""
+        if cls.DATES not in StoreBase.TEMPLATES:
+            conn = db.init_db(db.connect(":memory:"))
+            do_store.ensure_schema(conn)
+            for date in cls.DATES:
+                for stem in ("2026-07-22-0126", "2026-07-22-0127"):
+                    a = acta(stem)
+                    a["date"] = date
+                    tool.store_acta(conn, a, {"uuid": stem + date, "name": stem, "date": date}, "2026-12-10",
+                                    tool.load_dissent(), boards={})
+            conn.commit()
+            StoreBase.TEMPLATES[cls.DATES] = conn
+        return StoreBase.TEMPLATES[cls.DATES]
+
+    def maps_copy(self):
+        with open(B.MAPS, encoding="utf-8") as fh:
+            return json.load(fh)
+
+    def tearDown(self):
+        for m, a, v in self.saved:
+            setattr(m, a, v)
+        shutil.rmtree(self.tmp)
+
+    def read(self, date):
+        return B.read_day(self.conn, self.today, date, [(126, "WPAKY8C2yNg")],
+                          read_video_=lambda p: july_boards(), download_=lambda v: os.path.join(self.tmp, v),
+                          log=lambda *_: None)
+
+    def gaps(self):
+        return [g[0] for g in self.conn.execute("SELECT detail FROM gaps WHERE feed=?", (B.FEED,))]
+
+
+class MatchTest(StoreBase):
+    def test_the_22_july_boards_find_their_votes_in_order(self):
+        r = self.read("2026-07-22")
+        got = {"sen/2026-07-22/%s/%s" % (b["acta"], b["vote"]): b["fit"] for b in r["boards"] if b.get("vote")}
+        want = [b[1] for b in july_boards()]
+        self.assertEqual(len(r["boards"]), 28)
+        # 26 fit the acta's yes and present counts; 126/010's board shows 27 live tiles where the acta
+        # prints 24 present (a gap, never stored); 127/003's board shows 25 Si where the acta has 24
+        self.assertEqual(sum(1 for f in got.values() if f == 2), 26)
+        self.assertEqual(got.get("sen/2026-07-22/126/010"), 1)
+        self.assertNotIn("sen/2026-07-22/127/003", got)
+        for b, (t, tl) in zip(r["boards"], july_boards()):
+            self.assertEqual(b["tiles"], tl)
+        self.assertTrue(any("126 vote 010" in g for g in self.gaps()))
+        self.assertTrue(any("match no acta vote" in g for g in self.gaps()))
+        self.assertEqual(len(want), 28)
+
+
+class AmbiguousMatchTest(unittest.TestCase):
+    """Votes in a row with the same totals are never guessed between."""
+
+    ALL = "G" * 24 + "." * 8
+
+    def votes(self, *totals):
+        return [("1", "%03d" % (n + 1), y, p) for n, (y, p) in enumerate(totals)]
+
+    def test_as_many_boards_as_votes_stay_in_step(self):
+        got = B.match([(1, self.ALL), (2, self.ALL)], self.votes((24, 24), (24, 24)))
+        self.assertEqual(got, {0: (0, 2), 1: (1, 2)})
+
+    def test_a_missing_board_leaves_its_neighbours_unstored(self):
+        other = "R" * 3 + "G" * 21 + "." * 8
+        got = B.match([(1, self.ALL), (2, other)], self.votes((24, 24), (24, 24), (21, 24)))
+        self.assertEqual(got[0][1], 1)
+        self.assertEqual(got[1], (2, 2))
+
+    def test_a_spare_board_is_not_chosen_between(self):
+        got = B.match([(1, self.ALL), (2, "." * 8 + "G" * 24)], self.votes((24, 24)))
+        self.assertTrue(all(f == 1 for _, f in got.values()))
+
+
+class ApplyTest(StoreBase):
+    DATES = ("2026-07-22", "2026-07-29", "2026-08-05")
+
+    def reads(self):
+        return {d: self.read(d) for d in self.DATES}
+
+    def tablero(self):
+        return self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE label LIKE '%tablero%'").fetchone()[0]
+
+    def test_one_day_does_not_verify_a_map(self):
+        reads = {"2026-07-22": self.read("2026-07-22")}
+        st = B.apply(self.conn, self.today, reads=reads, maps=self.maps_copy(), write=False, log=lambda *_: None)
+        self.assertEqual(st["verified"], [])
+        self.assertEqual(self.tablero(), 0)
+
+    def test_three_clean_days_verify_the_map_and_store_the_boards(self):
+        maps = copy.deepcopy(self.maps_copy())
+        saved = B.MAPS
+        B.MAPS = os.path.join(self.tmp, "maps.json")
+        try:
+            st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, log=lambda *_: None)
+        finally:
+            B.MAPS = saved
+        self.assertEqual(st["verified"], ["2024-2028"])
+        self.assertEqual(st["days_written"], 3)
+        self.assertTrue(os.path.exists(os.path.join(B.BOARDS, "2026-07-29.json")))
+        # 26 boards a day x 28 senators, less the unread tile on 126/002 and 2+2+1+... yellow tiles
+        n = self.tablero()
+        self.assertGreater(n, 3 * 600)
+        row = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-29/127/002' "
+                                "AND member_key=?", (tool.senator_key("Omar Leonel Fernández Domínguez"),)).fetchone()
+        self.assertEqual(tuple(row), ("NO", "No (tablero de votación)"))
+        self.assertFalse([g for g in self.gaps() if "breaks" in g])
+
+    def test_with_storing_off_nothing_reaches_the_store(self):
+        maps = self.maps_copy()
+        maps["periods"][0]["store"] = False
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps,
+                     write=False, log=lambda *_: None)
+        self.assertEqual(st["verified"], ["2024-2028"])
+        self.assertEqual((st["days_written"], self.tablero()), (0, 0))
+
+    def test_an_unnamed_tile_is_named_by_attendance(self):
+        maps = copy.deepcopy(self.maps_copy())
+        p = maps["periods"][0]
+        self.assertEqual(p["tiles"].pop("3")["name"], "Aracelis Villanueva Figueroa")
+        p["tiles"].pop("32")                   # her earlier picture
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
+        self.assertEqual(st["named"], 1)
+        self.assertEqual(p["tiles"]["3"]["name"], "Aracelis Villanueva Figueroa")
+        self.assertEqual(p["tiles"]["3"]["confidence"], "medium")
+
+    def test_a_tile_mapped_to_an_absent_senator_is_doubtful_and_stores_nothing(self):
+        maps = copy.deepcopy(self.maps_copy())
+        maps["periods"][0]["tiles"]["0"]["name"] = "Héctor Elpidio Acosta Restituyo"
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
+        self.assertEqual(st["doubtful"]["2024-2028"], [0])
+        self.assertEqual(st["verified"], ["2024-2028"])       # the other tiles still verify the map
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes WHERE member_key=? AND label LIKE "
+                                           "'%tablero%'", (tool.senator_key("Héctor Elpidio Acosta Restituyo"),)
+                                           ).fetchone()[0], 0)
+        self.assertTrue(any("tile 0" in g and "stores nothing" in g for g in self.gaps()))
+
+    def test_the_22_july_map_has_no_doubtful_tile_on_its_own_day(self):
+        maps = copy.deepcopy(self.maps_copy())
+        reads = self.reads()
+        st = B.apply(self.conn, self.today, reads=reads, maps=maps, write=False, log=lambda *_: None)
+        self.assertEqual(st["doubtful"]["2024-2028"], [])
+        self.assertEqual(st["broken"], 0)
+
+    def test_a_hand_read_day_is_left_to_its_own_file(self):
+        with open(os.path.join(B.BOARDS, "2026-07-22.json"), "w") as fh:
+            json.dump({"boards": {}}, fh)
+        maps = copy.deepcopy(self.maps_copy())
+        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
+        self.assertEqual(st["days_written"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
