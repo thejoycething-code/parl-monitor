@@ -1125,7 +1125,8 @@ SPEECHES.append(
          # (tools/es_senado_speakers.py), every plenary speaker kept when the item
          # debated is on our ground, the XV and XIV, until none is left.
          + (Period("senado-speakers", "2019-12-03", "",
-                   ("tools/es_senado_speakers.py", "--budget-seconds", B), 130, hosts=("www.senado.es",)),),
+                   ("tools/es_senado_speakers.py", "--max-sittings", "1500",
+                                                      "--budget-seconds", B), 130, hosts=("www.senado.es",)),),
          hosts=("www.congreso.es", "www.senado.es"), slow_hosts={"www.congreso.es": 3.0}))
 # Slovakia (23 October 2026: Chris, 'Try everything here now'). The NR SR's
 # debate record and its transcript library are both on www.nrsr.sk (/web/,
