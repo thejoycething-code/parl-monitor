@@ -230,5 +230,22 @@ class ReaderTest(unittest.TestCase):
         self.assertTrue(row[2])
 
 
+class BoldTurnsTest(unittest.TestCase):
+    """The 14th legislature's questions au gouvernement of 2012-13 open each
+    turn in <b>, not <strong>: 1,214 read as no minister speaking."""
+
+    def test_the_minister_is_read(self):
+        q, a, asker, by = fr.parse_qg_exchange(
+            "<p align='center'>SITUATION EN CORSE </p><b>M. le président.</b> La parole est à M. Bertrand Pancher."
+            "<br/><b>M. Bertrand Pancher. </b>Que ferez-vous ?<br/><b>M. Alain Vidalies,</b> <i>ministre délégué "
+            "chargé des relations avec le Parlement. </i>Monsieur le député, nous agirons.")
+        self.assertEqual((q, a, asker), ("Que ferez-vous ?", "Monsieur le député, nous agirons.",
+                                         "M. Bertrand Pancher"))
+        self.assertEqual(by, "M. Alain Vidalies, ministre délégué chargé des relations avec le Parlement")
+
+    def test_strong_still_decides_where_it_is_used(self):
+        self.assertEqual([n for n, _, _ in fr.turns("<strong>M. A.</strong> un <b>mot</b> fort")], ["M. A"])
+
+
 if __name__ == "__main__":
     unittest.main()
