@@ -106,7 +106,9 @@ def stored_key(conn, v):
 def izon_map(conn, votes):
     """{izon: paper key}: the store's, plus the papers the votes name themselves
     ('T/961' makes '961/2' a sub-document of T/961)."""
-    out = hu_rollcalls.by_izon(conn)
+    # The store's papers are the current term's: no use to an earlier one's votes.
+    past = any(hu_store.past_term(v["date"]) for v in votes)
+    out = {} if past else hu_rollcalls.by_izon(conn)
     for v in votes:
         for m in v["motions"]:
             key = m.get("iromany") or ""

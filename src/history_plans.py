@@ -574,6 +574,16 @@ VOTES = [
                                    (41, "2018-05-08", "2022-05-01"),
                                    (40, "2014-05-06", "2018-05-07"),
                                    (39, "2010-05-14", "2014-05-05"),
+                                   (38, "2006-05-16", "2010-05-13"))) + tuple(
+             # 11 December 2026: the votes' own titles again (positions held are
+             # not asked again), where the current term's papers had been joined.
+             Period("titles-term-{0}".format(t), start, end,
+                    ("tools/hu_felicitas.py", "--term", str(t), "--since", start,
+                     "--budget-seconds", B), 600)
+             for t, start, end in ((42, "2022-05-02", "2026-05-08"),
+                                   (41, "2018-05-08", "2022-05-01"),
+                                   (40, "2014-05-06", "2018-05-07"),
+                                   (39, "2010-05-14", "2014-05-05"),
                                    (38, "2006-05-16", "2010-05-13"))),
          hosts=("www.parlament.hu",)),
     Plan("mx", "votes", "na", "SITL / Gaceta (the hosts do not answer the UK)", "2009",

@@ -474,6 +474,33 @@ def classify_division(tax, wl, paper_key, title, motion_kind, outcome):
     return areas, terms, tier, rule, watched
 
 
+# Papers are numbered afresh each term, and hu_papers holds the current term's
+# under the bare number ('T/294'). A vote of an earlier term carries its term
+# ('T/294 (38)'), so it never joins the current term's paper of that number
+# (11 December 2026: 1,390 votes of 2006-2026 bore a 2026 paper's title, and
+# 202 its areas). tools/hu_rollcalls.py moves CURRENT_FROM with a new term.
+TERM_STARTS = {38: "2006-05-16", 39: "2010-05-14", 40: "2014-05-06", 41: "2018-05-08",
+               42: "2022-05-02", 43: "2026-05-09"}
+CURRENT_FROM = max(TERM_STARTS.values())
+
+
+def term_of(date):
+    """The term a day fell in, or None before the first we read."""
+    got = [t for t, start in TERM_STARTS.items() if (date or "") >= start]
+    return max(got) if got else None
+
+
+def past_term(date):
+    return bool(date) and date < CURRENT_FROM
+
+
+def term_key(key, date):
+    """A vote's paper key: bare in the current term, with its term before it."""
+    if not key or not past_term(date) or key.endswith(")"):
+        return key
+    return "{0} ({1})".format(key, term_of(date) or "?")
+
+
 def paper_of(motion, by_izon):
     """The paper key a motion names: 'T/324' as it is, '324/14' by izon."""
     m = MOTION.match(norm(motion))
