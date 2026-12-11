@@ -1,0 +1,46 @@
+session (3, 3)
+SPEAKER {'key': 'hunter-tootoo', 'name': 'Hunter Tootoo', 'given': 'Hunter', 'surname': 'Tootoo', 'riding': 'Iqaluit Centre'}
+   Eva Aariak | Iqaluit East
+   James Arreak | Uqqummiut
+   Moses Aupaluktuq | Baker Lake
+   Tagak Curley | Rankin Inlet North
+   Ron Elliott | Quttiktuq
+   Lorne Kusugak | Rankin Inlet South – Whale Cove
+   John Ningark | Akulliq
+   Johnny Ningeongan | Nanulik
+   Keith Peterson | Cambridge Bay
+   Allan Rumbolt | Hudson Bay
+   Fred Schell | South Baffin
+   Daniel Shewchuk | Arviat
+   Louis Tapardjuk | Amittuq
+   Peter Taptuna | Kugluktuk
+   Jeannie Ugyuk | Nattilik
+turns 397 dict_keys(['label', 'paras', 'rubric', 'subject', 'bill', 'hint'])
+hint 0 chair 204 ok 87
+    (('Mr. McMullen', 'unknown on 2011-06-01'), 58)
+    (('Mr. Morrison', 'unknown on 2011-06-01'), 48)
+hint 1 chair 204 ok 87
+    (('Mr. McMullen', 'unknown on 2011-06-01'), 58)
+    (('Mr. Morrison', 'unknown on 2011-06-01'), 48)
+('adamee-komoartok', 'Pangnirtung', None, None)
+('allan-rumbolt', 'Hudson Bay', None, None)
+('daniel-shewchuk', 'Arviat', None, None)
+('eva-aariak', 'Iqaluit East', None, None)
+('fred-schell', 'South Baffin', None, None)
+('hezakiah-oshutapik', 'Pangnirtung', None, None)
+('hunter-tootoo', 'Iqaluit Centre', None, None)
+('james-arreak', 'Uqqummiut', None, None)
+('james-arvaluk', 'Tununiq', None, None)
+('jeannie-ugyuk', 'Nattilik', None, None)
+('joe-enook', 'Tununiq', None, None)
+('john-ningark', 'Akulliq', None, None)
+('johnny-ningeongan', 'Nanulik', None, None)
+('keith-peterson', 'Cambridge Bay', None, None)
+('lorne-kusugak', 'Rankin Inlet South – Whale Cove', None, None)
+('louis-tapardjuk', 'Amittuq', None, None)
+('monica-ell', 'Iqaluit West', None, None)
+('moses-aupaluktuq', 'Baker Lake', None, None)
+('paul-okalik', 'Iqaluit West', None, None)
+('peter-taptuna', 'Kugluktuk', None, None)
+('ron-elliott', 'Quttiktuq', None, None)
+('tagak-curley', 'Rankin Inlet North', None, None)
