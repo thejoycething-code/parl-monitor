@@ -88,6 +88,19 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([(r["presenter"], r["fate"]) for r in got[0]["reservas"]],
                          [("Soraya Pérez Munguía", "desechada")])
 
+    def test_plural_and_mid_sentence_votes(self):
+        # 11 December 2026: "se aprueban ... los artículos no reservados" (LXV) and a
+        # vote opened mid-sentence (LXIV) both open and close a block.
+        page = ("<p>Cámara de Diputados del Congreso de la Unión, celebrada el lunes 24 de abril de 2023</p>"
+                "<p>En votación nominal, por unanimidad de 481 votos, se aprueban, en lo general y en lo "
+                "particular, los artículos no reservados del proyecto de decreto. • Lilia Aguilar Gil, del "
+                "Partido del Trabajo, a los artículos uno y dos, que no se admiten a discusión; se desecha. "
+                "La Presidencia, de conformidad. Sin más oradores registrados en votación nominal, por "
+                "unanimidad de 481 votos, se aprueba, en lo general y en lo particular, el proyecto de decreto.</p>")
+        got = mr.parse_acta(page, "2023-04-24")
+        self.assertEqual([[(v["favor"], v["contra"]) for v in b["votes"]] for b in got], [[(481, 0), (481, 0)]])
+        self.assertEqual([r["presenter"] for r in got[0]["reservas"]], ["Lilia Aguilar Gil"])
+
 
 class Client:
     def __init__(self):
@@ -133,6 +146,20 @@ class RunTests(unittest.TestCase):
         conn.commit()
         read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
         self.assertEqual((read, stored, gaps), (1, 0, 1))
+
+    def test_same_tally_as_the_no_reservado_vote(self):
+        # 11 December 2026: both votes unanimous at 481; only the reserved-articles vote is matched.
+        conn = db.init_db(db.connect(":memory:"))
+        mx_store.ensure_schema(conn)
+        ins = ("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, title, favor, "
+               "contra) VALUES (?,?,?,?,?,?,?,?)")
+        conn.execute(ins, ("dip-66-118", "diputados", 66, 118, "2025-06-24", "LEY DE LA GUARDIA NACIONAL (EN LO "
+                           "GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)", 351, 124))
+        conn.execute(ins, ("dip-66-119", "diputados", 66, 119, "2025-06-24", "LEY DE LA GUARDIA NACIONAL (EN LO "
+                           "PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)", 351, 124))
+        conn.commit()
+        read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
+        self.assertEqual((read, stored, gaps), (1, 46, 0))
 
 
 if __name__ == "__main__":
