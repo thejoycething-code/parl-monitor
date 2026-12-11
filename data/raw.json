@@ -6203,7 +6203,7 @@
       "sha256": "2fae7ac650602b084c931ba6bd7d9f1efe3c8ea730a5f117c224c0638f378c76"
     },
     "2026-12-11": {
-      "bytes": 2167113740,
+      "bytes": 2167110244,
       "feeds": [
         "at-chamber",
         "at-ris",
@@ -6218,12 +6218,14 @@
         "au-seat-results",
         "au-secleg",
         "au-states",
+        "bills",
         "br-chamber",
         "br-pq-answers",
         "br-rollcalls",
         "ch-chamber",
         "cl-senate-wayback",
         "committees",
+        "consultation",
         "division",
         "do-senate-actas",
         "ec-rollcalls",
@@ -6239,6 +6241,7 @@
         "fr-pq-answers",
         "fr-senat",
         "fr-senat-amendment-text",
+        "hansard",
         "holyrood",
         "hu-felicitas",
         "hu-wapi",
@@ -6276,6 +6279,7 @@
         "prov-pe",
         "prov-sk",
         "pt-rollcalls",
+        "si",
         "uk-bills-history",
         "us-division-brief",
         "us-federal-register",
@@ -6283,11 +6287,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 38672,
-      "parts": 12,
+      "files": 38699,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-11T15:37:14Z",
-      "sha256": "26e7f5c1f960b197fc8c9de5d020487e9f7f93fca74507a5e2678c0ffb57c62c"
+      "published_utc": "2026-12-11T17:11:40Z",
+      "sha256": "de2d3d5ff0fd8209742f7e2929e0b8e1b3b14c2514bc0cbe23e67efe3ee81c76"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
