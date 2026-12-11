@@ -5,6 +5,14 @@
 
 *Sitting this week:* House sitting (plenary Fri 4 Dec) · Senate: no plenary on the published agenda this week (published to Thu 10 Dec) · Legislature Co: on its agenda Mon 7, Tue 8, Wed 9, Thu 10 and Fri 11 Dec · House floor: floor list for the week of 30 November (26 item(s)); floor list for the week of 7 December (52 item(s))
 
+## Big dates
+
+> **BIG DATE** · **Monday 4 January** · GOVT · sex-based rights
+>
+> **[Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001)**, comment period closes (proposed rule).
+>
+> *Context:* The proposed rule removes gender ideology from prison rape standards, with comments due 4 January 2027. Sex-based rights groups should file comments now.
+
 ## This week · Fri 4 to Sun 13 December
 
 | When | Where | What | Issue |
@@ -15,13 +23,13 @@
 | Mon 30 Nov | HOUSE | [H.R. 1669 To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.](https://www.congress.gov/bill/119th-congress/house-bill/1669), floor list, under suspension of the rules | prostitution and trafficking |
 | Week of 30 Nov | HOUSE | [H.R. 185 Epstein Files Transparency Act II](https://www.congress.gov/bill/119th-congress/house-bill/185), floor list, under suspension of the rules | assisted dying · prostitution and trafficking |
 | Mon 30 Nov | HOUSE | [H.R. 3100 CHILD Act of 2026](https://www.congress.gov/bill/119th-congress/house-bill/3100), floor list, under suspension of the rules | parental rights and education |
-| From Tue 1 Dec | HOUSE | [S. 162 Recruiting Families Using Data Act of 2025](https://www.congress.gov/bill/119th-congress/senate-bill/162), floor list, under suspension of the rules | parental rights and education |
+| From Tue 1 Dec | HOUSE | [S. 162 Recruiting Families Using Data Act of 2025](https://www.congress.gov/bill/119th-congress/senate-bill/162), floor list, under suspension of the rules. *A House suspension vote on a bill about using family data for recruiting; the record gives no detail, so check for parental consent and student-data provisions before Tuesday.* | parental rights and education |
 
 ## Further afield · Mon 14 December to 7 February
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Mon 4 Jan | GOVT | Justice Department, [Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001), comment period closes (proposed rule) | sex-based rights |
+| **Mon 4 Jan · BIG DATE** | GOVT | Justice Department, **[Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape](http://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001)**, comment period closes (proposed rule). *The proposed rule removes gender ideology from prison rape standards, with comments due 4 January 2027. Sex-based rights groups should file comments now.* | sex-based rights |
 
 ## Secondary legislation
 
@@ -284,12 +292,12 @@ _...and 80 more._
 ### Coverage
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 8 row(s) on our ground or watched to Sun 7 Feb; agenda read Fri 4 Dec (agenda run 2026-12-04), 16 point(s), 1 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (4 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (8 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-12-04, 3367 in the window, 26 on our ground.
 - **Collected:** 136258 bills and resolutions (6515 on our ground), 10899 House and 6252 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-04.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 463). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
-- **Executive and Court:** 8683 Federal Register documents since 20 January 2025 (70 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
+- **Executive and Court:** 98377 Federal Register documents since 20 January 2025 (535 on our ground); 142 Supreme Court opinions and 122 certiorari grants (23 on our ground).
 - **Floor debate** (tools/us_record.py): 3362 day(s) of the Congressional Record read (2010-01-05 to 2026-12-02), 340084 member speech(es) read, 13986 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
 - **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21635 bills on our ground kept from 50 state(s), 28514 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-04.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
