@@ -2368,3 +2368,23 @@ config/eu-mep-ids.json). Labels of that time are a reference only
 ("RC-B9-0193/2019 - Am 1"): the English title is at
 `api/v2/documents/RC-9-2019-0193` (`title_dcterms`). C9- proposals answer 404
 there. 2020-10-07, 2021-05-21 and 2022-10-03 have no English XML.
+
+## Duplicate vote rows are set aside, never deleted (11 December 2026)
+
+Chris's decision: where the same vote, or the same member in one vote, is
+stored twice, the repeat moves whole to a side table (`ch_canton_divisions_set_aside`,
+`pe_votes_set_aside`, `cl_votes_set_aside`: every column, then why, when and
+which row stayed). Counts and scores read the live table, so they see it once;
+`RESTORE=1` puts the rows back. `src/votes_set_aside.py` says what counts as a
+duplicate, and a pair whose positions differ is never touched.
+
+    cd ~ && CC=be,pe ~/runner/parl-monitor/tools/mini_run.sh votes-set-aside
+
+`APPROVED` there holds the most rows Chris agreed to, and a run that finds more
+moves none: 26,375 for Bern and 3,080 for Peru. Chile's is 48, but its Senate
+holds some 400 such rows, so it waits for Chris's word.
+
+Where the repeats came from: Bern's export gives each vote a new
+`abstimmung_uid` each time it is made (nine weeklies stored it nine times);
+Peru's re-read of 10 December added members again under another reading of the
+name; Chile's weekly sometimes read a senators' list without the 2026 intake.

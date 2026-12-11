@@ -1,0 +1,164 @@
+"""src/votes_set_aside.py: duplicate vote rows are moved, never deleted."""
+
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import ch_store, cl_store, db, pe_store, votes_set_aside as vsa  # noqa: E402
+
+TODAY = "2026-12-11"
+
+
+def rows(conn, sql):
+    return [tuple(r) for r in conn.execute(sql)]
+
+
+class Base(unittest.TestCase):
+    store = None
+
+    def setUp(self):
+        self.conn = self.store.ensure_schema(db.init_db(db.connect(":memory:")))
+        self.addCleanup(self.conn.close)
+
+
+class BernTests(Base):
+    store = ch_store
+
+    def vote(self, key, url, seen, yes=10, canton="be"):
+        self.conn.execute(
+            "INSERT INTO ch_canton_divisions (vote_key, canton, date, subject, result, yes, no, "
+            "abstain, url, first_seen) VALUES (?,?,'2026-09-01','Ziff. 1','Annahme',?,2,0,?,?)",
+            (key, canton, yes, url, seen))
+
+    def setUp(self):
+        super().setUp()
+        self.vote("be/v/b", "u1", "2026-10-17")          # the first stored stays
+        self.vote("be/v/a", "u1", "2026-10-21")
+        self.vote("be/v/c", "u1", "2026-10-24")
+        self.vote("be/v/d", "u2", "2026-10-17")
+        self.vote("be/v/e", "u2", "2026-10-21", yes=11)  # another tally: not the same vote
+        self.vote("be/v/f", None, "2026-10-17")
+        self.vote("be/v/g", None, "2026-10-21")          # no address to know it by
+        self.vote("bl/v/1", "u1", "2026-10-21", canton="bl")
+
+    def test_repeats_move_whole_and_come_back(self):
+        before = rows(self.conn, "SELECT * FROM ch_canton_divisions ORDER BY 1")
+        st = vsa.move(self.conn, "be", TODAY)
+        self.assertEqual((st["before"], st["after"], st["moved"]), (8, 6, 2))
+        self.assertEqual(rows(self.conn, "SELECT vote_key, subject, yes, kept, set_aside_on FROM "
+                                         "ch_canton_divisions_set_aside ORDER BY 1"),
+                         [("be/v/a", "Ziff. 1", 10, "be/v/b", TODAY),
+                          ("be/v/c", "Ziff. 1", 10, "be/v/b", TODAY)])
+        self.assertEqual(vsa.move(self.conn, "be", TODAY)["moved"], 0)
+        self.assertEqual(vsa.restore(self.conn, "be"), (2, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM ch_canton_divisions ORDER BY 1"), before)
+        self.assertEqual(rows(self.conn, "SELECT * FROM ch_canton_divisions_set_aside"), [])
+
+    def test_a_repeat_holding_members_positions_stays(self):
+        self.conn.execute("INSERT INTO ch_canton_votes (vote_key, member, position) "
+                          "VALUES ('be/v/a', 'X', 'Ja')")
+        self.assertEqual([k for k, _, _ in vsa.find_be(self.conn)], [("be/v/c",)])
+
+    def test_more_than_approved_moves_none(self):
+        st = vsa.move(self.conn, "be", TODAY, cap=1)
+        self.assertTrue(st["over"])
+        self.assertEqual((st["found"], st["moved"], st["after"]), (2, 0, 8))
+
+    def test_rows_already_aside_count_against_the_cap(self):
+        vsa.move(self.conn, "be", TODAY, cap=2)
+        self.vote("be/v/h", "u2", "2026-10-28")
+        self.assertTrue(vsa.move(self.conn, "be", TODAY, cap=2)["over"])
+
+    def test_a_dry_run_moves_none(self):
+        self.assertEqual(vsa.move(self.conn, "be", TODAY, dry_run=True)["after"], 8)
+
+    def test_a_column_it_does_not_carry_stops_it(self):
+        self.conn.execute("ALTER TABLE ch_canton_divisions ADD COLUMN novel TEXT")
+        with self.assertRaises(vsa.Unknown):
+            vsa.move(self.conn, "be", TODAY)
+
+    def test_the_kept_row_is_the_one_the_weekly_updates(self):
+        from tools import ch_cantons
+        vsa.move(self.conn, "be", TODAY)
+        self.assertEqual(ch_cantons.keep_bern_keys(self.conn, [{"url": "u1", "key": "new"}])[0]["key"],
+                         "be/v/b")
+
+
+class PeruTests(Base):
+    store = pe_store
+
+    def setUp(self):
+        super().setUp()
+        for key, name in (("m1", "Azurín Loayza, Alfredo"), ("m2", "Alvaron de la Cruz, Edgar Adrián"),
+                          ("m3", "Zea Choquechambi, Oscar"), ("m4", "Valer Pinto, Héctor")):
+            self.conn.execute("INSERT INTO pe_members (member_key, chamber, name) VALUES (?, 'congreso', ?)", (key, name))
+        self.conn.executemany(
+            "INSERT INTO pe_votes (division_key, name_raw, member_key, bancada, position) "
+            "VALUES ('d', ?, ?, ?, ?)", [
+                ("sP AZURÍN LOAYZA, ALFREDO", "m1", None, "SI"),
+                ("AZURÍN LOAYZA, ALFREDO", "m1", "SP", "SI"),
+                ("ALVARÓN DE LA CRUZ,", "m2", "PCO", "NO"),           # the column cut it
+                ("ALVARÓN DE LA CRUZ, ÉDGAR", "m2", "PCO", "NO"),
+                ("ZEA CHOQUECHAMBI, OSCAR", "m3", "SP", "SI"),
+                ("sP ZEA CHOQUECHAMBI, OSCAR", "m3", None, "NO"),      # the positions differ
+                ("VALER PINTO, HÉCTOR", "m4", "SP", "SI"),
+                ("TORRES SALINAS, ROSIO", "m4", None, "SI"),           # not their name
+                ("UNKNOWN, A", None, None, "SI"), ("UNKNOWN, B", None, None, "SI")])
+
+    def test_only_the_same_member_at_the_same_position_moves(self):
+        st = vsa.move(self.conn, "pe", TODAY)
+        self.assertEqual(st["moved"], 2)
+        self.assertEqual(rows(self.conn, "SELECT name_raw, member_key, position, kept FROM "
+                                         "pe_votes_set_aside ORDER BY 1"),
+                         [("ALVARÓN DE LA CRUZ,", "m2", "NO", "ALVARÓN DE LA CRUZ, ÉDGAR"),
+                          ("sP AZURÍN LOAYZA, ALFREDO", "m1", "SI", "AZURÍN LOAYZA, ALFREDO")])
+        self.assertEqual(vsa.restore(self.conn, "pe"), (2, 0))
+        self.assertEqual(st["before"], len(rows(self.conn, "SELECT * FROM pe_votes")))
+
+    def test_a_row_whose_key_is_taken_stays_aside(self):
+        vsa.move(self.conn, "pe", TODAY)
+        self.conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) "
+                          "VALUES ('d', 'ALVARÓN DE LA CRUZ,', 'SI')")
+        self.assertEqual(vsa.restore(self.conn, "pe"), (1, 1))
+
+
+class ChileTests(Base):
+    store = cl_store
+
+    def setUp(self):
+        super().setUp()
+        for key, name, seen in (
+                ("S-1512", "Andrés Longton Herrera", "2026-10-11"), ("S-1264", "Andrés Longton Herrera", "2026-11-19"),
+                ("S-?longton h., andres", "Longton H., Andrés", "2026-04-01"),
+                ("S-1502", "Miguel Becker Alvear", "2026-10-11"),
+                ("S-?becker a., miguel angel", "Becker A., Miguel Ángel", "2026-04-01"),
+                ("S-?galilea v., rodrigo", "Galilea V., Rodrigo", "2026-04-01")):
+            self.conn.execute("INSERT INTO cl_members (member_key, chamber, name, first_seen) "
+                              "VALUES (?, 'senado', ?, ?)", (key, name, seen))
+        for div, key, pos in (("d1", "S-1512", "Si"), ("d1", "S-1264", "Si"), ("d1", "S-?longton h., andres", "Si"),
+                              ("d1", "S-1502", "Si"), ("d1", "S-?becker a., miguel angel", "No"),
+                              ("d1", "S-?galilea v., rodrigo", "Si"), ("d2", "S-1264", "Si"),
+                              ("d2", "S-?becker a., miguel angel", "Si"), ("d3", "S-1502", "Si"),
+                              ("d3", "S-?becker a., miguel angel", "Si")):
+            self.conn.execute("INSERT INTO cl_votes (division_key, member_key, position) VALUES (?,?,?)", (div, key, pos))
+
+    def test_one_row_a_senator_a_vote(self):
+        st = vsa.move(self.conn, "cl", TODAY)
+        self.assertEqual((st["before"], st["after"]), (10, 7))
+        self.assertEqual(rows(self.conn, "SELECT division_key, member_key FROM cl_votes_set_aside ORDER BY 1, 2"),
+                         [("d1", "S-1264"), ("d1", "S-?longton h., andres"), ("d3", "S-?becker a., miguel angel")])
+        self.assertEqual(vsa.restore(self.conn, "cl"), (3, 0))
+        self.assertEqual(len(rows(self.conn, "SELECT * FROM cl_votes")), 10)
+
+
+class DeclaredTests(unittest.TestCase):
+    def test_the_side_tables_are_declared(self):
+        for t in vsa.TABLES:
+            self.assertIn(t, db.TABLES)
+
+
+if __name__ == "__main__":
+    unittest.main()

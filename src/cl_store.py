@@ -145,8 +145,10 @@ TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
     vote_intern.run_schema(conn, SCHEMA)
+    votes_set_aside.ensure_schema(conn, 'cl')
     conn.commit()
     return conn
 

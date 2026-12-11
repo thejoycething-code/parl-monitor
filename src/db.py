@@ -2846,6 +2846,7 @@ TABLES = (
     "ch_canton_divisions",
     # 13 October 2026: members' votes in Basel-Stadt and Thurgau (written permissions).
     "ch_canton_votes",
+    "ch_canton_divisions_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # 29 October 2026: the committees' press releases (tools/ch_committee_releases.py).
     "ch_committee_releases",
     "ch_committee_decisions",
@@ -2974,6 +2975,7 @@ TABLES = (
     "cl_divisions",
     "cl_votes",
     "cl_resolutions",            # 23 October 2026: the Cámara's proyectos de resolución
+    "cl_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # Dominican Republic Congress (tools/do_rollcalls.py), created by
     # src/do_store.ensure_schema -- declared from day one.
     "do_members",
@@ -3003,6 +3005,7 @@ TABLES = (
     "pe_regional_norms",
     "pe_questions",                 # tools/pe_questions.py (20 October 2026)
     "pe_roster_docs",               # tools/pe_congress_roster.py (10 December 2026)
+    "pe_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
     # 29 October 2026), created by src/latam_ministers.ensure_schema.
     "latam_gov_posts",

@@ -223,11 +223,13 @@ TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files",
 
 
 def ensure_schema(conn):
+    from src import votes_set_aside   # duplicate vote rows, kept
     for stmt in SCHEMA:
         conn.execute(stmt)
     # pe_votes gained `inferred` on 10 December 2026, after rows existed.
     if "inferred" not in {r[1] for r in conn.execute("PRAGMA table_info(pe_votes)")}:
         conn.execute("ALTER TABLE pe_votes ADD COLUMN inferred INTEGER")
+    votes_set_aside.ensure_schema(conn, 'pe')
     conn.commit()
     return conn
 
