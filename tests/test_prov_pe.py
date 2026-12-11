@@ -301,3 +301,30 @@ class JournalLayouts(unittest.TestCase):
         self.assertEqual(pj.parse_date("JOURNAL\n  TUESDAY, NOVEMBER 17 2015\n"), "2015-11-17")
         r = pj.JournalResolver([("alan-mcisaac", "Alan", "McIsaac")], {}, "2017-12-20", pe.slug)
         self.assertEqual(r.resolve("Hon. Alan McIssac (Agriculture and Fisheries)")[0], "alan-mcisaac")
+
+
+class FormerMembers(unittest.TestCase):
+    """2024 Hansards print no member list; King and Jameson left in February
+    2025, before any stored cover named them."""
+
+    def cover(self):
+        return {"speaker": None, "members": [
+            {"key": "kent-dollar", "name": "Kent Dollar", "given": "Kent", "surname": "Dollar",
+             "riding": "Brackley-Hunter River", "party": "PC", "role": ""},
+            {"key": "carolyn-simpson", "name": "Carolyn Simpson", "given": "Carolyn", "surname": "Simpson",
+             "riding": "Charlottetown-Hillsborough Park", "party": "Liberal", "role": ""},
+            {"key": "zack-bell", "name": "Zack Bell", "given": "Zack", "surname": "Bell",
+             "riding": "Charlottetown-Winsloe", "party": "PC", "role": ""}]}
+
+    def test_listed_file_resolves_king_and_jameson_in_2024(self):
+        cover = pe.with_former(self.cover(), 67, "2024-04-10")
+        r = pe.SurnameResolver(cover)
+        self.assertEqual(r.resolve("King")[0], "dennis-king")
+        self.assertEqual(r.resolve("Jameson")[0], "natalie-jameson")
+        self.assertIsNone(r.resolve("Dollar")[0])
+        self.assertEqual(r.resolve("Bell")[0], "zack-bell")
+
+    def test_after_they_left_the_stored_cover_stands(self):
+        cover = pe.with_former(self.cover(), 67, "2025-11-13")
+        self.assertEqual(cover, self.cover())
+        self.assertEqual(pe.with_former(self.cover(), 66, "2024-04-10"), self.cover())
