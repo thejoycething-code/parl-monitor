@@ -405,6 +405,15 @@ CREATE TABLE IF NOT EXISTS amendment_text (
   matched_at TEXT,
   PRIMARY KEY (cc, division_key)
 ) WITHOUT ROWID;
+-- A vote whose amendment text was asked for and could not be read (11 December
+-- 2026): when it was last tried, so a run reads the votes never asked before it
+-- asks these again. A row goes when its text is read. Never a reading.
+CREATE TABLE IF NOT EXISTS amendment_text_tries (
+  cc TEXT NOT NULL,
+  division_key TEXT NOT NULL,
+  tried_at TEXT NOT NULL,         -- ISO timestamp, UTC
+  PRIMARY KEY (cc, division_key)
+) WITHOUT ROWID;
 -- The government's answer to a COUNTRY's parliamentary question
 -- (src/pq_answers.py, src/pq_answers_<cc>.py, 19 October 2026): the country
 -- analogue of the UK's question text and answer (tools/backfill_pq_text.py).
@@ -2552,6 +2561,7 @@ TABLES = (
     "cv_votes",
     "clause_text",
     "amendment_text",
+    "amendment_text_tries",
     "pq_answers",
     "mp_alignment",
     "mp_defiance",

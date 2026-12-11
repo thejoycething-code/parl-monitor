@@ -147,6 +147,28 @@ def store(conn, cc, key, lk, today=None, version=None):
          today or datetime.date.today().isoformat(), None if version is None else str(version)))
 
 
+def tries(conn, cc):
+    """{division key: when its text was last asked for and could not be read}."""
+    try:
+        return dict(conn.execute("SELECT division_key, tried_at FROM amendment_text_tries WHERE cc=?", (cc,)))
+    except Exception:                                   # noqa: BLE001 - pre-migration store
+        return {}
+
+
+def note_try(conn, cc, key, read, when=None):
+    """Remember a vote whose text could not be read; forget it once it is."""
+    try:
+        if read:
+            conn.execute("DELETE FROM amendment_text_tries WHERE cc=? AND division_key=?", (cc, str(key)))
+            return
+        when = when or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        conn.execute("INSERT INTO amendment_text_tries (cc, division_key, tried_at) VALUES (?,?,?) "
+                     "ON CONFLICT(cc, division_key) DO UPDATE SET tried_at=excluded.tried_at",
+                     (cc, str(key), when))
+    except Exception:                                   # noqa: BLE001 - pre-migration store
+        pass
+
+
 def save_match(conn, cc, key, result, labels, ledger, today=None):
     conn.execute(
         "UPDATE amendment_text SET areas=?, matched_terms=?, tier=?, labels=?, ledger=?, "
@@ -295,7 +317,12 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     start = clock()
     tax, wl, mask = reader.taxonomy()
     out, gaps, fetched = [], [], 0
-    for row in reader.candidates(conn):
+    # The votes asked before and not read go last, the longest untried first: a
+    # country with thousands of scanned papers spent every run's whole budget
+    # asking them again and never reached the votes behind (11 December 2026).
+    # The rest keep the reader's own order (newest first); the sort is stable.
+    tried = tries(conn, reader.cc)
+    for row in sorted(reader.candidates(conn), key=lambda r: tried.get(str(r["key"]), "")):
         refs = reader.refs(row)
         if not refs:
             continue
@@ -313,6 +340,8 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
                 lk = unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
             if lk.status == "ok":
                 store(conn, reader.cc, key, lk, today, reader.version)
+            if lk.status == "unreadable" or key in tried:
+                note_try(conn, reader.cc, key, lk.status != "unreadable")
             if fetched % COMMIT_EVERY == 0:
                 conn.commit()             # a long first read keeps what it has read if it is stopped
         o = Outcome(key, row.get("date"), row.get("title"), lk.status, cached=lk.cached,
