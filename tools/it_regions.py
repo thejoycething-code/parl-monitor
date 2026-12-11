@@ -86,6 +86,12 @@ search forms only).
        cuts a title at some 100 characters, so the ten newest of each type
        are opened for the whole one, which store_all then keeps. An act has
        no address of its own: the link is the database's.
+  fvg  Friuli Venezia Giulia (11 December 2026). The council's search forms
+       (www.consiglio.regione.fvg.it/pagineinterne/Portale/): one search
+       lists every bill of the legislature with its whole title, one per
+       stage says which are where, and one per outcome lists the motions
+       (dated, titles cut at some 100 characters). The eight newest bills
+       are opened for their date, committee and own address.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -149,8 +155,9 @@ REGIONS = {
     "pie": "Piemonte",
     "pug": "Puglia",
     "bas": "Basilicata",
+    "fvg": "Friuli Venezia Giulia",
 }
-ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "bas", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "fvg", "bas", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -275,6 +282,37 @@ BAS_STATES = {"TRASMESSO A C.C.P.": "Trasmesso alla commissione",
               "FINE ATTO": "Concluso (fine atto)"}
 BAS_DETAILS = 10         # newest acts of each type opened for their full title
 BAS_INTERVAL = 1.5
+
+
+# Friuli Venezia Giulia (11 December 2026): the council's two search forms.
+# A bill's stage is only what the search can be asked for, so each stage is
+# asked for; one no stage claims is kept without one.
+FVG_LEGISLATURE = "XIII"
+FVG_HOST = "www.consiglio.regione.fvg.it"
+FVG_BASE = "https://" + FVG_HOST + "/pagineinterne/Portale/"
+FVG_BILLS = FVG_BASE + "IterLeggi/IterLeggiRicerca.aspx"
+FVG_LIST = FVG_BASE + "IterLeggi/IterLeggiLista.aspx"
+FVG_ACT = FVG_BASE + "IterLeggi/IterLeggiDettaglio.aspx?Leg=6&ID={0}"
+FVG_MOTIONS = FVG_BASE + "Attivita/AttiIndirizzoRicerca.aspx"
+FVG_FIELD = "ctl00$ContentPlaceHolder1$"
+# The search's own stages; "concluso" only where the bill's road is over,
+# which is how the rest of the monitor reads it.
+FVG_STAGES = {31: "presentato, in attesa di assegnazione", 1: "assegnato alla Commissione",
+              32: "in esame in Comitato ristretto", 9: "in esame in Commissione",
+              3: "esaminato in Commissione, in attesa della relazione",
+              43: "esaminato in Commissione, da iscrivere all'ordine del giorno",
+              8: "depositata la relazione della Commissione",
+              39: "iscritto all'ordine del giorno dell'Assemblea", 10: "in esame in Assemblea",
+              26: "rinviato in Commissione", 16: "legge approvata, da promulgare",
+              17: "legge approvata, in attesa di promulgazione",
+              42: "progetto nazionale approvato, trasmesso alle Camere",
+              2: "Concluso: assorbito in altro testo", 29: "Concluso: ritirato",
+              36: "Concluso: respinto", 18: "Concluso: legge promulgata e pubblicata",
+              24: "Concluso: progetto nazionale presentato alle Camere"}
+FVG_OUTCOMES = {"A": "Presentata, in attesa di esame", "B": "Approvata",
+                "C": "Conclusa: non approvata", "D": "Ritirata"}
+FVG_DETAILS = 8          # newest bills opened for their date, committee and address
+FVG_INTERVAL = 1.0
 
 
 # --- small helpers -------------------------------------------------------------
@@ -833,9 +871,13 @@ def store_act(conn, a, res, today):
     return state
 
 
-def keep_full_title(conn, a):
-    """A list that cuts a long title short ('... a tempo ...') never
-    overwrites the whole one an earlier run read from the act itself."""
+def keep_what_was_opened(conn, a):
+    """What an earlier run read from the act's own page stays when today's
+    is only the list: its own address, and the whole of a title the list
+    cuts short ('... a tempo ...')."""
+    if a.get("url_is_list"):
+        old = conn.execute("SELECT url FROM it_reg_acts WHERE act_key=?", (a["key"],)).fetchone()
+        a["url"] = (old and old[0]) or a["url"]
     t = re.sub(r"\s*\.\.\.$", "", a.get("title") or "")
     if t == (a.get("title") or ""):
         return
@@ -848,7 +890,7 @@ def store_all(conn, acts, tax, wl, today):
     """(read, on our ground, new, moved)."""
     n = ours = new = moved = 0
     for a in acts:
-        keep_full_title(conn, a)
+        keep_what_was_opened(conn, a)
         res = classify(tax, wl, a)
         state = store_act(conn, a, res, today)
         n += 1
@@ -1236,7 +1278,127 @@ def fetch_basilicata(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Friuli Venezia Giulia ----------------------------------------------------
+
+def fvg_form(page, press=None, target="", **chosen):
+    """An ASP.NET form as it stands, with one button or link pressed and
+    the fields named in `chosen` set."""
+    out = {}
+    for tag in re.findall(r"<input[^>]*>", page or ""):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name and re.search(r'type="(?:hidden|text|date)"', tag):
+            out[html.unescape(name.group(1))] = html.unescape(value.group(1)) if value else ""
+    for name, options in re.findall(r'<select(?![^>]*multiple)[^>]*name="([^"]*)"[^>]*>(.*?)</select>',
+                                    page or "", re.S):
+        pick = (re.search(r'selected="selected"[^>]*value="([^"]*)"', options) or
+                re.search(r'value="([^"]*)"', options))
+        out[html.unescape(name)] = html.unescape(pick.group(1)) if pick else ""
+    out.update({FVG_FIELD + k: v for k, v in chosen.items()})
+    out.update({"__EVENTTARGET": target, "__EVENTARGUMENT": ""})
+    if press:
+        out[FVG_FIELD + press] = "Ricerca"
+    return out
+
+
+def fvg_found(page):
+    """How many acts the search says it found."""
+    m = re.search(r"Sono stati trovati (\d+)", page or "")
+    return int(m.group(1)) if m else 0
+
+
+def parse_fvg(page):
+    """[(link, key, act)] of a list of bills."""
+    out = []
+    for m in re.finditer(r'ctrl(\d+)\$LkBlinkDettaglio[^>]*>(.*?)</a>.*?LblNumero_\d+">(?:N°)?\s*([^<]+)</span>'
+                         r'.*?LblTipoProgetto_\d+">([^<]+)</span>', page or "", re.S):
+        row, title, n, kind = m.group(1), text(m.group(2)), text(m.group(3)), text(m.group(4))
+        # Bills for the national Parliament run on numbers of their own.
+        prefix = "pln" if "nazionale" in kind else "pdl"
+        law = re.search(r"anno=(\d{4})\D+?legge=(\d+)", page[m.end():].partition("</tr>")[0])
+        out.append(("{0}LVlistaRisultati$ctrl{1}$LkBlinkDettaglio".format(FVG_FIELD, row), {
+            "key": "fvg/{0}/{1}-{2}".format(FVG_LEGISLATURE, prefix, n), "region": "fvg",
+            "kind": {"pln": "PLN"}.get(prefix, "DDL" if kind.startswith("Disegno") else "PDL"),
+            "legislature": FVG_LEGISLATURE, "number": n, "label": "{0} n. {1}".format(kind, n),
+            "title": title, "presented": None, "status": None, "status_date": None,
+            "initiative": "Giunta regionale" if kind.startswith("Disegno") else None,
+            "committee": None, "law": "l.r. {0}/{1}".format(law.group(2), law.group(1)) if law else None, "subject": None, "url": FVG_BILLS, "url_is_list": True}))
+    return out
+
+
+def parse_fvg_detail(page):
+    """(number, presented, by, committee, address) of an opened bill."""
+    body = text(page)
+    who = re.search(r"PRESENTAT\w+ IL (\d\d/\d\d/\d{4})(?: DA (.*?))?\s+(?:\d+\S*\.pdf|ASSEGNAZIONE|NOTE|Vedi inoltre)", body)
+    n = re.search(r'tipoenumero">[^<]*<b>\s*([\w-]+)\s*</b>', page or "")
+    com = re.search(r"ASSEGNAZIONE ALLA COMMISSIONE ([IVX]+)", body)
+    i = re.search(r"IterLeggiDettaglio\.aspx\?(?:Leg=6&(?:amp;)?ID=(\d+)|ID=(\d+)&(?:amp;)?Leg=6)", page or "")
+    return (n.group(1) if n else None, iso(who.group(1)) if who else None,
+            (who.group(2) or None) if who else None, "Commissione " + com.group(1) if com else None,
+            FVG_ACT.format(i.group(1) or i.group(2)) if i else None)
+
+
+def parse_fvg_motions(page, outcome):
+    acts = []
+    for m in re.finditer(r"Data presentazione\s*(?:<[^>]*>\s*)*(\d\d/\d\d/\d{4}).*?"
+                         r'attiIndirizzoDettaglio_\d+"[^>]*>\s*(\d+) - (.*?)</a>', page or "", re.S):
+        n = m.group(2)
+        acts.append({"key": "fvg/{0}/moz-{1}".format(FVG_LEGISLATURE, n), "region": "fvg", "kind": "MOZ",
+                     "legislature": FVG_LEGISLATURE, "number": n, "label": "Mozione n. " + n,
+                     "title": text(m.group(3)), "presented": iso(m.group(1)), "status": outcome,
+                     "status_date": None, "initiative": None, "committee": None, "law": None,
+                     "subject": None, "url": FVG_MOTIONS})
+    return acts
+
+
+def fetch_friuli(client, log=print, budget=None):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(FVG_HOST, FVG_INTERVAL)
+
+    def spent(what, n):
+        if budget is None or not budget.exhausted():
+            return False
+        log(budget.disclose("Friuli Venezia Giulia " + what, n))
+        return True
+    start = client.get_text(FVG_BILLS, FEED, "friuli-ricerca", headers={"Accept": "text/html"})
+    page = client.post_form(FVG_BILLS, fvg_form(start, "btnIterCerca"), FEED, "friuli-pdl", archive=True)
+    rows = parse_fvg(page)
+    if not rows or len(rows) != fvg_found(page):
+        raise ValueError("Friuli Venezia Giulia: {0} of {1} bills".format(len(rows), fvg_found(page)))
+    bills = {a["key"]: a for _, a in rows}
+    for code, stage in FVG_STAGES.items():
+        if spent("stages", code):
+            return [], 1          # stages half read would call the rest moved
+        got = client.post_form(FVG_BILLS, fvg_form(start, "btnIterCerca", LB_stato_iter=str(code)),
+                               FEED, "friuli-stato-{0}".format(code), archive=True)
+        for _, a in parse_fvg(got):
+            if a["key"] in bills:
+                bills[a["key"]]["status"] = stage[0].upper() + stage[1:]
+    acts = list(bills.values())
+    if spent("motions", len(acts)):
+        return acts, 1
+    start = client.get_text(FVG_MOTIONS, FEED, "friuli-mozioni", headers={"Accept": "text/html"})
+    for code, outcome in FVG_OUTCOMES.items():
+        if spent("motions", len(acts)):
+            return acts, 1
+        acts += parse_fvg_motions(client.post_form(
+            FVG_MOTIONS, fvg_form(start, "btnAtti", DD_tipoatto="1", DD_stato_atto=code), FEED,
+            "friuli-mozioni-" + code.lower(), archive=True), outcome)
+    newest = sorted(rows, key=lambda ra: -int(re.match(r"\d*", ra[1]["number"]).group(0) or 0))[:FVG_DETAILS]
+    for i, (link, a) in enumerate(newest):
+        if spent("bills opened", i):
+            return acts, 1
+        n, day, who, committee, url = parse_fvg_detail(client.post_form(
+            FVG_LIST, fvg_form(page, target=link), FEED, a["key"].replace("/", "-"), archive=True))
+        if n != a["number"]:
+            continue
+        a.update(presented=day, committee=committee, initiative=who or a["initiative"])
+        if url:
+            a.update(url=url, url_is_list=False)
+    return acts, 0
+
+
+FETCH = {"fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 

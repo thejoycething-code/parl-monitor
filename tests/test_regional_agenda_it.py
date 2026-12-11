@@ -338,6 +338,41 @@ class CollectTest(unittest.TestCase):
         r = it.read_bas(FakeClient({it.BAS_CONV: ""}), ra.Ctx("2026-12-11", "2027-01-20"))
         self.assertEqual((len(r.gaps), r.units), (1, []))
 
+    def test_friuli(self):
+        aula, organs = fx("fvg_aula.html"), fx("fvg_organi.html")
+        rows = it.parse_fvg_rows(aula)
+        self.assertEqual((rows[0][0], rows[0][1]), ("2026-12-10", ["Seduta 205 Ore 14:30", "CONSIGLIO REGIONALE"]))
+        self.assertTrue(rows[0][2].endswith("agenda/%5B20261210_135200%5D_587902.pdf"))
+        form = it.fvg_year(aula, 2026)
+        self.assertEqual((form["__VIEWSTATE"], form[it.FVG_FIELD + "ddlLegislatura"],
+                          form[it.FVG_FIELD + "ddlAnno"]), ("abc=", "786390", "2026"))
+        self.assertIsNone(it.fvg_year(aula, 2027))          # not offered yet: asking answers an error
+        pages = {it.FVG_AULA: aula, it.FVG_ORGANS: organs}
+        for _, _, pdf in rows + it.parse_fvg_rows(organs):
+            pages[pdf] = fx("fvg_odg_aula.txt" if (_, pdf) in [(r[1], r[2]) for r in rows] else "fvg_odg_comm.txt")
+        with mock.patch.object(it, "pdf_text", lambda b: b.decode("utf-8")):
+            r = it.read_fvg(FakeClient(pages), ra.Ctx("2026-12-11", "2027-02-05"))
+        self.assertEqual((r.gaps, r.units), ([], [ra.window("2026-12-11", "2027-02-05")]))
+        self.assertEqual([(i["dated"], i["item_time"], i["body"], i["business"]) for i in r.items],
+                         [("2026-12-15", "10:00", "III Commissione permanente",
+                           "Audizione delle prime firmatarie della petizione n. 24 (La Carnia e l’Alto Friuli "
+                           "per la chirurgia senologica a Tolmezzo)"),
+                          ("2026-12-15", "10:00", "III Commissione permanente", "Esame della petizione n. 24")])
+
+    def test_friuli_assembly_orders_and_gaps(self):
+        acts = it.parse_fvg_odg(fx("fvg_odg_aula.txt"))
+        self.assertEqual(acts[-1], ("Bilancio di previsione per gli anni 2027-2029", "n. 105"))
+        self.assertEqual(len(acts), 4)
+        # no year given and no committees: this month's sittings stand, with gaps
+        class Refuses(FakeClient):
+            def post_form(self, *a, **k):
+                return ""
+        with mock.patch.object(it, "pdf_text", lambda b: None):
+            r = it.read_fvg(Refuses({it.FVG_AULA: fx("fvg_aula.html")}), ra.Ctx("2026-12-10", "2026-12-31"))
+        self.assertEqual(len(r.gaps), 4)                    # year, committees, two orders of the day
+        self.assertEqual([i["item_time"] for i in r.items], ["14:30", "10:00"])
+        self.assertTrue(all(u[0] == "meeting" for u in r.units))
+
     def test_puglia(self):
         base = it.PUG
         pages = {base + "odg": fx("pug_odg.html"), base + "comm/odg": fx("pug_comm.html"),

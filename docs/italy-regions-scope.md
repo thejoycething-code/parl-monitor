@@ -8,8 +8,8 @@ from the council's bill app, which answers the UK, and its forward agenda
 through the Italian in-country route (docs/geo-routes.md), so seven
 councils are read. Later the same day: Sardegna too (section "Sardegna"
 below), whose real site answers the UK; and on 11 December Piemonte's bills
-(section "Piemonte"), so nine, and Puglia and Basilicata (sections below), so
-eleven.
+(section "Piemonte"), so nine, and Puglia, Basilicata and Friuli Venezia
+Giulia (sections below), so twelve.
 
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
@@ -74,7 +74,7 @@ and then by source quality.
 | 12 | Liguria | 1.5 | the council's pages inside regione.liguria.it (Joomla), atom/rss of the council's home page | HTML, feed of news | no robots.txt (404) | yes | Not built: the feed is news; the acts pages were not reduced to a list |
 | 13 | **Marche** | 1.48 | consiglio.marche.it iter degli atti, PdL index of the XII legislature (10 a page, with "Esito") | HTML (Latin-1) | no robots.txt (404) | yes | **BUILT** |
 | 14 | **Abruzzo** | 1.27 | iter.crabruzzo.it/crabiterfo ("Progetti di legge", linked from the council's site): "Ricerca per Legislatura - Anno", asked by GET per half-year, 25 a page | HTML (Struts) | none (404) | the bill app yes; consiglio.regione.abruzzo.it only through the Italian route (10 December 2026) | **BUILT 10 December 2026** (below) |
-| 15 | Friuli Venezia Giulia | 1.19 | consiglio.regione.fvg.it/cms/leggi/IterLeggiRicerca.aspx | ASP.NET form | disallows /pagine/attivita/ and others | yes | Not built: a postback form |
+| 15 | **Friuli Venezia Giulia** | 1.19 | consiglio.regione.fvg.it/pagineinterne/Portale: bills, motions, convocations | ASP.NET forms | not obeyed since 7 December 2026 | yes | **BUILT** 11 December 2026 |
 | 16a | **Provincia autonoma di Trento** | 0.54 | consiglio.provincia.tn.it/open_data/{DDL,MOZ,ODG,PET,INR}_opendata.xml | XML, rebuilt nightly | disallows `/opendata/` (not `/open_data/`) and `/normattiva/` | yes | **BUILT** (DDL, MOZ, ODG, PET; questions not read) |
 | 16b | Provincia autonoma di Bolzano (Südtiroler Landtag) | 0.53 | consiglio-bz.org | JavaScript app | allows | yes | Not built: nothing without running its JavaScript; German first |
 | 16c | Trentino-Alto Adige (regional council) | 1.08 | consiglio.regione.taa.it | HTML | disallows `/api/` | yes | Not built: few powers (the provinces legislate on our ground) |
@@ -381,8 +381,29 @@ store and on the 958 acts of the 12 October regional archive:
   government bills and 158 motions, newest of 3 December; no sitting
   convened ahead (the last was 1 December).
 
+## Friuli Venezia Giulia (built 11 December 2026)
+
+- **Source**: `www.consiglio.regione.fvg.it/pagineinterne/Portale/`, which
+  answers the UK. (The old `IterLeggiRicerca.aspx` address under `/cms/` is
+  a 404; `/cms/leggi/iter.html` leads to the new one.)
+- **Bills**: one press of the search answers the legislature, whole titles
+  included; the read checks its rows against the count the page prints. A
+  list does not say a bill's stage, but the search takes one, so each of
+  eighteen stages is asked for. Dates, committees and own addresses are on
+  a bill's own page only: the eight newest are opened. Bills for the
+  national Parliament have numbers of their own (`fvg/XIII/pln-N`).
+- **Motions**: the same kind of search, one per outcome, dated, with titles
+  cut at about 100 characters and no address of their own. Orders of the
+  day (942) are not read: nearly all hang on a bill.
+- **Agenda**: the Assembly's sittings a year at a time (the form wants its
+  own session cookie back) and the committees' page, each with its order
+  of the day's PDF. Without pypdf a sitting is listed with no business.
+- Live reads of 11 December 2026 (laptop, nothing stored): 123 bills and
+  245 motions, the counts the council prints, newest of 10 December; one
+  committee sitting ahead.
+
 1. **Order for the next councils.** Feasible with more work: Lazio and
-   Toscana (HTML, find the list), Calabria and FVG (search forms), the Aula
+   Toscana (HTML, find the list), Calabria (search form), the Aula
    agendas of Sicilia, Marche and Calabria (a regional week ahead). Each is a
    reader in `tools/it_regions.py`.
 2. **The blocked** (Veneto's Akamai refusal; Molise's certificate; Puglia,
@@ -424,6 +445,7 @@ robots.txt asked for every request. Codes follow `tools/it_regions.py`
 | sar | Sardegna (10 December 2026) | `www.consregsardegna.it/xvii-legislatura/lavori/assemblea/convocazioni/` (every convocation of the legislature, newest first) and `/xvii-legislatura/lavori/commissioni/convocazioni/` with the weekly pages it lists (`/convocazione/xvii-legislatura-convocazione-settimanale-14-19-dicembre-2026/`, one panel per committee) | HTML (WordPress) | as convened (to 17 December on 10 December) | allowed (only `/wp-admin/` disallowed) | 7 sittings, 17 items |
 | pug | Puglia (11 December 2026) | `giac.consiglio.puglia.it/web/odg` and `/web/comm/odg`, then each sitting's `/doc/N` | HTML | as convened (14 December on 11 December) | not obeyed | 7 sittings, 22 items |
 | bas | Basilicata (11 December 2026) | `atticonsiglio.consiglio.basilicata.it/AD_Elenco_Atti_Segreteria_Commissioni?uff=segreteria&tipo=CON&leg=XII`, each convocation to come opened | ASP.NET form | as convened | not obeyed | 0 sittings (1 when read as of 25 November) |
+| fvg | Friuli Venezia Giulia (11 December 2026) | `consiglio.regione.fvg.it/pagineinterne/Portale/Attivita/AgendaConsiglio.aspx` (a year's Assembly sittings) and `CalendarioAltriOrgani.aspx` (committees), with each order of the day's PDF | form + PDF | as convened (15 December on 11 December) | not obeyed | 1 sitting, 2 items (8 and 25 as read for 3 December) |
 | lom | Lombardia (11 December 2026) | `www.consiglio.regione.lombardia.it/wps/portal/crl/home/attivita/lavori-dell-assemblea/agenda`, then the meeting search that page's calendar asks (its address is in the page, signed by the portal, so built afresh each run); the order of the day's PDF where there is one | JSON + PDF (pypdf) | as convened (17 December on 11 December) | not obeyed | 2 meetings ahead, neither with an order of the day yet; the week of 7 December gave 9. Some listed PDFs answer 404: the meeting is kept without items |
 
 Not read, with what was tried:
@@ -439,9 +461,6 @@ Not read, with what was tried:
   app (acta.alumbria.it) with no server-rendered list, and the home page
   shows only the next four days' events. A later pass could read that
   widget or ask for the app's API.
-- **fvg Friuli Venezia Giulia: no route.** The home redirects to a 404 for
-  our client; the acts are an ASP.NET postback form; robots.txt disallows
-  `/pagine/attivita/`.
 - **bz Bolzano: no route.** consiglio-bz.org is a 3.6 KB JavaScript shell;
   its data API was not probed (German and Italian; would need
   taxonomy-atch as well as taxonomy-it).

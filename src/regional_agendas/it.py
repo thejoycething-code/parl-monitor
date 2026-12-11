@@ -51,8 +51,8 @@ Routes read (each probed live on 16 October 2026, robots.txt asked):
          settimanale 14-19 dicembre 2026', one panel per committee, newest
          notice first). A notice that moves, cancels or adds to a sitting
          is applied to the one it names.
-    lom  Lombardia, pug Puglia, bas Basilicata (11 December 2026): see each
-         reader below.
+    lom  Lombardia, pug Puglia, bas Basilicata, fvg Friuli Venezia Giulia
+         (11 December 2026): see each reader below.
 
 Every other council is declared with what was tried (status no-route or
 blocked). Classification: taxonomy-it for it; Bolzano would need German.
@@ -78,7 +78,7 @@ THROTTLES = {"www.cr.campania.it": 10.0, "www.consiglio.regione.lazio.it": 1.5,
              "www.consiglio.provincia.tn.it": 1.5, "www.consiglioregionale.calabria.it": 1.5,
              "www.consiglio.regione.abruzzo.it": 10.0, "www.consregsardegna.it": 1.5,
              "giac.consiglio.puglia.it": 1.5, "atticonsiglio.consiglio.basilicata.it": 1.5,
-             "www.consiglio.regione.lombardia.it": 2.0}
+             "www.consiglio.regione.lombardia.it": 2.0, "www.consiglio.regione.fvg.it": 1.5}
 HTML = {"Accept": "text/html"}
 MAX_MEETINGS = 30
 
@@ -1187,6 +1187,115 @@ def read_bas(client, ctx):
                          note="{0} sitting(s) convened".format(len(items)), gaps=gaps)
 
 
+# --- Friuli Venezia Giulia ---------------------------------------------------------------------
+# Two pages of convocations (11 December 2026), each row with its order of
+# the day's PDF: the Assembly's, a form that answers a year at a time, and
+# the committees', newest first. The form wants back the session cookie its
+# page set, as any browser sends it.
+
+FVG = "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/Attivita/"
+FVG_AULA = FVG + "AgendaConsiglio.aspx"
+FVG_ORGANS = FVG + "CalendarioAltriOrgani.aspx"
+FVG_FIELD = "ctl00$ContentPlaceHolder1$"
+
+
+def fvg_year(page, year):
+    """The form's fields that ask for the whole of a year; None when the
+    page does not offer it (asking anyway answers an error)."""
+    if 'value="{0}"'.format(year) not in (page or ""):
+        return None
+    out = {}
+    for tag in re.findall(r"<input[^>]*>", page):
+        name, value = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+        if name and re.search(r'type="(?:hidden|text)"', tag):
+            out[name.group(1)] = _html.unescape(value.group(1)) if value else ""
+    leg = re.search(r'ddlLegislatura".*?<option[^>]*value="(\d+)"', page, re.S)
+    out.update({"__EVENTTARGET": "", "__EVENTARGUMENT": "",
+                FVG_FIELD + "ddlLegislatura": leg.group(1) if leg else "", FVG_FIELD + "ddlMese": "",
+                FVG_FIELD + "ddlAnno": str(year), FVG_FIELD + "btnPetizioni": "ricerca"})
+    return out
+
+
+def parse_fvg_rows(page):
+    """[(date, lines of the convocation, PDF address or None)]."""
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", re.S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        day = re.match(r"\s*(\d\d)[.-](\d\d)[.-](\d{4})\s*$", cells[0]) if len(cells) > 2 else None
+        if not day:
+            continue
+        lines = [ra.one_line(_html.unescape(re.sub(r"<[^>]+>", " ", p))) for p in re.split(r"<br\s*/?>", cells[1])]
+        pdf = re.search(r"href='([^']+\.pdf)'", cells[2])
+        out.append(("-".join(reversed(day.groups())), [x for x in lines if x],
+                    pdf.group(1).replace("[", "%5B").replace("]", "%5D") if pdf else None))
+    return out
+
+
+def parse_fvg_odg(text):
+    """[(business, reference or None)] of an order of the day: the Assembly's
+    names each act between << >>, a committee's numbers its points."""
+    t = (text or "").replace("\xa0", " ")
+    start = re.search(r"ordine\s+del\s+giorno\s*:?", t, re.I)
+    t = t[start.end():] if start else ""
+    acts = re.findall(r"<<(.*?)>>(?:\s*\((\d[\w-]*)\))?", t, re.S)
+    if acts:
+        return [(ra.one_line(b), "n. " + n if n else None) for b, n in acts]
+    t = re.split(r"IL SEGRETARIO|IL PRESIDENTE|Distinti saluti|Cordiali saluti", t)[0]
+    return [(ra.one_line(p).rstrip(" ;."), None)
+            for p in re.findall(r"(?ms)^\s*\d{1,2}\.\s+(.*?)(?=^\s*\d{1,2}\.\s|\Z)", t) if ra.one_line(p)]
+
+
+def read_fvg(client, ctx):
+    items, gaps, read, rows = [], [], [], []
+    start = _text(client, FVG_AULA, "fvg-aula")
+    cookies = "; ".join(c.split(";", 1)[0] for c in getattr(client, "last_set_cookies", None) or [])
+    for year in range(int(ctx.today[:4]), int(ctx.until[:4]) + 1):
+        form = fvg_year(start, year)
+        if form:
+            rows += parse_fvg_rows(client.post_form(FVG_AULA, form, _feed(), "fvg-aula-{0}".format(year),
+                                                    archive=True, headers={"Cookie": cookies} if cookies else None))
+    if not rows:                          # the page as it opens: this month's
+        rows = parse_fvg_rows(start)
+        gaps.append("Friuli Venezia Giulia Assembly: the year not given, this month's sittings only")
+    try:
+        organs = parse_fvg_rows(_text(client, FVG_ORGANS, "fvg-organi"))
+        if not organs:
+            gaps.append("Friuli Venezia Giulia committees: no sitting on the page")
+        rows += organs
+    except FetchError as e:
+        gaps.append("Friuli Venezia Giulia committees not read: {0}".format(str(e)[:120]))
+    for date, lines, pdf in rows:
+        if not ctx.in_window(date) or len(lines) < 2 or \
+                re.search(r"annullat|rinviat|sconvocat", " ".join(lines), re.I):
+            continue
+        tm = re.search(r"ore:?\s*(\d{1,2})[.:](\d\d)", lines[0], re.I)
+        aula = lines[1] == "CONSIGLIO REGIONALE"
+        body = "Consiglio regionale" if aula else re.sub(
+            r"COMMISSIONE PERMANENTE( INTEGRATA)?", lambda m: "Commissione permanente" + (m.group(1) or "").lower(), lines[1])
+        mid = "fvg-" + (re.search(r"([\d_]+)\.pdf$", pdf).group(1).strip("_") if pdf and re.search(r"\d\.pdf$", pdf)
+                        else date + "-" + ra.slug(lines[1], 20))
+        mid += "-" + date
+        acts = []
+        if pdf and ctx.out_of_time():
+            gaps.append("Friuli Venezia Giulia {0} {1}: time budget spent".format(body, date))
+            continue
+        if pdf:
+            try:
+                acts = parse_fvg_odg(pdf_text(client.get_bytes(pdf, _feed(), mid)))
+            except FetchError as e:
+                gaps.append("Friuli Venezia Giulia order of the day {0} not read: {1}".format(date, str(e)[:120]))
+        read.append(mid)
+        url = pdf or (FVG_AULA if aula else FVG_ORGANS)
+        time = "{0}:{1}".format(*tm.groups()) if tm else None
+        detail = ra.one_line(" ".join([lines[0]] + lines[2:]))
+        for n, (business, ref) in enumerate(acts or [("", None)], 1):
+            items.append(ra.item(date, business, body, time, n, mid, detail, ref, url))
+    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)] if not gaps else
+                         [ra.meeting(m) for m in read],
+                         source="consiglio.regione.fvg.it convocations (Assembly, committees) + PDFs",
+                         note="{0} sitting(s) convened".format(len(read)), gaps=gaps)
+
+
 # --- Lombardia --------------------------------------------------------------------------------
 # The calendar of sittings (11 December 2026). The 'agenda' page asks the
 # portal's own search for the meetings between two instants (agenda.js) and
@@ -1314,10 +1423,7 @@ REGIONS = {
                           "no agenda list"),
     "mar": ra.region("Marche", reader=read_mar),
     "abr": ra.region("Abruzzo", reader=read_abr),
-    "fvg": ra.region("Friuli Venezia Giulia", status="no-route",
-                     note="consiglio.regione.fvg.it home redirects to a 404 for our client; "
-                          "its acts are an ASP.NET postback form and robots.txt disallows "
-                          "/pagine/attivita/; no agenda feed found"),
+    "fvg": ra.region("Friuli Venezia Giulia", reader=read_fvg),
     "tn": ra.region("Provincia autonoma di Trento", reader=read_tn),
     # The data API probed 23 October 2026 (Chris, 'source the data where we
     # are short'): the shell's script (shp.js) reads the sitting calendar
