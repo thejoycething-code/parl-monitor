@@ -111,7 +111,7 @@ HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": 
           "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
-          "us-id-house": "Idaho House of Representatives",
+          "us-id-house": "Idaho House of Representatives", "us-id-sen": "Idaho Senate",
           "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
           "us-me-house": "Maine House of Representatives",
           "us-me-sen": "Maine Senate",
@@ -528,12 +528,12 @@ def nj_sitting(cc, day, get):
 
 # --- Idaho: the list and the recordings (one MP4 a day) through GitHub; heard an hour at a time ------------------
 
-ID = "https://lso.legislature.idaho.gov/MediaArchive/ShowCommitteeOrMedia.do?year=%d&category=House%%20Chambers"
-BY_HOUR = {"us-id-house"}       # an hour's sound takes a GitHub runner 13 minutes
+ID = "https://lso.legislature.idaho.gov/MediaArchive/ShowCommitteeOrMedia.do?year=%d&category=%s%%20Chambers"
+BY_HOUR = {"us-id-house", "us-id-sen"}      # an hour's sound takes a GitHub runner 13 minutes
 
 
-def id_sitting(day, get):
-    url = ID % day.year
+def id_sitting(cc, day, get):
+    url = ID % (day.year, "Senate" if cc == "us-id-sen" else "House")
     page = _relayed([url], "", get)(url)
     out = []
     for row in re.findall(r"(?s)<tr>.*?</tr>", page):
@@ -580,8 +580,8 @@ def sitting(cc, day, get=_get):
         return ne_sitting(day, get)
     if cc in NJ_FLOOR:
         return nj_sitting(cc, day, get)
-    if cc == "us-id-house":
-        return id_sitting(day, get)
+    if cc in BY_HOUR:
+        return id_sitting(cc, day, get)
     raise KeyError(cc)
 
 

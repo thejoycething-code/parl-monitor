@@ -92,6 +92,8 @@ No route is needed for these any more (11 December 2026): Valle d'Aosta's acts d
 wdd.consiglio.vda.it, which answers the UK; the Balearic parliament's agenda comes from its own YouTube channel
 and its bills from the monthly bulletin at www.cepc.gob.es (src: tools/es_regions.py, `boparl`), which also covers
 Madrid, Galicia, Navarra, Murcia, Extremadura, Asturias, Aragón, Cataluña and both Castillas a month at a time.
+The Mexican Chamber (gaceta and sitl.diputados.gob.mx) timed out through a working Mexican exit at 09:00 on 11
+December 2026; the Mexico weekly asks again by itself.
 Sicilia's dati.ars.sicilia.it answers, but its database is stopped: a fault, not a block.
 
 ## US-only sites that answer GitHub (11 December 2026)
@@ -108,7 +110,8 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
   (insession.idaho.gov) to GitHub. An hour's sitting takes the runner 13 minutes, so one hour is heard per request:
   the first, or the one asked for ("hour 2"). Keep it to one or two requests a day (60 Actions minutes in all).
   The chair calls members by seat ("Good lady from 18"): src/us_places.py. The archive asks not to be used for
-  political purposes: the clip carries that warning. The Senate isn't wired.
+  political purposes: the clip carries that warning. **The Senate** is wired the same way: the same archive, its
+  chair gives names ("Senator Cook, you have the floor"), and 20 minutes of sound took the runner a minute.
 - **Oregon**: wired without the relay. Chris approved the Invintus player's key on 11 December 2026, as for
   Washington; the Legislature's event list and recordings there answer the UK (`src/us_floor_video.py`).
 - **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as

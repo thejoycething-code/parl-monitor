@@ -5,6 +5,9 @@
   * Wisconsin's two houses: "Senator from the 32nd. Well, thank you, Madam President."; "Representative from the 61st."
   * Idaho's House: "Good lady from 18. Thank you, Mr. Speaker."; "Gentleman 22. Mr. Speaker, ..."
 
+Idaho's Senate is here too, though its chair gives names ("Senator Cook, you have the floor"): the roster settles the
+ones misheard ("Senator Anthony" is Anthon), and a vote being called or explained ends a turn.
+
 config/us_places.json (tools/us_places.py) says who answers to each place on a day. A call that fits one member is
 theirs. One that fits several ("lady from Jackson": ten or so) is never guessed at: the times of those turns are
 given instead, for the one wanted to be sent back.
@@ -19,7 +22,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLACES = os.path.join(ROOT, "config", "us_places.json")
-HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house", "us-wi-sen", "us-wi-asm", "us-wi-house"}
+HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house", "us-id-sen", "us-wi-sen", "us-wi-asm", "us-wi-house"}
 ROSTER = {"us-wi-house": "us-wi-asm"}       # the Assembly, asked for as "the House"
 LONGEST, OPEN_END, OPENS = 1800, 600, 14
 
@@ -30,6 +33,9 @@ ORDINALS = {w: i + 1 for i, w in enumerate(
 MAN = {"gentleman", "gentlemen", "jentleman", "gentle", "german", "jump", "john", "joan", "june", "job", "joe"}
 WOMAN = {"lady", "ladies", "gentlewoman", "gentlelady", "late"}
 ENDS = (("further", "discussion"), ("further", "debate"), ("all", "those", "in", "favor"))
+ENDS_ID_SEN = ENDS + (("call", "the", "roll"), ("votes", "aye"), ("votes", "yes"), ("votes", "no"), ("votes", "nay"),
+                      ("60", "seconds", "60"), ("sixty", "seconds", "sixty"))
+NAMED = {"debate", "recognized", "floor"}   # what Idaho's President says after a senator's name
 ADDRESS = ("mr speaker", "madam speaker", "mr president", "madam president", "thank you speaker")
 
 
@@ -77,6 +83,13 @@ def calls(words, cc):
             if title and _number(_t(words, k)) and _opens(words, k + 1):
                 out.append((i, k + 1, {"title": title, "seat": _number(_t(words, k))}))
             continue
+        if cc == "us-id-sen":
+            if w == "senator" and "thank" not in (_t(words, i - 1), _t(words, i - 2)) and _t(words, i - 1) != "this":
+                n = 2 if _t(words, i + 1) in ("den", "van", "ward") else 1
+                after = [_t(words, j) for j in range(i + 1 + n, i + 7 + n)]
+                if NAMED & set(after) or _opens(words, i + 1 + n, 5):
+                    out.append((i, i + 1 + n, {"named": "".join(_t(words, j) for j in range(i + 1, i + 1 + n))}))
+            continue
         if _t(words, i + 1) != "from":
             continue
         k = i + 3 if _t(words, i + 2) == "the" else i + 2
@@ -109,6 +122,10 @@ def who(cc, call, roster):
     """The members a call fits."""
     if cc == "us-id-house" or cc.startswith("us-wi-"):
         got = [r for r in roster if re.sub(r"\D", "", r["seat"]) == call["seat"]]
+    elif cc == "us-id-sen":
+        near = {r["name"]: difflib.SequenceMatcher(None, _whole_surname(r["name"]), call["named"]).ratio() for r in roster}
+        best = max(near.values(), default=0)
+        got = [r for r in roster if best >= 0.8 and near[r["name"]] >= best - 0.05]
     elif cc == "us-wv-sen":
         got = [r for r in roster if r["seat"] == call["seat"]] if call["seat"] else \
               [r for r in roster if any(_like(call["place"], p) for p in _places_of(r))]
@@ -131,6 +148,12 @@ def _surname(name):
     return re.sub(r"[^a-z]", "", ev.fold(re.sub(r",? (jr|sr|ii|iii)\.?$", "", name, flags=re.I)).split()[-1])
 
 
+def _whole_surname(name):
+    """"Lori Den Hartog" -> "denhartog"; "Janie Ward-Engelking" -> "wardengelking"."""
+    parts = name.replace("-", " ").split()
+    return _surname(name) if len(parts) < 3 else re.sub(r"[^a-z]", "", "".join(parts[1:]).lower())
+
+
 def find(roster, name):
     """The one member the name (or the surname alone) fits, or None."""
     from src import esr_members as esm
@@ -145,7 +168,7 @@ def turns(words, cc, member, day, roster=None):
     """(the member's turns, turns that may be theirs or another's)."""
     roster = members(cc, day) if roster is None else roster
     got = calls(words, cc)
-    ends = [k for k in range(len(words)) for e in ENDS if all(_t(words, k + j) == w for j, w in enumerate(e))]
+    ends = [k for k in range(len(words)) for e in (ENDS_ID_SEN if cc == "us-id-sen" else ENDS) if all(_t(words, k + j) == w for j, w in enumerate(e))]
     sure, perhaps = [], []
     for n, (_i, after, call) in enumerate(got):
         fits = who(cc, call, roster)

@@ -3214,7 +3214,12 @@ us-id-sen:
   name: Idaho Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  advocacy: banned
+  advocacy_quote: 'for "personal, educational or research purposes only" and not "commercial or political purposes"'
+  host: the Legislature's Media Archive (lso.legislature.idaho.gov, insession.idaho.gov), US only and read through
+    GitHub (src/us_relay.py), an hour of a sitting at a time; heard on the Mini on request and found by the name
+    the chair calls (src/us_floor_video.py, src/us_places.py)
   credit: 'Source: Idaho Senate'
   post_credit: 'Video: Idaho Senate'
   logo: true
