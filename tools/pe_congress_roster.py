@@ -276,8 +276,54 @@ def roster_index(conn, period):
     return out
 
 
+# A name the register and the vote records print too differently to compare:
+# Gladys Echaíz Ramos, viuda de Núñez Izaga, is 'Echaíz de Núñez Izaga' in one
+# and 'Echaíz Ramos Vda de Núñez' in the other.
+ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"}}
+NEAR = 3        # letters a misread name may differ by ...
+CLEAR = 4       # ... when the next member is at least this many further off
+
+
+def _distance(a, b):
+    """Levenshtein."""
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        new = [i]
+        for j, y in enumerate(b, 1):
+            new.append(min(row[j] + 1, new[-1] + 1, row[j - 1] + (x != y)))
+        row = new
+    return row[-1]
+
+
+def _read(text):
+    """_key, with the V Tesseract reads as 'VW' or 'WV' put back."""
+    return _key(text).replace("VV", "V")
+
+
+def resolve_near(members, name_raw):
+    """The member a misread name can only be ('HETIDINGER BALLESTEROS, MNELCY'
+    is Heidinger Ballesteros, Nelcy): at most NEAR letters off, with every other
+    member of that Congress CLEAR letters further. None otherwise."""
+    s, _, g = (name_raw or "").partition(",")
+    s, g = _read(s), _read(g)
+    if len(s) < 8 or len(g) < 3:
+        return None
+    n, found = len(g.split()), []
+    for m in members:
+        mg = _read(m[2]).split()
+        found.append((_distance(s, _read(m[1])) + min(
+            _distance(g, " ".join(mg[:n])), _distance(g, " ".join(mg))), m[0]))
+    found.sort()
+    if found and found[0][0] <= NEAR and (
+            len(found) == 1 or found[1][0] >= found[0][0] + CLEAR):
+        return found[0][1]
+    return None
+
+
 def relink(conn, period):
-    """Link the period's unlinked SICR votes; (linked, still unlinked names)."""
+    """Link the period's unlinked SICR votes; (linked, still unlinked names).
+    Never a second row of one vote to the same member: a misread name's row may
+    stand beside the member's own (10 December 2026)."""
     _, start, end = PERIODS[period]
     members = roster_index(conn, period)
     linked, left = 0, set()
@@ -285,9 +331,17 @@ def relink(conn, period):
         "SELECT v.division_key, v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
         "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.date >= ? AND d.date < ?",
         (start, end)).fetchall()
+    aliases = {a: k for a, k in ALIASES.get(period, {}).items() if any(m[0] == k for m in members)}
+    near = {}
     for key, name in rows:
         mkey = resolve(members, name or "")
-        if mkey:
+        if not mkey:
+            if name not in near:
+                near[name] = resolve_near(members, name) or next(
+                    (k for a, k in aliases.items() if _key(name).startswith(a)), None)
+            mkey = near[name]
+        if mkey and not conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND member_key=? "
+                                     "LIMIT 1", (key, mkey)).fetchone():
             conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? "
                          "AND member_key IS NULL", (mkey, key, name))
             linked += 1
