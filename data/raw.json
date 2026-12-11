@@ -6179,7 +6179,7 @@
       "sha256": "22b33600871f229ff3ee9858e7f2518e8f93184dff8b617b50470eae7861b45e"
     },
     "2026-12-11": {
-      "bytes": 241655171,
+      "bytes": 935672327,
       "feeds": [
         "at-ris",
         "au-agenda",
@@ -6197,6 +6197,7 @@
         "committees",
         "es-pq-answers",
         "es-senado",
+        "esr-chamber",
         "esr-members",
         "hu-wapi",
         "ie-amendment-text",
@@ -6218,13 +6219,13 @@
         "uk-bills-history",
         "us-division-brief",
         "us-record",
-        "us-senate-record",
-        "whatson"
+        "us-senate-record"
       ],
-      "files": 7748,
+      "files": 9336,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-12-11T07:10:36Z",
-      "sha256": "4bd2004b3e0fc7994d2d1162905a43ca6a6cbdc750cbfee285a60e18cdf717ea"
+      "published_utc": "2026-12-11T07:13:07Z",
+      "sha256": "9596406c05f8fe21b19495619563475b248cf34b03bc5d4c89b4a063dca920a7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
