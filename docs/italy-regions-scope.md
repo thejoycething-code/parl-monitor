@@ -416,7 +416,8 @@ store and on the 958 acts of the 12 October regional archive:
   the day it was entered is used. Numbers are the council's running
   "oggetto" numbers. The read checks its count against the one printed.
 - **Not read**: orders of the day (277, nearly all on a bill), questions,
-  and the law a bill became (on the act's own page only).
+  the vote. The law a bill became is on the act's own page, read for the
+  twelve newest adopted bills.
 - Live read of 11 December 2026 (laptop, nothing stored): 551 acts (75
   bills, 476 resolutions), newest of 9 December, 29 on our ground. Bill
   2663 on assisted suicide was passed on 23 July 2026 and is regional law

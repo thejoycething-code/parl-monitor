@@ -581,7 +581,9 @@ class EmiliaTests(unittest.TestCase):
 
     def client(self, second=None):
         return self.Client([(R.EMR_BASE + "home", ""), (R.EMR_START, ""), (R.EMR_FIRST, fixture("emilia_p1.html")),
-                            (R.EMR_NEXT, fixture("emilia_p2.html") if second is None else second)])
+                            (R.EMR_NEXT, fixture("emilia_p2.html") if second is None else second),
+                            (R.EMR_ACT.format(2663), '<li><a href="x">Legge regionale: n. 10 del 28/07/2026</a></li>'),
+                            (R.EMR_ACT.format(1406), "<li>Votazione elettronica: Approvato.</li>")])
 
     def fetch(self, client):
         with mock.patch.object(R, "EMR_PAGE", 3):
@@ -593,7 +595,7 @@ class EmiliaTests(unittest.TestCase):
         client = self.client()
         acts, gaps = self.fetch(client)
         self.assertEqual(gaps, 0)
-        self.assertEqual(client.sent, [None, "demetra=abc", "demetra=abc", "demetra=abc"])
+        self.assertEqual(client.sent, [None] + ["demetra=abc"] * 5)
         self.assertEqual(sorted(acts), ["emr/XII/pdl-138", "emr/XII/pdl-1406",
                                         "emr/XII/pdl-2663", "emr/XII/pdl-3743", "emr/XII/ris-3838"])
         a = acts["emr/XII/pdl-3743"]
@@ -603,12 +605,24 @@ class EmiliaTests(unittest.TestCase):
         a = acts["emr/XII/pdl-2663"]
         self.assertTrue(a["title"].endswith("in materia di suicidio medicalmente assistito"))
         self.assertEqual((a["presented"], a["status"]), ("2026-06-05", "Concluso con esito positivo"))
+        self.assertEqual((a["law"], a["status_date"]), ("l.r. 10/2026", "2026-07-28"))
+        self.assertEqual((acts["emr/XII/pdl-1406"]["law"], acts["emr/XII/pdl-1406"]["status_date"]), (None, None))
         self.assertTrue(ch._CLOSED.search(a["status"]))
         a = acts["emr/XII/ris-3838"]
         self.assertEqual((a["kind"], a["presented"], a["initiative"], a["status"]),
                          ("RIS", "2026-12-09", "Pulitanò, Marcello, Arletti", "Presentato"))
         self.assertEqual(acts["emr/XII/pdl-1406"]["kind"], "PLN")
         self.assertEqual(acts["emr/XII/pdl-138"]["status"], "In discussione in Assemblea")
+
+    def test_the_law_stays_once_read(self):
+        conn = db.init_db(db.connect(":memory:"))
+        tax = R.filt.load_taxonomy(R.TAXONOMY_IT, country=R.TAXONOMY_COUNTRY)
+        act = self.fetch(self.client())[0]["emr/XII/pdl-2663"]
+        R.store_all(conn, [act], tax, R.empty_watchlist(), "2026-12-11")
+        R.store_all(conn, [dict(act, law=None, status_date=None)], tax, R.empty_watchlist(), "2026-12-18")
+        law, when, areas = conn.execute("SELECT law, status_date, areas FROM it_reg_acts").fetchone()
+        self.assertEqual((law, when), ("l.r. 10/2026", "2026-07-28"))
+        self.assertIn("2", areas)
 
     def test_a_lost_session_is_a_gap(self):
         acts, gaps = self.fetch(self.client(second=fixture("emilia_p1.html")))

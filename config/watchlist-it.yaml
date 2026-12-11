@@ -76,6 +76,14 @@ regional:
                         why: "Liberi Subito in Trento: provincial assisted-suicide procedures; before the competent committee."}
   "pie/XII/pdl-176": {areas: [2],
                       why: "Piemonte: the assisted-dying popular initiative bill; in committee."}
+  "pug/XII/pdl-1": {areas: [2],
+                    why: "Puglia: the popular initiative for regional assisted-suicide procedures and deadlines; in committee."}
+  "pug/XII/pdl-232": {areas: [2],
+                      why: "Puglia: organisation and procedures for access to the end of life (fine vita); in committee."}
+  "pug/XII/pdl-233": {areas: [2],
+                      why: "Puglia: how the regional health service takes on requests for medically assisted death; in committee."}
+  "emr/XII/pdl-2663": {areas: [2],
+                       why: "Emilia-Romagna's assisted-suicide law: voted 23 July 2026, regional law 10 of 28 July 2026."}
   # Bioethics.
   "lom/XII/pdl-212": {areas: [10],
                       why: "Lombardia: fertility preservation and access to freezing reproductive cells (gamete freezing); tabled 2 October 2026."}
