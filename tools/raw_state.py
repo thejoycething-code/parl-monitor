@@ -1351,7 +1351,9 @@ def fill_parts(folder, log=print):
     from this copy, which must hold exactly the published content. Nothing
     published is replaced or deleted: the files no surviving part holds go
     into the missing numbers (a file already there stands in where there are
-    more numbers than files). Returns 0 when the folder is whole again."""
+    more numbers than files). A file only the release holds is unpacked here
+    first, and the sidecar's entry is rewritten to the whole. Returns 0 when
+    the folder is whole again."""
     meta = (origin_sidecar() or {}).get(folder)
     path = os.path.join(RAW, folder)
     if not meta or not os.path.isdir(path):
@@ -1369,6 +1371,8 @@ def fill_parts(folder, log=print):
             got = download_asset(folder, dest) if part == 1 else download_asset(folder, dest, part=part)
             if got:
                 have[part] = tar_files(dest)
+                if any(rel not in files for rel in have[part]):
+                    extract_union(dest, path)
                 os.remove(dest)
             else:
                 lost.append(part)
@@ -1381,12 +1385,13 @@ def fill_parts(folder, log=print):
         union = {}
         for part in sorted(have):
             union.update(have[part])
+        added = set(union) - set(files)
+        files = file_shas(path)
         need = sorted(rel for rel in files if union.get(rel) != files[rel])
         # A missing part comes before the surviving ones, which win on a pull.
         late = [rel for rel in need if any(rel in have[p] for p in have if p > lost[0])]
-        if late or set(union) - set(files) or len(plan_parts(path, None, need)) > 1:
-            log("  {0}: {1} file(s) a later part would hide, {2} not here; nothing sent".format(
-                folder, len(late), len(set(union) - set(files))))
+        if late or len(plan_parts(path, None, need)) > 1:
+            log("  {0}: {1} file(s) a later part would hide; nothing sent".format(folder, len(late)))
             return 1
         for i, part in enumerate(lost):
             rels = need if i == 0 and need else [sorted(files)[0]]
@@ -1394,8 +1399,15 @@ def fill_parts(folder, log=print):
             make_tar(path, dest, rels)
             upload_asset(folder, dest, part=part)
             os.remove(dest)
-        log("  {0}: {1} lost part(s) published again, holding {2} file(s)".format(
-            folder, len(lost), len(need)))
+        if added:
+            side = load_sidecar()
+            digest, n, size = digest_of(files, path)
+            side["folders"][folder] = dict(meta, sha256=digest, files=n, bytes=size,
+                                           feeds=folder_feeds(path))
+            write_sidecar(side)
+            _hold(folder, digest)
+        log("  {0}: {1} lost part(s) published again, holding {2} file(s); {3} file(s) only the "
+            "release had unpacked here".format(folder, len(lost), len(need), len(added)))
         return 0
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

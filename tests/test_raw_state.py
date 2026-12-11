@@ -835,6 +835,17 @@ class LostPartTests(RawReleaseFixture):
         self.assertEqual(self.deleted, [])
         self.assertEqual(self.whole(), self.side["folders"][self.DAY]["sha256"])
 
+    def test_a_file_only_the_release_has_joins_this_copy(self):
+        self.republish(lambda n: [n])
+        day = os.path.join(self.raw, self.DAY)
+        os.remove(os.path.join(day, "late{0}.gz".format(self.side["folders"][self.DAY]["parts"])))
+        short = rs.folder_digest(day)[0]
+        self.side["folders"][self.DAY]["sha256"] = short
+        self.assertEqual(rs.fill_parts(self.DAY, log=lambda *a: None), 0)
+        entry = self.side["folders"][self.DAY]
+        self.assertNotEqual(entry["sha256"], short)
+        self.assertEqual(self.whole(), entry["sha256"])
+
     def test_a_copy_that_is_not_the_published_content_sends_nothing(self):
         self.republish(lambda n: [n])
         kept = dict(self.store)
