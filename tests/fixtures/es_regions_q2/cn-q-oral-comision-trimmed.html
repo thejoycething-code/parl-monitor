@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: http://ogp.me/ns#">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="version" content="2">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="/static/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="shortcut icon" href="/static/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Parlamento de Canarias">
+  <link rel="manifest" href="/static/site.webmanifest">
+
+  <meta name="description" content="Consulta de iniciativas">
+    <!-- Metas -->
+        
+        
+    <title>Consulta de iniciativas - Parlamento de Canarias</title>
+
+    
+        <!-- Font awesome -->
+        <link href="/static/fontawesome/css/all.min.css" rel="stylesheet">
+        <!-- jQuery -->
+        <link href="/static/css/jquery-ui.min.css" rel="stylesheet">
+        <!-- Bootstrap -->
+        <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Tracer -->
+        
+        <!-- Custom css -->
+        <link href="/static/css/parcan.css" rel="stylesheet">
+        <link href="/static/css/future.css" rel="stylesheet">
+        <link href="/static/css/print.css" rel="stylesheet" media="print">
+        <!-- Read Speaker -->
+        
+            
+        
+
+        
+    
+
+    <!-- Cookie consent -->
+    
+        <link href="/static/components/css/cookie_consent.css" rel="stylesheet">
+    
+
+    
+
+</head>
+<body>
+
+<div class="container">
+    <div class="row hidden-xs">
+        <div class="col-sm-8 col-xs-0">
+            <a href="/" title="Ir a la página principal del Parlamento de Canarias"><img
+                    id="logo" src="/static/art/logo.png" height="64" width="230"
+                    alt="Logo del Parlamento de Canarias"></a>
+        </div>
+
+        <div class="col-sm-4 col-xs-12">
+
+            
+                <form class="navbar-form" role="search" id="search-form" action="/buscar/index.py">
+                    <div class="input-group">
+                        <label class="hidden" for="search-input" id="search-label">Búsqueda en la web</label>
+                        <input id="search-input" type="text" class="form-control pull-right" name="q" tabindex="0"
+                               value=""
+                               placeholder="Texto a buscar" aria-label="Cuadro de búsqueda en la web">
+                        <div class="input-group-btn">
+                            <button id="but1" tabindex="0" type="submit" class="btn btn-default pull-right" aria-label="Buscar">
+                                <span class="fas fa-search"></span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            
+
+        </div>
+    </div>
+</div>
+
+<div id="top-menu" class="navbar navbar-inverse" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" aria-label="Menu" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/" title="Inicio" aria-label="Inicio">
+                <span class="fas fa-home" aria-hidden="true"></span></a>
+        </div>
+        <div class="collapse navbar-collapse">
+
+            <ul class="nav navbar-nav" style="font-size: 85%;">
+                
+                    
+<li><a href="/composicion/">Composición</a></li>
+<li><a href="/actividad/">Actividad</a></li>
+<li><a href="/conozcanos/">Conózcanos</a></li>
+<li><a href="/transparencia/">Transparencia</a></li>
+<li><a href="/participacion/">Participación</a></li>
+
+
+                
+            </ul>
+
+        </div><!--/.nav-collapse -->
+         
+    </div>
+</div>
+
+  
+
+  
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12 col-sm-12" aria-label="Rastro de navegación">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              
+              <li>
+                <a href="/">Inicio</a>
+              </li>
+              
+              <li>
+                <a href="/buscar/index.py">Buscar</a>
+              </li>
+              
+              <li class="active">
+                Consulta de iniciativas
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  
+
+
+
+    
+
+
+
+    
+
+
+<main id="readable">
+    <div class="container">
+        
+            <div id="content" class="row">
+                <div class="col-sm-12">
+                    <header>
+                        
+                            <h1 class="titulo">
+                                Consulta de iniciativas
+                                
+                            </h1>
+                        
+                    </header>
+                </div>
+
+
+                <div class="col-sm-8">
+                    
+                        <section aria-label="Formulario de Consulta">
+<div class="no-print">
+<form class="form" action="/iniciativas/index.py" method="POST">
+<table class="table" >
+<caption class="FORM">Criterios de búsqueda</caption>
+<tr>
+<th class="FORM">
+<label for="select_legis">Legislatura</label>
+
+</th>
+<td>
+<select name="LEGIS" id="select_legis" class="form-control">
+<option value="11" selected>XI Legislatura (2023 - )</option>
+<option value="10">X Legislatura (2019 - 2023)</option>
+<option value="9">IX Legislatura (2015 - 2019)</option>
+<option value="8">VIII Legislatura (2011 - 2015)</option>
+<option value="7">VII Legislatura (2007 - 2011)</option>
+<option value="6">VI Legislatura (2003 - 2007)</option>
+<option value="5">V Legislatura (1999 - 2003)</option>
+<option value="4">IV Legislatura (1995 - 1999)</option>
+<option value="0">Todas</option>
+</select>
+</td>
+</tr>
+<tr>
+<th class="FORM">
+<label for="select_tipo"><a href="/iniciativas/tipos.py" target="_top"><span class="negrita">Tipo de Iniciativa</span></a></label>
+
+</th>
+<td>
+<select name="TIPO" id="select_tipo" class="form-control" style="width: 100%;">
+<option value="">Todos</option>
+<option value="AGAP">ACTIVIDAD PARLAMENTARIA (AGAP)</option>
+<option value="ADCI">AUTORIZACIÓN DE DELEGACIÓN DE COMPETENCIAS A CABILDOS INSULARES (ADCI)</option>
+<option value="AGCE">COMISIONES DE ESTUDIO (AGCE)</option>
+<option value="AGIV">COMISIONES DE INVESTIGACIÓN (AGIV)</option>
+<option value="C">COMPARECENCIAS (C)</option>
+<option value="C/C">COMPARECENCIAS EN COMISIÓN (C/C)</option>
+<option value="C/P">COMPARECENCIAS EN PLENO (C/P)</option>
+<option value="CG">COMUNICACIONES DEL GOBIERNO (CG)</option>
+<option value="CP">CONSULTAS POPULARES (CP)</option>
+<option value="CSUE">CONSULTAS/INICIATIVAS LEGISLATIVAS EUROPEAS (CSUE)</option>
+<option value="C/CA">CONVENIOS CON OTRAS COMUNIDADES AUTÓNOMAS (C/CA)</option>
+<option value="CMAP">CRITERIOS SOBRE ASUNTOS PARLAMENTARIOS (CMAP)</option>
+<option value="AGCI">CUESTIONES DE INCONSTITUCIONALIDAD (AGCI)</option>
+<option value="ACC">DE LA AUDIENCIA DE CUENTAS DE CANARIAS (ACC)</option>
+<option value="CMUE">DE LA COMISIÓN MIXTA PARA LA UNIÓN EUROPEA (CMUE)</option>
+<option value="FCAC">DE LA FISCALÍA DE LA COMUNIDAD AUTÓNOMA DE CANARIAS (FCAC)</option>
+<option value="JEC">DE LA JUNTA ELECTORAL DE CANARIAS (JEC)</option>
+<option value="COM">DE LAS COMISIONES (COM)</option>
+<option value="PON">DE LAS PONENCIAS (PON)</option>
+<option value="AYTO">DE LOS AYUNTAMIENTOS (AYTO)</option>
+<option value="CCII">DE LOS CABILDOS INSULARES (CCII)</option>
+<option value="RTVC">DE RADIOTELEVISIÓN CANARIA (RTVC)</option>
+<option value="DGEN">DEBATES GENERALES SOBRE EL ESTADO DE LA NACIONALIDAD (DGEN)</option>
+<option value="DGR">DEBATES GENERALES SOBRE EL ESTADO DE LA REGIÓN (DGR)</option>
+<option value="DI">DECLARACIONES INSTITUCIONALES (DI)</option>
+<option value="DLG">DECRETOS LEGISLATIVOS DEL GOBIERNO (DLG)</option>
+<option value="DL">DECRETOS LEYES DEL GOBIERNO (DL)</option>
+<option value="COND">DEL CONGRESO DE LOS DIPUTADOS (COND)</option>
+<option value="CCC">DEL CONSEJO CONSULTIVO DE CANARIAS (CCC)</option>
+<option value="DCC">DEL DIPUTADO DEL COMÚN (DCC)</option>
+<option value="PLEN">DEL PLENO (PLEN)</option>
+<option value="SEN">DEL SENADO (SEN)</option>
+<option value="TC">DEL TRIBUNAL DE CUENTAS (TC)</option>
+<option value="TSJC">DEL TRIBUNAL SUPERIOR DE JUSTICIA DE CANARIAS (TSJC)</option>
+<option value="DLGC">DELEGACIONES DE COMPETENCIAS (DLGC)</option>
+<option value="DD">DESPLAZAMIENTOS DE DELEGACIONES (DD)</option>
+<option value="EAP">ESCRITOS DE ASOCIACIONES Y PARTICULARES (EAP)</option>
+<option value="ED">ESCRITOS DE DIPUTADOS/AS (ED)</option>
+<option value="EI">ESCRITOS DE INSTITUCIONES (EI)</option>
+<option value="EAC">ESCRITOS DE LA AUDIENCIA DE CUENTAS DE CANARIAS (EAC)</option>
+<option value="EGP">ESCRITOS DE LOS GRUPOS PARLAMENTARIOS (EGP)</option>
+<option value="EG">ESCRITOS DEL GOBIERNO (EG)</option>
+<option value="EV">ESCRITOS VARIOS (EV)</option>
+<option value="IAC">INFORMES DE LA AUDIENCIA DE CUENTAS DE CANARIAS (IAC)</option>
+<option value="IACG">INFORMES DE LA AUDIENCIA DE CUENTAS/CG (IACG)</option>
+<option value="ICTR">INFORMES DEL COMISIONADO DE TRANSP. Y ACCESO A LA INFORMACIÓN PÚBLICA (ICTR)</option>
+<option value="IDC">INFORMES DEL DIPUTADO DEL COMUN (IDC)</option>
+<option value="IG">INFORMES DEL GOBIERNO (IG)</option>
+<option value="IG/E">INFORMES DEL GOBIERNO DE EVALUACIÓN (IG/E)</option>
+<option value="IAE">INFORMES Y AUDIENCIAS A EMITIR POR EL PARLAMENTO (IAE)</option>
+<option value="IRTV">INFORMES/MEMORIAS DE RTVC (IRTV)</option>
+<option value="I">INTERPELACIONES (I)</option>
+<option value="IR">INTERPRETACIONES DEL REGLAMENTO (IR)</option>
+<option value="MRTV">MANDATOS-MARCO AL ENTE PÚBLICO RTVC (MRTV)</option>
+<option value="MCI">MEMORIAS DE LOS CABILDOS INSULARES (MCI)</option>
+<option value="M">MOCIONES (M)</option>
+<option value="AGND">NOMBRAMIENTOS/DESIGNACIONES (AGND)</option>
+<option value="NGI">NORMAS DE GOBIERNO INTERIOR (NGI)</option>
+<option value="AGOR">ORGANIZACION DEL PARLAMENTO (AGOR)</option>
+<option value="AGOC">OTRAS COMISIONES (AGOC)</option>
+<option value="RO">OTRAS RESOLUCIONES (RO)</option>
+<option value="IG/D">OTROS INFORMES DEL GOBIERNO PARA DEBATE (IG/D)</option>
+<option value="PE">PREGUNTAS CON RESPUESTA POR ESCRITO (PE)</option>
+<option value="P/IP">PREGUNTAS DE INICIATIVA POPULAR (P/IP)</option>
+<option value="PO/C" selected>PREGUNTAS ORALES EN COMISIÓN (PO/C)</option>
+<option value="PO/P">PREGUNTAS ORALES EN PLENO (PO/P)</option>
+<option value="PS">PRESENCIAS DE SENADORES DE LA C.A.C. (PS)</option>
+<option value="PC">PRESENCIAS EN COMISIÓN (PC)</option>
+<option value="PCC">PRESENCIAS Y COMPARECENCIAS EN COMISIÓN (PCC)</option>
+<option value="PPG">PROGRAMAS Y PLANES DEL GOBIERNO (PPG)</option>
+<option value="PPL">PROPOSICIONES DE LEY (PPL)</option>
+<option value="PPLE">PROPOSICIONES DE LEY ANTE LAS CORTES GENERALES (PPLE)</option>
+<option value="PPLP">PROPOSICIONES DE LEY DE INICIATIVA POPULAR (PPLP)</option>
+<option value="PPLA">PROPOSICIONES DE LEY DE LOS AYUNTAMIENTOS (PPLA)</option>
+<option value="PPLC">PROPOSICIONES DE LEY DE LOS CABILDOS INSULARES (PPLC)</option>
+<option value="PNL">PROPOSICIONES NO DE LEY (PNL)</option>
+<option value="PNLC">PROPOSICIONES NO DE LEY EN COMISIÓN (PNLC)</option>
+<option value="PNLP">PROPOSICIONES NO DE LEY EN PLENO (PNLP)</option>
+<option value="PREA">PROPUESTAS DE REFORMA DEL ESTATUTO DE AUTONOMÍA (PREA)</option>
+<option value="PREP">PROPUESTAS DE REFORMA DEL ESTATUTO DEL PERSONAL DEL PARLAMENTO (PREP)</option>
+<option value="PRRP">PROPUESTAS DE REFORMA DEL REGLAMENTO DEL PARLAMENTO DE CANARIAS (PRRP)</option>
+<option value="PL">PROYECTOS DE LEY (PL)</option>
+<option value="PLE">PROYECTOS DE LEY ANTE EL GOBIERNO DEL ESTADO (PLE)</option>
+<option value="AGRC">RECURSOS CONTENCIOSO-ADMINISTRATIVOS (AGRC)</option>
+<option value="AGRA">RECURSOS DE AMPARO (AGRA)</option>
+<option value="AGRI">RECURSOS DE INCONSTITUCIONALIDAD (AGRI)</option>
+<option value="RM">RESOLUCIONES DE LA MESA DEL PARLAMENTO (RM)</option>
+<option value="RP">RESOLUCIONES DE LA PRESIDENCIA DEL PARLAMENTO (RP)</option>
+<option value="SD">SOLICITUDES DE DATOS, INFORMES Y DOCUMENTOS (SD)</option>
+<option value="SDCC">SOLICITUDES DE DICTAMEN AL CONSEJO CONSULTIVO DE CANARIAS (SDCC)</option>
+<option value="SDP">SOLICITUDES DE DOCUMENTACIÓN AL PARLAMENTO (SDP)</option>
+<option value="SIMC">SOLICITUDES DE INFORMACIÓN Y DOCUMENTACIÓN (SIMC)</option>
+<option value="SIT">SOLICITUDES DE INFORMACIÓN/TRANSPARENCIA (SIT)</option>
+<option value="SIAC">SOLICITUDES DE INFORMES, MEMORIAS Y DICTAMENES A AUDIENCIA DE CUENTAS (SIAC)</option>
+<option value="SMC">SOLICITUDES DE MEDIOS PARA COMISIONES (SMC)</option>
+<option value="SMP">SOLICITUDES DE MEDIOS PARA PLENO (SMP)</option>
+<option value="SVI">SOLICITUDES DE VISITAS (SVI)</option>
+<option value="AGSC">SUBCOMISIONES (AGSC)</option>
+<option value="TARC">TRIBUNAL ADMINISTRATIVO DE RECURSOS CONTRACTUALES DEL PARLAMENTO (TARC)</option>
+</select>
+</td>
+</tr>
+<tr>
+<th class="FORM">
+<label for="text_extracto">Extracto</label>
+
+</th>
+<td>
+<input type="text" name="EXTRACTO" value="" id="text_extracto" class="form-control" size="25">
+</td>
+</tr>
+<tr>
+<th class="FORM">
+<label for="text_proponente">Proponente</label>
+
+</th>
+<td>
+<input type="text" name="PROPONENTE" value="" id="text_proponente" class="form-control" size="25">
+</td>
+</tr>
+<tr>
+<th class="FORM" rowspan="3"><span class="negrita">Situación</span></th><td><input type="radio" name="SITUACION" value="*" checked id="rb-SITUACION-*">&nbsp;&nbsp;<label for="rb-SITUACION-*">Cualquiera</label>
+</td>
+</tr>
+<tr><td style="display:flex;"><input type="radio" name="SITUACION" value="T" id="rb-SITUACION-T">&nbsp;&nbsp;<label for="rb-SITUACION-T">En Tramitación</label>
+</td></tr>
+<tr><td style="display:flex;"><input type="radio" name="SITUACION" value="C" id="rb-SITUACION-C">&nbsp;&nbsp;<label for="rb-SITUACION-C">Cerrada</label>
+</td></tr>
+<tr>
+<th class="FORM">
+<label for="text_rango">Rango</label>
+
+</th>
+<td>
+<input type="text" name="rango" value="" id="text_rango" class="form-control" size="18">
+&nbsp;<span style="float: right">(Por ejemplo, 100-200)</span>
+</td>
+</tr>
+<tr>
+<th class="FORM">
+<label for="submit_buscar">&nbsp;</label>
+
+</th>
+<td>
+<input type="submit" name="BUSCAR" value="Buscar" id="submit_buscar" class="btn btn-info">
+</td>
+</tr>
+</table>
+</form>
+</div>
+</section>
+<h3>Resultado de la búsqueda de iniciativas
+de la XI legislatura
+del tipo PO/C</h3>
+<h3>Encontradas 8805 iniciativas</h3>
+<!-- RESULT LIST START -->
+<table class="table">
+<thead><tr>
+<th style="width:10em;">Código Iniciativa</th>
+<th>Extracto</th>
+<th>Estado</th>
+</tr></thead>
+<tbody>
+<tr><td colspan="3" class="seccion">
+PREGUNTAS ORALES EN COMISIÓN
+</td></tr>
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0001" target="_top">11L/PO/C-0001</a></td>
+<td class="text">La estrategia del Gobierno ante la activación de las reglas fiscales en el año 2024, dirigida a la Sra. consejera de Hacienda y Relaciones con la Unión Europea. <em class="fecha_iniciativa">(Creada el 27/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0002" target="_top">11L/PO/C-0002</a></td>
+<td class="text">Medidas a adoptar para el desarrollo de la ley de dependencia en Canarias, dirigida a la Sra. consejera de Bienestar Social, Igualdad, Juventud, Infancia y Familias. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0003" target="_top">11L/PO/C-0003</a></td>
+<td class="text">Puesta en marcha de mecanismos con las entidades acreditadas para agilizar las homologaciones de las instalaciones para el desarrollo de los certificados de profesionalidad en Fuerteventura, dirigida a la Sra. consejera de Turismo y Empleo. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0004" target="_top">11L/PO/C-0004</a></td>
+<td class="text">Medidas a implementar para seguir contribuyendo al crecimiento del empleo en Fuerteventura, dirigida a la Sra. consejera de Turismo y Empleo. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0005" target="_top">11L/PO/C-0005</a></td>
+<td class="text">Medidas a adoptar para desarrollar la Ley de Servicios Sociales de Canarias, dirigida a la Sra. consejera de Bienestar Social, Igualdad, Juventud, Infancia y Familias. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0006" target="_top">11L/PO/C-0006</a></td>
+<td class="text">La situación de las carreteras en Tenerife, dirigida al Sr. consejero de Obras Públicas, Vivienda y Movilidad. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0007" target="_top">11L/PO/C-0007</a></td>
+<td class="text">Medidas para implantar un punto de atención continuada en el Centro de Salud de Mala y la dotación de un profesional de enfermería para la ambulancia de soporte vital básico con base en Arrieta, tal y como se aprobó en la 10L/PNLP-0510, dirigida a la Sra. consejera de Sanidad. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0008" target="_top">11L/PO/C-0008</a></td>
+<td class="text">Medidas para actualizar el mapa farmacéutico de Canarias, dirigida a la Sra. consejera de Sanidad. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0009" target="_top">11L/PO/C-0009</a></td>
+<td class="text">Medidas a adoptar para la puesta en marcha de la Unidad de Atención Temprana en Lanzarote, dirigida a la Sra. consejera de Sanidad. <em class="fecha_iniciativa">(Creada el 28/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0010" target="_top">11L/PO/C-0010</a></td>
+<td class="text">Medidas a adoptar respecto a la necesaria mejora de la presencia de contenidos canarios en el currículum de las diferentes etapas educativas, dirigida al Sr. consejero de Educación, Formación Profesional, Actividad Física y Deportes. <em class="fecha_iniciativa">(Creada el 31/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0011" target="_top">11L/PO/C-0011</a></td>
+<td class="text">Previsiones de crecimiento que podrían tener los presupuestos generales de la CAC para 2024, dirigida a la Sra. consejera de Hacienda y Relaciones con la Unión Europea. <em class="fecha_iniciativa">(Creada el 31/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0012" target="_top">11L/PO/C-0012</a></td>
+<td class="text">Las demandas y negociaciones con la Administración General del Estado relativas a la prolongación al 2024 de las bonificaciones a los usuarios en el transporte público terrestre, dirigida al Sr. consejero de Obras Públicas, Vivienda y Movilidad. <em class="fecha_iniciativa">(Creada el 31/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0013" target="_top">11L/PO/C-0013</a></td>
+<td class="text">Valoración del estado en que se encuentra la negociación del Convenio Regional del Campo, dirigida a la Sra. consejera de Turismo y Empleo. <em class="fecha_iniciativa">(Creada el 31/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0014" target="_top">11L/PO/C-0014</a></td>
+<td class="text">La propuesta del Gobierno sobre los ERTE, dirigida a la Sra. consejera de Turismo y Empleo. <em class="fecha_iniciativa">(Creada el 31/jul/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0015" target="_top">11L/PO/C-0015</a></td>
+<td class="text">Las previsiones en relación al programa legislativo y reglamentario en materia de Acción Exterior en la presente legislatura, dirigida al Gobierno. <em class="fecha_iniciativa">(Creada el 2/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0016" target="_top">11L/PO/C-0016</a></td>
+<td class="text">Las previsiones en relación al programa legislativo y reglamentario de su departamento en la presente legislatura, dirigida a la Sra. consejera de Hacienda y Relaciones con la Unión Europea. <em class="fecha_iniciativa">(Creada el 2/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0017" target="_top">11L/PO/C-0017</a></td>
+<td class="text">Las previsiones en relación al programa legislativo y reglamentario de su departamento en la presente legislatura, dirigida al Sr. consejero de Política Territorial, Cohesión Territorial y Aguas. <em class="fecha_iniciativa">(Creada el 2/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0018" target="_top">11L/PO/C-0018</a></td>
+<td class="text">Las previsiones en relación al programa legislativo y reglamentario de su departamento en la presente legislatura, dirigida a la Sra. consejera de Presidencia, Administraciones Públicas, Justicia y Seguridad. <em class="fecha_iniciativa">(Creada el 2/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0019" target="_top">11L/PO/C-0019</a></td>
+<td class="text">La construcción de un nuevo centro de salud en El Pinar, dirigida a la Sra. consejera de Sanidad. <em class="fecha_iniciativa">(Creada el 3/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-0020" target="_top">11L/PO/C-0020</a></td>
+<td class="text">La modificación del Régimen Específico de Abastecimiento consensuada con los sectores implicados, dirigida al Sr. consejero de Agricultura, Ganadería, Pesca y Soberanía Alimentaria. <em class="fecha_iniciativa">(Creada el 3/ago/2023)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada" title="Cerrada" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- trimmed for the fixture: 8780 rows cut -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-8801" target="_top">11L/PO/C-8801</a></td>
+<td class="text">La acreditación del cumplimiento de la senda de financiación establecida en la Ley 1/2023 en los presupuestos de 2027, dirigida a la Sra. consejera de Universidades, Ciencia e Innovación y Cultura. <em class="fecha_iniciativa">(Creada el 1/dic/2026)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/tramitacion.gif" width="22" height="18" alt="En tramitación" title="En tramitación" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-8802" target="_top">11L/PO/C-8802</a></td>
+<td class="text">Avances que se han producido respecto de la rehabilitación de la Casa del Cura en Caleta de Famara, en Lanzarote, dirigida a la Sra. consejera de Universidades, Ciencia e Innovación y Cultura. <em class="fecha_iniciativa">(Creada el 1/dic/2026)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/tramitacion.gif" width="22" height="18" alt="En tramitación" title="En tramitación" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-8803" target="_top">11L/PO/C-8803</a></td>
+<td class="text">Balance de resultados de la comparativa en cuanto a audiencias de TVCA entre los últimos datos mensuales recibidos respecto al mes anterior y al interanual, dirigida al Sr. administrador general de RTVC. <em class="fecha_iniciativa">(Creada el 2/dic/2026)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/tramitacion.gif" width="22" height="18" alt="En tramitación" title="En tramitación" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-8804" target="_top">11L/PO/C-8804</a></td>
+<td class="text">Avances que se han producido en las negociaciones con las instituciones europeas para posibilitar la adopción de medidas que regulen la adquisición de viviendas por parte de no residentes en Canarias, al amparo de nuestra condición de región ultraperiférica, dirigida a la Sra. consejera de Hacienda y Relaciones con la Unión Europea. <em class="fecha_iniciativa">(Creada el 2/dic/2026)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/tramitacion.gif" width="22" height="18" alt="En tramitación" title="En tramitación" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+<!-- RESULT ITEM START -->
+<tr>
+<td class="text" style="width:10em;"><a href="/iniciativas/tramites.py?id_iniciativa=11L/PO/C-8805" target="_top">11L/PO/C-8805</a></td>
+<td class="text">La situación de los expedientes correspondientes a los acuerdos extrajudiciales que ha firmado con determinados promotores turísticos que tenían sentencias favorables, por incumplimiento por parte del propio Gobierno, del artículo 17.1 de la Ley 6/2009, de 6 de mayo, de medidas urgentes en materia de ordenación territorial para la dinamización sectorial y la ordenación del turismo, dirigida al Sr. consejero de Política Territorial, Cohesión Territorial y Aguas. <em class="fecha_iniciativa">(Creada el 3/dic/2026)</em></td>
+<td class="number"><img style="border:0;" src="/static/art/tramitacion.gif" width="22" height="18" alt="En tramitación" title="En tramitación" class="noborder"></td>
+</tr>
+<!-- RESULT ITEM END -->
+</tbody>
+</table>
+<!-- RESULT LIST END -->
+
+                    
+                </div>
+                
+                    <div class="col-sm-4 no-print"><div class="panel panel-primary" role="navigation" aria-label="Consultas">
+<div class="panel-heading">Consultas</div>
+<ul class="list-group">
+<li class="list-group-item">
+Búsqueda de iniciativas
+</li>
+<li class="list-group-item">
+<a href="/iniciativas/dictaminante.py" class="">
+Por comisión dictaminante
+</a>
+</li>
+<li class="list-group-item">
+<a href="/buscar/por_tramite.py" class="">
+Por trámite
+</a>
+</li>
+<li class="list-group-item">
+<a href="/iniciativas/ver.py" class="">
+<span class="negrita">Por código de iniciativa</span>
+</a>
+<div class="panel-body"><form method="GET" action="/iniciativas/ver.py" class="inline-form"><div class="input-group"><label for="txt_codigo" class="pull-left">Código</label><input type="text" name="id_iniciativa" class="form-control pull-right"  id="txt_codigo" size="10" value="" style="width: 115px;"><div class="input-group-btn"><button type="submit" role="button" name="ok" aria-label="Buscar"  value="Buscar" class="btn btn-default"><em class="fas fa-search" aria-hidden="true" title="Buscar"></em></button></div></div></form><br><p>Introduzca el <a href="/iniciativas/tipos.py">código de la iniciativa</a>.<br>Por ejemplo, <span class="negrita"><tt>AGND-1</tt></span > o <span class="negrita"><tt>5L/PL-41</tt></span > (Si no se incluye la legislatura se utilizará la actual).</div>
+</li>
+<li class="list-group-item">
+<a href="/iniciativas/consulta.py" class="">
+Por número de iniciativa
+</a>
+</li>
+<li class="list-group-item">
+<a href="/iniciativas/rango.py" class="">
+Por rango de fechas
+</a>
+</li>
+<li class="list-group-item">
+<a href="/iniciativas/arbol.py" class="">
+Árbol desplegable<br>de Iniciativas
+</a>
+</li>
+<li class="list-group-item">
+<a href="/composicion/diputados/buscar_diputados/" class="">
+Búsqueda de diputados y diputadas
+</a>
+</li>
+</ul>
+</div><!-- de panel -->
+<div class="panel panel-primary" role="navigation" aria-label="Situación administrativa">
+<div class="panel-heading">Situación administrativa</div>
+<ul class="list-group">
+<li class="list-group-item">
+<img src="/static/art/cerrada.gif" width="22" height="18" alt="Cerrada"> Cerrada
+</li>
+<li class="list-group-item">
+<img src="/static/art/tramitacion.gif" width="22" height="18" alt="Tramitación"> En Tramitacion
+</li>
+</ul>
+</div><!-- de panel --></div>
+
+            </div>
+            </div>
+        
+
+    
+
+    </div>
+</main>
+
+
+
+    <footer class="container-fluid no-print">
+
+    <div class="row pie">
+        <div class="col-md-3 col-sm-6 col-xs-12 piemenu">
+            <p class="parrafo-pie pie-cabecera-columna negrita">Composición</p>
+            <ul class="list-unstyled links">
+                <li><a href="/presidencia/">La Presidencia</a></li>
+                <li><a href="/composicion/mesa.py">La Mesa</a></li>
+                <li><a href="/composicion/junta.py">La Junta de Portavoces</a></li>
+                <li><a href="/composicion/diputados/">Diputados y diputadas</a></li>
+                <li><a href="/composicion/senadores.py">Senadores y senadoras</a></li>
+                <li><a href="/composicion/comisiones.py">Las comisiones</a></li>
+                <li><a href="/composicion/grupos.py">Los grupos parlamentarios</a></li>
+            </ul>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-xs-12 piemenu">
+            <p class="parrafo-pie pie-cabecera-columna negrita">Actividad parlamentaria</p>
+            <ul class="list-unstyled links">
+                <li><a href="/video/">TV del Parlamento</a></li>
+                <li><a href="/pub/">Publicaciones</a></li>
+                <li><a href="/leyes/">Leyes en tramitación</a></li>
+                <li><a href="/iniciativas/">Consulta de iniciativas</a></li>
+                <li><a href="/actividad/calendario/">Calendario de sesiones</a></li>
+            </ul>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-xs-12 piemenu">
+            <p class="parrafo-pie pie-cabecera-columna negrita">Conózcanos</p>
+            <ul class="list-unstyled links">
+                <li><a href="/informacion/sedes/">La sede del Parlamento</a></li>
+                <li><a href="/transparencia/administracion/">Administración parlamentaria</a></li>
+                <li><a href="/informacion/visitas/">Visitas guiadas</a></li>
+                <li><a href="/informacion/plenos/">Cómo asistir a un pleno</a></li>
+                <li><a href="/instituciones.py">Órganos auxiliares</a></li>
+                <li><a href="/juntaelectoral/">Junta Electoral</a></li>
+                <li><a href="/stats/">Estadísticas</a></li>
+                <li><a href="/otros/">Enlaces de interés</a></li>
+            </ul>
+        </div>
+
+        <div class="col-xs-12 col-md-3 col-sm-6 piemenu">
+            <p class="parrafo-pie pie-cabecera-columna negrita">Transparencia y participación</p>
+            <ul class="list-unstyled links">
+                <li><a href="/transparencia/">Portal de Transparencia</a></li>
+                <li><a href="/responde/">Escriba a su diputado o diputada</a></li>
+                <li><a href="/transparencia/contratos/">Contrataciones</a></li>
+                <li><a href="/transparencia/presupuestos/">Información presupuestaria</a></li>
+                <li><a href="/transparencia/retribuciones/">Retribuciones</a></li>
+                <li><a href="/transparencia/procedimientos/">Anuncios y convocatorias</a></li>
+                <li><a href="/participacion/">Participación</a></li>
+            </ul>
+        </div>
+
+        <div class="col-xs-12">
+            <p class="parrafo-pie pie-cabecera-columna negrita right">Síganos</p>
+
+            <div class="right">
+                <a href="https://x.com/parcan" class="btn-social btn-social-twitter" aria-label="X (Twitter)">
+                    <em class="fab fa-x-twitter icon-social" aria-hidden="true" title="X (Twitter)">
+                    </em>
+                </a>
+
+                <a href="https://www.instagram.com/parlamentocanarias/" class="btn-social btn-social-instagram"
+                   aria-label="Instagram">
+                    <em class="fab fa-instagram icon-social" aria-hidden="true" title="Instagram">
+                    </em>
+                </a>
+
+                <a href="https://www.youtube.com/c/ParcanEs/" class="btn-social btn-social-youtube"
+                   aria-label="youtube">
+                    <em class="fab fa-youtube icon-social" aria-hidden="true" title="youtube">
+                    </em>
+                </a>
+
+                <a href="https://www.facebook.com/parlamentodecanarias" class="btn-social btn-social-facebook"
+                   aria-label="facebook">
+                    <em class="fab fa-facebook icon-social" aria-hidden="true" title="facebook">
+                    </em>
+                </a>
+
+                <a href="https://www.flickr.com/photos/57150560@N07/albums/with/72157673275510840"
+                   class="btn-social btn-social-flickr" aria-label="flickr">
+                    <em class="fab fa-flickr icon-social" aria-hidden="true" title="Galeria">
+                    </em>
+                </a>
+
+                <a href="/noticias/canalrss" class="btn-social btn-social-rss" aria-label="Canal de noticias">
+                    <em class="fas fa-rss icon-social" aria-hidden="true" title="Canal Noticias">
+                    </em>
+                </a>
+            </div>
+        </div>
+
+
+        <div class="col-xs-12">
+            <p class="text-md-center parrafo-pie">
+                <span class="negrita">Parlamento de Canarias</span>
+                · C/Teobaldo Power, 7
+                · 38002 S/C de Tenerife
+                · <a href="/ubicacion/">Mapa</a>
+                · Tel: 922 473 300<br>
+                <a href="/glosario/">Glosario de términos</a>
+                · <a href="/mapa/">Mapa de contenidos</a>
+                · <a href="/aviso/">Aviso Legal</a>
+                · <a href="/proteccion_datos/">Protección de datos personales</a>
+                · <a href="/cookiepolicy/">Cookies</a>
+                
+            </p>
+        </div>
+
+    </div><!-- de row -->
+</footer><!-- de container-fluid -->
+
+
+<!-- Some django context -->
+<script>
+    let context = {
+        debug: false,
+        legislatura_actual: 11,
+        cookie_consent: null,
+    }
+</script>
+<!-- jQuery -->
+<script src="/static/lib/jquery-3.7.1.min.js"></script>
+<script src="/static/lib/jquery-ui.min.js"></script>
+<!-- Bootstrap -->
+<script src="/static/lib/bootstrap.min.js"></script>
+
+
+
+<!-- template javascript -->
+
+
+    
+
+
+<!-- end templae javascripts -->
+
+
+
+
+    <footer role="dialog" id="cookie-consent-panel">
+  
+  <h4 class="h4">
+  Esta web utiliza cookies propias y de terceros para
+  ofrecerle una mejor experiencia y servicio.
+  De cumplimiento con la legislación vigente, es necesario que
+  <b>acepte o rechace explícitamente</b> estas cookies. Para
+  más información consulte nuestra
+  <a href="/cookiepolicy/"><b>Política de cookies</b></a>.
+  </h4>
+
+  <div role="group" aria-label="Opciones">
+
+    <button type="button"
+            class="btn btn-default m-3"
+            aria-label="Rechazar"
+            id="pb_reject_cookie">
+      Rechazar
+    </button>
+    
+    <button type="button"
+            class="btn btn-default m-3"
+            aria-label="Aceptar"
+            id="pb_accept_cookie">
+      Aceptar
+    </button>
+
+  </div>
+</footer>
+    <script src="/static/components/js/cookie_consent.js"></script>
+
+
+<span id="revision-code" data-revision-code="383bc856-e318-5b9f-9fb8-777da4c89f4e"></span>
+</body>
+</html>

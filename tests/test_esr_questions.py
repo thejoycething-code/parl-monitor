@@ -1,0 +1,178 @@
+"""Spain's regional parliaments' questions (tools/esr_questions.py), on the pages scoped on
+11 December 2026 (tests/fixtures/es_regions_q)."""
+
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import esr_chamber  # noqa: E402
+import esr_questions as q  # noqa: E402
+from src import db, drain, es_regions_store  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "es_regions_q")
+FIX2 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q2")
+
+
+def text(name, enc="utf-8", where=FIX):
+    with open(os.path.join(where, name), encoding=enc, errors="replace") as fh:
+        return fh.read()
+
+
+class Parsers(unittest.TestCase):
+    def test_cantabria_list_carries_asker_and_date(self):
+        rows = q.parse_cb_list(text("cb-q-list.html"), "written")
+        self.assertEqual(len(rows), 20)
+        r = [x for x in rows if x["question_id"] == "cb:11L/5300-2454"][0]
+        self.assertEqual((r["date"], r["asker"], r["party"]),
+                         ("2026-12-02", "Pedro José Hernando García", "Grupo Parlamentario Regionalista"))
+
+    def test_cantabria_unattached_deputy(self):
+        row = ('<tr><td class="views-field views-field-field-numexp"><a href="/a/b">11L/5300-9</a></td>'
+               '<td class="views-field views-field-field-extracto">Pregunta relativa a X, presentada por '
+               'D. Cristóbal Palacio Ruiz, Diputado no adscrito</td></tr>')
+        r = q.parse_cb_list(row, "written")[0]
+        self.assertEqual((r["asker"], r["party"]), ("Cristóbal Palacio Ruiz", "Diputado no adscrito"))
+
+    def test_andalucia_pairs_askers_with_their_own_number(self):
+        rows = q.parse_an_list(text("an-q-list.html", "latin-1"))
+        self.assertEqual(len(rows), 5)
+        self.assertEqual(rows[0]["question_id"], "an:13-26/POP-000688")
+        self.assertTrue(rows[0]["asker"].startswith("José Aurelio Aguilar Román; "))
+        self.assertEqual(rows[0]["party"], "G.P. Socialista")
+        self.assertEqual(rows[0]["date"], "2026-12-04")
+        self.assertTrue(rows[0]["title"].endswith("listas de espera sanitarias en Andalucía"))
+        self.assertEqual(rows[2]["asker"], "Esperanza Gómez Corona")
+
+    def test_la_rioja(self):
+        rows = q.parse_ri_list(text("ri-q-list-proponent.html"), "written")
+        self.assertEqual(len(rows), 10)
+        self.assertEqual(rows[0]["question_id"], "ri:11L/PES-2568")
+        self.assertEqual(rows[0]["date"], "2026-10-21")
+        self.assertEqual(q.parse_ri_item(text("ri-q-item.html")),
+                         ("Miguel María González de Legarra", "Grupo Parlamentario Socialista"))
+        self.assertTrue(q.parse_ri_list(text("ri-q-list-last-page.html"), "written"))
+
+    def test_canarias_item(self):
+        self.assertEqual(q.parse_cn_item(text("cn-q-item.html")), ("Paula Jover Linares", "GP VOX", "2026-01-15"))
+
+    def test_aragon(self):
+        rows = q.parse_ar_view(text("ar-q-view.html"))
+        self.assertEqual(rows[0]["question_id"], "ar:1/26")
+        self.assertTrue(all(r["question_id"].endswith("/26") for r in rows))
+        asker, party, kind, boca = q.parse_ar_item(text("ar-q-item.html"))
+        self.assertEqual((asker, party, kind), ("Darío Villagrasa Villagrasa", "G.P. Socialista", "escrita"))
+        self.assertTrue(boca.startswith(q.AR_HOST + "/bases/boca2.nsf/"))
+        self.assertEqual(q.ar_dates(text("ar-q-boca.html")), "2026-03-17")
+
+    def test_extremadura(self):
+        rows = q.parse_ex_list(text("ex-q-list.html", "cp1252"), "written")
+        self.assertEqual(len(rows), 20)
+        self.assertEqual(rows[0]["question_id"], "ex:PREE-798")
+        self.assertEqual(rows[0]["url"], q.EX_HOST + "gdocparlamentario-MTJ8UFJFRS03OTg=-GP")
+        self.assertEqual(q.parse_ex_item(text("ex-q-item.html", "cp1252")),
+                         ("Bibiano Serrano Calurano", "Grupo Parlamentario Popular", "2026-10-29"))
+
+
+class WholeLegislature(unittest.TestCase):
+    def test_andalucia_by_type(self):
+        rows = q.parse_an_list(text("an-q-todos-pe-onepage-trimmed.html", "latin-1", FIX2))
+        self.assertEqual(rows[0]["question_id"], "an:13-26/PE-000819")
+        self.assertEqual(rows[0]["date"], "2026-12-03")
+        self.assertTrue(rows[0]["asker"].startswith("Ángeles Díaz de la Torre; "))
+        self.assertGreater(len(rows), 10)
+        self.assertIn("tipoespecifico=PE", q.AN_ALL.format(leg=13, t="PE"))
+        self.assertIn("situacion=&", q.AN_ALL)
+
+    def test_extremadura_todos(self):
+        rows = q.parse_ex_list(text("ex-q-todos-list.html", "cp1252", FIX2), "written")
+        self.assertEqual(len(rows), 20)
+        page = text("ex-q-todos-item-answered.html", "cp1252", FIX2)
+        self.assertEqual(q.parse_ex_item(page), ("David Araujo Gomez", "G.P. Unidas Por Extremadura", "2026-01-23"))
+        self.assertEqual(q.ex_answered(page), "2026-03-02")
+
+    def test_canarias_oral_search(self):
+        rows = q.parse_cn_search(text("cn-q-oral-pleno-trimmed.html", where=FIX2), "oral")
+        self.assertEqual(len(rows), 25)
+        self.assertEqual(rows[0]["question_id"], "cn:11L/PO/P-0001")
+        self.assertEqual(rows[0]["date"], "2023-07-28")
+        self.assertTrue(rows[0]["title"].startswith("El planteamiento del Gobierno"))
+        self.assertNotIn("Creada", rows[0]["title"])
+        self.assertTrue(q.parse_cn_search(text("cn-q-oral-comision-trimmed.html", where=FIX2), "oral-committee"))
+
+
+class CastillaLeon(unittest.TestCase):
+    def test_items(self):
+        title, body, asker, party, date = q.parse_cl_item(text("cl-q-item.html"), "POP", 1)
+        self.assertTrue(title.startswith("hasta dónde está dispuesto"))
+        self.assertEqual((asker, party, date), ("Carlos Martínez Mínguez", "Grupo Parlamentario Socialista",
+                                                "2026-09-10"))
+        got = q.parse_cl_item(text("cl-q-item-pe.html"), "PE", 400)
+        self.assertEqual(got[2], "Virginia Jiménez Campano; Daniel de la Rosa Villahoz; Luis Briones Martínez; "
+                                 "Aída Estrella Paredes García")
+        self.assertEqual(got[4], "2026-09-09")
+        self.assertIsNone(q.parse_cl_item(text("cl-q-item-pe.html"), "PE", 401))
+
+
+class Reader(unittest.TestCase):
+    def setUp(self):
+        self.conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+
+    def ctx(self, client, max_items=5):
+        return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
+                     max_items=max_items, log=lambda *a: None)
+
+    def test_item_page_asked_only_for_questions_on_our_ground_and_once(self):
+        listing = (
+            '<p class="tileItem"><span class="muestra-block">11L/PES-1</span>'
+            '<span class="discreet muestra-block">01/12/2026</span>'
+            '<a href="https://x/pes-1">PREGUNTA sobre el aborto en los hospitales públicos de La Rioja</a></p>'
+            '<p class="tileItem"><span class="muestra-block">11L/PES-2</span>'
+            '<span class="discreet muestra-block">01/12/2026</span>'
+            '<a href="https://x/pes-2">PREGUNTA sobre carreteras</a></p>')
+        item = ('<h3 class="h4-size">Proponentes:</h3><ul><li>Ana Pérez - Diputado/a - '
+                'Grupo Parlamentario Popular</li></ul>')
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                Client.asked.append(url)
+                if url.startswith("https://x/"):
+                    return item
+                return listing if "tipologia=PE&" in url and "b_start:int=0" in url else ""
+        c = self.ctx(Client())
+        q.la_rioja(c)
+        rows = self.conn.execute("SELECT question_id, asker, party, date FROM esr_questions").fetchall()
+        self.assertEqual(rows, [("ri:11L/PES-1", "Ana Pérez", "Grupo Parlamentario Popular", "2026-12-01")])
+        self.assertEqual([u for u in Client.asked if u.startswith("https://x/")], ["https://x/pes-1"])
+        Client.asked = []
+        q.la_rioja(self.ctx(Client()))
+        self.assertEqual([u for u in Client.asked if u.startswith("https://x/")], [])
+
+    def test_castilla_leon_counts_up_and_keeps_a_cursor(self):
+        page = ('<h4>PE {n}/12 sobre el aborto en Burgos</h4><div class="cc_pub_Publicacionfecha"><div>01/10/2026'
+                '</div></div><div class="cc_pub_PublicacionTextos">Pregunta para respuesta escrita formulada a la '
+                'Junta por el Procurador D. Juan Ruiz, relativa a el aborto en Burgos.</div>')
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                Client.asked.append(url)
+                n = int(url.rsplit("=", 1)[1])
+                return page.format(n=n) if "CodigoIniciativa=PE" in url and n <= 3 else "<html></html>"
+        q.castilla_leon(self.ctx(Client(), max_items=50))
+        ids = [r[0] for r in self.conn.execute("SELECT question_id FROM esr_questions ORDER BY 1")]
+        self.assertEqual(ids, ["cl:PE 1/12", "cl:PE 2/12", "cl:PE 3/12"])
+        Client.asked = []
+        q.castilla_leon(self.ctx(Client(), max_items=50))
+        self.assertTrue(all(int(u.rsplit("=", 1)[1]) >= 4 for u in Client.asked if "CodigoIniciativa=PE" in u))
+
+
+if __name__ == "__main__":
+    unittest.main()

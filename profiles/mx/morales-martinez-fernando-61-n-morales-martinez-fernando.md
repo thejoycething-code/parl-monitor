@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -35,7 +36,7 @@ Every vote:
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones del Códi… | sex-based rights, prostitution and trafficking, tier 2 |
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar… | prostitution and trafficking, tier 1 |
 | 25 Oct 2011 | Ausente | PRI (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma los artículos 28 y 29 de la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
-| 25 Oct 2011 | A favor | PRI (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… · their vote meant: to approve the text “De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2011 | A favor | PRI (at the vote) | De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción… · their vote meant: backed the constitutional decree adding a second paragraph to article 73 on freedom of expression, in general and in detail, with the change the assembly accepted (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 29 Sep 2011 | Ausente | PRI (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sancion… | prostitution and trafficking, tier 1 |
 | 20 Sep 2011 | A favor | PRI (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de las Leyes Generales de Acceso… | sex-based rights, tier 2 |
 | 8 Sep 2011 | Ausente | PRI (at the vote) | De la Comisión de Justicia, con proyecto de decreto que reforma el artículo 203 del Código Penal Federal, en materia de delitos sexuales co… | prostitution and trafficking, tier 2 |

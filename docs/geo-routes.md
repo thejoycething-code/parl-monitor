@@ -6,6 +6,10 @@ VPN or proxy in that country. It does not extend to bot checks, CAPTCHAs, WAF
 challenges, logins or IP blocks aimed at us. Free routes first; Chris decides
 any spending.
 
+**No paid routes and no VPNs for now (Chris, 10 December 2026, 23:13 UTC):** only
+the free in-country routes below are used. A host they cannot reach is a gap;
+do not propose a paid proxy or a VPN for it.
+
 ## How a host qualifies
 
 `tools/geo_probe.py` asks each host in `config/geo_probe_hosts.tsv` once from
@@ -44,8 +48,8 @@ refusal like any other: the fetcher records the gap and stops.
   `http_proxy`/`https_proxy` for a routed URL.
 - Tor is slow (a few seconds a request) and its exits change; keep requests
   at the normal per-host pace. Where a country has no Tor exits, the
-  fallback is GitHub's US runners (US hosts only, minutes permitting) or a
-  paid in-country VPN, which needs Chris's go.
+  only fallback is GitHub's US runners (US hosts only, minutes permitting);
+  otherwise the host is a gap.
 
 ## Probe results (10 December 2026, the Air)
 
@@ -64,17 +68,43 @@ Open from the UK now (old notes out of date): Florida Senate, NY Open
 Legislation (key still needed), bases.cortesaragon.es, alumbria.it (refuses
 Tor exits), asambleanacional.gob.ve.
 
-Down from every route, a retry included: Idaho (US exit: Apache 403), Massachusetts,
-New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both), Georgia web
-services, Piemonte, Valle d'Aosta, Sardegna (certificate error), the Basque
-and Balearic parliaments, www.diputados.gob.mx (79-byte stub). Most refuse Tor
-exits themselves, so an in-country non-Tor connection might still answer:
-that would need a paid VPN (Chris's call).
+Down from the UK and every Tor exit, a retry included: Idaho (US exit: Apache 403), Massachusetts,
+New Jersey (both hosts), Nebraska, Oregon OLIS, Tennessee (both; next section for these), Georgia web
+services, Valle d'Aosta (consiglio.vda.it), the Balearic parliament
+(parlamentib.es), Piemonte's www.cr.piemonte.it (answers rarely), www.diputados.gob.mx (79-byte stub). Most refuse Tor
+exits themselves. They stay gaps: no paid routes or VPNs for now.
+
+Found on 10 to 11 December 2026: the Basque parliament (legebiltzarra.eus) answers through a
+Spanish exit, some of which are dropped mid-handshake, so an occasional gap. Sardegna's own site,
+www.consregsardegna.it, answers the UK (consiglio.regione.sardegna.it is an old name). Piemonte's
+bills, arianna.cr.piemonte.it, answer the UK when requests are spaced.
+
+Puglia (giac.consiglio.puglia.it), Basilicata (atticonsiglio.consiglio.basilicata.it, https only), Friuli Venezia
+Giulia, Emilia-Romagna (demetra.regione.emilia-romagna.it) and Lombardia's council answer the UK directly and are
+now read: they had been left for robots.txt or their forms, not for a country block.
 
 No Tor exits: Argentina, Venezuela, Nicaragua.
 
 Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
 verdicts above rest on the pages the sites served.
+
+## US-only sites that answer GitHub (11 December 2026)
+
+Massachusetts, Nebraska, New Jersey, Idaho and Oregon's OLIS refuse the UK and Tor's US exits and
+answer GitHub's US runners. One short GitHub run per clip request reads the day's session list
+(`src/us_relay.py`, `.github/workflows/us-relay.yml`; only the hosts under `github:` in
+config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
+
+- **Massachusetts, Nebraska**: wired (`src/us_floor_video.py`). Their recordings answer the UK.
+- **New Jersey**: wired. The list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so
+  the runner also makes the sound the Mini hears (a few minutes) and the cut. It sits about ten days a year.
+- **Idaho**: tried and left (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
+  (insession.idaho.gov) to GitHub, but an hour's sitting took 13 minutes to read there, and the House's chair
+  calls members by seat ("Good Lady from 18"), so a speech can't be found by name.
+- **Oregon**: the list is on Invintus, which wants its player's key. The safety check refused using it;
+  Chris approved that key for Washington (TVW) only. Left until he says.
+- **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as
+  for the New York Assembly. Left.
 
 ## What uses the routes
 

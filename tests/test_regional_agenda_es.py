@@ -225,6 +225,59 @@ def pages():
     return p
 
 
+class PaisVascoTest(unittest.TestCase):
+    """Captures of 11 December 2026."""
+
+    def sittings(self):
+        return es.parse_pv_list(page("pv-agenda"))
+
+    def test_the_list(self):
+        s = self.sittings()
+        # The Mesa, the portavoces, the intergroup, a committee's visit and
+        # the Economía committee called off ('DESCONVOCADA') are left out.
+        self.assertEqual([(x["dated"], x["body"]) for x in s[:4]],
+                         [("2026-12-11", "Comisión de Bienestar, Juventud y Reto Demográfico"),
+                          ("2026-12-14", "Comisión de Salud"), ("2026-12-14", "Comisión de Educación"),
+                          ("2026-12-15", "Comisión de Movilidad Sostenible")])
+        self.assertFalse(any("Economía" in x["body"] for x in s))
+        self.assertEqual(s[-1]["dated"], "2027-03-19")
+        self.assertEqual({x["time"] for x in s if x["body"] == "Pleno"}, {"09:30"})
+
+    def test_an_order_of_the_day(self):
+        s = next(x for x in self.sittings() if x["dated"] == "2026-12-17")
+        items = es.parse_pv_sitting(page("pv-06-01"), s)
+        self.assertEqual([i["reference"] for i in items],
+                         ["13/09/02/02/00014", "13/11/02/01/00372", "13/11/02/01/00420",
+                          "13/11/02/01/00348"])
+        self.assertEqual(items[1]["business"],
+                         "Proposición no de ley. Sobre la grave situación de Euskal Okela")
+        self.assertTrue(items[0]["url"].endswith(":Y,13,09,02,02,00014&p_lang=es"))
+
+    def test_a_point_put_off_is_left_out(self):
+        s = next(x for x in self.sittings() if x["dated"] == "2026-12-15")
+        items = es.parse_pv_sitting(page("pv-04-02"), s)
+        self.assertEqual([(i["item_order"], i["reference"]) for i in items],
+                         [(2, "13/10/06/03/00377"), (3, "13/10/06/03/00365")])
+
+    def test_read_pv(self):
+        pages = {es.PV_LIST: raw("pv-agenda"),
+                 es.PV + "/agenda/c_agenda_06_01_enadelante.html": raw("pv-06-01")}
+        c = ra.Ctx("2026-12-17", "2027-02-05", log=lambda *a: None)
+        read = es.read_pv(FakeClient(pages), c)
+        self.assertEqual(read.gaps, [])
+        self.assertEqual(read.units, [ra.window("2026-12-17", "2027-02-05")])
+        self.assertEqual([i["business"] for i in read.items[4:]],
+                         ["Pleno de control", "", "", "Pleno de control"])
+        # a sitting whose page fails is booked, a gap, and nothing is pruned
+        del pages[es.PV + "/agenda/c_agenda_06_01_enadelante.html"]
+        read = es.read_pv(FakeClient(pages), c)
+        self.assertEqual((len(read.gaps), read.units, read.items[0]["business"]), (1, [], ""))
+
+    def test_it_goes_through_the_spanish_route(self):
+        from src import geo_routes
+        self.assertEqual(geo_routes.country_for(es.PV_LIST), "es")
+
+
 class CollectTest(unittest.TestCase):
     REGIONS = ["an", "ct", "cb", "cl", "ar", "md", "ri"]
 

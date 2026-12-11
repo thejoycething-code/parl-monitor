@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-11-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -31,7 +32,7 @@ Every vote:
 | 19 Feb 2015 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma la fracción V del artículo 9o. y adiciona la fracción XII al artí… | sex-based rights, tier 2 |
 | 4 Dec 2013 | Ausente | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que adiciona la fracción XII al artículo 17 de la Ley General para la Igualda… | sex-based rights, tier 2 |
 | 8 Oct 2013 | A favor | PRD (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General para la Igual… | sex-based rights, tier 2 |
-| 20 Mar 2013 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: to approve the text “De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 20 Mar 2013 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley Gene… · their vote meant: a Yes vote approved the human rights committee's decree adding a second paragraph to article 62 of the General Law on trafficking in persons, in general and in detail (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Mar 2013 | A favor | PRD (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que reforma diversas disposiciones de las Leyes para la Protección de los Derec… | sex-based rights, tier 2 |
 | 12 Mar 2013 | A favor | PRD (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona diversas disposiciones a la Ley General de Acceso de las Mujeres a… | sex-based rights, tier 2 |
 

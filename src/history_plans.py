@@ -32,6 +32,9 @@ from src.history_backfill import Period, Plan
 
 TODAY = datetime.date.today().isoformat()
 B = "{budget}"
+# The sitting terms' backfills stop here: the weeklies' speeches and questions
+# begin in September 2026 (the parity layers of 10 October looked back to it).
+WEEKLIES_FROM = "2026-10-01"
 
 
 def terms(tool, flag, rows, extra=(), budget=True, per=0):
@@ -166,7 +169,13 @@ VOTES = [
          periods=terms("fr_rollcalls.py", "--legislature", [(16, "2022-06-22", "2024-06-09", 6),
                                                             (15, "2017-06-21", "2022-06-21", 4),
                                                             (14, "2012-06-20", "2017-06-20", 4)],
-                       budget=False),
+                       budget=False)
+         # The Senate's database dump holds 5,015 scrutins from October 2006; the weekly
+         # keeps the 2024-25 session on, and the store had none before October 2023 (11
+         # December 2026). One 16 MB download, so no time budget.
+         + (Period("senat-2006", "2006-10-04", "2023-10-01",
+                   ("tools/fr_senat.py", "--force", "--first-session", "2006"), 5,
+                   hosts=("data.senat.fr",)),),
          hosts=("data.assemblee-nationale.fr",)),
     Plan("nl", "votes", "ready", "Tweede Kamer OData: Besluit/Stemming from a date",
          "2008-09-09",
@@ -174,7 +183,12 @@ VOTES = [
          "no end date) that resumes by itself; members: the current roster only, so earlier "
          "voters are added as the weekly adds absent ones.",
          periods=once("since-2010", "2010-01-01", ["tools/nl_rollcalls.py", "--since",
-                                                   "2010-01-01", "--budget-seconds", B], 9000),
+                                                   "2010-01-01", "--budget-seconds", B], 9000)
+         # The Eerste Kamer's vote pages reach back to 2015; only the Senate of June 2023
+         # on had been read (11 December 2026). Some 150 pages, newest first.
+         + (Period("eerste-kamer", "2010-01-01", "2023-06-13",
+                   ("tools/nl_eerstekamer.py", "--since", "2010-01-01", "--budget-seconds", B),
+                   160, hosts=("www.eerstekamer.nl",)),),
          hosts=("gegevensmagazijn.tweedekamer.nl",)),
     Plan("pl", "votes", "ready", "Sejm API: sittings and votings by term",
          "2007-11-05",
@@ -192,7 +206,13 @@ VOTES = [
          periods=terms("pt_rollcalls.py", "--legislature",
                        [("XVI", "2024-03-26", "2025-06-02", 10), ("XV", "2022-03-29", "2024-03-25", 10),
                         ("XIV", "2019-10-25", "2022-03-28", 10), ("XIII", "2015-10-23", "2019-10-24", 10),
-                        ("XII", "2011-06-20", "2015-10-22", 10), ("XI", "2009-10-15", "2011-06-19", 10)]),
+                        ("XII", "2011-06-20", "2015-10-22", 10), ("XI", "2009-10-15", "2011-06-19", 10)])
+         # 11 December 2026: the XIII's and XIV's files leave out their first session;
+         # the bills on our ground from their own pages (some 40 s each).
+         + tuple(Period("pages-" + leg, s0, e0, ("tools/pt_bill_pages.py", "--legislature", leg,
+                                                 "--budget-seconds", B), 60)
+                 for leg, s0, e0 in (("XIV", "2019-10-25", "2020-09-14"),
+                                     ("XIII", "2015-10-23", "2016-09-14"))),
          hosts=("www.parlamento.pt", "app.parlamento.pt")),
     Plan("at", "votes", "ready",
          "Parliament Filter API items by Gesetzgebungsperiode; history pages for votes",
@@ -290,7 +310,12 @@ VOTES = [
          "Every vote and position, as the weekly. One window from 2010 (--from-year) that "
          "resumes by itself; the roster is the current legislature's.",
          periods=once("since-2010", "2010-01-01", ["tools/br_rollcalls.py", "--from-year", "2010",
-                                                   "--budget-seconds", B], 40000),
+                                                   "--budget-seconds", B], 40000)
+         # 11 December 2026: 2015-17 again, some 310 votes missing, and 1998-99 for the
+         # true dates of the 32 the API had filed under those years.
+         + (Period("senado-2015-17", "2015-01-01", "2017-12-31",
+                   ("tools/br_rollcalls.py", "--senado-years", "1998,1999,2015,2016,2017"), 5,
+                   hosts=("legis.senado.leg.br",)),),
          hosts=("dadosabertos.camara.leg.br", "legis.senado.leg.br")),
     Plan("cl", "votes", "ready",
          "Cámara opendata (votes by year); Senate votes per bill on our ground",
@@ -304,14 +329,24 @@ VOTES = [
          "both rosters anyway.",
          periods=once("since-2010-camara", "2010-01-01",
                       ["tools/cl_rollcalls.py", "--since", "2010-01-01", "--no-senate",
-                       "--no-members", "--budget-seconds", B], 8000),
+                       "--no-members", "--budget-seconds", B], 8000)
+         # The Senate's hosts answer us with a bot check, so the Internet Archive's
+         # copies of its vote pages, 2009 to 2024 (11 December 2026; some 2,600).
+         + (Period("senado-archive", "2009-01-01", "",
+                   ("tools/cl_senate_wayback.py", "--budget-seconds", B), 2700,
+                   hosts=("web.archive.org", "datos.bcn.cl")),
+            # 11 December 2026: the votes of 2022-26 kept under a printed name.
+            Period("senado-names", "2022-12-13", "2026-12-11",
+                   ("tools/cl_senate_wayback.py", "--relink"), 3, hosts=("datos.bcn.cl",)),),
          hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",
          "Every vote and position; the member register holds every member since 2009. "
-         "Periods 6-8 were read in full by the weekly's build.",
+         "Periods 6 and 7 (2021 to 2025) were missed until 11 December 2026: the store held no "
+         "vote between them and the weekly's period 8.",
          periods=terms("ec_rollcalls.py", "--period",
-                       [(5, "2017-05-14", "2021-05-13", 3000), (4, "2013-05-14", "2017-05-13", 3000),
+                       [(7, "2023-11-17", "2025-05-13", 1000), (6, "2021-05-14", "2023-05-17", 1500),
+                        (5, "2017-05-14", "2021-05-13", 3000), (4, "2013-05-14", "2017-05-13", 3000),
                         (2, "2009-07-31", "2013-05-13", 3000)], extra=("--full",)),
          hosts=("datos.asambleanacional.gob.ec",)),
     Plan("gt", "votes", "ready", "Congreso de Guatemala: sessions and roll calls from a date",
@@ -438,8 +473,13 @@ VOTES = [
          periods=terms("es_rollcalls.py", "--legislature",
                        [(14, "2019-12-03", "2023-05-29", 4500), (13, "2019-05-21", "2019-09-24", 300),
                         (12, "2016-07-19", "2019-03-05", 3000), (11, "2016-01-13", "2016-05-03", 200),
-                        (10, "2011-12-13", "2015-10-27", 6000), (9, "2008-04-01", "2011-09-27", 5000)]),
-         hosts=("www.congreso.es",)),
+                        (10, "2011-12-13", "2015-10-27", 6000), (9, "2008-04-01", "2011-09-27", 5000)])
+         # The Senado (11 December 2026): www.senado.es refuses its vote files to
+         # us, so tools/es_senado.py reads the Wayback Machine's copies of them,
+         # every legislature from the X, until none is left.
+         + (Period("senado-wayback", "2011-12-13", "",
+                   ("tools/es_senado.py", "--budget-seconds", B), 300, hosts=("web.archive.org",)),),
+         hosts=("www.congreso.es", "web.archive.org")),
     Plan("be", "votes", "ready", "La Chambre plenary records (CRI) by legislature",
          "2007",
          "be_rollcalls lists an earlier legislature's sittings with legislat=N (asked 23 October "
@@ -809,7 +849,12 @@ QUESTIONS = [
                               ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 2600)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
-                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
+                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06")))
+         # 11 December 2026: the sitting legislature before the weekly's window, from the
+         # main site's search (the open data lists none of its questions: total 0).
+         + (Period("leg-56", "2024-07-04", WEEKLIES_FROM,
+                   ("tools/be_chamber.py", "--only", "questions", "--term", "56", "--since",
+                    "2024-07-04", "--until", WEEKLIES_FROM, "--budget-seconds", B), 900),),
          # The answers step reads the current legislature's questions from the
          # main site (their pages); the earlier ones' re-checks go to the open
          # data by the id the collector kept (src/pq_answers_be).
@@ -951,8 +996,12 @@ SPEECHES = [
          "2013: the first run says.",
          periods=chamber_since("nl", 4000), hosts=("gegevensmagazijn.tweedekamer.nl",)),
     Plan("ch", "speeches", "ready", "ws.parlament.ch OData Transcript", "1999",
-         "One window from 2010 that resumes by the days read.",
-         periods=chamber_since("ch", 6000), hosts=("ws.parlament.ch",)),
+         "One window from 2010 that resumes by the days read; it listed 50,000 speeches, which "
+         "end in 2015, and was recorded done, so 2015 onward is a year at a time (11 December 2026).",
+         periods=years("ch_chamber.py", lambda y, s0, e0: ["--only", "speeches", "--since", s0,
+                                                           "--until", e0, "--budget-seconds", B],
+                       first=2015, per=600) + chamber_since("ch", 6000),
+         hosts=("ws.parlament.ch",)),
     Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos and the Senate's open-data "
          "speech list, a year at a time (a month a request)", "2001",
          "--until bounds the list; on our ground only. The Senate since 13 November 2026.",
@@ -984,7 +1033,7 @@ SPEECHES += [
     Plan("pl", "speeches", "ready", "Sejm API transcripts, a term at a time", "2007",
          "pl_chamber --term N: the term's sitting days and each statement; on our ground. How "
          "far back the per-statement transcripts go is not documented: the first run says.",
-         periods=chamber_terms("pl", [(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
+         periods=chamber_terms("pl", [(10, "2023-11-13", WEEKLIES_FROM), (9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
                                       (7, "2011-11-08", "2015-11-11"), (6, "2007-11-05", "2011-11-07")],
                                "api.sejm.gov.pl", 20000),
          hosts=("api.sejm.gov.pl",)),
@@ -1000,6 +1049,16 @@ SPEECHES += [
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
                           "--until", "2024-08-15", "--budget-seconds", B), 600)),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
+    Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript", "2006",
+         "pe_chamber: 882 sittings from August 2006 to July 2017; nothing later is published "
+         "there. The rosters (tools/pe_congress_roster.py) name the speakers, so they come first.",
+         periods=tuple(Period("congreso-" + a[:4], a, b,
+                              ("tools/pe_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), n)
+                       for a, b, n in (("2016-07-27", "2017-07-31", 60),
+                                       ("2011-07-27", "2016-07-26", 370),
+                                       ("2006-07-27", "2011-07-26", 460))),
+         hosts=("www2.congreso.gob.pe",)),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
          periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
@@ -1010,7 +1069,8 @@ SPEECHES += [
          "1996",
          "at_chamber --term XXIV..XXVII; the older protocols' page layout is untested: a "
          "page it cannot read is a gap, and the first run says.",
-         periods=chamber_terms("at", [("XXVII", "2019-10-23", "2024-10-23"),
+         periods=chamber_terms("at", [("XXVIII", "2024-10-24", WEEKLIES_FROM),
+                                      ("XXVII", "2019-10-23", "2024-10-23"),
                                       ("XXVI", "2017-11-09", "2019-10-22"),
                                       ("XXV", "2013-10-29", "2017-11-08"),
                                       ("XXIV", "2008-10-28", "2013-10-28")], "www.parlament.gv.at", 3000),
@@ -1033,7 +1093,16 @@ SPEECHES.append(
                                "--since", s0, "--until", e0, "--budget-seconds", B), 450)
                        for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
-                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
+                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19")))
+         # 11 December 2026: the Diário's text answers a browser check; the open data's
+         # Intervencoes file gives each speech's speaker and the Assembleia's line on it.
+         + tuple(Period("summaries-" + leg, s0, e0,
+                        ("tools/pt_chamber.py", "--only", "interventions", "--term", leg,
+                         "--since", s0, "--until", e0, "--budget-seconds", B), 3,
+                        hosts=("www.parlamento.pt",))
+                 for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                                     ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
+                                     ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("debates.parlamento.pt",)))
 SPEECHES.append(
     Plan("be", "speeches", "ready", "La Chambre plenary records (CRIV), a legislature at a time",
@@ -1048,7 +1117,12 @@ SPEECHES.append(
                               ("tools/be_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 220)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
-                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
+                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06")))
+         # 11 December 2026: the sitting legislature before the weekly's first
+         # window, which no period covered (2024 and 2025 held nothing).
+         + (Period("leg-56", "2024-07-04", WEEKLIES_FROM,
+                   ("tools/be_chamber.py", "--only", "speeches", "--term", "56", "--since",
+                    "2024-07-04", "--until", WEEKLIES_FROM, "--budget-seconds", B), 130),),
          hosts=("www.lachambre.be",)))
 SPEECHES.append(Plan(
     "sp", "speeches", "with-votes", "read by another of sp's plans",
@@ -1076,7 +1150,8 @@ SPEECHES.append(
          periods=tuple(Period("leg-{0}".format(leg), s0, e0,
                               ("tools/fr_chamber.py", "--only", "speeches", "--term", str(leg),
                                "--since", s0, "--until", e0, "--budget-seconds", B), 1000)
-                       for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
+                       for leg, s0, e0 in ((17, "2024-07-17", WEEKLIES_FROM),
+                                           (16, "2022-06-28", "2024-06-09"),
                                            (15, "2017-06-27", "2022-06-21"),
                                            # 10 December 2026: the 14th from its sitting
                                            # pages, /14/cri/<session>/<page>.asp
@@ -1105,8 +1180,14 @@ SPEECHES.append(
          periods=years("es_history.py", lambda y, s0, e0: ["--interventions", "--since", s0,
                                                            "--until", min(e0, TODAY),
                                                            "--budget-seconds", B],
-                       last=2026, per=1000),
-         hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}))
+                       last=2026, per=1000)
+         # The Senado (11 December 2026): its open-data servlet's sitting timelines
+         # (tools/es_senado_speakers.py), every plenary speaker kept when the item
+         # debated is on our ground, the XV and XIV, until none is left.
+         + (Period("senado-speakers", "2019-12-03", "",
+                   ("tools/es_senado_speakers.py", "--max-sittings", "1500",
+                                                      "--budget-seconds", B), 130, hosts=("www.senado.es",)),),
+         hosts=("www.congreso.es", "www.senado.es"), slow_hosts={"www.congreso.es": 3.0}))
 # Slovakia (23 October 2026: Chris, 'Try everything here now'). The NR SR's
 # debate record and its transcript library are both on www.nrsr.sk (/web/,
 # /dl/), which the owner does not let programs read (OWNER_SCOPES); the
@@ -1314,7 +1395,14 @@ OTHER += [
                               ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
                                TODAY if y == int(TODAY[:4]) else "{0}-12-31".format(y),
                                "--window-days", "366"), 8)
-                       for y in range(int(TODAY[:4]), 2009, -1)),
+                       for y in range(int(TODAY[:4]), 2009, -1))
+         # The years with over 1,000 entries stopped at RIS_PAGES' ten pages
+         # (24 October 2026); each half fits (10 December 2026).
+         + tuple(Period("{0}-{1}".format(y, h), "{0}-{1}".format(y, a), "{0}-{1}".format(y, b),
+                        ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
+                         "{0}-{1}".format(y, b), "--window-days", "184"), 8)
+                 for y in (2022, 2021, 2020, 2013)
+                 for h, a, b in (("h1", "01-01", "06-30"), ("h2", "07-01", "12-31"))),
          hosts=("data.bka.gv.at",), slow_hosts={"data.bka.gv.at": 2.0}, quiet_hours=(19, 4),
          after=("tools/country_secondary_leg.py", "at", "--window-days", str(SECLEG_WINDOW))),
     needs("hu", "secondary", "Magyar Közlöny (hu_gazette_entries)", "2010",

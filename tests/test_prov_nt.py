@@ -581,3 +581,27 @@ class BackfillForms(unittest.TestCase):
         self.assertEqual(res.resolve("Inuvik Boot Leg")[0], "g")
         self.assertIsNone(res.resolve("Hay River")[0])
         self.assertIsNone(res.resolve("Hay River sore")[0])
+
+
+class LongTail1211(unittest.TestCase):
+    def test_a_constituency_missing_from_the_days_cover(self):
+        # 12 December 2019 prints neither Simpson on its cover.
+        cover = {"speaker": None, "members": [{"key": "kevin-oreilly", "name": "Kevin O'Reilly",
+                                               "riding": "Frame Lake"}]}
+        terms = [("rj-simpson", "Hay River North", "2019-11-01", None),
+                 ("rocky-simpson", "Hay River South", "2019-11-01", None)]
+        r = nt.CoverResolver(cover, terms, "2019-12-12")
+        self.assertEqual(r.resolve("Hay River North")[0], "rj-simpson")
+        self.assertEqual(r.resolve("Frame Lake")[0], "kevin-oreilly")
+        self.assertIsNone(r.resolve("Nahendeh")[0])
+
+    def test_by_election_picks_the_term_in_force(self):
+        terms = [("a", "Monfwi", "2019-11-01", "2023-01-10"), ("b", "Monfwi", "2023-02-01", None)]
+        r = nt.CoverResolver({"speaker": None, "members": []}, terms, "2023-03-30")
+        self.assertEqual(r.resolve("Monfwi")[0], "b")
+
+    def test_a_bare_spoken_result(self):
+        text = "MR. SPEAKER: Abstentions, please stand.\n18 for those in favour, zero opposed, zero\nabstentions. The motion is carried."
+        got = nt._results(text)
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0].counts, ["18", "zero", "zero"])

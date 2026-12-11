@@ -147,6 +147,56 @@ class ParseLists(unittest.TestCase):
         self.assertEqual(bills[1]["kind"], "proposición de ley")
 
 
+class ParlamentoVasco(unittest.TestCase):
+    def bills(self):
+        return {b["expediente"]: b for b in
+                R.parse_pv(R.decode(fixture("pv-iniciativas.xml", "rb")))}
+
+    def test_the_open_data_file(self):
+        b = self.bills()
+        self.assertEqual(len(b), 6)
+        got = b["13/09/02/02/00001"]
+        self.assertEqual(got["title"], "De modificación de la Ley 11/2019, de 20 de diciembre, de "
+                                       "Cooperativas de Euskadi")
+        self.assertEqual((got["kind"], got["presented"], got["lang"]),
+                         ("proposición de ley", "2024-11-14", "es"))
+        self.assertEqual(got["proponent"], "GP EA-NV, GP EH Bildu, GP SV-ES, GP Mixto-Sumar")
+        self.assertEqual(got["url"], "https://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE"
+                                     "::::SESSION:RESETBRCRMB,P18_ID:Y,84969&p_lang=es")
+
+    def test_statuses_and_kinds(self):
+        b = {k: (v["kind"], v["status"]) for k, v in self.bills().items()}
+        self.assertEqual(b, {
+            "13/09/02/02/00001": ("proposición de ley", "cerrado: Ley 7/2024, de 19 de diciembre"),
+            "13/09/02/02/00006": ("proposición de ley", "cerrado: rechazada"),
+            "13/09/02/02/00015": ("proposición de ley", "en tramitación (Pleno)"),
+            "13/09/01/01/00002": ("proyecto de ley", "cerrado: Ley 8/2024, de 20 de diciembre"),
+            "13/09/01/01/00005": ("proyecto de ley",
+                                  "en tramitación (Comisión de Hacienda y Presupuestos, Pleno)"),
+            "13/09/02/04/00002": ("ilp", "cerrado: rechazada")})
+
+    def pull(self, pages):
+        class Client:
+            def get_bytes(self, url, feed, slug, **kw):
+                n = R.SOURCES["pv"].index(url)
+                if pages[n] is None:
+                    raise FetchError(url, feed, slug, 1, "timed out")
+                return pages[n]
+        conn = store()
+        got = R.pull_list(conn, Client(), TODAY, None, "pv")
+        return got, conn.execute("SELECT COUNT(*) FROM esr_bills").fetchone()[0], \
+            conn.execute("SELECT detail FROM gaps").fetchall()
+
+    def test_every_file_is_read(self):
+        full, empty = fixture("pv-iniciativas.xml", "rb"), b"<iniciativas_open_data/>"
+        self.assertEqual(self.pull([full, empty, empty, empty]), ((6, 0, 0), 6, []))
+
+    def test_a_file_that_fails_is_a_gap_and_the_rest_is_kept(self):
+        got, rows, gaps = self.pull([fixture("pv-iniciativas.xml", "rb"), None, None, None])
+        self.assertEqual((got, rows, len(gaps)), ((6, 0, 1), 6, 1))
+        self.assertIn("timed out", gaps[0][0])
+
+
 class Collect(unittest.TestCase):
     def setUp(self):
         self.conn = store()

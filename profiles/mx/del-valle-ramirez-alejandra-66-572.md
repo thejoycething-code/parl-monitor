@@ -22,7 +22,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 February 2025, last 25 February 2025); MORENA (first 26 February 2025, last 9 November 2026).
+- Recorded at votes in the store: PT (first 25 February 2025, last 25 February 2025); MORENA (first 26 February 2025, last 18 November 2026).
 
 ## Votes on our ground (12)
 

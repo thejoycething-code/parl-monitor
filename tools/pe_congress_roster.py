@@ -28,6 +28,11 @@ www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf):
 SICR's 2016 files hold both Congresses' votes: a vote is linked against the
 roster of the Congress sitting on its date.
 
+2011-2016 and 2006-2011 (10 December 2026): each Congress's own register's
+search form lists its authors, as 2020's does (131 names for 2011-2016). The
+2006-2011 one prints no mark between surnames and given names; the Congress's
+own vote records print the comma, and a name is cut where they cut it.
+
 STORE. pe_members, chamber 'congreso', member_key 'congreso/<period>/<slug>',
 period '2021-2026'. Never deleted; a name seen again is stamped last_seen.
 
@@ -62,12 +67,18 @@ from pe_rollcalls import fold  # noqa: E402
 FEED = "pe-congress-roster"
 PERIODS = {2021: ("2021-2026", "2021-07-26", "2026-07-26"),
            2020: ("2020-2021", "2020-03-16", "2021-07-26"),
-           2016: ("2016-2019", "2016-07-27", "2019-10-01")}
+           2016: ("2016-2019", "2016-07-27", "2019-10-01"),
+           2011: ("2011-2016", "2011-07-27", "2016-07-27"),
+           2006: ("2006-2011", "2006-07-27", "2011-07-27")}
+# Periods one register's search form lists the members of, and that form.
+FORMS = {2020: ("2016-2021", "CLProLey2016.nsf/searchFormv2?OpenForm"),
+         2011: ("2011-2016", "CLProLey2011.nsf/searchFormv2?OpenForm"),
+         2006: ("2006-2011", "CLProLey2006.nsf/searchForm?OpenForm")}
 # SICR's file periods that hold more than one Congress's votes.
 SICR_SPLIT = {2016: (2016, 2020)}
 THROTTLE_S = 2.0
-REGISTER = "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/CLProLey2016.nsf/"
-REGISTER_FORM = REGISTER + "searchFormv2?OpenForm"
+REGISTERS = "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/"
+REGISTER = REGISTERS + "CLProLey2016.nsf/"
 REGISTER_VIEW = REGISTER + "Local%20Por%20Numero?OpenView&Start={0}&Count=1000"
 
 
@@ -106,6 +117,40 @@ def form_authors(page):
         if name:
             out[name] = 1
     return out
+
+
+def form_unsplit(page):
+    """The 2006-2011 register's authors: names with no mark between surnames
+    and given names ('Abugattás Majluf Daniel Fernando')."""
+    m = re.search(r'<select[^>]*name="word3"[^>]*>(.*?)</select>', page, re.S | re.I)
+    out = []
+    for opt in re.findall(r"<option[^>]*>([^<\n]*)", m.group(1) if m else "", re.I):
+        name = re.sub(r"\s+", " ", html.unescape(opt).replace("\xa0", " ")).strip()
+        if name and not name.startswith("<"):
+            out.append(name)
+    return out
+
+
+def split_by_votes(names, printed):
+    """({'Surnames, Given': 1}, [names not split]): each unsplit name cut where
+    the vote records print the comma. Only when every record that prints those
+    surnames, and one of the given names, cuts it in the same place."""
+    cuts = {}
+    for p in printed:
+        sur, _, given = p.partition(",")
+        key = tuple(fold(sur).upper().split())
+        if key and given.strip():
+            cuts.setdefault(key, set()).update(fold(given).upper().split())
+    out, left = {}, []
+    for name in names:
+        words = name.split()
+        up = [fold(w).upper() for w in words]
+        at = [i for i in range(1, len(words)) if cuts.get(tuple(up[:i]), set()) & set(up[i:])]
+        if len(at) == 1:
+            out["{0}, {1}".format(" ".join(words[:at[0]]), " ".join(words[at[0]:]))] = 1
+        else:
+            left.append(name)
+    return out, left
 
 
 def view_rows(page):
@@ -185,6 +230,11 @@ def resolve_once(members, name_raw):
     initial ('ERNESTO' for 'Carlos Ernesto', 'JUAN C' for 'Juan Carlos'). A name
     with no comma must be the member's whole name. Two or more candidates: None."""
     name = (name_raw or "").strip()
+    if "," not in name and len(name.split()) > 1:
+        # The nominal sheets of 2020-21 print surnames alone (src/pe_nominal.py).
+        alone = [m[0] for m in members if _key(m[1]) == _key(name)]
+        if len(alone) == 1:
+            return alone[0]
     if "," in name:
         s_raw, g_raw = name.split(",", 1)
     else:
@@ -226,8 +276,54 @@ def roster_index(conn, period):
     return out
 
 
+# A name the register and the vote records print too differently to compare:
+# Gladys Echaíz Ramos, viuda de Núñez Izaga, is 'Echaíz de Núñez Izaga' in one
+# and 'Echaíz Ramos Vda de Núñez' in the other.
+ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"}}
+NEAR = 3        # letters a misread name may differ by ...
+CLEAR = 4       # ... when the next member is at least this many further off
+
+
+def _distance(a, b):
+    """Levenshtein."""
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        new = [i]
+        for j, y in enumerate(b, 1):
+            new.append(min(row[j] + 1, new[-1] + 1, row[j - 1] + (x != y)))
+        row = new
+    return row[-1]
+
+
+def _read(text):
+    """_key, with the V Tesseract reads as 'VW' or 'WV' put back."""
+    return _key(text).replace("VV", "V")
+
+
+def resolve_near(members, name_raw):
+    """The member a misread name can only be ('HETIDINGER BALLESTEROS, MNELCY'
+    is Heidinger Ballesteros, Nelcy): at most NEAR letters off, with every other
+    member of that Congress CLEAR letters further. None otherwise."""
+    s, _, g = (name_raw or "").partition(",")
+    s, g = _read(s), _read(g)
+    if len(s) < 8 or len(g) < 3:
+        return None
+    n, found = len(g.split()), []
+    for m in members:
+        mg = _read(m[2]).split()
+        found.append((_distance(s, _read(m[1])) + min(
+            _distance(g, " ".join(mg[:n])), _distance(g, " ".join(mg))), m[0]))
+    found.sort()
+    if found and found[0][0] <= NEAR and (
+            len(found) == 1 or found[1][0] >= found[0][0] + CLEAR):
+        return found[0][1]
+    return None
+
+
 def relink(conn, period):
-    """Link the period's unlinked SICR votes; (linked, still unlinked names)."""
+    """Link the period's unlinked SICR votes; (linked, still unlinked names).
+    Never a second row of one vote to the same member: a misread name's row may
+    stand beside the member's own (10 December 2026)."""
     _, start, end = PERIODS[period]
     members = roster_index(conn, period)
     linked, left = 0, set()
@@ -235,9 +331,17 @@ def relink(conn, period):
         "SELECT v.division_key, v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
         "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.date >= ? AND d.date < ?",
         (start, end)).fetchall()
+    aliases = {a: k for a, k in ALIASES.get(period, {}).items() if any(m[0] == k for m in members)}
+    near = {}
     for key, name in rows:
         mkey = resolve(members, name or "")
-        if mkey:
+        if not mkey:
+            if name not in near:
+                near[name] = resolve_near(members, name) or next(
+                    (k for a, k in aliases.items() if _key(name).startswith(a)), None)
+            mkey = near[name]
+        if mkey and not conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND member_key=? "
+                                     "LIMIT 1", (key, mkey)).fetchone():
             conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? "
                          "AND member_key IS NULL", (mkey, key, name))
             linked += 1
@@ -249,19 +353,34 @@ def relink(conn, period):
 
 def pull_register(conn, client, period, today, budget_s=None, log=print):
     """The 2016 or 2020 Congress from the 2016-2021 register; (stored, gaps, finished)."""
-    if period == 2020:
+    if period in FORMS:
+        years, form = FORMS[period]
         try:
-            page = _decode(client.get_bytes(REGISTER_FORM, FEED, "register-form", archive=False))
+            page = _decode(client.get_bytes(REGISTERS + form, FEED, "register-form", archive=False, timeout=120))
         except FetchError as exc:
-            db.record_gap(conn, FEED, "2016-2021 register's form unreadable: {0}".format(str(exc)[:110]), today)
+            db.record_gap(conn, FEED, "{0} register's form unreadable: {1}".format(years, str(exc)[:110]), today)
             return 0, 1, True
-        names = form_authors(page)
+        names, gaps = form_authors(page), 0
         if not names:
-            db.record_gap(conn, FEED, "2016-2021 register's form lists no author", today)
+            # 2006-2011: no mark between surnames and given names; the period's
+            # own vote records, read before this, say where each is cut.
+            _, start, end = PERIODS[period]
+            printed = [r[0] for r in conn.execute(
+                "SELECT DISTINCT v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
+                "WHERE d.chamber='congreso' AND d.counts_match=1 AND d.date>=? AND d.date<? "
+                "AND v.name_raw LIKE '%,%'", (start, end))]
+            names, left = split_by_votes(form_unsplit(page), printed)
+            if left:
+                gaps = 1
+                db.record_gap(conn, FEED, "{0} register: {1} author(s) printed with no mark between "
+                              "surnames and given names, and no vote record to say: {2}".format(
+                                  years, len(left), "; ".join(left[:40])), today)
+        if not names:
+            db.record_gap(conn, FEED, "{0} register's form lists no author".format(years), today)
             return 0, 1, True
         n = store_roster(conn, period, names, today)
-        log("pe-congress-roster 2020: {0} member(s) on the register's authors list".format(n))
-        return n, 0, True
+        log("pe-congress-roster {0}: {1} member(s) on the register's authors list".format(period, n))
+        return n, gaps, True
     label, start, end = PERIODS[period]
     done = {r[0] for r in conn.execute("SELECT number FROM pe_roster_docs WHERE period=?", (label,))}
     t0, gaps, rows, at = time.monotonic(), 0, [], 1
@@ -313,7 +432,7 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
 
 def pull(conn, client, period, today, log=print, budget_s=None):
     """(authors stored, gaps)."""
-    if period in (2016, 2020):
+    if period == 2016 or period in FORMS:
         n, gaps, finished = pull_register(conn, client, period, today, budget_s=budget_s, log=log)
         return n, gaps + (0 if finished else 1)
     names, row_start, total = {}, 0, None

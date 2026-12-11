@@ -11,7 +11,8 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- marriage and family (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-04-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -28,7 +29,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Apr 2011 | A favor | PAN (at the vote) | De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide la Ley de Migració… · their vote meant: voting to approve the committee report recommending the new Migration Law and changes to several related laws (read by the free session judge) | religious freedom, tier 1 |
-| 28 Apr 2011 | A favor | PAN (at the vote) | De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de do… · their vote meant: to approve the text “De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 28 Apr 2011 | A favor | PAN (at the vote) | De la Comisión de Salud, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de do… · their vote meant: a vote in favour approved the decree amending the General Health Law on organ donation, both in general and in detail (read by the free session judge) | organ donation, tier 1 |
 | 26 Apr 2011 | A favor | PAN (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36 y el 46 Bis a la Ley General de Acc… | sex-based rights, tier 2 |
 
 ## Notes

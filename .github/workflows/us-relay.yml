@@ -1,0 +1,74 @@
+name: US relay
+
+# 11 December 2026. A few US legislatures' sites answer only US addresses, and
+# refuse the Mini and every free in-country exit (docs/geo-routes.md). This
+# fetches a handful of their public pages for a waiting clip (src/us_relay.py
+# on the Mini dispatches it and reads the artifact). READ-ONLY: no store, no
+# commit, no secrets. Only hosts under `github:` in config/geo_routes.yaml are
+# asked, with the project's own User-Agent; a refusal or a challenge is left
+# as it is. One short run per request: under a minute for pages. New Jersey's
+# recordings answer only US addresses too, so its sound (a few minutes) and
+# its cut are made here; it sits about ten days a year.
+
+run-name: "US relay ${{ inputs.token }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated URLs (hosts in config/geo_routes.yaml, github:)"
+        type: string
+        required: true
+      mode:
+        description: "pages; or one recording's sound, or a cut of it"
+        type: choice
+        options: [pages, sound, cut]
+        default: pages
+      lo:
+        description: "cut: from this second"
+        type: string
+        default: ""
+      hi:
+        description: "cut: to this second"
+        type: string
+        default: ""
+      follow:
+        description: "Regex: also fetch links on those pages that match it"
+        type: string
+        default: ""
+      token:
+        description: "The asker's name for this run"
+        type: string
+        default: "by hand"
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            src
+            config
+      - name: ffmpeg
+        if: inputs.mode != 'pages'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Fetch
+        env:
+          URLS: ${{ inputs.urls }}
+          MODE: ${{ inputs.mode }}
+          LO: ${{ inputs.lo }}
+          HI: ${{ inputs.hi }}
+          FOLLOW: ${{ inputs.follow }}
+        run: |
+          python3 -c "import yaml" 2>/dev/null || pip install -q pyyaml
+          python3 -m src.us_relay run relay-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: relay-out
+          path: relay-out
+          retention-days: 1

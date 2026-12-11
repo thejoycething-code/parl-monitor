@@ -155,13 +155,13 @@ class Prober:
         return rp.can_fetch(UA, url) and rp.can_fetch("*", url) and rule_allows(rp.star_rules, url)
 
     def save(self, host, name, body):
-        d = os.path.join(self.out, host)
+        d = os.path.join(self.out, host.replace(":", "_"))
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, name), "wb") as fh:
             fh.write(body)
 
     def index(self, host, line):
-        d = os.path.join(self.out, host)
+        d = os.path.join(self.out, host.replace(":", "_"))
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.tsv"), "a", encoding="utf-8") as fh:
             fh.write(line + "\n")

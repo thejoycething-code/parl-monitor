@@ -438,6 +438,10 @@ def _k(text):
     return fold(squash(text)).lower()
 
 
+# A given name the Senate prints and the BCN's list does not hold.
+GIVEN_ALSO = {"S-1328": "rojo"}      # José Manuel Rojo Edwards Silva
+
+
 class SenatorIndex:
     """Resolve "Gatica B., María José" to a senator's member key.
 
@@ -465,7 +469,12 @@ class SenatorIndex:
                      or _k(s.get("surname2"))[:1] == initial]
         first = (_k(given).split(" ") or [""])[0]
         if first:
-            cands = [s for s in cands if (_k(s.get("given")).split(" ") or [""])[0] == first]
+            names = {id(s): (_k(s.get("given")) + " " +
+                             GIVEN_ALSO.get(s.get("member_key"), "")).split() for s in cands}
+            # The first given name; failing that any of them: 'Carvajal A., Loreto'
+            # is María Loreto, and the BCN's 'José Manuel' Edwards is 'Edwards ., Rojo'.
+            cands = ([s for s in cands if names[id(s)][:1] == [first]]
+                     or [s for s in cands if first in names[id(s)]])
         return cands[0] if len(cands) == 1 else None
 
 
@@ -829,6 +838,13 @@ def store_senate_votes(conn, tax, boletin, votes, index, today, unresolved):
     seen = {}
     for v in votes or ():
         key = senate_division_key(boletin, v, seen)
+        # Already held from the archive, under the Senate's own vote number
+        # (tools/cl_senate_wayback.py, 11 December 2026).
+        if conn.execute("SELECT 1 FROM cl_divisions WHERE division_key LIKE 'senado-v%' AND "
+                        "date=? AND COALESCE(source_id, '')=? AND yes=? AND no=? AND abstain=? "
+                        "AND paired=?", (v["date"], v["session"] or "", v["yes"], v["no"],
+                                         v["abstain"], v["paired"])).fetchone():
+            continue
         positions = []
         for p in v["positions"]:
             s = index.resolve(p["name"])

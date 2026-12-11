@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<iniciativas_open_data>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\01\01\00002">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>1</iniciativas_serie>
+<iniciativas_subserie>1</iniciativas_subserie>
+<iniciativas_num_correlativo>2</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\84869\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proyecto de ley de presupuestos
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+Por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2025
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>31.10.2024</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_baja>
+<iniciativas_baja_fecha>17.01.2025</iniciativas_baja_fecha>
+</iniciativas_baja>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_completo><![CDATA[
+Gobierno Vasco
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_tramitacion_ante>
+<iniciativas_tramitacion_ante_codigo>
+13\06\02\01\00001
+</iniciativas_tramitacion_ante_codigo>
+<iniciativas_tramitacion_ante_descripcion><![CDATA[
+Comisión de Hacienda y Presupuestos
+]]></iniciativas_tramitacion_ante_descripcion>
+</iniciativas_tramitacion_ante>
+<iniciativas_procedimiento><![CDATA[
+Ordinario
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+Cerrado
+]]></iniciativas_situacion>
+<iniciativas_pendientes>
+<iniciativas_pendiente><![CDATA[
+Comisión de Hacienda y Presupuestos
+]]></iniciativas_pendiente>
+<iniciativas_pendiente><![CDATA[
+Pleno
+]]></iniciativas_pendiente>
+</iniciativas_pendientes>
+<iniciativas_leyes>
+<iniciativas_ley>
+<iniciativas_ley_titulo><![CDATA[
+Ley 8/2024, de 20 de diciembre, por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2025.
+]]></iniciativas_ley_titulo>
+<iniciativas_ley_numero>2024/0008</iniciativas_ley_numero>
+<iniciativas_ley_situacion>
+Modificada
+</iniciativas_ley_situacion>
+http://www.legebiltzarra.eus/ords/f?p=CTP:LEYES_DETALLE::::SESSION:RESETBRCRMB,P63_ID:Y,\489\&p_lang=es
+<iniciativas_ley_link>
+
+</iniciativas_ley_link>
+</iniciativas_ley>
+</iniciativas_leyes>
+<iniciativas_expediente_gobierno><![CDATA[
+13-1209-OTACC
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>20.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de la certificación al Gobierno Vasco. Aprobación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>20.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de la certificación al lehendakari. Aprobación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>23.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>15.01.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de corrección de errores al Gobierno Vasco
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>17.01.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de corrección de errores de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\01\01\00005">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>1</iniciativas_serie>
+<iniciativas_subserie>1</iniciativas_subserie>
+<iniciativas_num_correlativo>5</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\92036\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proyecto de ley de presupuestos
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+Por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2027
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>27.10.2026</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_completo><![CDATA[
+Gobierno Vasco
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_tramitacion_ante>
+<iniciativas_tramitacion_ante_codigo>
+13\06\02\01\00001
+</iniciativas_tramitacion_ante_codigo>
+<iniciativas_tramitacion_ante_descripcion><![CDATA[
+Comisión de Hacienda y Presupuestos
+]]></iniciativas_tramitacion_ante_descripcion>
+</iniciativas_tramitacion_ante>
+<iniciativas_procedimiento><![CDATA[
+Ordinario
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+En curso
+]]></iniciativas_situacion>
+<iniciativas_pendientes>
+<iniciativas_pendiente><![CDATA[
+Comisión de Hacienda y Presupuestos
+]]></iniciativas_pendiente>
+<iniciativas_pendiente><![CDATA[
+Pleno
+]]></iniciativas_pendiente>
+</iniciativas_pendientes>
+<iniciativas_expediente_gobierno><![CDATA[
+13-8672-OTACC
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>01.12.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Calificación de enmiendas por la Mesa del Parlamento. Enmiendas al articulado y a las partidas
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>01.12.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Calificación de enmiendas por la Mesa del Parlamento. Enmiendas al articulado y a las partidas
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>01.12.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Calificación de enmiendas por la Mesa del Parlamento. Enmiendas al articulado y a las partidas
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>04.12.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de las enmiendas
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>04.12.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Celebración de la sesión plenaria. Se rechaza la devolución del proyecto de ley al Gobierno
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\02\02\00001">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>2</iniciativas_serie>
+<iniciativas_subserie>2</iniciativas_subserie>
+<iniciativas_num_correlativo>1</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\84969\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proposición de ley por iniciativa de grupo parlamentario
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+De modificación de la Ley 11/2019, de 20 de diciembre, de Cooperativas de Euskadi
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>14.11.2024</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_baja>
+<iniciativas_baja_fecha>19.12.2024</iniciativas_baja_fecha>
+</iniciativas_baja>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP EA-NV
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP Euzko Abertzaleak-Nacionalistas Vascos (GP EA-NV)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP EH Bildu
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP EH Bildu (GP EH Bildu)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP SV-ES
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP Socialistas Vascos-Euskal Sozialistak (GP SV-ES)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP Mixto-Sumar
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP Grupo Mixto-Sumar (GP Mixto-Sumar)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_tramitacion_ante>
+<iniciativas_tramitacion_ante_codigo>
+13\08\01\00\00001
+</iniciativas_tramitacion_ante_codigo>
+<iniciativas_tramitacion_ante_descripcion><![CDATA[
+Pleno
+]]></iniciativas_tramitacion_ante_descripcion>
+</iniciativas_tramitacion_ante>
+<iniciativas_procedimiento><![CDATA[
+Lectura única
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+Cerrado
+]]></iniciativas_situacion>
+<iniciativas_pendientes>
+<iniciativas_pendiente><![CDATA[
+Pleno
+]]></iniciativas_pendiente>
+</iniciativas_pendientes>
+<iniciativas_leyes>
+<iniciativas_ley>
+<iniciativas_ley_titulo><![CDATA[
+Ley 7/2024, de 19 de diciembre, de modificación de la Ley 11/2019, de 20 de diciembre, de Cooperativas de Euskadi.
+]]></iniciativas_ley_titulo>
+<iniciativas_ley_numero>2024/0007</iniciativas_ley_numero>
+http://www.legebiltzarra.eus/ords/f?p=CTP:LEYES_DETALLE::::SESSION:RESETBRCRMB,P63_ID:Y,\491\&p_lang=es
+<iniciativas_ley_link>
+
+</iniciativas_ley_link>
+</iniciativas_ley>
+</iniciativas_leyes>
+<iniciativas_observaciones><![CDATA[
+Urgente y lectura única
+]]></iniciativas_observaciones>
+<iniciativas_expediente_gobierno><![CDATA[
+13-1367-PLEY
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>19.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de la certificación al Gobierno Vasco. Aprobación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>19.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de la certificación al lehendakari. Aprobación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>20.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de retirada de enmiendas
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>23.12.2024</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la ley
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>14.01.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la ley en el Boletín Oficial del País Vasco
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\02\02\00006">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>2</iniciativas_serie>
+<iniciativas_subserie>2</iniciativas_subserie>
+<iniciativas_num_correlativo>6</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\87147\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proposición de ley por iniciativa de grupo parlamentario
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+De lucha contra el racismo y la xenofobia en Euskadi
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>18.06.2025</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_baja>
+<iniciativas_baja_fecha>02.10.2025</iniciativas_baja_fecha>
+</iniciativas_baja>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP Mixto-Sumar
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP Grupo Mixto-Sumar (GP Mixto-Sumar)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_tramitacion_ante>
+<iniciativas_tramitacion_ante_codigo>
+13\08\01\00\00001
+</iniciativas_tramitacion_ante_codigo>
+<iniciativas_tramitacion_ante_descripcion><![CDATA[
+Pleno
+]]></iniciativas_tramitacion_ante_descripcion>
+</iniciativas_tramitacion_ante>
+<iniciativas_procedimiento><![CDATA[
+Ordinario
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+Cerrado
+]]></iniciativas_situacion>
+<iniciativas_acuerdo><![CDATA[
+Rechazada
+]]></iniciativas_acuerdo>
+<iniciativas_expediente_gobierno><![CDATA[
+13-3590-PLEY
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>11.07.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>19.09.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Recepción del criterio del Gobierno
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>23.09.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Toma de conocimiento del criterio del Gobierno por la Mesa del Parlamento
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>02.10.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Celebración de la sesión plenaria. Se rechaza la toma en consideración de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>10.10.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la no toma en consideración. Acuerdo de pleno
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\02\02\00015">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>2</iniciativas_serie>
+<iniciativas_subserie>2</iniciativas_subserie>
+<iniciativas_num_correlativo>15</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\92058\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proposición de ley por iniciativa de grupo parlamentario
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+De modificación de la Ley 2/2006, de 30 de junio, de Suelo y Urbanismo, para la implantación de la ventanilla única urbanística y la coordinación de los procedimientos de licencia urbanística
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>29.10.2026</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_grupo><![CDATA[
+GP PV-ETP
+]]></iniciativas_proponente_grupo>
+<iniciativas_proponente_completo><![CDATA[
+GP Popular Vasco-Euskal Talde Popularra (GP PV-ETP)
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_tramitacion_ante>
+<iniciativas_tramitacion_ante_codigo>
+13\08\01\00\00001
+</iniciativas_tramitacion_ante_codigo>
+<iniciativas_tramitacion_ante_descripcion><![CDATA[
+Pleno
+]]></iniciativas_tramitacion_ante_descripcion>
+</iniciativas_tramitacion_ante>
+<iniciativas_procedimiento><![CDATA[
+Ordinario
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+En curso
+]]></iniciativas_situacion>
+<iniciativas_pendientes>
+<iniciativas_pendiente><![CDATA[
+Pleno
+]]></iniciativas_pendiente>
+</iniciativas_pendientes>
+<iniciativas_expediente_gobierno><![CDATA[
+13-8568-PLEY
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>03.11.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Admisión a trámite de la iniciativa por la Mesa del Parlamento. Tramitación ordinaria
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>03.11.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío de la iniciativa al Gobierno Vasco para emisión de criterio
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>06.11.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>20.11.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Recepción del criterio del Gobierno
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>24.11.2026</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Toma de conocimiento del criterio del Gobierno por la Mesa del Parlamento
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+<iniciativas_expediente>
+<iniciativas_numero_expediente clave="13\09\02\04\00002">
+<iniciativas_legislatura>13</iniciativas_legislatura>
+<iniciativas_seccion>9</iniciativas_seccion>
+<iniciativas_serie>2</iniciativas_serie>
+<iniciativas_subserie>4</iniciativas_subserie>
+<iniciativas_num_correlativo>2</iniciativas_num_correlativo>
+<iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\85332\&p_lang=es
+]]></iniciativas_expediente_link>
+</iniciativas_numero_expediente>
+<iniciativas_tipo_expediente><![CDATA[
+Proposición de ley por iniciativa popular
+]]></iniciativas_tipo_expediente>
+<iniciativas_titulo><![CDATA[
+Para la reforma del texto refundido de la Ley del Estatuto de los Trabajadores, dirigida al reconocimiento competencial a las comunidades autónomas para el establecimiento de un SMI propio de acuerdo con las previsiones del artículo 150.1 CE
+]]></iniciativas_titulo>
+<iniciativas_alta>
+<iniciativas_alta_fecha>08.01.2025</iniciativas_alta_fecha>
+</iniciativas_alta>
+<iniciativas_baja>
+<iniciativas_baja_fecha>13.11.2025</iniciativas_baja_fecha>
+</iniciativas_baja>
+<iniciativas_proponentes>
+<iniciativas_proponente>
+<iniciativas_proponente_completo><![CDATA[
+Comisión Promotora de la Iniciativa Legislativa Popular
+]]></iniciativas_proponente_completo>
+</iniciativas_proponente>
+</iniciativas_proponentes>
+<iniciativas_procedimiento><![CDATA[
+Ordinario
+]]></iniciativas_procedimiento>
+<iniciativas_situacion><![CDATA[
+Rechazado
+]]></iniciativas_situacion>
+<iniciativas_expediente_gobierno><![CDATA[
+13-4173-PLEY
+]]></iniciativas_expediente_gobierno>
+<iniciativas_tramites><iniciativas_tramite><iniciativas_tramite_fecha>11.11.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío del acuerdo a los promotores de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>13.11.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Celebración de la sesión plenaria. Se rechaza la toma en consideración de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>14.11.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío del acuerdo al Gobierno Vasco. No tomada en consideración
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>14.11.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Envío del acuerdo a los promotores de la iniciativa
+]]></iniciativas_tramite_descripcion></iniciativas_tramite>
+<iniciativas_tramite><iniciativas_tramite_fecha>21.11.2025</iniciativas_tramite_fecha><iniciativas_tramite_descripcion><![CDATA[
+Publicación de la no toma en consideración. Acuerdo de pleno
+]]></iniciativas_tramite_descripcion></iniciativas_tramite></iniciativas_tramites>
+</iniciativas_expediente>
+</iniciativas_open_data>

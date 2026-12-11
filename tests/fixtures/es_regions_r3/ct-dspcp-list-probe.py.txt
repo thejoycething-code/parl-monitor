@@ -1,0 +1,33 @@
+"""Parlament de Catalunya: list plenary Diaris de sessions (DSPC-P) from the public APEX search. One GET + one POST per 100."""
+import re,json,sys,time,html,urllib.request,urllib.parse,http.cookiejar
+UA="CitizenGO-ParlMonitor/1.0"
+def fetch(offset,doctype="PUB_DSPCP",limit=100):
+    op=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())); op.addheaders=[("User-Agent",UA)]
+    U="https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/cerca-de-documents?clear=100&p100_tipus_document=%s&p100_ordenacio=DATA_DOC_DESC&p100_cerca_executada=S"%doctype
+    t=op.open(U,timeout=60).read().decode()
+    def inp(id):
+        m=re.search(r'<input[^>]*id="%s"[^>]*>'%id,t); return html.unescape(re.search(r'value="([^"]*)"',m.group()).group(1)) if m else ""
+    m=re.search(r'resultats_cerca","(UkVH[^"]+)",\{"pageItems":"([^"]+)"',t); ident=json.loads('"%s"'%m.group(1)); items=[x[1:] for x in m.group(2).split(',')]
+    rid=re.search(r'report_(\d{10,})',t)
+    cks=dict((a,html.unescape(b)) for a,b in re.findall(r'data-for="([^"]+)" value="([^"]+)"',t))
+    vals={"P100_CERCA_EXECUTADA":"S","P100_TIPUS_DOCUMENT":[doctype],"P100_PAGE_OFFSET":str(offset),"P100_ORDENACIO":"DATA_DOC_DESC","P100_PAGE_LIMIT":str(limit)}
+    L=[]
+    for n in items:
+        d={"n":n,"v":vals.get(n, inp(n) if n in cks else "")}
+        if n in cks: d["ck"]=cks[n]
+        if n=="P100_TIPUS_DOCUMENT": d["s"]="|"
+        L.append(d)
+    pj={"pageItems":{"itemsToSubmit":L,"protected":inp("pPageItemsProtected"),"rowVersion":"","formRegionChecksums":[]},"salt":inp("pSalt")}
+    body={"p_flow_id":"300","p_flow_step_id":"100","p_instance":inp("pInstance"),"p_debug":"","p_request":"PLUGIN="+ident,"p_widget_action":"reset","x01":rid.group(1) if rid else "1830865070107343075","p_json":json.dumps(pj)}
+    time.sleep(3)
+    r=op.open("https://www.parlament.cat/ext/wwv_flow.ajax?p_context="+inp("pContext"),urllib.parse.urlencode(body).encode(),timeout=90).read().decode()
+    return r
+if __name__=="__main__":
+    out=[]
+    for off in map(int,sys.argv[2:]):
+        r=fetch(off,sys.argv[1]); rows=[x for x in re.findall(r'<tr><td.*?</tr>',r,re.S) if 'id_document' in x]
+        for x in rows:
+            c={h:re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',y))).strip() for h,y in re.findall(r'<td[^>]*headers="(\w+)"[^>]*>(.*?)</td>',x,re.S)}
+            i=re.search(r'id_document=(\d+)',x); out.append([c.get('TITOL_DOCUMENT'),c.get('LEGISLATURA'),c.get('DATA_DOCUMENT'),c.get('SESSIONS'),i and i.group(1)])
+        print(off,len(rows),r[:100] if not rows else out[-1],file=sys.stderr); time.sleep(3)
+    json.dump(out,open("out/cat-%s.json"%sys.argv[1],"w"),ensure_ascii=False,indent=0)

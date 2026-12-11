@@ -1,0 +1,202 @@
+"""Spain's regional parliaments: speaker turns from the Diarios (src/esr_diario.py) and the speeches
+reader (tools/esr_chamber.py), on the samples scoped on 11 December 2026."""
+
+import json
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import esr_chamber as ch  # noqa: E402
+from src import db, drain, es_regions_store, esr_diario as d  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "es_regions_scope")
+
+
+def text(name):
+    with open(os.path.join(FIX, name), encoding="utf-8", errors="replace") as fh:
+        return fh.read()
+
+
+class Turns(unittest.TestCase):
+    def roles(self, turns):
+        out = {}
+        for t in turns:
+            out[t["role"]] = out.get(t["role"], 0) + 1
+        return out
+
+    def test_canarias_paragraphs(self):
+        doc = json.loads(text("cn-transcripts.json"))[0]
+        turns = d.turns([p["texto"] for p in doc["parrafos"]])
+        member = [t for t in turns if t["role"] == "member"][0]
+        self.assertEqual(member["speaker"], "CURBELO CURBELO")
+        self.assertTrue(member["debate"].startswith("11L/PO/P-2717"))
+        self.assertTrue(member["text"].startswith("Gracias, presidenta."))
+        gov = [t for t in turns if t["role"] == "government"][0]
+        self.assertEqual(gov["speaker"], "Machín Tavío")
+
+    def test_andalucia_head_on_its_own_line(self):
+        turns = d.turns(text("an-votes.txt").splitlines())
+        self.assertEqual(turns[0]["role"], "chair")
+        self.assertEqual(turns[1]["speaker"], "EXTREMERA LÓPEZ")
+        self.assertTrue(turns[1]["text"].startswith("Sí, las he dicho."))
+        self.assertEqual(d.first_date(text("an-votes.txt")), "2026-11-26")
+
+    def test_house_variations(self):
+        ar = d.turns(text("ar-votes.txt").splitlines())
+        self.assertIn("TABANERA ASENSIO", [t["speaker"] for t in ar])
+        ri = d.turns(text("ri-votes.txt").splitlines())
+        self.assertIn("COTELO BALMASEDA", [t["speaker"] for t in ri if t["role"] == "member"])
+        cb = d.turns(text("cb-speeches.txt").splitlines())
+        self.assertEqual(self.roles(cb).get("government"), 3)
+        self.assertIn("PÉREZ SALAZAR", [t["speaker"] for t in cb])
+        cm = d.turns(text("cm-votes.txt").splitlines())
+        self.assertEqual(cm[0]["speaker"], "Pablo Bellido Acevedo")
+        self.assertEqual(cm[0]["role"], "chair")
+
+    def test_prose_is_not_a_turn(self):
+        self.assertEqual(d.turns(["El señor Moreno Moya ha hablado por usted."]), [])
+
+
+class Reader(unittest.TestCase):
+    def setUp(self):
+        self.conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+
+    def ctx(self, client, max_docs=10):
+        return ch.Ctx(self.conn, client, ch.taxonomies(), "2026-12-11", drain.Budget(600), max_docs,
+                      log=lambda *a: None)
+
+    def test_canarias_stores_on_our_ground_only_and_never_twice(self):
+        doc = json.loads(text("cn-transcripts.json"))[0]
+        doc["parrafos"].append({"orden": 9, "n_linea": 9999, "texto": "La señora GONZÁLEZ PÉREZ: Pedimos "
+                                "que el aborto no se financie con fondos públicos y que se proteja la vida del "
+                                "no nacido."})
+
+        class Client:
+            asked = 0
+
+            def get_json(self, url, feed, slug, timeout=None):
+                Client.asked += 1
+                return [doc]
+        c = self.ctx(Client())
+        ch.canarias(c)
+        self.assertEqual(c.docs, 1)
+        rows = self.conn.execute("SELECT speaker, chamber, role FROM esr_speeches").fetchall()
+        self.assertIn(("GONZÁLEZ PÉREZ", "cn", "member"), rows)
+        self.assertNotIn("chair", [r[2] for r in rows])
+        again = self.ctx(Client())
+        ch.canarias(again)
+        self.assertEqual(again.docs, 0)
+
+    def test_lists(self):
+        an = ch.parse_an_list(text("an-transcripts.html"))
+        self.assertEqual(an[0], ("an:diario-207994", ch.AN_BASE + "pdf.do?tipodoc=diario&id=207994"))
+        ar = ch.parse_ar_list(text("ar-transcripts.html"))
+        self.assertTrue(ar[0][0].startswith("ar:DSCA_7_Pleno_2026-06-11"))
+        self.assertNotIn("\\\\", ar[0][1])
+        rows = [("20250101000000", "https://www.parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D120036.pdf"),
+                ("20260101000000", "https://www.parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D120036.pdf"),
+                ("20260101000000", "https://www.parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D120105.pdf")]
+        ga = ch.ga_items(rows)
+        self.assertEqual([x[0] for x in ga], ["ga:D120105", "ga:D120036"])
+        self.assertTrue(ga[1][1].startswith("https://web.archive.org/web/20260101000000id_/"))
+
+    def test_castilla_leon_plenary_list(self):
+        items = ch.parse_cl_list(text("cl-transcripts.html"))
+        self.assertEqual(len(items), 14)
+        self.assertEqual(items[0], ("cl:DSPLN1200014",
+                                    "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200014A.pdf"))
+        self.assertEqual(items[-1][0], "cl:DSPLN1200001")
+        self.assertIn("cl", ch.READERS)
+
+    def test_cantabria_plenary_list_skips_committees(self):
+        items = ch.parse_cb_list(text("cb-transcripts.html"))
+        self.assertTrue(items)
+        self.assertFalse([d for d, _ in items if d.endswith("b11")])
+        self.assertIn(("cb:diario-de-sesion-no-113-fasc-211",
+                       "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
+                      items)
+
+    def test_rioja_and_cantabria_turns(self):
+        ri = d.turns(text("ri-votes.txt").splitlines())
+        self.assertIn("COTELO BALMASEDA", [t["speaker"] for t in ri if t["role"] == "member"])
+        cb = d.turns(text("cb-speeches.txt").splitlines())
+        self.assertIn("PÉREZ SALAZAR", [t["speaker"] for t in cb if t["role"] == "member"])
+        self.assertTrue(ch.pdf_link('<a href="/x/dspr-11-68/@@download/file">PDF</a>', ch.RI_BASE + "dspr-11-68")
+                        .endswith("/x/dspr-11-68/@@download/file"))
+
+    def test_extremadura_post_as_html(self):
+        lines = ch.html_lines(text("ex-votes.html"))
+        turns = d.turns(lines)
+        self.assertIn("DE MIGUEL PÉREZ", [t["speaker"] for t in turns if t["role"] == "member"])
+        self.assertIn("Guardiola Martín", [t["speaker"] for t in turns if t["role"] == "government"])
+        head = next(i for i, ln in enumerate(lines) if ln.startswith("DSAE"))
+        self.assertEqual(d.first_date("\n".join(lines[head:head + 300])), "2026-11-19")
+        self.assertEqual(ch.parse_ex_list('<a href="https://www.asambleaex.es/publicacionesxii/?p=812">x</a>'
+                                          '<a href="/publicacionesxii/?p=812">y</a>'),
+                         [("ex:p-812", "https://www.asambleaex.es/publicacionesxii/?p=812")])
+
+    def test_asturias_and_balears(self):
+        from src.pq_answers_es import pdf_text
+        r3 = os.path.join(ROOT, "tests", "fixtures", "es_regions_r3")
+        with open(os.path.join(r3, "as-12J129.pdf"), "rb") as fh:
+            turns = d.turns(pdf_text(fh.read()).splitlines())
+        self.assertIn(("Barbón Rodríguez", "government"), [(t["speaker"], t["role"]) for t in turns])
+        self.assertIn("TOMÉ NESTAL", [t["speaker"] for t in turns if t["role"] == "member"])
+        with open(os.path.join(r3, "ib-pl-11-114.pdf"), "rb") as fh:
+            text_ib = pdf_text(fh.read())
+        turns = d.turns(text_ib.splitlines())
+        roles = dict(((t["speaker"], t["role"]) for t in turns))
+        self.assertEqual(roles["PRESIDENT"], "chair")
+        self.assertEqual(roles["CONSELLER D’HABITATGE"], "government")
+        self.assertEqual(roles["PONS I PONS"], "member")
+        self.assertEqual(d.first_date(text_ib[:6000]), "2026-06-02")
+        with open(os.path.join(r3, "ib-wayback-ple.txt"), encoding="utf-8") as fh:
+            items = ch.ib_items(ch.parse_cdx(fh.read()))
+        self.assertTrue(items[0][0].startswith("ib:PL-"))
+        self.assertIn("id_/https://web.parlamentib.es/repositori/PUBLICACIONS/", items[0][1])
+        self.assertEqual(ch.asturias.__defaults__[0], 12)
+
+    def test_wayback_only_regions(self):
+        rows = [("20240101000000", "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf"),
+                ("20250101000000", "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf"),
+                ("20250101000000", "https://www.asambleamadrid.es/static/doc/XIII-BOAM-1.pdf")]
+        self.assertEqual(ch.wayback_items(rows, ch.WAYBACK_ONLY["md"][2], "md"),
+                         [("md:XIII-DS-12", "https://web.archive.org/web/20250101000000id_/"
+                                            "https://www.asambleamadrid.es/static/doc/XIII-DS-12.pdf")])
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, timeout=None):
+                asked.append(url)
+                return "20250101000000 https://www.parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11005.pdf\n"
+
+            def get_bytes(self, url, feed, slug):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404")
+        c = ch.Ctx(self.conn, Client(), ch.taxonomies(), "2026-12-11", drain.Budget(600), 5, log=lambda *a: None)
+        ch.READERS["nc"](c)
+        self.assertIn("web.archive.org/cdx", asked[0])
+        self.assertNotIn("parlamentodenavarra.es/sites", asked[0].split("?")[0])
+        ch.READERS["md"](c)
+        self.assertIn("original%3A.%2AXIII-DS", asked[1])
+
+    def test_castilla_la_mancha_stops_after_three_missing(self):
+        class Client:
+            asked = []
+
+            def get_bytes(self, url, feed, slug):
+                Client.asked.append(url)
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        c = self.ctx(Client())
+        ch.castilla_la_mancha(c)
+        self.assertEqual(len(Client.asked), 3)
+        self.assertEqual(c.gaps, 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

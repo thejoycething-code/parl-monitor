@@ -1,0 +1,4146 @@
+[
+{
+"id": 1,
+"givenname": "Germán",
+"surname": "Abad Cuadriello",
+"displayname": "Abad Cuadriello, Germán",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/1"
+},
+{
+"id": 2,
+"givenname": "Gervasio",
+"surname": "Acevedo Fernández",
+"displayname": "Acevedo Fernández, Gervasio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/2"
+},
+{
+"id": 445,
+"givenname": "Alfonso",
+"surname": "Albaladejo Carrasco",
+"displayname": "Albaladejo Carrasco, Alfonso",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/445"
+},
+{
+"id": 3,
+"givenname": "Rubén",
+"surname": "Almeida Zurbano",
+"displayname": "Almeida Zurbano, Rubén",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/3"
+},
+{
+"id": 4,
+"givenname": "María Pilar",
+"surname": "Alonso Alonso",
+"displayname": "Alonso Alonso, María Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/4"
+},
+{
+"id": 5,
+"givenname": "Rafael",
+"surname": "Alonso Alonso",
+"displayname": "Alonso Alonso, Rafael",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/5"
+},
+{
+"id": 6,
+"givenname": "Genaro",
+"surname": "Alonso Megido",
+"displayname": "Alonso Megido, Genaro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/6"
+},
+{
+"id": 7,
+"givenname": "María Teresa",
+"surname": "Alonso Pérez",
+"displayname": "Alonso Pérez, María Teresa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/7"
+},
+{
+"id": 8,
+"givenname": "Florentino",
+"surname": "Alonso Piñón",
+"displayname": "Alonso Piñón, Florentino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/8"
+},
+{
+"id": 9,
+"givenname": "María Elma",
+"surname": "Alonso Sánchez",
+"displayname": "Alonso Sánchez, María Elma",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/9"
+},
+{
+"id": 10,
+"givenname": "Juan",
+"surname": "Alsina Torrente",
+"displayname": "Alsina Torrente, Juan",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/10"
+},
+{
+"id": 12,
+"givenname": "Faustino",
+"surname": "Álvarez Álvarez",
+"displayname": "Álvarez Álvarez, Faustino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/12"
+},
+{
+"id": 13,
+"givenname": "Vicente Alberto",
+"surname": "Álvarez Areces",
+"displayname": "Álvarez Areces, Vicente Alberto",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/13"
+},
+{
+"id": 14,
+"givenname": "María Dolores",
+"surname": "Álvarez Campillo",
+"displayname": "Álvarez Campillo, María Dolores",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/14"
+},
+{
+"id": 15,
+"givenname": "Alvaro César",
+"surname": "Álvarez García",
+"displayname": "Álvarez García, Alvaro César",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/15"
+},
+{
+"id": 484,
+"givenname": "Melania",
+"surname": "Álvarez García",
+"displayname": "Álvarez García, Melania",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/484"
+},
+{
+"id": 16,
+"givenname": "Ana Isabel",
+"surname": "Álvarez González",
+"displayname": "Álvarez González, Ana Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/16"
+},
+{
+"id": 17,
+"givenname": "Angelina",
+"surname": "Álvarez González",
+"displayname": "Álvarez González, Angelina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/17"
+},
+{
+"id": 18,
+"givenname": "María Jesús",
+"surname": "Álvarez González",
+"displayname": "Álvarez González, María Jesús",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/18"
+},
+{
+"id": 19,
+"givenname": "María Mercedes",
+"surname": "Álvarez González",
+"displayname": "Álvarez González, María Mercedes",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/19"
+},
+{
+"id": 20,
+"givenname": "María Teresa",
+"surname": "Álvarez González",
+"displayname": "Álvarez González, María Teresa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/20"
+},
+{
+"id": 21,
+"givenname": "Rebeca Heli",
+"surname": "Álvarez Martínez",
+"displayname": "Álvarez Martínez, Rebeca Heli",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/21"
+},
+{
+"id": 446,
+"givenname": "Alba",
+"surname": "Álvarez Núñez",
+"displayname": "Álvarez Núñez, Alba",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/446"
+},
+{
+"id": 22,
+"givenname": "Luis Manuel",
+"surname": "Álvarez Payo",
+"displayname": "Álvarez Payo, Luis Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/22"
+},
+{
+"id": 23,
+"givenname": "Álvaro",
+"surname": "Álvarez Pedrezuela",
+"displayname": "Álvarez Pedrezuela, Álvaro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/23"
+},
+{
+"id": 24,
+"givenname": "Pablo",
+"surname": "Álvarez Pichel",
+"displayname": "Álvarez Pichel, Pablo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/24"
+},
+{
+"id": 478,
+"givenname": "Sara Concepción",
+"surname": "Álvarez Rouco",
+"displayname": "Álvarez Rouco, Sara Concepción",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/478"
+},
+{
+"id": 25,
+"givenname": "Reinerio",
+"surname": "Álvarez Saavedra",
+"displayname": "Álvarez Saavedra, Reinerio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/25"
+},
+{
+"id": 26,
+"givenname": "Enrique",
+"surname": "Álvarez Sostres",
+"displayname": "Álvarez Sostres, Enrique",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/26"
+},
+{
+"id": 11,
+"givenname": "Francisco",
+"surname": "Álvarez-Cascos Fernández",
+"displayname": "Álvarez-Cascos Fernández, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/11"
+},
+{
+"id": 461,
+"givenname": "Pablo",
+"surname": "Álvarez-Pire Santiago",
+"displayname": "Álvarez-Pire Santiago, Pablo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/461"
+},
+{
+"id": 27,
+"givenname": "Ambos",
+"surname": null,
+"displayname": "Ambos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/27"
+},
+{
+"id": 28,
+"givenname": "María Pilar",
+"surname": "Amieva Suárez",
+"displayname": "Amieva Suárez, María Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/28"
+},
+{
+"id": 29,
+"givenname": "Luis Fernando",
+"surname": "Ángel Cuervo",
+"displayname": "Ángel Cuervo, Luis Fernando",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/29"
+},
+{
+"id": 30,
+"givenname": "Anónimo",
+"surname": null,
+"displayname": "Anónimo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/30"
+},
+{
+"id": 31,
+"givenname": "Alberto",
+"surname": "Arce Janáriz",
+"displayname": "Arce Janáriz, Alberto",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/31"
+},
+{
+"id": 32,
+"givenname": "Joaquín",
+"surname": "Aréstegui Artime",
+"displayname": "Aréstegui Artime, Joaquín",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/32"
+},
+{
+"id": 34,
+"givenname": "Emilio Ramón",
+"surname": "Ballesteros Castro",
+"displayname": "Ballesteros Castro, Emilio Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/34"
+},
+{
+"id": 447,
+"givenname": "Adrián",
+"surname": "Barbón Rodríguez",
+"displayname": "Barbón Rodríguez, Adrián",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/447"
+},
+{
+"id": 35,
+"givenname": "Ana María",
+"surname": "Barrientos Álvarez",
+"displayname": "Barrientos Álvarez, Ana María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/35"
+},
+{
+"id": 36,
+"givenname": "Adolfo",
+"surname": "Barthe Aza",
+"displayname": "Barthe Aza, Adolfo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/36"
+},
+{
+"id": 371,
+"givenname": "Blanca",
+"surname": "Belmonte Peláez",
+"displayname": "Belmonte Peláez, Blanca",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/371"
+},
+{
+"id": 37,
+"givenname": "Francisco",
+"surname": "Blanco Ángel",
+"displayname": "Blanco Ángel, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/37"
+},
+{
+"id": 38,
+"givenname": "Faustino",
+"surname": "Blanco González",
+"displayname": "Blanco González, Faustino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/38"
+},
+{
+"id": 39,
+"givenname": "Graciela",
+"surname": "Blanco Rodríguez",
+"displayname": "Blanco Rodríguez, Graciela",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/39"
+},
+{
+"id": 477,
+"givenname": "Ignacio",
+"surname": "Blanco Urizar",
+"displayname": "Blanco Urizar, Ignacio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/477"
+},
+{
+"id": 514,
+"givenname": "Jacinto",
+"surname": "Braña Santos",
+"displayname": "Braña Santos, Jacinto",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/514"
+},
+{
+"id": 462,
+"givenname": "Javier",
+"surname": "Brea Pastor",
+"displayname": "Brea Pastor, Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/462"
+},
+{
+"id": 40,
+"givenname": "José Emilio",
+"surname": "Bretón García",
+"displayname": "Bretón García, José Emilio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/40"
+},
+{
+"id": 41,
+"givenname": "Juan Ángel",
+"surname": "Bustillo Gutierrez",
+"displayname": "Bustillo Gutierrez, Juan Ángel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/41"
+},
+{
+"id": 485,
+"givenname": "Alejandro Jesús",
+"surname": "Calvo Rodríguez",
+"displayname": "Calvo Rodríguez, Alejandro Jesús",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/485"
+},
+{
+"id": 42,
+"givenname": "Diana",
+"surname": "Camafeita Fernández",
+"displayname": "Camafeita Fernández, Diana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/42"
+},
+{
+"id": 480,
+"givenname": "Rita",
+"surname": "Camblor Rodríguez",
+"displayname": "Camblor Rodríguez, Rita",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/480"
+},
+{
+"id": 493,
+"givenname": "Sandra María",
+"surname": "Camino Rodríguez",
+"displayname": "Camino Rodríguez, Sandra María",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/493"
+},
+{
+"id": 43,
+"givenname": "Juan Ramón",
+"surname": "Campo Fernández",
+"displayname": "Campo Fernández, Juan Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/43"
+},
+{
+"id": 494,
+"givenname": "Delia",
+"surname": "Campomanes Isidoro",
+"displayname": "Campomanes Isidoro, Delia",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/494"
+},
+{
+"id": 44,
+"givenname": "Juan Manuel",
+"surname": "Campos Ansó",
+"displayname": "Campos Ansó, Juan Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/44"
+},
+{
+"id": 495,
+"givenname": "Diego",
+"surname": "Canga Fano",
+"displayname": "Canga Fano, Diego",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/495"
+},
+{
+"id": 45,
+"givenname": "María Elena",
+"surname": "Carantoña Álvarez",
+"displayname": "Carantoña Álvarez, María Elena",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/45"
+},
+{
+"id": 46,
+"givenname": "Eugenio",
+"surname": "Carbajal Martínez",
+"displayname": "Carbajal Martínez, Eugenio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/46"
+},
+{
+"id": 481,
+"givenname": "Ana",
+"surname": "Cárcaba García",
+"displayname": "Cárcaba García, Ana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/481"
+},
+{
+"id": 47,
+"givenname": "María Dolores",
+"surname": "Carcedo García",
+"displayname": "Carcedo García, María Dolores",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/47"
+},
+{
+"id": 48,
+"givenname": "María Luisa",
+"surname": "Carcedo Roces",
+"displayname": "Carcedo Roces, María Luisa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/48"
+},
+{
+"id": 49,
+"givenname": "Clementina",
+"surname": "Carreño Mallada",
+"displayname": "Carreño Mallada, Clementina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/49"
+},
+{
+"id": 500,
+"givenname": "Gonzalo",
+"surname": "Centeno Martín",
+"displayname": "Centeno Martín, Gonzalo",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/500"
+},
+{
+"id": 491,
+"givenname": "Manuel",
+"surname": "Cifuentes Corujo",
+"displayname": "Cifuentes Corujo, Manuel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/491"
+},
+{
+"id": 50,
+"givenname": "María de los Ángeles",
+"surname": "Cochón Villar",
+"displayname": "Cochón Villar, María de los Ángeles",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/50"
+},
+{
+"id": 51,
+"givenname": "Juan Manuel",
+"surname": "Cofiño González",
+"displayname": "Cofiño González, Juan Manuel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/51"
+},
+{
+"id": 52,
+"givenname": "Josefina Asunción",
+"surname": "Collado Huergo",
+"displayname": "Collado Huergo, Josefina Asunción",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/52"
+},
+{
+"id": 53,
+"givenname": "Luis Ángel",
+"surname": "Colunga Fernández",
+"displayname": "Colunga Fernández, Luis Ángel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/53"
+},
+{
+"id": 54,
+"givenname": "Roberto",
+"surname": "Colunga Fernández",
+"displayname": "Colunga Fernández, Roberto",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/54"
+},
+{
+"id": 55,
+"givenname": "Diego",
+"surname": "Comins Fernández",
+"displayname": "Comins Fernández, Diego",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/55"
+},
+{
+"id": 56,
+"givenname": "1",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 1",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/56"
+},
+{
+"id": 57,
+"givenname": "10",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 10",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/57"
+},
+{
+"id": 58,
+"givenname": "11",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 11",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/58"
+},
+{
+"id": 59,
+"givenname": "12",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 12",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/59"
+},
+{
+"id": 60,
+"givenname": "13",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 13",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/60"
+},
+{
+"id": 61,
+"givenname": "14",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 14",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/61"
+},
+{
+"id": 62,
+"givenname": "15",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 15",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/62"
+},
+{
+"id": 63,
+"givenname": "16",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 16",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/63"
+},
+{
+"id": 64,
+"givenname": "17",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 17",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/64"
+},
+{
+"id": 65,
+"givenname": "18",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 18",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/65"
+},
+{
+"id": 66,
+"givenname": "19",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 19",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/66"
+},
+{
+"id": 67,
+"givenname": "2",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 2",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/67"
+},
+{
+"id": 68,
+"givenname": "20",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 20",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/68"
+},
+{
+"id": 69,
+"givenname": "21",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 21",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/69"
+},
+{
+"id": 70,
+"givenname": "22",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 22",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/70"
+},
+{
+"id": 71,
+"givenname": "23",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 23",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/71"
+},
+{
+"id": 72,
+"givenname": "24",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 24",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/72"
+},
+{
+"id": 73,
+"givenname": "25",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 25",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/73"
+},
+{
+"id": 74,
+"givenname": "26",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 26",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/74"
+},
+{
+"id": 75,
+"givenname": "27",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 27",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/75"
+},
+{
+"id": 76,
+"givenname": "28",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 28",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/76"
+},
+{
+"id": 77,
+"givenname": "29",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 29",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/77"
+},
+{
+"id": 78,
+"givenname": "3",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 3",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/78"
+},
+{
+"id": 79,
+"givenname": "30",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 30",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/79"
+},
+{
+"id": 80,
+"givenname": "31",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 31",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/80"
+},
+{
+"id": 81,
+"givenname": "32",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 32",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/81"
+},
+{
+"id": 82,
+"givenname": "33",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 33",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/82"
+},
+{
+"id": 83,
+"givenname": "34",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 34",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/83"
+},
+{
+"id": 84,
+"givenname": "35",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 35",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/84"
+},
+{
+"id": 85,
+"givenname": "36",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 36",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/85"
+},
+{
+"id": 86,
+"givenname": "37",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 37",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/86"
+},
+{
+"id": 87,
+"givenname": "38",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 38",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/87"
+},
+{
+"id": 88,
+"givenname": "39",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 39",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/88"
+},
+{
+"id": 89,
+"givenname": "4",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 4",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/89"
+},
+{
+"id": 90,
+"givenname": "40",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 40",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/90"
+},
+{
+"id": 91,
+"givenname": "41",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 41",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/91"
+},
+{
+"id": 92,
+"givenname": "42",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 42",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/92"
+},
+{
+"id": 93,
+"givenname": "43",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 43",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/93"
+},
+{
+"id": 94,
+"givenname": "44",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 44",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/94"
+},
+{
+"id": 95,
+"givenname": "45",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 45",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/95"
+},
+{
+"id": 96,
+"givenname": "46",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 46",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/96"
+},
+{
+"id": 97,
+"givenname": "47",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 47",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/97"
+},
+{
+"id": 98,
+"givenname": "48",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 48",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/98"
+},
+{
+"id": 99,
+"givenname": "49",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 49",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/99"
+},
+{
+"id": 100,
+"givenname": "5",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 5",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/100"
+},
+{
+"id": 101,
+"givenname": "50",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 50",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/101"
+},
+{
+"id": 102,
+"givenname": "51",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 51",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/102"
+},
+{
+"id": 103,
+"givenname": "52",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 52",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/103"
+},
+{
+"id": 104,
+"givenname": "53",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 53",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/104"
+},
+{
+"id": 105,
+"givenname": "54",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 54",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/105"
+},
+{
+"id": 106,
+"givenname": "55",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 55",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/106"
+},
+{
+"id": 107,
+"givenname": "56",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 56",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/107"
+},
+{
+"id": 108,
+"givenname": "57",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 57",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/108"
+},
+{
+"id": 109,
+"givenname": "58",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 58",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/109"
+},
+{
+"id": 110,
+"givenname": "6",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 6",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/110"
+},
+{
+"id": 111,
+"givenname": "7",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 7",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/111"
+},
+{
+"id": 112,
+"givenname": "8",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 8",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/112"
+},
+{
+"id": 113,
+"givenname": "9",
+"surname": "Constitución Escaño",
+"displayname": "Constitución Escaño, 9",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/113"
+},
+{
+"id": 114,
+"givenname": "Greta",
+"surname": "Cortina Zapico",
+"displayname": "Cortina Zapico, Greta",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/114"
+},
+{
+"id": 115,
+"givenname": "María Clara del Pilar",
+"surname": "Costales Suárez",
+"displayname": "Costales Suárez, María Clara del Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/115"
+},
+{
+"id": 505,
+"givenname": "José Luis",
+"surname": "Costillas Gutiérrez",
+"displayname": "Costillas Gutiérrez, José Luis",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/505"
+},
+{
+"id": 116,
+"givenname": "Cristina",
+"surname": "Coto de la Mata",
+"displayname": "Coto de la Mata, Cristina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/116"
+},
+{
+"id": 469,
+"givenname": "Ana María",
+"surname": "Coto Montes",
+"displayname": "Coto Montes, Ana María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/469"
+},
+{
+"id": 117,
+"givenname": "José Agustín",
+"surname": "Cuervas-Mons García-Braga",
+"displayname": "Cuervas-Mons García-Braga, José Agustín",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/117"
+},
+{
+"id": 118,
+"givenname": "Alejandra Inés",
+"surname": "Cuétara Palacio",
+"displayname": "Cuétara Palacio, Alejandra Inés",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/118"
+},
+{
+"id": 119,
+"givenname": "Antonio",
+"surname": "Cueto Espinar",
+"displayname": "Cueto Espinar, Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/119"
+},
+{
+"id": 120,
+"givenname": "María Azucena",
+"surname": "Cuetos González",
+"displayname": "Cuetos González, María Azucena",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/120"
+},
+{
+"id": 121,
+"givenname": "Pedro",
+"surname": "De Rueda Gallardo",
+"displayname": "De Rueda Gallardo, Pedro",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/121"
+},
+{
+"id": 516,
+"givenname": "Marta",
+"surname": "del Arco Fernández",
+"displayname": "del Arco Fernández, Marta",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/516"
+},
+{
+"id": 122,
+"givenname": "Francisco",
+"surname": "Del Busto Prado",
+"displayname": "Del Busto Prado, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/122"
+},
+{
+"id": 123,
+"givenname": "Ramón",
+"surname": "Del Riego Alonso",
+"displayname": "Del Riego Alonso, Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/123"
+},
+{
+"id": 124,
+"givenname": "María Victoria",
+"surname": "Delgado Camblor",
+"displayname": "Delgado Camblor, María Victoria",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/124"
+},
+{
+"id": 125,
+"givenname": "Nuria",
+"surname": "Devesa Castaño",
+"displayname": "Devesa Castaño, Nuria",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/125"
+},
+{
+"id": 519,
+"givenname": "María Belarmina",
+"surname": "Díaz Aguado",
+"displayname": "Díaz Aguado, María Belarmina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/519"
+},
+{
+"id": 126,
+"givenname": "María Esther",
+"surname": "Díaz García",
+"displayname": "Díaz García, María Esther",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/126"
+},
+{
+"id": 127,
+"givenname": "Maria del Pilar",
+"surname": "Díaz Junco",
+"displayname": "Díaz Junco, Maria del Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/127"
+},
+{
+"id": 128,
+"givenname": "María Elena",
+"surname": "Díaz Palacios",
+"displayname": "Díaz Palacios, María Elena",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/128"
+},
+{
+"id": 129,
+"givenname": "Balbino",
+"surname": "Dosantos Alonso",
+"displayname": "Dosantos Alonso, Balbino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/129"
+},
+{
+"id": 130,
+"givenname": "Benigno",
+"surname": "Enríquez Pérez",
+"displayname": "Enríquez Pérez, Benigno",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/130"
+},
+{
+"id": 131,
+"givenname": "Juana María",
+"surname": "Esparta Alonso-Villaverde",
+"displayname": "Esparta Alonso-Villaverde, Juana María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/131"
+},
+{
+"id": 490,
+"givenname": "Lydia",
+"surname": "Espina López",
+"displayname": "Espina López, Lydia",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/490"
+},
+{
+"id": 132,
+"givenname": "Rosa María",
+"surname": "Espiño Castellanos",
+"displayname": "Espiño Castellanos, Rosa María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/132"
+},
+{
+"id": 488,
+"givenname": "Luis Carlos",
+"surname": "Fanjul Viña",
+"displayname": "Fanjul Viña, Luis Carlos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/488"
+},
+{
+"id": 133,
+"givenname": "Manuel",
+"surname": "Fano Alonso",
+"displayname": "Fano Alonso, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/133"
+},
+{
+"id": 134,
+"givenname": "José Manuel",
+"surname": "Felgueres Abad",
+"displayname": "Felgueres Abad, José Manuel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/134"
+},
+{
+"id": 135,
+"givenname": "José",
+"surname": "Feliz García",
+"displayname": "Feliz García, José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/135"
+},
+{
+"id": 136,
+"givenname": "Constantino",
+"surname": "Fernández Álvarez",
+"displayname": "Fernández Álvarez, Constantino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/136"
+},
+{
+"id": 479,
+"givenname": "Susana",
+"surname": "Fernández Álvarez",
+"displayname": "Fernández Álvarez, Susana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/479"
+},
+{
+"id": 137,
+"givenname": "María Monserrat",
+"surname": "Fernández Argüelles",
+"displayname": "Fernández Argüelles, María Monserrat",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/137"
+},
+{
+"id": 496,
+"givenname": "Susana",
+"surname": "Fernández Arias",
+"displayname": "Fernández Arias, Susana",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/496"
+},
+{
+"id": 138,
+"givenname": "Luis Armando",
+"surname": "Fernández Bartolomé",
+"displayname": "Fernández Bartolomé, Luis Armando",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/138"
+},
+{
+"id": 139,
+"givenname": "Francisco Javier",
+"surname": "Fernández Casielles",
+"displayname": "Fernández Casielles, Francisco Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/139"
+},
+{
+"id": 448,
+"givenname": "José Ramón",
+"surname": "Fernández Castro",
+"displayname": "Fernández Castro, José Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/448"
+},
+{
+"id": 140,
+"givenname": "Manuel",
+"surname": "Fernández de la Cera",
+"displayname": "Fernández de la Cera, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/140"
+},
+{
+"id": 141,
+"givenname": "María Antonia",
+"surname": "Fernández Felgueroso",
+"displayname": "Fernández Felgueroso, María Antonia",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/141"
+},
+{
+"id": 142,
+"givenname": "María Paz",
+"surname": "Fernández Felgueroso",
+"displayname": "Fernández Felgueroso, María Paz",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/142"
+},
+{
+"id": 143,
+"givenname": "Felipe",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, Felipe",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/143"
+},
+{
+"id": 144,
+"givenname": "Javier",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/144"
+},
+{
+"id": 450,
+"givenname": "Lidia",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, Lidia",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/450"
+},
+{
+"id": 145,
+"givenname": "Lilián María",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, Lilián María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/145"
+},
+{
+"id": 146,
+"givenname": "Manuel",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/146"
+},
+{
+"id": 449,
+"givenname": "María Celia",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, María Celia",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/449"
+},
+{
+"id": 147,
+"givenname": "María Flor",
+"surname": "Fernández Fernández",
+"displayname": "Fernández Fernández, María Flor",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/147"
+},
+{
+"id": 148,
+"givenname": "María del Carmen",
+"surname": "Fernández Gómez",
+"displayname": "Fernández Gómez, María del Carmen",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/148"
+},
+{
+"id": 149,
+"givenname": "Belén",
+"surname": "Fernández González",
+"displayname": "Fernández González, Belén",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/149"
+},
+{
+"id": 150,
+"givenname": "María Mercedes",
+"surname": "Fernández González",
+"displayname": "Fernández González, María Mercedes",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/150"
+},
+{
+"id": 506,
+"givenname": "Marco",
+"surname": "Fernández Gutiérrez",
+"displayname": "Fernández Gutiérrez, Marco",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/506"
+},
+{
+"id": 451,
+"givenname": "Luis Ramón",
+"surname": "Fernández Huerga",
+"displayname": "Fernández Huerga, Luis Ramón",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/451"
+},
+{
+"id": 463,
+"givenname": "Reyes",
+"surname": "Fernández Hurlé",
+"displayname": "Fernández Hurlé, Reyes",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/463"
+},
+{
+"id": 442,
+"givenname": "Roberto",
+"surname": "Fernández Llera",
+"displayname": "Fernández Llera, Roberto",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/442"
+},
+{
+"id": 483,
+"givenname": "Pablo Ignacio",
+"surname": "Fernández Muñiz",
+"displayname": "Fernández Muñiz, Pablo Ignacio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/483"
+},
+{
+"id": 497,
+"givenname": "María Pilar",
+"surname": "Fernández Pardo",
+"displayname": "Fernández Pardo, María Pilar",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/497"
+},
+{
+"id": 151,
+"givenname": "Bernardo",
+"surname": "Fernández Pérez",
+"displayname": "Fernández Pérez, Bernardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/151"
+},
+{
+"id": 152,
+"givenname": "Emiliano",
+"surname": "Fernández Prado",
+"displayname": "Fernández Prado, Emiliano",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/152"
+},
+{
+"id": 452,
+"givenname": "Enrique",
+"surname": "Fernández Rodríguez",
+"displayname": "Fernández Rodríguez, Enrique",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/452"
+},
+{
+"id": 513,
+"givenname": "Ricardo",
+"surname": "Fernández Rodríguez",
+"displayname": "Fernández Rodríguez, Ricardo",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/513"
+},
+{
+"id": 153,
+"givenname": "Isidro",
+"surname": "Fernández Rozada",
+"displayname": "Fernández Rozada, Isidro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/153"
+},
+{
+"id": 154,
+"givenname": "José Ramón",
+"surname": "Fernández Suárez",
+"displayname": "Fernández Suárez, José Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/154"
+},
+{
+"id": 155,
+"givenname": "Francisco Javier",
+"surname": "Fernández Vallina",
+"displayname": "Fernández Vallina, Francisco Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/155"
+},
+{
+"id": 156,
+"givenname": "Andrés",
+"surname": "Fernández Vilanova",
+"displayname": "Fernández Vilanova, Andrés",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/156"
+},
+{
+"id": 157,
+"givenname": "José Angel",
+"surname": "Fernández Villa",
+"displayname": "Fernández Villa, José Angel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/157"
+},
+{
+"id": 441,
+"givenname": "Jaime Gareth",
+"surname": "Flórez Barreales",
+"displayname": "Flórez Barreales, Jaime Gareth",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/441"
+},
+{
+"id": 158,
+"givenname": "María Judit",
+"surname": "Flórez Paredes",
+"displayname": "Flórez Paredes, María Judit",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/158"
+},
+{
+"id": 453,
+"givenname": "María Esther",
+"surname": "Freile Fernández",
+"displayname": "Freile Fernández, María Esther",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/453"
+},
+{
+"id": 444,
+"givenname": "Manuel",
+"surname": "Fueyo Bros",
+"displayname": "Fueyo Bros, Manuel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/444"
+},
+{
+"id": 159,
+"givenname": "Carlos",
+"surname": "Galcerán Quirós",
+"displayname": "Galcerán Quirós, Carlos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/159"
+},
+{
+"id": 160,
+"givenname": "José Ramón",
+"surname": "García Cañal",
+"displayname": "García Cañal, José Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/160"
+},
+{
+"id": 162,
+"givenname": "César Ramón",
+"surname": "García Fernández",
+"displayname": "García Fernández, César Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/162"
+},
+{
+"id": 437,
+"givenname": "María Gloria",
+"surname": "García Fernández",
+"displayname": "García Fernández, María Gloria",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/437"
+},
+{
+"id": 163,
+"givenname": "Nicanor",
+"surname": "García Fernández",
+"displayname": "García Fernández, Nicanor",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/163"
+},
+{
+"id": 164,
+"givenname": "Servanda",
+"surname": "García Fernández",
+"displayname": "García Fernández, Servanda",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/164"
+},
+{
+"id": 161,
+"givenname": "María de las Mareas",
+"surname": "García Fernández-Arenas",
+"displayname": "García Fernández-Arenas, María de las Mareas",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/161"
+},
+{
+"id": 165,
+"givenname": "Manuel",
+"surname": "García Fonseca",
+"displayname": "García Fonseca, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/165"
+},
+{
+"id": 166,
+"givenname": "José",
+"surname": "García González",
+"displayname": "García González, José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/166"
+},
+{
+"id": 498,
+"givenname": "José Ramón",
+"surname": "García González",
+"displayname": "García González, José Ramón",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/498"
+},
+{
+"id": 167,
+"givenname": "Manuel Corsino",
+"surname": "García Miranda",
+"displayname": "García Miranda, Manuel Corsino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/167"
+},
+{
+"id": 168,
+"givenname": "Isaac",
+"surname": "García Palacios",
+"displayname": "García Palacios, Isaac",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/168"
+},
+{
+"id": 169,
+"givenname": "María del Mar",
+"surname": "García Poo",
+"displayname": "García Poo, María del Mar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/169"
+},
+{
+"id": 470,
+"givenname": "Sergio",
+"surname": "García Rodríguez",
+"displayname": "García Rodríguez, Sergio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/470"
+},
+{
+"id": 170,
+"givenname": "Manuel",
+"surname": "García Santoveña",
+"displayname": "García Santoveña, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/170"
+},
+{
+"id": 171,
+"givenname": "Juan Ramón",
+"surname": "García Secades",
+"displayname": "García Secades, Juan Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/171"
+},
+{
+"id": 172,
+"givenname": "Francisco Javier",
+"surname": "García Valledor",
+"displayname": "García Valledor, Francisco Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/172"
+},
+{
+"id": 440,
+"givenname": "Patricia",
+"surname": "García Villanueva",
+"displayname": "García Villanueva, Patricia",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/440"
+},
+{
+"id": 173,
+"givenname": "Lorena María",
+"surname": "Gil Álvarez",
+"displayname": "Gil Álvarez, Lorena María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/173"
+},
+{
+"id": 174,
+"givenname": "María Fe",
+"surname": "Gómez Alonso",
+"displayname": "Gómez Alonso, María Fe",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/174"
+},
+{
+"id": 175,
+"givenname": "Fernando",
+"surname": "Goñi Merino",
+"displayname": "Goñi Merino, Fernando",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/175"
+},
+{
+"id": 176,
+"givenname": "Faustino",
+"surname": "González Alcalde",
+"displayname": "González Alcalde, Faustino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/176"
+},
+{
+"id": 177,
+"givenname": "Ángel",
+"surname": "González Álvarez",
+"displayname": "González Álvarez, Ángel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/177"
+},
+{
+"id": 178,
+"givenname": "Laura",
+"surname": "González Álvarez",
+"displayname": "González Álvarez, Laura",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/178"
+},
+{
+"id": 179,
+"givenname": "Francisco",
+"surname": "González Buendía",
+"displayname": "González Buendía, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/179"
+},
+{
+"id": 454,
+"givenname": "Ana Isabel",
+"surname": "González Cachero",
+"displayname": "González Cachero, Ana Isabel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/454"
+},
+{
+"id": 180,
+"givenname": "Juana María",
+"surname": "González de Cabo",
+"displayname": "González de Cabo, Juana María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/180"
+},
+{
+"id": 181,
+"givenname": "Juan Basilio",
+"surname": "González Díaz",
+"displayname": "González Díaz, Juan Basilio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/181"
+},
+{
+"id": 182,
+"givenname": "José Antonio",
+"surname": "González García-Portilla",
+"displayname": "González García-Portilla, José Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/182"
+},
+{
+"id": 183,
+"givenname": "Inmaculada Concepción",
+"surname": "González Gómez",
+"displayname": "González Gómez, Inmaculada Concepción",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/183"
+},
+{
+"id": 184,
+"givenname": "Marcial",
+"surname": "González López",
+"displayname": "González López, Marcial",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/184"
+},
+{
+"id": 185,
+"givenname": "David",
+"surname": "González Medina",
+"displayname": "González Medina, David",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/185"
+},
+{
+"id": 186,
+"givenname": "Francisco",
+"surname": "González Méndez",
+"displayname": "González Méndez, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/186"
+},
+{
+"id": 464,
+"givenname": "Pablo",
+"surname": "González Menéndez",
+"displayname": "González Menéndez, Pablo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/464"
+},
+{
+"id": 187,
+"givenname": "Ana",
+"surname": "González Rodríguez",
+"displayname": "González Rodríguez, Ana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/187"
+},
+{
+"id": 499,
+"givenname": "Javier",
+"surname": "González Vegas",
+"displayname": "González Vegas, Javier",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/499"
+},
+{
+"id": 515,
+"givenname": "Nuria",
+"surname": "González-Nuevo Vázquez",
+"displayname": "González-Nuevo Vázquez, Nuria",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/515"
+},
+{
+"id": 188,
+"givenname": "Rodrigo",
+"surname": "Grossi Fernández",
+"displayname": "Grossi Fernández, Rodrigo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/188"
+},
+{
+"id": 189,
+"givenname": "Juan Carlos",
+"surname": "Guerrero Arias",
+"displayname": "Guerrero Arias, Juan Carlos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/189"
+},
+{
+"id": 190,
+"givenname": "José Marcos",
+"surname": "Gutiérrez Escandón",
+"displayname": "Gutiérrez Escandón, José Marcos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/190"
+},
+{
+"id": 191,
+"givenname": "Esperanza Natividad",
+"surname": "Gutiérrez Fernández",
+"displayname": "Gutiérrez Fernández, Esperanza Natividad",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/191"
+},
+{
+"id": 192,
+"givenname": "Jesús",
+"surname": "Gutiérrez García",
+"displayname": "Gutiérrez García, Jesús",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/192"
+},
+{
+"id": 517,
+"givenname": "Ana Vanesa",
+"surname": "Gutiérrez González",
+"displayname": "Gutiérrez González, Ana Vanesa",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/517"
+},
+{
+"id": 193,
+"givenname": "Juan Benjamín",
+"surname": "Gutiérrez Varela",
+"displayname": "Gutiérrez Varela, Juan Benjamín",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/193"
+},
+{
+"id": 372,
+"givenname": "1",
+"surname": "Hemiciclo escaño 1",
+"displayname": "Hemiciclo escaño 1, 1",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/372"
+},
+{
+"id": 194,
+"givenname": "10",
+"surname": "Hemiciclo escaño 10",
+"displayname": "Hemiciclo escaño 10, 10",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/194"
+},
+{
+"id": 195,
+"givenname": "12",
+"surname": "Hemiciclo escaño 12",
+"displayname": "Hemiciclo escaño 12, 12",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/195"
+},
+{
+"id": 373,
+"givenname": "13",
+"surname": "Hemiciclo escaño 13",
+"displayname": "Hemiciclo escaño 13, 13",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/373"
+},
+{
+"id": 374,
+"givenname": "14",
+"surname": "Hemiciclo escaño 14",
+"displayname": "Hemiciclo escaño 14, 14",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/374"
+},
+{
+"id": 375,
+"givenname": "15",
+"surname": "Hemiciclo escaño 15",
+"displayname": "Hemiciclo escaño 15, 15",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/375"
+},
+{
+"id": 377,
+"givenname": "16",
+"surname": "Hemiciclo escaño 16",
+"displayname": "Hemiciclo escaño 16, 16",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/377"
+},
+{
+"id": 378,
+"givenname": "17",
+"surname": "Hemiciclo escaño 17",
+"displayname": "Hemiciclo escaño 17, 17",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/378"
+},
+{
+"id": 379,
+"givenname": "18",
+"surname": "Hemiciclo escaño 18",
+"displayname": "Hemiciclo escaño 18, 18",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/379"
+},
+{
+"id": 380,
+"givenname": "19",
+"surname": "Hemiciclo escaño 19",
+"displayname": "Hemiciclo escaño 19, 19",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/380"
+},
+{
+"id": 196,
+"givenname": "2",
+"surname": "Hemiciclo escaño 2",
+"displayname": "Hemiciclo escaño 2, 2",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/196"
+},
+{
+"id": 381,
+"givenname": "20",
+"surname": "Hemiciclo escaño 20",
+"displayname": "Hemiciclo escaño 20, 20",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/381"
+},
+{
+"id": 382,
+"givenname": "21",
+"surname": "Hemiciclo escaño 21",
+"displayname": "Hemiciclo escaño 21, 21",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/382"
+},
+{
+"id": 383,
+"givenname": "22",
+"surname": "Hemiciclo escaño 22",
+"displayname": "Hemiciclo escaño 22, 22",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/383"
+},
+{
+"id": 384,
+"givenname": "23",
+"surname": "Hemiciclo escaño 23",
+"displayname": "Hemiciclo escaño 23, 23",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/384"
+},
+{
+"id": 385,
+"givenname": "24",
+"surname": "Hemiciclo escaño 24",
+"displayname": "Hemiciclo escaño 24, 24",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/385"
+},
+{
+"id": 386,
+"givenname": "25",
+"surname": "Hemiciclo escaño 25",
+"displayname": "Hemiciclo escaño 25, 25",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/386"
+},
+{
+"id": 387,
+"givenname": "26",
+"surname": "Hemiciclo escaño 26",
+"displayname": "Hemiciclo escaño 26, 26",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/387"
+},
+{
+"id": 388,
+"givenname": "27",
+"surname": "Hemiciclo escaño 27",
+"displayname": "Hemiciclo escaño 27, 27",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/388"
+},
+{
+"id": 389,
+"givenname": "28",
+"surname": "Hemiciclo escaño 28",
+"displayname": "Hemiciclo escaño 28, 28",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/389"
+},
+{
+"id": 390,
+"givenname": "29",
+"surname": "Hemiciclo escaño 29",
+"displayname": "Hemiciclo escaño 29, 29",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/390"
+},
+{
+"id": 197,
+"givenname": "3",
+"surname": "Hemiciclo escaño 3",
+"displayname": "Hemiciclo escaño 3, 3",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/197"
+},
+{
+"id": 391,
+"givenname": "30",
+"surname": "Hemiciclo escaño 30",
+"displayname": "Hemiciclo escaño 30, 30",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/391"
+},
+{
+"id": 392,
+"givenname": "31",
+"surname": "Hemiciclo escaño 31",
+"displayname": "Hemiciclo escaño 31, 31",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/392"
+},
+{
+"id": 393,
+"givenname": "32",
+"surname": "Hemiciclo escaño 32",
+"displayname": "Hemiciclo escaño 32, 32",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/393"
+},
+{
+"id": 395,
+"givenname": "33",
+"surname": "Hemiciclo escaño 33",
+"displayname": "Hemiciclo escaño 33, 33",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/395"
+},
+{
+"id": 394,
+"givenname": "34",
+"surname": "Hemiciclo escaño 34",
+"displayname": "Hemiciclo escaño 34, 34",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/394"
+},
+{
+"id": 396,
+"givenname": "35",
+"surname": "Hemiciclo escaño 35",
+"displayname": "Hemiciclo escaño 35, 35",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/396"
+},
+{
+"id": 397,
+"givenname": "36",
+"surname": "Hemiciclo escaño 36",
+"displayname": "Hemiciclo escaño 36, 36",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/397"
+},
+{
+"id": 398,
+"givenname": "37",
+"surname": "Hemiciclo escaño 37",
+"displayname": "Hemiciclo escaño 37, 37",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/398"
+},
+{
+"id": 399,
+"givenname": "38",
+"surname": "Hemiciclo escaño 38",
+"displayname": "Hemiciclo escaño 38, 38",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/399"
+},
+{
+"id": 400,
+"givenname": "39",
+"surname": "Hemiciclo escaño 39",
+"displayname": "Hemiciclo escaño 39, 39",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/400"
+},
+{
+"id": 198,
+"givenname": "4",
+"surname": "Hemiciclo escaño 4",
+"displayname": "Hemiciclo escaño 4, 4",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/198"
+},
+{
+"id": 401,
+"givenname": "40",
+"surname": "Hemiciclo escaño 40",
+"displayname": "Hemiciclo escaño 40, 40",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/401"
+},
+{
+"id": 402,
+"givenname": "41",
+"surname": "Hemiciclo escaño 41",
+"displayname": "Hemiciclo escaño 41, 41",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/402"
+},
+{
+"id": 403,
+"givenname": "42",
+"surname": "Hemiciclo escaño 42",
+"displayname": "Hemiciclo escaño 42, 42",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/403"
+},
+{
+"id": 404,
+"givenname": "43",
+"surname": "Hemiciclo escaño 43",
+"displayname": "Hemiciclo escaño 43, 43",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/404"
+},
+{
+"id": 405,
+"givenname": "44",
+"surname": "Hemiciclo escaño 44",
+"displayname": "Hemiciclo escaño 44, 44",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/405"
+},
+{
+"id": 406,
+"givenname": "45",
+"surname": "Hemiciclo escaño 45",
+"displayname": "Hemiciclo escaño 45, 45",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/406"
+},
+{
+"id": 407,
+"givenname": "46",
+"surname": "Hemiciclo escaño 46",
+"displayname": "Hemiciclo escaño 46, 46",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/407"
+},
+{
+"id": 408,
+"givenname": "47",
+"surname": "Hemiciclo escaño 47",
+"displayname": "Hemiciclo escaño 47, 47",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/408"
+},
+{
+"id": 409,
+"givenname": "48",
+"surname": "Hemiciclo escaño 48",
+"displayname": "Hemiciclo escaño 48, 48",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/409"
+},
+{
+"id": 410,
+"givenname": "49",
+"surname": "Hemiciclo escaño 49",
+"displayname": "Hemiciclo escaño 49, 49",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/410"
+},
+{
+"id": 199,
+"givenname": "5",
+"surname": "Hemiciclo escaño 5",
+"displayname": "Hemiciclo escaño 5, 5",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/199"
+},
+{
+"id": 415,
+"givenname": "54",
+"surname": "Hemiciclo escaño 5",
+"displayname": "Hemiciclo escaño 5, 54",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/415"
+},
+{
+"id": 411,
+"givenname": "50",
+"surname": "Hemiciclo escaño 50",
+"displayname": "Hemiciclo escaño 50, 50",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/411"
+},
+{
+"id": 412,
+"givenname": "51",
+"surname": "Hemiciclo escaño 51",
+"displayname": "Hemiciclo escaño 51, 51",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/412"
+},
+{
+"id": 413,
+"givenname": "52",
+"surname": "Hemiciclo escaño 52",
+"displayname": "Hemiciclo escaño 52, 52",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/413"
+},
+{
+"id": 414,
+"givenname": "53",
+"surname": "Hemiciclo escaño 53",
+"displayname": "Hemiciclo escaño 53, 53",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/414"
+},
+{
+"id": 436,
+"givenname": "55",
+"surname": "Hemiciclo escaño 55",
+"displayname": "Hemiciclo escaño 55, 55",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/436"
+},
+{
+"id": 416,
+"givenname": "56",
+"surname": "Hemiciclo escaño 56",
+"displayname": "Hemiciclo escaño 56, 56",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/416"
+},
+{
+"id": 417,
+"givenname": "57",
+"surname": "Hemiciclo escaño 57",
+"displayname": "Hemiciclo escaño 57, 57",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/417"
+},
+{
+"id": 418,
+"givenname": "58",
+"surname": "Hemiciclo escaño 58",
+"displayname": "Hemiciclo escaño 58, 58",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/418"
+},
+{
+"id": 509,
+"givenname": "59",
+"surname": "Hemiciclo escaño 59",
+"displayname": "Hemiciclo escaño 59, 59",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/509"
+},
+{
+"id": 200,
+"givenname": "6",
+"surname": "Hemiciclo escaño 6",
+"displayname": "Hemiciclo escaño 6, 6",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/200"
+},
+{
+"id": 510,
+"givenname": "60",
+"surname": "Hemiciclo escaño 60",
+"displayname": "Hemiciclo escaño 60, 60",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/510"
+},
+{
+"id": 421,
+"givenname": "61",
+"surname": "Hemiciclo escaño 61",
+"displayname": "Hemiciclo escaño 61, 61",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/421"
+},
+{
+"id": 422,
+"givenname": "62",
+"surname": "Hemiciclo escaño 62",
+"displayname": "Hemiciclo escaño 62, 62",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/422"
+},
+{
+"id": 423,
+"givenname": "64",
+"surname": "Hemiciclo escaño 64",
+"displayname": "Hemiciclo escaño 64, 64",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/423"
+},
+{
+"id": 424,
+"givenname": "65",
+"surname": "Hemiciclo escaño 65",
+"displayname": "Hemiciclo escaño 65, 65",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/424"
+},
+{
+"id": 425,
+"givenname": "66",
+"surname": "Hemiciclo escaño 66",
+"displayname": "Hemiciclo escaño 66, 66",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/425"
+},
+{
+"id": 426,
+"givenname": "67",
+"surname": "Hemiciclo escaño 67",
+"displayname": "Hemiciclo escaño 67, 67",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/426"
+},
+{
+"id": 427,
+"givenname": "68",
+"surname": "Hemiciclo escaño 68",
+"displayname": "Hemiciclo escaño 68, 68",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/427"
+},
+{
+"id": 428,
+"givenname": "69",
+"surname": "Hemiciclo escaño 69",
+"displayname": "Hemiciclo escaño 69, 69",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/428"
+},
+{
+"id": 201,
+"givenname": "7",
+"surname": "Hemiciclo escaño 7",
+"displayname": "Hemiciclo escaño 7, 7",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/201"
+},
+{
+"id": 429,
+"givenname": "70",
+"surname": "Hemiciclo escaño 70",
+"displayname": "Hemiciclo escaño 70, 70",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/429"
+},
+{
+"id": 430,
+"givenname": "71",
+"surname": "Hemiciclo escaño 71",
+"displayname": "Hemiciclo escaño 71, 71",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/430"
+},
+{
+"id": 431,
+"givenname": "72",
+"surname": "Hemiciclo escaño 72",
+"displayname": "Hemiciclo escaño 72, 72",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/431"
+},
+{
+"id": 432,
+"givenname": "73",
+"surname": "Hemiciclo escaño 73",
+"displayname": "Hemiciclo escaño 73, 73",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/432"
+},
+{
+"id": 433,
+"givenname": "74",
+"surname": "Hemiciclo escaño 74",
+"displayname": "Hemiciclo escaño 74, 74",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/433"
+},
+{
+"id": 434,
+"givenname": "75",
+"surname": "Hemiciclo escaño 75",
+"displayname": "Hemiciclo escaño 75, 75",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/434"
+},
+{
+"id": 435,
+"givenname": "76",
+"surname": "Hemiciclo escaño 76",
+"displayname": "Hemiciclo escaño 76, 76",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/435"
+},
+{
+"id": 202,
+"givenname": "8",
+"surname": "Hemiciclo escaño 8",
+"displayname": "Hemiciclo escaño 8, 8",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/202"
+},
+{
+"id": 203,
+"givenname": "9",
+"surname": "Hemiciclo escaño 9",
+"displayname": "Hemiciclo escaño 9, 9",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/203"
+},
+{
+"id": 204,
+"givenname": "Vicente",
+"surname": "Herranz González",
+"displayname": "Herranz González, Vicente",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/204"
+},
+{
+"id": 205,
+"givenname": "Marina",
+"surname": "Huerta Vega",
+"displayname": "Huerta Vega, Marina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/205"
+},
+{
+"id": 206,
+"givenname": "Agustín",
+"surname": "Iglesias Caunedo",
+"displayname": "Iglesias Caunedo, Agustín",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/206"
+},
+{
+"id": 207,
+"givenname": "Jesús Enrique",
+"surname": "Iglesias Fernández",
+"displayname": "Iglesias Fernández, Jesús Enrique",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/207"
+},
+{
+"id": 208,
+"givenname": "José Luis",
+"surname": "Iglesias Riopedre",
+"displayname": "Iglesias Riopedre, José Luis",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/208"
+},
+{
+"id": 209,
+"givenname": "Luis",
+"surname": "Iturrioz Viñuela",
+"displayname": "Iturrioz Viñuela, Luis",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/209"
+},
+{
+"id": 492,
+"givenname": "Javier",
+"surname": "Jové Sandoval",
+"displayname": "Jové Sandoval, Javier",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/492"
+},
+{
+"id": 210,
+"givenname": "12",
+"surname": "Jovellanos Escaño",
+"displayname": "Jovellanos Escaño, 12",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/210"
+},
+{
+"id": 211,
+"givenname": "13",
+"surname": "Jovellanos Escaño",
+"displayname": "Jovellanos Escaño, 13",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/211"
+},
+{
+"id": 212,
+"givenname": "14",
+"surname": "Jovellanos Escaño",
+"displayname": "Jovellanos Escaño, 14",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/212"
+},
+{
+"id": 213,
+"givenname": "15",
+"surname": "Jovellanos Escaño",
+"displayname": "Jovellanos Escaño, 15",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/213"
+},
+{
+"id": 214,
+"givenname": "16",
+"surname": "Jovellanos Escaño",
+"displayname": "Jovellanos Escaño, 16",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/214"
+},
+{
+"id": 215,
+"givenname": "Esther",
+"surname": "Landa Riera",
+"displayname": "Landa Riera, Esther",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/215"
+},
+{
+"id": 216,
+"givenname": "Antonio",
+"surname": "Landeta Álvarez-Valdés",
+"displayname": "Landeta Álvarez-Valdés, Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/216"
+},
+{
+"id": 217,
+"givenname": "Adriana",
+"surname": "Lastra Fernández",
+"displayname": "Lastra Fernández, Adriana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/217"
+},
+{
+"id": 218,
+"givenname": "Eduardo",
+"surname": "Lastra Pérez",
+"displayname": "Lastra Pérez, Eduardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/218"
+},
+{
+"id": 219,
+"givenname": "Fernando",
+"surname": "Lastra Valdés",
+"displayname": "Lastra Valdés, Fernando",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/219"
+},
+{
+"id": 220,
+"givenname": "Pedro",
+"surname": "Leal Llaneza",
+"displayname": "Leal Llaneza, Pedro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/220"
+},
+{
+"id": 521,
+"givenname": "Eva",
+"surname": "Ledo Cabaleiro",
+"displayname": "Ledo Cabaleiro, Eva",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/521"
+},
+{
+"id": 221,
+"givenname": "Emilio José",
+"surname": "León Suárez",
+"displayname": "León Suárez, Emilio José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/221"
+},
+{
+"id": 222,
+"givenname": "Gaspar",
+"surname": "Llamazares Trigo",
+"displayname": "Llamazares Trigo, Gaspar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/222"
+},
+{
+"id": 455,
+"givenname": "Jimena",
+"surname": "Llamedo González",
+"displayname": "Llamedo González, Jimena",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/455"
+},
+{
+"id": 223,
+"givenname": "Albano",
+"surname": "Longo Álvarez",
+"displayname": "Longo Álvarez, Albano",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/223"
+},
+{
+"id": 224,
+"givenname": "Jesús Manuel",
+"surname": "Longo Carcedo",
+"displayname": "Longo Carcedo, Jesús Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/224"
+},
+{
+"id": 225,
+"givenname": "Susana",
+"surname": "López Ares",
+"displayname": "López Ares, Susana",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/225"
+},
+{
+"id": 501,
+"givenname": "Carolina",
+"surname": "López Fernández",
+"displayname": "López Fernández, Carolina",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/501"
+},
+{
+"id": 226,
+"givenname": "Alfonso Román",
+"surname": "López González",
+"displayname": "López González, Alfonso Román",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/226"
+},
+{
+"id": 227,
+"givenname": "Enrique",
+"surname": "López Hernández",
+"displayname": "López Hernández, Enrique",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/227"
+},
+{
+"id": 228,
+"givenname": "Ana Isabel",
+"surname": "Losada Suárez",
+"displayname": "Losada Suárez, Ana Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/228"
+},
+{
+"id": 229,
+"givenname": "1",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 1",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/229"
+},
+{
+"id": 230,
+"givenname": "10",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 10",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/230"
+},
+{
+"id": 231,
+"givenname": "11",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 11",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/231"
+},
+{
+"id": 232,
+"givenname": "12",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 12",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/232"
+},
+{
+"id": 233,
+"givenname": "13",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 13",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/233"
+},
+{
+"id": 234,
+"givenname": "14",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 14",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/234"
+},
+{
+"id": 235,
+"givenname": "15",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 15",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/235"
+},
+{
+"id": 236,
+"givenname": "16",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 16",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/236"
+},
+{
+"id": 237,
+"givenname": "17",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 17",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/237"
+},
+{
+"id": 238,
+"givenname": "18",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 18",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/238"
+},
+{
+"id": 239,
+"givenname": "19",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 19",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/239"
+},
+{
+"id": 240,
+"givenname": "2",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 2",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/240"
+},
+{
+"id": 241,
+"givenname": "20",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 20",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/241"
+},
+{
+"id": 242,
+"givenname": "21",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 21",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/242"
+},
+{
+"id": 243,
+"givenname": "22",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 22",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/243"
+},
+{
+"id": 244,
+"givenname": "23",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 23",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/244"
+},
+{
+"id": 245,
+"givenname": "24",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 24",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/245"
+},
+{
+"id": 246,
+"givenname": "25",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 25",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/246"
+},
+{
+"id": 247,
+"givenname": "26",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 26",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/247"
+},
+{
+"id": 248,
+"givenname": "27",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 27",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/248"
+},
+{
+"id": 249,
+"givenname": "28",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 28",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/249"
+},
+{
+"id": 250,
+"givenname": "29",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 29",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/250"
+},
+{
+"id": 251,
+"givenname": "3",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 3",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/251"
+},
+{
+"id": 252,
+"givenname": "30",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 30",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/252"
+},
+{
+"id": 253,
+"givenname": "31",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 31",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/253"
+},
+{
+"id": 254,
+"givenname": "4",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 4",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/254"
+},
+{
+"id": 255,
+"givenname": "5",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 5",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/255"
+},
+{
+"id": 256,
+"givenname": "6",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 6",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/256"
+},
+{
+"id": 257,
+"givenname": "7",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 7",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/257"
+},
+{
+"id": 258,
+"givenname": "8",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 8",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/258"
+},
+{
+"id": 259,
+"givenname": "9",
+"surname": "M.Marina Escaño",
+"displayname": "M.Marina Escaño, 9",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/259"
+},
+{
+"id": 260,
+"givenname": "Amalia",
+"surname": "Maceda Rubio",
+"displayname": "Maceda Rubio, Amalia",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/260"
+},
+{
+"id": 456,
+"givenname": "Noelia",
+"surname": "Macías Mariano",
+"displayname": "Macías Mariano, Noelia",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/456"
+},
+{
+"id": 261,
+"givenname": "José Amado",
+"surname": "Mallada Álvarez",
+"displayname": "Mallada Álvarez, José Amado",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/261"
+},
+{
+"id": 465,
+"givenname": "María Teresa",
+"surname": "Mallada de Castro",
+"displayname": "Mallada de Castro, María Teresa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/465"
+},
+{
+"id": 262,
+"givenname": "Marcelino",
+"surname": "Marcos Líndez",
+"displayname": "Marcos Líndez, Marcelino",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/262"
+},
+{
+"id": 263,
+"givenname": "Emilio",
+"surname": "Marcos Vallaure",
+"displayname": "Marcos Vallaure, Emilio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/263"
+},
+{
+"id": 264,
+"givenname": "Daniel",
+"surname": "Marí Ripa",
+"displayname": "Marí Ripa, Daniel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/264"
+},
+{
+"id": 265,
+"givenname": "Sergio Rutilio José",
+"surname": "Marqués Fernández",
+"displayname": "Marqués Fernández, Sergio Rutilio José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/265"
+},
+{
+"id": 266,
+"givenname": "María Isabel",
+"surname": "Marqués García",
+"displayname": "Marqués García, María Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/266"
+},
+{
+"id": 270,
+"givenname": "Manuel Aurelio",
+"surname": "Martín González",
+"displayname": "Martín González, Manuel Aurelio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/270"
+},
+{
+"id": 271,
+"givenname": "Noemí",
+"surname": "Martín González",
+"displayname": "Martín González, Noemí",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/271"
+},
+{
+"id": 267,
+"givenname": "José Antonio",
+"surname": "Martínez Fernández",
+"displayname": "Martínez Fernández, José Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/267"
+},
+{
+"id": 268,
+"givenname": "Isidro Manuel",
+"surname": "Martínez Oblanca",
+"displayname": "Martínez Oblanca, Isidro Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/268"
+},
+{
+"id": 269,
+"givenname": "Guillermo",
+"surname": "Martínez Suárez",
+"displayname": "Martínez Suárez, Guillermo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/269"
+},
+{
+"id": 272,
+"givenname": "María Concepción",
+"surname": "Masa Noceda",
+"displayname": "Masa Noceda, María Concepción",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/272"
+},
+{
+"id": 502,
+"givenname": "Salvador",
+"surname": "Méndez Méndez",
+"displayname": "Méndez Méndez, Salvador",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/502"
+},
+{
+"id": 273,
+"givenname": "Santiago",
+"surname": "Menéndez de Luarca Navia-Osorio",
+"displayname": "Menéndez de Luarca Navia-Osorio, Santiago",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/273"
+},
+{
+"id": 274,
+"givenname": "Paloma",
+"surname": "Menéndez Prado",
+"displayname": "Menéndez Prado, Paloma",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/274"
+},
+{
+"id": 489,
+"givenname": "Ricardo",
+"surname": "Menéndez Salmón",
+"displayname": "Menéndez Salmón, Ricardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/489"
+},
+{
+"id": 275,
+"givenname": "Juan Sancho",
+"surname": "Michell de Diego",
+"displayname": "Michell de Diego, Juan Sancho",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/275"
+},
+{
+"id": 276,
+"givenname": "Ana Rosa",
+"surname": "Migoya Diego",
+"displayname": "Migoya Diego, Ana Rosa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/276"
+},
+{
+"id": 277,
+"givenname": "María Josefa",
+"surname": "Miranda Fernández",
+"displayname": "Miranda Fernández, María Josefa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/277"
+},
+{
+"id": 523,
+"givenname": "Nerea",
+"surname": "Monroy Rosal",
+"displayname": "Monroy Rosal, Nerea",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/523"
+},
+{
+"id": 278,
+"givenname": "Francisco",
+"surname": "Monte García",
+"displayname": "Monte García, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/278"
+},
+{
+"id": 279,
+"givenname": "Lucía",
+"surname": "Montejo Arnaiz",
+"displayname": "Montejo Arnaiz, Lucía",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/279"
+},
+{
+"id": 281,
+"givenname": "Belarmina",
+"surname": "Montes Moro",
+"displayname": "Montes Moro, Belarmina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/281"
+},
+{
+"id": 282,
+"givenname": "José Luis",
+"surname": "Montes Suárez",
+"displayname": "Montes Suárez, José Luis",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/282"
+},
+{
+"id": 280,
+"givenname": "José Manuel",
+"surname": "Monteserín Alvarez-Linera",
+"displayname": "Monteserín Alvarez-Linera, José Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/280"
+},
+{
+"id": 457,
+"givenname": "Ángel Ricardo",
+"surname": "Morales Fuentecilla",
+"displayname": "Morales Fuentecilla, Ángel Ricardo",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/457"
+},
+{
+"id": 283,
+"givenname": "Juan Manuel",
+"surname": "Morales Sánchez",
+"displayname": "Morales Sánchez, Juan Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/283"
+},
+{
+"id": 284,
+"givenname": "José María",
+"surname": "Navia-Osorio García-Braga",
+"displayname": "Navia-Osorio García-Braga, José María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/284"
+},
+{
+"id": 285,
+"givenname": "Teresa",
+"surname": "Ordiz Asenjo",
+"displayname": "Ordiz Asenjo, Teresa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/285"
+},
+{
+"id": 473,
+"givenname": "Rafael Abelardo",
+"surname": "Palacios García",
+"displayname": "Palacios García, Rafael Abelardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/473"
+},
+{
+"id": 511,
+"givenname": "Guillermo",
+"surname": "Peláez Álvarez",
+"displayname": "Peláez Álvarez, Guillermo",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/511"
+},
+{
+"id": 286,
+"givenname": "Luis Servando",
+"surname": "Peláez Rodríguez",
+"displayname": "Peláez Rodríguez, Luis Servando",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/286"
+},
+{
+"id": 287,
+"givenname": "Manuel",
+"surname": "Peña Sánchez",
+"displayname": "Peña Sánchez, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/287"
+},
+{
+"id": 289,
+"givenname": "José Alberto",
+"surname": "Pérez Cueto",
+"displayname": "Pérez Cueto, José Alberto",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/289"
+},
+{
+"id": 290,
+"givenname": "Emilio",
+"surname": "Pérez Cueva",
+"displayname": "Pérez Cueva, Emilio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/290"
+},
+{
+"id": 291,
+"givenname": "Avelino",
+"surname": "Pérez Fernández",
+"displayname": "Pérez Fernández, Avelino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/291"
+},
+{
+"id": 518,
+"givenname": "José Manuel",
+"surname": "Pérez Fernández",
+"displayname": "Pérez Fernández, José Manuel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/518"
+},
+{
+"id": 292,
+"givenname": "María del Carmen",
+"surname": "Pérez García de la Mata",
+"displayname": "Pérez García de la Mata, María del Carmen",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/292"
+},
+{
+"id": 293,
+"givenname": "Elsa",
+"surname": "Pérez García",
+"displayname": "Pérez García, Elsa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/293"
+},
+{
+"id": 294,
+"givenname": "María Isabel",
+"surname": "Pérez García",
+"displayname": "Pérez García, María Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/294"
+},
+{
+"id": 524,
+"givenname": "Estefanía",
+"surname": "Pérez López",
+"displayname": "Pérez López, Estefanía",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/524"
+},
+{
+"id": 295,
+"givenname": "José María",
+"surname": "Pérez López",
+"displayname": "Pérez López, José María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/295"
+},
+{
+"id": 471,
+"givenname": "Laura",
+"surname": "Pérez Macho",
+"displayname": "Pérez Macho, Laura",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/471"
+},
+{
+"id": 296,
+"givenname": "Manuel Alfredo",
+"surname": "Pérez Menéndez",
+"displayname": "Pérez Menéndez, Manuel Alfredo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/296"
+},
+{
+"id": 297,
+"givenname": "Carmen Eva",
+"surname": "Pérez Ordieres",
+"displayname": "Pérez Ordieres, Carmen Eva",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/297"
+},
+{
+"id": 298,
+"givenname": "Manuel",
+"surname": "Pérez Rodríguez",
+"displayname": "Pérez Rodríguez, Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/298"
+},
+{
+"id": 288,
+"givenname": "María Isabel",
+"surname": "Pérez-Espinosa González-Lobón",
+"displayname": "Pérez-Espinosa González-Lobón, María Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/288"
+},
+{
+"id": 299,
+"givenname": "Héctor",
+"surname": "Piernavieja Cachero",
+"displayname": "Piernavieja Cachero, Héctor",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/299"
+},
+{
+"id": 486,
+"givenname": "Berta",
+"surname": "Piñán Suárez",
+"displayname": "Piñán Suárez, Berta",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/486"
+},
+{
+"id": 300,
+"givenname": "Marina",
+"surname": "Pineda González",
+"displayname": "Pineda González, Marina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/300"
+},
+{
+"id": 376,
+"givenname": "Isaac",
+"surname": "Pola Alonso",
+"displayname": "Pola Alonso, Isaac",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/376"
+},
+{
+"id": 466,
+"givenname": "Beatriz",
+"surname": "Polledo Enríquez",
+"displayname": "Polledo Enríquez, Beatriz",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/466"
+},
+{
+"id": 301,
+"givenname": "José Ignacio",
+"surname": "Prendes Prendes",
+"displayname": "Prendes Prendes, José Ignacio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/301"
+},
+{
+"id": 503,
+"givenname": "Ana Isabel",
+"surname": "Puerto Prado",
+"displayname": "Puerto Prado, Ana Isabel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/503"
+},
+{
+"id": 302,
+"givenname": "Marta",
+"surname": "Pulgar García",
+"displayname": "Pulgar García, Marta",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/302"
+},
+{
+"id": 476,
+"givenname": "Adrián",
+"surname": "Pumares Suárez",
+"displayname": "Pumares Suárez, Adrián",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/476"
+},
+{
+"id": 467,
+"givenname": "Álvaro",
+"surname": "Queipo Somoano",
+"displayname": "Queipo Somoano, Álvaro",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/467"
+},
+{
+"id": 303,
+"givenname": "José Ramón",
+"surname": "Quirós García",
+"displayname": "Quirós García, José Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/303"
+},
+{
+"id": 304,
+"givenname": "Jaime",
+"surname": "Rabanal García",
+"displayname": "Rabanal García, Jaime",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/304"
+},
+{
+"id": 305,
+"givenname": "Emma",
+"surname": "Ramos Carvajal",
+"displayname": "Ramos Carvajal, Emma",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/305"
+},
+{
+"id": 306,
+"givenname": "María José",
+"surname": "Ramos Rubiera",
+"displayname": "Ramos Rubiera, María José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/306"
+},
+{
+"id": 307,
+"givenname": "Aurora",
+"surname": "Rey Fernández",
+"displayname": "Rey Fernández, Aurora",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/307"
+},
+{
+"id": 308,
+"givenname": "Alfonso",
+"surname": "Rey López",
+"displayname": "Rey López, Alfonso",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/308"
+},
+{
+"id": 309,
+"givenname": "Víctor Manuel",
+"surname": "Rivera Antuña",
+"displayname": "Rivera Antuña, Víctor Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/309"
+},
+{
+"id": 310,
+"givenname": "José Manuel",
+"surname": "Rivero Iglesias",
+"displayname": "Rivero Iglesias, José Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/310"
+},
+{
+"id": 311,
+"givenname": "Pelayo",
+"surname": "Roces Arbesú",
+"displayname": "Roces Arbesú, Pelayo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/311"
+},
+{
+"id": 313,
+"givenname": "Encarnación",
+"surname": "Rodríguez Cañas",
+"displayname": "Rodríguez Cañas, Encarnación",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/313"
+},
+{
+"id": 443,
+"givenname": "Eduardo",
+"surname": "Rodríguez Enríquez",
+"displayname": "Rodríguez Enríquez, Eduardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/443"
+},
+{
+"id": 314,
+"givenname": "María Victoria",
+"surname": "Rodríguez Escudero",
+"displayname": "Rodríguez Escudero, María Victoria",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/314"
+},
+{
+"id": 315,
+"givenname": "Matías",
+"surname": "Rodríguez Feito",
+"displayname": "Rodríguez Feito, Matías",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/315"
+},
+{
+"id": 316,
+"givenname": "Argimiro",
+"surname": "Rodríguez Guerra",
+"displayname": "Rodríguez Guerra, Argimiro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/316"
+},
+{
+"id": 474,
+"givenname": "Nuria",
+"surname": "Rodríguez López",
+"displayname": "Rodríguez López, Nuria",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/474"
+},
+{
+"id": 317,
+"givenname": "Emilio",
+"surname": "Rodríguez Menéndez",
+"displayname": "Rodríguez Menéndez, Emilio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/317"
+},
+{
+"id": 520,
+"givenname": "Isabel Cruz",
+"surname": "Rodríguez Reino",
+"displayname": "Rodríguez Reino, Isabel Cruz",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/520"
+},
+{
+"id": 318,
+"givenname": "Pilar",
+"surname": "Rodríguez Rodríguez",
+"displayname": "Rodríguez Rodríguez, Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/318"
+},
+{
+"id": 312,
+"givenname": "Juan Luis",
+"surname": "Rodríguez-Vigil Rubio",
+"displayname": "Rodríguez-Vigil Rubio, Juan Luis",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/312"
+},
+{
+"id": 319,
+"givenname": "Carlos",
+"surname": "Rojo Pérez",
+"displayname": "Rojo Pérez, Carlos",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/319"
+},
+{
+"id": 458,
+"givenname": "Mónica",
+"surname": "Ronderos García",
+"displayname": "Ronderos García, Mónica",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/458"
+},
+{
+"id": 512,
+"givenname": "Nieves",
+"surname": "Roqueñí Gutiérrez",
+"displayname": "Roqueñí Gutiérrez, Nieves",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/512"
+},
+{
+"id": 504,
+"givenname": "Andrés David",
+"surname": "Ruiz Riestra",
+"displayname": "Ruiz Riestra, Andrés David",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/504"
+},
+{
+"id": 507,
+"givenname": "María Concepción",
+"surname": "Saavedra Rielo",
+"displayname": "Saavedra Rielo, María Concepción",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/507"
+},
+{
+"id": 320,
+"givenname": "José Antonio",
+"surname": "Saavedra Rodríguez",
+"displayname": "Saavedra Rodríguez, José Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/320"
+},
+{
+"id": 321,
+"givenname": "1",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 1",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/321"
+},
+{
+"id": 322,
+"givenname": "10",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 10",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/322"
+},
+{
+"id": 438,
+"givenname": "11",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 11",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/438"
+},
+{
+"id": 439,
+"givenname": "12",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 12",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/439"
+},
+{
+"id": 323,
+"givenname": "2",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 2",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/323"
+},
+{
+"id": 324,
+"givenname": "3",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 3",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/324"
+},
+{
+"id": 325,
+"givenname": "4",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 4",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/325"
+},
+{
+"id": 326,
+"givenname": "5",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 5",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/326"
+},
+{
+"id": 327,
+"givenname": "6",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 6",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/327"
+},
+{
+"id": 328,
+"givenname": "7",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 7",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/328"
+},
+{
+"id": 329,
+"givenname": "8",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 8",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/329"
+},
+{
+"id": 330,
+"givenname": "9",
+"surname": "Salón Europa",
+"displayname": "Salón Europa, 9",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/330"
+},
+{
+"id": 331,
+"givenname": "Ovidio",
+"surname": "Sánchez Díaz",
+"displayname": "Sánchez Díaz, Ovidio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/331"
+},
+{
+"id": 487,
+"givenname": "Borja",
+"surname": "Sánchez García",
+"displayname": "Sánchez García, Borja",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/487"
+},
+{
+"id": 332,
+"givenname": "Fidel",
+"surname": "Sánchez Gómez",
+"displayname": "Sánchez Gómez, Fidel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/332"
+},
+{
+"id": 522,
+"givenname": "Salomé",
+"surname": "Sánchez Hernández",
+"displayname": "Sánchez Hernández, Salomé",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/522"
+},
+{
+"id": 333,
+"givenname": "Diana María",
+"surname": "Sánchez Martín",
+"displayname": "Sánchez Martín, Diana María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/333"
+},
+{
+"id": 334,
+"givenname": "Xuan Xosé",
+"surname": "Sánchez Vicente",
+"displayname": "Sánchez Vicente, Xuan Xosé",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/334"
+},
+{
+"id": 335,
+"givenname": "Pedro José",
+"surname": "Sanjurjo González",
+"displayname": "Sanjurjo González, Pedro José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/335"
+},
+{
+"id": 336,
+"givenname": "Francisco Manuel",
+"surname": "Santos Fernández",
+"displayname": "Santos Fernández, Francisco Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/336"
+},
+{
+"id": 337,
+"givenname": "Rafael",
+"surname": "Sariego García",
+"displayname": "Sariego García, Rafael",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/337"
+},
+{
+"id": 338,
+"givenname": "José Manuel",
+"surname": "Sariego Martínez",
+"displayname": "Sariego Martínez, José Manuel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/338"
+},
+{
+"id": 339,
+"givenname": "Herminio",
+"surname": "Sastre Andrés",
+"displayname": "Sastre Andrés, Herminio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/339"
+},
+{
+"id": 340,
+"givenname": "María del Carmen",
+"surname": "Sela Fernández de Córdoba",
+"displayname": "Sela Fernández de Córdoba, María del Carmen",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/340"
+},
+{
+"id": 341,
+"givenname": "Francisco",
+"surname": "Sevilla Pérez",
+"displayname": "Sevilla Pérez, Francisco",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/341"
+},
+{
+"id": 342,
+"givenname": "Carlos José",
+"surname": "Suárez Alonso",
+"displayname": "Suárez Alonso, Carlos José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/342"
+},
+{
+"id": 343,
+"givenname": "Francisco Javier",
+"surname": "Suárez Álvarez-Amandi",
+"displayname": "Suárez Álvarez-Amandi, Francisco Javier",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/343"
+},
+{
+"id": 459,
+"givenname": "Ricardo",
+"surname": "Suárez Argüelles",
+"displayname": "Suárez Argüelles, Ricardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/459"
+},
+{
+"id": 460,
+"givenname": "René",
+"surname": "Suárez Fernández",
+"displayname": "Suárez Fernández, René",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/460"
+},
+{
+"id": 344,
+"givenname": "Celestino",
+"surname": "Suárez González",
+"displayname": "Suárez González, Celestino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/344"
+},
+{
+"id": 482,
+"givenname": "Carmen",
+"surname": "Suárez Suárez",
+"displayname": "Suárez Suárez, Carmen",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/482"
+},
+{
+"id": 345,
+"givenname": "Juan José",
+"surname": "Tielve Cuervo",
+"displayname": "Tielve Cuervo, Juan José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/345"
+},
+{
+"id": 508,
+"givenname": "Covadonga",
+"surname": "Tomé Nestal",
+"displayname": "Tomé Nestal, Covadonga",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/508"
+},
+{
+"id": 346,
+"givenname": "Aquilino Saúl",
+"surname": "Torga Llamedo",
+"displayname": "Torga Llamedo, Aquilino Saúl",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/346"
+},
+{
+"id": 347,
+"givenname": "Marcelino",
+"surname": "Torre Canto",
+"displayname": "Torre Canto, Marcelino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/347"
+},
+{
+"id": 348,
+"givenname": "Graciano",
+"surname": "Torre González",
+"displayname": "Torre González, Graciano",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/348"
+},
+{
+"id": 349,
+"givenname": "José Luis",
+"surname": "Toyos Capellán",
+"displayname": "Toyos Capellán, José Luis",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/349"
+},
+{
+"id": 350,
+"givenname": "Antonio María",
+"surname": "Trevín Lombán",
+"displayname": "Trevín Lombán, Antonio María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/350"
+},
+{
+"id": 351,
+"givenname": "José",
+"surname": "Tuñón Bárzana",
+"displayname": "Tuñón Bárzana, José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/351"
+},
+{
+"id": 352,
+"givenname": "María Paloma",
+"surname": "Uría Ríos",
+"displayname": "Uría Ríos, María Paloma",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/352"
+},
+{
+"id": 353,
+"givenname": "Jesús",
+"surname": "Urrutia García",
+"displayname": "Urrutia García, Jesús",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/353"
+},
+{
+"id": 354,
+"givenname": "Paula",
+"surname": "Valero Sáez",
+"displayname": "Valero Sáez, Paula",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/354"
+},
+{
+"id": 475,
+"givenname": "Angela Rosa",
+"surname": "Vallina de la Noval",
+"displayname": "Vallina de la Noval, Angela Rosa",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/475"
+},
+{
+"id": 355,
+"givenname": "Pilar",
+"surname": "Varela Díaz",
+"displayname": "Varela Díaz, Pilar",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/355"
+},
+{
+"id": 472,
+"givenname": "Juan Antonio",
+"surname": "Vázquez García",
+"displayname": "Vázquez García, Juan Antonio",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/472"
+},
+{
+"id": 356,
+"givenname": "Emilia",
+"surname": "Vázquez Menéndez",
+"displayname": "Vázquez Menéndez, Emilia",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/356"
+},
+{
+"id": 357,
+"givenname": "Margarita Isabel",
+"surname": "Vega González",
+"displayname": "Vega González, Margarita Isabel",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/357"
+},
+{
+"id": 468,
+"givenname": "Cristina",
+"surname": "Vega Morán",
+"displayname": "Vega Morán, Cristina",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/468"
+},
+{
+"id": 358,
+"givenname": "Alejandro",
+"surname": "Vega Riego",
+"displayname": "Vega Riego, Alejandro",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/358"
+},
+{
+"id": 359,
+"givenname": "Luis Miguel",
+"surname": "Venta Cueli",
+"displayname": "Venta Cueli, Luis Miguel",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/359"
+},
+{
+"id": 360,
+"givenname": "Leonardo",
+"surname": "Verdín Bouza",
+"displayname": "Verdín Bouza, Leonardo",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/360"
+},
+{
+"id": 361,
+"givenname": "Avelino",
+"surname": "Viejo Fernández",
+"displayname": "Viejo Fernández, Avelino",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/361"
+},
+{
+"id": 362,
+"givenname": "Francisco José",
+"surname": "Villaverde Suárez",
+"displayname": "Villaverde Suárez, Francisco José",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/362"
+},
+{
+"id": 363,
+"givenname": "Verónica",
+"surname": "Vior Martínez",
+"displayname": "Vior Martínez, Verónica",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/363"
+},
+{
+"id": 364,
+"givenname": "José María",
+"surname": "Yañez Blanco",
+"displayname": "Yañez Blanco, José María",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/364"
+},
+{
+"id": 365,
+"givenname": "Juan Ramón",
+"surname": "Zapico García",
+"displayname": "Zapico García, Juan Ramón",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/365"
+},
+{
+"id": 366,
+"givenname": "Ovidio",
+"surname": "Zapico González",
+"displayname": "Zapico González, Ovidio",
+"active": "true",
+"href": "https://videoteca.jgpa.es:443/library/people/366"
+},
+{
+"id": 367,
+"givenname": "Víctor",
+"surname": "Zapico Zapico",
+"displayname": "Zapico Zapico, Víctor",
+"active": "false",
+"href": "https://videoteca.jgpa.es:443/library/people/367"
+}
+]

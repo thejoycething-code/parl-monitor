@@ -36,19 +36,20 @@ import re
 import unicodedata
 
 # The order the totals are printed in, and what each is stored as.
-TOTALS = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F")
-ATTENDANCE_TOTALS = ("PRE", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F")
+TOTALS = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F", "REP")
+ATTENDANCE_TOTALS = ("PRE", "AUS", "LO", "LE", "LP", "L25A", "COM", "CEI", "JP", "BAN", "SUS", "F", "REP")
 # The totals' labels (2006-2025: Comisión, CEI, Junta, Bancada; 2026: 'Lic. sin
 # goce de haber (L25A)' and none of those four), read by name, not by order.
 TOTAL_LABELS = (
-    ("SR", r"^S\S{0,2}N\s*R|^SINRES"), ("SUS", r"^SUSP"), ("SI", r"^[S5$][I1L!|T]{0,2}\W*\+|^SI\b"),
+    ("SR", r"^S\S{0,2}N\s*R|^SINRES"), ("SUS", r"^SUSP"), ("SI", r"^[S5$][I1L!|T]{0,2}[\W4H]*\+|^SI\b"),
     ("NO", r"^N[O0Q]\W"), ("ABST", r"^A\S?ST|^ABS"), ("AUS", r"^AUSENT"), ("PRE", r"^PRESENT"),
     ("LO", r"OFICIAL|\(LO\)"), ("LE", r"ENFERMEDAD|\(LE\)"), ("L25A", r"GOCE|HABER|L25A"),
     ("LP", r"PERSONAL|\(LP\)"), ("CEI", r"INTERNACIONAL|\(CEI\)"), ("COM", r"^COMISION|\(COM\)"),
-    ("JP", r"PORTAVOCES"), ("BAN", r"^BANCADA"), ("F", r"^FALLEC"))
+    ("JP", r"PORTAVOCES"), ("BAN", r"^BANCADA"), ("F", r"^FALLEC"),
+    ("REP", r"^REPRESENT|\(REP\)"))
 COLUMN_STARTS = (0.0, 0.338, 0.634)     # fractions of the page width
 TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit (to 0.35 in 2026)
-ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN")   # categories a year's form may not print: 0
+ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN", "REP")   # categories a year's form may not print: 0
 CODE = re.compile(r"^[A-Z][A-Z0-9-]{0,9}$")
 
 
@@ -144,6 +145,16 @@ def zone_position(text):
         return "SR"
     if re.fullmatch(r"SUS\W*", u):
         return "SUS"
+    if u.rstrip(".,:;-") == "REP":
+        return "REP"                                 # on representation (2006-2016)
+    if re.fullmatch(r"AD.?ST\W*", u):
+        return "ABST"
+    if re.fullmatch(r"S[I1][+4HMT7»]*\+[+4HMT7»]*", u) and len(u) >= 4:
+        return "SI"
+    if re.fullmatch(r"[RT]US\W*", u):
+        return "AUS"
+    if re.fullmatch(r"P[RAU]E\W*", u):
+        return "PRE"
     if re.fullmatch(r"AB.?ST\W*|ABST.*", u):
         return "ABST"
     if re.fullmatch(r"\*{2,3}", t):
@@ -208,6 +219,15 @@ def parse_cell(words, width=None):
         while pos is None and len(zone_words) > 1 and re.fullmatch(r"\w{1,2}\.", zone_words[0]):
             name_toks.append(zone_words.pop(0))
             pos = zone_position(" ".join(zone_words))
+        # 'PÉREZ TELLO DE RODRÍGUEZ, MARÍA SOL PRE', '..., FREDDY FERNAN NO---'
+        # (10 December 2026): whole name words lead the zone, the mark is last.
+        for i in range(1, len(zone_words) if pos is None else 0):
+            if not re.fullmatch(r"[^\W\d_]{2,}", zone_words[i - 1]):
+                break
+            tail = zone_position(" ".join(zone_words[i:]))
+            if tail:
+                name_toks, pos = name_toks + zone_words[:i], tail
+                break
         rest = name_toks
     else:
         pos, rest = position_of(toks)
@@ -221,7 +241,9 @@ def parse_cell(words, width=None):
 
 
 def _number(text):
-    t = text.strip(".,:;'\"()")
+    t = text.strip(".,:;'\"()-")
+    if re.search(r"\d", t) or t == "SO":
+        t = t.replace("O", "0").replace("S", "5")     # '1O', 'SO': a 0 and a 5
     t = {"O": "0", "o": "0", "D": "0", "l": "1", "I": "1", "|": "1", "!": "1"}.get(t, t)
     return int(t) if t.isdigit() else None
 
@@ -233,8 +255,8 @@ def parse_page(tsv):
         return None
     texts = [line_text(ws) for ws in lines]
     head = "\n".join(texts[:8])
-    kind = ("vote" if re.search(r"VOTACI[ÓO]N\s*:", fold(head).upper().replace("Ó", "O"))
-            else "attendance" if re.search(r"ASISTENCIA\s*:", fold(head).upper()) else None)
+    kind = ("vote" if re.search(r"VOTACI[ÓO]N\W{0,6}(?::|FECHA)", fold(head).upper().replace("Ó", "O"))
+            else "attendance" if re.search(r"ASISTENCIA\W{0,6}(?::|FECHA)", fold(head).upper()) else None)
     if not kind:
         return None
     m = re.search(r"Fecha\s*:?\s*(\d{1,2})/(\d{1,2})/(\d{4})\s*Hora\s*:?\s*(\d{1,2}):(\d{2})\s*([ap])\.?\s*m",
@@ -246,6 +268,7 @@ def parse_page(tsv):
         time = "{0:02d}:{1}".format(hh, m.group(5))
     pres = re.search(r"Presidente\s*:\s*([^\n]+)", head)
     presiding_name = fold(pres.group(1)).upper().replace(",", "").split() if pres else None
+    header_top = fold("\n".join(texts[:4])).upper()
     res_at = next((i for i, t in enumerate(texts) if re.match(r"\s*Resultados\s+de", fold(t))), None)
     first = next((i for i, t in enumerate(texts) if re.search(r"(VOTACI|ASISTENCIA)", fold(t).upper())), 0) + 1
     subject, cells, unread = [], [], 0
@@ -276,8 +299,12 @@ def parse_page(tsv):
                     # The presiding member is printed with '***' (not voting), which
                     # the scan rarely keeps legible: known by the header's name.
                     base = re.sub(r"\s+\S{1,5}$", "", p["name_raw"])
-                    if fold(base).upper().replace(",", "").split() == presiding_name:
-                        p["name_raw"], p["position"] = base, "PRES"
+                    for name in (p["name_raw"], base):
+                        if fold(name).upper().replace(",", "").split() == presiding_name:
+                            p["name_raw"], p["position"] = name, "PRES"
+                if p["position"] is None and kind == "vote" and "," in (p["name_raw"] or "") \
+                        and fold(p["name_raw"]).upper() in header_top:
+                    p["position"] = "PRES"      # the header's Presidente, its label under the seal
                 if p["position"] is None or not p["name_raw"]:
                     unread += 1
                 cells.append(p)
@@ -286,7 +313,7 @@ def parse_page(tsv):
             if not re.match(r"\s*Asunto\s*:?\s*$", t):
                 subject.append(re.sub(r"^\s*Asunto\s*:\s*", "", t))
     _mend_bancadas(cells)
-    totals = {}
+    totals, rep_row = {}, False
     if res_at is not None:
         order = TOTALS if kind == "vote" else ATTENDANCE_TOTALS
         for ws in lines[res_at + 1:]:
@@ -299,8 +326,11 @@ def parse_page(tsv):
             nums = [w for w in ws if TOTAL_X[0] + 0.01 <= w["x"] / width < TOTAL_X[1] + 0.01
                     and not w["text"].startswith("(")]
             totals[code] = _number(nums[0]["text"]) if nums else None
+            rep_row = rep_row or code == "REP"
         for code in order:
             totals.setdefault(code, 0 if code in ABSENT_LATER and totals else None)
+        if totals.get("LP") is None and rep_row:
+            totals["LP"] = 0        # the 2006-2016 form: 'Representación (Rep)' and no personal leave
     rid = None
     for t in reversed(texts[-6:]):
         r = re.search(r"(\d{5})\s*-\s*(\d{5})\s*-\s*(\d{5})\s*$", t)
@@ -310,7 +340,8 @@ def parse_page(tsv):
     return {"kind": kind, "date": date, "time": time, "record": rid,
             "presiding": pres.group(1).strip() if pres else None,
             "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
-            "cells": cells, "unread": unread, "totals": totals}
+            "cells": cells, "unread": unread, "totals": totals,
+            "apart": rep_row}         # the 2006-2016 form: totals without the presiding member
 
 
 def total_code(label):
@@ -388,6 +419,15 @@ def tally(rec):
     return out
 
 
+def _apart(rec):
+    """The record less its presiding member, or None unless it names exactly
+    one. The 2006-2016 forms' totals leave them out ('no se considera al
+    Congresista que ejerce la Presidencia'); the later ones count them in
+    SinRes."""
+    cells = [c for c in rec["cells"] if c["position"] != "PRES"]
+    return dict(rec, cells=cells) if len(cells) == len(rec["cells"]) - 1 else None
+
+
 def infer_one(rec):
     """(index, position) of the one cell a vote leaves unread when the totals
     prove it, else None (10 December 2026). Chris's rulings: a vote one name
@@ -405,12 +445,22 @@ def infer_one(rec):
     if len(unread) != 1 or not rec["cells"][unread[0]].get("name_raw") \
             or "," not in rec["cells"][unread[0]]["name_raw"]:
         return None
+    if rec.get("apart") and not any(c["position"] == "PRES" for c in rec["cells"]):
+        # 2006-2016: one member presides, never in the totals. All others read
+        # and adding up, with nobody read as presiding: the unread one is.
+        rest = [c for i, c in enumerate(rec["cells"]) if i != unread[0]]
+        if _matches(dict(rec, cells=rest)):
+            return unread[0], "PRES"
     printed = rec["totals"]
     if any(printed.get(code) is None for code in TOTALS):
         return None
-    if len(rec["cells"]) != sum(printed[code] for code in TOTALS):
+    want = sum(printed[code] for code in TOTALS)
+    if len(rec["cells"]) == want:
+        t = tally(rec)
+    elif len(rec["cells"]) == want + 1 and _apart(rec):
+        t = tally(_apart(rec))      # the totals leave the presiding member out
+    else:
         return None
-    t = tally(rec)
     if any(k not in TOTALS for k in t):
         return None
     short = [code for code in TOTALS if printed[code] - t.get(code, 0) != 0]
@@ -419,12 +469,50 @@ def infer_one(rec):
     return unread[0], short[0]
 
 
+def combine(recs):
+    """Several readings of one vote page as one record (11 December 2026): the
+    fullest reading's cells, each with the position most readings gave that
+    name, and each total as most readings gave it; the fullest reading's own
+    where they tie. Only ever a candidate: adds_up and infer_one decide."""
+    base = max(recs, key=lambda r: (len(r["cells"]), -r["unread"]))
+
+    def most(values, own):
+        values = [v for v in values if v is not None]
+        if not values:
+            return own
+        n = max(values.count(v) for v in values)
+        return own if own is not None and values.count(own) == n else \
+            next(v for v in values if values.count(v) == n)
+    said = {}
+    for r in recs:
+        for c in r["cells"]:
+            if c.get("name_raw") and c.get("position"):
+                said.setdefault(fold(c["name_raw"]).upper(), []).append(c["position"])
+    cells = [dict(c, position=most(said.get(fold(c.get("name_raw") or "").upper(), []), c["position"]))
+             for c in base["cells"]]
+    codes = [k for r in recs for k in r["totals"]]
+    totals = {k: most([r["totals"].get(k) for r in recs], base["totals"].get(k))
+              for k in dict.fromkeys(codes)}
+    return dict(base, cells=cells, totals=totals,
+                record=base["record"] or next((r["record"] for r in recs if r["record"]), None),
+                date=base["date"] or next((r["date"] for r in recs if r["date"]), None),
+                time=base["time"] or next((r["time"] for r in recs if r["time"]), None),
+                unread=sum(1 for c in cells if not c["position"] or not c["name_raw"]))
+
+
 def adds_up(rec):
     """True when every cell was read and each category's count equals the
     printed total. A total that cannot be read passes only when no cell has
     that position; the cells must also number the sum of the totals read."""
     if rec["unread"] or not rec["cells"] or not rec["totals"]:
         return False
+    if not _matches(rec):
+        apart = _apart(rec)
+        return apart is not None and _matches(apart)
+    return True
+
+
+def _matches(rec):
     t = tally(rec)
     order = TOTALS if rec["kind"] == "vote" else ATTENDANCE_TOTALS
     printed = rec["totals"]
@@ -436,6 +524,12 @@ def adds_up(rec):
         # One total misread ('16' for a 93) is checked by the member count
         # instead, like a lost one; a second disagreement is never trusted.
         if len(wrong) > 1 or unknown:
+            return False
+        # The count is the Congress's size (130 since July 2011, 120 before),
+        # or the total is one out: 11 December 2026, for until then a column
+        # of cells lost from the biggest total passed.
+        if len(rec["cells"]) not in (129, 130, 131, 119, 120) and \
+                abs(t.get(wrong[0], 0) - printed[wrong[0]]) > 1:
             return False
         printed = dict(printed, **{wrong[0]: None})
         unknown = wrong

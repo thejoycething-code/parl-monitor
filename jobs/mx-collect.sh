@@ -48,9 +48,11 @@ python3 tools/mx_rollcalls.py --budget-seconds 2400 || rc=$?
 # branch gaps-latam, tools/mx_reservas.py): the Gaceta Parlamentaria's Proyecto
 # de Acta of the sitting, tied to the vote by date and tally; robots.txt asked
 # on the runner (the hosts refuse UK addresses: unmeasured until this runs).
-# At most five minutes; exit 3 is gaps recorded; never fatal.
+# At most fifteen minutes (10 December 2026: the LXIV and LXV join, about 150
+# vote days to catch up; MX_RESERVAS_SECONDS overrides); exit 3 is gaps
+# recorded; never fatal.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/mx_reservas.py --budget-seconds 300 \
+  python3 tools/mx_reservas.py --budget-seconds "${MX_RESERVAS_SECONDS:-900}" \
     || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
 fi
 # The GitHub half widened (23 October 2026: Chris, 'Try everything here now';

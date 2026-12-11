@@ -232,3 +232,184 @@ class Speeches(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArchivedLinks(unittest.TestCase):
+    def test_wayback_captures_of_assembly_files_only(self):
+        ok = ("https://web.archive.org/web/20190601000000id_/http://www.assembly.pe.ca/sittings/"
+              "2018spring/hansard/2018-04-10-hansard.pdf")
+        self.assertTrue(pe.ARCHIVED.match(ok))
+        self.assertFalse(pe.ARCHIVED.match(ok.replace("id_/", "/")))
+        self.assertFalse(pe.ARCHIVED.match("https://web.archive.org/web/20190601000000id_/http://example.org/a.pdf"))
+
+    def test_the_index_loads(self):
+        days = pe.load_index()
+        self.assertGreater(len(days), 200)
+        self.assertEqual(days, sorted(days, key=lambda d: d["date"]))
+
+
+class Journal(unittest.TestCase):
+    """The Journal of 24 November 2015 (Wayback capture of the old site)."""
+
+    def setUp(self):
+        from src.ingest import prov_pe_journal as pj
+        self.pj = pj
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "pe", "journal-2015-11-24.txt"),
+                  encoding="utf-8") as fh:
+            self.text = fh.read()
+
+    def test_two_divisions_with_printed_totals(self):
+        ds = self.pj.parse(self.text)
+        self.assertEqual([(d["yeas"], d["nays"], d["result"]) for d in ds], [(10, 15, "defeated"), (8, 17, "defeated")])
+        self.assertEqual([(len(d["yea_labels"]), len(d["nay_labels"])) for d in ds], [(10, 15), (8, 17)])
+        self.assertTrue(ds[0]["question"].startswith("Motion 56 (Protecting food safety"))
+        self.assertEqual(self.pj.parse_date(self.text), "2015-11-24")
+
+    def test_offices_and_names_resolve_and_tally(self):
+        stored = [("brad-trivers", "Brad", "Trivers"), ("peter-bevan-baker", "Peter", "Bevan-Baker")]
+        r = self.pj.JournalResolver(stored, self.pj.load_roles(), "2015-11-24", pe.slug)
+        journal = {"resolver": r}
+        for d in self.pj.parse(self.text):
+            votes, ok, note = pe.journal_division(d, journal)
+            self.assertTrue(ok, note)
+        self.assertEqual(r.resolve("Bradley G. Trivers (Rustico-Emerald)")[0], "brad-trivers")
+        self.assertEqual(r.resolve("Leader of the Third Party")[0], "peter-bevan-baker")
+        self.assertEqual(r.resolve("Hon. Premier")[0], "wade-maclauchlan")
+        self.assertEqual(r.resolve("Hon. Richard Brown (Workforce and Advanced Learning)")[0], "richard-brown")
+
+    def test_an_office_with_no_dated_holder_stays_unknown(self):
+        r = self.pj.JournalResolver([], self.pj.load_roles(), "2015-06-01", pe.slug)
+        self.assertIsNone(r.resolve("Hon. Leader of the Opposition")[0])
+
+
+class JournalLayouts(unittest.TestCase):
+    def test_an_empty_side_and_a_dropped_paren(self):
+        from src.ingest import prov_pe_journal as pj
+        with open(os.path.join(os.path.dirname(__file__), "fixtures", "pe", "journal-2016-04-07.txt"),
+                  encoding="utf-8") as fh:
+            ds = pj.parse(fh.read())
+        self.assertEqual((ds[0]["yeas"], ds[0]["nays"], len(ds[0]["yea_labels"])), (24, 0, 24))
+        self.assertIn("Hon. Doug Currie (Education, Early Learning and Culture)", ds[0]["yea_labels"])
+
+    def test_a_portfolio_without_hon_is_not_a_district(self):
+        from src.ingest import prov_pe_journal as pj
+        self.assertEqual(pj.split_entry("Robert Henderson (Health and Wellness)")[1], None)
+        self.assertEqual(pj.split_entry("Kathleen Casey (Charlottetown – Lewis Point)")[1], "Charlottetown-Lewis Point")
+
+    def test_dates_and_misprints(self):
+        from src.ingest import prov_pe_journal as pj
+        self.assertEqual(pj.parse_date("JOURNAL\n  TUESDAY, NOVEMBER 17 2015\n"), "2015-11-17")
+        r = pj.JournalResolver([("alan-mcisaac", "Alan", "McIsaac")], {}, "2017-12-20", pe.slug)
+        self.assertEqual(r.resolve("Hon. Alan McIssac (Agriculture and Fisheries)")[0], "alan-mcisaac")
+
+
+class FormerMembers(unittest.TestCase):
+    """2024 Hansards print no member list; King and Jameson left in February
+    2025, before any stored cover named them."""
+
+    def cover(self):
+        return {"speaker": None, "members": [
+            {"key": "kent-dollar", "name": "Kent Dollar", "given": "Kent", "surname": "Dollar",
+             "riding": "Brackley-Hunter River", "party": "PC", "role": ""},
+            {"key": "carolyn-simpson", "name": "Carolyn Simpson", "given": "Carolyn", "surname": "Simpson",
+             "riding": "Charlottetown-Hillsborough Park", "party": "Liberal", "role": ""},
+            {"key": "zack-bell", "name": "Zack Bell", "given": "Zack", "surname": "Bell",
+             "riding": "Charlottetown-Winsloe", "party": "PC", "role": ""}]}
+
+    def test_listed_file_resolves_king_and_jameson_in_2024(self):
+        cover = pe.with_former(self.cover(), 67, "2024-04-10")
+        r = pe.SurnameResolver(cover)
+        self.assertEqual(r.resolve("King")[0], "dennis-king")
+        self.assertEqual(r.resolve("Jameson")[0], "natalie-jameson")
+        self.assertIsNone(r.resolve("Dollar")[0])
+        self.assertEqual(r.resolve("Bell")[0], "zack-bell")
+
+    def test_after_they_left_the_stored_cover_stands(self):
+        cover = pe.with_former(self.cover(), 67, "2025-11-13")
+        self.assertEqual(cover, self.cover())
+        self.assertEqual(pe.with_former(self.cover(), 66, "2024-04-10"), self.cover())
+
+
+class CommonCrawl(unittest.TestCase):
+    """Old-site files read from Common Crawl WARC records by byte range."""
+
+    URL = "http://www.assembly.pe.ca/sittings/2016fall/journal/2016-11-17-journal.pdf"
+    WARC = ("https://data.commoncrawl.org/crawl-data/CC-MAIN-2018-05/segments/1516084891485.97/warc/"
+            "CC-MAIN-20180122153557-20180122173557-00718.warc.gz")
+
+    def record(self, body, url=None, status=b"200 OK", chunked=False):
+        import gzip
+        payload = body
+        if chunked:
+            payload = b"%x\r\n" % 4 + body[:4] + b"\r\n" + b"%x\r\n" % (len(body) - 4) + body[4:] + b"\r\n0\r\n\r\n"
+        http = (b"HTTP/1.1 " + status + b"\r\nContent-Type: application/pdf\r\n"
+                + (b"Transfer-Encoding: chunked\r\n" if chunked else b"") + b"\r\n" + payload)
+        warc = (b"WARC/1.0\r\nWARC-Type: response\r\nWARC-Target-URI: " + (url or self.URL).encode()
+                + b"\r\nContent-Length: " + str(len(http)).encode() + b"\r\n\r\n" + http + b"\r\n\r\n")
+        return gzip.compress(warc)
+
+    def test_body_of_the_response_record(self):
+        self.assertEqual(pe.warc_body(self.record(b"%PDF-1.4 x"), self.URL), b"%PDF-1.4 x")
+        self.assertEqual(pe.warc_body(self.record(b"%PDF-1.4 x", chunked=True), self.URL), b"%PDF-1.4 x")
+
+    def test_wrong_url_or_status_is_unreadable(self):
+        from src.prov_fetch import Unreadable
+        with self.assertRaises(Unreadable):
+            pe.warc_body(self.record(b"%PDF", url="http://www.assembly.pe.ca/other.pdf"), self.URL)
+        with self.assertRaises(Unreadable):
+            pe.warc_body(self.record(b"gone", status=b"404 Not Found"), self.URL)
+
+    def test_get_pdf_checks_the_hash_and_archives(self):
+        import hashlib
+        body = b"%PDF-1.4 journal"
+        rec = self.record(body)
+        test = self
+
+        class Client:
+            archived = []
+
+            def _ranged(self, url, feed, slug, spec, timeout=None):
+                test.assertEqual((url, spec), (test.WARC, "bytes=100-{0}".format(100 + len(rec) - 1)))
+                return rec
+
+            def archive(self, raw, feed, slug):
+                self.archived.append(slug)
+
+        class Ctx:
+            client, raw_feed, gaps = Client(), "prov-pe", []
+
+            def gap(self, msg):
+                self.gaps.append(msg)
+
+        entry = {"url": self.URL, "cc": {"warc": self.WARC, "offset": 100, "length": len(rec),
+                                         "sha256": hashlib.sha256(body).hexdigest()}}
+        ctx = Ctx()
+        self.assertEqual(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"), body)
+        self.assertEqual(ctx.client.archived, ["journal-pe-2016-11-17"])
+        entry["cc"]["sha256"] = "0" * 64
+        self.assertIsNone(pe.get_pdf(ctx, entry, "journal-pe-2016-11-17"))
+        self.assertIn("sha256", ctx.gaps[-1])
+
+    def write(self, text):
+        import tempfile
+        fh = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False)
+        fh.write(text)
+        fh.close()
+        self.addCleanup(os.unlink, fh.name)
+        return fh.name
+
+    def test_index_accepts_only_crawl_entries_of_assembly_files(self):
+        sha = "a" * 64
+        good = self.write('journals:\n  - {{date: 2016-11-17, url: "{0}", warc: "{1}", offset: 1, length: 2, '
+                          'sha256: {2}, session: "65-2"}}\n'.format(self.URL, self.WARC, sha))
+        j = pe.load_index(good, "journals")[0]
+        self.assertEqual((j["cc"]["offset"], j["session"]), (1, (65, 2)))
+        self.assertEqual([d["date"] for d in pe.journal_only_days("2016-01-01", "2016-12-31", good)], ["2016-11-17"])
+        bad = self.write('hansard:\n  - {{date: 2016-11-17, url: "{0}", warc: "https://example.org/x.warc.gz", '
+                         'offset: 1, length: 2, sha256: {1}}}\n'.format(self.URL, sha))
+        with self.assertRaises(ValueError):
+            pe.load_index(bad)
+
+    def test_listed_crawl_files(self):
+        self.assertEqual(sum(1 for d in pe.load_index() if "cc" in d), 13)
+        self.assertEqual(len(pe.journal_only_days("2016-11-01", "2016-12-31")), 12)

@@ -35,13 +35,13 @@ Life
 
 What: Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo y de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, en materia de licencias laborales por interrupción del embarazo y por tratamientos de reproducción humana asistida. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Turnada a la Comisión de Trabajo y Previsión Social. (last recorded event: 2026-11-25). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 0 with us, 0 against, 568 undecided or with no record (Cámara de Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 0 with us, 0 against, 569 undecided or with no record (Cámara de Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Que reforma y adiciona diversas disposiciones de la Ley Federal del Trabajo y de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, en materia de licencias laborales por interrupción del embarazo y por tratamientos de reproducción humana asistida. (66/8596)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
 - Stage: Turnada a la Comisión de Trabajo y Previsión Social. (2026-11-25)
 - Next date: none published
-- 5CA summary: 0 with us, 0 against, 568 undecided or with no record (Cámara de Diputados).
+- 5CA summary: 0 with us, 0 against, 569 undecided or with no record (Cámara de Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Cámara de Diputados (diputados).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 568; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 569; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 568; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 0 with us, 0 against, 568 undecided or with no record (Cámara de Diputados).
+1. **Vote arithmetic:** 0 with us, 0 against, 569 undecided or with no record (Cámara de Diputados).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Cámara de Diputados): ++ x0  + x0  0 x568  - x0  -- x0. Targets (Y): 568. The sheet is beside this file: mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596-5ca.csv.
+Five Column Analysis (Cámara de Diputados): ++ x0  + x0  0 x569  - x0  -- x0. Targets (Y): 569. The sheet is beside this file: mx-que-reforma-y-adiciona-diversas-disposiciones-de-66-8596-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,11 +163,12 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the MX store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `66/8596`, https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261125-II-6-1.pdf#page=2, areas 1 (abortion), 10 (surrogacy and embryology).
 - Store takeaway: Iniciativa from a deputy or group (Movimiento Ciudadano). Now: sent to committee
+- Session judge: Movimiento Ciudadano proposes paid leave for abortion and assisted reproduction treatment, a concrete expansion of abortion access. Prepare a response before committee scheduling.
 - Key dates: introduced 2026-11-25; last recorded event 2026-11-25; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-09; delivery 2026-12-30 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `66/8596`. Add a `bill_directions` line (direction with/against, why) to config/mx_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc mx --confirm-direction 66/8596 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: diputados abortion, from CONFIRMED readings only. NO SIGNED READINGS for area 1: 1 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: diputados abortion, from CONFIRMED readings only. NO SIGNED READINGS for area 1: 3 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 3 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Mexico).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -175,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-05 tools/country_briefs.py drafted every cell
+- 2026-12-10 tools/country_briefs.py refreshed by the builder

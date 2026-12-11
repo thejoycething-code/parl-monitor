@@ -383,9 +383,17 @@ def canton_items(conn, since, until, wl):
                            r["tier"], w, status=r["status"], url=r["url"],
                            terms=r["matched_terms"], takeaway=_canton_takeaway(r, new),
                            lines=lines))
+    shown = set()
     for r in ce.rows(conn, "SELECT v.*, a.title AS act_title, a.label AS act_label FROM "
                            "ch_canton_divisions v LEFT JOIN ch_canton_acts a USING (act_key) WHERE "
-                           + ce.window_sql("v.date"), (since, until)):
+                           + ce.window_sql("v.date") + " ORDER BY v.first_seen, v.vote_key",
+                     (since, until)):
+        # Bern's votes of October to December 2026 are stored several times over
+        # (tools/ch_cantons.keep_bern_keys): one each, by its Tagblatt address.
+        if r["canton"] == "be" and r["url"]:
+            if r["url"] in shown:
+                continue
+            shown.add(r["url"])
         w = bool(r["act_key"]) and r["act_key"] in wl
         if not ce.on_ground(r["areas"], w):
             continue

@@ -489,3 +489,24 @@ Chris, 29 October 2026: "fill all gaps we can": the UK's Constituencies page for
 - Boundaries: data/geo/de-wk.geojson, the Bundeswahlleiterin's generalised 2025 Wahlkreise in WGS84, by tools/fetch_boundaries.py --de (505 KB).
 - Licence: Datenlizenz Deutschland – Namensnennung – 2.0 for the results and the boundaries ("© Geobasis-DE / BKG 2024"), credited on every page.
 - Limits: the Wahlkreise are redrawn before most elections. A page's history follows the name back to the first election where no Wahlkreis, or more than one, bore it; each older result is on that election's boundaries and names the number it had then ("then Wahlkreis 93"), since a redraw that kept the name may have moved the area. The 2025 renumbering had left 192 Wahlkreise with only 2025 under the same number and name; 184 of those kept their name and now have their history (Köln I: 93 until 2021, 92 since). The 23 winners without a seat are named by party only: the candidates' file the Bundeswahlleiterin published was withdrawn on 15 September 2025.
+
+## Answers in texts that lost their line breaks (10 December 2026)
+
+197 of the 979 questions on our ground had no answer stored, and most failed
+with "question N not found in the Drucksache". The main cause was ours: DIP's
+text of many collections (mostly the 18th Wahlperiode, 2013-17) has no line
+break before a question's number or its "Antwort des ..." line, and the reader
+looked for both at the start of a line. `unglue` puts them back, taking a
+number only where it is the next one due. Where DIP's own number is wrong (it
+says 56, the Drucksache prints 50), the question is the one in the document by
+that asker, answered by that answerer; two such stay a gap.
+
+A second cause: the Plenarprotokolle of the 17th Wahlperiode print a written
+answer in an Anlage as "Antwort des ... auf die Frage der Abgeordneten ...
+(Drucksache x/y, Frage n)", a layout the reader did not know
+(`frage_from_anlage`).
+
+A trial over the 197 read 169 answers in full. 25 have a question and no
+separate answer to read (answered orally in the Fragestunde, where DIP gives
+no XML for the early 17th Wahlperiode, or answered with another member's
+question), which is stored as such; 3 stay unreadable.

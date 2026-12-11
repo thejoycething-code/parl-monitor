@@ -241,6 +241,14 @@ def parse_period_votes(page):
     return (clean(label.group(1)) if label else None), out
 
 
+# The LXV's totals pages open with the office's letterhead in the same span
+# class as the title (raw archive, 13 November 2026): all 689 LXV votes were
+# stored titled "SECRETARÍA GENERAL SECRETARÍA DE SERVICIOS PARLAMENTARIOS
+# Dirección General de Apoyo Parlamentario" and classified on those words.
+HEADER = re.compile(r"(SECRETAR[IÍ]A GENERAL|SECRETAR[IÍ]A DE SERVICIOS PARLAMENTARIOS|"
+                    r"Direcci[oó]n General de Apoyo Parlamentario)\b", re.I)
+
+
 def parse_estadistico(page):
     """A vote's totals: {title, date, groups: {group: [6 ints]}, total: [6 ints],
     lists: [(partidot, group)]}. The columns are a favor, en contra,
@@ -250,9 +258,11 @@ def parse_estadistico(page):
     body = re.split(r"GRUPO PARLAMENTARIO", page, maxsplit=1, flags=re.I)
     head = body[0]
     title = date = None
-    for text in re.findall(r'<span class="Estilo61en\w*[^"]*"[^>]*>(.*?)</span>', head, flags=re.S):
+    # The LXV prints its title in a <td class="Estilo61enex1">, not a span.
+    for text in re.findall(r'<(?:span|td)\b[^>]*class="Estilo61en\w*[^"]*"[^>]*>(.*?)</(?:span|td)>',
+                           head, flags=re.S | re.I):
         text = clean(text)
-        if not text:
+        if not text or HEADER.match(text):
             continue
         if len(text) < 30 and iso_date(text):
             date = date or iso_date(text)
@@ -426,11 +436,14 @@ def parse_tabla(page):
 def gaceta_votaciont(tabla):
     """A stable vote number for a Gaceta table, where SITL gives none:
     'tabla2ex1-14.php3' -> 221014 (year, ordinary 1 / extraordinary 2,
-    period, table). None for a name of another shape."""
-    m = re.search(r"tabla(\d)(or|ex)(\d)-(\d{1,3})\.php3$", tabla or "")
+    period, table). None for a name of another shape. The LXII also names
+    eight tables 'tabla1extra<P>-<N>' (10 December 2026): numbered with 3 in
+    the kind's place, so they cannot meet an 'ex' table's number."""
+    m = re.search(r"tabla(\d)(or|extra|ex)(\d)-(\d{1,3})\.php3$", tabla or "")
     if not m:
         return None
-    return (int(m.group(1)) * 100000 + (1 if m.group(2) == "or" else 2) * 10000
+    kind = {"or": 1, "ex": 2, "extra": 3}[m.group(2)]
+    return (int(m.group(1)) * 100000 + kind * 10000
             + int(m.group(3)) * 1000 + int(m.group(4)))
 
 
@@ -805,6 +818,9 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             gaps += 1
             continue
         expected = est["total"][5] if est.get("total") else None
+        if expected is not None and len(positions) == expected:
+            positions, est = undouble(positions, est)
+            expected = est["total"][5]
         if expected is not None and len(positions) != expected:
             _gap(conn, today, "sitl vote {0}: {1} position(s) listed, totals say {2}".format(
                 vt, len(positions), expected))
@@ -984,6 +1000,101 @@ def relink(conn, gaceta, legislature=LEGISLATURE):
 
 # --- offline -------------------------------------------------------------------
 
+# DOUBLED VOTES (10 December 2026): SITL prints eight LXV votes (dip-65-194
+# to 201) with every group's counts and every deputy listed twice (total
+# 1000 for a 500-seat chamber). Each deputy is kept once and the counts are
+# halved, only when every count is even and the deduplicated names add up.
+POSITION_COLUMN = {"a favor": 0, "en contra": 1, "abstención": 2, "abstencion": 2,
+                   "solo asistencia": 3, "sólo asistencia": 3, "ausente": 4}
+
+
+def undouble(positions, est):
+    """(positions, est) with a doubled SITL vote made single; else unchanged."""
+    once = list({p[0]: p for p in positions}.values())
+    total = est.get("total") or []
+    if (len(total) != 6 or len(once) * 2 != len(positions)
+            or any(n is None or n % 2 for n in total)):
+        return positions, est
+    counts = [0] * 5
+    for _dipt, _name, pos, _group in once:
+        col = POSITION_COLUMN.get((pos or "").strip().lower())
+        if col is None:
+            return positions, est
+        counts[col] += 1
+    halved = [n // 2 for n in total]
+    if counts != halved[:5]:
+        return positions, est
+    est = dict(est, total=halved,
+               groups={g: [n // 2 if n is not None else n for n in v] for g, v in est["groups"].items()})
+    return once, est
+
+
+def undouble_stored(conn, log=print):
+    """The doubled votes already stored: counts halved where the stored names
+    are exactly half and match the halved counts. Returns how many."""
+    done = 0
+    for key, f, c, a, s_, au, t, groups, positions in conn.execute(
+            "SELECT division_key, favor, contra, abstencion, solo_asistencia, ausente, total, groups, "
+            "positions FROM mx_divisions WHERE positions IS NOT NULL AND positions > 0 "
+            "AND positions = total").fetchall():
+        rows = conn.execute("SELECT position FROM mx_votes WHERE division_key=?", (key,)).fetchall()
+        if len(rows) * 2 != positions or any(n is None or n % 2 for n in (f, c, a, s_, au, t)):
+            continue
+        counts = [0] * 5
+        for (pos,) in rows:
+            col = POSITION_COLUMN.get((pos or "").strip().lower())
+            if col is None:
+                break
+            counts[col] += 1
+        else:
+            if counts != [f // 2, c // 2, a // 2, s_ // 2, au // 2]:
+                continue
+            g = json.loads(groups or "{}")
+            g = {k: [n // 2 if isinstance(n, int) else n for n in v] for k, v in g.items()}
+            conn.execute("UPDATE mx_divisions SET favor=?, contra=?, abstencion=?, solo_asistencia=?, "
+                         "ausente=?, total=?, positions=?, groups=? WHERE division_key=?",
+                         (f // 2, c // 2, a // 2, s_ // 2, au // 2, t // 2, len(rows),
+                          json.dumps(g, ensure_ascii=False), key))
+            done += 1
+    conn.commit()
+    if done:
+        log("mx-rollcalls: {0} doubled vote(s) halved to their listed deputies".format(done))
+    return done
+
+
+RETITLE_PATH = os.path.join(ROOT, "config", "mx-lxv-titles.json")
+
+
+def retitle(conn, tax=None, log=print, watch_path=None, path=RETITLE_PATH):
+    """Votes stored with the totals page's letterhead as their title get the
+    title read again from the raw archive (config/mx-lxv-titles.json) and are
+    classified again on it. Offline; once done, nothing matches. Returns how
+    many votes were retitled."""
+    try:
+        with open(path, encoding="utf-8") as handle:
+            titles = json.load(handle).get("titles", {})
+    except (OSError, ValueError):
+        return 0
+    done = 0
+    for key, vt, title, tabla in conn.execute(
+            "SELECT division_key, votaciont, title, gaceta_tabla FROM mx_divisions").fetchall():
+        fix = titles.get(key)
+        if not fix or not title or not HEADER.match(title):
+            continue
+        ini = ini_keys_for(conn, tabla)
+        own = classify(tax, fix["title"])
+        areas = division_areas(conn, own, ini, vt, watch_path)
+        conn.execute("UPDATE mx_divisions SET title=?, own_areas=?, areas=?, matched_terms=?, tier=? "
+                     "WHERE division_key=?",
+                     (fix["title"], mx_store.dumps(own.issue_areas), mx_store.dumps(areas),
+                      mx_store.dumps(own.matched_terms), own.tier, key))
+        done += 1
+    conn.commit()
+    if done:
+        log("mx-rollcalls: {0} vote(s) retitled from the raw archive and classified again".format(done))
+    return done
+
+
 def reclassify(conn, tax=None, log=print, watch_path=None):
     """Re-derive iniciativa areas, then vote areas, offline (after taxonomy-es
     lands or watchlist-mx changes). Iniciativas first: votes inherit."""
@@ -1065,6 +1176,8 @@ def main(argv=None):
               .format(len(periods), votes[0][0], est["date"], est["total"], len(est["lists"])))
         return 0
     conn = db.init_db(db.connect(args.db))
+    retitle(conn, tax)
+    undouble_stored(conn)
     if args.reclassify:
         reclassify(conn, tax)
         summary(conn)

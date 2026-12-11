@@ -2923,6 +2923,7 @@ TABLES = (
     "es_divisions",
     "es_votes",
     "es_vote_days",
+    "es_senators",                # the Senado's senators, tools/es_senado.py (11 December 2026)
     # Spain's regional layer (tools/es_regions.py, 12 October 2026): the
     # communities' laws from the BOE and the regional parliaments' bills in
     # passage, created by src/es_regions_store.ensure_schema.
@@ -2930,6 +2931,9 @@ TABLES = (
     "esr_bills",
     "esr_reads",
     "esr_members",                # regional deputies and parties, tools/esr_members.py (4 December 2026)
+    "esr_speeches",               # regional speeches on our ground, tools/esr_chamber.py (11 December 2026)
+    "esr_questions",              # regional questions on our ground, tools/esr_questions.py (11 December 2026)
+    "esr_record_reads",           # the regional transcripts read, tools/esr_chamber.py
     # Poland's regional layer (tools/pl_regions.py, 13 October 2026): the
     # sixteen sejmiki's acts from the voivodeship journals and the sejmiki's
     # own registers, created by src/pl_regions_store.ensure_schema.
@@ -3151,6 +3155,10 @@ TABLES = (
     "do_record_reads",
     # Guatemala's plenary speeches from the Diario de Sesiones (19 November
     # 2026, tools/gt_chamber.py).
+    # Peru's plenary speeches from the Diario de los Debates (10 December
+    # 2026, tools/pe_chamber.py).
+    "pe_speeches",
+    "pe_record_reads",
     "gt_speeches",
     "gt_record_reads",
     "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)

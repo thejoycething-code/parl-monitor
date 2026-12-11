@@ -1311,6 +1311,7 @@ AWAITING_FIRST_RUN.update({
                                      else "23 October 2026" if cc == "mx"
                                      else "13 November 2026" if cc == "do"
                                      else "19 November 2026" if cc == "gt"
+                                     else "10 December 2026" if cc == "pe"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 
@@ -1409,6 +1410,13 @@ EXEMPT = {
                          "(tools/es_history.py) keep only questions on our ground; no cadence",
     "es_hist_interventions": "written only by the by-hand history backfill (tools/es_history.py); "
                              "no cadence",
+    "esr_speeches": "the regional parliaments' speeches on our ground, written only by "
+                    "tools/esr_chamber.py (by hand on the Mini until a weekly step is added); no cadence",
+    "esr_record_reads": "the regional transcripts tools/esr_chamber.py has read; no cadence",
+    "esr_questions": "the regional parliaments' questions on our ground, written by tools/esr_questions.py "
+                     "(the Spanish weekly's step and its Mini backfill); a week may add none",
+    "es_senators": "the Senado's senators, written only by tools/es_senado.py (the Wayback "
+                   "Machine's copies of its vote files, by hand on the Mini); no cadence",
     "es_hist_reads": "what tools/es_history.py has read (by-hand history backfill); no cadence",
     "uk_committee_pubs_history": "written only by the by-hand history backfill "
                                  "(tools/uk_committees_history.py); no cadence",
@@ -1486,6 +1494,12 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Spain regional speeches backfill": "Mac Mini only, by hand (jobs/esr-chamber-backfill.sh, 11 December "
+                                        "2026): the regional parliaments' Diarios of the current legislatures "
+                                        "(tools/esr_chamber.py), which the Spain weekly then reads each week",
+    "Spain regional questions backfill": "Mac Mini only, by hand (jobs/esr-questions-backfill.sh, 11 December "
+                                         "2026): every list page of the regional parliaments' questions "
+                                         "(tools/esr_questions.py), which the Spain weekly then reads each week",
     "Spain regional deputies backfill": "Mac Mini only, by hand (jobs/esr-members-backfill.sh, 4 December "
                                         "2026): the first read of Spain's regional deputies and parties "
                                         "(tools/esr_members.py), which the Spain weekly then reads each week",

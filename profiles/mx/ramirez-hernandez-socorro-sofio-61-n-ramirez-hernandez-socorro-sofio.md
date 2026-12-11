@@ -11,7 +11,9 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-04-13; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-03-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -22,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 Recorded positions (8): “Ausente” 6, “A favor” 2.
 By area (every vote): sex-based rights: “Ausente” 2, “A favor” 1; free speech and civil liberties: “Ausente” 1; prostitution and trafficking: “Ausente” 4, “A favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -30,7 +33,7 @@ Every vote:
 | 30 Apr 2012 | Ausente | PRD (at the vote) | De la Comisión de Justicia, con proyecto de decreto por el que se reforman y adicionan diversas disposiciones del Código Penal Federal, de… | sex-based rights, prostitution and trafficking, tier 2 |
 | 27 Apr 2012 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er… | prostitution and trafficking, tier 1 |
 | 28 Mar 2012 | Ausente | PRD (at the vote) | De la Comisión de Equidad y Género, con proyecto de decreto que adiciona la fracción VII al artículo 36, con lo que se recorre el orden de… | sex-based rights, tier 2 |
-| 15 Mar 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 15 Mar 2012 | A favor | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Mar 2012 | Ausente | PRD (at the vote) | De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y e… | prostitution and trafficking, tier 1 |
 | 15 Mar 2011 | Ausente | SP (at the vote) | De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trat… | prostitution and trafficking, tier 1 |
 | 7 Feb 2011 | Ausente | PRD (at the vote) | De la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, con proyecto de decreto que reforma, adiciona y deroga diversas disposic… | free speech and civil liberties, tier 2 |

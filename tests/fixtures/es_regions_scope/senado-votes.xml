@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<main>
+<sesion>
+<legislatura>15</legislatura>
+<num_sesion>74</num_sesion>
+<fecha_sesion>21/04/2026</fecha_sesion>
+<diario_sesiones>122</diario_sesiones>
+<votacion>
+<num_vot>7</num_vot>
+<CodVotacion>11056</CodVotacion>
+<MuestraVotacion>T</MuestraVotacion>
+<TipoVotacion>Ordinaria. Por procedimiento electrónico</TipoVotacion>
+<VotObservaciones></VotObservaciones>
+<num_exp>662/000197</num_exp>
+<Exp_Autor>Autor: GPP</Exp_Autor>
+<Exp_Proced>Ordinario</Exp_Proced>
+<tit_vot>Moción por la que el Senado manifiesta su malestar y su repulsa ante el bloqueo sistemático de su potestad legislativa e insta al Gobierno a cesar de inmediato en las prácticas que, en el ámbito de sus competencias, suponen bloquear la facultad legislativa del Senado.</tit_vot>
+<tit_sec>Moción en sus propios términos
+</tit_sec>
+<fecha_v>22-ABR-2026</fecha_v>
+<hora_vot>13:54</hora_vot>
+<preside_vot>ROLLÁN OJEDA, PEDRO MANUEL</preside_vot>
+<url_votacion_xml><![CDATA[https://www.senado.es/legis15/votaciones/ses_74_14602.xml]]></url_votacion_xml>
+<url_votacion_ds><![CDATA[]]></url_votacion_ds>
+<tot_senadores>266</tot_senadores>
+<tot_presentes>263</tot_presentes>
+<tot_afirmativos>147</tot_afirmativos>
+<tot_negativos>107</tot_negativos>
+<tot_abstenciones>6</tot_abstenciones>
+<tot_novotan>3</tot_novotan>
+<tot_nulos>0</tot_nulos>
+<tot_ausentes>3</tot_ausentes>
+<tot_telematicos>17</tot_telematicos>
+<tot_emitidos>260</tot_emitidos>
+<tot_hemiciclo>243</tot_hemiciclo>
+<Resultado>
+<texto_resultado>Aprobada</texto_resultado>
+<VotoSenador>
+<escano>230</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>JOSÉ MARÍA</nombre>
+<apellidos>OLEAGA ZALVIDEA</apellidos>
+<credencial>074</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=18301&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Electo</tipo_procedencia>
+<procedencia>Bizkaia</procedencia>
+<comunidad>País Vasco</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15074.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>P</voto_telematico>
+</VotoSenador>
+<VotoSenador>
+<escano>59</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>ALFONSO</nombre>
+<apellidos>GIL INVERNÓN</apellidos>
+<credencial>290</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=19685&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Designado</tipo_procedencia>
+<procedencia>País Vasco</procedencia>
+<comunidad>País Vasco</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15290.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>P</voto_telematico>
+</VotoSenador>
+<VotoSenador>
+<escano>250</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>ADOLFO</nombre>
+<apellidos>LANDER VERA</apellidos>
+<credencial>071</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=19941&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Electo</tipo_procedencia>
+<procedencia>Araba/Álava</procedencia>
+<comunidad>País Vasco</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15071.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>P</voto_telematico>
+</VotoSenador>
+<VotoSenador>
+<escano>147</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>JULIA MARÍA</nombre>
+<apellidos>LIBERAL LIBERAL</apellidos>
+<credencial>073</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=18295&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Electa</tipo_procedencia>
+<procedencia>Araba/Álava</procedencia>
+<comunidad>País Vasco</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15073.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>P</voto_telematico>
+</VotoSenador>
+<VotoSenador>
+<escano>225</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>PAULA ALICIA</nombre>
+<apellidos>SOMALO GARCÍA</apellidos>
+<credencial>070</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=19947&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Electa</tipo_procedencia>
+<procedencia>Araba/Álava</procedencia>
+<comunidad>País Vasco</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15070.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>P</voto_telematico>
+</VotoSenador>
+<VotoSenador>
+<escano>58</escano>
+<grupo>GRUPO PARLAMENTARIO SOCIALISTA</grupo>
+<siglas_grupo>GPS</siglas_grupo>
+<nombre>JUAN</nombre>
+<apellidos>ESPADAS CEJAS</apellidos>
+<credencial>013</credencial>
+<url_ficha_senador><![CDATA[/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html?id1=14685&legis=15]]></url_ficha_senador>
+<url_grupo><![CDATA[/web/composicionorganizacion/gruposparlamentarios/composiciongruposparlamentarios/fichaGrupoParlamentario/index.html?id=800]]></url_grupo>
+<tipo_procedencia>Designado</tipo_procedencia>
+<procedencia>Andalucía</procedencia>
+<comunidad>Andalucía</comunidad>
+<foto_senador><![CDATA[https://www.senado.es/legis15/senadores/fotos/S15013.jpg]]></foto_senador>
+<voto>NO</voto>
+<voto_telematico>T</voto_telematico>
+</VotoSenador>
+</Resultado></votacion></sesion></main>

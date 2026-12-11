@@ -183,6 +183,8 @@ CHAIR = re.compile(r"^(?:M\.\s+le\s+président|Mme\s+la\s+présidente)\b", re.I)
 GOVERNMENT = re.compile(r"\b(?:ministre|secrétaire\s+d['’]\s*état|garde\s+des\s+sceaux|"
                         r"porte-parole\s+du\s+gouvernement)\b", re.I)
 _TURN = re.compile(r"<strong>(.*?)</strong>", re.I | re.S)
+# The 14th's questions of 2012-13 open a turn in <b> (1,214 of its 4,717).
+_TURN_B = re.compile(r"<b>(.*?)</b>", re.I | re.S)
 _QUALITY = re.compile(r"^\s*(?:<i>(.*?)</i>)", re.I | re.S)
 # The compte rendu's stage directions, "(Applaudissements sur les bancs du
 # groupe LIOT.)", "(Mêmes mouvements.)": italic and in brackets, not speech.
@@ -208,6 +210,8 @@ def _clean_name(raw):
 def turns(html_text):
     """[(name, quality, text)] of a compte rendu fragment, in order."""
     parts = _TURN.split(html_text or "")
+    if len(parts) == 1:
+        parts = _TURN_B.split(html_text or "")
     out = []
     for i in range(1, len(parts) - 1, 2):
         name, body = _clean_name(parts[i]), parts[i + 1]

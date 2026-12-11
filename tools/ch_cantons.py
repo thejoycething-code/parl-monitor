@@ -625,8 +625,11 @@ def parse_bern_votes(data, since=BE_SINCE):
     out = []
     for r in data.get("data") or []:
         when = (r.get("abstimmung_datum_uhrzeit") or "")[:10]
-        if not r.get("abstimmung_uid") or when < since:
+        if not re.match(r"\d{4}-\d\d-\d\d$", when):
+            when = None             # the export prints 'None' for 74 votes (December 2026)
+        if not r.get("abstimmung_uid") or (when and when < since):
             continue
+        seg = re.search(r"segmentUid=([\w-]+)", r.get("abstimmung_url") or "")
         desc = re.sub(r"\s+", " ", r.get("abstimmung_beschreibung") or "").strip()
         nr = _BE_NR.search(desc)
         rest = desc[nr.end():] if nr else desc
@@ -647,7 +650,7 @@ def parse_bern_votes(data, since=BE_SINCE):
             except (TypeError, ValueError):
                 return None
         out.append({
-            "key": "be/v/" + r["abstimmung_uid"], "canton": "be",
+            "key": "be/v/" + (seg.group(1) if seg else r["abstimmung_uid"]), "canton": "be",
             "act_key": "be/" + nr.group(1) if nr else None, "date": when,
             "subject": subject or None, "result": result,
             "yes": num(r.get("abstimmung_resultat_anzahl_ja")),
@@ -1832,6 +1835,21 @@ def fetch_zuerich(client, conn=None, today=None, log=print, budget=None):
     return list(acts.values()), gaps
 
 
+def keep_bern_keys(conn, votes):
+    """Each vote under the key it was first stored with. The export gives every
+    vote a new abstimmung_uid each time it is made, so until 11 December 2026
+    every weekly stored all of Bern's votes again (nine rows a vote); its
+    Tagblatt address is what does not change. New votes are keyed on that."""
+    first = {}
+    for url, key in conn.execute(
+            "SELECT url, vote_key FROM ch_canton_divisions WHERE canton='be' AND url IS NOT NULL "
+            "ORDER BY first_seen, vote_key"):
+        first.setdefault(url, key)
+    for v in votes:
+        v["key"] = first.get(v.get("url")) or v["key"]
+    return votes
+
+
 def fetch_bern(client, conn=None, today=None, log=print, budget=None):
     data = client.get_json(BE_GESCHAEFT, FEED, "be-geschaeft", timeout=180)
     acts = parse_bern(data or {})
@@ -1839,6 +1857,8 @@ def fetch_bern(client, conn=None, today=None, log=print, budget=None):
     if budget is None or not budget.exhausted():
         votes = parse_bern_votes(client.get_json(BE_VOTES, FEED, "be-abstimmung", timeout=180)
                                  or {})
+        if conn is not None:
+            keep_bern_keys(conn, votes)
     return acts, 0, votes
 
 

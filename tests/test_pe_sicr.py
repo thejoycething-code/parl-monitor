@@ -126,6 +126,30 @@ class StoreTests(unittest.TestCase):
         self.assertFalse(tool.file_done(self.conn, "https://x/y.pdf", redo_untrusted=True))
         self.assertTrue(tool.file_done(self.conn, "https://x/y.pdf"))
 
+    def test_a_reread_never_adds_a_member_twice(self):
+        key, _, _ = self.store("vote-2019-05-02-p3")
+        self.conn.execute("UPDATE pe_votes SET name_raw='sP ' || name_raw")
+        self.store("vote-2019-05-02-p3")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_votes").fetchone()[0], 130)
+
+    def test_a_misread_total_is_stored_as_the_cells_count_it(self):
+        import pe_rollcalls as rc
+        rec = page("vote-2019-05-02-p3")
+        rec["totals"] = dict({c: 0 for c in pe_sicr.TOTALS}, **pe_sicr.tally(rec))
+        rec["totals"]["SI"] = 993
+        tool.store_vote(self.conn, rec, 3, "https://x/y.pdf", 2016, rc.load_taxonomy(),
+                        rc.empty_watchlist(), tool.member_index(self.conn), "2026-12-11", {})
+        self.assertEqual(self.conn.execute("SELECT yes FROM pe_divisions").fetchone()[0], 93)
+        self.conn.execute("UPDATE pe_divisions SET yes=993, source_url=?", (tool.BASE + "x.pdf",))
+        self.assertEqual(tool.mend_totals(self.conn), 1)
+        self.assertEqual(self.conn.execute("SELECT yes FROM pe_divisions").fetchone()[0], 93)
+
+    def test_a_column_of_lost_cells_is_not_one_misread_total(self):
+        rec = page("vote-2019-05-02-p3")
+        lost = [c for c in rec["cells"] if c["position"] == "SI"][:20]
+        rec["cells"] = [c for c in rec["cells"] if not any(c is x for x in lost)]
+        self.assertFalse(pe_sicr.adds_up(rec))
+
     def test_untrusted_vote_keeps_totals_and_no_positions(self):
         key, ok, _ = self.store("vote-2023-10-19-p3")
         self.assertFalse(ok)
@@ -264,6 +288,43 @@ class UndatedVoteTests(unittest.TestCase):
         self.assertEqual(n, 1)
         self.assertEqual(conn.execute("SELECT date FROM pe_divisions").fetchone()[0], "2024-10-17")
         self.assertIn("rec[\"date\"] = f[\"date\"]", open(tool.__file__).read())
+
+
+class OlderFormTests(unittest.TestCase):
+    """10 December 2026: the 2006-2016 form. 'VOTACION Fecha:' with no colon, a
+    'Representación (Rep)' row and no personal leave, and totals that leave the
+    presiding member out."""
+
+    def test_2010_adds_up_without_the_presiding_member(self):
+        r = page("vote-2010-11-29-p4")
+        self.assertEqual((r["kind"], r["date"], r["time"]), ("vote", "2010-11-29", "20:35"))
+        self.assertEqual((len(r["cells"]), r["unread"], r["totals"]["SI"], r["totals"]["LP"]), (120, 0, 86, 0))
+        self.assertEqual(pe_sicr.tally(r)["SR"], 2)     # the presiding member and one other
+        self.assertEqual(r["totals"]["SR"], 1)
+        self.assertTrue(pe_sicr.adds_up(r))
+
+    def test_the_one_mark_unread_is_the_presiding_member(self):
+        r = page("vote-2015-06-18-p8")
+        self.assertFalse(pe_sicr.adds_up(r))
+        at, pos = pe_sicr.infer_one(r)
+        self.assertEqual((r["cells"][at]["name_raw"], pos), ("SOLÓRZANO FLORES, ANA MARIA", "PRES"))
+        # names that run past their column keep every word, and their mark is read
+        cells = {c["name_raw"]: c["position"] for c in r["cells"]}
+        self.assertEqual(cells["PÉREZ TELLO DE RODRÍGUEZ, MARÍA SOL"], "SI")
+        self.assertEqual(cells["SARMIENTO BETANCOURT, FREDDY FERNAN"], "NO")
+
+    def test_not_inferred_when_another_mark_does_not_add_up(self):
+        r = page("vote-2015-06-18-p8")
+        next(c for c in r["cells"] if c["position"] == "SI")["position"] = "NO"
+        self.assertIsNone(pe_sicr.infer_one(r))
+
+    def test_not_inferred_on_the_later_form(self):
+        r = page("vote-2015-06-18-p8")
+        r["apart"] = False
+        self.assertIsNone(pe_sicr.infer_one(r))
+
+    def test_representation_is_a_mark(self):
+        self.assertEqual(pe_sicr.zone_position("Rep"), "REP")
 
 
 if __name__ == "__main__":

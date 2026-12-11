@@ -65,6 +65,16 @@ Resolução or a Petição, or the "ponto N da ordem do dia"; before any, the
 sitting itself ("Reunião plenária de 30 de setembro de 2026"). A speech is
 keyed '<leg>/<session>/<issue>#<n>', its order in the issue; an issue is read
 once (the I Série is published final).
+
+THE ASSEMBLEIA'S SUMMARIES (11 December 2026). The full text has answered a
+browser check since December, which is never defeated, so no past
+legislature's speeches were stored. The open data's Intervencoes dataset
+(empty for the XVII, full for the XV: 9,725) lists every intervention with
+its speaker, group, date, the Diário's page and the Assembleia's own line on
+it. `--only interventions --term XV` stores those on our ground as
+'int:<id>'. They are NOT the speaker's words, so every passage of the text
+opens with SUMMARY_MARK, short enough that no excerpt is cut away from it. A
+day whose Diário was read whole is left to it.
 """
 
 from __future__ import annotations
@@ -73,6 +83,7 @@ import html as htmlmod
 import os
 import re
 import sys
+import textwrap
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -352,5 +363,95 @@ def cs_clip(text, n):
     return text if len(text) <= n else text[:n - 3].rsplit(" ", 1)[0].rstrip(",;:") + "..."
 
 
+# --- the Assembleia's summaries of past legislatures' interventions -------------------
+
+INTERVENTIONS = ("/Cidadania/Paginas/DAIntervencoes.aspx", "Intervencoes")
+SUMMARY_MARK = "[Assembleia's summary, not the speaker's words]"
+SUMMARY_PASSAGE = 190       # with the mark, under chamber_store's excerpt width
+SUMARIO_TITLES = 3          # a joint debate on more bills than this says little of one speech
+# A no-confidence motion ("moção de censura") is not censorship.
+_CENSURE = re.compile(r"(?i)\bmo[cç](?:ão|ões) de censura")
+
+
+def _clauses(text):
+    return [c for c in (text or "").split(";") if c.strip()]
+
+
+def summary_parts(rec):
+    """The Assembleia's lines on one intervention, each once. The Sumário is
+    the debate's own list of bills: left out when it joins many."""
+    parts = [rec.get("Sumario"), rec.get("Resumo")]
+    parts += [v.get("assunto") for v in rec.get("DadosAudiovisual") or []]
+    out = []
+    for p in parts:
+        p = " ".join((p or "").split())
+        if p and len(_clauses(p)) <= SUMARIO_TITLES and p.lower() not in [o.lower() for o in out]:
+            out.append(p)
+    return out
+
+
+def summary_text(parts):
+    """One passage a line, each opening with SUMMARY_MARK."""
+    return "\n".join("{0} {1}".format(SUMMARY_MARK, line)
+                     for p in parts for line in textwrap.wrap(p, SUMMARY_PASSAGE))
+
+
+def intervention(rec, leg):
+    """The pt_speeches record of one Intervencoes entry, or None."""
+    dep, gov = rec.get("Deputados") or {}, rec.get("MembrosGoverno") or {}
+    speaker = dep.get("nome") or gov.get("nome")
+    date = (rec.get("DataReuniaoPlenaria") or "")[:10]
+    if not speaker or not rec.get("Id") or not date:
+        return None
+    related = [a.get("titulo") for a in rec.get("ActividadesRelacionadas") or [] if a.get("titulo")]
+    debate = cs_clip((related or [rec.get("Sumario")])[0] or sitting_title(date), 300)
+    url = next((p["URLDiario"] for p in rec.get("Publicacao") or [] if p.get("URLDiario")), None)
+    url = url or next((v["url"] for v in rec.get("DadosAudiovisual") or [] if v.get("url")), None)
+    return {"speech_id": "int:{0}".format(rec["Id"]), "doc_id": "int:{0}".format(leg),
+            "date": date, "chamber": None, "debate_id": cs.short_id(date, debate),
+            "debate": debate, "speaker": speaker, "party": dep.get("GP"),
+            "role": "member" if dep.get("nome") else (gov.get("cargo") or "Government"),
+            "person_id": dep.get("idCadastro"), "url": url,
+            "text": summary_text(summary_parts(rec))}
+
+
+def interventions(run):
+    leg = leg_of(run)
+    if leg == LEG:
+        return                  # the sitting legislature's are in the Diário
+    pt.DATASETS.setdefault("interventions", INTERVENTIONS)
+    until = getattr(run, "until", None) or "9999"
+    try:
+        recs = pt.fetch_dataset(run.client, "interventions", leg)
+    except (FetchError, ValueError) as exc:
+        run.gap("Intervencoes {0} unreadable: {1}".format(leg, str(exc)[:100]))
+        return
+    whole = {d for (d,) in run.conn.execute(
+        "SELECT DISTINCT date FROM pt_speeches WHERE speech_id NOT LIKE 'int:%'")}
+    listed = matched = chars = 0
+    titles = {}
+    for rec in recs if isinstance(recs, list) else []:
+        row = intervention(rec, leg)
+        if not row or not run.since <= row["date"] <= until or row["date"] in whole:
+            continue
+        listed += 1
+        chars += len(row["text"])
+        if row["debate"] not in titles:
+            titles[row["debate"]] = cs.classify_title(run.taxes, row["debate"])
+        m = cs.classify_speech(run.taxes, row["text"], titles[row["debate"]])
+        if not m or (_CENSURE.search(row["text"])
+                     and all(t.lower().startswith("censura") for t in m.terms)):
+            continue
+        matched += 1
+        row["title_areas"] = titles[row["debate"]].areas
+        run.speech(row, m)
+    if listed:
+        run.read("interventions:" + leg, "interventions", run.today, None, listed, matched, chars)
+    else:
+        run.gap("Intervencoes {0}: the file lists none in the window".format(leg), permanent=True)
+    run.log("  [intervenções] {0}: {1} listed, {2} on our ground".format(leg, listed, matched))
+
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches}, doc=__doc__))
+    sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches,
+                          "interventions": interventions}, doc=__doc__))

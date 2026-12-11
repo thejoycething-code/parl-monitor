@@ -22,7 +22,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PAN (first 1 April 2025, last 9 November 2026).
+- Recorded at votes in the store: PAN (first 1 April 2025, last 18 November 2026).
 
 ## Votes on our ground (8)
 

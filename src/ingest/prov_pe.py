@@ -35,6 +35,8 @@ one). Two other places answer our honest User-Agent with no challenge:
 from __future__ import annotations
 
 import datetime
+import gzip
+import hashlib
 import os
 import re
 from urllib.parse import quote
@@ -42,6 +44,8 @@ from urllib.parse import quote
 import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src.ingest import prov_pe_journal as pj
+from src.http import FetchError
 from src.prov_fetch import Unreadable, pdf_text
 
 PROV = "pe"
@@ -81,21 +85,115 @@ def day_date(text):
 
 # -- the Hansard index ---------------------------------------------------------
 
-def load_index(path=INDEX):
+# The Assembly's old website (www.assembly.pe.ca/sittings/<year><season>/
+# hansard|journal/<date>-hansard.pdf, up to 2019) is gone; the Wayback
+# Machine kept 155 Hansard days since 2010 (10 December 2026: Chris OK'd its
+# copies for gap filling, 5 December). Only its id_ (unaltered) captures of
+# Assembly files are accepted, never a link built from a pattern.
+ARCHIVED = re.compile(r"^https://web\.archive\.org/web/\d{14}id_/https?://"
+                      r"(?:www\.assembly\.pe\.ca/sittings/\d{4}[a-z]+/(?:hansard|journal)/[^/?#]+\.pdf"
+                      r"|docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&\S+)$")
+
+
+# Common Crawl (11 December 2026; Chris OK'd its index for gap filling, 5
+# December) kept 32 old-site files that Wayback lacks: 13 Hansards (2013-16)
+# and 19 Journals (autumn 2016). They are read from the crawl's own WARC file
+# by byte range: the entry names the Assembly's original link (url), the WARC
+# (warc), its offset and length, and the PDF's sha256. The record must be
+# that url's 200 response and its body must hash to the listed sha256.
+OLD_SITE = re.compile(r"^https?://www\.assembly\.pe\.ca/sittings/\d{4}[a-z]+/(?:hansard|journal)/[^/?#]+\.pdf$")
+CC_WARC = re.compile(r"^https://data\.commoncrawl\.org/crawl-data/CC-MAIN-\d{4}-\d{2}/segments/[\d.]+/warc/"
+                     r"[A-Za-z0-9.-]+\.warc\.gz$")
+
+
+def _crawled(row):
+    """The Common Crawl fields of an index row, checked, or None."""
+    if not row.get("warc"):
+        return None
+    url, warc = str(row.get("url") or ""), str(row["warc"])
+    if not (OLD_SITE.match(url) and CC_WARC.match(warc)
+            and re.match(r"^[0-9a-f]{64}$", str(row.get("sha256") or ""))):
+        raise ValueError("config/prov_pe_hansard.yaml: not a Common Crawl entry of an Assembly file: {0!r}".format(url))
+    return {"warc": warc, "offset": int(row["offset"]), "length": int(row["length"]), "sha256": str(row["sha256"])}
+
+
+def warc_body(record, url):
+    """The HTTP body of one gzipped WARC response record for `url`."""
+    data = gzip.decompress(record)
+    head, _, rest = data.partition(b"\r\n\r\n")
+    fields = {}
+    for line in head.split(b"\r\n")[1:]:
+        k, _, v = line.partition(b":")
+        fields[k.strip().lower()] = v.strip().decode("latin-1")
+    if fields.get(b"warc-type") != "response" or fields.get(b"warc-target-uri") != url:
+        raise Unreadable("Common Crawl record is not the response for {0}".format(url))
+    block = rest[:int(fields.get(b"content-length") or len(rest))]
+    http_head, _, body = block.partition(b"\r\n\r\n")
+    status = http_head.split(b"\r\n", 1)[0].split()
+    if len(status) < 2 or status[1] != b"200":
+        raise Unreadable("Common Crawl kept a {0} for {1}".format(status[1:2], url))
+    if re.search(rb"(?im)^transfer-encoding:\s*chunked", http_head):
+        out, pos = b"", 0
+        while True:
+            size_line, _, after = body[pos:].partition(b"\r\n")
+            size = int(size_line.split(b";")[0] or b"0", 16)
+            if size == 0:
+                break
+            start = pos + len(size_line) + 2
+            out += body[start:start + size]
+            pos = start + size + 2
+        body = out
+    return body
+
+
+def get_pdf(ctx, entry, slug):
+    """A listed file's bytes: fetched by its link, or for a Common Crawl entry
+    the WARC record by byte range, checked and archived under `slug`."""
+    cc = entry.get("cc")
+    if not cc:
+        return ctx.bytes(entry["url"], slug, archive=True)
+    end = cc["offset"] + cc["length"] - 1
+    try:
+        record = ctx.client._ranged(cc["warc"], ctx.raw_feed, slug, "bytes={0}-{1}".format(cc["offset"], end))
+    except FetchError as exc:
+        ctx.gap("{0} (Common Crawl): {1}".format(entry["url"], exc.cause))
+        return None
+    try:
+        body = warc_body(record, entry["url"])
+    except (Unreadable, OSError, ValueError) as exc:
+        ctx.gap("{0} (Common Crawl): {1}".format(entry["url"], exc))
+        return None
+    if hashlib.sha256(body).hexdigest() != cc["sha256"]:
+        ctx.gap("{0} (Common Crawl): body does not match the listed sha256".format(entry["url"]))
+        return None
+    ctx.client.archive(body, ctx.raw_feed, slug)
+    return body
+
+
+def load_index(path=INDEX, key="hansard"):
     """[{date, url}] from config/prov_pe_hansard.yaml, oldest first. Each url
-    must be a docs.assembly.pe.ca download link with its objectId."""
+    must be a docs.assembly.pe.ca download link with its objectId, or the
+    Wayback Machine's unaltered capture of an Assembly file. key="journals"
+    gives the Journals (src/ingest/prov_pe_journal.py)."""
     try:
         with open(path, encoding="utf-8") as fh:
             data = yaml.safe_load(fh) or {}
     except FileNotFoundError:
         return []
     out = []
-    for row in data.get("hansard") or []:
+    for row in data.get(key) or []:
         url, date = str(row.get("url") or ""), str(row.get("date") or "")
-        if not re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url):
-            raise ValueError("config/prov_pe_hansard.yaml: not a dms link: {0!r}".format(url))
+        cc = _crawled(row)
+        if not (cc or re.match(r"^https://docs\.assembly\.pe\.ca/download/dms\?objectId=[0-9a-f-]{36}&", url)
+                or ARCHIVED.match(url)):
+            raise ValueError("config/prov_pe_hansard.yaml: not a dms or archived link: {0!r}".format(url))
         datetime.date.fromisoformat(date)
-        out.append({"date": date, "url": url})
+        entry = {"date": date, "url": url}
+        if cc:
+            entry["cc"] = cc
+        if row.get("session"):
+            entry["session"] = parse_session(row["session"])
+        out.append(entry)
     return sorted(out, key=lambda r: r["date"])
 
 
@@ -285,7 +383,7 @@ def resolve_division(raw, resolver):
 
 
 def fetch_day(ctx, day):
-    raw = ctx.bytes(day["url"], "hansard-pe-{0}".format(day["date"]), archive=True)
+    raw = get_pdf(ctx, day, "hansard-pe-{0}".format(day["date"]))
     if raw is None:
         return None
     text = pdf_text(raw)
@@ -342,6 +440,35 @@ def stored_cover(conn, legislature, date):
         for r in rows]}
 
 
+FORMER = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                      "config", "prov_pe_former.yaml")
+
+
+def load_former(path=FORMER):
+    """Hand-listed members (config/prov_pe_former.yaml) who left before any
+    stored cover named them."""
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        return (yaml.safe_load(fh) or {}).get("members") or []
+
+
+def with_former(cover, legislature, date, former=None):
+    """The stored cover with each hand-listed member sitting on `date` in
+    place of the stored holder of the same riding."""
+    sitting = [f for f in (former if former is not None else load_former())
+               if int(f["legislature"]) == legislature and str(f["from"]) <= date < str(f["to"])]
+    if not sitting:
+        return cover
+    ridings = {pn.fold(f["riding"]) for f in sitting}
+    keys = {f["key"] for f in sitting}
+    members = [m for m in cover["members"]
+               if pn.fold(m.get("riding") or "") not in ridings and m["key"] not in keys]
+    members += [{"key": f["key"], "name": f["name"], "given": f["given"], "surname": f["surname"],
+                 "riding": f["riding"], "party": f["party"], "role": ""} for f in sitting]
+    return {"speaker": cover["speaker"], "members": members}
+
+
 def store_cover(ctx, cover, legislature, current, date):
     """The day's members with the cover's party, under the keys holding
     their seats, dated to the covers they were seen on
@@ -350,27 +477,118 @@ def store_cover(ctx, cover, legislature, current, date):
     return ps.store_cover_members(ctx.conn, PROV, people, legislature, date, current, party=True)
 
 
-def read_day(ctx, day, wl, newest):
+def journals_by_date(path=INDEX):
+    return {d["date"]: d for d in load_index(path, "journals")}
+
+
+def journal_day(ctx, day, legislature, index=None):
+    """The day's Journal, read (src/ingest/prov_pe_journal.py): {url,
+    divisions, resolver}, or None when no Journal is listed or it cannot be
+    read (the Hansard's roll calls are then used). Members it names that the
+    store does not hold are stored, and those printed with their district
+    are seen on that day as a cover would show them, so the older Hansard
+    days have members to read against."""
+    jd = (index if index is not None else journals_by_date()).get(day["date"])
+    if not jd:
+        return None
+    raw = get_pdf(ctx, jd, "journal-pe-{0}".format(day["date"]))
+    if raw is None:
+        return None
     try:
-        got = fetch_day(ctx, day)
+        text = pdf_text(raw)
     except Unreadable as exc:
-        ctx.gap("pe {0}: {1}".format(day["url"], exc))
-        return 0, 1
+        ctx.gap("pe journal {0}: {1}".format(jd["url"], exc))
+        return None
+    if pj.parse_date(text) not in (None, day["date"]):
+        ctx.gap("pe journal {0}: dated {1}, listed for {2}".format(jd["url"], pj.parse_date(text), day["date"]))
+        return None
+    stored = ctx.conn.execute("SELECT member_key, COALESCE(given, ''), COALESCE(surname, '') FROM prov_members "
+                              "WHERE prov=?", (PROV,)).fetchall()
+    resolver = pj.JournalResolver(stored, pj.load_roles(), day["date"], slug)
+    divisions = pj.parse(text)
+    for d in divisions:
+        for label in d["yea_labels"] + d["nay_labels"]:
+            key, _how = resolver.resolve(label)
+            if key and key not in resolver.new:
+                district = pj.split_entry(label)[1] if not pj.split_entry(label)[2] else None
+                if district and not pj.role_holder({}, label, day["date"]):
+                    ps.see_on_cover(ctx.conn, PROV, key, legislature, None, district, day["date"])
+    for m in resolver.new.values():
+        ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"], given=m["given"],
+                         riding=m["riding"])
+        if m["riding"]:
+            ps.see_on_cover(ctx.conn, PROV, m["key"], legislature, None, m["riding"], day["date"])
+    return {"url": jd["url"], "divisions": divisions, "resolver": resolver}
+
+
+def journal_division(raw, journal):
+    """(votes, ok, note) for one Journal division: the names against the
+    Journal's PRINTED totals."""
+    votes = []
+    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+        for k, label in enumerate(labels, 1):
+            key, how = journal["resolver"].resolve(label)
+            votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
+                          "how": how, "party_at_vote": None})
+    ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"], "Abstain": None}, votes)
+    if raw.get("problem"):
+        ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    return votes, ok, (note if not ok or (note or "").startswith("*") else
+                       "names and printed totals from the Journal")
+
+
+def journal_only_days(since, until, path=INDEX):
+    """Journals listed for a day with no listed Hansard (autumn 2016, from
+    Common Crawl): read for their divisions alone. Each names its General
+    Assembly and session (`session: 65-2`), which a Journal does not print."""
+    hansard = {d["date"] for d in load_index(path)}
+    out = []
+    for j in load_index(path, "journals"):
+        if since <= j["date"] <= until and j["date"] not in hansard:
+            if not j.get("session"):
+                raise ValueError("config/prov_pe_hansard.yaml: Journal {0} has no Hansard and no session".format(j["date"]))
+            out.append(dict(j, journal_only=True))
+    return out
+
+
+def read_day(ctx, day, wl, newest):
+    if day.get("journal_only"):
+        text, cover, (leg, sess) = "", {"speaker": None, "members": []}, day["session"]
+        got = True
+    else:
+        try:
+            got = fetch_day(ctx, day)
+        except Unreadable as exc:
+            ctx.gap("pe {0}: {1}".format(day["url"], exc))
+            return 0, 1
     if got is None:
         return 0, 1
-    text, cover, leg, sess = got
+    if not day.get("journal_only"):
+        text, cover, leg, sess = got
     if cover["members"]:
         store_cover(ctx, cover, leg, current=(day["date"] == newest and (leg, sess) == parse_session(CURRENT_SESSION)),
                     date=day["date"])
     else:
         cover = stored_cover(ctx.conn, leg, day["date"])
+        before = {m["key"] for m in cover["members"]}
+        cover = with_former(cover, leg, day["date"])
+        for m in cover["members"]:
+            if m["key"] not in before:
+                ps.upsert_member(ctx.conn, PROV, m["key"], name=m["name"], surname=m["surname"],
+                                 given=m["given"], riding=m["riding"], party=m["party"])
     party = {m["key"]: m["party"] for m in ([cover["speaker"]] if cover["speaker"] else []) + cover["members"]}
     resolver = SurnameResolver(cover)
     gaps = 0
-    divisions = parse_votes(text)
+    journal = journal_day(ctx, day, leg)
+    if day.get("journal_only") and not journal:
+        return 0, 1
+    divisions = journal["divisions"] if journal else parse_votes(text)
     for d in divisions:
         dkey = ps.division_key(PROV, leg, sess, day["date"], d["seq"])
-        votes, ok, note = resolve_division(d, resolver)
+        if journal:
+            votes, ok, note = journal_division(d, journal)
+        else:
+            votes, ok, note = resolve_division(d, resolver)
         for v in votes:
             v["party_at_vote"] = party.get(v["member_key"])
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
@@ -385,7 +603,8 @@ def read_day(ctx, day, wl, newest):
             "vote_on": d["vote_on"], "bill_key": bkey, "also_bill_keys": [],
             "stage": d["stage"], "result": d["result"],
             "yeas": d["yeas"], "nays": d["nays"], "abstentions": None,
-            "source_url": day["url"], "areas": res.areas, "matched_terms": res.terms, "tier": res.tier,
+            "source_url": journal["url"] if journal else day["url"], "areas": res.areas,
+            "matched_terms": res.terms, "tier": res.tier,
             "excerpt": res.excerpt, "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
     ps.store_sitting(ctx.conn, PROV, ps.sitting_key(PROV, leg, sess, day["date"]), day["date"], day["url"],
                      divisions=len(divisions), status="gap" if gaps else "ok")
@@ -479,7 +698,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     until = ctx.until or datetime.date.today().isoformat()
     since = ctx.since or (datetime.date.fromisoformat(until)
                           - datetime.timedelta(days=DEFAULT_WINDOW_DAYS)).isoformat()
-    days = listed_days(since, until)
+    days = listed_days(since, until) + journal_only_days(since, until)
     stats = {"days_listed": len(days)}
     if ctx.dry_run:
         return stats

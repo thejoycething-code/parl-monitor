@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE9" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#"/>
+    <meta name="robots" content="index,follow">
+    <meta name="description" content="Castilla y León, Parlamento, Órgano legislativo de la Comunidad Autónoma de Castilla y León (España). Composición, actividad parlamentaria, publicaciones, funcionamiento y área educativa" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Sección de Comunicación Institucional de las Cortes de Castilla y León" />
+
+    <!-- Favicons  -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+
+    <!-- Android -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192.png">
+
+    <!-- Apple (iPhone/iPad) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Favicon por defecto -->
+    <link rel="shortcut icon" href="/favicon.ico">
+
+
+    <title>CCyL: Diarios de Sesiones de las Cortes de Castilla y Le&#243;n</title>
+    <link href="/Content/css?v=VT3TcgsY0BBIimBB42RYw91esDvvtk-nCC7ZT6-B6n01" rel="stylesheet"/>
+
+
+    <!-- librerías opcionales que activan el soporte de HTML5 para IE8 -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+	
+    <script async type='text/javascript' src='https://www--ccyl--es.insuit.net/i4tservice/insuit-app.js'></script>
+    
+</head>
+<!-- BLOQUE BODY -->
+<body>
+    <!-- Librería jQuery requerida por los plugins de JavaScript -->
+    <!-- <script src="https://code.jquery.com/jquery.js"></script> -->
+    <script src="/Scripts/jquery.js"></script>
+
+    <!---------------------------------------------------------------------------------------------------------------------->
+
+    <!-- Pluging para trasladar el logo -->
+<script>
+    $(document).on("scroll", function () {
+        if ($(document).scrollTop() > 120) {
+            $("nav").addClass("small");
+        } else {
+            $("nav").removeClass("small");
+        }
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.main-nav .dropdown > a.dropdown-toggle').forEach(link => {
+            link.addEventListener('click', function (e) {
+                // En pantallas grandes (hover activo): el clic abre la página
+                if (window.innerWidth > 850) {
+                    window.location = this.getAttribute('href');
+                }
+                // En móvil, se comporta normal (abre el menú)
+            });
+        });
+    });
+</script>
+
+
+<!-- Menu de navegación principal Cortes de Castilla y León -->
+<nav>
+    <div class="container">
+        <div class="nav-top hidden-sm hidden-xs">
+            <!-- cabecera lg y md -->
+            <div class="col-md-8 col-lg-10"><a href="/Home/Inicio"><img src="/Content/img/logotipoccyl.png" class="img-responsive"  style="overflow:hidden;" alt="Cortes de Castilla y León"></a></div>
+            <!-- logotipo adicional ocasiones especiales
+            <div class="col-md-4 col-lg-4"><img src="~/Content/img/logo40.png" class="pull-right" alt="40 años de autonomía"></div> -->
+            <!-- bloque de redes sociales -->
+            <div class="col-md-4 col-lg-2" style="padding-top: 30px">
+                <span class="pull-right">
+                    
+    <a href="https://twitter.com/Cortes_CYL" target="_blank"><img src="/Content/img/iconos/iconotwitter.png" alt="Twitter"></a>&nbsp;
+    <a href="https://www.facebook.com/cortesdecastillayleon" target="_blank"><img src="/Content/img/iconos/iconofacebook.png" alt="Facebook"></a>&nbsp;
+    <a href="https://www.instagram.com/cortescastillayleon/" target="_blank"><img src="/Content/img/iconos/iconosrrss/instagram.png" alt="Instagram"></a>&nbsp;
+<a href="https://www.youtube.com/channel/UC8Y182dy_zQY27rE56l3rRw" target="_blank"><img src="/Content/img/iconos/iconoYouTube.png" alt="Youtube"></a>
+                </span>
+            </div>
+        </div>
+
+        <!-- cabecera sm y xs -->
+		<!--  ORIGINAL div class="nav-top hidden-lg hidden-lg"  -->
+		<div class="nav-top hidden-lg hidden-md">
+                    <div class="col-lg-8 col-lg-8 "><a href="/Home/Inicio"><img src="/Content/img/logotipoccyl.png" class="img-responsive" style="overflow:hidden"></a></div>
+                    <div class="col-lg-4 col-lg-4 pull-right"></div>
+        </div><!-- /cabecera sm y xs -->
+
+
+    </div><!-- /container -->
+
+    <div class="navbar-header">
+        <a class="navbar-brand hidden-sm hidden-md hidden-lg" href="/Home/Inicio"><img src="/Content/img/logo.png" class="img" style="padding:5px;"></a>
+        <button class="navbar-toggle" data-target=".navbar-collapse" data-toggle="collapse" type="button"><span class="sr-only">Desplegar navegación</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+    </div>
+    <div class="row" style="background-color:#ede9e2">
+        <div class="container">
+            <div class="main-nav navbar-collapse collapse">
+                <div class="cabecera">
+                    <div class="minilogo">
+                        <a href="/Home/Inicio"><img src="/Content/img/logoccyl10azul2.jpg" class="img-responsive"></a>
+                    </div>
+
+                    <ul class="nav nav-justified">
+                        <!--PESTAÑA PARLAMENTO-->
+                        <li class="dropdown">
+                            <a href="/Parlamento/Index" class="dropdown-toggle" data-toggle="dropdown">EL PARLAMENTO <b class="caret"></b></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/Parlamento/Presidencia">Presidencia</a></li>
+                                <li><a href="/Parlamento/Funciones">Funciones</a></li>
+                                <li><a href="/Parlamento/Organos">Órganos</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Parlamento/Composicion">Composición Hemiciclo</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Parlamento/GruposParlamentarios">Grupos Parlamentarios</a></li>
+                                <li><a href="/Parlamento/Procuradores">Procuradores y Procuradoras</a></li>
+                                <li><a href="/Parlamento/LegislaturasAnteriores">Legislaturas anteriores</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Parlamento/NormativaInstitucional">Normativa institucional</a></li>
+                                <li><a href="/Parlamento/DiscursosInstitucionales">Declaraciones institucionales</a></li>
+                                <li><a href="/Parlamento/MedallaCortes">La Medalla de las Cortes</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Home/MapaSitio">Mapa del sitio</a></li>
+                            </ul>
+                        </li>
+                        <!--PESTAÑA ACTIVIDAD-->
+                        <li class="dropdown">
+                            <a href="/Actividad/Index" class="dropdown-toggle" data-toggle="dropdown">ACTIVIDAD <b class="caret"></b>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!--<li><a href="ACTIVIDAD/AGENDA/AGENDA_INSTITUCIONAL/index.html">Agenda institucional</a></li>-->
+                                <li><a href="/NoticiasParlamentarias">Noticias</a></li>
+                                <!--
+                                <li><a href="~/Noticias/Index">Actualidad Institucional</a></li>-->
+                                <li class="divider"></li>
+                                <li><a href="/Agenda/Semana">Agenda parlamentaria</a></li>
+                                <li><a href="/Actividad/ActividadParlamentaria">Actividad parlamentaria</a></li>
+                                <li><a href="/Actividad/PlenosPrevistos">Calendario de sesiones</a></li>
+                                <li><a href="/Actividad/Emision">Emisión en directo</a></li>
+                                <li class="divider"></li>
+                                <li><a href="https://mediateca.ccyl.es/" target="_blank">Mediateca</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/RecursosInformacion/Registro">Registro</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/RecursosInformacion/IndexRRII">Recursos de información</a></li>
+                                <li><a href="/RecursosInformacion/Archivo">Archivo</a></li>
+                                <li><a href="/RecursosInformacion/FiltroLeyes">Leyes aprobadas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/RecursosInformacion/BoletinOficial">Boletín Oficial</a></li>
+                                <li><a href="/RecursosInformacion/DiarioDeSesiones">Diario de Sesiones</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Actividad/ActividadesEducativas">Actividades educativas y culturales</a></li>
+                            </ul>
+                        </li>
+
+
+                        <!--PESTAÑA PARTICIPA-->
+                        <li class="dropdown">
+                            <a href="/Participa/Index" class="dropdown-toggle" data-toggle="dropdown">PARTICIPA <b class="caret"></b>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/Participa/ParticipaIniciativasLegislativas">Participa en iniciativas legislativas</a></li>
+                                <li><a href="/Participa/ParticipaIniciativasControl">Participa en iniciativas de impulso y control</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Participa/DerechoPeticion">Derecho de petición</a></li>
+                                <li><a href="/Participa/ILPyAyuntamientos">Iniciativa Legislativa Popular y de los Ayuntamientos</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Parlamento/Sede">La sede</a></li>
+                                <li><a href="/Content/VisitaVirtual">Visita Virtual a la sede de las Cortes</a></li>
+                                <li><a href="/Participa/VisitasParticipa">Visita las Cortes</a></li>
+                                <!--<li><a href="~/Participa/ServicioAlertas">Servicios de alertas</a></li> -->
+                            </ul>
+                        </li>
+
+                        <!--PESTAÑA TRANSPARENCIA-->
+                        <li class="dropdown">
+                            <a href="/Transparencia/Index" class="dropdown-toggle" data-toggle="dropdown">TRANSPARENCIA <b class="caret"></b>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/Transparencia/Normativa">Normativa</a></li>
+                                <li><a href="/Transparencia/OficinaDeInformacion">Oficina de Información</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Transparencia/RegistroActividadesTratamiento">Inventario de actividades de tratamiento</a></li>
+                                <li class="divider"></li>
+                                <li><a href="/Transparencia/InfoEconomicaIndex">Información económica, presupuestaria<br />y contractual</a></li>
+                                <li><a href="/Transparencia/InfoAdministrativaIndex">Información en materia de personal</a></li>
+                                <li><a href="/Transparencia/InfoInstitucionalIndex">Información institucional</a></li>
+                            </ul>
+                        </li>
+                    </ul><!-- class="nav navbar-nav" -->
+                </div><!--collapsenavbar-->
+            </div><!-- container -->
+        </div>
+    </div>
+</nav>
+
+
+    <!----------------------------------------------------------------------------------------------------------------------->
+    <section class="stretch">
+        
+
+<!-- CVE
+    11-12-2024-->
+<!-- script jquery del datepicker -->
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.10.1/themes/base/jquery-ui.css" />
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500&display=swap" rel="stylesheet">
+<link href="/Content/ccylcss.css" rel="stylesheet" />
+<script src="https://code.jquery.com/ui/1.10.1/jquery-ui.js"></script>
+<script>
+    var model = [{"PublicacionId":"9930eecc-96db-43dc-a7e9-75fc8651a574","NumeroserieId":715483,"Legislatura":12,"NumeroPublicacion":81,"FechaPublicacion":"\/Date(1795647600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":41,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Presupuestos 2027 y Medidas (Dictámenes de la Comisión - Sección 01)","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 81/12","CabeceraLarga":"DS(C) n. 81/12 del 26/11/2026","CabeceraCompleta":"DS(C) n. 81/12 del 26/11/2026. Págs. 1 a 41","Paginas":" Págs. 1 a 41","ReferenciaAntigua":"DSCOM12L00081","ReferenciaNueva":"DSCOM1200081","Referencia":"DSCOM1200081","FicheroPDF":"DSCOM1200081A.pdf","FicheroXNL":"DSCOM1200081A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200081A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200081A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200081","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200081\\Sumario.pdf"},{"PublicacionId":"3b77c926-48d9-4cdc-b13f-e1d5c87991c8","NumeroserieId":715479,"Legislatura":12,"NumeroPublicacion":80,"FechaPublicacion":"\/Date(1795561200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":34,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Presupuestos 2027 y Medidas (Dictámenes de la Comisión - Articulado Presupuestos)","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 80/12","CabeceraLarga":"DS(C) n. 80/12 del 25/11/2026","CabeceraCompleta":"DS(C) n. 80/12 del 25/11/2026. Págs. 1 a 34","Paginas":" Págs. 1 a 34","ReferenciaAntigua":"DSCOM12L00080","ReferenciaNueva":"DSCOM1200080","Referencia":"DSCOM1200080","FicheroPDF":"DSCOM1200080A.pdf","FicheroXNL":"DSCOM1200080A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200080A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200080A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200080","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200080\\Sumario.pdf"},{"PublicacionId":"91520e29-e9f9-4eb4-9090-9eee26d5dacb","NumeroserieId":815466,"Legislatura":12,"NumeroPublicacion":14,"FechaPublicacion":"\/Date(1794438000000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":47,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Debate de totalidad PL de Presupuestos de la Comunidad para el 2027 y PL de Medidas","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 14/12","CabeceraLarga":"DS(P) n. 14/12 del 12/11/2026","CabeceraCompleta":"DS(P) n. 14/12 del 12/11/2026. Págs. 1 a 47","Paginas":" Págs. 1 a 47","ReferenciaAntigua":"DSPLN12L00014","ReferenciaNueva":"DSPLN1200014","Referencia":"DSPLN1200014","FicheroPDF":"DSPLN1200014A.pdf","FicheroXNL":"DSPLN1200014A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200014A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200014A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200014","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200014\\Sumario.pdf"},{"PublicacionId":"0b961695-d39f-4ef8-b797-7635adc6f01b","NumeroserieId":715462,"Legislatura":12,"NumeroPublicacion":68,"FechaPublicacion":"\/Date(1794178800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":42,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 68/12","CabeceraLarga":"DS(C) n. 68/12 del 9/11/2026","CabeceraCompleta":"DS(C) n. 68/12 del 9/11/2026. Págs. 1 a 42","Paginas":" Págs. 1 a 42","ReferenciaAntigua":"DSCOM12L00068","ReferenciaNueva":"DSCOM1200068","Referencia":"DSCOM1200068","FicheroPDF":"DSCOM1200068A.pdf","FicheroXNL":"DSCOM1200068A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200068A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200068A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200068","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200068\\Sumario.pdf"},{"PublicacionId":"aed042c9-a2aa-49a9-bd35-5a807c2e1aea","NumeroserieId":715461,"Legislatura":12,"NumeroPublicacion":67,"FechaPublicacion":"\/Date(1793919600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":61,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":" Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 67/12","CabeceraLarga":"DS(C) n. 67/12 del 6/11/2026","CabeceraCompleta":"DS(C) n. 67/12 del 6/11/2026. Págs. 1 a 61","Paginas":" Págs. 1 a 61","ReferenciaAntigua":"DSCOM12L00067","ReferenciaNueva":"DSCOM1200067","Referencia":"DSCOM1200067","FicheroPDF":"DSCOM1200067A.pdf","FicheroXNL":"DSCOM1200067A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200067A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200067A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200067","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200067\\Sumario.pdf"},{"PublicacionId":"177e178b-d7ac-41be-a934-0c28606471be","NumeroserieId":715460,"Legislatura":12,"NumeroPublicacion":66,"FechaPublicacion":"\/Date(1793919600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":65,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 66/12","CabeceraLarga":"DS(C) n. 66/12 del 6/11/2026","CabeceraCompleta":"DS(C) n. 66/12 del 6/11/2026. Págs. 1 a 65","Paginas":" Págs. 1 a 65","ReferenciaAntigua":"DSCOM12L00066","ReferenciaNueva":"DSCOM1200066","Referencia":"DSCOM1200066","FicheroPDF":"DSCOM1200066A.pdf","FicheroXNL":"DSCOM1200066A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200066A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200066A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200066","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200066\\Sumario.pdf"},{"PublicacionId":"35726725-386f-40e7-9f1f-dfda3c518fd2","NumeroserieId":715459,"Legislatura":12,"NumeroPublicacion":65,"FechaPublicacion":"\/Date(1793833200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":91,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 65/12","CabeceraLarga":"DS(C) n. 65/12 del 5/11/2026","CabeceraCompleta":"DS(C) n. 65/12 del 5/11/2026. Págs. 1 a 91","Paginas":" Págs. 1 a 91","ReferenciaAntigua":"DSCOM12L00065","ReferenciaNueva":"DSCOM1200065","Referencia":"DSCOM1200065","FicheroPDF":"DSCOM1200065A.pdf","FicheroXNL":"DSCOM1200065A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200065A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200065A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200065","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200065\\Sumario.pdf"},{"PublicacionId":"d49e73ee-2bf5-480a-81a8-9fd5e56cf7c1","NumeroserieId":715458,"Legislatura":12,"NumeroPublicacion":64,"FechaPublicacion":"\/Date(1793833200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":51,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 64/12","CabeceraLarga":"DS(C) n. 64/12 del 5/11/2026","CabeceraCompleta":"DS(C) n. 64/12 del 5/11/2026. Págs. 1 a 51","Paginas":" Págs. 1 a 51","ReferenciaAntigua":"DSCOM12L00064","ReferenciaNueva":"DSCOM1200064","Referencia":"DSCOM1200064","FicheroPDF":"DSCOM1200064A.pdf","FicheroXNL":"DSCOM1200064A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200064A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200064A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200064","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200064\\Sumario.pdf"},{"PublicacionId":"009d53c4-f18d-4d31-bb7e-88b9ab057309","NumeroserieId":815457,"Legislatura":12,"NumeroPublicacion":13,"FechaPublicacion":"\/Date(1793746800000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":72,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 13/12","CabeceraLarga":"DS(P) n. 13/12 del 4/11/2026","CabeceraCompleta":"DS(P) n. 13/12 del 4/11/2026. Págs. 1 a 72","Paginas":" Págs. 1 a 72","ReferenciaAntigua":"DSPLN12L00013","ReferenciaNueva":"DSPLN1200013","Referencia":"DSPLN1200013","FicheroPDF":"DSPLN1200013A.pdf","FicheroXNL":"DSPLN1200013A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200013A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200013A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200013","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200013\\Sumario.pdf"},{"PublicacionId":"c4f892fb-3b84-4673-b101-d62e5743fe24","NumeroserieId":815456,"Legislatura":12,"NumeroPublicacion":12,"FechaPublicacion":"\/Date(1793660400000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":75,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 12/12","CabeceraLarga":"DS(P) n. 12/12 del 3/11/2026","CabeceraCompleta":"DS(P) n. 12/12 del 3/11/2026. Págs. 1 a 75","Paginas":" Págs. 1 a 75","ReferenciaAntigua":"DSPLN12L00012","ReferenciaNueva":"DSPLN1200012","Referencia":"DSPLN1200012","FicheroPDF":"DSPLN1200012A.pdf","FicheroXNL":"DSPLN1200012A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200012A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200012A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200012","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200012\\Sumario.pdf"},{"PublicacionId":"9ee969f7-bc5f-4cbf-962a-8223247c50e5","NumeroserieId":715448,"Legislatura":12,"NumeroPublicacion":63,"FechaPublicacion":"\/Date(1793142000000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":50,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 63/12","CabeceraLarga":"DS(C) n. 63/12 del 28/10/2026","CabeceraCompleta":"DS(C) n. 63/12 del 28/10/2026. Págs. 1 a 50","Paginas":" Págs. 1 a 50","ReferenciaAntigua":"DSCOM12L00063","ReferenciaNueva":"DSCOM1200063","Referencia":"DSCOM1200063","FicheroPDF":"DSCOM1200063A.pdf","FicheroXNL":"DSCOM1200063A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200063A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200063A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200063","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200063\\Sumario.pdf"},{"PublicacionId":"406d25a2-5d99-4db6-9f23-7677aebf8104","NumeroserieId":715447,"Legislatura":12,"NumeroPublicacion":62,"FechaPublicacion":"\/Date(1793055600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":61,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 62/12","CabeceraLarga":"DS(C) n. 62/12 del 27/10/2026","CabeceraCompleta":"DS(C) n. 62/12 del 27/10/2026. Págs. 1 a 61","Paginas":" Págs. 1 a 61","ReferenciaAntigua":"DSCOM12L00062","ReferenciaNueva":"DSCOM1200062","Referencia":"DSCOM1200062","FicheroPDF":"DSCOM1200062A.pdf","FicheroXNL":"DSCOM1200062A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200062A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200062A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200062","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200062\\Sumario.pdf"},{"PublicacionId":"1b341f06-fd6f-43f7-b18b-a7076cda9a4f","NumeroserieId":715446,"Legislatura":12,"NumeroPublicacion":61,"FechaPublicacion":"\/Date(1793055600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":46,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 61/12","CabeceraLarga":"DS(C) n. 61/12 del 27/10/2026","CabeceraCompleta":"DS(C) n. 61/12 del 27/10/2026. Págs. 1 a 46","Paginas":" Págs. 1 a 46","ReferenciaAntigua":"DSCOM12L00061","ReferenciaNueva":"DSCOM1200061","Referencia":"DSCOM1200061","FicheroPDF":"DSCOM1200061A.pdf","FicheroXNL":"DSCOM1200061A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200061A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200061A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200061","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200061\\Sumario.pdf"},{"PublicacionId":"eac996f0-f0ce-418b-8484-af7f5a1addbe","NumeroserieId":715445,"Legislatura":12,"NumeroPublicacion":60,"FechaPublicacion":"\/Date(1792969200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":43,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 60/12","CabeceraLarga":"DS(C) n. 60/12 del 26/10/2026","CabeceraCompleta":"DS(C) n. 60/12 del 26/10/2026. Págs. 1 a 43","Paginas":" Págs. 1 a 43","ReferenciaAntigua":"DSCOM12L00060","ReferenciaNueva":"DSCOM1200060","Referencia":"DSCOM1200060","FicheroPDF":"DSCOM1200060A.pdf","FicheroXNL":"DSCOM1200060A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200060A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200060A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200060","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200060\\Sumario.pdf"},{"PublicacionId":"6dff8b5b-c463-4ff2-a2c2-baa2d627bf95","NumeroserieId":715444,"Legislatura":12,"NumeroPublicacion":59,"FechaPublicacion":"\/Date(1792969200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":52,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 59/12","CabeceraLarga":"DS(C) n. 59/12 del 26/10/2026","CabeceraCompleta":"DS(C) n. 59/12 del 26/10/2026. Págs. 1 a 52","Paginas":" Págs. 1 a 52","ReferenciaAntigua":"DSCOM12L00059","ReferenciaNueva":"DSCOM1200059","Referencia":"DSCOM1200059","FicheroPDF":"DSCOM1200059A.pdf","FicheroXNL":"DSCOM1200059A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200059A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200059A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200059","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200059\\Sumario.pdf"},{"PublicacionId":"7492b4ad-490f-47d0-9e68-ffb22b0b944a","NumeroserieId":715443,"Legislatura":12,"NumeroPublicacion":58,"FechaPublicacion":"\/Date(1792706400000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":54,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesiones Informativas para Presupuestos 2027","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 58/12","CabeceraLarga":"DS(C) n. 58/12 del 23/10/2026","CabeceraCompleta":"DS(C) n. 58/12 del 23/10/2026. Págs. 1 a 54","Paginas":" Págs. 1 a 54","ReferenciaAntigua":"DSCOM12L00058","ReferenciaNueva":"DSCOM1200058","Referencia":"DSCOM1200058","FicheroPDF":"DSCOM1200058A.pdf","FicheroXNL":"DSCOM1200058A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200058A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200058A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200058","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200058\\Sumario.pdf"},{"PublicacionId":"c953753f-928e-4dcc-aa6c-f2d10016866f","NumeroserieId":815441,"Legislatura":12,"NumeroPublicacion":11,"FechaPublicacion":"\/Date(1792533600000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":68,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 11/12","CabeceraLarga":"DS(P) n. 11/12 del 21/10/2026","CabeceraCompleta":"DS(P) n. 11/12 del 21/10/2026. Págs. 1 a 68","Paginas":" Págs. 1 a 68","ReferenciaAntigua":"DSPLN12L00011","ReferenciaNueva":"DSPLN1200011","Referencia":"DSPLN1200011","FicheroPDF":"DSPLN1200011A.pdf","FicheroXNL":"DSPLN1200011A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200011A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200011A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200011","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200011\\Sumario.pdf"},{"PublicacionId":"6808d2b6-bae3-4500-b64a-e02f17ff423c","NumeroserieId":815440,"Legislatura":12,"NumeroPublicacion":10,"FechaPublicacion":"\/Date(1792447200000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":74,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 10/12","CabeceraLarga":"DS(P) n. 10/12 del 20/10/2026","CabeceraCompleta":"DS(P) n. 10/12 del 20/10/2026. Págs. 1 a 74","Paginas":" Págs. 1 a 74","ReferenciaAntigua":"DSPLN12L00010","ReferenciaNueva":"DSPLN1200010","Referencia":"DSPLN1200010","FicheroPDF":"DSPLN1200010A.pdf","FicheroXNL":"DSPLN1200010A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200010A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200010A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200010","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200010\\Sumario.pdf"},{"PublicacionId":"bfa5585c-f019-4b26-ab68-0a7a5e293cb2","NumeroserieId":815426,"Legislatura":12,"NumeroPublicacion":9,"FechaPublicacion":"\/Date(1791324000000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":87,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Rechazo PPL Modificación Ley 13/2010 Violencia de Género de CyL -- Aprobación límite de gasto no financiero para el ejercicio 2027 ","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 9/12","CabeceraLarga":"DS(P) n. 9/12 del 7/10/2026","CabeceraCompleta":"DS(P) n. 9/12 del 7/10/2026. Págs. 1 a 87","Paginas":" Págs. 1 a 87","ReferenciaAntigua":"DSPLN12L00009","ReferenciaNueva":"DSPLN1200009","Referencia":"DSPLN1200009","FicheroPDF":"DSPLN1200009A.pdf","FicheroXNL":"DSPLN1200009A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200009A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200009A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200009","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200009\\Sumario.pdf"},{"PublicacionId":"eba50708-5a30-4fce-a1f8-c08ce6c7f105","NumeroserieId":815425,"Legislatura":12,"NumeroPublicacion":8,"FechaPublicacion":"\/Date(1791237600000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":81,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 8/12","CabeceraLarga":"DS(P) n. 8/12 del 6/10/2026","CabeceraCompleta":"DS(P) n. 8/12 del 6/10/2026. Págs. 1 a 81","Paginas":" Págs. 1 a 81","ReferenciaAntigua":"DSPLN12L00008","ReferenciaNueva":"DSPLN1200008","Referencia":"DSPLN1200008","FicheroPDF":"DSPLN1200008A.pdf","FicheroXNL":"DSPLN1200008A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200008A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200008A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200008","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200008\\Sumario.pdf"},{"PublicacionId":"864b870d-c737-4e33-ab12-e42462b1baca","NumeroserieId":815409,"Legislatura":12,"NumeroPublicacion":7,"FechaPublicacion":"\/Date(1790114400000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":67,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 7/12","CabeceraLarga":"DS(P) n. 7/12 del 23/9/2026","CabeceraCompleta":"DS(P) n. 7/12 del 23/9/2026. Págs. 1 a 67","Paginas":" Págs. 1 a 67","ReferenciaAntigua":"DSPLN12L00007","ReferenciaNueva":"DSPLN1200007","Referencia":"DSPLN1200007","FicheroPDF":"DSPLN1200007A.pdf","FicheroXNL":"DSPLN1200007A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200007A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200007A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200007","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200007\\Sumario.pdf"},{"PublicacionId":"0b1a0b60-ab8d-40b0-b99f-9c270b766cc9","NumeroserieId":815408,"Legislatura":12,"NumeroPublicacion":6,"FechaPublicacion":"\/Date(1790028000000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":65,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 6/12","CabeceraLarga":"DS(P) n. 6/12 del 22/9/2026","CabeceraCompleta":"DS(P) n. 6/12 del 22/9/2026. Págs. 1 a 65","Paginas":" Págs. 1 a 65","ReferenciaAntigua":"DSPLN12L00006","ReferenciaNueva":"DSPLN1200006","Referencia":"DSPLN1200006","FicheroPDF":"DSPLN1200006A.pdf","FicheroXNL":"DSPLN1200006A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200006A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200006A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200006","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200006\\Sumario.pdf"},{"PublicacionId":"c756002b-682a-45d8-95c8-4c2a76117deb","NumeroserieId":715395,"Legislatura":12,"NumeroPublicacion":26,"FechaPublicacion":"\/Date(1789336800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":41,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1213","Organo":"Comisión de la Presidencia","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 26/12","CabeceraLarga":"DS(C) n. 26/12 del 14/9/2026","CabeceraCompleta":"DS(C) n. 26/12 del 14/9/2026. Págs. 1 a 41","Paginas":" Págs. 1 a 41","ReferenciaAntigua":"DSCOM12L00026","ReferenciaNueva":"DSCOM1200026","Referencia":"DSCOM1200026","FicheroPDF":"DSCOM1200026A.pdf","FicheroXNL":"DSCOM1200026A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200026A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200026A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200026","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200026\\Sumario.pdf"},{"PublicacionId":"4693b0f1-45e0-407c-a951-a56d86baecaa","NumeroserieId":815394,"Legislatura":12,"NumeroPublicacion":5,"FechaPublicacion":"\/Date(1789077600000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":68,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 5/12","CabeceraLarga":"DS(P) n. 5/12 del 11/9/2026","CabeceraCompleta":"DS(P) n. 5/12 del 11/9/2026. Págs. 1 a 68","Paginas":" Págs. 1 a 68","ReferenciaAntigua":"DSPLN12L00005","ReferenciaNueva":"DSPLN1200005","Referencia":"DSPLN1200005","FicheroPDF":"DSPLN1200005A.pdf","FicheroXNL":"DSPLN1200005A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200005A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200005A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200005","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200005\\Sumario.pdf"},{"PublicacionId":"e54dde9d-c6a2-41b6-bb43-783de5695ed7","NumeroserieId":815393,"Legislatura":12,"NumeroPublicacion":4,"FechaPublicacion":"\/Date(1788991200000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":59,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Designaciones de Senadores, Vocales de la Comisión Mixta de Transferencias y Miembros  Consejo de Evaluación y Seguimiento de la Televisión Digital Terrestre","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 4/12","CabeceraLarga":"DS(P) n. 4/12 del 10/9/2026","CabeceraCompleta":"DS(P) n. 4/12 del 10/9/2026. Págs. 1 a 59","Paginas":" Págs. 1 a 59","ReferenciaAntigua":"DSPLN12L00004","ReferenciaNueva":"DSPLN1200004","Referencia":"DSPLN1200004","FicheroPDF":"DSPLN1200004A.pdf","FicheroXNL":"DSPLN1200004A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200004A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200004A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200004","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200004\\Sumario.pdf"},{"PublicacionId":"a4e86c23-5170-4b82-af9e-b8f82cac6930","NumeroserieId":715386,"Legislatura":12,"NumeroPublicacion":25,"FechaPublicacion":"\/Date(1784498400000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":45,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1222","Organo":"Comisión de Cultura, Turismo y Deporte","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 25/12","CabeceraLarga":"DS(C) n. 25/12 del 20/7/2026","CabeceraCompleta":"DS(C) n. 25/12 del 20/7/2026. Págs. 1 a 45","Paginas":" Págs. 1 a 45","ReferenciaAntigua":"DSCOM12L00025","ReferenciaNueva":"DSCOM1200025","Referencia":"DSCOM1200025","FicheroPDF":"DSCOM1200025A.pdf","FicheroXNL":"DSCOM1200025A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200025A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200025A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200025","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200025\\Sumario.pdf"},{"PublicacionId":"dd301cf4-adc6-473e-90e9-5b4fc894f9e9","NumeroserieId":715385,"Legislatura":12,"NumeroPublicacion":24,"FechaPublicacion":"\/Date(1784498400000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":56,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1221","Organo":"Comisión de Educación","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 24/12","CabeceraLarga":"DS(C) n. 24/12 del 20/7/2026","CabeceraCompleta":"DS(C) n. 24/12 del 20/7/2026. Págs. 1 a 56","Paginas":" Págs. 1 a 56","ReferenciaAntigua":"DSCOM12L00024","ReferenciaNueva":"DSCOM1200024","Referencia":"DSCOM1200024","FicheroPDF":"DSCOM1200024A.pdf","FicheroXNL":"DSCOM1200024A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200024A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200024A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200024","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200024\\Sumario.pdf"},{"PublicacionId":"105331c9-7ee2-40af-bb8c-d8544f5d8cf4","NumeroserieId":715384,"Legislatura":12,"NumeroPublicacion":23,"FechaPublicacion":"\/Date(1784239200000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":80,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1220","Organo":"Comisión de Sanidad y Bienestar Social","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 23/12","CabeceraLarga":"DS(C) n. 23/12 del 17/7/2026","CabeceraCompleta":"DS(C) n. 23/12 del 17/7/2026. Págs. 1 a 80","Paginas":" Págs. 1 a 80","ReferenciaAntigua":"DSCOM12L00023","ReferenciaNueva":"DSCOM1200023","Referencia":"DSCOM1200023","FicheroPDF":"DSCOM1200023A.pdf","FicheroXNL":"DSCOM1200023A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200023A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200023A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200023","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200023\\Sumario.pdf"},{"PublicacionId":"0401fce9-28b5-4ec2-8d10-d17207194be7","NumeroserieId":715383,"Legislatura":12,"NumeroPublicacion":22,"FechaPublicacion":"\/Date(1784152800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":72,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1219","Organo":"Comisión de Agricultura, Ganadería, Medio Rural y Política Ambiental","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 22/12","CabeceraLarga":"DS(C) n. 22/12 del 16/7/2026","CabeceraCompleta":"DS(C) n. 22/12 del 16/7/2026. Págs. 1 a 72","Paginas":" Págs. 1 a 72","ReferenciaAntigua":"DSCOM12L00022","ReferenciaNueva":"DSCOM1200022","Referencia":"DSCOM1200022","FicheroPDF":"DSCOM1200022A.pdf","FicheroXNL":"DSCOM1200022A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200022A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200022A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200022","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200022\\Sumario.pdf"},{"PublicacionId":"6e168673-04ad-4e4f-8cd6-d334f5189c77","NumeroserieId":715382,"Legislatura":12,"NumeroPublicacion":21,"FechaPublicacion":"\/Date(1784152800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":55,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1218","Organo":"Comisión de Movilidad, Transformación Digital e Inteligencia Artificial","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 21/12","CabeceraLarga":"DS(C) n. 21/12 del 16/7/2026","CabeceraCompleta":"DS(C) n. 21/12 del 16/7/2026. Págs. 1 a 55","Paginas":" Págs. 1 a 55","ReferenciaAntigua":"DSCOM12L00021","ReferenciaNueva":"DSCOM1200021","Referencia":"DSCOM1200021","FicheroPDF":"DSCOM1200021A.pdf","FicheroXNL":"DSCOM1200021A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200021A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200021A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200021","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200021\\Sumario.pdf"},{"PublicacionId":"18d55a65-34ff-4de9-9d55-5c7f8f034dd3","NumeroserieId":715381,"Legislatura":12,"NumeroPublicacion":20,"FechaPublicacion":"\/Date(1784066400000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":57,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1217","Organo":"Comisión de Medio Ambiente y Energía","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 20/12","CabeceraLarga":"DS(C) n. 20/12 del 15/7/2026","CabeceraCompleta":"DS(C) n. 20/12 del 15/7/2026. Págs. 1 a 57","Paginas":" Págs. 1 a 57","ReferenciaAntigua":"DSCOM12L00020","ReferenciaNueva":"DSCOM1200020","Referencia":"DSCOM1200020","FicheroPDF":"DSCOM1200020A.pdf","FicheroXNL":"DSCOM1200020A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200020A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200020A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200020","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200020\\Sumario.pdf"},{"PublicacionId":"019fb481-aaac-4403-9614-119a33bc3071","NumeroserieId":715380,"Legislatura":12,"NumeroPublicacion":19,"FechaPublicacion":"\/Date(1784066400000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":62,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1215","Organo":"Comisión de Industria, Universidades, Empleo y Comercio","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 19/12","CabeceraLarga":"DS(C) n. 19/12 del 15/7/2026","CabeceraCompleta":"DS(C) n. 19/12 del 15/7/2026. Págs. 1 a 62","Paginas":" Págs. 1 a 62","ReferenciaAntigua":"DSCOM12L00019","ReferenciaNueva":"DSCOM1200019","Referencia":"DSCOM1200019","FicheroPDF":"DSCOM1200019A.pdf","FicheroXNL":"DSCOM1200019A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200019A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200019A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200019","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200019\\Sumario.pdf"},{"PublicacionId":"a847178c-4b9e-4b99-945f-0b676286dfeb","NumeroserieId":715379,"Legislatura":12,"NumeroPublicacion":18,"FechaPublicacion":"\/Date(1783980000000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":56,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 18/12","CabeceraLarga":"DS(C) n. 18/12 del 14/7/2026","CabeceraCompleta":"DS(C) n. 18/12 del 14/7/2026. Págs. 1 a 56","Paginas":" Págs. 1 a 56","ReferenciaAntigua":"DSCOM12L00018","ReferenciaNueva":"DSCOM1200018","Referencia":"DSCOM1200018","FicheroPDF":"DSCOM1200018A.pdf","FicheroXNL":"DSCOM1200018A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200018A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200018A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200018","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200018\\Sumario.pdf"},{"PublicacionId":"bf5daf55-c660-4887-8bba-4da2315f664b","NumeroserieId":715378,"Legislatura":12,"NumeroPublicacion":17,"FechaPublicacion":"\/Date(1783980000000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":56,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1213","Organo":"Comisión de la Presidencia","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 17/12","CabeceraLarga":"DS(C) n. 17/12 del 14/7/2026","CabeceraCompleta":"DS(C) n. 17/12 del 14/7/2026. Págs. 1 a 56","Paginas":" Págs. 1 a 56","ReferenciaAntigua":"DSCOM12L00017","ReferenciaNueva":"DSCOM1200017","Referencia":"DSCOM1200017","FicheroPDF":"DSCOM1200017A.pdf","FicheroXNL":"DSCOM1200017A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200017A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200017A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200017","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200017\\Sumario.pdf"},{"PublicacionId":"98e458a5-b059-4eb6-aab9-786d0876d003","NumeroserieId":715377,"Legislatura":12,"NumeroPublicacion":16,"FechaPublicacion":"\/Date(1783893600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":40,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1213","Organo":"Comisión de la Presidencia","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 16/12","CabeceraLarga":"DS(C) n. 16/12 del 13/7/2026","CabeceraCompleta":"DS(C) n. 16/12 del 13/7/2026. Págs. 1 a 40","Paginas":" Págs. 1 a 40","ReferenciaAntigua":"DSCOM12L00016","ReferenciaNueva":"DSCOM1200016","Referencia":"DSCOM1200016","FicheroPDF":"DSCOM1200016A.pdf","FicheroXNL":"DSCOM1200016A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200016A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200016A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200016","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200016\\Sumario.pdf"},{"PublicacionId":"c2395675-c731-43a3-8b26-b85c1511023c","NumeroserieId":715376,"Legislatura":12,"NumeroPublicacion":15,"FechaPublicacion":"\/Date(1783893600000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":43,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1216","Organo":"Comisión de Desregulación, Familia y Ayudas Sociales","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 15/12","CabeceraLarga":"DS(C) n. 15/12 del 13/7/2026","CabeceraCompleta":"DS(C) n. 15/12 del 13/7/2026. Págs. 1 a 43","Paginas":" Págs. 1 a 43","ReferenciaAntigua":"DSCOM12L00015","ReferenciaNueva":"DSCOM1200015","Referencia":"DSCOM1200015","FicheroPDF":"DSCOM1200015A.pdf","FicheroXNL":"DSCOM1200015A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200015A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200015A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200015","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200015\\Sumario.pdf"},{"PublicacionId":"c9715632-4912-4f58-a281-63a966f0886f","NumeroserieId":815372,"Legislatura":12,"NumeroPublicacion":3,"FechaPublicacion":"\/Date(1782770400000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":42,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Informe Anual del Procurador del Común correspondiente al año 2025","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 3/12","CabeceraLarga":"DS(P) n. 3/12 del 30/6/2026","CabeceraCompleta":"DS(P) n. 3/12 del 30/6/2026. Págs. 1 a 42","Paginas":" Págs. 1 a 42","ReferenciaAntigua":"DSPLN12L00003","ReferenciaNueva":"DSPLN1200003","Referencia":"DSPLN1200003","FicheroPDF":"DSPLN1200003A.pdf","FicheroXNL":"DSPLN1200003A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200003A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200003A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200003","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200003\\Sumario.pdf"},{"PublicacionId":"609f64ea-bc35-4df3-82b4-318bbb310984","NumeroserieId":715371,"Legislatura":12,"NumeroPublicacion":14,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":2,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1223","Organo":"Comisión del Reglamento","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 14/12","CabeceraLarga":"DS(C) n. 14/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 14/12 del 26/6/2026. Págs. 1 a 2","Paginas":" Págs. 1 a 2","ReferenciaAntigua":"DSCOM12L00014","ReferenciaNueva":"DSCOM1200014","Referencia":"DSCOM1200014","FicheroPDF":"DSCOM1200014A.pdf","FicheroXNL":"DSCOM1200014A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200014A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200014A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200014","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200014\\Sumario.pdf"},{"PublicacionId":"80eca22d-8dd7-4a84-bb44-76da4975d3b9","NumeroserieId":715370,"Legislatura":12,"NumeroPublicacion":13,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1225","Organo":"Comisión de Relaciones con el Procurador del Común","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 13/12","CabeceraLarga":"DS(C) n. 13/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 13/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00013","ReferenciaNueva":"DSCOM1200013","Referencia":"DSCOM1200013","FicheroPDF":"DSCOM1200013A.pdf","FicheroXNL":"DSCOM1200013A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200013A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200013A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200013","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200013\\Sumario.pdf"},{"PublicacionId":"e5aa6ec7-5a08-4eee-a68e-b7fd7d96907a","NumeroserieId":715368,"Legislatura":12,"NumeroPublicacion":12,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1224","Organo":"Comisión de Procuradores","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 12/12","CabeceraLarga":"DS(C) n. 12/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 12/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00012","ReferenciaNueva":"DSCOM1200012","Referencia":"DSCOM1200012","FicheroPDF":"DSCOM1200012A.pdf","FicheroXNL":"DSCOM1200012A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200012A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200012A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200012","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200012\\Sumario.pdf"},{"PublicacionId":"59e646a5-bef0-4959-953c-b5028bddaaa1","NumeroserieId":715365,"Legislatura":12,"NumeroPublicacion":11,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1222","Organo":"Comisión de Cultura, Turismo y Deporte","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 11/12","CabeceraLarga":"DS(C) n. 11/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 11/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00011","ReferenciaNueva":"DSCOM1200011","Referencia":"DSCOM1200011","FicheroPDF":"DSCOM1200011A.pdf","FicheroXNL":"DSCOM1200011A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200011A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200011A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200011","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200011\\Sumario.pdf"},{"PublicacionId":"36e79ef0-f04d-42d4-b8b8-49097e0f6ff9","NumeroserieId":715364,"Legislatura":12,"NumeroPublicacion":10,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1221","Organo":"Comisión de Educación","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 10/12","CabeceraLarga":"DS(C) n. 10/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 10/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00010","ReferenciaNueva":"DSCOM1200010","Referencia":"DSCOM1200010","FicheroPDF":"DSCOM1200010A.pdf","FicheroXNL":"DSCOM1200010A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200010A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200010A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200010","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200010\\Sumario.pdf"},{"PublicacionId":"c735c328-efd9-4d2a-8c31-3abab17bbff8","NumeroserieId":715363,"Legislatura":12,"NumeroPublicacion":9,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1220","Organo":"Comisión de Sanidad y Bienestar Social","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 9/12","CabeceraLarga":"DS(C) n. 9/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 9/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00009","ReferenciaNueva":"DSCOM1200009","Referencia":"DSCOM1200009","FicheroPDF":"DSCOM1200009A.pdf","FicheroXNL":"DSCOM1200009A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200009A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200009A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200009","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200009\\Sumario.pdf"},{"PublicacionId":"7014b807-8014-4ca1-8483-24e08dadf122","NumeroserieId":715362,"Legislatura":12,"NumeroPublicacion":8,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1219","Organo":"Comisión de Agricultura, Ganadería, Medio Rural y Política Ambiental","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 8/12","CabeceraLarga":"DS(C) n. 8/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 8/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00008","ReferenciaNueva":"DSCOM1200008","Referencia":"DSCOM1200008","FicheroPDF":"DSCOM1200008A.pdf","FicheroXNL":"DSCOM1200008A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200008A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200008A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200008","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200008\\Sumario.pdf"},{"PublicacionId":"ca538819-1830-4c01-ab0f-0d6dbc48f703","NumeroserieId":715361,"Legislatura":12,"NumeroPublicacion":7,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1218","Organo":"Comisión de Movilidad, Transformación Digital e Inteligencia Artificial","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 7/12","CabeceraLarga":"DS(C) n. 7/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 7/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00007","ReferenciaNueva":"DSCOM1200007","Referencia":"DSCOM1200007","FicheroPDF":"DSCOM1200007A.pdf","FicheroXNL":"DSCOM1200007A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200007A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200007A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200007","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200007\\Sumario.pdf"},{"PublicacionId":"d45db05e-0c0d-42ab-860f-dceecb21290c","NumeroserieId":715360,"Legislatura":12,"NumeroPublicacion":6,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1217","Organo":"Comisión de Medio Ambiente y Energía","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 6/12","CabeceraLarga":"DS(C) n. 6/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 6/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00006","ReferenciaNueva":"DSCOM1200006","Referencia":"DSCOM1200006","FicheroPDF":"DSCOM1200006A.pdf","FicheroXNL":"DSCOM1200006A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200006A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200006A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200006","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200006\\Sumario.pdf"},{"PublicacionId":"b77589ad-d258-415a-a60b-694f533fe0f0","NumeroserieId":715359,"Legislatura":12,"NumeroPublicacion":5,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1216","Organo":"Comisión de Desregulación, Familia y Ayudas Sociales","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 5/12","CabeceraLarga":"DS(C) n. 5/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 5/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00005","ReferenciaNueva":"DSCOM1200005","Referencia":"DSCOM1200005","FicheroPDF":"DSCOM1200005A.pdf","FicheroXNL":"DSCOM1200005A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200005A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200005A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200005","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200005\\Sumario.pdf"},{"PublicacionId":"3129b06b-e6d3-4a00-afc1-af3b12f1b770","NumeroserieId":715358,"Legislatura":12,"NumeroPublicacion":4,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1215","Organo":"Comisión de Industria, Universidades, Empleo y Comercio","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 4/12","CabeceraLarga":"DS(C) n. 4/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 4/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00004","ReferenciaNueva":"DSCOM1200004","Referencia":"DSCOM1200004","FicheroPDF":"DSCOM1200004A.pdf","FicheroXNL":"DSCOM1200004A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200004A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200004A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200004","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200004\\Sumario.pdf"},{"PublicacionId":"b48042fd-c8fe-412b-8cdf-75406a6a38a4","NumeroserieId":715357,"Legislatura":12,"NumeroPublicacion":3,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1214","Organo":"Comisión de Economía y Hacienda","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 3/12","CabeceraLarga":"DS(C) n. 3/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 3/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00003","ReferenciaNueva":"DSCOM1200003","Referencia":"DSCOM1200003","FicheroPDF":"DSCOM1200003A.pdf","FicheroXNL":"DSCOM1200003A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200003A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200003A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200003","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200003\\Sumario.pdf"},{"PublicacionId":"e685ad39-b370-4c70-a456-3d4fdf79fece","NumeroserieId":715356,"Legislatura":12,"NumeroPublicacion":2,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":4,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1213","Organo":"Comisión de la Presidencia","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 2/12","CabeceraLarga":"DS(C) n. 2/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 2/12 del 26/6/2026. Págs. 1 a 4","Paginas":" Págs. 1 a 4","ReferenciaAntigua":"DSCOM12L00002","ReferenciaNueva":"DSCOM1200002","Referencia":"DSCOM1200002","FicheroPDF":"DSCOM1200002A.pdf","FicheroXNL":"DSCOM1200002A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200002A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200002A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200002","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200002\\Sumario.pdf"},{"PublicacionId":"b12b22d2-9566-433c-a535-3437ac40550e","NumeroserieId":715355,"Legislatura":12,"NumeroPublicacion":1,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(C)","PrimeraPagina":1,"UltimaPagina":5,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Constitución y Elección de la Mesa de la Comisión","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1212","Organo":"Comisión del Estatuto","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(C) n. 1/12","CabeceraLarga":"DS(C) n. 1/12 del 26/6/2026","CabeceraCompleta":"DS(C) n. 1/12 del 26/6/2026. Págs. 1 a 5","Paginas":" Págs. 1 a 5","ReferenciaAntigua":"DSCOM12L00001","ReferenciaNueva":"DSCOM1200001","Referencia":"DSCOM1200001","FicheroPDF":"DSCOM1200001A.pdf","FicheroXNL":"DSCOM1200001A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión de Comisión","NombreSerieCorto":"Diario de Comisión","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200001A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM\\12L\\DSCOM1200001A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/","NombreFicheroPublicacion":"DSCOM1200001","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM1200001\\Sumario.pdf"},{"PublicacionId":"860ef9bd-d468-4f01-a08b-d1f502f7e45c","NumeroserieId":615373,"Legislatura":12,"NumeroPublicacion":1,"FechaPublicacion":"\/Date(1782424800000)\/","SeriePublicacion":"DS(DP)","PrimeraPagina":1,"UltimaPagina":11,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesión constitutiva XII Legislatura","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1204","Organo":"Diputación Permanente","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(DP) n. 1/12","CabeceraLarga":"DS(DP) n. 1/12 del 26/6/2026","CabeceraCompleta":"DS(DP) n. 1/12 del 26/6/2026. Págs. 1 a 11","Paginas":" Págs. 1 a 11","ReferenciaAntigua":"DSDIP12L00001","ReferenciaNueva":"DSDIP1200001","Referencia":"DSDIP1200001","FicheroPDF":"DSDIP1200001A.pdf","FicheroXNL":"DSDIP1200001A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesion de la Diputación Permanente","NombreSerieCorto":"Diario de Diputación Permanente","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/DIP\\12L\\DSDIP1200001A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/DIP\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/DIP\\12L\\DSDIP1200001A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/DIP/12L/","NombreFicheroPublicacion":"DSDIP1200001","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/DIP/12L/DSDIP1200001\\Sumario.pdf"},{"PublicacionId":"ceb3ae1d-4c06-4b07-8ac9-f3de7f303c16","NumeroserieId":815350,"Legislatura":12,"NumeroPublicacion":2,"FechaPublicacion":"\/Date(1780956000000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":93,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Debate Investidura del Candidato a la Presidencia de la Junta de CyL","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 2/12","CabeceraLarga":"DS(P) n. 2/12 del 9/6/2026","CabeceraCompleta":"DS(P) n. 2/12 del 9/6/2026. Págs. 1 a 93","Paginas":" Págs. 1 a 93","ReferenciaAntigua":"DSPLN12L00002","ReferenciaNueva":"DSPLN1200002","Referencia":"DSPLN1200002","FicheroPDF":"DSPLN1200002A.pdf","FicheroXNL":"DSPLN1200002A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200002A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200002A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200002","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200002\\Sumario.pdf"},{"PublicacionId":"dd1f1ad4-6add-4f77-a76a-cdbedea49d79","NumeroserieId":815334,"Legislatura":12,"NumeroPublicacion":1,"FechaPublicacion":"\/Date(1776117600000)\/","SeriePublicacion":"DS(P)","PrimeraPagina":1,"UltimaPagina":11,"PrimerDocumento":0,"Fasciculos":0,"TituloPublicacion":"","LineaODS":"","EventosEnPublicacion":"Sesión de Constitución de las Cortes de Castilla y León en la XII Legislatura","SumarioPublicacion":"","ODS":"","CodigoOrgano":"TS1203","Organo":"Pleno","Notas":"","Estado":0,"FechaPubBorrador":"\/Date(-62135596800000)\/","FechaPubPublicacion":"\/Date(-62135596800000)\/","Cabecera":"DS(P) n. 1/12","CabeceraLarga":"DS(P) n. 1/12 del 14/4/2026","CabeceraCompleta":"DS(P) n. 1/12 del 14/4/2026. Págs. 1 a 11","Paginas":" Págs. 1 a 11","ReferenciaAntigua":"DSPLN12L00001","ReferenciaNueva":"DSPLN1200001","Referencia":"DSPLN1200001","FicheroPDF":"DSPLN1200001A.pdf","FicheroXNL":"DSPLN1200001A.xml","FicheroPDFIndice":"#","NombreSerie":"Diario de Sesión Plenaria","NombreSerieCorto":"Diario de Sesión Plenaria","EnlacePDFCompleto":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200001A.pdf#view=fit\u0026messages=0","EnlacePDFIndice":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\##view=fit\u0026messages=0","EnlacePDF":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN\\12L\\DSPLN1200001A.pdf#view=fit\u0026messages=0","Borrador":"","BorradorFecha":"","URLPublicacion":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/","NombreFicheroPublicacion":"DSPLN1200001","Sumario":"https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/12L/DSPLN1200001\\Sumario.pdf"}];
+    var maxCVECheck = {"DSDIP-05":5,"DSCOM-10":479,"DSDIP-04":7,"DSDIP-07":4,"DSDIP-06":2,"DSDIP-08":6,"DSPLN-08":131,"DSPLN-04":98,"BOCCL-12":2360,"DSCOM-09":661,"BOCCL-11":16062,"DSCOM-08":566,"BOCCL-10":24138,"DSPLN-07":126,"BOCCL-07":18549,"DSDIP-09":3,"DSPLN-01":60,"DSPLN-11":131,"DSPLN-02":83,"DSPLN-12":14,"DSPLN-03":76,"DSPLN-05":93,"BOCCL-09":35222,"BOCCL-08":23388,"DSPLN-10":81,"DSDIP-01":1,"DSPLN-09":129,"DSCOM-07":672,"DSCOM-06":586,"DSCOM-05":441,"DSCOM-04":465,"DSDIP-11":3,"DSDIP-10":4,"DSDIP-03":4,"DSDIP-02":4,"DSDIP-12":1,"DSCOM-03":399,"DSPLN-06":104,"DSCOM-02":316,"DSCOM-12":81,"DSCOM-01":223,"DSCOM-11":673};
+</script>
+<script>
+    var regex = /(\w+)-(\d+)-(\d+)/;
+    function validateForm(event) {
+        var cve = document.getElementById('inputCve').value.trim()
+        var resultado = cve.match(regex);
+        var key = resultado[1]+ "-" + resultado[2].padStart(2, '0');
+        var label = document.getElementById('errorCVE');
+        if (maxCVECheck.hasOwnProperty(key)) {
+            numero = Number(resultado[3])
+            maxNumero = maxCVECheck[key]
+            if (numero < 1 || numero > maxNumero) {
+                label.innerText = "El código de verificación introducido no existe.";
+                label.style.color = "red";
+                label.style.fontSize = "20px";
+                label.disabled = false;
+                return false;
+            } else {
+                return true;
+            }
+        }
+        label.innerText = "Error interno.";
+        label.style.color = "red";
+        label.style.fontWeight = "bold";
+        label.style.fontSize = "20px";
+        input.disabled = false;
+        return false;
+    }
+
+    // Obtener el contenedor donde se pintarán los datos
+    var currentFecha = '';
+    // Función para convertir la fecha en milisegundos a un formato legible
+    function formatearFecha(fechaDotNet) {
+        const timestamp = parseInt(fechaDotNet.replace('/Date(', '').replace(')/', ''), 10);
+        const fecha = new Date(timestamp);  // Crear un objeto Date usando el timestamp
+        // Formatear la fecha como "DD/MM/YYYY"
+        const options = { year: 'numeric', month: '2-digit', day: '2-digit' };
+        return fecha.toLocaleDateString('es-ES', options);  // Cambia 'es-ES' por otro código de idioma si prefieres otro formato
+    }
+
+    // Obtener el contenedor donde se pintarán los datos
+    function changeData(serie, fecha) {
+        if (!serie) {
+            serie = 'TODAS';
+        }
+        document.getElementById('TODAS').classList.remove('active');
+        document.getElementById('DS(P)').classList.remove('active');
+        document.getElementById('DS(C)').classList.remove('active');
+        document.getElementById('DS(DP)').classList.remove('active');
+        document.getElementById(serie).className = 'active';
+        document.getElementById('LISTADO').innerHTML = '';
+        var filteredmodel = model;
+        if (serie != 'TODAS') {
+            filteredmodel = filteredmodel.filter(item => item.SeriePublicacion === serie);
+        }
+        if (fecha) {
+            if (fecha === currentFecha) {
+                currentFecha = ''
+            } else {
+                currentFecha=fecha;
+                const fechaFiltro = fecha.slice(6, 8) + '/' + fecha.slice(4, 6) + '/' + fecha.slice(0, 4);;
+                filteredmodel = filteredmodel.filter(item => formatearFecha(item.FechaPublicacion) === fechaFiltro);
+            }
+        }
+        filteredmodel.forEach(item => {
+            const fila = document.createElement('div');
+            fila.classList.add('cc_pub_Publicacion');
+            fila.classList.add('list-group-item');
+            fila.classList.add('panel-default-cortes');
+            var html = `
+                <div class="row">
+                    <div class="col-lg-1 col-md-2 col-sm-2 col-xs-3">
+                        <img class="img-responsive" src="/Content/img/Iconos/${item.SeriePublicacion}icon.png" style="padding-right: 8px; float:left;">
+                    </div>
+                    <div class="col-lg-11 col-md-10 col-sm-10 col-xs-9">
+            `;
+            if (item.Estado === 1) {
+                html = html + `
+                        <div class="cc_pub_BoletinCabecera titulo pull-left"><strong>${item.Cabecera}</strong></div>
+                        <div class="pull-left" style="border-radius: 3px; padding: 2px 18px; background-color:lightgrey; color:#000; margin-top: -5px;" data-toggle="tooltip" data-placement="top" title="Esta transcripción es un borrador. Su valor NO es definitivo"><strong>BORRADOR</strong></div>
+                        <br />
+                        <div class="cc_pub_Boletinfecha fecha">${formatearFecha(item.FechaPublicacion)}</div>
+                `;
+            } else {
+                html = html + `
+                        <div class="cc_pub_BoletinCabecera titulo"><strong>${item.Cabecera}</strong></div>
+                        <div class="cc_pub_Boletinfecha fecha">${formatearFecha(item.FechaPublicacion)}&nbsp;&nbsp;&nbsp;&nbsp;<i>${item.Paginas}</i></div>
+                `;
+            }
+            html = html + `
+                        <div class="cc_pub_PublicacionOrgano organo">${item.Organo}</div>
+                        <div class="cc_pub_BoletinTexto evento">${item.EventosEnPublicacion}</div>
+                        <img src="/Content/img/Iconos/pdficon.gif" class="pull-left" style="margin-top:10px; padding-top:5px;">
+                        <div style="padding-top:15px;">
+            `;
+            if (item.Estado === 1) {
+                html = html + `
+                            <a class="btn btn-default btn-sm" href="${item.EnlacePDF}" target="_blank" style="width:40%;">Versión Borrador PDF</a>
+                `;
+            } else {
+                html = html + `
+                            <a class="btn btn-default btn-sm" href="${item.EnlacePDF}" target="_blank" style="width:40%;">Versión PDF</a>
+                `;
+            }
+            html = html + `
+                        </div>
+            `;
+            if (item.Estado === 0) {
+                html = html + `
+                        <br />
+                        <img src="/Content/img/Iconos/txticon.gif" class="pull-left" style="margin-top:-15px;">
+                        <div style="margin-top:-15px;">
+                            <a class="btn btn-default btn-sm" style="width:40%;" href="/Publicaciones/TextoEntradaDiario?Legislatura=${item.Legislatura}&SeriePublicacion=${item.SeriePublicacion}&NumeroPublicacion=${item.NumeroPublicacion}">Versión TXT</a>
+                        </div>
+                `;
+            }
+            html = html + `
+                    </div>
+                </div><!-- row -->
+            `;
+            // Añadir el contenido al contenedor
+            fila.innerHTML = html;
+            document.getElementById('LISTADO').append(fila);
+        })
+    }
+
+    window.onload = function() {
+        var form = document.getElementById('formCve');
+        form.onsubmit = validateForm;
+        changeData('TODAS', '');
+    }
+
+    // Preparar las fechas para el calendario
+    var entries = []
+    var minDate = new Date()
+    var maxDate = new Date(1983,5,1)
+    model.forEach(x => {
+        let fecha = new Date(x.FechaPublicacion.match(/\d+/)[0] * 1)
+        if (fecha < minDate) {
+            minDate = fecha
+        }
+        if (fecha > maxDate) {
+            maxDate = fecha
+        }
+        let key = String(fecha.getDate()).padStart(2, '0') + "-" + String(fecha.getMonth() + 1).padStart(2, '0') + "-" + fecha.getFullYear()
+        //let value = "".concat("Legislatura=", x.Legislatura, "&SeriePublicacion=", x.SeriePublicacion, "&Fecha=").concat(fecha.getFullYear(), String(fecha.getMonth() + 1).padStart(2, '0'), String(fecha.getDate()).padStart(2, '0'))
+        let value = "".concat(fecha.getFullYear(), String(fecha.getMonth() + 1).padStart(2, '0'), String(fecha.getDate()).padStart(2, '0'))
+        entries[key]=value
+    })
+
+    $(function () {
+        $("#publishdatepicker").datepicker({
+            closeText: 'cerrar',
+            prevText: '<Anterior',
+            nextText: 'Siguiente>',
+            currentText: 'Hoy',
+            showAnim: 'slideDown',
+            showOn: 'both',
+            showOtherMonths: true,
+            showMonthAfterYear: false,
+            minDate: minDate,
+            maxDate: maxDate,
+            firstDay: 1,
+            changeMonth: true,
+            changeYear: true,
+            buttonImageOnly: 'true',
+            buttonImage: '../Content/img/Iconos/esfcalendario.png',
+            monthNames: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'],
+            monthNamesShort: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
+            dayNamesMin: ['D', 'L', 'M', 'X', 'J', 'V', 'S'],
+            dateFormat: 'dd-mm-yy',
+            onSelect: function (date) {
+                if (entries[date] !== undefined) {
+                    //location.href = "/RecursosInformacion/DiarioDeSesiones?" + entries[date]
+                    location.href = '#';
+                    changeData('', entries[date]);
+                } else {
+                    // Your CSS changes, just in case you still need them
+                    $('a.ui-state-default').removeClass('ui-state-highlight');
+                    $(this).addClass('ui-state-highlight');
+                }
+            },
+            beforeShowDay: function(date) {
+                var fecha = $.datepicker.formatDate('dd-mm-yy', date);
+                if (entries[fecha] === undefined) {
+                    return [false, 'redday', "Día sin publicación"];
+                } else {
+                    return [true, 'hasPublication', "Día con publicación"];
+                }
+            }
+        });
+        $.datepicker.setDefaults($.datepicker.regional["es"]);
+    });
+</script>
+
+<!-- FIN CVE
+    11-12-2024
+    -->
+
+
+<script>
+    $(document).ready(function () {
+        $('[data-toggle="tooltip"]').tooltip();
+    });
+</script>
+<div class="container">
+    <ol class="breadcrumb">
+        <li><a href="/Home/Inicio">Inicio</a></li>
+        <li><a href="/Actividad/Index">Actividad</a></li>
+        <li><a href="/RecursosInformacion/IndexRRII">Recursos de Información</a></li>
+        <li>Diario de Sesiones de las Cortes de Castilla y León</li>
+    </ol>
+</div><!-- container -->
+
+<div class="container">
+    <div class="row">
+        <div class="titulopagina">
+            <br />
+            <h1>Diario de Sesiones de las Cortes de Castilla y León</h1>
+        </div>
+    </div><!-- row -->
+    <!-- selector de legislaturas -->
+    <div class="row">
+        <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+            <br />
+            <ul class="nav navbar-btn pull-left">
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Legislaturas <b class="caret"></b></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="?Legislatura=12">XII Legislatura (2026-...)</a></li>
+                        <li><a href="?Legislatura=11">XI Legislatura (2022-2026)</a></li>
+                        <li><a href="?Legislatura=10">X Legislatura (2019-2022)</a></li>
+                        <li><a href="?Legislatura=9">IX Legislatura (2015-2019)</a></li>
+                        <li><a href="?Legislatura=8">VIII Legislatura (2011-2015)</a></li>
+                        <li><a href="?Legislatura=7">VII Legislatura (2007-2011)</a></li>
+                        <li><a href="?Legislatura=6">VI Legislatura (2003-2007)</a></li>
+                        <li><a href="?Legislatura=5">V Legislatura (1999-2003)</a></li>
+                        <li><a href="?Legislatura=4">IV Legislatura (1995-1999)</a></li>
+                        <li><a href="?Legislatura=3">III Legislatura (1991-1995)</a></li>
+                        <li><a href="?Legislatura=2">II Legislatura (1987-1991)</a></li>
+                        <li><a href="?Legislatura=1">I Legislatura (1983-1987)</a></li>
+                    </ul>
+                </li>
+            </ul><br /><br />
+            <!-- CVE
+            11-12-2024
+            -->
+            <div id="publishdatepicker"></div>
+            <div class="panel panel-default panel-default-cortes list-group">
+                <!-- enlace a BUSCADOR -->
+                <ul class="coolbotons">
+                    <li class="span3">
+                        <div class="coolboton">
+                            <div class="caption">
+                                <img src="/Content/img/Iconos/buscadordiariosccyl.png" class="pull-right">
+                                <p class="rotulosuperior">Buscador de</p>
+                                <p class="rotuloinferior">DIARIOS</p>
+                            </div>
+                            <div class="coolboton-pad">
+                                <p>Buscador del Diario de Sesiones de las Cortes de Castilla y León</p>
+                                <a class="btn btn-default" href="/RecursosInformacion/BuscadorDiarios">Buscar</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div><!-- panel-default list-group -->
+            <div class="panel panel-default panel-default-cortes list-group">
+                <!-- BUSQUEDA POR CVE -->
+                <ul class="coolbotons">
+                    <li class="span3">
+                        <div class="coolboton">
+                            <div class="caption">
+                                <img src="/Content/img/Iconos/buscadorboletinesccyl.png" class="pull-right">
+                                <p class="rotulosuperior">Buscador por </p>
+                                <p class="rotuloinferior">CVE</p>
+                            </div><!-- caption -->
+                            <div class="coolboton-pad">
+                                <form id="formCve" action="/Publicaciones/PublicacionCVE">
+                                    <label class="" for="inputCve">CVE: </label>
+                                    <input id="inputCve" name="cve" value="DSPLN-11-NNNNNN" type="text" class="input-validation-error form-control" pattern="^((BOCCL)|(DSPLN)|(DSCOM)|(DSDIP))-\d{2}-\d{6}$" />
+                                    <label id="errorCVE" for="inputCve" class="disabled"></label><br />
+                                    <Button id="submitCve" type="submit" Class="btn btn-default">Consultar</Button>
+                                </form>
+                            </div><!-- coolboton-pad -->
+                        </div><!-- coolboton -->
+                    </li>
+                </ul>
+            </div><!-- panel-default list-group -->
+            <br /><br />
+
+            <!-- FIN CVE
+    11-12-2024
+    -->
+
+            <img src="/Content/img/fotosrecurso/diarioLarge.jpg" class="thumbnail img-responsive hidden-xs hidden-sm hidden-md" alt="Foto, portada de un Diario de Sesiones" title="Ejemplo de Portada de un Diario de Sesiones" /> <br />
+        </div><!-- col-lg-4 -->
+        <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+            <div class="provincia">XII Legislatura</div>
+
+
+            <div Class="panel-default-cortestabs">
+                <ul Class="nav nav-pills nav-justified">
+                    <li id="TODAS" role="presentation"><a href="#" onclick="changeData('TODAS', currentFecha)">Todas</a></li>
+                    <li id="DS(P)" role="presentation"><a href="#" onclick="changeData('DS(P)', currentFecha)">DS Plenos</a></li>
+                    <li id="DS(C)" role="presentation"><a href="#" onclick="changeData('DS(C)', currentFecha)">DS Comisiones</a></li>
+                    <li id="DS(DP)" role="presentation"><a href="#" onclick="changeData('DS(DP)', currentFecha)">DS Diputación Permanente</a></li>
+                </ul>
+            </div>
+            <br />
+            <div id="LISTADO" class="list-group">
+            </div><!-- list group -->
+            <br />
+        </div>
+
+    </div><!-- row -->
+</div>
+
+<!-- FIN CVE
+           11-12-2024
+           -->
+
+    </section>
+
+    <!----------------------------------------------------------------------------------------------------------------------->
+
+<!-- PIE ccyl -->
+    <div class="container hidden-print">
+        <img src="/Content/img/Recurso/sedevectorccyl.jpg" style="margin-top:100px;" alt="Sede de las Cortes de Castilla y León">
+    </div>
+    <footer class="footer">
+
+        <div class="container">
+            <div class="row">
+                
+<div class="col-lg-4">
+    <!-- Primera columna -->
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">Contacto</h4>
+        </div><!-- panel-heading -->
+        <div class="panel-body">
+            <p><div class="glyphicon glyphicon-home" style="vertical-align:middle;"></div>&nbsp;&nbsp;Plaza de las Cortes de Castilla y León, 1<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;47015 Valladolid (España)
+            </p>
+            <p>
+                <div class="glyphicon glyphicon-earphone" style="vertical-align:middle;"></div>&nbsp;&nbsp;983 42 15 00
+            </p>
+            <p>
+                <div class="glyphicon glyphicon-globe" style="vertical-align:middle;"></div>&nbsp;&nbsp;<a href="/" target="_blank">www.ccyl.es</a>
+            </p>
+            <p>
+                <div class="glyphicon glyphicon-envelope" style="vertical-align:middle;"></div>&nbsp;&nbsp;<a href="/Transparencia/OficinaDeInformacion">Oficina de Información</a>
+            </p>
+            <p>
+                <div class="glyphicon glyphicon-tasks" style="vertical-align:middle;"></div>&nbsp;&nbsp;<a href="/Transparencia/Organigrama">Organigrama de las Cortes</a>
+            </p>
+        </div><!-- panel-body -->
+    </div><!-- panel-default -->
+</div><!-- col-log-4 -->
+                
+<div class="col-lg-4">
+    <!-- Segunda columna -->
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">Publicaciones Oficiales</h4>
+        </div><!-- panel-heading -->
+        <div class="panel-body">
+            <ul>
+                <li><a href="/Publicaciones/ultimoboletin">&#218;ltimo Bolet&#237;n</a></li>
+                <li><a href="/RecursosInformacion/BoletinOficial">Listado de Boletines</a></li>
+                <li><a href="/RecursosInformacion/DiarioDeSesiones?SeriePublicacion=DS(P)">Diario de Sesiones (Plenos)</a></li>
+                <li><a href="/RecursosInformacion/DiarioDeSesiones?SeriePublicacion=DS(C)">Diario de Sesiones (Comisiones)</a></li>
+                <li><a href="/RecursosInformacion/DiarioDeSesiones?SeriePublicacion=DS(DP)">Diario de Sesiones (Diputación Permanente)</a></li>
+            </ul>
+        </div><!-- panel-body -->
+    </div><!-- panel-default -->
+</div><!-- col-lg-4 -->
+                
+<div class="col-lg-4">
+    <!-- Tercera columna -->
+    <div class="panel panel-default">
+        <div class="panel-heading">
+            <h4 class="panel-title">Enlaces directos</h4>
+        </div><!-- panel-heading -->
+        <div class="panel-body">
+            <ul>
+                <li><a href="/Participa/VisitasParticipa">Visita la sede</a></li>
+                <li><a href="/Transparencia/OficinaDeInformacion">Oficina de información</a></li>
+                <li><a href="/Actividad/Emision">Emisión en directo</a></li>
+                <!-- <li><a href="~/Home/MapaSitio">Mapa del sitio</a></li> proximamente --> 
+                <li><a href="/Agenda/Semana">Agenda parlamentaria</a></li>
+                <!-- <li><a href="http://www2.ccyl.es" target="_blank">Anterior versión de la página web</a></li> --> 
+            </ul>
+        </div><!-- panel-body -->
+    </div><!-- panel-default -->
+</div><!-- col-lg-4 -->
+            </div><!-- row -->
+
+            <div class="row" style="border-top:solid thin #CCC; margin-top: 25px; padding-top: 15px;">
+
+                <div class="col-lg-3 col-md-3">
+                    
+    <a href="https://twitter.com/Cortes_CYL" target="_blank"><img src="/Content/img/iconos/iconotwitter.png" alt="Twitter"></a>&nbsp;
+    <a href="https://www.facebook.com/cortesdecastillayleon" target="_blank"><img src="/Content/img/iconos/iconofacebook.png" alt="Facebook"></a>&nbsp;
+    <a href="https://www.instagram.com/cortescastillayleon/" target="_blank"><img src="/Content/img/iconos/iconosrrss/instagram.png" alt="Instagram"></a>&nbsp;
+<a href="https://www.youtube.com/channel/UC8Y182dy_zQY27rE56l3rRw" target="_blank"><img src="/Content/img/iconos/iconoYouTube.png" alt="Youtube"></a>
+                </div><!-- col-lg-3 -->
+                <div class="col-lg-9 col-md-9 hidden-sm hidden-xs text-right">
+                    <h5 style="margin-top:0px; margin-bottom:0px;"><a href="/Home/AvisoLegal">Aviso Legal</a>&nbsp; &nbsp;| &nbsp; &nbsp;<a href="/Home/PoliticaPrivacidad">Pol&#237;tica de privacidad</a> &nbsp; &nbsp;| &nbsp; &nbsp;<a href="/Home/PoliticaCookies">Pol&#237;tica de cookies</a><br /></h5><small>© 2026 - Cortes de Castilla y Le&#243;n</small>
+                </div><!-- col-lg-9 -->
+                <div class="hidden-lg hidden-md hidden-xs col-sm-12">
+                    <br />
+                    <h5 style="margin-top:0px; margin-bottom:0px;"><a href="/Home/AvisoLegal">Aviso Legal</a>&nbsp; &nbsp;| &nbsp; &nbsp;<a href="/Home/PoliticaPrivacidad">Pol&#237;tica de privacidad</a> &nbsp; &nbsp;| &nbsp; &nbsp;<a href="/Home/PoliticaCookies">Pol&#237;tica de cookies</a><br /></h5><small>© 2026 - Cortes de Castilla y Le&#243;n</small>
+                </div>
+                <div class="hidden-lg hidden-md hidden-sm col-xs-12">
+                    <br />
+                    <small style="margin-top:0px; margin-bottom:0px;"><a href="/Home/AvisoLegal">Aviso Legal</a>&nbsp; | &nbsp;<a href="/Home/PoliticaPrivacidad">Pol&#237;tica de privacidad</a>&nbsp; | &nbsp;<a href="/Home/PoliticaCookies">Cookies</a><br /></small><small>© 2026 - Cortes de Castilla y Le&#243;n</small>
+                </div>
+            </div><!-- row -->
+        </div><!-- CONTAINER -->
+    </footer>
+    <script src="/bundles/bootstrap?v=-g7cxTWQV6ve_iRyKtg7LoBytQltgj_w8zTNeaLaBc41"></script>
+
+    
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'G-JJYMTJMFVJ', 'auto');
+        ga('send', 'pageview');
+
+    </script>
+</body>
+</html>

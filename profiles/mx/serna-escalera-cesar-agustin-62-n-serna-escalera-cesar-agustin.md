@@ -31,7 +31,7 @@ Every vote:
 | 19 Feb 2015 | A favor | PRI (at the vote) | De la Comisión de Igualdad de Género, con proyecto de decreto que reforma la fracción V del artículo 9o. y adiciona la fracción XII al artí… | sex-based rights, tier 2 |
 | 3 Dec 2014 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… | prostitution and trafficking, tier 1 |
 | 3 Dec 2014 | Ausente | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… | prostitution and trafficking, tier 1 |
-| 3 Dec 2014 | A favor | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: to approve the text “De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 3 Dec 2014 | A favor | PRI (at the vote) | De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones… · their vote meant: approving the decree amending the general law on human trafficking and victim protection, in general and in its unreserved articles (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

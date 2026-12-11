@@ -29,6 +29,11 @@
   "last": "2026-12-10",
   "reason": "<urlopen error [Errno 51] Network is unreachable>"
  },
+ "https://documents.parliament.qld.gov.au": {
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "reason": "504"
+ },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
   "last": "2026-11-22",
@@ -36,7 +41,7 @@
  },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
-  "last": "2026-12-05",
+  "last": "2026-12-11",
   "reason": "<urlopen error timed out>"
  },
  "https://sapl.al.ma.leg.br": {
@@ -98,6 +103,11 @@
   "first": "2026-11-21",
   "last": "2026-12-05",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
+ },
+ "https://www.legislation.act.gov.au": {
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "reason": "999"
  },
  "https://www.ntassembly.ca": {
   "first": "2026-12-09",

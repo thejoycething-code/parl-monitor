@@ -11,11 +11,12 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-11-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PAN (first 1 September 2013, last 28 November 2013).
+- Recorded at votes in the store: PAN (first 17 July 2013, last 28 November 2013).
 
 ## Votes on our ground (1)
 

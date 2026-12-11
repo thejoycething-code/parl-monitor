@@ -3413,7 +3413,9 @@ us-ma-sen:
   name: Massachusetts Senate
   status: manual
   route: attached-file
-  host: malegislature.gov Events archive
+  fetch: us-floor-video
+  host: malegislature.gov, whose session pages name each MP4 (Azure); the list is read through GitHub (US only,
+    src/us_relay.py), the MP4 directly; heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: Massachusetts Senate'
   post_credit: 'Video: Massachusetts Senate'
   logo: true
@@ -3423,7 +3425,9 @@ us-ma-house:
   name: Massachusetts House
   status: manual
   route: attached-file
-  host: malegislature.gov Events archive (sessions in numbered video parts, back to 2007)
+  fetch: us-floor-video
+  host: malegislature.gov, whose session pages name each MP4 (Azure); the list is read through GitHub (US only,
+    src/us_relay.py), the MP4 directly; heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: Massachusetts House'
   post_credit: 'Video: Massachusetts House'
   logo: true
@@ -3553,7 +3557,11 @@ us-ne:
   name: Nebraska Legislature (unicameral)
   status: manual
   route: attached-file
-  host: Nebraska Public Media (nebraskapublicmedia.org) live and archive
+  fetch: us-floor-video
+  advocacy: banned
+  advocacy_quote: 'its media "should not be used for commercial or political purposes"'
+  host: the Legislature's own archive (video.legislature.ne.gov); the list is read through GitHub (US only,
+    src/us_relay.py), the HLS (CloudFront) directly; heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: Nebraska Legislature (unicameral)'
   post_credit: 'Video: Nebraska Legislature (unicameral)'
   logo: true
@@ -3617,7 +3625,9 @@ us-nj-sen:
   name: New Jersey Senate
   status: manual
   route: attached-file
-  host: as Assembly
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey Senate'
   post_credit: 'Video: New Jersey Senate'
   logo: true
@@ -3627,7 +3637,9 @@ us-nj-house:
   name: New Jersey House
   status: manual
   route: attached-file
-  host: its own site
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey House'
   post_credit: 'Video: New Jersey House'
   logo: true
@@ -3637,7 +3649,9 @@ us-nj-asm:
   name: New Jersey General Assembly
   status: manual
   route: attached-file
-  host: njleg.state.nj.us media archive (unverified)
+  fetch: us-floor-video
+  host: njleg.state.nj.us's own list and Wowza recordings, both US only and read through GitHub
+    (src/us_relay.py); heard on the Mini on request (src/us_floor_video.py)
   credit: 'Source: New Jersey General Assembly'
   post_credit: 'Video: New Jersey General Assembly'
   logo: true
