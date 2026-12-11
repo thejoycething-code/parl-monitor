@@ -334,7 +334,10 @@ VOTES = [
          # copies of its vote pages, 2009 to 2024 (11 December 2026; some 2,600).
          + (Period("senado-archive", "2009-01-01", "",
                    ("tools/cl_senate_wayback.py", "--budget-seconds", B), 2700,
-                   hosts=("web.archive.org", "datos.bcn.cl")),),
+                   hosts=("web.archive.org", "datos.bcn.cl")),
+            # 11 December 2026: the votes of 2022-26 kept under a printed name.
+            Period("senado-names", "2022-12-13", "2026-12-11",
+                   ("tools/cl_senate_wayback.py", "--relink"), 3, hosts=("datos.bcn.cl",)),),
          hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
     Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
          "2009-07-31",

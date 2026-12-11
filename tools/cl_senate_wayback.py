@@ -245,6 +245,37 @@ def store_page(conn, vid, v, mandates, spells, tax, today):
     return "ok", clr.on_our_ground(areas), lost
 
 
+def relink(conn, mandates, spells):
+    """Votes kept under a printed name ('S-?longton h., andres'), given to the
+    senator that name now matches among those sitting that day: until December
+    2026 the weekly sometimes read a list without the 2026 intake. Where the
+    vote already holds that senator the printed row is left as it is: a vote
+    row is never deleted. Returns (moved, already held, names left)."""
+    moved = held = 0
+    left = set()
+    rows = conn.execute(
+        "SELECT v.division_key, v.member_key, d.date, m.name FROM cl_votes v "
+        "JOIN cl_divisions d ON d.division_key=v.division_key "
+        "JOIN cl_members m ON m.member_key=v.member_key "
+        "WHERE d.chamber='senado' AND v.member_key LIKE 'S-?%'").fetchall()
+    for key, old, date, name in rows:
+        m = resolve(sitting_on(mandates, date), name)
+        if not m:
+            left.add(name)
+            continue
+        if conn.execute("SELECT 1 FROM cl_votes WHERE division_key=? AND member_key=?",
+                        (key, m["member_key"])).fetchone():
+            held += 1
+            continue
+        add_member(conn, m, date)
+        conn.execute("UPDATE cl_votes SET member_key=?, party=? WHERE division_key=? "
+                     "AND member_key=?",
+                     (m["member_key"], party_on(conn, spells, m, date), key, old))
+        moved += 1
+    conn.commit()
+    return moved, held, sorted(left)
+
+
 def fetch(client, vid, captures):
     """The newest capture that carries a vote, parsed; None when none does."""
     last = None
@@ -262,6 +293,22 @@ def fetch(client, vid, captures):
     return None
 
 
+def read_mandates(conn, client, today, log=print):
+    """(mandates, party spells) from the BCN, or None: without them every name
+    would be unmatched."""
+    try:
+        mandates = parse_mandates(json.loads(client.get_text(
+            clr.BCN_SPARQL.format(urllib.parse.quote(MANDATES)), FEED, "bcn-mandates")))
+        spells, _ = parties.parse(json.loads(client.get_text(
+            parties.SPARQL.format(urllib.parse.quote(parties.QUERY)), FEED, "bcn-militancias")))
+    except (FetchError, ValueError) as exc:
+        clr._gap(conn, today, "BCN mandates: {0}".format(str(exc)[:120]))
+        conn.commit()
+        log("  [gap] the BCN's mandates: {0}".format(str(exc)[:120]))
+        return None
+    return mandates, spells
+
+
 def run(conn, client, today, budget, max_pages=MAX_PAGES, log=print):
     listing = {}
     for prefix in PREFIXES:
@@ -275,16 +322,10 @@ def run(conn, client, today, budget, max_pages=MAX_PAGES, log=print):
             log("  [gap] the archive's index: {0}".format(str(exc)[:120]))
     if not listing:
         return None
-    try:
-        mandates = parse_mandates(json.loads(client.get_text(
-            clr.BCN_SPARQL.format(urllib.parse.quote(MANDATES)), FEED, "bcn-mandates")))
-        spells, _ = parties.parse(json.loads(client.get_text(
-            parties.SPARQL.format(urllib.parse.quote(parties.QUERY)), FEED, "bcn-militancias")))
-    except (FetchError, ValueError) as exc:
-        clr._gap(conn, today, "BCN mandates: {0}".format(str(exc)[:120]))
-        conn.commit()
-        log("  [gap] the BCN's mandates: {0}".format(str(exc)[:120]))
-        return None                     # without them every name would be unmatched
+    read = read_mandates(conn, client, today, log)
+    if read is None:
+        return None
+    mandates, spells = read
     have = {int(k[len("senado-v"):]) for (k,) in conn.execute(
         "SELECT division_key FROM cl_divisions WHERE division_key LIKE 'senado-v%'")}
     todo = sorted(set(listing) - have, reverse=True)
@@ -318,6 +359,8 @@ def run(conn, client, today, budget, max_pages=MAX_PAGES, log=print):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--relink", action="store_true",
+                    help="only give votes kept under a printed name to their senator")
     ap.add_argument("--max-pages", type=int, default=MAX_PAGES)
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -326,6 +369,15 @@ def main(argv=None):
     client.set_host_throttle("web.archive.org", THROTTLE_S)
     client.set_host_throttle(parties.HOST, parties.CRAWL_DELAY_S)
     conn = cl_store.ensure_schema(db.init_db(db.connect(args.db)))
+    if args.relink:
+        read = read_mandates(conn, GuardedClient(client, FEED), datetime.date.today().isoformat())
+        if read is not None:
+            moved, held, left = relink(conn, *read)
+            print("cl-senate-wayback: {0} vote(s) moved from a printed name to the senator; {1} "
+                  "left, the vote holding that senator already; {2} name(s) matched to none{3}"
+                  .format(moved, held, len(left), ": " + "; ".join(left) if left else ""))
+        conn.close()
+        return GAPS_EXIT if read is None else 0
     st = run(conn, GuardedClient(client, FEED), datetime.date.today().isoformat(),
              drain.Budget(args.budget_seconds), args.max_pages)
     conn.close()
