@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 267617532,
+      "bytes": 267837601,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -6372,11 +6372,11 @@
         "pe-chamber",
         "pl-chamber"
       ],
-      "files": 5213,
-      "parts": 7,
+      "files": 5253,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-12T04:20:38Z",
-      "sha256": "20cfaf5fd19d4c64aa891f7bf941d005dff258eceea08c19613b5ca2b9ff202d"
+      "published_utc": "2026-12-12T05:37:19Z",
+      "sha256": "6a702bc719acd059d5a9e63893318238db972e6075fd1b4d002f1bc369c0f75e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
