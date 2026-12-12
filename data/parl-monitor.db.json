@@ -4,12 +4,12 @@
   "bytes": 7993372672,
   "form": "shards",
   "gz_bytes": 182219985,
-  "gz_total_bytes": 1585892419,
-  "manifest_sha256": "f8c0bd23ddfd95f0a67919cfe7b559406f7205cb6b347438e9b1970ab1d71325",
+  "gz_total_bytes": 1585892754,
+  "manifest_sha256": "686ec3df97706fa24ed9730626b792487b3152ddf4a9bc1703aac3f97765fd41",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-12T17:32:21Z",
-  "sha256": "09f29139e0ab64a0fadbd1d07ac000806bc303fbc9c2bf9f4bcf5301bc0d5392",
+  "published_utc": "2026-12-12T18:32:11Z",
+  "sha256": "65561089508973324a69d80204b429be73c9b928167fbaf33633f90deaff3d9c",
   "shards": {
     "ar": {
       "asset": "store-ar-c6341ccdc900a84c.db.gz",
@@ -243,11 +243,11 @@
       "sha256": "f76db377827c9abf9ecd1dcdcf51e5be2be193c571585bb4fab6dbef4b5c2004"
     },
     "pa": {
-      "asset": "store-pa-99e28ae98cb191c5.db.gz",
+      "asset": "store-pa-647767796c04257a.db.gz",
       "bytes": 3985408,
-      "gz_bytes": 709657,
-      "gz_sha256": "99e28ae98cb191c5fd87b82f49ef8e4333b90331b24c39e458d33aad88debc56",
-      "sha256": "2241fdfddfdd3f4e8645fc63ee2904386a551c3d5b376af9d469ce68af9c49df"
+      "gz_bytes": 709975,
+      "gz_sha256": "647767796c04257acebe208e60d5b5fc432923cc8fd5d8d4f128262ad980b4d6",
+      "sha256": "d6cba0e8506ca31338bfb19f8caf02733d63a6c57c6afba4ddfd9e88afe509c1"
     },
     "pe": {
       "asset": "store-pe-9e0eb39806ed57f2.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "fb300aee908afc3550e826c31023a3aa1b49c03bfe0abb86f5ac5d0766e8754f"
     },
     "runs": {
-      "asset": "store-runs-a2723de0e55a281e.db.gz",
+      "asset": "store-runs-964731409ffde96e.db.gz",
       "bytes": 147456,
-      "gz_bytes": 45705,
-      "gz_sha256": "a2723de0e55a281ed613199aeddfa300928f8a6f7b3a1621536b13df661936b0",
-      "sha256": "bd6fe1c08735db4142489e20cddf990dfccb99577ea36c628780079178fcb099"
+      "gz_bytes": 45722,
+      "gz_sha256": "964731409ffde96e64b567ce5c692d0059b154424ce014d465d27a6838adb032",
+      "sha256": "b0db2e3b9f3461b0c8846cde70d5889d703329d5f900d5dc523d29696603ec64"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "e9ca0d2de7d93ed9f62db9ed6046e0e690be41e87c0ff2af2a6c9aecdb8ffab0",
+  "store_sha": "d4f12f122140947fd3d84e46051ae45cebef5e819645d83f2c18cea5dcbc8271",
   "tables": {
-    "_delta_applied": 987,
+    "_delta_applied": 988,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6353,
@@ -853,7 +853,7 @@
     "opposition_items": 52,
     "pa_agenda": 34,
     "pa_agenda_items": 5772,
-    "pa_bill_stages": 642,
+    "pa_bill_stages": 655,
     "pa_bills": 951,
     "pa_members": 71,
     "pa_tallies": 3091,
