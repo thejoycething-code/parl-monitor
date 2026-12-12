@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 20206255,
+      "bytes": 21282614,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -6366,11 +6366,11 @@
         "member-service",
         "mx-senate"
       ],
-      "files": 1502,
-      "parts": 5,
+      "files": 1599,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-12T03:31:10Z",
-      "sha256": "931cbf96c535ae743fbd7595e19c502fe49ff61420963d2732f669d5cd058a5e"
+      "published_utc": "2026-12-12T03:54:56Z",
+      "sha256": "f75e7e8e251bfb7942836f43eeb136a0d3a3ec8d37f055f3eaa698464b94ced7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
