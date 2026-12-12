@@ -168,62 +168,6 @@
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
   },
-  "dr2c:despacho/13588-2026-1191644603": {
-   "body": "Presidência do Conselho de Ministros - Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13588-2026-1191644603",
-   "doc_type": "regulation",
-   "published": "2026-11-06",
-   "refs": [],
-   "seen": "2026-11-06",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Designa Mafalda Dias Lomba como técnica especialista do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "title": "Despacho n.º 13588/2026: Designa Mafalda Dias Lomba como técnica especialista do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13588-2026-1191644603"
-  },
-  "dr2c:despacho/13590-2026-1191644608": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13590-2026-1191644608",
-   "doc_type": "regulation",
-   "published": "2026-11-06",
-   "refs": [],
-   "seen": "2026-11-06",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete da Secretária de Estado dos Negócios Estrangeiros e da Cooperação Cessão de funções, a seu pedido, do adjunto Miguel Freire de Figueiredo.",
-   "title": "Despacho n.º 13590/2026: Negócios Estrangeiros - Gabinete da Secretária de Estado dos Negócios Estrangeiros e da Cooperação Cessão de funções, a seu pedido, do adjunto Miguel Freire de Figueiredo.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13590-2026-1191644608"
-  },
-  "dr2c:despacho/13591-2026-1191644610": {
-   "body": "Negócios Estrangeiros - Secretaria-Geral",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13591-2026-1191644610",
-   "doc_type": "regulation",
-   "published": "2026-11-06",
-   "refs": [],
-   "seen": "2026-11-06",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Designação da técnica superior do mapa de pessoal da Direção-Geral de Energia e Geologia do Ministério do Ambiente e Energia, Ana Maria Rodrigues da Cunha para, em regime de substituição, exercer o cargo de chefe de divisão de Política Económica e Financeira da Direção de Serviços das Questões Económicas e Financeiras da Direção-Geral dos Assuntos Europeus do Ministério dos Negócios Estrangeiros.",
-   "title": "Despacho n.º 13591/2026: Designação da técnica superior do mapa de pessoal da Direção-Geral de Energia e Geologia do Ministério do Ambiente e Energia, Ana Maria Rodrigues da Cunha para, em regime de substituição, exercer o cargo de chefe de divisão de Política Económica e Financeira da Direção de Serviços das Questões Económicas e Financeiras da Direção-Geral dos Assuntos Europeus do Ministério dos Negócios Estrangeiros.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13591-2026-1191644610"
-  },
-  "dr2c:despacho/13592-2026-1191644611": {
-   "body": "Negócios Estrangeiros - Secretaria-Geral",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13592-2026-1191644611",
-   "doc_type": "regulation",
-   "published": "2026-11-06",
-   "refs": [],
-   "seen": "2026-11-06",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Renovação, pelo período de três anos, da comissão de serviço do especialista de sistemas e tecnologias de informação do mapa de pessoal do Ministério dos Negócios Estrangeiros, Diogo dos Santos Remédios, para exercer o cargo de chefe da Divisão de Tecnologias de Informação da Direção de Serviços de Cifra e Informática da Secretaria-Geral do Ministério dos Negócios Estrangeiros.",
-   "title": "Despacho n.º 13592/2026: Renovação, pelo período de três anos, da comissão de serviço do especialista de sistemas e tecnologias de informação do mapa de pessoal do Ministério dos Negócios Estrangeiros, Diogo dos Santos Remédios, para exercer o cargo de chefe da Divisão de Tecnologias de Informação da Direção de Serviços de Cifra e Informática da Secretaria-Geral do Ministério dos Negócios Estrangeiros.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13592-2026-1191644611"
-  },
   "dr2c:despacho/13659-2026-1192158501": {
    "body": "Presidência do Conselho de Ministros - Autoridade de Gestão do Programa do Fundo para o Asilo, a Migração e a Integração 2030",
    "closing_date": null,
@@ -702,5 +646,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
