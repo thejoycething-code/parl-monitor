@@ -13,12 +13,12 @@ Spain. From the parliamentary monitor's store; positions are as the record gives
 
 Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
-## Votes on our ground (394)
+## Votes on our ground (395)
 
-Recorded positions (394): “No” 252, “Sí” 130, “Abstención” 10, “No vota” 2.
-By area (every vote): abortion: “No” 48, “Sí” 27, “Abstención” 2; assisted dying: “Sí” 12, “No” 11; sex-based rights: “No” 151, “Sí” 56, “Abstención” 1, “No vota” 1; parental rights and education: “No” 1, “Sí” 1; free speech and civil liberties: “No” 28, “Sí” 23, “Abstención” 7; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 5, “No” 2; prostitution and trafficking: “No” 11, “Sí” 5, “No vota” 1; organ donation: “Sí” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 382 vote(s): with their party's majority 382, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 7, against us 13 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (395): “No” 252, “Sí” 131, “Abstención” 10, “No vota” 2.
+By area (every vote): abortion: “No” 48, “Sí” 27, “Abstención” 2; assisted dying: “Sí” 12, “No” 11; sex-based rights: “No” 151, “Sí” 57, “Abstención” 1, “No vota” 1; parental rights and education: “No” 1, “Sí” 1; free speech and civil liberties: “No” 28, “Sí” 23, “Abstención” 7; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 5, “No” 2; prostitution and trafficking: “No” 11, “Sí” 5, “No vota” 1; organ donation: “Sí” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 383, against it 0.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 9, against us 16 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 22 Dec 2022 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmienda 249. Proyecto de Ley para la igualdad real y efectiva de las personas…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=22/12/2022) · their vote meant: no voted against adopting amendment 249, leaving the bill's text as it stood (read by the free session judge) | sex-based rights, tier 1 |
 | 22 Dec 2022 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmienda 250. Proyecto de Ley para la igualdad real y efectiva de las personas…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=22/12/2022) · their vote meant: no voted against adopting amendment 250, leaving the bill's text as it stood (read by the free session judge) | sex-based rights, tier 1 |
 
-374 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

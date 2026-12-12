@@ -37,7 +37,7 @@ Group spells, as the source dates them: Grupo Parlamentario Podemos-En Comú Pod
 Recorded positions (492): “No” 259, “Sí” 195, “Abstención” 36, “No vota” 2.
 By area (every vote): abortion: “No” 35, “Sí” 27, “Abstención” 1; assisted dying: “No” 13, “Sí” 13, “No vota” 1; gender medicine and children: “Sí” 1; conversion practices: “No” 5, “Sí” 5; sex-based rights: “No” 165, “Sí” 111, “Abstención” 15, “No vota” 1; parental rights and education: “Abstención” 15, “No” 4, “Sí” 2; free speech and civil liberties: “Sí” 24, “No” 20, “Abstención” 2; religious freedom: “Sí” 3, “No” 2, “Abstención” 1; marriage and family: “Sí” 14, “No” 7, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 33, “Sí” 17, “Abstención” 2; organ donation: “Sí” 3, “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 454 vote(s): with their party's majority 454, against it 0.
-With us or against us, on the 57 recorded vote(s) with a verdict: with us 17, against us 40 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 66 recorded vote(s) with a verdict: with us 22, against us 44 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 280182518,
+      "bytes": 302223372,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -6368,7 +6368,17 @@
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
+        "es-agenda",
+        "es-govdocs",
+        "es-ministers",
+        "es-pq-answers",
+        "es-regional-agenda",
+        "es-regions",
+        "es-rollcalls",
         "es-senado",
+        "esr-chamber",
+        "esr-members",
+        "esr-questions",
         "fr-chamber",
         "fr-rollcalls",
         "gt-rollcalls",
@@ -6416,11 +6426,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 5972,
-      "parts": 3,
+      "files": 6274,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-12T09:08:30Z",
-      "sha256": "25c8e0dfc9e99e9745fc5fb1f6c22eaba4cf98989e2171d842bbffe4a4aca450"
+      "published_utc": "2026-12-12T09:17:27Z",
+      "sha256": "c4261e95261545a4353a3fae103847c2afd1e5dd41a0fa109b5c67078e17fcaf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

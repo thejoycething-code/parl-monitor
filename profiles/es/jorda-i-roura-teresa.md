@@ -38,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario de IU, ICV-EUiA, CHA
 Recorded positions (234): “Sí” 116, “No” 57, “No vota” 41, “Abstención” 20.
 By area (every vote): abortion: “Sí” 13, “No vota” 11, “No” 3; assisted dying: “Sí” 6, “Abstención” 1; gender medicine and children: “Sí” 1; conversion practices: “No” 5, “Sí” 5; sex-based rights: “Sí” 45, “No vota” 22, “No” 19, “Abstención” 6; parental rights and education: “Sí” 11, “No” 6, “Abstención” 2, “No vota” 1; free speech and civil liberties: “Sí” 30, “No” 18, “Abstención” 5, “No vota” 4; religious freedom: “Abstención” 3, “Sí” 3, “No” 1; marriage and family: “Sí” 12, “No” 7, “Abstención” 2, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 5, “Sí” 2, “Abstención” 1, “No vota” 1; organ donation: “Sí” 2, “No” 1, “No vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 126, against it 0.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 4, against us 27 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 10, against us 30 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

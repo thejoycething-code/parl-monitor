@@ -34,7 +34,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (4 Decemb
 Recorded positions (377): “No” 269, “Sí” 92, “Abstención” 16.
 By area (every vote): abortion: “No” 41, “Sí” 17; assisted dying: “No” 12, “Sí” 9; conversion practices: “Sí” 1; sex-based rights: “No” 182, “Sí” 42, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No” 17, “Sí” 12; religious freedom: “Sí” 1; marriage and family: “Sí” 6, “No” 3; prostitution and trafficking: “No” 39, “Sí” 9; organ donation: “Sí” 3, “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 361 vote(s): with their party's majority 361, against it 0.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 10, against us 18 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 10, against us 20 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

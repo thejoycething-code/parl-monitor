@@ -38,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Catalán (Democràci
 Recorded positions (492): “Sí” 212, “No” 151, “Abstención” 89, “No vota” 40.
 By area (every vote): abortion: “Sí” 32, “No” 13, “Abstención” 10, “No vota” 8; assisted dying: “Sí” 12, “No” 7, “Abstención” 6, “No vota” 2; gender medicine and children: “Sí” 1; conversion practices: “Sí” 5, “No” 3, “Abstención” 2; sex-based rights: “Sí” 125, “No” 95, “Abstención” 62, “No vota” 10; parental rights and education: “Sí” 8, “No” 7, “Abstención” 5, “No vota” 1; free speech and civil liberties: “Sí” 20, “No” 13, “No vota” 10, “Abstención” 3; religious freedom: “Sí” 4, “Abstención” 1, “No” 1; marriage and family: “Sí” 12, “No” 6, “No vota” 3, “Abstención” 1; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “Sí” 19, “No” 15, “Abstención” 13, “No vota” 5; organ donation: “No vota” 2, “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 305 vote(s): with their party's majority 298, against it 7.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 13, against us 38 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 58 recorded vote(s) with a verdict: with us 17, against us 41 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

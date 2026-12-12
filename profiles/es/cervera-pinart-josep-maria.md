@@ -31,13 +31,13 @@ Group spells, as the source dates them: Grupo Parlamentario Junts per Catalunya 
 
 ## Party history
 
-- Recorded at votes in the store: GJxCAT (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GPN (first 23 September 2020, last 19 April 2023); GJxCAT (first 19 September 2023, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (95)
 
-Recorded positions (91): “No” 38, “Sí” 37, “Abstención” 14, “No vota” 2.
-By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 1, “Sí” 1; conversion practices: “Sí” 5, “No” 3, “Abstención” 2; sex-based rights: “No” 15, “Sí” 13, “Abstención” 7; parental rights and education: “Sí” 8, “Abstención” 5, “No” 5; free speech and civil liberties: “No” 7, “Sí” 6, “Abstención” 1, “No vota” 1; religious freedom: “Abstención” 1, “No” 1, “Sí” 1; marriage and family: “Sí” 8, “No” 5, “No vota” 1; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “No” 5, “Sí” 2; organ donation: “No” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 75, against it 0.
+Recorded positions (95): “Sí” 39, “No” 38, “Abstención” 15, “No vota” 3.
+By area (every vote): abortion: “No” 2, “Sí” 2, “No vota” 1; assisted dying: “No” 1, “Sí” 1; conversion practices: “Sí” 5, “No” 3, “Abstención” 2; sex-based rights: “No” 15, “Sí” 15, “Abstención” 7; parental rights and education: “Sí” 8, “Abstención” 5, “No” 5; free speech and civil liberties: “No” 7, “Sí” 6, “Abstención” 1, “No vota” 1; religious freedom: “Abstención” 1, “No” 1, “Sí” 1; marriage and family: “Sí” 8, “No” 5, “Abstención” 1, “No vota” 1; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “No” 5, “Sí” 2; organ donation: “No” 1, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 77, against it 0.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 5, against us 23 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -65,7 +65,7 @@ The latest 20:
 | 28 Apr 2026 | No | GJxCAT (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: voting No declined to take into consideration the VOX bill amending the Civil Code on children under guardianship in abandonment, so it would not proceed (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Sí | GJxCAT (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **with us** (confirmed reading) · their vote meant: adopts the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

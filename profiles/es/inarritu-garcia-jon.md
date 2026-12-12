@@ -32,14 +32,14 @@ Group spells, as the source dates them: Grupo Parlamentario Mixto (19 December 2
 
 ## Party history
 
-- Recorded at votes in the store: GMx (first 11 January 2012, last 17 September 2019); GEH Bildu (first 4 February 2020, last 30 September 2026).
+- Recorded at votes in the store: GMx (first 11 January 2012, last 17 September 2019); GPMX (first 8 February 2017, last 6 February 2019); GEH Bildu (first 4 February 2020, last 30 September 2026).
 
-## Votes on our ground (515)
+## Votes on our ground (517)
 
-Recorded positions (515): “Sí” 196, “No” 173, “No vota” 80, “Abstención” 66.
-By area (every vote): abortion: “Sí” 40, “No” 22, “No vota” 13, “Abstención” 6; assisted dying: “Sí” 14, “Abstención” 6, “No” 5, “No vota” 1; conversion practices: “No” 5, “Sí” 5; sex-based rights: “No” 108, “Sí” 107, “Abstención” 32, “No vota” 24; parental rights and education: “Abstención” 10, “No” 7, “Sí” 2, “No vota” 1; free speech and civil liberties: “No vota” 33, “Sí” 19, “No” 17, “Abstención” 4; religious freedom: “No” 2, “No vota” 2, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 13, “No” 4, “No vota” 3, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 23, “Sí” 18, “Abstención” 9, “No vota” 2; organ donation: “Sí” 3, “No vota” 2, “No” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 350 vote(s): with their party's majority 346, against it 4.
-With us or against us, on the 47 recorded vote(s) with a verdict: with us 8, against us 39 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (517): “Sí” 198, “No” 173, “No vota” 80, “Abstención” 66.
+By area (every vote): abortion: “Sí” 40, “No” 22, “No vota” 13, “Abstención” 6; assisted dying: “Sí” 14, “Abstención” 6, “No” 5, “No vota” 1; conversion practices: “No” 5, “Sí” 5; sex-based rights: “No” 108, “Sí” 108, “Abstención” 32, “No vota” 24; parental rights and education: “Abstención” 10, “No” 7, “Sí” 2, “No vota” 1; free speech and civil liberties: “No vota” 33, “Sí” 19, “No” 17, “Abstención” 4; religious freedom: “No” 2, “No vota” 2, “Sí” 2, “Abstención” 1; marriage and family: “Sí” 13, “No” 4, “No vota” 3, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 23, “Sí” 18, “Abstención” 9, “No vota” 2; organ donation: “Sí” 3, “No vota” 2, “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 348, against it 4.
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 8, against us 42 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 28 Apr 2026 | No | GEH Bildu (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: voting No declined to take into consideration the VOX bill amending the Civil Code on children under guardianship in abandonment, so it would not proceed (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Sí | GEH Bildu (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **with us** (confirmed reading) · their vote meant: adopts the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-495 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

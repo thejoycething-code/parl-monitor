@@ -1,0 +1,34 @@
+# ADRADOS GAUTIER, MARÍA PALOMA
+
+Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
+
+- **Party:** not given by the source
+- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+
+## Length of service
+
+- Not in the service source read (es-diputados, 21 November 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
+## Votes on our ground (4)
+
+Recorded positions (4): “No vota” 2, “No” 1, “Sí” 1.
+By area (every vote): abortion: “No” 1; sex-based rights: “No vota” 1, “Sí” 1; marriage and family: “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 9 Feb 2023 | No vota | GPP (at the vote) | [Moción en sus propios términos. Moción por la que se insta al Gobierno a la adopción de determinadas medidas para paliar el déficit de prof…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=09/02/2023) | marriage and family, tier 2 |
+| 8 Feb 2023 | No vota | GPP (at the vote) | [Resto del proyecto de ley. Proyecto de Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=08/02/2023) | sex-based rights, tier 1 |
+| 22 Jun 2022 | Sí | GPP (at the vote) | [Proyecto de Ley. Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y la no discriminación, de modific…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=22/06/2022) · their vote meant: to pass the text “Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 6 Apr 2022 | No | GPP (at the vote) | [Resto de la Proposición de Ley. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=06/04/2022) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+## Notes
+
+- Party: The parliamentary group the vote file names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

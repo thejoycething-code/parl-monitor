@@ -37,7 +37,7 @@ Group spells, as the source dates them: Grupo Parlamentario de Esquerra Republic
 Recorded positions (492): “Sí” 274, “No” 180, “Abstención” 28, “No vota” 10.
 By area (every vote): abortion: “Sí” 41, “No” 19, “Abstención” 2, “No vota” 1; assisted dying: “Sí” 19, “No” 6, “Abstención” 2; gender medicine and children: “No vota” 1; conversion practices: “No” 5, “Sí” 5; sex-based rights: “Sí” 164, “No” 111, “Abstención” 12, “No vota” 5; parental rights and education: “Sí” 10, “No” 8, “Abstención” 2, “No vota” 1; free speech and civil liberties: “Sí” 21, “No” 17, “Abstención” 5, “No vota” 3; religious freedom: “Sí” 3, “Abstención” 2, “No” 1; marriage and family: “Sí” 13, “No” 8, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 26, “No” 24, “Abstención” 2; organ donation: “Sí” 3, “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 454 vote(s): with their party's majority 454, against it 0.
-With us or against us, on the 55 recorded vote(s) with a verdict: with us 11, against us 44 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 16, against us 47 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

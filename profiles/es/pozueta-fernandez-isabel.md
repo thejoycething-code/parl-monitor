@@ -39,7 +39,7 @@ Group spells, as the source dates them: Grupo Parlamentario Euskal Herria Bildu 
 Recorded positions (418): “Sí” 176, “No” 170, “Abstención” 58, “No vota” 14.
 By area (every vote): abortion: “Sí” 35, “No” 19, “Abstención” 6; assisted dying: “No vota” 11, “Sí” 8, “No” 3; conversion practices: “No” 6, “Sí” 4; sex-based rights: “No” 111, “Sí” 103, “Abstención” 31, “No vota” 1; parental rights and education: “Abstención” 10, “No” 6, “Sí” 2, “No vota” 1; free speech and civil liberties: “Sí” 17, “No” 15, “Abstención” 3, “No vota” 1; religious freedom: “No” 2, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 10, “No” 5, “Abstención” 1, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 23, “Sí” 18, “Abstención” 9; organ donation: “Sí” 3, “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 345 vote(s): with their party's majority 344, against it 1.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 10, against us 34 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 46 recorded vote(s) with a verdict: with us 10, against us 36 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

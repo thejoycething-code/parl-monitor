@@ -39,7 +39,7 @@ Group spells, as the source dates them: Grupo Socialista del Congreso (27 March 
 Recorded positions (111): “Sí” 47, “No” 43, “Abstención” 19, “No vota” 2.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 4; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 24, “Sí” 22, “Abstención” 2, “No vota” 1; parental rights and education: “Abstención” 15, “Sí” 3, “No” 1; free speech and civil liberties: “No” 8, “Sí” 8; religious freedom: “No” 3, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 9, “No” 4, “Abstención” 1, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 4, “Sí” 3; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 90, against it 0.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 9, against us 19 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 10, against us 19 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

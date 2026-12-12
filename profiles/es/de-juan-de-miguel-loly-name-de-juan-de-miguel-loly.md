@@ -23,7 +23,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Oct 2015 | Sí | GS (at the vote) | [Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisión para el análisis y estudio de la trata de seres humanos co…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=01/10/2015) · their vote meant: to agree the procedural motion (“Acuerdo de la Comisión de Igualdad, en relación con el…”) on the text “Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisión para el…”: the handling, not the substance (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 1 Oct 2015 | Sí | GS (at the vote) | [Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisión para el análisis y estudio de la trata de seres humanos co…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=01/10/2015) · their vote meant: a Yes voted to approve the Equality Committee's report on the subcommittee study of human trafficking for sexual exploitation (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

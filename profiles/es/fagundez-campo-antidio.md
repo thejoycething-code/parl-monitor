@@ -31,14 +31,14 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (4 Decemb
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 4 February 2020, last 30 September 2026).
+- Recorded at votes in the store: GPS (first 6 February 2019, last 6 February 2019); GS (first 4 February 2020, last 30 September 2026).
 
 ## Votes on our ground (418)
 
 Recorded positions (418): “No” 292, “Sí” 105, “Abstención” 20, “No vota” 1.
 By area (every vote): abortion: “No” 42, “Sí” 18; assisted dying: “No” 12, “Sí” 10; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 197, “Sí” 46, “Abstención” 2, “No vota” 1; parental rights and education: “Abstención” 15, “No” 2, “Sí” 2; free speech and civil liberties: “No” 20, “Sí” 15, “Abstención” 1; religious freedom: “No” 2, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 11, “No” 5, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 40, “Sí” 10; organ donation: “Sí” 3, “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 397 vote(s): with their party's majority 397, against it 0.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 16, against us 32 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 16, against us 34 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

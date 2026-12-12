@@ -18,12 +18,13 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 Recorded positions (20): “Sí” 17, “Abstención” 3.
 By area (every vote): assisted dying: “Abstención” 1, “Sí” 1; sex-based rights: “Sí” 12, “Abstención” 2; parental rights and education: “Sí” 1; free speech and civil liberties: “Sí” 1; religious freedom: “Sí” 2; marriage and family: “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 11 Dec 2012 | Sí | GV (EAJ-PNV) (at the vote) | [Proposición no de Ley relativa a la promoción dentro de la Estrategia de Salud Mental de acciones para una redefinición de los objetivos y…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=11/12/2012) | assisted dying, tier 2 |
+| 11 Dec 2012 | Sí | GV (EAJ-PNV) (at the vote) | [Proposición no de Ley relativa a la promoción dentro de la Estrategia de Salud Mental de acciones para una redefinición de los objetivos y…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=11/12/2012) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 27 Nov 2012 | Sí | GV (EAJ-PNV) (at the vote) | [Votación separada por puntos Punto 1. Proposición no de Ley sobre medidas para el apoyo y asistencia a los hijos e hijas de las víctimas mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=27/11/2012) | sex-based rights, tier 2 |
 | 27 Nov 2012 | Sí | GV (EAJ-PNV) (at the vote) | [Votación separada por puntos Punto 2. Proposición no de Ley sobre medidas para el apoyo y asistencia a los hijos e hijas de las víctimas mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=27/11/2012) | sex-based rights, tier 2 |
 | 27 Nov 2012 | Sí | GV (EAJ-PNV) (at the vote) | [Votación separada por puntos Punto 3. Proposición no de Ley sobre medidas para el apoyo y asistencia a los hijos e hijas de las víctimas mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=10&targetDate=27/11/2012) | sex-based rights, tier 2 |

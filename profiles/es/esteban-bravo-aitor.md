@@ -31,7 +31,7 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (13 
 Recorded positions (541): “No” 206, “Sí” 201, “Abstención” 109, “No vota” 25.
 By area (every vote): abortion: “Sí” 34, “No” 25, “Abstención” 18, “No vota” 4; assisted dying: “Sí” 12, “No” 9, “Abstención” 8; gender medicine and children: “Sí” 1; sex-based rights: “No” 134, “Sí” 94, “Abstención” 48, “No vota” 18; parental rights and education: “Abstención” 15, “No” 3, “No vota” 1; free speech and civil liberties: “Sí” 44, “No” 25, “Abstención” 4, “No vota” 1; religious freedom: “Sí” 3, “Abstención” 2; marriage and family: “Sí” 8, “No” 4, “Abstención” 3, “No vota” 1; prostitution and trafficking: “No” 25, “Abstención” 13, “Sí” 13; organ donation: “Sí” 4, “No” 1, “No vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 406 vote(s): with their party's majority 404, against it 2.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 13, against us 16 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 18, against us 20 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

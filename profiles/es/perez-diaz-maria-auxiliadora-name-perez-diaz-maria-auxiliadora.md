@@ -13,12 +13,12 @@ Spain. From the parliamentary monitor's store; positions are as the record gives
 
 Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
-## Votes on our ground (327)
+## Votes on our ground (329)
 
-Recorded positions (327): “No” 178, “Sí” 126, “Abstención” 23.
-By area (every vote): abortion: “No” 39, “Sí” 15, “Abstención” 2; assisted dying: “No” 14, “Sí” 6; sex-based rights: “No” 117, “Sí” 79, “Abstención” 15; parental rights and education: “Sí” 1; free speech and civil liberties: “Sí” 13, “Abstención” 4, “No” 4; religious freedom: “Sí” 1; marriage and family: “Sí” 3; prostitution and trafficking: “No” 23, “Sí” 17, “Abstención” 3; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 304 vote(s): with their party's majority 304, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 17, against us 3 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (329): “No” 179, “Sí” 126, “Abstención” 24.
+By area (every vote): abortion: “No” 39, “Sí” 15, “Abstención” 2; assisted dying: “No” 14, “Sí” 6; sex-based rights: “No” 118, “Sí” 79, “Abstención” 15; parental rights and education: “Sí” 1; free speech and civil liberties: “Sí” 13, “Abstención” 4, “No” 4; religious freedom: “Abstención” 1, “Sí” 1; marriage and family: “Sí” 3; prostitution and trafficking: “No” 23, “Sí” 17, “Abstención” 3; organ donation: “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 305 vote(s): with their party's majority 305, against it 0.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 19, against us 3 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 20 Apr 2023 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Confederal de Unidas Podemos-En Comú Podem-Galicia en Común. Enmienda 51. Proposición de L…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
 | 20 Apr 2023 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Confederal de Unidas Podemos-En Comú Podem-Galicia en Común. Resto de las enmiendas. Propo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=20/04/2023) | sex-based rights, prostitution and trafficking, tier 2 |
 
-307 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+309 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

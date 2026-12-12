@@ -32,7 +32,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (28 Augus
 
 ## Party history
 
-- Recorded at votes in the store: GS (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GPS (first 23 September 2020, last 21 December 2021); GS (first 19 September 2023, last 30 September 2026).
 
 ## Votes on our ground (91)
 

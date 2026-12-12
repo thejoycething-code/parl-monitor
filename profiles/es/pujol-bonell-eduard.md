@@ -25,7 +25,7 @@ Group spells, as the source dates them: Grupo Parlamentario Junts per Catalunya 
 
 ## Party history
 
-- Recorded at votes in the store: GJxCAT (first 19 September 2023, last 23 July 2024).
+- Recorded at votes in the store: GJxCAT (first 19 September 2023, last 23 July 2024); GPPLU (first 5 November 2025, last 22 April 2026).
 
 ## Votes on our ground (26)
 
@@ -60,6 +60,12 @@ The latest 20:
 | 13 Jun 2024 | Sí | GJxCAT (at the vote) | [Votación separada por puntos. Punto 15. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to adopt point 15 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 6 of 8 recorded vote(s) (2 absent), 2025-11-05 to 2026-04-22.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

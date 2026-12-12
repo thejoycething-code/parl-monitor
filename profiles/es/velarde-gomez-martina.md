@@ -39,7 +39,7 @@ Group spells, as the source dates them: Grupo Parlamentario Confederal de Unidas
 Recorded positions (419): “No” 249, “Sí” 157, “Abstención” 9, “No vota” 4.
 By area (every vote): abortion: “No” 35, “Sí” 24, “Abstención” 1; assisted dying: “No” 12, “Sí” 11; conversion practices: “No” 5, “Sí” 4, “No vota” 1; sex-based rights: “No” 162, “Sí” 77, “Abstención” 5, “No vota” 2; parental rights and education: “Sí” 16, “No” 2, “Abstención” 1; free speech and civil liberties: “No” 19, “Sí” 17; religious freedom: “No” 2, “Abstención” 1, “Sí” 1; marriage and family: “Sí” 10, “No” 5, “No vota” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 31, “Sí” 16, “Abstención” 2, “No vota” 1; organ donation: “Sí” 2, “No” 1, “No vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 322 vote(s): with their party's majority 322, against it 0.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 15, against us 34 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 15, against us 36 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -1,4 +1,4 @@
-# García-Pelayo Jurado, María José
+# GARCÍA-PELAYO JURADO, MARÍA JOSÉ
 
 Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
@@ -13,17 +13,19 @@ Spain. From the parliamentary monitor's store; positions are as the record gives
 
 Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
-## Votes on our ground (239)
+## Votes on our ground (242)
 
-Recorded positions (239): “No” 122, “Sí” 99, “Abstención” 16, “No vota” 2.
-By area (every vote): abortion: “No” 6, “Sí” 5, “Abstención” 1; assisted dying: “No” 18, “Sí” 5; gender medicine and children: “No” 1; sex-based rights: “No” 85, “Sí” 62, “Abstención” 12, “No vota” 1; parental rights and education: “Sí” 2, “Abstención” 1; free speech and civil liberties: “Sí” 15, “No” 11, “Abstención” 2; religious freedom: “No” 2, “Sí” 1; marriage and family: “Sí” 7, “Abstención” 1; prostitution and trafficking: “Sí” 4, “No vota” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 220, against it 1.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 24, against us 4 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (242): “No” 124, “Sí” 100, “Abstención” 16, “No vota” 2.
+By area (every vote): abortion: “No” 7, “Sí” 5, “Abstención” 1; assisted dying: “No” 18, “Sí” 5; gender medicine and children: “No” 1; sex-based rights: “No” 86, “Sí” 62, “Abstención” 12, “No vota” 1; parental rights and education: “Sí” 2, “Abstención” 1; free speech and civil liberties: “Sí” 15, “No” 11, “Abstención” 2; religious freedom: “No” 2, “Sí” 1; marriage and family: “Sí” 8, “Abstención” 1; prostitution and trafficking: “Sí” 4, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 223, against it 1.
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 28, against us 8 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Feb 2023 | Sí | GPP (at the vote) | [Moción en sus propios términos. Moción por la que se insta al Gobierno a la adopción de determinadas medidas para paliar el déficit de prof…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=09/02/2023) | marriage and family, tier 2 |
+| 8 Feb 2023 | No | GPP (at the vote) | [Resto del proyecto de ley. Proyecto de Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=08/02/2023) | sex-based rights, tier 1 |
 | 30 Jun 2022 | Abstención | GP (at the vote) | [Votación separada de las enmiendas. Enmienda al artículo 15. Proposición de Ley integral para la igualdad de trato y la no discriminación.;…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=30/06/2022) | sex-based rights, tier 1 |
 | 30 Jun 2022 | Sí | GP (at the vote) | [Votación separada de las enmiendas. Enmienda a la disposición adicional sexta (nueva). Proposición de Ley integral para la igualdad de trat…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=30/06/2022) · their vote meant: a Sí vote accepted the Senate's amendment adding a new sixth additional provision to the comprehensive equal treatment and non-discrimination bill (read by the free session judge) | sex-based rights, tier 1 |
 | 30 Jun 2022 | No | GP (at the vote) | [Votación separada de las enmiendas. Resto de las enmiendas del Senado. Proposición de Ley integral para la igualdad de trato y la no discri…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=30/06/2022) · their vote meant: a No vote rejected the remaining Senate amendments, so the bill would not take them on (read by the free session judge) | sex-based rights, tier 1 |
@@ -42,10 +44,8 @@ The latest 20:
 | 26 May 2022 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Euskal Herria Bildu. Enmienda 61. Proyecto de Ley Orgánica de garantía integral de la libe…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=26/05/2022) | sex-based rights, tier 2 |
 | 26 May 2022 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Vasco (EAJ-PNV). Enmiendas 151 y 163. Proyecto de Ley Orgánica de garantía integral de la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=26/05/2022) | sex-based rights, tier 2 |
 | 26 May 2022 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Vasco (EAJ-PNV). Enmienda 153. Proyecto de Ley Orgánica de garantía integral de la liberta…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=26/05/2022) | sex-based rights, tier 2 |
-| 26 May 2022 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Vasco (EAJ-PNV). Enmienda 154. Proyecto de Ley Orgánica de garantía integral de la liberta…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=26/05/2022) | sex-based rights, tier 2 |
-| 26 May 2022 | No | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Vasco (EAJ-PNV). Enmienda 166. Proyecto de Ley Orgánica de garantía integral de la liberta…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=26/05/2022) | sex-based rights, tier 2 |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+222 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

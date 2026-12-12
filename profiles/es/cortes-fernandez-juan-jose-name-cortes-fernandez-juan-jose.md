@@ -24,7 +24,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Sep 2019 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica de regulación de la eutanasia.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=13&targetDate=10/09/2019) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 10 Sep 2019 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica de regulación de la eutanasia.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=13&targetDate=10/09/2019) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed taking into consideration the Socialist group's organic bill regulating euthanasia, so it would not move forward at this stage (read by the free session judge) | assisted dying, tier 1 |
 
 ## Notes
 

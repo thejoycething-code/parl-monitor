@@ -25,13 +25,13 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 ## Party history
 
-- Recorded at votes in the store: GP (first 19 September 2023, last 11 September 2024).
+- Recorded at votes in the store: GPP (first 23 September 2020, last 19 April 2023); GP (first 19 September 2023, last 11 September 2024).
 
-## Votes on our ground (27)
+## Votes on our ground (31)
 
-Recorded positions (27): “Sí” 20, “No” 4, “Abstención” 2, “No vota” 1.
-By area (every vote): sex-based rights: “Sí” 2; parental rights and education: “Sí” 14, “No vota” 1; free speech and civil liberties: “Abstención” 1, “No” 1, “Sí” 1; marriage and family: “Abstención” 1, “No” 1, “Sí” 1; prostitution and trafficking: “No” 2, “Sí” 1; organ donation: “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (31): “Sí” 22, “No” 6, “Abstención” 2, “No vota” 1.
+By area (every vote): abortion: “No” 1; sex-based rights: “Sí” 3, “No” 1; parental rights and education: “Sí” 14, “No vota” 1; free speech and civil liberties: “Abstención” 1, “No” 1, “Sí” 1; marriage and family: “Sí” 2, “Abstención” 1, “No” 1; prostitution and trafficking: “No” 2, “Sí” 1; organ donation: “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Jun 2024 | Sí | GP (at the vote) | [Votación separada por puntos. Punto 13. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to adopt point 13 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Sí | GP (at the vote) | [Votación separada por puntos. Punto 14. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) · their vote meant: to adopt point 14 of the People's Party non-binding motion on protecting minors in the digital environment (read by the free session judge) | parental rights and education, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

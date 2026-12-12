@@ -31,13 +31,13 @@ Group spells, as the source dates them: Grupo Parlamentario VOX (18 August 2023 
 
 ## Party history
 
-- Recorded at votes in the store: GVOX (first 19 September 2023, last 30 September 2026).
+- Recorded at votes in the store: GPMX (first 20 September 2022, last 19 April 2023); GVOX (first 19 September 2023, last 30 September 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (93)
 
-Recorded positions (91): “Sí” 49, “No” 37, “Abstención” 4, “No vota” 1.
-By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 2; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 19, “Sí” 16; parental rights and education: “Sí” 15, “No” 3; free speech and civil liberties: “No” 9, “Sí” 5, “No vota” 1; religious freedom: “Sí” 2, “No” 1; marriage and family: “No” 6, “Sí” 6, “Abstención” 2; surrogacy and embryology: “No” 1; prostitution and trafficking: “Sí” 4, “No” 2, “Abstención” 1; organ donation: “Abstención” 1, “Sí” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 86, against it 0.
+Recorded positions (93): “Sí” 50, “No” 38, “Abstención” 4, “No vota” 1.
+By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 2; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 20, “Sí” 16; parental rights and education: “Sí” 15, “No” 3; free speech and civil liberties: “No” 9, “Sí” 5, “No vota” 1; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 7, “No” 6, “Abstención” 2; surrogacy and embryology: “No” 1; prostitution and trafficking: “Sí” 4, “No” 2, “Abstención” 1; organ donation: “Abstención” 1, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 88, against it 0.
 With us or against us, on the 29 recorded vote(s) with a verdict: with us 25, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -65,7 +65,7 @@ The latest 20:
 | 28 Apr 2026 | Sí | GVOX (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: voting Yes agreed to take into consideration the VOX bill amending the Civil Code to protect children under guardianship in abandonment, letting it proceed (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **against us** (confirmed reading) · their vote meant: rejects the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -38,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario VOX (4 December 2019
 Recorded positions (418): “No” 227, “Sí” 125, “Abstención” 42, “No vota” 24.
 By area (every vote): abortion: “No” 35, “Sí” 17, “Abstención” 8; assisted dying: “No” 16, “Sí” 6; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 147, “Sí” 54, “Abstención” 23, “No vota” 22; parental rights and education: “Sí” 16, “No” 3; free speech and civil liberties: “No” 20, “Sí” 13, “Abstención” 3; religious freedom: “Sí” 2, “No” 1, “No vota” 1; marriage and family: “No” 7, “Sí” 7, “Abstención” 2, “No vota” 1; surrogacy and embryology: “No” 1; prostitution and trafficking: “No” 22, “Sí” 14, “Abstención” 12, “No vota” 2; organ donation: “Abstención” 2, “Sí” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 351 vote(s): with their party's majority 351, against it 0.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 38, against us 6 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 46 recorded vote(s) with a verdict: with us 40, against us 6 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
