@@ -33,11 +33,11 @@ Party spells, as the source dates them: FDP (3 December 2007 to 4 December 2011)
 
 - Recorded at votes in the store: RL (first 3 December 2007, last 4 December 2014).
 
-## Votes on our ground (231)
+## Votes on our ground (232)
 
-Recorded positions (231): “Ja” 140, “Nein” 78, “Nicht teilgenommen” 13.
-By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Ja” 3, “Nein” 3; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 8, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 32, “Nein” 19, “Nicht teilgenommen” 5; free speech and civil liberties: “Ja” 18, “Nein” 5, “Nicht teilgenommen” 1; religious freedom: “Nein” 8, “Ja” 6; marriage and family: “Ja” 59, “Nein” 26, “Nicht teilgenommen” 6; surrogacy and embryology: “Ja” 10, “Nein” 2; prostitution and trafficking: “Ja” 25, “Nein” 9, “Nicht teilgenommen” 1; organ donation: “Ja” 7, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 189, against it 27.
+Recorded positions (232): “Ja” 140, “Nein” 79, “Nicht teilgenommen” 13.
+By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Ja” 3, “Nein” 3; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 8, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 32, “Nein” 19, “Nicht teilgenommen” 5; free speech and civil liberties: “Ja” 18, “Nein” 5, “Nicht teilgenommen” 1; religious freedom: “Nein” 8, “Ja” 6; marriage and family: “Ja” 59, “Nein” 26, “Nicht teilgenommen” 6; surrogacy and embryology: “Ja” 10, “Nein” 3; prostitution and trafficking: “Ja” 25, “Nein” 9, “Nicht teilgenommen” 1; organ donation: “Ja” 7, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 217 vote(s): with their party's majority 190, against it 27.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 19, against us 19 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -46,7 +46,7 @@ The latest 20:
 |---|---|---|---|---|
 | 26 Sep 2014 | Ja | RL (at the vote) | [Schlussabstimmung; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 11 Sep 2014 | Nein | RL (at the vote) | [Adopter la motion; on: Aufhebung des Verbotes der Werbung für politische Parteien und für religiöse Bekenntnisse am Radio und im Fernsehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133016) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 10 Sep 2014 | Ja | RL (at the vote) | [Annahme der Motion; on: Mehr Organe für Transplantationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133230) · bill's areas | organ donation |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Annahme der Motion; on: Mehr Organe für Transplantationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133230) · bill's areas · their vote meant: for adopting the text “Mehr Organe für Transplantationen” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 10 Sep 2014 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 - Abstimmung nach der Regel über die Ausgabenbremse; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 Abs. 1; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
@@ -59,13 +59,13 @@ The latest 20:
 | 10 Sep 2014 | Ja | RL (at the vote) | [Art. 2 Abs. 1 Bst. d (gilt auch für Art. 3 Abs. 3, Art. 4 Abs. 2bis, Art. 5 Abs. 3, Art. 6 Abs. 4 und Art. 7 Abs. 2); on: Weiterführung und…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 Abs. 3; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 10 Sep 2014 | Ja | RL (at the vote) | [Eintreten; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
-| 9 Sep 2014 | Nein | RL (at the vote) | [Annahme des Postulates; on: Konsequenzen aus der Abstimmung über den Verfassungsartikel zur Familienförderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133218) · bill's areas | marriage and family |
+| 9 Sep 2014 | Nein | RL (at the vote) | [Annahme des Postulates; on: Konsequenzen aus der Abstimmung über den Verfassungsartikel zur Familienförderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133218) · bill's areas · their vote meant: for rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 8 Sep 2014 | Nein | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Verfassungsmässige Grundlage für eine Mankoteilung zwischen den Elterntei…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143662) · bill's areas | marriage and family |
-| 17 Jun 2014 | Nein | RL (at the vote) | [Annahme der Motion; on: Fernmeldegesetz. Gesetzliche Festschreibung der Netzneutralität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124212) · bill's areas | free speech and civil liberties |
+| 17 Jun 2014 | Nein | RL (at the vote) | [Annahme der Motion; on: Fernmeldegesetz. Gesetzliche Festschreibung der Netzneutralität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124212) · bill's areas · their vote meant: for rejecting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Jun 2014 | Nein | RL (at the vote) | [Annahme des Postulates; on: Geschlechterquoten in der Bundesverwaltung durchsetzen. Unterstützende Massnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123801) · bill's areas | sex-based rights, marriage and family |
 | 12 Jun 2014 | Ja | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Massnahmen zur Linderung des Fachkräftemangels aufgrund der neuen Ausgang…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143380) · bill's areas | marriage and family |
 
-211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+212 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

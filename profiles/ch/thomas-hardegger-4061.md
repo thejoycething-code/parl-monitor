@@ -34,11 +34,11 @@ Party spells, as the source dates them: SP (5 December 2011 to 1 December 2019).
 
 - Recorded at votes in the store: S (first 5 December 2011, last 27 September 2019).
 
-## Votes on our ground (323)
+## Votes on our ground (329)
 
-Recorded positions (323): “Ja” 196, “Nein” 113, “Nicht teilgenommen” 11, “Enthaltung” 3.
-By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 3, “Nicht teilgenommen” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 36, “Nein” 11; parental rights and education: “Nein” 29, “Ja” 26, “Nicht teilgenommen” 2; free speech and civil liberties: “Nein” 32, “Ja” 25, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Nein” 12, “Ja” 10, “Enthaltung” 1; marriage and family: “Ja” 88, “Nein” 25, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 9, “Nein” 5, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 15, “Nein” 4, “Nicht teilgenommen” 2, “Enthaltung” 1; organ donation: “Ja” 5, “Nein” 2, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 308 vote(s): with their party's majority 302, against it 6.
+Recorded positions (329): “Ja” 199, “Nein” 116, “Nicht teilgenommen” 11, “Enthaltung” 3.
+By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 3, “Nicht teilgenommen” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 36, “Nein” 11; parental rights and education: “Nein” 29, “Ja” 26, “Nicht teilgenommen” 2; free speech and civil liberties: “Nein” 33, “Ja” 25, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Nein” 12, “Ja” 10, “Enthaltung” 1; marriage and family: “Ja” 89, “Nein” 25, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 9, “Nein” 7, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 17, “Nein” 4, “Nicht teilgenommen” 2, “Enthaltung” 1; organ donation: “Ja” 5, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 314 vote(s): with their party's majority 308, against it 6.
 With us or against us, on the 57 recorded vote(s) with a verdict: with us 27, against us 30 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -66,7 +66,7 @@ The latest 20:
 | 21 Jun 2019 | Nein | S (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Nein | S (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-303 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+309 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

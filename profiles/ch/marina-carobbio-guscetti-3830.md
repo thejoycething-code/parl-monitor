@@ -41,11 +41,11 @@ Party spells, as the source dates them: SP (4 June 2007 to 6 April 2023).
 
 - Recorded at votes in the store: S (first 3 December 2007, last 17 March 2023).
 
-## Votes on our ground (479)
+## Votes on our ground (485)
 
-Recorded positions (479): “Ja” 294, “Nein” 119, “Präsident” 50, “Nicht teilgenommen” 9, “Enthaltung” 6, “Entschuldigt” 1.
-By area (every vote): abortion: “Ja” 3, “Nein” 2, “Enthaltung” 1; assisted dying: “Ja” 4, “Enthaltung” 1, “Nein” 1; gender medicine and children: “Ja” 2, “Nein” 1; conversion practices: “Ja” 4; sex-based rights: “Ja” 36, “Präsident” 11, “Nein” 10, “Nicht teilgenommen” 2; parental rights and education: “Ja” 45, “Nein” 33, “Enthaltung” 1, “Nicht teilgenommen” 1, “Präsident” 1; free speech and civil liberties: “Präsident” 31, “Ja” 28, “Nein” 9, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Nein” 18, “Ja” 13, “Entschuldigt” 1, “Präsident” 1; marriage and family: “Ja” 147, “Nein” 35, “Präsident” 8, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 9, “Nein” 8, “Nicht teilgenommen” 1, “Präsident” 1; prostitution and trafficking: “Ja” 26, “Nein” 8, “Enthaltung” 2, “Nicht teilgenommen” 2; organ donation: “Ja” 13, “Nein” 4, “Enthaltung” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 412 vote(s): with their party's majority 408, against it 4.
+Recorded positions (485): “Ja” 297, “Nein” 122, “Präsident” 50, “Nicht teilgenommen” 9, “Enthaltung” 6, “Entschuldigt” 1.
+By area (every vote): abortion: “Ja” 3, “Nein” 2, “Enthaltung” 1; assisted dying: “Ja” 4, “Enthaltung” 1, “Nein” 1; gender medicine and children: “Ja” 2, “Nein” 1; conversion practices: “Ja” 4; sex-based rights: “Ja” 36, “Präsident” 11, “Nein” 10, “Nicht teilgenommen” 2; parental rights and education: “Ja” 45, “Nein” 33, “Enthaltung” 1, “Nicht teilgenommen” 1, “Präsident” 1; free speech and civil liberties: “Präsident” 31, “Ja” 28, “Nein” 10, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Nein” 18, “Ja” 13, “Entschuldigt” 1, “Präsident” 1; marriage and family: “Ja” 148, “Nein” 35, “Präsident” 8, “Nicht teilgenommen” 2; surrogacy and embryology: “Nein” 10, “Ja” 9, “Nicht teilgenommen” 1, “Präsident” 1; prostitution and trafficking: “Ja” 28, “Nein” 8, “Enthaltung” 2, “Nicht teilgenommen” 2; organ donation: “Ja” 13, “Nein” 4, “Enthaltung” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 418 vote(s): with their party's majority 414, against it 4.
 With us or against us, on the 84 recorded vote(s) with a verdict: with us 41, against us 43 (84 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -73,7 +73,7 @@ The latest 20:
 | 8 Jun 2022 | Nein | S (at the vote) | [Art. 8 Abs. 1; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) | parental rights and education, tier 2 |
 | 8 Jun 2022 | Ja | S (at the vote) | [Art. 7 Abs. 2 Bst. a Ziff. 2; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) | parental rights and education, tier 2 |
 
-459 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+465 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (12)
 

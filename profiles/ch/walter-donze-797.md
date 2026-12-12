@@ -41,7 +41,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 18 Jun 2010 | Ja | CEg (at the vote) | [Schlussabstimmung; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090068) | marriage and family, tier 2 |
-| 14 Jun 2010 | Nein | CEg (at the vote) | [Annahme des Postulates; on: Auswirkungen des Vaterschaftsurlaubs](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083315) · bill's areas | marriage and family |
+| 14 Jun 2010 | Nein | CEg (at the vote) | [Annahme des Postulates; on: Auswirkungen des Vaterschaftsurlaubs](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20083315) · bill's areas · their vote meant: for rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 14 Jun 2010 | Nicht teilgenommen | CEg (at the vote) | [Gesamtabstimmung; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) | marriage and family, tier 2 |
 | 14 Jun 2010 | Nicht teilgenommen | CEg (at the vote) | [Art. 1, Abs. 1 - Ausgabenbremse; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) | marriage and family, tier 2 |
 | 14 Jun 2010 | Nicht teilgenommen | CEg (at the vote) | [Art. 1, Abs. 1; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100026) | marriage and family, tier 2 |

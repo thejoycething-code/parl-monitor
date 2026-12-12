@@ -30,11 +30,11 @@ Party spells, as the source dates them: SP (30 November 2015 to 14 March 2018).
 
 - Recorded at votes in the store: S (first 30 November 2015, last 14 March 2018).
 
-## Votes on our ground (84)
+## Votes on our ground (89)
 
-Recorded positions (84): “Ja” 56, “Nein” 21, “Nicht teilgenommen” 6, “Enthaltung” 1.
-By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Ja” 8; parental rights and education: “Ja” 8, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Nein” 5, “Ja” 4, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 5; marriage and family: “Ja” 33, “Nein” 9, “Nicht teilgenommen” 2; surrogacy and embryology: “Nicht teilgenommen” 2, “Ja” 1; prostitution and trafficking: “Ja” 1, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 77, against it 0.
+Recorded positions (89): “Ja” 59, “Nein” 22, “Nicht teilgenommen” 7, “Enthaltung” 1.
+By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Ja” 8; parental rights and education: “Ja” 8, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Nein” 6, “Ja” 4, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 5; marriage and family: “Ja” 34, “Nein” 9, “Nicht teilgenommen” 2; surrogacy and embryology: “Nicht teilgenommen” 3, “Ja” 1; prostitution and trafficking: “Ja” 3, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 81, against it 0.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 10, against us 11 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,8 +42,9 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 7 Mar 2018 | Nein | S (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe auch in der AHV](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163103) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 6 Mar 2018 | Ja | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Fall Perinçek gegen die Schweiz. Artikel 261bis StGB soll mit den Menschenrechten ver…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160421) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 6 Mar 2018 | Ja | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Fall Perinçek gegen die Schweiz. Artikel 261bis StGB soll mit den Menschenrechten ver…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160421) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (ne pas donner suite) on the text “Fall Perinçek gegen die Schweiz. Artikel 261bis StGB soll mit den Menschenrechten…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 6 Mar 2018 | Nein | S (at the vote) | [Adopter la motion; on: Illegale Migration auf Höchststand. Systematische Erfassung aller Grenzübertritte durch digitale Identifikationsüber…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173462) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 26 Feb 2018 | Nicht teilgenommen | S (at the vote) | [Art. 26, al. 1bis; on: Genetische Untersuchungen beim Menschen. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170048) · bill's areas | surrogacy and embryology, tier 1 |
 | 13 Dec 2017 | Nein | S (at the vote) | [Adopter la motion; on: Vorladungskompetenz für den Nachrichtendienst des Bundes](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173779) · bill's areas | religious freedom |
 | 30 Nov 2017 | Nein | S (at the vote) | [DFI : Office fédéral des assurances sociale - A231.0247 Protection et droits de l'enfant; on: Voranschlag 2018 mit integriertem Aufgaben- u…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170041) | parental rights and education, tier 2 |
 | 29 Sep 2017 | Nicht teilgenommen | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Legalisierung der Eizellspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20162019) · bill's areas | surrogacy and embryology |
@@ -52,7 +53,7 @@ The latest 20:
 | 20 Sep 2017 | Nein | S (at the vote) | [Annahme der Motion; on: Stärkung der Gemeinden im Asylwesen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163086) · bill's areas | marriage and family |
 | 18 Sep 2017 | Ja | S (at the vote) | [Annahme der Motion; on: Alleinerziehende. Bessere Integration in den Arbeitsmarkt durch Weiterbildung und Nachholbildung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153839) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 11 Sep 2017 | Nein | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Elternzeit von 14 Wochen für beide Elternteile bei beidseitiger Erwerbstätigkeit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160453) · bill's areas | marriage and family |
-| 16 Jun 2017 | Ja | S (at the vote) | [Schlussabstimmung; on: Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen (Istanbul-Konvention). Genehmigung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160081) · bill's areas | sex-based rights |
+| 16 Jun 2017 | Ja | S (at the vote) | [Schlussabstimmung; on: Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen (Istanbul-Konvention). Genehmigung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160081) · bill's areas · their vote meant: for adopting the text “Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen…” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 16 Jun 2017 | Ja | S (at the vote) | [Schlussabstimmung; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160055) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 16 Jun 2017 | Ja | S (at the vote) | [Antrag der Mehrheit (Frist verlängern); on: Ehe für alle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130468) · bill's areas | conversion practices, sex-based rights, marriage and family |
 | 14 Jun 2017 | Ja | S (at the vote) | [Annahme des Postulates; on: Gute Dienste. Bericht über die internationalen Fazilitations- und Mediationsprozesse der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163929) · bill's areas | religious freedom |
@@ -60,9 +61,8 @@ The latest 20:
 | 7 Jun 2017 | Ja | S (at the vote) | [Annahme des Postulates; on: Kosten-Nutzen-Analyse von Elternzeitmodellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153768) · bill's areas | marriage and family |
 | 7 Jun 2017 | Ja | S (at the vote) | [Annahme des Postulates; on: Kosten-Nutzen-Analyse von Elternzeitmodellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153722) · bill's areas | marriage and family |
 | 7 Jun 2017 | Ja | S (at the vote) | [Annahme des Postulates; on: Kosten-Nutzen-Analyse von Elternzeitmodellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153680) · bill's areas | marriage and family |
-| 6 Jun 2017 | Enthaltung | S (at the vote) | [Antrag der Kommission (keine Folge geben); on: Alternierende Obhut. Aufteilung des Kinderabzugs zwischen den Eltern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160406) · bill's areas | parental rights and education |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

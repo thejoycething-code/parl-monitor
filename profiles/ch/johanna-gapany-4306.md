@@ -37,7 +37,7 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to now).
 Recorded positions (173): “Ja” 122, “Nicht teilgenommen” 18, “Nein” 17, “Entschuldigt” 14, “Enthaltung” 2.
 By area (every vote): abortion: “Nicht teilgenommen” 5, “Ja” 3; assisted dying: “Enthaltung” 1, “Ja” 1, “Nein” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 2; sex-based rights: “Ja” 13, “Nicht teilgenommen” 5, “Entschuldigt” 1, “Nein” 1; parental rights and education: “Ja” 8, “Nein” 2, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 7, “Entschuldigt” 3, “Nein” 2; religious freedom: “Ja” 9, “Nein” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 77, “Nicht teilgenommen” 14, “Entschuldigt” 11, “Nein” 8, “Enthaltung” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Nicht teilgenommen” 5, “Ja” 3, “Nein” 2; organ donation: “Ja” 6, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 106, against it 31.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 16, against us 22 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 17, against us 22 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 |---|---|---|---|---|
 | 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
 | 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
-| 19 Jun 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 19 Jun 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Ja | RL (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 20 Mar 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
 | 16 Mar 2026 | Ja | RL (at the vote) | [Abstimmung über alle noch offenen Bestimmungen; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
@@ -54,7 +54,7 @@ The latest 20:
 | 5 Mar 2026 | Nicht teilgenommen | RL (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas | parental rights and education |
 | 4 Mar 2026 | Nein | RL (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the alternative wording of article 30a put forward by the second committee minority, led by Michel (read by the free session judge) | marriage and family, tier 1 |
 | 4 Mar 2026 | Nein | RL (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the alternative wording of article 30a put forward by the first committee minority (read by the free session judge) | marriage and family, tier 1 |
-| 19 Dec 2025 | Ja | RL (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 19 Dec 2025 | Ja | RL (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 10 Dec 2025 | Nicht teilgenommen | RL (at the vote) | [Abstimmung über die Motion; on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas | marriage and family, tier 1 |
 | 9 Dec 2025 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Sep 2025 | Ja | RL (at the vote) | [Schlussabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
@@ -103,9 +103,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 557 of 654 recorded vote(s) (76 absent, 21 excused or on leave), 2025-12-08 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 538 of 634 recorded vote(s) (75 absent, 21 excused or on leave), 2025-12-10 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

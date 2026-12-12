@@ -14,7 +14,7 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 - **Periods:** 4 December 2006 to 1 December 2019 (Nationalrat; M-E / V)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: M-E (4 December 2006 to 2 December 2007); V (3 December 2007 to 4 December 2011); M-E (3 December 2007 to 4 December 2011); V (5 December 2011 to 1 December 2019).
+Group spells, as the source dates them: M-E (4 December 2006 to 4 December 2011); V (3 December 2007 to 1 December 2019).
 
 Party spells, as the source dates them: CVP (4 December 2006 to 4 December 2011); SVP (5 December 2011 to 1 December 2019).
 
@@ -36,11 +36,11 @@ Party spells, as the source dates them: CVP (4 December 2006 to 4 December 2011)
 
 - Recorded at votes in the store: CEg (first 3 December 2007, last 17 December 2010); V (first 28 February 2011, last 27 September 2019).
 
-## Votes on our ground (425)
+## Votes on our ground (431)
 
-Recorded positions (425): “Ja” 194, “Nein” 182, “Nicht teilgenommen” 25, “Entschuldigt” 22, “Enthaltung” 2.
-By area (every vote): abortion: “Ja” 2, “Nein” 2, “Enthaltung” 1; assisted dying: “Nein” 4, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 25, “Entschuldigt” 20, “Ja” 7, “Nicht teilgenommen” 2; parental rights and education: “Ja” 38, “Nein” 31, “Nicht teilgenommen” 3; free speech and civil liberties: “Ja” 46, “Nein” 19, “Entschuldigt” 3, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 20, “Nein” 10; marriage and family: “Nein” 90, “Ja” 57, “Nicht teilgenommen” 14, “Entschuldigt” 1; surrogacy and embryology: “Ja” 14, “Nein” 3, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 22, “Nein” 15, “Nicht teilgenommen” 1; organ donation: “Ja” 11, “Nein” 2, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 373 vote(s): with their party's majority 354, against it 19.
+Recorded positions (431): “Ja” 197, “Nein” 185, “Nicht teilgenommen” 25, “Entschuldigt” 22, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 2, “Nein” 2, “Enthaltung” 1; assisted dying: “Nein” 4, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 25, “Entschuldigt” 20, “Ja” 7, “Nicht teilgenommen” 2; parental rights and education: “Ja” 38, “Nein” 31, “Nicht teilgenommen” 3; free speech and civil liberties: “Ja” 47, “Nein” 19, “Entschuldigt” 3, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 20, “Nein” 10; marriage and family: “Nein” 90, “Ja” 58, “Nicht teilgenommen” 14, “Entschuldigt” 1; surrogacy and embryology: “Ja” 15, “Nein” 4, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 22, “Nein” 17, “Nicht teilgenommen” 1; organ donation: “Ja” 11, “Nein” 2, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 379 vote(s): with their party's majority 360, against it 19.
 With us or against us, on the 72 recorded vote(s) with a verdict: with us 38, against us 34 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -68,7 +68,7 @@ The latest 20:
 | 21 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-405 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

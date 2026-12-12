@@ -37,12 +37,12 @@ Party spells, as the source dates them: SP (9 September 2013 to 1 December 2024)
 
 - Recorded at votes in the store: S (first 9 September 2013, last 27 September 2024).
 
-## Votes on our ground (743)
+## Votes on our ground (755)
 
-Recorded positions (743): “Ja” 503, “Nein” 226, “Nicht teilgenommen” 11, “Enthaltung” 3.
-By area (every vote): abortion: “Ja” 25, “Nein” 6; assisted dying: “Ja” 7, “Nein” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 10, “Nein” 1; sex-based rights: “Ja” 94, “Nein” 28, “Nicht teilgenommen” 1; parental rights and education: “Ja” 45, “Nein” 9; free speech and civil liberties: “Ja” 37, “Nein” 37, “Nicht teilgenommen” 2; religious freedom: “Nein” 25, “Ja” 24, “Nicht teilgenommen” 1; marriage and family: “Ja” 266, “Nein” 107, “Nicht teilgenommen” 5, “Enthaltung” 1; surrogacy and embryology: “Ja” 10, “Nein” 9, “Enthaltung” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 30, “Nein” 13; organ donation: “Ja” 23, “Nein” 4, “Enthaltung” 1, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 729 vote(s): with their party's majority 725, against it 4.
-With us or against us, on the 120 recorded vote(s) with a verdict: with us 58, against us 62 (117 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (755): “Ja” 508, “Nein” 232, “Nicht teilgenommen” 12, “Enthaltung” 3.
+By area (every vote): abortion: “Ja” 25, “Nein” 6; assisted dying: “Ja” 7, “Nein” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 10, “Nein” 1; sex-based rights: “Ja” 94, “Nein” 29, “Nicht teilgenommen” 1; parental rights and education: “Ja” 45, “Nein” 9; free speech and civil liberties: “Nein” 38, “Ja” 37, “Nicht teilgenommen” 2; religious freedom: “Nein” 25, “Ja” 24, “Nicht teilgenommen” 1; marriage and family: “Ja” 269, “Nein” 110, “Nicht teilgenommen” 6, “Enthaltung” 1; surrogacy and embryology: “Ja” 10, “Nein” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 32, “Nein” 13; organ donation: “Ja” 23, “Nein” 4, “Enthaltung” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 740 vote(s): with their party's majority 736, against it 4.
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 61, against us 62 (120 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,7 +69,7 @@ The latest 20:
 | 11 Sep 2024 | Ja | S (at the vote) | [Gesamtabstimmung; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2026](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230478) | marriage and family, tier 2 |
 | 11 Sep 2024 | Ja | S (at the vote) | [Art. 1 - Ausgabenbremse; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2026](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230478) | marriage and family, tier 2 |
 
-723 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+735 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (11)
 

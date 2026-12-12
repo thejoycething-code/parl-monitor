@@ -32,18 +32,18 @@ Party spells, as the source dates them: SVP (6 December 1999 to 29 November 2015
 
 - Recorded at votes in the store: V (first 3 December 2007, last 25 September 2015).
 
-## Votes on our ground (261)
+## Votes on our ground (262)
 
-Recorded positions (261): “Nein” 119, “Ja” 107, “Präsident” 11, “Nicht teilgenommen” 10, “Entschuldigt” 8, “Enthaltung” 6.
-By area (every vote): abortion: “Ja” 2, “Nein” 2, “Entschuldigt” 1; assisted dying: “Nein” 2, “Nicht teilgenommen” 2, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nicht teilgenommen” 1; sex-based rights: “Nein” 9, “Ja” 4, “Nicht teilgenommen” 3, “Präsident” 1; parental rights and education: “Ja” 24, “Nein” 21, “Präsident” 6, “Entschuldigt” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 10, “Nein” 7, “Nicht teilgenommen” 4, “Präsident” 4, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Ja” 9, “Nein” 5; marriage and family: “Nein” 63, “Ja” 32, “Enthaltung” 4, “Nicht teilgenommen” 2, “Präsident” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 10, “Nein” 2, “Präsident” 2; prostitution and trafficking: “Nein” 16, “Ja” 14, “Präsident” 4, “Entschuldigt” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 210, against it 14.
+Recorded positions (262): “Nein” 120, “Ja” 107, “Präsident” 11, “Nicht teilgenommen” 10, “Entschuldigt” 8, “Enthaltung” 6.
+By area (every vote): abortion: “Ja” 2, “Nein” 2, “Entschuldigt” 1; assisted dying: “Nein” 2, “Nicht teilgenommen” 2, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nicht teilgenommen” 1; sex-based rights: “Nein” 9, “Ja” 4, “Nicht teilgenommen” 3, “Präsident” 1; parental rights and education: “Ja” 24, “Nein” 21, “Präsident” 6, “Entschuldigt” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 10, “Nein” 7, “Nicht teilgenommen” 4, “Präsident” 4, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Ja” 9, “Nein” 5; marriage and family: “Nein” 63, “Ja” 32, “Enthaltung” 4, “Nicht teilgenommen” 2, “Präsident” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 10, “Nein” 3, “Präsident” 2; prostitution and trafficking: “Nein” 16, “Ja” 14, “Präsident” 4, “Entschuldigt” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 211, against it 14.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 16, against us 23 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Sep 2015 | Nein | V (at the vote) | [Proposition de la majorité (donner suite); on: Der finanziellen Ausbeutung von Prostituierten ein Ende setzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130423) · bill's areas | prostitution and trafficking |
+| 7 Sep 2015 | Nein | V (at the vote) | [Proposition de la majorité (donner suite); on: Der finanziellen Ausbeutung von Prostituierten ein Ende setzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130423) · bill's areas · their vote meant: for the committee minority's proposal (ne pas donner suite) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 19 Jun 2015 | Nein | V (at the vote) | [Vote final; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted to reject the federal decree recommending rejection of that initiative, so the decree is not adopted (read by the free session judge) | marriage and family, tier 1 |
 | 19 Jun 2015 | Nein | V (at the vote) | [Vote final; on: ZGB. Vorsorgeausgleich bei Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130049) · bill's areas | marriage and family |
 | 19 Jun 2015 | Ja | V (at the vote) | [Vote final; on: Transplantationsgesetz. Teilrevision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130029) · their vote meant: a Yes voted to adopt the partial revision of the Transplantation Act as a whole (read by the free session judge) | organ donation, tier 1 |
@@ -61,10 +61,10 @@ The latest 20:
 | 20 Mar 2015 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Palästina. Für ein Ende der Verletzung der Kinderrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20132051) · bill's areas | parental rights and education |
 | 20 Mar 2015 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Gegen die Diskriminierung von homosexuellen, bisexuellen und transsexuellen Personen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20132020) · bill's areas | sex-based rights |
 | 18 Mar 2015 | Nein | V (at the vote) | [Vote final; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote rejected the draft federal decree on the popular initiative against the marriage penalty, in the National Council's final vote (read by the free session judge) | marriage and family, tier 1 |
-| 11 Mar 2015 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (donner suite); on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties |
-| 11 Mar 2015 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (donner suite); on: Änderung der Bundesverfassung (Art. 8 Abs. 2) und des Strafgesetzbuches (Art. 261bis)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130304) · bill's areas | conversion practices, sex-based rights, free speech and civil liberties |
+| 11 Mar 2015 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (donner suite); on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties, tier 1 |
+| 11 Mar 2015 | Nicht teilgenommen | V (at the vote) | [Proposition de la majorité (donner suite); on: Änderung der Bundesverfassung (Art. 8 Abs. 2) und des Strafgesetzbuches (Art. 261bis)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130304) · bill's areas | conversion practices, sex-based rights, free speech and civil liberties, tier 1 |
 
-241 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+242 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

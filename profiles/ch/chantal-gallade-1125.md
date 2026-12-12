@@ -36,11 +36,11 @@ Party spells, as the source dates them: SP (1 December 2003 to 6 December 2018).
 
 - Recorded at votes in the store: S (first 3 December 2007, last 6 December 2018).
 
-## Votes on our ground (380)
+## Votes on our ground (386)
 
-Recorded positions (380): “Ja” 245, “Nein” 108, “Nicht teilgenommen” 16, “Entschuldigt” 7, “Enthaltung” 4.
-By area (every vote): abortion: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 2, “Nein” 2, “Nicht teilgenommen” 2; gender medicine and children: “Nein” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 35, “Nein” 12, “Nicht teilgenommen” 3; parental rights and education: “Ja” 36, “Nein” 34, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 29, “Nein” 11, “Nicht teilgenommen” 2; religious freedom: “Nein” 14, “Ja” 12, “Nicht teilgenommen” 1; marriage and family: “Ja” 114, “Nein” 31, “Entschuldigt” 6, “Nicht teilgenommen” 3; surrogacy and embryology: “Ja” 12, “Nein” 4, “Entschuldigt” 1; prostitution and trafficking: “Ja” 28, “Nein” 7, “Enthaltung” 3; organ donation: “Ja” 6, “Nicht teilgenommen” 5, “Nein” 2, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 338, against it 14.
+Recorded positions (386): “Ja” 248, “Nein” 111, “Nicht teilgenommen” 16, “Entschuldigt” 7, “Enthaltung” 4.
+By area (every vote): abortion: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 2, “Nein” 2, “Nicht teilgenommen” 2; gender medicine and children: “Nein” 1; conversion practices: “Ja” 2; sex-based rights: “Ja” 35, “Nein” 12, “Nicht teilgenommen” 3; parental rights and education: “Ja” 36, “Nein” 34, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 29, “Nein” 12, “Nicht teilgenommen” 2; religious freedom: “Nein” 14, “Ja” 12, “Nicht teilgenommen” 1; marriage and family: “Ja” 115, “Nein” 31, “Entschuldigt” 6, “Nicht teilgenommen” 3; surrogacy and embryology: “Ja” 12, “Nein” 6, “Entschuldigt” 1; prostitution and trafficking: “Ja” 30, “Nein” 7, “Enthaltung” 3; organ donation: “Ja” 6, “Nicht teilgenommen” 5, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 344, against it 14.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 36, against us 31 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -48,11 +48,11 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 Dec 2018 | Ja | S (at the vote) | [Art. 13a; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
-| 3 Dec 2018 | Nein | S (at the vote) | [Abstimmung; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties |
+| 3 Dec 2018 | Nein | S (at the vote) | [Abstimmung; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties, tier 1 |
 | 28 Sep 2018 | Ja | S (at the vote) | [Vote final; on: Finanzhilfen für familienergänzende Kinderbetreuung. Verlängerung des Impulsprogramms des Bundes](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170497) | marriage and family, tier 2 |
-| 25 Sep 2018 | Ja | S (at the vote) | [Vote sur l'ensemble; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, free speech and civil liberties |
+| 25 Sep 2018 | Ja | S (at the vote) | [Vote sur l'ensemble; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for adopting the text “Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
 | 25 Sep 2018 | Ja | S (at the vote) | [Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire); on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orie…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes backed the committee majority's proposal for Article 261bis in the bill against discrimination on grounds of sexual orientation (read by the free session judge) | sex-based rights, free speech and civil liberties, tier 1 |
-| 25 Sep 2018 | Ja | S (at the vote) | [Entrer en matière; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas | sex-based rights, free speech and civil liberties |
+| 25 Sep 2018 | Ja | S (at the vote) | [Entrer en matière; on: Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130407) · bill's areas · their vote meant: for the committee majority's proposal (entrer en matière) on the text “Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
 | 25 Sep 2018 | Ja | S (at the vote) | [Vote sur l'ensemble; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
 | 25 Sep 2018 | Nein | S (at the vote) | [Chiffre romain II, al. 1bis; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
 | 25 Sep 2018 | Nein | S (at the vote) | [Chiffre romain II, al. 1bis; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
@@ -68,7 +68,7 @@ The latest 20:
 | 24 Sep 2018 | Ja | S (at the vote) | [Art. 13a, al. 1 et 2; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
 | 24 Sep 2018 | Ja | S (at the vote) | [Art. 13, al. 1 et 2; on: Gleichstellungsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170047) | sex-based rights, tier 2 |
 
-360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

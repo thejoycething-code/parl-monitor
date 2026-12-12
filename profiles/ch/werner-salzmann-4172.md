@@ -39,12 +39,12 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 
 - Recorded at votes in the store: V (first 30 November 2015, last 2 October 2026).
 
-## Votes on our ground (337)
+## Votes on our ground (342)
 
-Recorded positions (337): “Nein” 167, “Ja” 156, “Nicht teilgenommen” 7, “Enthaltung” 4, “Entschuldigt” 3.
-By area (every vote): abortion: “Nein” 4, “Ja” 2, “Nicht teilgenommen” 2; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Nein” 2; conversion practices: “Nein” 3; sex-based rights: “Nein” 38, “Ja” 14, “Nicht teilgenommen” 3, “Entschuldigt” 2; parental rights and education: “Ja” 13, “Nein” 13, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 39, “Nein” 17, “Nicht teilgenommen” 1; religious freedom: “Ja” 13, “Nein” 12, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 90, “Ja” 72, “Enthaltung” 3, “Nicht teilgenommen” 3, “Entschuldigt” 1; surrogacy and embryology: “Nein” 3, “Ja” 2; prostitution and trafficking: “Nein” 6, “Ja” 4, “Nicht teilgenommen” 2; organ donation: “Ja” 4, “Nein” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 322 vote(s): with their party's majority 316, against it 6.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 47, against us 28 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (342): “Nein” 169, “Ja” 159, “Nicht teilgenommen” 7, “Enthaltung” 4, “Entschuldigt” 3.
+By area (every vote): abortion: “Nein” 4, “Ja” 2, “Nicht teilgenommen” 2; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Nein” 2; conversion practices: “Nein” 3; sex-based rights: “Nein” 38, “Ja” 14, “Nicht teilgenommen” 3, “Entschuldigt” 2; parental rights and education: “Ja” 13, “Nein” 13, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 40, “Nein” 17, “Nicht teilgenommen” 1; religious freedom: “Ja” 13, “Nein” 12, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 90, “Ja” 73, “Enthaltung” 3, “Nicht teilgenommen” 3, “Entschuldigt” 1; surrogacy and embryology: “Ja” 3, “Nein” 3; prostitution and trafficking: “Nein” 8, “Ja” 4, “Nicht teilgenommen” 2; organ donation: “Ja” 4, “Nein” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 327 vote(s): with their party's majority 321, against it 6.
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 47, against us 31 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 5 Mar 2026 | Nicht teilgenommen | V (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas | parental rights and education |
 | 4 Mar 2026 | Ja | V (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 4 Mar 2026 | Ja | V (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
-| 19 Dec 2025 | Nein | V (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
+| 19 Dec 2025 | Nein | V (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 10 Dec 2025 | Ja | V (at the vote) | [Abstimmung über die Motion; on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: to accept a motion asking that family reunification be refused where the marriage was a proxy marriage, as its author proposed (read by the free session judge) | marriage and family, tier 1 |
 | 9 Dec 2025 | Nein | V (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Sep 2025 | Ja | V (at the vote) | [Schlussabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
@@ -71,13 +71,13 @@ The latest 20:
 | 23 Sep 2025 | Ja | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+322 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 
 - **Committees:** Büro Ständerat (Präsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Geschäftsprüfungskommission Arbeitsgruppe Risikomanagement Bund (Mitglied); Geschäftsprüfungskommission Ständerat (Vizepräsident/in); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Mitglied); GPK-NS Koordinationsgruppe (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Präsidium des Ständerates (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
 - **Cross-party groups:** Bienen (Mitglied); Bundeshaus-Band (Mitglied); Cyber (Mitglied); Energieversorgungssicherheit (Mitglied); Fair ist anders (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Gastgewerbe (GastroSuisse) (Mitglied); Glasfasernetz Schweiz (Mitglied); Hauptstadtregion Schweiz (Präsident/in); Landesausstellung (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Markt und Werbung (Mitglied); Mehrsprachigkeit CH (Mitglied); Raumentwicklung (Mitglied); Schweiz - Taiwan (Mitglied); Sicherheitspolitik (Präsident/in); Sport (Mitglied); Treuhand (Mitglied); Wohn- und Grundeigentum (Mitglied).
-- **Delegations:** Delegation bei der parlamentarischen Versammlung der NATO (Mitglied); Geschäftsprüfungsdelegation (Mitglied); Ständige parlamentarische Delegation zur Teilnahme an Aktivitäten im Rahmen der OECD (Stellvertreter/in); Verwaltungsdelegation (Mitglied).
+- **Delegations:** Delegation bei der parlamentarischen Versammlung der NATO (Mitglied); Geschäftsprüfungsdelegation (Mitglied); Ständige parlamentarische Delegation zur Teilnahme an Aktivitäten im Rahmen der OECD (Stellvertreter/in); Verwaltungsdelegation (Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -101,9 +101,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 523 of 619 recorded vote(s) (20 absent, 76 excused or on leave), 2025-12-08 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 508 of 603 recorded vote(s) (19 absent, 76 excused or on leave), 2025-12-10 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

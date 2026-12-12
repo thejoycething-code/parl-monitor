@@ -40,12 +40,12 @@ Party spells, as the source dates them: CVP (30 November 2015 to 3 December 2023
 
 - Recorded at votes in the store: C (first 30 November 2015, last 27 September 2019); M-E (first 2 December 2019, last 2 October 2026).
 
-## Votes on our ground (337)
+## Votes on our ground (342)
 
-Recorded positions (337): “Ja” 239, “Nein” 77, “Nicht teilgenommen” 16, “Enthaltung” 5.
-By area (every vote): abortion: “Ja” 5, “Nein” 3; assisted dying: “Ja” 3; gender medicine and children: “Ja” 2; conversion practices: “Ja” 2, “Enthaltung” 1; sex-based rights: “Ja” 42, “Nein” 11, “Nicht teilgenommen” 3, “Enthaltung” 1; parental rights and education: “Ja” 15, “Nein” 10, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 43, “Nein” 13, “Nicht teilgenommen” 1; religious freedom: “Ja” 22, “Nein” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 118, “Nein” 38, “Nicht teilgenommen” 9, “Enthaltung” 4; surrogacy and embryology: “Nein” 3, “Ja” 2; prostitution and trafficking: “Ja” 6, “Nein” 6; organ donation: “Ja” 4, “Nein” 2, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 314 vote(s): with their party's majority 300, against it 14.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 51, against us 25 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (342): “Ja” 243, “Nein” 78, “Nicht teilgenommen” 16, “Enthaltung” 5.
+By area (every vote): abortion: “Ja” 5, “Nein” 3; assisted dying: “Ja” 3; gender medicine and children: “Ja” 2; conversion practices: “Ja” 2, “Enthaltung” 1; sex-based rights: “Ja” 42, “Nein” 11, “Nicht teilgenommen” 3, “Enthaltung” 1; parental rights and education: “Ja” 15, “Nein” 10, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 44, “Nein” 13, “Nicht teilgenommen” 1; religious freedom: “Ja” 22, “Nein” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 119, “Nein” 38, “Nicht teilgenommen” 9, “Enthaltung” 4; surrogacy and embryology: “Ja” 3, “Nein” 3; prostitution and trafficking: “Ja” 7, “Nein” 7; organ donation: “Ja” 4, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 319 vote(s): with their party's majority 305, against it 14.
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 54, against us 24 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 |---|---|---|---|---|
 | 24 Sep 2026 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
 | 24 Sep 2026 | Nein | M-E (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | sex-based rights, tier 2 |
-| 19 Jun 2026 | Nein | M-E (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 19 Jun 2026 | Nein | M-E (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Nein | M-E (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 20 Mar 2026 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
 | 16 Mar 2026 | Nein | M-E (at the vote) | [Abstimmung über alle noch offenen Bestimmungen; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: backing the alternative wording proposed by the Sommaruga minority for the remaining provisions of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
@@ -62,7 +62,7 @@ The latest 20:
 | 5 Mar 2026 | Nein | M-E (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas | parental rights and education |
 | 4 Mar 2026 | Ja | M-E (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 4 Mar 2026 | Ja | M-E (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
-| 19 Dec 2025 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
+| 19 Dec 2025 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 10 Dec 2025 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: to accept a motion asking that family reunification be refused where the marriage was a proxy marriage, as its author proposed (read by the free session judge) | marriage and family, tier 1 |
 | 9 Dec 2025 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Sep 2025 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
@@ -72,7 +72,7 @@ The latest 20:
 | 23 Sep 2025 | Ja | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+322 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -116,9 +116,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 602 of 654 recorded vote(s) (52 absent), 2025-12-08 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 590 of 634 recorded vote(s) (44 absent), 2025-12-10 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

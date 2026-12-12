@@ -36,11 +36,11 @@ Party spells, as the source dates them: SVP (1 December 2003 to 1 December 2019)
 
 - Recorded at votes in the store: V (first 3 December 2007, last 27 September 2019).
 
-## Votes on our ground (425)
+## Votes on our ground (431)
 
-Recorded positions (425): “Nein” 219, “Ja” 177, “Nicht teilgenommen” 25, “Enthaltung” 2, “Entschuldigt” 2.
-By area (every vote): abortion: “Nein” 3, “Enthaltung” 1, “Ja” 1; assisted dying: “Nein” 3, “Ja” 2, “Entschuldigt” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 35, “Ja” 14, “Nicht teilgenommen” 5; parental rights and education: “Ja” 36, “Nein” 34, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 40, “Nein” 23, “Nicht teilgenommen” 8, “Enthaltung” 1; religious freedom: “Ja” 19, “Nein” 11; marriage and family: “Nein” 107, “Ja” 46, “Nicht teilgenommen” 8, “Entschuldigt” 1; surrogacy and embryology: “Ja” 13, “Nein” 5; prostitution and trafficking: “Nein” 19, “Ja” 13, “Nicht teilgenommen” 5, “Entschuldigt” 1; organ donation: “Ja” 10, “Nein” 2, “Nicht teilgenommen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 395 vote(s): with their party's majority 390, against it 5.
+Recorded positions (431): “Nein” 222, “Ja” 180, “Nicht teilgenommen” 25, “Enthaltung” 2, “Entschuldigt” 2.
+By area (every vote): abortion: “Nein” 3, “Enthaltung” 1, “Ja” 1; assisted dying: “Nein” 3, “Ja” 2, “Entschuldigt” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 35, “Ja” 14, “Nicht teilgenommen” 5; parental rights and education: “Ja” 36, “Nein” 34, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 41, “Nein” 23, “Nicht teilgenommen” 8, “Enthaltung” 1; religious freedom: “Ja” 19, “Nein” 11; marriage and family: “Nein” 107, “Ja” 47, “Nicht teilgenommen” 8, “Entschuldigt” 1; surrogacy and embryology: “Ja” 14, “Nein” 6; prostitution and trafficking: “Nein” 21, “Ja” 13, “Nicht teilgenommen” 5, “Entschuldigt” 1; organ donation: “Ja” 10, “Nein” 2, “Nicht teilgenommen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 401 vote(s): with their party's majority 396, against it 5.
 With us or against us, on the 75 recorded vote(s) with a verdict: with us 38, against us 37 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -68,7 +68,7 @@ The latest 20:
 | 21 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-405 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

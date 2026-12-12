@@ -36,11 +36,11 @@ Party spells, as the source dates them: EVP (13 September 2010 to 27 November 20
 
 - Recorded at votes in the store: CEg (first 13 September 2010, last 30 September 2011); CE (first 5 December 2011, last 25 September 2015); C (first 30 November 2015, last 27 September 2019); M-E (first 2 December 2019, last 30 September 2022).
 
-## Votes on our ground (671)
+## Votes on our ground (683)
 
-Recorded positions (671): “Ja” 441, “Nein” 200, “Enthaltung” 21, “Nicht teilgenommen” 7, “Entschuldigt” 2.
-By area (every vote): abortion: “Nein” 7, “Ja” 6, “Enthaltung” 1; assisted dying: “Ja” 6, “Nein” 1; gender medicine and children: “Ja” 5, “Nein” 5, “Enthaltung” 3; conversion practices: “Nein” 7, “Entschuldigt” 1, “Ja” 1; sex-based rights: “Ja” 55, “Nein” 25, “Enthaltung” 2, “Entschuldigt” 2; parental rights and education: “Ja” 63, “Nein” 27, “Enthaltung” 1; free speech and civil liberties: “Ja” 56, “Nein” 20, “Entschuldigt” 2, “Enthaltung” 1; religious freedom: “Ja” 22, “Nein” 15, “Enthaltung” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 215, “Nein” 88, “Enthaltung” 6, “Nicht teilgenommen” 5; surrogacy and embryology: “Nein” 12, “Enthaltung” 3, “Ja” 3; prostitution and trafficking: “Ja” 34, “Nein” 4, “Nicht teilgenommen” 1; organ donation: “Ja” 18, “Nein” 9, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 635 vote(s): with their party's majority 500, against it 135.
+Recorded positions (683): “Ja” 447, “Nein” 206, “Enthaltung” 21, “Nicht teilgenommen” 7, “Entschuldigt” 2.
+By area (every vote): abortion: “Nein” 7, “Ja” 6, “Enthaltung” 1; assisted dying: “Ja” 6, “Nein” 1; gender medicine and children: “Ja” 5, “Nein” 5, “Enthaltung” 3; conversion practices: “Nein” 7, “Entschuldigt” 1, “Ja” 1; sex-based rights: “Ja” 56, “Nein” 25, “Enthaltung” 2, “Entschuldigt” 2; parental rights and education: “Ja” 63, “Nein” 27, “Enthaltung” 1; free speech and civil liberties: “Ja” 57, “Nein” 20, “Entschuldigt” 2, “Enthaltung” 1; religious freedom: “Ja” 22, “Nein” 15, “Enthaltung” 4, “Nicht teilgenommen” 1; marriage and family: “Ja” 218, “Nein” 91, “Enthaltung” 6, “Nicht teilgenommen” 5; surrogacy and embryology: “Nein” 14, “Enthaltung” 3, “Ja” 3; prostitution and trafficking: “Ja” 35, “Nein” 5, “Nicht teilgenommen” 1; organ donation: “Ja” 18, “Nein” 9, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 647 vote(s): with their party's majority 508, against it 139.
 With us or against us, on the 109 recorded vote(s) with a verdict: with us 71, against us 38 (109 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 29 Sep 2022 | Ja | M-E (at the vote) | [Antrag der Kommission (Annahme des Postulates); on: Analyse der Standards im Bereich der schulischen Sexualaufklärung in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223877) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education, prostitution and trafficking |
 | 29 Sep 2022 | Ja | M-E (at the vote) | [Ordnungsantrag Cottier auf Wiederholung der Abstimmung; on: Analyse der Standards im Bereich der schulischen Sexualaufklärung in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223877) · bill's areas | parental rights and education, prostitution and trafficking |
 | 27 Sep 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Zugang zu Verhütungsmitteln für alle sicherstellen, auch während einer Krise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203998) · bill's areas | abortion |
-| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Kindeswohl im Asyl- und Ausländerrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204421) · bill's areas | parental rights and education |
+| 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Kindeswohl im Asyl- und Ausländerrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204421) · bill's areas · their vote meant: for adopting the text “Kindeswohl im Asyl- und Ausländerrecht” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Krisenzentren gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223334) · bill's areas | abortion |
 | 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme der Motion; on: Krisenzentren gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223333) · bill's areas | abortion |
 | 22 Sep 2022 | Ja | M-E (at the vote) | [Annahme des Postulates; on: Digitale Gewalt eindämmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223201) · bill's areas | free speech and civil liberties |
@@ -68,7 +68,7 @@ The latest 20:
 | 14 Sep 2022 | Ja | M-E (at the vote) | [Art. 7 Abs. 2 Bst. a Ziff. 2; on: Jugendschutz in den Bereichen Film und Videospiele. Bundesgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200069) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
 | 12 Sep 2022 | Nein | M-E (at the vote) | [Annahme der Motion; on: Keine Besteuerung von Entschädigungen, die infolge einer Diskriminierung oder einer missbräuchlichen Kündigung empf…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204614) · bill's areas | sex-based rights |
 
-651 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (23)
 

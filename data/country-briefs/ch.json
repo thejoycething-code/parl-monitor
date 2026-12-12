@@ -58,13 +58,14 @@
  "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-527": {
   "changelog": [
    "2026-11-21 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fe675457d7c0ab88d99e70fd3431a9e9d2f9217020f3526500f1d44ecabdc239",
+  "content": "8e22993fece1fd581209728415fe6a8fbd27c78c0899a71058330680d3010b6c",
   "generated": "2026-11-21",
   "key": "21.527",
   "ready": false,
-  "sha": "406b6e032835f0614118fb69b2a296df0e0d16cb6148a7d707f450ac8ce8a6ad",
+  "sha": "ccd1727e176de45f979ba828e98bf913531f390ccf6e9ff73e463557b8f56eb7",
   "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
  },
  "ch-ausgeburgert-durch-heirat-aufarbeitung-und-wiede-26-433": {

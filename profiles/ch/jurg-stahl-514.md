@@ -34,11 +34,11 @@ Party spells, as the source dates them: SVP (6 December 1999 to 2 June 2019).
 
 - Recorded at votes in the store: V (first 3 December 2007, last 9 May 2019).
 
-## Votes on our ground (404)
+## Votes on our ground (410)
 
-Recorded positions (404): “Nein” 177, “Ja” 149, “Präsident” 53, “Nicht teilgenommen” 18, “Enthaltung” 6, “Entschuldigt” 1.
-By area (every vote): abortion: “Nein” 3, “Enthaltung” 1, “Ja” 1; assisted dying: “Nein” 3, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 1, “Präsident” 1; sex-based rights: “Nein” 28, “Ja” 12, “Nicht teilgenommen” 6, “Präsident” 6; parental rights and education: “Ja” 29, “Nein” 27, “Präsident” 9, “Nicht teilgenommen” 5, “Enthaltung” 1; free speech and civil liberties: “Ja” 30, “Nein” 23, “Präsident” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 12, “Nein” 8, “Präsident” 5, “Nicht teilgenommen” 2; marriage and family: “Nein” 84, “Ja” 41, “Präsident” 31, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 12, “Nein” 3, “Präsident” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 19, “Nein” 17, “Nicht teilgenommen” 1, “Präsident” 1; organ donation: “Ja” 10, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 325 vote(s): with their party's majority 314, against it 11.
+Recorded positions (410): “Nein” 178, “Ja” 149, “Präsident” 57, “Nicht teilgenommen” 19, “Enthaltung” 6, “Entschuldigt” 1.
+By area (every vote): abortion: “Nein” 3, “Enthaltung” 1, “Ja” 1; assisted dying: “Nein” 3, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 1, “Präsident” 1; sex-based rights: “Nein” 28, “Ja” 12, “Nicht teilgenommen” 6, “Präsident” 6; parental rights and education: “Ja” 29, “Nein” 27, “Präsident” 9, “Nicht teilgenommen” 5, “Enthaltung” 1; free speech and civil liberties: “Ja” 30, “Nein” 23, “Präsident” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 12, “Nein” 8, “Präsident” 5, “Nicht teilgenommen” 2; marriage and family: “Nein” 84, “Ja” 41, “Präsident” 32, “Enthaltung” 1, “Entschuldigt” 1, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 12, “Nein” 4, “Nicht teilgenommen” 2, “Präsident” 2; prostitution and trafficking: “Ja” 19, “Nein” 17, “Präsident” 3, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 326 vote(s): with their party's majority 315, against it 11.
 With us or against us, on the 55 recorded vote(s) with a verdict: with us 26, against us 29 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,11 +62,11 @@ The latest 20:
 | 20 Mar 2019 | Nein | V (at the vote) | [Art. 6 cpv. 1; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Ja | V (at the vote) | [Art. 1 cpv. 1 lett. d (vale anche per l'art. 12); on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Ja | V (at the vote) | [Proposta di rinvio; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
-| 19 Mar 2019 | Nicht teilgenommen | V (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas | surrogacy and embryology |
+| 19 Mar 2019 | Nicht teilgenommen | V (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas | surrogacy and embryology, tier 1 |
 | 19 Mar 2019 | Ja | V (at the vote) | [Votazione sul complesso; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 19 Mar 2019 | Ja | V (at the vote) | [Art. 21f lett. a; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 
-384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+390 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

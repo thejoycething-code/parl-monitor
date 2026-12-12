@@ -33,11 +33,11 @@ Party spells, as the source dates them: SVP (30 November 2015 to 30 April 2021).
 
 - Recorded at votes in the store: V (first 30 November 2015, last 19 March 2021).
 
-## Votes on our ground (364)
+## Votes on our ground (374)
 
-Recorded positions (364): “Nein” 180, “Ja” 179, “Nicht teilgenommen” 4, “Enthaltung” 1.
-By area (every vote): abortion: “Nein” 2; assisted dying: “Nein” 1; gender medicine and children: “Nein” 9, “Ja” 2; conversion practices: “Nein” 7, “Ja” 1; sex-based rights: “Nein” 39, “Ja” 15; parental rights and education: “Nein” 11, “Ja” 7; free speech and civil liberties: “Ja” 30, “Nein” 14, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Nein” 14, “Ja” 12; marriage and family: “Ja” 113, “Nein” 102, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Nein” 2, “Ja” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 323, against it 36.
+Recorded positions (374): “Ja” 186, “Nein” 183, “Nicht teilgenommen” 4, “Enthaltung” 1.
+By area (every vote): abortion: “Nein” 2; assisted dying: “Nein” 1; gender medicine and children: “Nein” 9, “Ja” 2; conversion practices: “Nein” 7, “Ja” 1; sex-based rights: “Nein” 39, “Ja” 15; parental rights and education: “Nein” 11, “Ja” 7; free speech and civil liberties: “Ja” 31, “Nein” 14, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Nein” 14, “Ja” 12; marriage and family: “Ja” 118, “Nein” 103, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 3, “Nein” 2; prostitution and trafficking: “Nein” 4, “Ja” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 333, against it 36.
 With us or against us, on the 49 recorded vote(s) with a verdict: with us 27, against us 22 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -65,7 +65,7 @@ The latest 20:
 | 17 Mar 2021 | Ja | V (at the vote) | [Art. 3 Bst. e (gilt auch für Ziffer römisch II Abs. 14); on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
 | 15 Mar 2021 | Ja | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Im Interesse der Rechtsstaatlichkeit, der Souveränität und der Neutralität der Schweiz die Cry…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200403) · bill's areas | religious freedom |
 
-344 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+354 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

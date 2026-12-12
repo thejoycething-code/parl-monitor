@@ -35,21 +35,21 @@ Party spells, as the source dates them: SP (5 December 2011 to 31 May 2021).
 
 - Recorded at votes in the store: S (first 5 December 2011, last 31 May 2021).
 
-## Votes on our ground (540)
+## Votes on our ground (551)
 
-Recorded positions (540): “Ja” 324, “Nein” 184, “Nicht teilgenommen” 26, “Enthaltung” 5, “Entschuldigt” 1.
-By area (every vote): abortion: “Ja” 4, “Nicht teilgenommen” 1; assisted dying: “Ja” 5; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 45, “Nein” 16, “Nicht teilgenommen” 5; parental rights and education: “Ja” 30, “Nein” 30; free speech and civil liberties: “Nein” 32, “Ja” 26, “Nicht teilgenommen” 3, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Ja” 17, “Nein” 15, “Entschuldigt” 1; marriage and family: “Ja” 189, “Nein” 82, “Nicht teilgenommen” 2, “Enthaltung” 1; surrogacy and embryology: “Nein” 8, “Ja” 5, “Enthaltung” 2; prostitution and trafficking: “Ja” 18, “Nein” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Nicht teilgenommen” 13, “Ja” 7, “Nein” 3, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 507 vote(s): with their party's majority 504, against it 3.
+Recorded positions (551): “Ja” 328, “Nein” 190, “Nicht teilgenommen” 27, “Enthaltung” 5, “Entschuldigt” 1.
+By area (every vote): abortion: “Ja” 4, “Nicht teilgenommen” 1; assisted dying: “Ja” 5; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 45, “Nein” 16, “Nicht teilgenommen” 5; parental rights and education: “Ja” 30, “Nein” 30; free speech and civil liberties: “Nein” 32, “Ja” 26, “Nicht teilgenommen” 4, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Ja” 17, “Nein” 15, “Entschuldigt” 1; marriage and family: “Ja” 191, “Nein” 86, “Nicht teilgenommen” 2, “Enthaltung” 1; surrogacy and embryology: “Nein” 10, “Ja” 5, “Enthaltung” 2; prostitution and trafficking: “Ja” 20, “Nein” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Nicht teilgenommen” 13, “Ja” 7, “Nein” 3, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 517 vote(s): with their party's majority 514, against it 3.
 With us or against us, on the 74 recorded vote(s) with a verdict: with us 38, against us 36 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 31 May 2021 | Ja | S (at the vote) | [Annahme der Motion; on: Individualbesteuerung endlich auch in der Schweiz einführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193630) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 31 May 2021 | Ja | S (at the vote) | [Annahme der Motion; on: Individualbesteuerung endlich auch in der Schweiz einführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193630) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for adopting the text “Individualbesteuerung endlich auch in der Schweiz einführen” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: Homo mensura. Der Mann, das Mass in Forschung und Medizin?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193577) · bill's areas | gender medicine and children |
-| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204452) · bill's areas | sex-based rights |
-| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204451) · bill's areas | sex-based rights |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204452) · bill's areas | sex-based rights, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204451) · bill's areas | sex-based rights, tier 1 |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 2; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Gesamtabstimmung; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
 | 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 18 Abs. 1 Bst. d; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
@@ -67,7 +67,7 @@ The latest 20:
 | 19 Mar 2021 | Ja | S (at the vote) | [Schlussabstimmung; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) | marriage and family, tier 2 |
 | 18 Mar 2021 | Ja | S (at the vote) | [Dringlichkeitsklausel; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · bill's areas | marriage and family |
 
-520 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+531 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (29)
 

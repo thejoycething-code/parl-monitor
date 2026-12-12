@@ -32,11 +32,11 @@ Party spells, as the source dates them: SVP (1 December 2003 to 31 December 2015
 
 - Recorded at votes in the store: V (first 3 December 2007, last 18 December 2015).
 
-## Votes on our ground (264)
+## Votes on our ground (265)
 
-Recorded positions (264): “Nein” 129, “Ja” 114, “Enthaltung” 11, “Nicht teilgenommen” 10.
-By area (every vote): abortion: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 3, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 1; conversion practices: “Nein” 1; sex-based rights: “Nein” 12, “Ja” 4, “Nicht teilgenommen” 1; parental rights and education: “Ja” 28, “Nein” 28, “Enthaltung” 1; free speech and civil liberties: “Ja” 15, “Nein” 11, “Enthaltung” 1; religious freedom: “Ja” 8, “Nein” 5, “Enthaltung” 1; marriage and family: “Nein” 64, “Ja” 33, “Enthaltung” 5, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 11, “Nicht teilgenommen” 2, “Enthaltung” 1, “Nein” 1; prostitution and trafficking: “Ja” 18, “Nein” 16, “Enthaltung” 2; organ donation: “Ja” 12, “Nein” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 228, against it 14.
+Recorded positions (265): “Nein” 130, “Ja” 114, “Enthaltung” 11, “Nicht teilgenommen” 10.
+By area (every vote): abortion: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 3, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 1; conversion practices: “Nein” 1; sex-based rights: “Nein” 12, “Ja” 4, “Nicht teilgenommen” 1; parental rights and education: “Ja” 28, “Nein” 28, “Enthaltung” 1; free speech and civil liberties: “Ja” 15, “Nein” 11, “Enthaltung” 1; religious freedom: “Ja” 8, “Nein” 5, “Enthaltung” 1; marriage and family: “Nein” 64, “Ja” 33, “Enthaltung” 5, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 11, “Nein” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Ja” 18, “Nein” 16, “Enthaltung” 2; organ donation: “Ja” 12, “Nein” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 229, against it 14.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 17, against us 23 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -45,8 +45,8 @@ The latest 20:
 |---|---|---|---|---|
 | 17 Dec 2015 | Nicht teilgenommen | V (at the vote) | [Antrag der Mehrheit (= Folge geben); on: Verlängerung der Anstossfinanzierung von familienergänzenden Kinderbetreuungsplätzen durch den Bund](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20140306) · bill's areas | marriage and family |
 | 14 Dec 2015 | Nicht teilgenommen | V (at the vote) | [Annahme der Motion; on: Unbürokratisches Jawort](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20134037) · bill's areas | marriage and family |
-| 10 Dec 2015 | Nicht teilgenommen | V (at the vote) | [Antrag der Mehrheit (Annahme des Postulates); on: Leihmutterschaft. Für eine nationale Sensibilisierungskampagne](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153501) · bill's areas | surrogacy and embryology |
-| 7 Sep 2015 | Nein | V (at the vote) | [Proposition de la majorité (donner suite); on: Der finanziellen Ausbeutung von Prostituierten ein Ende setzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130423) · bill's areas | prostitution and trafficking |
+| 10 Dec 2015 | Nicht teilgenommen | V (at the vote) | [Antrag der Mehrheit (Annahme des Postulates); on: Leihmutterschaft. Für eine nationale Sensibilisierungskampagne](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153501) · bill's areas | surrogacy and embryology, tier 1 |
+| 7 Sep 2015 | Nein | V (at the vote) | [Proposition de la majorité (donner suite); on: Der finanziellen Ausbeutung von Prostituierten ein Ende setzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130423) · bill's areas · their vote meant: for the committee minority's proposal (ne pas donner suite) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 19 Jun 2015 | Nein | V (at the vote) | [Vote final; on: Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130085) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted to reject the federal decree recommending rejection of that initiative, so the decree is not adopted (read by the free session judge) | marriage and family, tier 1 |
 | 19 Jun 2015 | Nein | V (at the vote) | [Vote final; on: ZGB. Vorsorgeausgleich bei Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130049) · bill's areas | marriage and family |
 | 19 Jun 2015 | Ja | V (at the vote) | [Vote final; on: Transplantationsgesetz. Teilrevision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130029) · their vote meant: a Yes voted to adopt the partial revision of the Transplantation Act as a whole (read by the free session judge) | organ donation, tier 1 |
@@ -64,7 +64,7 @@ The latest 20:
 | 20 Mar 2015 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Palästina. Für ein Ende der Verletzung der Kinderrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20132051) · bill's areas | parental rights and education |
 | 20 Mar 2015 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Gegen die Diskriminierung von homosexuellen, bisexuellen und transsexuellen Personen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20132020) · bill's areas | sex-based rights |
 
-244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+245 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

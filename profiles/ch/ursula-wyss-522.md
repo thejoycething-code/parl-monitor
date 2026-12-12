@@ -30,11 +30,11 @@ Party spells, as the source dates them: SP (6 December 1999 to 3 March 2013).
 
 - Recorded at votes in the store: S (first 3 December 2007, last 14 December 2012).
 
-## Votes on our ground (174)
+## Votes on our ground (175)
 
-Recorded positions (174): “Ja” 91, “Nein” 48, “Nicht teilgenommen” 33, “Enthaltung” 2.
-By area (every vote): abortion: “Nicht teilgenommen” 2; assisted dying: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 1; sex-based rights: “Nicht teilgenommen” 5, “Ja” 2, “Nein” 1; parental rights and education: “Ja” 23, “Nein” 20, “Nicht teilgenommen” 4, “Enthaltung” 1; free speech and civil liberties: “Ja” 17, “Nicht teilgenommen” 3; religious freedom: “Nein” 7, “Ja” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 37, “Nein” 19, “Nicht teilgenommen” 11; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 18, “Nicht teilgenommen” 16; organ donation: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 137, against it 1.
+Recorded positions (175): “Ja” 91, “Nein” 49, “Nicht teilgenommen” 33, “Enthaltung” 2.
+By area (every vote): abortion: “Nicht teilgenommen” 2; assisted dying: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 1; sex-based rights: “Nicht teilgenommen” 5, “Ja” 2, “Nein” 1; parental rights and education: “Ja” 23, “Nein” 20, “Nicht teilgenommen” 4, “Enthaltung” 1; free speech and civil liberties: “Ja” 17, “Nicht teilgenommen” 3; religious freedom: “Nein” 7, “Ja” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 37, “Nein” 19, “Nicht teilgenommen” 11; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Ja” 18, “Nicht teilgenommen” 16; organ donation: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 138, against it 1.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 13, against us 12 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 13 Dec 2012 | Ja | S (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
 | 28 Sep 2012 | Ja | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2012 | Ja | S (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
-| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 1 |
 | 26 Sep 2012 | Ja | S (at the vote) | [Gesamtabstimmung; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 26 Sep 2012 | Nein | S (at the vote) | [Ziff. III; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 26 Sep 2012 | Nein | S (at the vote) | [Schlusstitel, Art. 12, Abs. 5; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
@@ -62,7 +62,7 @@ The latest 20:
 | 25 Sep 2012 | Nein | S (at the vote) | [Art. 301, Abs. 1bis, Ziff. 1; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 25 Sep 2012 | Nein | S (at the vote) | [Art. 301, Abs. 1; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 
-154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+155 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

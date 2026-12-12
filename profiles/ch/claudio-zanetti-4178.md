@@ -31,11 +31,11 @@ Party spells, as the source dates them: SVP (30 November 2015 to 1 December 2019
 
 - Recorded at votes in the store: V (first 30 November 2015, last 27 September 2019).
 
-## Votes on our ground (164)
+## Votes on our ground (169)
 
-Recorded positions (164): “Nein” 87, “Ja” 74, “Nicht teilgenommen” 2, “Enthaltung” 1.
-By area (every vote): conversion practices: “Nein” 1; sex-based rights: “Nein” 27, “Ja” 10; parental rights and education: “Ja” 8, “Nein” 7; free speech and civil liberties: “Ja” 30, “Nein” 13, “Nicht teilgenommen” 2; religious freedom: “Ja” 10, “Nein” 5, “Enthaltung” 1; marriage and family: “Nein” 41, “Ja” 17; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Ja” 1, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 161 vote(s): with their party's majority 160, against it 1.
+Recorded positions (169): “Nein” 89, “Ja” 77, “Nicht teilgenommen” 2, “Enthaltung” 1.
+By area (every vote): conversion practices: “Nein” 1; sex-based rights: “Nein” 27, “Ja” 10; parental rights and education: “Ja” 8, “Nein” 7; free speech and civil liberties: “Ja” 31, “Nein” 13, “Nicht teilgenommen” 2; religious freedom: “Ja” 10, “Nein” 5, “Enthaltung” 1; marriage and family: “Nein” 41, “Ja” 18; surrogacy and embryology: “Ja” 3, “Nein” 2; prostitution and trafficking: “Nein” 3, “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 165, against it 1.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 18, against us 14 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,7 @@ The latest 20:
 | 21 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | V (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

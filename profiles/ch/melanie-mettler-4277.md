@@ -35,12 +35,12 @@ Party spells, as the source dates them: glp (2 December 2019 to 3 March 2025).
 
 - Recorded at votes in the store: GL (first 2 December 2019, last 3 March 2025).
 
-## Votes on our ground (509)
+## Votes on our ground (516)
 
-Recorded positions (509): “Ja” 326, “Nein” 108, “Nicht teilgenommen” 54, “Entschuldigt” 15, “Enthaltung” 6.
-By area (every vote): abortion: “Ja” 19, “Nein” 5, “Entschuldigt” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; assisted dying: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 8, “Entschuldigt” 2, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 50, “Nein” 14, “Nicht teilgenommen” 10, “Entschuldigt” 3, “Enthaltung” 2; parental rights and education: “Ja” 25, “Nicht teilgenommen” 6, “Nein” 4, “Entschuldigt” 1; free speech and civil liberties: “Ja” 19, “Nein” 4, “Entschuldigt” 3; religious freedom: “Ja” 16, “Nicht teilgenommen” 10, “Nein” 6; marriage and family: “Ja” 193, “Nein” 68, “Nicht teilgenommen” 24, “Enthaltung” 2, “Entschuldigt” 2; surrogacy and embryology: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 24, “Nein” 9, “Entschuldigt” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 16, “Nein” 3, “Nicht teilgenommen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 434 vote(s): with their party's majority 429, against it 5.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 30, against us 37 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (516): “Ja” 330, “Nein” 111, “Nicht teilgenommen” 54, “Entschuldigt” 15, “Enthaltung” 6.
+By area (every vote): abortion: “Ja” 19, “Nein” 5, “Entschuldigt” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; assisted dying: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 8, “Entschuldigt” 2, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 51, “Nein” 14, “Nicht teilgenommen” 10, “Entschuldigt” 3, “Enthaltung” 2; parental rights and education: “Ja” 25, “Nicht teilgenommen” 6, “Nein” 4, “Entschuldigt” 1; free speech and civil liberties: “Ja” 19, “Nein” 4, “Entschuldigt” 3; religious freedom: “Ja” 16, “Nicht teilgenommen” 10, “Nein” 6; marriage and family: “Ja” 196, “Nein” 71, “Nicht teilgenommen” 24, “Enthaltung” 2, “Entschuldigt” 2; surrogacy and embryology: “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 24, “Nein” 9, “Entschuldigt” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 16, “Nein” 3, “Nicht teilgenommen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 441 vote(s): with their party's majority 436, against it 5.
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 33, against us 37 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ The latest 20:
 | 24 Sep 2024 | Nein | GL (at the vote) | [Antrag der Mehrheit (Abschreibung); on: Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190308) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote backed the minority's proposal, led by Piller Carrard, to keep the motion on covering medical costs of abortions before week 13 open rather than writing it off (read by the free session judge) | abortion, tier 1 |
 | 19 Sep 2024 | Nein | GL (at the vote) | [Annahme des Postulates; on: Kennzeichnungspflicht für retuschierte Personenbilder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233620) · bill's areas | parental rights and education |
 
-489 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+496 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

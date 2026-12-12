@@ -32,11 +32,11 @@ Party spells, as the source dates them: CVP (30 November 2015 to 1 December 2019
 
 - Recorded at votes in the store: C (first 30 November 2015, last 27 September 2019).
 
-## Votes on our ground (164)
+## Votes on our ground (169)
 
-Recorded positions (164): “Ja” 121, “Nein” 34, “Enthaltung” 5, “Nicht teilgenommen” 3, “Entschuldigt” 1.
-By area (every vote): conversion practices: “Nein” 1; sex-based rights: “Ja” 31, “Nein” 5, “Enthaltung” 1; parental rights and education: “Ja” 10, “Nein” 5; free speech and civil liberties: “Ja” 33, “Nein” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 11, “Nein” 5; marriage and family: “Ja” 42, “Nein” 11, “Enthaltung” 2, “Nicht teilgenommen” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Enthaltung” 1, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 148, against it 4.
+Recorded positions (169): “Ja” 124, “Nein” 35, “Enthaltung” 5, “Nicht teilgenommen” 4, “Entschuldigt” 1.
+By area (every vote): conversion practices: “Nein” 1; sex-based rights: “Ja” 31, “Nein” 5, “Enthaltung” 1; parental rights and education: “Ja” 10, “Nein” 5; free speech and civil liberties: “Ja” 33, “Nein” 10, “Nicht teilgenommen” 2, “Enthaltung” 1; religious freedom: “Ja” 11, “Nein” 5; marriage and family: “Ja” 43, “Nein” 11, “Enthaltung” 2, “Nicht teilgenommen” 2, “Entschuldigt” 1; surrogacy and embryology: “Ja” 4, “Nein” 1; prostitution and trafficking: “Nein” 2, “Enthaltung” 1, “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 156 vote(s): with their party's majority 152, against it 4.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 15, against us 16 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,7 +64,7 @@ The latest 20:
 | 21 Jun 2019 | Ja | C (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | C (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

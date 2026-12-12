@@ -32,25 +32,25 @@ Party spells, as the source dates them: GPS (3 December 2007 to 26 November 2013
 
 - Recorded at votes in the store: G (first 3 December 2007, last 26 November 2013).
 
-## Votes on our ground (195)
+## Votes on our ground (196)
 
-Recorded positions (195): “Ja” 120, “Nein” 55, “Nicht teilgenommen” 18, “Enthaltung” 2.
-By area (every vote): abortion: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 5, “Nein” 3, “Nicht teilgenommen” 2, “Enthaltung” 1; parental rights and education: “Ja” 36, “Nein” 16, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 14, “Nicht teilgenommen” 6, “Nein” 2; religious freedom: “Nein” 8, “Ja” 5; marriage and family: “Ja” 46, “Nein” 20, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Ja” 24, “Nein” 7, “Nicht teilgenommen” 3; organ donation: “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 174, against it 1.
+Recorded positions (196): “Ja” 120, “Nein” 56, “Nicht teilgenommen” 18, “Enthaltung” 2.
+By area (every vote): abortion: “Enthaltung” 1, “Ja” 1, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 5, “Nein” 3, “Nicht teilgenommen” 2, “Enthaltung” 1; parental rights and education: “Ja” 36, “Nein” 16, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 14, “Nicht teilgenommen” 6, “Nein” 2; religious freedom: “Nein” 8, “Ja” 5; marriage and family: “Ja” 46, “Nein” 20, “Nicht teilgenommen” 4; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Ja” 24, “Nein” 7, “Nicht teilgenommen” 3; organ donation: “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 176 vote(s): with their party's majority 175, against it 1.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 15, against us 13 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme des Postulates; on: Krippen vergünstigen und den Sektor dynamisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133259) · bill's areas | marriage and family |
-| 27 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme des Postulates; on: Familienpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133135) · bill's areas | marriage and family |
+| 27 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme des Postulates; on: Krippen vergünstigen und den Sektor dynamisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133259) · bill's areas | marriage and family, tier 1 |
+| 27 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme des Postulates; on: Familienpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133135) · bill's areas | marriage and family, tier 1 |
 | 27 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Schlussabstimmung; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwang…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) | abortion, tier 1 |
 | 26 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme der Motion; on: Schweizer Armee. Keine Zusammenarbeit ohne Achtung der Menschenrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124073) · bill's areas | free speech and civil liberties |
 | 23 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Opfer häuslicher Gewalt besser schützen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124025) · bill's areas | sex-based rights |
 | 19 Sep 2013 | Nein | G (at the vote) | [Annahme des Postulates; on: Diplomatische Beziehungen mit dem Heiligen Stuhl](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124070) · bill's areas | religious freedom |
 | 19 Sep 2013 | Ja | G (at the vote) | [Annahme der Motion; on: Ratifizierung des dritten Fakultativprotokolls zur Uno-Kinderrechtskonvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123623) · bill's areas | parental rights and education |
-| 12 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme der Motion; on: Organspende. Wechsel zur Widerspruchslösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123767) · bill's areas | organ donation |
+| 12 Sep 2013 | Nicht teilgenommen | G (at the vote) | [Annahme der Motion; on: Organspende. Wechsel zur Widerspruchslösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123767) · bill's areas | organ donation, tier 1 |
 | 11 Sep 2013 | Ja | G (at the vote) | [Annahme der Motion; on: Suizidprävention. Handlungsspielraum wirkungsvoller nutzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113973) · bill's areas | assisted dying |
 | 21 Jun 2013 | Ja | G (at the vote) | [Schlussabstimmung; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
 | 19 Jun 2013 | Ja | G (at the vote) | [Antrag der Mehrheit (Ablehnung der Motion); on: Strafbarkeit der Hehlerei mit gestohlenen Bankkundendaten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123976) · bill's areas | free speech and civil liberties |
@@ -64,7 +64,7 @@ The latest 20:
 | 17 Apr 2013 | Ja | G (at the vote) | [Annahme der Motion; on: Gleichstellungsgesetz. Umfassende Informationskampagne](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113514) · bill's areas | sex-based rights |
 | 17 Apr 2013 | Ja | G (at the vote) | [Art. 2; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwangerschaftsab…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · their vote meant: a Yes vote backed the committee majority, recommending rejection of the popular initiative to remove abortion costs from compulsory basic health insurance (read by the free session judge) | abortion, tier 1 |
 
-175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (6)
 

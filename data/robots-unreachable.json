@@ -39,6 +39,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://ogd.parl.apps.be.ch": {
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "reason": "<urlopen error timed out>"
+ },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
   "last": "2026-12-05",

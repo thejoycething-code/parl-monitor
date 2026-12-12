@@ -37,11 +37,11 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to 3 Dece
 
 - Recorded at votes in the store: RL (first 30 November 2015, last 29 September 2023).
 
-## Votes on our ground (235)
+## Votes on our ground (240)
 
-Recorded positions (235): “Ja” 126, “Nein” 97, “Enthaltung” 9, “Nicht teilgenommen” 3.
-By area (every vote): abortion: “Ja” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 3; sex-based rights: “Nein” 26, “Ja” 17; parental rights and education: “Ja” 12, “Nein” 11, “Enthaltung” 2; free speech and civil liberties: “Ja” 27, “Nein” 15, “Enthaltung” 2, “Nicht teilgenommen” 1; religious freedom: “Ja” 12, “Nein” 10, “Enthaltung” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 50, “Nein” 39, “Enthaltung” 2, “Nicht teilgenommen” 1; surrogacy and embryology: “Nein” 3, “Ja” 2; prostitution and trafficking: “Ja” 2, “Nein” 2; organ donation: “Ja” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 200, against it 22.
+Recorded positions (240): “Ja” 128, “Nein” 100, “Enthaltung” 9, “Nicht teilgenommen” 3.
+By area (every vote): abortion: “Ja” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 3; sex-based rights: “Nein” 26, “Ja” 17; parental rights and education: “Ja” 12, “Nein” 11, “Enthaltung” 2; free speech and civil liberties: “Ja” 28, “Nein” 15, “Enthaltung” 2, “Nicht teilgenommen” 1; religious freedom: “Ja” 12, “Nein” 10, “Enthaltung” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 50, “Nein” 40, “Enthaltung” 2, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 3, “Nein” 3; prostitution and trafficking: “Nein” 4, “Ja” 2; organ donation: “Ja” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 205, against it 22.
 With us or against us, on the 45 recorded vote(s) with a verdict: with us 20, against us 25 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -69,7 +69,7 @@ The latest 20:
 | 14 Dec 2022 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Gewaltfreie Erziehung im ZGB verankern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194632) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 | 12 Dec 2022 | Nein | RL (at the vote) | [Vote sur la motion; on: Statistik über Kinder, die Zeuginnen und Zeugen von häuslicher Gewalt sind](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203772) · bill's areas | sex-based rights |
 
-215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -34,11 +34,11 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 12 June
 
 - Recorded at votes in the store: RL (first 5 December 2011, last 11 June 2020).
 
-## Votes on our ground (337)
+## Votes on our ground (343)
 
-Recorded positions (337): “Ja” 150, “Nein” 148, “Entschuldigt” 26, “Nicht teilgenommen” 11, “Enthaltung” 2.
-By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 2, “Nein” 2; conversion practices: “Entschuldigt” 4, “Ja” 1, “Nein” 1; sex-based rights: “Nein” 25, “Ja” 22, “Entschuldigt” 4, “Enthaltung” 1; parental rights and education: “Ja” 32, “Nein” 24, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 29, “Entschuldigt” 15, “Nein” 15, “Nicht teilgenommen” 2; religious freedom: “Nein” 19, “Ja” 8, “Nicht teilgenommen” 1; marriage and family: “Nein” 59, “Ja” 43, “Entschuldigt” 9, “Nicht teilgenommen” 8, “Enthaltung” 1; surrogacy and embryology: “Ja” 9, “Nein” 5, “Entschuldigt” 1; prostitution and trafficking: “Ja” 15, “Nein” 7, “Entschuldigt” 1; organ donation: “Ja” 8, “Nein” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 269, against it 27.
+Recorded positions (343): “Ja” 153, “Nein” 151, “Entschuldigt” 26, “Nicht teilgenommen” 11, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 2, “Nein” 2; conversion practices: “Entschuldigt” 4, “Ja” 1, “Nein” 1; sex-based rights: “Nein” 25, “Ja” 22, “Entschuldigt” 4, “Enthaltung” 1; parental rights and education: “Ja” 32, “Nein” 24, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 30, “Entschuldigt” 15, “Nein” 15, “Nicht teilgenommen” 2; religious freedom: “Nein” 19, “Ja” 8, “Nicht teilgenommen” 1; marriage and family: “Nein” 59, “Ja” 44, “Entschuldigt” 9, “Nicht teilgenommen” 8, “Enthaltung” 1; surrogacy and embryology: “Ja” 10, “Nein” 6, “Entschuldigt” 1; prostitution and trafficking: “Ja” 15, “Nein” 9, “Entschuldigt” 1; organ donation: “Ja” 8, “Nein” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 302 vote(s): with their party's majority 274, against it 28.
 With us or against us, on the 61 recorded vote(s) with a verdict: with us 20, against us 41 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -66,7 +66,7 @@ The latest 20:
 | 17 Sep 2019 | Ja | RL (at the vote) | [Art.. 13 (vale ancher per art. 13 cpv. 3, art. 14 cpv. 2 e 5, art. 15 cpv. 1 lett. g, k e l, art. 17, art. 19 cpv. 1 e 2, sezione 7 art. 25…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 17 Sep 2019 | Nicht teilgenommen | RL (at the vote) | [Ar. 13 (vale anche per art. 13 cpv. 3, art. 14 cpv. 2 e 5, art. 15 cpv. 1 lett. g, k e l, art. 17, art. 19 cpv. 1 e 2, sezione 7 art. 25, a…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 
-317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+323 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -32,14 +32,14 @@ Party spells, as the source dates them: SP (4 March 2013 to now).
 
 ## Party history
 
-- Recorded at votes in the store: S (first 4 March 2013, last 8 December 2026).
+- Recorded at votes in the store: S (first 4 March 2013, last 10 December 2026).
 
-## Votes on our ground (867)
+## Votes on our ground (879)
 
-Recorded positions (867): “Ja” 567, “Nein” 250, “Entschuldigt” 30, “Nicht teilgenommen” 14, “Enthaltung” 6.
-By area (every vote): abortion: “Ja” 28, “Nein” 8, “Entschuldigt” 1; assisted dying: “Ja” 10, “Nein” 3; gender medicine and children: “Ja” 7, “Entschuldigt” 4, “Nein” 2; conversion practices: “Ja” 7, “Entschuldigt” 3, “Nein” 1; sex-based rights: “Ja” 103, “Nein” 30, “Entschuldigt” 4; parental rights and education: “Ja” 49, “Nein” 13, “Nicht teilgenommen” 5, “Entschuldigt” 3; free speech and civil liberties: “Ja” 49, “Nein” 38, “Entschuldigt” 2, “Nicht teilgenommen” 2; religious freedom: “Ja” 27, “Nein” 23, “Entschuldigt” 4, “Nicht teilgenommen” 2; marriage and family: “Ja” 304, “Nein” 126, “Entschuldigt” 7, “Nicht teilgenommen” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 10, “Entschuldigt” 9, “Nein” 3; prostitution and trafficking: “Ja” 27, “Nein” 12, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; organ donation: “Ja” 23, “Nein” 4, “Enthaltung” 2, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 817 vote(s): with their party's majority 811, against it 6.
-With us or against us, on the 146 recorded vote(s) with a verdict: with us 68, against us 78 (137 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (879): “Ja” 572, “Nein” 257, “Entschuldigt” 30, “Nicht teilgenommen” 14, “Enthaltung” 6.
+By area (every vote): abortion: “Ja” 28, “Nein” 8, “Entschuldigt” 1; assisted dying: “Ja” 10, “Nein” 3; gender medicine and children: “Ja” 7, “Entschuldigt” 4, “Nein” 2; conversion practices: “Ja” 7, “Entschuldigt” 3, “Nein” 1; sex-based rights: “Ja” 103, “Nein” 31, “Entschuldigt” 4; parental rights and education: “Ja” 49, “Nein” 13, “Nicht teilgenommen” 5, “Entschuldigt” 3; free speech and civil liberties: “Ja” 49, “Nein” 39, “Entschuldigt” 2, “Nicht teilgenommen” 2; religious freedom: “Ja” 27, “Nein” 23, “Entschuldigt” 4, “Nicht teilgenommen” 2; marriage and family: “Ja” 307, “Nein” 130, “Entschuldigt” 7, “Nicht teilgenommen” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 10, “Entschuldigt” 9, “Nein” 4; prostitution and trafficking: “Ja” 29, “Nein” 12, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; organ donation: “Ja” 23, “Nein” 4, “Enthaltung” 2, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 829 vote(s): with their party's majority 823, against it 6.
+With us or against us, on the 147 recorded vote(s) with a verdict: with us 70, against us 77 (138 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,17 +56,17 @@ The latest 20:
 | 17 Sep 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Anerkennung und Schutz von Frauen im Asylwesen, die sexuelle oder geschlechtsspezifische Gewalt erfahren haben](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254616) · bill's areas | sex-based rights |
 | 17 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Asyl. Rückführung gesundheitlich beeinträchtigter Kinder stoppen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253058) · bill's areas | parental rights and education |
 | 14 Sep 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Zusammenspiel von Invalidenversicherung und Bildungssystem bei der Unterstützung von Kindern mit Behinderungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263136) · bill's areas | parental rights and education |
-| 19 Jun 2026 | Ja | S (at the vote) | [Vote final; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 19 Jun 2026 | Ja | S (at the vote) | [Vote final; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 19 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 16 Jun 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas | sex-based rights, parental rights and education, marriage and family |
+| 16 Jun 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas · their vote meant: for adopting the text “Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die…” (by rule, from the vote's wording and the bill) | sex-based rights, parental rights and education, marriage and family, tier 1 |
 | 11 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: voting No meant rejecting the motion "No family reunification for proxy marriages" (read by the free session judge) | marriage and family, tier 1 |
 | 9 Jun 2026 | Ja | S (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes backed the committee majority's proposal to proceed with the initiative on a transitional rule extending the storage period for frozen eggs (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Ja | S (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
 | 30 Apr 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
-| 29 Apr 2026 | Ja | S (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 29 Apr 2026 | Ja | S (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
 
-847 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+859 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (13)
 
@@ -111,9 +111,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1533 of 1543 recorded vote(s) (10 absent), 2025-12-08 to 2026-12-08.
+- **Plenary votes** (derived): cast a vote in 1501 of 1511 recorded vote(s) (10 absent), 2025-12-10 to 2026-12-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

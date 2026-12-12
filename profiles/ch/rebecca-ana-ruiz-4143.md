@@ -32,11 +32,11 @@ Party spells, as the source dates them: SP (2 June 2014 to 25 March 2019).
 
 - Recorded at votes in the store: S (first 2 June 2014, last 22 March 2019).
 
-## Votes on our ground (202)
+## Votes on our ground (207)
 
-Recorded positions (202): “Ja” 127, “Nein” 56, “Nicht teilgenommen” 10, “Entschuldigt” 8, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 1; conversion practices: “Entschuldigt” 1, “Ja” 1; sex-based rights: “Ja” 29, “Nein” 10, “Entschuldigt” 2; parental rights and education: “Ja” 9, “Nein” 5, “Nicht teilgenommen” 1; free speech and civil liberties: “Nein” 20, “Ja” 14, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 5, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 67, “Nein” 9, “Nicht teilgenommen” 6, “Entschuldigt” 4; surrogacy and embryology: “Ja” 6, “Nein” 6, “Entschuldigt” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 2, “Nein” 1; organ donation: “Ja” 4, “Nein” 2, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 183 vote(s): with their party's majority 179, against it 4.
+Recorded positions (207): “Ja” 130, “Nein” 58, “Nicht teilgenommen” 10, “Entschuldigt” 8, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 1; conversion practices: “Entschuldigt” 1, “Ja” 1; sex-based rights: “Ja” 29, “Nein” 10, “Entschuldigt” 2; parental rights and education: “Ja” 9, “Nein” 5, “Nicht teilgenommen” 1; free speech and civil liberties: “Nein” 21, “Ja” 14, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 5, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 68, “Nein” 9, “Nicht teilgenommen” 6, “Entschuldigt” 4; surrogacy and embryology: “Nein” 7, “Ja” 6, “Entschuldigt” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 4, “Nein” 1; organ donation: “Ja” 4, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 188 vote(s): with their party's majority 184, against it 4.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 16, against us 18 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,13 +58,13 @@ The latest 20:
 | 20 Mar 2019 | Nein | S (at the vote) | [Art. 6 cpv. 1; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Nein | S (at the vote) | [Art. 1 cpv. 1 lett. d (vale anche per l'art. 12); on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Nein | S (at the vote) | [Proposta di rinvio; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
-| 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas | surrogacy and embryology |
+| 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas | surrogacy and embryology, tier 1 |
 | 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Votazione sul complesso; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Art. 21f lett. a; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Art. 3 cpv. 1 lett. b (durata del diritto all'assegno di formazione); on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 19 Mar 2019 | Nicht teilgenommen | S (at the vote) | [Art. 3 cpv. 1 lett. b (inizio del diritto all'assegno di formazione); on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 
-182 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+187 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (13)
 

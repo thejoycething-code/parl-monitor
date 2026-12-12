@@ -32,11 +32,11 @@ Party spells, as the source dates them: SVP (1 December 2003 to 31 August 2013).
 
 - Recorded at votes in the store: V (first 3 December 2007, last 21 June 2013).
 
-## Votes on our ground (186)
+## Votes on our ground (187)
 
-Recorded positions (186): “Ja” 93, “Nein” 90, “Enthaltung” 2, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Nein” 6, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 29, “Nein” 24, “Enthaltung” 1; free speech and civil liberties: “Ja” 11, “Nein” 10; religious freedom: “Ja” 8, “Nein” 4; marriage and family: “Nein” 38, “Ja” 29, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Ja” 17, “Nein” 17; organ donation: “Ja” 5, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 183 vote(s): with their party's majority 176, against it 7.
+Recorded positions (187): “Ja” 93, “Nein” 91, “Enthaltung” 2, “Nicht teilgenommen” 1.
+By area (every vote): abortion: “Ja” 3; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Nein” 6, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 29, “Nein” 24, “Enthaltung” 1; free speech and civil liberties: “Ja” 11, “Nein” 10; religious freedom: “Ja” 8, “Nein” 4; marriage and family: “Nein” 38, “Ja” 29, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Nein” 2; prostitution and trafficking: “Ja” 17, “Nein” 17; organ donation: “Ja” 5, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 177, against it 7.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 18, against us 13 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +62,9 @@ The latest 20:
 | 13 Dec 2012 | Nein | V (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
 | 28 Sep 2012 | Nein | V (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2012 | Nein | V (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
-| 26 Sep 2012 | Ja | V (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 26 Sep 2012 | Ja | V (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 1 |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

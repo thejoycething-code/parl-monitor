@@ -30,11 +30,11 @@ Party spells, as the source dates them: FDP-Liberale (27 November 2017 to 1 Dece
 
 - Recorded at votes in the store: RL (first 27 November 2017, last 27 September 2019).
 
-## Votes on our ground (85)
+## Votes on our ground (86)
 
-Recorded positions (85): “Ja” 49, “Nein” 32, “Nicht teilgenommen” 4.
-By area (every vote): sex-based rights: “Ja” 16, “Nein” 13; parental rights and education: “Ja” 2, “Nein” 2; free speech and civil liberties: “Ja” 30, “Nein” 4, “Nicht teilgenommen” 3; religious freedom: “Nein” 4, “Ja” 1; marriage and family: “Nein” 9, “Ja” 5, “Nicht teilgenommen” 1; surrogacy and embryology: “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 81, against it 0.
+Recorded positions (86): “Ja” 50, “Nein” 32, “Nicht teilgenommen” 4.
+By area (every vote): sex-based rights: “Ja” 16, “Nein” 13; parental rights and education: “Ja” 2, “Nein” 2; free speech and civil liberties: “Ja” 30, “Nein” 4, “Nicht teilgenommen” 3; religious freedom: “Nein” 4, “Ja” 1; marriage and family: “Nein” 9, “Ja” 5, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 1, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 82, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 4, against us 8 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 21 Jun 2019 | Ja | RL (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | RL (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

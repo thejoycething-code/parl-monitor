@@ -38,11 +38,11 @@ Party spells, as the source dates them: GPS (30 November 2015 to 3 December 2023
 
 - Recorded at votes in the store: G (first 30 November 2015, last 29 September 2023).
 
-## Votes on our ground (235)
+## Votes on our ground (240)
 
-Recorded positions (235): “Ja” 139, “Nein” 79, “Nicht teilgenommen” 9, “Entschuldigt” 6, “Enthaltung” 1, “Präsident” 1.
-By area (every vote): abortion: “Nein” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 3; sex-based rights: “Ja” 31, “Nein” 10, “Entschuldigt” 1, “Präsident” 1; parental rights and education: “Ja” 17, “Nein” 6, “Enthaltung” 1, “Entschuldigt” 1; free speech and civil liberties: “Nein” 31, “Ja” 13, “Nicht teilgenommen” 1; religious freedom: “Nein” 14, “Ja” 9, “Nicht teilgenommen” 2, “Entschuldigt” 1; marriage and family: “Ja” 67, “Nein” 17, “Nicht teilgenommen” 6, “Entschuldigt” 2; surrogacy and embryology: “Ja” 3, “Nein” 2; prostitution and trafficking: “Ja” 2, “Nein” 2; organ donation: “Ja” 6, “Entschuldigt” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 217, against it 1.
+Recorded positions (240): “Ja” 142, “Nein” 81, “Nicht teilgenommen” 9, “Entschuldigt” 6, “Enthaltung” 1, “Präsident” 1.
+By area (every vote): abortion: “Nein” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 3; sex-based rights: “Ja” 31, “Nein” 10, “Entschuldigt” 1, “Präsident” 1; parental rights and education: “Ja” 17, “Nein” 6, “Enthaltung” 1, “Entschuldigt” 1; free speech and civil liberties: “Nein” 32, “Ja” 13, “Nicht teilgenommen” 1; religious freedom: “Nein” 14, “Ja” 9, “Nicht teilgenommen” 2, “Entschuldigt” 1; marriage and family: “Ja” 68, “Nein” 17, “Nicht teilgenommen” 6, “Entschuldigt” 2; surrogacy and embryology: “Ja” 3, “Nein” 3; prostitution and trafficking: “Ja” 4, “Nein” 2; organ donation: “Ja” 6, “Entschuldigt” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 222, against it 1.
 With us or against us, on the 48 recorded vote(s) with a verdict: with us 21, against us 27 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -70,7 +70,7 @@ The latest 20:
 | 14 Dec 2022 | Ja | G (at the vote) | [Abstimmung über die Motion; on: Gewaltfreie Erziehung im ZGB verankern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194632) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 | 12 Dec 2022 | Präsident | G (at the vote) | [Vote sur la motion; on: Statistik über Kinder, die Zeuginnen und Zeugen von häuslicher Gewalt sind](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203772) · bill's areas | sex-based rights |
 
-215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (10)
 

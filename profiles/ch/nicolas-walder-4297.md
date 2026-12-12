@@ -35,12 +35,12 @@ Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023)
 
 - Recorded at votes in the store: G (first 2 December 2019, last 26 September 2025).
 
-## Votes on our ground (569)
+## Votes on our ground (576)
 
-Recorded positions (569): “Ja” 400, “Nein” 162, “Enthaltung” 4, “Nicht teilgenommen” 3.
-By area (every vote): abortion: “Ja” 23, “Nein” 7; assisted dying: “Ja” 6, “Enthaltung” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 64, “Nein” 17, “Nicht teilgenommen” 1; parental rights and education: “Ja” 37, “Nein” 1; free speech and civil liberties: “Ja” 25, “Nein” 6, “Enthaltung” 1; religious freedom: “Ja” 18, “Nein” 18; marriage and family: “Ja” 225, “Nein” 103, “Enthaltung” 2, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 4, “Nein” 2; prostitution and trafficking: “Ja” 27, “Nein” 12; organ donation: “Ja” 18, “Nein” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 560 vote(s): with their party's majority 557, against it 3.
-With us or against us, on the 96 recorded vote(s) with a verdict: with us 42, against us 54 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (576): “Ja” 401, “Nein” 168, “Enthaltung” 4, “Nicht teilgenommen” 3.
+By area (every vote): abortion: “Ja” 23, “Nein” 7; assisted dying: “Ja” 6, “Enthaltung” 1; gender medicine and children: “Ja” 11, “Nein” 2; conversion practices: “Ja” 8, “Nein” 1; sex-based rights: “Ja” 64, “Nein” 18, “Nicht teilgenommen” 1; parental rights and education: “Ja” 37, “Nein” 1; free speech and civil liberties: “Ja” 25, “Nein” 6, “Enthaltung” 1; religious freedom: “Ja” 18, “Nein” 18; marriage and family: “Ja” 226, “Nein” 108, “Enthaltung” 2, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 4, “Nein” 2; prostitution and trafficking: “Ja” 27, “Nein” 12; organ donation: “Ja” 18, “Nein” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 567 vote(s): with their party's majority 564, against it 3.
+With us or against us, on the 98 recorded vote(s) with a verdict: with us 45, against us 53 (91 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,14 +60,14 @@ The latest 20:
 | 16 Jun 2025 | Nein | G (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Einführung einer nationalen Elternzeit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240305) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 16 Jun 2025 | Ja | G (at the vote) | [Die Abstimmung gilt auch für die gleichlautenden Motionen 24.3908 Blunschy, 24.3909 Dobler, 24.3910 Flach, 24.3911 Gugger und 24.3912 Marti…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243907) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 16 Jun 2025 | Ja | G (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Pilotbetrieb für E-Collecting mit der E-ID-Vertrauensinfrastruktur](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243905) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
-| 13 Jun 2025 | Ja | G (at the vote) | [24.4498, 24.4499, 24.4500, 24.4501, 24.4502; on: Schutz von ethnischen und religiösen Minderheiten in Syrien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244498) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 13 Jun 2025 | Ja | G (at the vote) | [24.4498, 24.4499, 24.4500, 24.4501, 24.4502; on: Schutz von ethnischen und religiösen Minderheiten in Syrien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244498) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for adopting the text “Schutz von ethnischen und religiösen Minderheiten in Syrien” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 10 Jun 2025 | Nein | G (at the vote) | [Annahme der Motion; on: Islamistische Terroristinnen und Terroristen konsequent ausweisen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243625) · bill's areas | religious freedom |
 | 10 Jun 2025 | Ja | G (at the vote) | [Annahme des Postulates; on: Straflosigkeit bei Missbrauch in der römisch-katholischen Kirche und anderen Religionsgemeinschaften verhindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243461) · bill's areas | religious freedom |
 | 4 Jun 2025 | Ja | G (at the vote) | [Gesamtabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
 | 4 Jun 2025 | Ja | G (at the vote) | [Rückweisungsantrag; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas · **against their party's majority** (derived from the roll call) | marriage and family |
 | 3 Jun 2025 | Ja | G (at the vote) | [Antrag der Kommission (keine Folge geben); on: Alterskontrollen ohne Identifikationspflicht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230463) · bill's areas | parental rights and education |
 
-549 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+556 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (12)
 

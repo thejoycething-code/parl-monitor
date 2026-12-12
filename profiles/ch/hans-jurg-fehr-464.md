@@ -32,11 +32,11 @@ Party spells, as the source dates them: SP (6 December 1999 to 8 September 2013)
 
 - Recorded at votes in the store: S (first 3 December 2007, last 21 June 2013).
 
-## Votes on our ground (186)
+## Votes on our ground (187)
 
-Recorded positions (186): “Ja” 109, “Nein” 59, “Nicht teilgenommen” 14, “Enthaltung” 4.
-By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 6, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 26, “Nein” 26, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 17, “Nicht teilgenommen” 2, “Enthaltung” 1, “Nein” 1; religious freedom: “Nein” 6, “Ja” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 43, “Nein” 20, “Nicht teilgenommen” 5; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 22, “Nicht teilgenommen” 5, “Nein” 4, “Enthaltung” 3; organ donation: “Ja” 3, “Nicht teilgenommen” 2, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 167 vote(s): with their party's majority 165, against it 2.
+Recorded positions (187): “Ja” 109, “Nein” 60, “Nicht teilgenommen” 14, “Enthaltung” 4.
+By area (every vote): abortion: “Ja” 2, “Nein” 1; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 6, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 26, “Nein” 26, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 17, “Nicht teilgenommen” 2, “Enthaltung” 1, “Nein” 1; religious freedom: “Nein” 6, “Ja” 4, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 43, “Nein” 20, “Nicht teilgenommen” 5; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Ja” 22, “Nicht teilgenommen” 5, “Nein” 4, “Enthaltung” 3; organ donation: “Ja” 3, “Nicht teilgenommen” 2, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 168 vote(s): with their party's majority 166, against it 2.
 With us or against us, on the 29 recorded vote(s) with a verdict: with us 14, against us 15 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +62,9 @@ The latest 20:
 | 13 Dec 2012 | Ja | S (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
 | 28 Sep 2012 | Ja | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 28 Sep 2012 | Ja | S (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
-| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 1 |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

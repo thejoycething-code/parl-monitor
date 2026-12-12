@@ -32,11 +32,11 @@ Party spells, as the source dates them: FDP-Liberale (8 December 2015 to 1 Decem
 
 - Recorded at votes in the store: RL (first 8 December 2015, last 27 September 2019).
 
-## Votes on our ground (164)
+## Votes on our ground (169)
 
-Recorded positions (164): “Nein” 80, “Ja” 66, “Nicht teilgenommen” 17, “Enthaltung” 1.
-By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Nein” 21, “Ja” 16; parental rights and education: “Ja” 10, “Nein” 4, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 21, “Nicht teilgenommen” 15, “Nein” 9; religious freedom: “Nein” 9, “Ja” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 38, “Ja” 20; surrogacy and embryology: “Nein” 3, “Ja” 1; prostitution and trafficking: “Ja” 1, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 145 vote(s): with their party's majority 131, against it 14.
+Recorded positions (169): “Nein” 83, “Ja” 67, “Nicht teilgenommen” 18, “Enthaltung” 1.
+By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Nein” 21, “Ja” 16; parental rights and education: “Ja” 10, “Nein” 4, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 21, “Nicht teilgenommen” 16, “Nein” 9; religious freedom: “Nein” 9, “Ja” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 39, “Ja” 20; surrogacy and embryology: “Nein” 3, “Ja” 2; prostitution and trafficking: “Nein” 3, “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 135, against it 14.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 8, against us 23 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,7 +64,7 @@ The latest 20:
 | 21 Jun 2019 | Nicht teilgenommen | RL (at the vote) | [Proposta della maggioranza (proroga); on: Änderung des Ausländergesetzes. Mehr Verbindlichkeit und Durchsetzung des geltenden Rechts bei In…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160307) · bill's areas | parental rights and education |
 | 5 Jun 2019 | Ja | RL (at the vote) | [Proposta della maggioranza (non dare seguito); on: Sexuelle Belästigung. Beweislast erleichtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170501) · bill's areas | sex-based rights |
 
-144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

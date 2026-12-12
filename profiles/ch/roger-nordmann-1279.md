@@ -35,21 +35,21 @@ Party spells, as the source dates them: SP (30 November 2004 to 20 March 2025).
 
 - Recorded at votes in the store: S (first 3 December 2007, last 20 March 2025).
 
-## Votes on our ground (938)
+## Votes on our ground (951)
 
-Recorded positions (938): “Ja” 609, “Nein” 274, “Nicht teilgenommen” 51, “Enthaltung” 4.
-By area (every vote): abortion: “Ja” 25, “Nein” 8, “Nicht teilgenommen” 2; assisted dying: “Ja” 9, “Nein” 3; gender medicine and children: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; conversion practices: “Ja” 10, “Nein” 1; sex-based rights: “Ja” 99, “Nein” 31, “Nicht teilgenommen” 5; parental rights and education: “Ja” 69, “Nein” 30, “Nicht teilgenommen” 8, “Enthaltung” 1; free speech and civil liberties: “Ja” 55, “Nein” 39, “Nicht teilgenommen” 4, “Enthaltung” 1; religious freedom: “Nein” 30, “Ja” 29, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Ja” 309, “Nein” 124, “Nicht teilgenommen” 18, “Enthaltung” 1; surrogacy and embryology: “Ja” 18, “Nein” 4, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 51, “Nein” 18, “Nicht teilgenommen” 7, “Enthaltung” 1; organ donation: “Ja” 23, “Nicht teilgenommen” 9, “Nein” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 883 vote(s): with their party's majority 873, against it 10.
-With us or against us, on the 147 recorded vote(s) with a verdict: with us 70, against us 77 (144 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (951): “Ja” 614, “Nein” 282, “Nicht teilgenommen” 51, “Enthaltung” 4.
+By area (every vote): abortion: “Ja” 25, “Nein” 8, “Nicht teilgenommen” 2; assisted dying: “Ja” 9, “Nein” 3; gender medicine and children: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; conversion practices: “Ja” 10, “Nein” 1; sex-based rights: “Ja” 99, “Nein” 32, “Nicht teilgenommen” 5; parental rights and education: “Ja” 69, “Nein” 30, “Nicht teilgenommen” 8, “Enthaltung” 1; free speech and civil liberties: “Ja” 55, “Nein” 40, “Nicht teilgenommen” 4, “Enthaltung” 1; religious freedom: “Nein” 30, “Ja” 29, “Nicht teilgenommen” 2, “Enthaltung” 1; marriage and family: “Ja” 312, “Nein” 128, “Nicht teilgenommen” 18, “Enthaltung” 1; surrogacy and embryology: “Ja” 18, “Nein” 6, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 53, “Nein” 18, “Nicht teilgenommen” 7, “Enthaltung” 1; organ donation: “Ja” 23, “Nicht teilgenommen” 9, “Nein” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 896 vote(s): with their party's majority 886, against it 10.
+With us or against us, on the 150 recorded vote(s) with a verdict: with us 73, against us 77 (147 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Mar 2025 | Nein | S (at the vote) | [23.317 Kt.Iv. GE; on: Für eine kohärente Bundespolitik im Bereich der sexuellen und reproduktiven Gesundheit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230317) · bill's areas | abortion, sex-based rights |
-| 19 Mar 2025 | Ja | S (at the vote) | [Annahme des Postulates; on: Machbarkeitsstudie bezüglich statistischer Erfassung von Femiziden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243782) · bill's areas | sex-based rights |
+| 19 Mar 2025 | Ja | S (at the vote) | [Annahme des Postulates; on: Machbarkeitsstudie bezüglich statistischer Erfassung von Femiziden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243782) · bill's areas · their vote meant: for adopting the text “Machbarkeitsstudie bezüglich statistischer Erfassung von Femiziden” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 10 Mar 2025 | Nein | S (at the vote) | [Annahme der Motion; on: Änderungen der internationalen Gesundheitsvorschriften. Den demokratischen Prozess gewährleisten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244323) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
-| 10 Mar 2025 | Nein | S (at the vote) | [Annahme der Motion; on: Von Dänemark und Schweden lernen. Familiennachzug auf die Interessen der Schweiz ausrichten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244320) · bill's areas | marriage and family |
+| 10 Mar 2025 | Nein | S (at the vote) | [Annahme der Motion; on: Von Dänemark und Schweden lernen. Familiennachzug auf die Interessen der Schweiz ausrichten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244320) · bill's areas · their vote meant: for rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 20 Dec 2024 | Ja | S (at the vote) | [Schlussabstimmung; on: Bundesgesetz über den elektronischen Identitätsnachweis und andere elektronische Nachweise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230073) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 19 Dec 2024 | Nicht teilgenommen | S (at the vote) | [318 BSV A231.0244 Familienergänzende Kinderbetreuung; on: Voranschlag 2025 mit integriertem Aufgaben- und Finanzplan 2026-2028](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240041) | marriage and family, tier 2 |
 | 16 Dec 2024 | Ja | S (at the vote) | [318 Bundesamt für Sozialversicherung A231.0244 Familienergänzende Kinderbetreuung (gilt auch für den Bundesbeschluss Ia Verpflichtungskredi…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240041) | marriage and family, tier 2 |
@@ -67,7 +67,7 @@ The latest 20:
 | 25 Sep 2024 | Ja | S (at the vote) | [Eintreten; on: «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Ge…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · **against us** (confirmed reading) · their vote meant: for the committee majority's proposal (Eintreten) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 25 Sep 2024 | Ja | S (at the vote) | [Annahme der Motion; on: Übermässige Exponierung von Kindern im Internet (Sharenting und kommerzielle Nutzung von Bildern). Für eine garanti…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233693) · bill's areas | parental rights and education |
 
-918 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+931 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

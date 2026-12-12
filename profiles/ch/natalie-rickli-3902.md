@@ -36,11 +36,11 @@ Party spells, as the source dates them: SVP (3 December 2007 to 2 June 2019).
 
 - Recorded at votes in the store: V (first 3 December 2007, last 9 May 2019).
 
-## Votes on our ground (404)
+## Votes on our ground (410)
 
-Recorded positions (404): “Nein” 196, “Ja” 149, “Entschuldigt” 37, “Nicht teilgenommen” 15, “Enthaltung” 7.
-By area (every vote): abortion: “Ja” 2, “Nein” 2, “Enthaltung” 1; assisted dying: “Nein” 3, “Enthaltung” 1, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 34, “Ja” 13, “Entschuldigt” 4, “Nicht teilgenommen” 1; parental rights and education: “Entschuldigt” 25, “Nein” 22, “Ja” 19, “Nicht teilgenommen” 3, “Enthaltung” 2; free speech and civil liberties: “Ja” 33, “Nein” 22, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 17, “Nein” 8, “Entschuldigt” 2; marriage and family: “Nein” 101, “Ja” 44, “Nicht teilgenommen” 7, “Entschuldigt” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 12, “Nein” 5, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 19, “Ja” 18, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 344 vote(s): with their party's majority 334, against it 10.
+Recorded positions (410): “Nein” 198, “Ja” 152, “Entschuldigt” 38, “Nicht teilgenommen” 15, “Enthaltung” 7.
+By area (every vote): abortion: “Ja” 2, “Nein” 2, “Enthaltung” 1; assisted dying: “Nein” 3, “Enthaltung” 1, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Ja” 1; conversion practices: “Nein” 2; sex-based rights: “Nein” 34, “Ja” 13, “Entschuldigt” 4, “Nicht teilgenommen” 1; parental rights and education: “Entschuldigt” 25, “Nein” 22, “Ja” 19, “Nicht teilgenommen” 3, “Enthaltung” 2; free speech and civil liberties: “Ja” 34, “Nein” 22, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 17, “Nein” 8, “Entschuldigt” 2; marriage and family: “Nein” 101, “Ja” 45, “Nicht teilgenommen” 7, “Entschuldigt” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 13, “Nein” 5, “Entschuldigt” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 21, “Ja” 18, “Nicht teilgenommen” 1; organ donation: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 349 vote(s): with their party's majority 339, against it 10.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 35, against us 32 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,11 +64,11 @@ The latest 20:
 | 20 Mar 2019 | Enthaltung | V (at the vote) | [Art. 6 cpv. 1; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Ja | V (at the vote) | [Art. 1 cpv. 1 lett. d (vale anche per l'art. 12); on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
 | 20 Mar 2019 | Ja | V (at the vote) | [Proposta di rinvio; on: Bundesgesetz über elektronische Identifizierungsdienste](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180049) | free speech and civil liberties, tier 2 |
-| 19 Mar 2019 | Nein | V (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 19 Mar 2019 | Nein | V (at the vote) | [Accettare la mozione; on: Zulassung und Regelung der Eizellenspende](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20173047) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for “Respingere la mozione” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 19 Mar 2019 | Ja | V (at the vote) | [Votazione sul complesso; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 | 19 Mar 2019 | Ja | V (at the vote) | [Art. 21f lett. a; on: Bundesgesetz über die Familienzulagen. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20180091) | marriage and family, tier 2 |
 
-384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+390 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (16)
 

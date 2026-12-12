@@ -30,11 +30,11 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to 26 Nov
 
 - Recorded at votes in the store: RL (first 30 November 2015, last 29 September 2017).
 
-## Votes on our ground (79)
+## Votes on our ground (83)
 
-Recorded positions (79): “Nein” 41, “Ja” 30, “Nicht teilgenommen” 6, “Entschuldigt” 2.
-By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Ja” 6, “Nein” 2; parental rights and education: “Ja” 8, “Nein” 3; free speech and civil liberties: “Nein” 4, “Ja” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 2, “Nicht teilgenommen” 2; marriage and family: “Nein” 25, “Ja” 14, “Nicht teilgenommen” 3, “Entschuldigt” 1; surrogacy and embryology: “Nein” 3; prostitution and trafficking: “Entschuldigt” 1, “Ja” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 68, against it 3.
+Recorded positions (83): “Nein” 44, “Ja” 31, “Nicht teilgenommen” 6, “Entschuldigt” 2.
+By area (every vote): conversion practices: “Ja” 1; sex-based rights: “Ja” 6, “Nein” 2; parental rights and education: “Ja” 8, “Nein” 3; free speech and civil liberties: “Nein” 4, “Ja” 3, “Entschuldigt” 1, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 2, “Nicht teilgenommen” 2; marriage and family: “Nein” 26, “Ja” 14, “Nicht teilgenommen” 3, “Entschuldigt” 1; surrogacy and embryology: “Nein” 3; prostitution and trafficking: “Nein” 2, “Entschuldigt” 1, “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 72, against it 3.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 0, against us 19 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -47,7 +47,7 @@ The latest 20:
 | 20 Sep 2017 | Nicht teilgenommen | RL (at the vote) | [Annahme der Motion; on: Stärkung der Gemeinden im Asylwesen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163086) · bill's areas | marriage and family |
 | 18 Sep 2017 | Nein | RL (at the vote) | [Annahme der Motion; on: Alleinerziehende. Bessere Integration in den Arbeitsmarkt durch Weiterbildung und Nachholbildung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153839) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 11 Sep 2017 | Ja | RL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Elternzeit von 14 Wochen für beide Elternteile bei beidseitiger Erwerbstätigkeit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160453) · bill's areas | marriage and family |
-| 16 Jun 2017 | Ja | RL (at the vote) | [Schlussabstimmung; on: Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen (Istanbul-Konvention). Genehmigung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160081) · bill's areas | sex-based rights |
+| 16 Jun 2017 | Ja | RL (at the vote) | [Schlussabstimmung; on: Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen (Istanbul-Konvention). Genehmigung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160081) · bill's areas · their vote meant: for adopting the text “Europarats-Übereinkommen zur Verhütung und Bekämpfung von Gewalt gegen Frauen…” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 16 Jun 2017 | Nein | RL (at the vote) | [Schlussabstimmung; on: Finanzhilfen für familienergänzende Kinderbetreuung. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160055) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 16 Jun 2017 | Ja | RL (at the vote) | [Antrag der Mehrheit (Frist verlängern); on: Ehe für alle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130468) · bill's areas | conversion practices, sex-based rights, marriage and family |
 | 14 Jun 2017 | Ja | RL (at the vote) | [Annahme des Postulates; on: Gute Dienste. Bericht über die internationalen Fazilitations- und Mediationsprozesse der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163929) · bill's areas | religious freedom |
@@ -56,13 +56,13 @@ The latest 20:
 | 7 Jun 2017 | Nein | RL (at the vote) | [Annahme des Postulates; on: Kosten-Nutzen-Analyse von Elternzeitmodellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153722) · bill's areas | marriage and family |
 | 7 Jun 2017 | Nein | RL (at the vote) | [Annahme des Postulates; on: Kosten-Nutzen-Analyse von Elternzeitmodellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153680) · bill's areas | marriage and family |
 | 6 Jun 2017 | Nein | RL (at the vote) | [Antrag der Kommission (keine Folge geben); on: Alternierende Obhut. Aufteilung des Kinderabzugs zwischen den Eltern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20160406) · bill's areas | parental rights and education |
-| 6 Jun 2017 | Ja | RL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Lebenslängliche Verwahrung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150494) · bill's areas | prostitution and trafficking |
-| 1 Jun 2017 | Nein | RL (at the vote) | [Annahme des Postulates; on: Keine Diskriminierung und kein Hass gegen Schweizerinnen und Schweizer](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153757) · bill's areas | free speech and civil liberties |
+| 6 Jun 2017 | Ja | RL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Lebenslängliche Verwahrung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20150494) · bill's areas · their vote meant: for the committee majority's proposal (keine Folge geben) on the text “Lebenslängliche Verwahrung” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 1 Jun 2017 | Nein | RL (at the vote) | [Annahme des Postulates; on: Keine Diskriminierung und kein Hass gegen Schweizerinnen und Schweizer](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153757) · bill's areas · their vote meant: for rejecting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 1 Jun 2017 | Nein | RL (at the vote) | [Annahme der Motion; on: Nationales, IT-gestütztes Register für Sorgerechtsvereinbarungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153726) · bill's areas | marriage and family |
 | 1 Jun 2017 | Nein | RL (at the vote) | [Annahme des Postulates; on: Rechte der Kinder nach einer Scheidung stärken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20153724) · bill's areas | parental rights and education, marriage and family |
 | 1 Jun 2017 | Ja | RL (at the vote) | [Annahme des Postulates; on: Datenerhebung zu Diskriminierungen, die auf sexueller Orientierung und Geschlechtsidentität beruhen, mit Augenm…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20163961) · bill's areas | sex-based rights |
 
-59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
