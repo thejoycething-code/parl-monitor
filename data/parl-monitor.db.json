@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 7976398848,
+  "bytes": 7976890368,
   "form": "shards",
   "gz_bytes": 182219985,
-  "gz_total_bytes": 1584126882,
-  "manifest_sha256": "4c7cad71cb20fb01f25184e259c52b71077c307c89fa28889ab3a702b343dcd3",
+  "gz_total_bytes": 1584206450,
+  "manifest_sha256": "d180017ea41abcb4d4345578244323c121752573c3c95a84b111acca67436c63",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-12T08:52:16Z",
-  "sha256": "cc3cb44f6015364fa4ca1caa69f1c8fcdf391f8da886e5980255d81d1f4ca1e7",
+  "published_utc": "2026-12-12T09:11:03Z",
+  "sha256": "45f21f79a3fb58a39dd3ae928f02a2d1906c5735d71488b9934a9eb064d6cb2f",
   "shards": {
     "ar": {
       "asset": "store-ar-c6341ccdc900a84c.db.gz",
@@ -75,11 +75,11 @@
       "sha256": "0ceba2e5578f8594ad1208ebf8aa1519b828c35bb2a321d3c2c97c1733c0fa13"
     },
     "br": {
-      "asset": "store-br-aa1a06a592ae864f.db.gz",
-      "bytes": 183369728,
-      "gz_bytes": 45410209,
-      "gz_sha256": "aa1a06a592ae864ff1f7f6f39b6afa7826e767034f95f9ee48167dffbb451ca7",
-      "sha256": "b0991134accbbe007e93ef959719f0ae726bfa8660d0be2c41f5a320ce1ef832"
+      "asset": "store-br-87967a5fcb806fef.db.gz",
+      "bytes": 183840768,
+      "gz_bytes": 45489286,
+      "gz_sha256": "87967a5fcb806fefcef157334c10e41553266058bd18ca356a2b3db06d5d0148",
+      "sha256": "f658777964eab1c92b8ce7720f135f114588feb740acc065d8d6c852b5451d19"
     },
     "brs": {
       "asset": "store-brs-53ecdb7f183f287b.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "0f5e1a589892298f4cf46f350fd165565999b8c3c5b7fcbec319158d5d7fda22"
     },
     "core": {
-      "asset": "store-core-56c1a42bf12a465b.db.gz",
+      "asset": "store-core-1426c0f19975923b.db.gz",
       "bytes": 328024064,
-      "gz_bytes": 54782129,
-      "gz_sha256": "56c1a42bf12a465b731c230fa1af4bb764c41606edb7cc4af3c626241eb63ccf",
-      "sha256": "f4d8fffbb4a4678ef600252cf5d5cfa81439be59b47fc58be602f44bae2f0595"
+      "gz_bytes": 54782584,
+      "gz_sha256": "1426c0f19975923bdf10a265b9338963faade3e5d751e7afcd4ffbec9ed621de",
+      "sha256": "7f26d8b66f98b6b57d2f3060608d25873d6eabb2c17e525a1f0c27a7fb6a9c78"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "a5a95e8de4f9c442c253378357f2f5a53405de7614ba1c392651f0c00476596a"
     },
     "runs": {
-      "asset": "store-runs-440271c630d81a15.db.gz",
+      "asset": "store-runs-b1fb4d8204c6b15d.db.gz",
       "bytes": 147456,
-      "gz_bytes": 45123,
-      "gz_sha256": "440271c630d81a152dcc35f568fc91f79f62f4777234d1b33b9f048843e58ac1",
-      "sha256": "c31c0b1260cdf65024a1ccc71861d325c995cf65b87670f35c9a1d20d69284f3"
+      "gz_bytes": 45159,
+      "gz_sha256": "b1fb4d8204c6b15dfad1ef6af7112e033c35dd015f6d827281e659e54e68a76e",
+      "sha256": "1f0f923295d1abd44bfbbe0ec3cfaf4705bb7a68fa273573118188695e74be28"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "7814887bfd3651806cfe582d94dd70b9622e356dacec71b04d289373e654d800",
+  "store_sha": "426dc3cdef1892a5dbb1d419d5555381d35ef2f7876fbc8c700c886d74d8d501",
   "tables": {
-    "_delta_applied": 973,
+    "_delta_applied": 974,
     "ad_spend": 1360,
     "amendment_text": 123061,
     "amendment_text_tries": 2826,
@@ -675,7 +675,7 @@
     "fr_votes": 4342061,
     "fr_votes_n": 4342061,
     "fundraising_series": 15,
-    "gaps": 63395,
+    "gaps": 63397,
     "gov_departments": 27,
     "gov_doc_runs": 811,
     "gov_doc_text_reads": 4888,
@@ -919,8 +919,8 @@
     "pt_votes": 15382,
     "publish_log": 16,
     "pull_log": 16,
-    "regional_agenda": 22710,
-    "regional_agenda_runs": 2788,
+    "regional_agenda": 23309,
+    "regional_agenda_runs": 2815,
     "response_drafts": 9,
     "response_guides": 7,
     "rotation_reads": 33,
