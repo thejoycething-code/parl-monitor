@@ -14,4 +14,4 @@ we never ask any hcdn.gob.ar host).
 
 | Year | Received | Files | New votes committed |
 |------|----------|-------|---------------------|
-| 2019 | 9 Dec 2026, Dra. Sandra Pastran | 95 (137OE08_12 missing) | 15: 20 Nov 2019 (6) and 20 Dec 2019 (9, Ley de Solidaridad Social) |
+| 2019 | 9 Dec 2026, Dra. Sandra Pastran | 96 (137OE08_12 sent 10 Dec 2026) | 15: 20 Nov 2019 (6) and 20 Dec 2019 (9, Ley de Solidaridad Social); 137OE08_12 read on the next run |
