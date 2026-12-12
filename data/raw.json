@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 21282614,
+      "bytes": 267617532,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -6347,6 +6347,9 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "cl-senate-wayback",
+        "es-senado",
+        "fr-chamber",
         "hr-agenda",
         "hr-govdocs",
         "hr-ministers",
@@ -6354,6 +6357,7 @@
         "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
+        "hu-felicitas",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -6364,13 +6368,15 @@
         "it-rollcalls",
         "member-intel",
         "member-service",
-        "mx-senate"
+        "mx-senate",
+        "pe-chamber",
+        "pl-chamber"
       ],
-      "files": 1599,
-      "parts": 6,
+      "files": 5213,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-12T03:54:56Z",
-      "sha256": "f75e7e8e251bfb7942836f43eeb136a0d3a3ec8d37f055f3eaa698464b94ced7"
+      "published_utc": "2026-12-12T04:20:38Z",
+      "sha256": "20cfaf5fd19d4c64aa891f7bf941d005dff258eceea08c19613b5ca2b9ff202d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
