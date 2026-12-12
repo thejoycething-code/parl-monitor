@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 7977422848,
+  "bytes": 7977463808,
   "form": "shards",
-  "gz_bytes": 182219972,
-  "gz_total_bytes": 1583832618,
-  "manifest_sha256": "571c174a5cb4034c96e95ef1e525a87ba19aff2ebca73048315b2f87f607e09c",
+  "gz_bytes": 182219985,
+  "gz_total_bytes": 1583832984,
+  "manifest_sha256": "456e0101d5ffb69546358e6dee4dcb41f059a389be72a7a9cd6aa8650d8ee1d7",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-12T04:29:27Z",
-  "sha256": "11f8b0c13c3fb167cedadd8c57acf4e5a64850525e3b75c56ca46600c27047f8",
+  "published_utc": "2026-12-12T05:36:32Z",
+  "sha256": "56887cfc991e8416ebb08e24c4718c05f545ab035721305837697d5ac5d022c8",
   "shards": {
     "ar": {
       "asset": "store-ar-c6341ccdc900a84c.db.gz",
@@ -26,11 +26,11 @@
       "sha256": "590bd3830c0222b09594dfdd1c51a08d09cd51d569590a3d33aac94d8c1fd8ef"
     },
     "at": {
-      "asset": "store-at-d64230dd31f69179.db.gz",
+      "asset": "store-at-0676abf943c223db.db.gz",
       "bytes": 112087040,
-      "gz_bytes": 23796509,
-      "gz_sha256": "d64230dd31f691797279cbfa168391a8fd5de7e80639a528c0d7dc6f6b5a754c",
-      "sha256": "b71488e22f5e9ae1dd33e2f789e6ffe5e10621a5c6eb37ff2eafadd275c59efc"
+      "gz_bytes": 23796655,
+      "gz_sha256": "0676abf943c223db5ad9836cce1bae6ca466e9582c4f0411672c41291d0ff5ee",
+      "sha256": "f6ff081e744cbfcc397f84d2b8fa1f395328660e626c95a429333d734b11e0fe"
     },
     "atl": {
       "asset": "store-atl-92bbd4012800bee9.db.gz",
@@ -40,11 +40,11 @@
       "sha256": "3813ec6741301887261dcca6de8e0b1dea7acb6421e234b92fb393d1bc9b3767"
     },
     "au": {
-      "asset": "store-au-02ab2bc0a08ced13.db.gz",
+      "asset": "store-au-e9003192c317e33c.db.gz",
       "bytes": 93294592,
-      "gz_bytes": 17324965,
-      "gz_sha256": "02ab2bc0a08ced13cd872e95645c77b99827746c4f2115bf81b11c6f35b0e22e",
-      "sha256": "0d5e0bd6ac3d306d105b2f6c31e293aca5e20f4a3778d753a91fe2e07153cfcb"
+      "gz_bytes": 17325393,
+      "gz_sha256": "e9003192c317e33c992f12a07add269ef6106bf11c4529a8f124d0a9a1256f1e",
+      "sha256": "4c74bd7f4bb44e5d7b052d548f3dfad18e1d0105f45b0c79f3cd97fb798cd58c"
     },
     "aus": {
       "asset": "store-aus-0e45c01650fb1eac.db.gz",
@@ -89,25 +89,25 @@
       "sha256": "eeeda30f00c843430847d7ba85888936ecbfcaada33ef4eeb4f58f83ee03cfed"
     },
     "ca": {
-      "asset": "store-ca-f308fd3df5c6b637.db.gz",
+      "asset": "store-ca-8878bfc3fc25f888.db.gz",
       "bytes": 256344064,
-      "gz_bytes": 64242912,
-      "gz_sha256": "f308fd3df5c6b637b1b38f8483447623598328f955f101b043c760132e1c8aba",
-      "sha256": "93393c3ced114d0b6cfcc675da9777d6ff44acf02c81e9900842778fe783fd2b"
+      "gz_bytes": 64242911,
+      "gz_sha256": "8878bfc3fc25f888d842a25b9824e710de4b76f19924315f86b660b739e6f007",
+      "sha256": "be94a27ffec2e0ec1f8a7a2e21f0095bcab50128348fffdf95ca202a3a6528b3"
     },
     "ch": {
-      "asset": "store-ch-6a1f4c9731cab29f.db.gz",
-      "bytes": 367316992,
-      "gz_bytes": 71776443,
-      "gz_sha256": "6a1f4c9731cab29ff46bbd0975fb0d83821c8bf5786735aa07964113045c7843",
-      "sha256": "9dd8ca2896f9713e002d2c3af6c843d1d8a693bc0ee92e1e356e4b4f009927c3"
+      "asset": "store-ch-f3d38137856a3687.db.gz",
+      "bytes": 367325184,
+      "gz_bytes": 71775739,
+      "gz_sha256": "f3d38137856a368728ed9c57c11fc0e7c164eb7297de30e21493a48edb22c9b5",
+      "sha256": "d4e511ba6c2e3602c397a42a75858cc7a9f579d34a5f3718dbe258d1dfbe4e0c"
     },
     "cl": {
-      "asset": "store-cl-2e0f74f372adfa7d.db.gz",
+      "asset": "store-cl-328850e89d013a9f.db.gz",
       "bytes": 89686016,
-      "gz_bytes": 21808767,
-      "gz_sha256": "2e0f74f372adfa7d77c967feb300079944218463230f6f3a4b0aa4703212870d",
-      "sha256": "76a78a385967579033937320e8d10cd6c5531646aa59f1a06ee640394f79ab88"
+      "gz_bytes": 21808795,
+      "gz_sha256": "328850e89d013a9f00283e130487d7138c1cde2829e23dcb569b063beaf35b2c",
+      "sha256": "c76f50166b7ee831c927000881897b5bff11517bf1c13d4945c4c7d44a4d1d60"
     },
     "co": {
       "asset": "store-co-775a38e0c4f61907.db.gz",
@@ -131,11 +131,11 @@
       "sha256": "aaeeee27a10b1f6ff53614902ecb1784a7dd2feb3ba58fa1eeef825d358894d5"
     },
     "do": {
-      "asset": "store-do-d08496b189c318ef.db.gz",
+      "asset": "store-do-fbeabeaa382af30a.db.gz",
       "bytes": 36184064,
-      "gz_bytes": 5388058,
-      "gz_sha256": "d08496b189c318ef82fd8fb95246455d3e4a4b8c627b7d243ba18154b66764a0",
-      "sha256": "94756b434746ae4b51a8d66c82df939b7f56cde212b1266badc86d6544ff01ad"
+      "gz_bytes": 5388233,
+      "gz_sha256": "fbeabeaa382af30a63f16bedfb7573e0c6471166f66af33ad7f95476bb64326c",
+      "sha256": "e900c67684e439441e8966ae6d992a25d6734e0dfdf657918ac3bbd748c34a82"
     },
     "ec": {
       "asset": "store-ec-28305ad192b1b93e.db.gz",
@@ -159,25 +159,25 @@
       "sha256": "d752051028fcbbce333a5dd77b93cee15c4b5c850ce152e1713d8e619867b786"
     },
     "eu": {
-      "asset": "store-eu-f4c747d0cb9845c7.db.gz",
+      "asset": "store-eu-9a909c17b4464c4c.db.gz",
       "bytes": 36966400,
       "gz_bytes": 7540528,
-      "gz_sha256": "f4c747d0cb9845c79d46de31c8c970ffaae114fe44bb00a51264d5194f910482",
-      "sha256": "3727e3077c899ec6a62fe39d7a9dc96ad0fb0a3c8dff397ea7333a21a7e950eb"
+      "gz_sha256": "9a909c17b4464c4c26e471811b8076bf62c0bfb8040fc76b94d0746c86290b4d",
+      "sha256": "2130e3ab377e917461def07399a3ddc73ed224a9f401af8d51e51d38b53e9c8a"
     },
     "fr": {
-      "asset": "store-fr-7c2db105e21bf04c.db.gz",
-      "bytes": 362938368,
-      "gz_bytes": 73997626,
-      "gz_sha256": "7c2db105e21bf04c7e10ff1d0e7534cf5cc3da51190f60bc1fd1510e50f7f3d4",
-      "sha256": "e00e4cae66b2d13ea2edf500d87c57d38ee2e5a3c60c2faacce1d940b9ead070"
+      "asset": "store-fr-4e5c30b3f0e73720.db.gz",
+      "bytes": 362942464,
+      "gz_bytes": 73996719,
+      "gz_sha256": "4e5c30b3f0e737200484a11f2e9b99bb56a6dc50577167cd68c16b4d826fd4d3",
+      "sha256": "f36035f9bf8111858f41c1b4b9c7159c4468136aa9a89e9ca4c856c605893574"
     },
     "gt": {
-      "asset": "store-gt-f1e7e67700e2e72a.db.gz",
+      "asset": "store-gt-635dfbc52a10ad83.db.gz",
       "bytes": 35057664,
-      "gz_bytes": 6359128,
-      "gz_sha256": "f1e7e67700e2e72a123136dd80a0da12943e2ff675d8967dd7098e63997ee0c8",
-      "sha256": "565cc2e9f9d7f6ad4ef887a4f4eeca715143afccea696e0d97104eccdc59225b"
+      "gz_bytes": 6359136,
+      "gz_sha256": "635dfbc52a10ad83fa5b9ae33089876e083b3a4eceede8d392347157a6d66bd1",
+      "sha256": "4e13bc64fc79cc8a0f784c647a13975bd3e8ae4501084b5b2562284275008175"
     },
     "hn": {
       "asset": "store-hn-ab94f5850b9fcec2.db.gz",
@@ -187,11 +187,11 @@
       "sha256": "9f1c8031fd6d7b36b382bebaa472f6aa81c9ded90f4c061d01351ba1b7a708a2"
     },
     "hr": {
-      "asset": "store-hr-87f88f496c8e974b.db.gz",
+      "asset": "store-hr-c65f2421a6c031a7.db.gz",
       "bytes": 85565440,
-      "gz_bytes": 18049664,
-      "gz_sha256": "87f88f496c8e974b316f230a831958759b37f3ff1b2d9ba0d7c2483ebe9e58c7",
-      "sha256": "16df4a3fa9e0dd49a45b754a319927527228eda38eac828b6137995a77f2c2d7"
+      "gz_bytes": 18049662,
+      "gz_sha256": "c65f2421a6c031a74af4e7984c6ce7780f65115201f8f09020cca66712060c8d",
+      "sha256": "d0a4bb33fb16c21ee71d127a63212da04b4f98ecacecfdfb46c1ad85ef35f960"
     },
     "hu": {
       "asset": "store-hu-ac7b72863a620392.db.gz",
@@ -208,18 +208,18 @@
       "sha256": "ad96c842536ec5d86414e67d750c698802ffdf7a0c4f869268e58db2504ef4dd"
     },
     "it": {
-      "asset": "store-it-915c9d6cb51b891b.db.gz",
+      "asset": "store-it-5d63900bf7c88fec.db.gz",
       "bytes": 349798400,
-      "gz_bytes": 63048601,
-      "gz_sha256": "915c9d6cb51b891bf2356b1e6be617f1e521657fff0991689874be936a74c2cf",
-      "sha256": "4fa9a909ffd200860f71498f2a3717ff02d12ccac25d6fc75d698882a05e4fd7"
+      "gz_bytes": 63048588,
+      "gz_sha256": "5d63900bf7c88fecf34c420c677985e7c631d71dddc54e5072c975451c008a38",
+      "sha256": "9dbca47ecb517bac7ed77ac2a44082a56c57bded0d7b27d4e9e5003cee7c6be1"
     },
     "mx": {
-      "asset": "store-mx-8f0ac9f8a10821be.db.gz",
+      "asset": "store-mx-1200bb3e8216b68a.db.gz",
       "bytes": 265572352,
-      "gz_bytes": 42602377,
-      "gz_sha256": "8f0ac9f8a10821bedc90f2f6c936fc2e6086ef7627fc757ebff997c4ba05ac74",
-      "sha256": "1ed5ef36aef7f3de90721bef830d2d36aa8c3e1f800dfdd9fc29eaa501dd71e3"
+      "gz_bytes": 42602408,
+      "gz_sha256": "1200bb3e8216b68a281163f3e0bb1a4e67dd258b5d2838550b4de6474b91edae",
+      "sha256": "ea7f097ac586c424dac88b72ece63310d4942330a79fc88f0b21233ec531901b"
     },
     "mxs": {
       "asset": "store-mxs-352f646f722ed70f.db.gz",
@@ -257,11 +257,11 @@
       "sha256": "f9770bc140e3f6fdfa8cb72fced61961ffb93ab97ed38424247498977efe6234"
     },
     "pl": {
-      "asset": "store-pl-063242f05348612a.db.gz",
-      "bytes": 651046912,
-      "gz_bytes": 125177411,
-      "gz_sha256": "063242f05348612a8c806b558f1863a8882e38b623732f3ee7f57e9280394df6",
-      "sha256": "1b441b2dcc61112e8b49d1bfeb3aeb36d0a359c3e1cfd4c8b9ffb6ac1b9e32b4"
+      "asset": "store-pl-f8cc074c5581cbaa.db.gz",
+      "bytes": 651042816,
+      "gz_bytes": 125178042,
+      "gz_sha256": "f8cc074c5581cbaa2c87e922c625600dfed78dc1030de7cc53e210e5bb0a02ef",
+      "sha256": "c9a023cbb89062c3124fa81fa8566e65ac9628a0441695ea59832e30ff55ed2b"
     },
     "plr": {
       "asset": "store-plr-8319660b1d409fb6.db.gz",
@@ -278,18 +278,18 @@
       "sha256": "732809010e774d2aca57a35660e4387e74ca7b763625e2a4e6b5e99af77463bd"
     },
     "pt": {
-      "asset": "store-pt-5b3dc85d43003178.db.gz",
+      "asset": "store-pt-95d5bc7eb45ffa50.db.gz",
       "bytes": 44158976,
-      "gz_bytes": 10228885,
-      "gz_sha256": "5b3dc85d43003178d729c2b3e7b071a14c0ecb6bc5935297b735aa202e3925bf",
-      "sha256": "1302dd881631bfa7770219b3938e5a6327b876c12f82779c5d6f8620448b46d2"
+      "gz_bytes": 10228882,
+      "gz_sha256": "95d5bc7eb45ffa5064cf3e698e1e30fe9ec6e3734e71095bf93aba79a8a6cf0c",
+      "sha256": "a5a95e8de4f9c442c253378357f2f5a53405de7614ba1c392651f0c00476596a"
     },
     "runs": {
-      "asset": "store-runs-4c1167422ab49ea1.db.gz",
+      "asset": "store-runs-78b82a4837867a27.db.gz",
       "bytes": 147456,
-      "gz_bytes": 44937,
-      "gz_sha256": "4c1167422ab49ea17b2e310583d9fa6a50667d36fe4d08501f24533d2fbb92fa",
-      "sha256": "59fef24b74be634b9b66d20b1b755dcc881e6446629c65427a36d25528ef0afe"
+      "gz_bytes": 44932,
+      "gz_sha256": "78b82a4837867a272aa9f3a13b6a9e0b46d7b2c9eb64546d2fa770f9b46c8da0",
+      "sha256": "beead8aec6aaaf8d57ad6d7ddeec51525291cadea7ef0a7f7edc963cccdf70e7"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "b1d8d1e801ba1d41ed9da11a1e1692bbdd91fea177fe8d8122ba8405cd90ec0d"
     },
     "uk": {
-      "asset": "store-uk-501681833943e633.db.gz",
-      "bytes": 220336128,
-      "gz_bytes": 53077045,
-      "gz_sha256": "501681833943e6331ce6237c9138ce8ad9a39ef318cb9311d77862632cee18b0",
-      "sha256": "3c6c9ee2ee030476ae1fc2928da501bc086a90b0e9d2e53102f41578a703683c"
+      "asset": "store-uk-fdf3bd857b1a723b.db.gz",
+      "bytes": 220340224,
+      "gz_bytes": 53077586,
+      "gz_sha256": "fdf3bd857b1a723b4a5d7545fa0c92f70774f491ff422e30591669c1bff547a9",
+      "sha256": "b29f538096a389d01f73e1c6233f06c124931503a0a464bfd302dfa51acf801c"
     },
     "un": {
       "asset": "store-un-f9bc3e991aa152fd.db.gz",
@@ -320,11 +320,11 @@
       "sha256": "d156ef4cc282b057b2e1b6baed8a63f6c39de245f223631b683b42f600467165"
     },
     "us": {
-      "asset": "store-us-28aee956998acdbf.db.gz",
+      "asset": "store-us-b92f9809488ec9ec.db.gz",
       "bytes": 781336576,
-      "gz_bytes": 182219972,
-      "gz_sha256": "28aee956998acdbf1ca21f7c6585f9b25e7e120ce9812282d2328fa34cfd40eb",
-      "sha256": "5ff79876733974f65bb312036837b4b6d6c2de05f55eeb47756c9402955c0dfe"
+      "gz_bytes": 182219985,
+      "gz_sha256": "b92f9809488ec9ec57988099c285ed1da8b70ffe50c96637bb2381326e3cef2b",
+      "sha256": "e3567775e66f1008976f52f285955fd631a10e26b0be0de256f508bd6042d19a"
     },
     "uss": {
       "asset": "store-uss-036c930b1405f514.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "31212d8224bbde00877f1583c2a752e545ad75416e8f9a08acaac9f395741f7d",
+  "store_sha": "b6a32abd2a5ed01fe91e3f0c6831e171813da87dba4d5052db341c6e5e54ec2f",
   "tables": {
     "_delta_applied": 968,
     "ad_spend": 1360,
@@ -1038,6 +1038,6 @@
     "uy_sittings": 682,
     "ve_news": 108,
     "vote_meanings": 6475,
-    "vote_verdicts": 24883
+    "vote_verdicts": 24892
   }
 }
