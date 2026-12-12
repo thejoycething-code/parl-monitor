@@ -26,7 +26,7 @@ Every vote:
 | 25 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Aprobación del Proyecto de Código Orgáni… | abortion, tier 2 |
 | 17 Sep 2019 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… | abortion, tier 1 |
 | 10 Jan 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante respecto de la Objeción Parcial al Proyecto de Ley Orgánica Interpretativa a la Disposici… | parental rights and education, tier 2 |
-| 18 Dec 2018 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobaci… · their vote meant: to approve the text “Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 18 Dec 2018 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobaci… · their vote meant: a Yes vote approved the bill reforming the Organic Communication Law at its second debate (read by the free session judge) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

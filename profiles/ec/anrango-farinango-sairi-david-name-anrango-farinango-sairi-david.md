@@ -5,16 +5,17 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “NO” 1.
-By area (every vote): prostitution and trafficking: “NO” 1.
+Recorded positions (2): “NO” 1, “SI” 1.
+By area (every vote): sex-based rights: “SI” 1; prostitution and trafficking: “NO” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+| 1 Aug 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
 
 ## Notes
 

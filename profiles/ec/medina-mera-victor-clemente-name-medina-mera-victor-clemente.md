@@ -5,15 +5,16 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “SI” 8, “NO” 1.
-By area (every vote): sex-based rights: “SI” 5; parental rights and education: “SI” 2, “NO” 1; organ donation: “SI” 1.
+Recorded positions (10): “SI” 9, “NO” 1.
+By area (every vote): sex-based rights: “SI” 5; parental rights and education: “SI” 2, “NO” 1; organ donation: “SI” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
 | 11 Oct 2016 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para declarar el 14 de octubre como el Día del Donante de Órganos, Tejidos y Células / Aprobación del Proyecto de Re… | organ donation, tier 2 |
 | 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a Yes vote appointed Tatiana Torres Tapia and Pablo Vásquez Vásquez as delegates to the citizen commission choosing civil society councillors and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |
 | 13 Jul 2016 | SI | not known (as listed, not at the vote) | Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad… · their vote meant: a Yes vote approved designating two delegates to the citizens' commission selecting civil-society councillors for national councils and the Ombudsman (read by the free session judge) | sex-based rights, tier 1 |

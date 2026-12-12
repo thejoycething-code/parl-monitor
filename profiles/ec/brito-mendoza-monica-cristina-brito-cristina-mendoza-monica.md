@@ -34,7 +34,7 @@ The latest 20:
 | 17 Dec 2013 | SI | not known (as listed, not at the vote) | Disposiciones Generales, Transitorias, Reformatorias, Derogatorias y Final COIP / Reformas al Código Orgánico de la Niñez y Adolescencia, C… | parental rights and education, tier 2 |
 | 29 Oct 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural y a la Ley Orgánica de Educación Super… | parental rights and education, tier 2 |
 | 29 Aug 2013 | SI | not known (as listed, not at the vote) | Primer debate de los Proyectos de Ley Reformatorios a los artículos 10 y 117 de la Ley Orgánica de Educación Intercultural / Archivo de los… | parental rights and education, tier 2 |
-| 14 Jun 2013 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 14 Jun 2013 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION · their vote meant: no voted against reconsidering those earlier votes, so they stood (read by the free session judge) | free speech and civil liberties, tier 1 |
 
 9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

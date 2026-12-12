@@ -6,12 +6,12 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Chimborazo
 - **Source id:** `NUNEZ PATRICIA RAMOS SILVIA`
 
-## Votes on our ground (5)
+## Votes on our ground (70)
 
-Recorded positions (5): “SI” 3, “NO” 2.
-By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (70): “SI” 51, “NO” 16, “ABSTENCION” 3.
+By area (every vote): abortion: “SI” 4, “ABSTENCION” 2, “NO” 1; assisted dying: “SI” 1; sex-based rights: “SI” 21, “NO” 5; parental rights and education: “SI” 4; free speech and civil liberties: “SI” 15, “NO” 9; marriage and family: “SI” 6, “NO” 1; prostitution and trafficking: “SI” 10, “NO” 4, “ABSTENCION” 3; organ donation: “NO” 1, “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -20,6 +20,23 @@ Every vote:
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
+| 28 Apr 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 13 Nov 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 17 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 15 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+| 10 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+| 24 Sep 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
+| 14 Aug 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 1 Aug 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
+| 4 Jul 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Reconsideración de la Aprobación d… | free speech and civil liberties, tier 2 |
+| 4 Jul 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Aprobación de la ratificación del… | free speech and civil liberties, tier 2 |
+| 28 May 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+| 2 May 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
+
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

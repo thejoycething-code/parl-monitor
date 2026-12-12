@@ -6,17 +6,37 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `DESINTONIO MALAVE TATIANA VICTORIA`
 
-## Votes on our ground (2)
+## Votes on our ground (63)
 
-Recorded positions (2): “NO” 1, “SI” 1.
-By area (every vote): prostitution and trafficking: “NO” 1, “SI” 1.
+Recorded positions (63): “SI” 45, “NO” 17, “ABSTENCION” 1.
+By area (every vote): abortion: “NO” 2, “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 17, “NO” 4; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 14, “NO” 9; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 5, “NO” 1; prostitution and trafficking: “SI” 7, “NO” 5, “ABSTENCION” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Oct 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+| 12 May 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolesc… · **watched** · their vote meant: to approve ec-1003863 (Código Orgánico de Protección Integral a Niñas, Niños y Adolescentes, second debate, 12 May 2025: the new…) at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 23 Apr 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 25 Mar 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 27 Feb 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 13 Nov 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 17 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 15 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+| 14 Aug 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 4 Jul 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Reconsideración de la Aprobación d… | free speech and civil liberties, tier 2 |
+| 4 Jul 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Aprobación de la ratificación del… | free speech and civil liberties, tier 2 |
+| 28 May 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+
+43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

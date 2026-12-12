@@ -5,17 +5,32 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `BATALLAS CARLOS FALQUEZ PEDRO`
 
-## Votes on our ground (3)
+## Votes on our ground (18)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): sex-based rights: “SI” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 1; religious freedom: “SI” 1; prostitution and trafficking: “SI” 1.
+Recorded positions (18): “SI” 12, “NO” 4, “ABSTENCION” 2.
+By area (every vote): abortion: “NO” 4, “SI” 2; sex-based rights: “SI” 5, “ABSTENCION” 2; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 5, “ABSTENCION” 2; religious freedom: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “SI” 7, “NO” 4, “ABSTENCION” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Apr 2022 | NO | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
+| 5 Apr 2022 | NO | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
+| 5 Apr 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
+| 17 Feb 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · their vote meant: to approve ec-1002667 (reconsideration of the approval, defeated 41-78-11) at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
+| 17 Feb 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
+| 17 Feb 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
+| 13 Jul 2021 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que exhortar al señor Presidente Constitucional de la República del Ecuador, Guillermo Lasso Mendoza, para que a tra… | parental rights and education, tier 2 |
+| 9 Jul 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Jul 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Jul 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Jul 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Jul 2021 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Jul 2021 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 17 Jun 2021 | SI | not known (as listed, not at the vote) | Proyecto de Resolución respecto del cumplimiento de convenios con casas de acogida y el Ministerio de Inclusión Económica y Social para la… | marriage and family, tier 2 |
+| 15 Jun 2021 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para la defensa a la Ley Orgánica Reformatoria de la Ley Orgánica de Educación Intercultural promulgada en el Regist… | parental rights and education, tier 2 |
 | 13 Nov 2018 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Interpretativa a la Disposición General Novena de la L… | parental rights and education, tier 2 |
-| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: to adopt the resolution or decision “Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra…” (by rule, from the vote's wording and the bill) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
+| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: voting yes approved the resolution rejecting sexual violence against children and urging the Holy See and state bodies to act to protect them (read by the free session judge) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
 | 12 Mar 2018 | SI | not known (as listed, not at the vote) | Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la… · their vote meant: a Yes vote backed a motion to censure the former Superintendent of Information and Communication, Carlos Ochoa Hernández, and dismiss him from office (read by the free session judge) | free speech and civil liberties, tier 1 |
 
 ## Notes

@@ -14,8 +14,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Sep 2019 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: to adopt the resolution or decision “Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra…” (by rule, from the vote's wording and the bill) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
+| 17 Sep 2019 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: a Yes vote approved articles 33 to 35 of the Penal Code reform, which amend the article on punishable abortion (read by the free session judge) | abortion, tier 1 |
+| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: voting yes approved the resolution rejecting sexual violence against children and urging the Holy See and state bodies to act to protect them (read by the free session judge) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
 
 ## Notes
 

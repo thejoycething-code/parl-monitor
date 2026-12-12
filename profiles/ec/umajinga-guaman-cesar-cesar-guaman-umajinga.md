@@ -5,34 +5,37 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `CESAR GUAMAN UMAJINGA`
 
-## Votes on our ground (19)
+## Votes on our ground (50)
 
-Recorded positions (19): “ABSTENCION” 10, “SI” 5, “NO” 4.
-By area (every vote): sex-based rights: “SI” 2, “ABSTENCION” 1; parental rights and education: “NO” 4, “ABSTENCION” 1, “SI” 1; free speech and civil liberties: “ABSTENCION” 7, “SI” 2; organ donation: “ABSTENCION” 1.
+Recorded positions (50): “SI” 25, “ABSTENCION” 13, “NO” 12.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 12, “NO” 5, “ABSTENCION” 4; parental rights and education: “NO” 4, “SI” 3, “ABSTENCION” 1; free speech and civil liberties: “ABSTENCION” 7, “SI” 3, “NO” 1; religious freedom: “NO” 1, “SI” 1; prostitution and trafficking: “SI” 1; organ donation: “ABSTENCION” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 11 Oct 2016 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para declarar el 14 de octubre como el Día del Donante de Órganos, Tejidos y Células / Aprobación del Proyecto de Re… | organ donation, tier 2 |
-| 5 Jul 2016 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para la Erradicación y Prevención de la Violencia de Género ejercida contra Niñas, Niños, Adolescentes y Mujeres en… | sex-based rights, tier 2 |
-| 28 Jan 2016 | ABSTENCION | not known (as listed, not at the vote) | Objeción Parcial del señor Presidente de la República al Proyecto de Ley Orgánica de Gestión de la Identidad y Datos Civiles / Allanamiento… | sex-based rights, tier 2 |
-| 13 Oct 2015 | NO | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Reformatoria a la… | parental rights and education, tier 2 |
-| 25 Nov 2014 | SI | not known (as listed, not at the vote) | Proyecto de Resolución referente al "Día Internacional de la Eliminación de la Violencia contra la Mujer" / Aprobación del Proyecto de Reso… | sex-based rights, tier 2 |
-| 17 Dec 2013 | NO | not known (as listed, not at the vote) | Disposiciones Generales, Transitorias, Reformatorias, Derogatorias y Final COIP / Reconsideración del Libro III, Ejecución, que contiene ci… | parental rights and education, tier 2 |
-| 17 Dec 2013 | NO | not known (as listed, not at the vote) | Disposiciones Generales, Transitorias, Reformatorias, Derogatorias y Final COIP / Reformas al Código Orgánico de la Niñez y Adolescencia, C… | parental rights and education, tier 2 |
-| 29 Oct 2013 | ABSTENCION | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural y a la Ley Orgánica de Educación Super… | parental rights and education, tier 2 |
-| 11 Sep 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Orgánica… | parental rights and education, tier 2 |
-| 29 Aug 2013 | NO | not known (as listed, not at the vote) | Primer debate de los Proyectos de Ley Reformatorios a los artículos 10 y 117 de la Ley Orgánica de Educación Intercultural / Archivo de los… | parental rights and education, tier 2 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL ASAMBLEISTA ZEVALLOS | free speech and civil liberties, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 3 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
+| 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 27 Feb 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+| 10 Oct 2024 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+| 14 Aug 2024 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 1 Aug 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
+| 4 Jul 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Reconsideración de la Aprobación d… | free speech and civil liberties, tier 2 |
+| 4 Jul 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Aprobación de la ratificación del… | free speech and civil liberties, tier 2 |
+| 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+| 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
+| 19 Mar 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para exhortar al Ejecutivo declare en emergencia el Sistema Nacional Integral para Prevenir y Erradicar la Violencia… | sex-based rights, tier 2 |
+| 20 Feb 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Justicia y Estructura del Estado, el inicio del proceso verifi… | sex-based rights, tier 2 |
+
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

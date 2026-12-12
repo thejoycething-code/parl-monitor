@@ -6,12 +6,12 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Nacional
 - **Source id:** `EUSTAQUIO MUNTZA SEGUNDO TUALA`
 
-## Votes on our ground (5)
+## Votes on our ground (38)
 
-Recorded positions (5): “SI” 3, “NO” 2.
-By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (38): “SI” 27, “NO” 9, “ABSTENCION” 2.
+By area (every vote): abortion: “SI” 2, “NO” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 12, “NO” 3; parental rights and education: “SI” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “ABSTENCION” 2; marriage and family: “SI” 5, “NO” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -20,6 +20,23 @@ Every vote:
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
+| 28 Apr 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | ABSTENCION | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | ABSTENCION | Revolución Ciudadana (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 27 Feb 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 5 Dec 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 5 Dec 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 13 Nov 2024 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 17 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 15 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

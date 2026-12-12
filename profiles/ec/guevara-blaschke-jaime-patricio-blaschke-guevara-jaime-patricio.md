@@ -1,0 +1,43 @@
+# GUEVARA BLASCHKE JAIME PATRICIO
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `BLASCHKE GUEVARA JAIME PATRICIO`
+
+## Votes on our ground (33)
+
+Recorded positions (33): “SI” 23, “NO” 6, “ABSTENCION” 4.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 10, “ABSTENCION” 4, “NO” 3; parental rights and education: “SI” 1; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 1; organ donation: “SI” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 3 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
+| 27 Feb 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
+| 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 10 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+| 14 Aug 2024 | SI | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 1 Aug 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
+| 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+| 2 May 2024 | SI | not known (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
+| 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
+
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

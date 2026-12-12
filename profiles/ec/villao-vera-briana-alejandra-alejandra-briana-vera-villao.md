@@ -1,0 +1,43 @@
+# VILLAO VERA BRIANA ALEJANDRA
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `ALEJANDRA BRIANA VERA VILLAO`
+
+## Votes on our ground (21)
+
+Recorded positions (21): “SI” 10, “ABSTENCION” 6, “NO” 5.
+By area (every vote): abortion: “NO” 1, “SI” 1; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 6, “ABSTENCION” 5, “NO” 4; prostitution and trafficking: “SI” 2, “ABSTENCION” 1, “NO” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 18 Apr 2023 | SI | not known (as listed, not at the vote) | Informe sobre la Fuerte Oleada de Femicidios en Ecuador / Aprobación del Informe sobre la situación de los casos de femicidios en el Ecuador | sex-based rights, tier 2 |
+| 7 Mar 2023 | SI | not known (as listed, not at the vote) | Informe de Evaluación a la Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Aprobación del Informe de Eval… | sex-based rights, tier 2 |
+| 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
+| 14 Feb 2023 | ABSTENCION | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
+| 12 Jan 2023 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposicio… | prostitution and trafficking, tier 1 |
+| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
+| 18 Nov 2022 | ABSTENCION | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
+| 30 Oct 2022 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Oct 2022 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 20 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
+| 20 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
+| 20 Oct 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
+| 20 Oct 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
+| 1 Sep 2022 | ABSTENCION | not known (as listed, not at the vote) | Juicio Político en contra de la ex Presidenta del Consejo de la Judicatura, María del Carmen Maldonado Sánchez, y de los vocales del Consej… | free speech and civil liberties, tier 1 |
+| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 5 Apr 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

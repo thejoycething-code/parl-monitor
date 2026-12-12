@@ -1,0 +1,43 @@
+# RIVADENEIRA CALDERÓN ANDREA YALU
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `ANDREA CALDERON RIVADENEIRA YALU`
+
+## Votes on our ground (27)
+
+Recorded positions (27): “SI” 23, “NO” 4.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 14, “NO” 2; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 25 Mar 2025 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 10 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+| 24 Sep 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
+| 14 Aug 2024 | SI | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 1 Aug 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
+| 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+| 2 May 2024 | SI | not known (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
+| 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
+| 19 Mar 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para exhortar al Ejecutivo declare en emergencia el Sistema Nacional Integral para Prevenir y Erradicar la Violencia… | sex-based rights, tier 2 |
+| 20 Feb 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Justicia y Estructura del Estado, el inicio del proceso verifi… | sex-based rights, tier 2 |
+| 23 Jan 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe No Vinculante Objeción Parcial al Proyecto de Ley Orgánica Reformatoria de Gestión de Identidad y D… | sex-based rights, tier 2 |
+
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

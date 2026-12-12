@@ -1,0 +1,33 @@
+# BERREZUETA CARRIÓN LEONARDO RENATO
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `BERREZUETA CARRION LEONARDO RENATO`
+
+## Votes on our ground (12)
+
+Recorded positions (12): “SI” 10, “NO” 2.
+By area (every vote): assisted dying: “SI” 1; sex-based rights: “SI” 7, “NO” 1; free speech and civil liberties: “NO” 1; marriage and family: “SI” 1; prostitution and trafficking: “SI” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 25 Mar 2025 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 24 Sep 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
+| 1 Aug 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
+| 4 Jul 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Aprobación de la ratificación del… | free speech and civil liberties, tier 2 |
+| 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
+| 2 May 2024 | SI | not known (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
+| 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
+| 12 Dec 2023 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Reconsid… | sex-based rights, tier 2 |
+| 12 Dec 2023 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Aprobaci… | sex-based rights, tier 2 |
+| 12 Dec 2023 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Aprobaci… | sex-based rights, tier 2 |
+| 12 Dec 2023 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Moción p… | sex-based rights, tier 2 |
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

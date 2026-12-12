@@ -5,27 +5,37 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `ALEXANDRA ARCE MANUELA PLUAS`
 
-## Votes on our ground (12)
+## Votes on our ground (68)
 
-Recorded positions (12): “SI” 11, “NO” 1.
-By area (every vote): parental rights and education: “SI” 2; free speech and civil liberties: “SI” 9, “NO” 1.
+Recorded positions (68): “SI” 53, “NO” 15.
+By area (every vote): abortion: “SI” 5, “NO” 4; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 16, “NO” 4; parental rights and education: “SI” 8; free speech and civil liberties: “SI” 17, “NO” 6; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 8, “NO” 5; organ donation: “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Oct 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural y a la Ley Orgánica de Educación Super… | parental rights and education, tier 2 |
-| 11 Sep 2013 | SI | not known (as listed, not at the vote) | Primer debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Educación Intercultural / Archivo del Proyecto de Ley Orgánica… | parental rights and education, tier 2 |
-| 14 Jun 2013 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION · their vote meant: against approving it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 14 Jun 2013 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL ASAMBLEISTA ZEVALLOS · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 12 May 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolesc… · **watched** · their vote meant: to approve ec-1003863 (Código Orgánico de Protección Integral a Niñas, Niños y Adolescentes, second debate, 12 May 2025: the new…) at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
+| 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 3 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
+| 25 Mar 2025 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 27 Feb 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
+| 5 Dec 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 5 Dec 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+| 10 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

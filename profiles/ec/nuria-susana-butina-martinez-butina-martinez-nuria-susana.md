@@ -6,10 +6,10 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `BUTINA MARTINEZ NURIA SUSANA`
 
-## Votes on our ground (5)
+## Votes on our ground (7)
 
-Recorded positions (5): “SI” 3, “NO” 2.
-By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (7): “SI” 4, “NO” 3.
+By area (every vote): free speech and civil liberties: “NO” 1, “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
 
 Every vote:
 
@@ -20,6 +20,8 @@ Every vote:
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
+| 18 Nov 2022 | NO | Revolución Ciudadana (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
+| 18 Nov 2022 | SI | Revolución Ciudadana (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (1)
 

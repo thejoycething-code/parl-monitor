@@ -6,10 +6,10 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `BENITES CRISTINA JACOME MILENA`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “SI” 2, “NO” 1.
-By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1.
+Recorded positions (4): “SI” 3, “NO” 1.
+By area (every vote): sex-based rights: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1.
 
 Every vote:
 
@@ -18,6 +18,7 @@ Every vote:
 | 20 Oct 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+| 25 Mar 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
 
 ## Notes
 

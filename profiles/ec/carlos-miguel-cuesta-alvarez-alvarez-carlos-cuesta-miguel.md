@@ -6,10 +6,10 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Santo Domingo de los Tsáchilas
 - **Source id:** `ALVAREZ CARLOS CUESTA MIGUEL`
 
-## Votes on our ground (2)
+## Votes on our ground (4)
 
-Recorded positions (2): “ABSTENCION” 1, “SI” 1.
-By area (every vote): prostitution and trafficking: “ABSTENCION” 1, “SI” 1.
+Recorded positions (4): “SI” 3, “ABSTENCION” 1.
+By area (every vote): sex-based rights: “SI” 1; parental rights and education: “SI” 1; prostitution and trafficking: “ABSTENCION” 1, “SI” 1.
 
 Every vote:
 
@@ -17,6 +17,8 @@ Every vote:
 |---|---|---|---|---|
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Dec 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+| 3 Apr 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
+| 1 Aug 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Proyecto de Resolución para solicitar la conformación de una Comisión Ocasional por la verdad, justicia y reparación del caso Aidita Pamela… | sex-based rights, tier 2 |
 
 ## Notes
 

@@ -1,0 +1,43 @@
+# SUBÍA DÁVALOS KARINA DEL CARMEN
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `CARMEN DAVALOS DEL KARINA SUBIA`
+
+## Votes on our ground (22)
+
+Recorded positions (22): “SI” 12, “NO” 7, “ABSTENCION” 3.
+By area (every vote): abortion: “SI” 2, “NO” 1; assisted dying: “NO” 1, “SI” 1; sex-based rights: “NO” 4, “SI” 4, “ABSTENCION” 3; parental rights and education: “SI” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “SI” 1; prostitution and trafficking: “SI” 1; organ donation: “SI” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
+| 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
+| 27 Feb 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
+| 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
+| 5 Dec 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 5 Dec 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
+| 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
+| 10 Oct 2024 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
+| 24 Sep 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
+| 14 Aug 2024 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
+| 4 Jul 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Reconsideración de la Aprobación d… | free speech and civil liberties, tier 2 |
+| 4 Jul 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Aprobación de la ratificación del… | free speech and civil liberties, tier 2 |
+| 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
+| 25 Jan 2024 | NO | not known (as listed, not at the vote) | Himno Nacional de la República del Ecuador / Reconsideración de las mociones 1, 2 y 4 respecto de la Objeción Parcial al Proyecto de Ley Or… | sex-based rights, tier 2 |
+| 25 Jan 2024 | NO | not known (as listed, not at the vote) | Himno Nacional de la República del Ecuador / Aprobación de la ratificación en los artículos 10, 18, 19, 21, 22, 30, 34 y Disposición Genera… | sex-based rights, tier 2 |
+| 25 Jan 2024 | SI | not known (as listed, not at the vote) | Himno Nacional de la República del Ecuador / Reconsideración de la moción 3 respecto de la aprobación de ratificaciones del Proyecto de Ley… | sex-based rights, tier 2 |
+| 12 Dec 2023 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Reconsid… | sex-based rights, tier 2 |
+| 12 Dec 2023 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Aprobaci… | sex-based rights, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
