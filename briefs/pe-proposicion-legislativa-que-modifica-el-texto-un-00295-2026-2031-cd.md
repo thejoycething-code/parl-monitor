@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, APROBADO POR EL DECRETO SUPREMO 003-97-TR; LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD; LA LEY 27409, LEY QUE OTORGA LICENCIA LABORAL POR ADOPCIÓN; LA LEY 28048, LEY DE PROTECCIÓN A FAVOR DE LA MUJER GESTANTE QUE REALIZA LABORES QUE PONGAN EN RIESGO SU SALUD Y/0 EL DESARROLLO NORMAL DEL EMBRIÓN Y EL FETO; Y LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORES DE LA ACTIVIDAD PÚBLICA Y PRIVADA, A FIN DE PROTEGER LOS DERECHOS LABORALES DE LOS PROGENITORES QUE TRABAJAN EN EL SECTOR PRIVADO O EL SECTOR PÚBLICO. ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 01330/2021-CR - CONGRESO). Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN COMISIÓN (last recorded event: 2026-09-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, APROBADO POR EL DECRETO SUPREMO 003-97-TR; LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD; LA LEY 27409, LEY QUE OTORGA LICENCIA LABORAL POR ADOPCIÓN; LA LEY 28048, LEY DE PROTECCIÓN A FAVOR DE LA MUJER GESTANTE QUE REALIZA LABORES QUE PONGAN EN RIESGO SU SALUD Y/0 EL DESARROLLO NORMAL DEL EMBRIÓN Y EL FETO; Y LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORES DE LA ACTIVIDAD PÚBLICA Y PRIVADA, A FIN DE PROTEGER LOS DERECHOS LABORALES DE LOS PROGENITORES QUE TRABAJAN EN EL SECTOR PRIVADO O EL SECTOR PÚBLICO. ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 01330/2021-CR - CONGRESO). Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: CON DICTAMEN (last recorded event: 2026-09-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, APROBADO POR EL DECRETO SUPREMO 003-97-TR; LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD; LA LEY 27409, LEY QUE OTORGA LICENCIA LABORAL POR ADOPCIÓN; LA LEY 28048, LEY DE PROTECCIÓN A FAVOR DE LA MUJER GESTANTE QUE REALIZA LABORES QUE PONGAN EN RIESGO SU SALUD Y/0 EL DESARROLLO NORMAL DEL EMBRIÓN Y EL FETO; Y LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORES DE LA ACTIVIDAD PÚBLICA Y PRIVADA, A FIN DE PROTEGER LOS DERECHOS LABORALES DE LOS PROGENITORES QUE TRABAJAN EN EL SECTOR PRIVADO O EL SECTOR PÚBLICO. ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 01330/2021-CR - CONGRESO). (00295-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
-- Stage: EN COMISIÓN (2026-09-17)
+- Stage: CON DICTAMEN (2026-09-17)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,13 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+1. **Vote arithmetic:** seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-09-17: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMP..., stage 'EN COMISIÓN'.
+2026-09-17: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMP..., stage 'CON DICTAMEN'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -173,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

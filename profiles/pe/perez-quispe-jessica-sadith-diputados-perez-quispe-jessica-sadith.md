@@ -34,7 +34,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - **Plenary votes** (derived): cast a vote in 38 of 38 recorded vote(s), 2026-08-05 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 426694765,
+      "bytes": 430494141,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -6428,7 +6428,14 @@
         "nl-rollcalls",
         "nl-sweep",
         "pa-rollcalls",
+        "pe-agenda",
         "pe-chamber",
+        "pe-courts",
+        "pe-govdocs",
+        "pe-pq-answers",
+        "pe-questions",
+        "pe-regional-agenda",
+        "pe-regions",
         "pe-rollcalls",
         "pl-agenda",
         "pl-chamber",
@@ -6449,11 +6456,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 8539,
-      "parts": 13,
+      "files": 8734,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-12T15:34:19Z",
-      "sha256": "537dd86e6a5410b0857628930042595864620ca1fcdbd9ee5a5100ff94612a5a"
+      "published_utc": "2026-12-12T16:10:56Z",
+      "sha256": "334ae7faa4ca04e5d50da14c875654a0e5151a6f7a08db047e84b3ed1ed13682"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

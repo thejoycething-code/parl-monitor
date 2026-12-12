@@ -12,7 +12,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: EN COMISIÓN (2026-10-02)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]"
 Estimated Launch date,"2026-10-14 (the earliest: submission plus three working days; weekends counted, public holidays not checked)"
 Estimated date for Delivering Signatures,"2026-11-04 (estimate: launch plus 21 days; the record publishes no key date)
@@ -33,7 +33,7 @@ Who is the petition addressed to?,"All members of the Congreso de la República 
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]"
 What are we asking for in the petition?,"[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]"
 Why would they listen to us?,"[CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+1. **Vote arithmetic:** seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]"
 What is happening that we are responding to?,"2026-10-02: PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALE..., stage 'EN COMISIÓN'.
@@ -111,3 +111,4 @@ Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Ca
 Changelog: 2026-10-10 tools/country_briefs.py drafted every cell
 Changelog: 2026-10-21 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-11-28 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-12-12 tools/country_briefs.py refreshed by the builder

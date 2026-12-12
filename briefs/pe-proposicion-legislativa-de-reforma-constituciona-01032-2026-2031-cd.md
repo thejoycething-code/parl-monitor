@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: EN COMISIÓN (2026-12-02)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+1. **Vote arithmetic:** seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -160,6 +160,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `01032-2026-2031-CD`, no link, areas 8 (religious freedom).
+- Session judge: The constitutional reform would set conditions on exercising religious freedom under Article 2(3) of Peru's Constitution. It sits in committee: scrutinise those conditions before it advances.
 - Key dates: introduced 2026-12-02; last recorded event 2026-12-02; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-09; delivery 2026-12-30 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `01032-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 01032-2026-2031-CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-05 tools/country_briefs.py drafted every cell
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

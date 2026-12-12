@@ -33,15 +33,15 @@ Other
 
 ### 🔒 Background / Context
 
-What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN AGENDA DEL PLENO (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: APROBADO (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. (00094-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
-- Stage: EN AGENDA DEL PLENO (2026-08-27)
+- Stage: APROBADO (2026-08-27)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,14 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
-2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10.
+2. **Earlier votes:** 2026-12-10 'PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEG...' (Sí 110, No 0)
+3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-27: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES D..., stage 'EN AGENDA DEL PLENO'.
+2026-12-10: the Congreso de la República voted on 'PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE R...' (Sí 110, No 0).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -164,6 +165,8 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `00094-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 00094-2026-2031-CD --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- Recorded votes on the bill (1), newest last:
+  - 2026-12-10 diputados 'PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEG...' Sí 110, No 0
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Peru).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -173,3 +176,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

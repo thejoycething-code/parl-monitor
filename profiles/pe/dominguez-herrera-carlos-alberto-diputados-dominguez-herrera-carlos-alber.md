@@ -19,19 +19,25 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FP (first 5 August 2026, last 29 October 2026); FP (first 29 October 2026, last 29 October 2026); FP (first 10 November 2026, last 4 December 2026).
+- Recorded at votes in the store: FP (first 5 August 2026, last 22 October 2026); FP (first 29 October 2026, last 29 October 2026); FP (first 10 November 2026, last 11 December 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Votes on our ground (1)
 
-| Date | Title | Key | Role | Areas |
+Recorded positions (1): “SI” 1.
+By area (every vote): prostitution and trafficking: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Nov 2026 | PROPOSICIÓN LEGISLATIVA DE LAS ASOCIACIONES DE PADRES DE FAMILIA DE LAS INSTITUCIONES EDUCATIVAS PÚBLICAS. | 00750-2026-2031-CD | author | parental rights and education |
+| 10 Dec 2026 | SI | FP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) | prostitution and trafficking |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 53 of 59 recorded vote(s) (6 absent), 2026-08-05 to 2026-12-04.
+- **Plenary votes** (derived): cast a vote in 64 of 70 recorded vote(s) (6 absent), 2026-08-05 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

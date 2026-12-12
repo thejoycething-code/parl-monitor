@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: OBRAS (first 5 August 2026, last 18 August 2026); PCO (first 10 September 2026, last 29 October 2026); PCO (first 26 November 2026, last 4 December 2026).
+- Recorded at votes in the store: OBRAS (first 5 August 2026, last 18 August 2026); PCO (first 10 September 2026, last 29 October 2026); PCO (first 26 November 2026, last 9 December 2026).
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -29,9 +29,9 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 36 of 49 recorded vote(s) (5 absent, 7 excused or on leave, 1 present, not voting), 2026-08-05 to 2026-12-04.
+- **Plenary votes** (derived): cast a vote in 40 of 54 recorded vote(s) (6 absent, 7 excused or on leave, 1 present, not voting), 2026-08-05 to 2026-12-09.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-04. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -26,185 +26,200 @@
  "pe-proposicion-legislativa-de-reforma-constituciona-00161-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b573008d6fd75ba3928ea85fd3ec8682d2be2436dd35f196e9f96ce4cc2038cb",
+  "content": "a5ab8cb3109093da8e750bf8e9bc88bb7042bce827c6a08befffcc5897e94ca2",
   "generated": "2026-10-10",
   "key": "00161-2026-2031-CD",
   "ready": false,
-  "sha": "314b9c3a511d001851d32019c1c6037dc762fe7165fa2dda935842138802d9d3",
+  "sha": "2489a47126c3adb322f6b4713a70fbe3becc543fd02bcd68091d48c95b39df97",
   "title": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL CONTRA LA INSEGURIDAD CIUDADANA PARA COMBATIR LA EXTORSIÓN, SICARIATO Y TRATA DE PERSONAS"
  },
  "pe-proposicion-legislativa-de-reforma-constituciona-01032-2026-2031-cd": {
   "changelog": [
-   "2026-12-05 tools/country_briefs.py drafted every cell"
+   "2026-12-05 tools/country_briefs.py drafted every cell",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "724742f2da536a052a27a5276bd247ccf9ff26872efaeb4b4c0c0b055c94561c",
+  "content": "d69f95429293abd816e6bed65686796972368389fe404dd589855f75999f0488",
   "generated": "2026-12-05",
   "key": "01032-2026-2031-CD",
   "ready": false,
-  "sha": "3aad58d0c9d6b424d6352aee6332cb06c1ed68df2745e2a010d366d0b8b25ce0",
+  "sha": "dc19ffeab356ba99aba86291004a5c3e82820fa0c400e40dc0ff372f9f8b2c7e",
   "title": "PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL INCISO 3 DEL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, PARA ESTABLECER LAS CONDICIONES DE EJERCICIO DE LA LIBERTAD RELIGIOSA EN RESGUARDO DE LA CONVIVENCIA PACÍFICA, EL ORDEN DEMOCRÁTICO Y LOS DERECHOS FUNDAMENTALES."
  },
  "pe-proposicion-legislativa-que-amplia-el-plazo-de-l-00177-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d98ef15998e43c1ab73832e58b01ebadf1434b33da32e3fcca59f016440aaa14",
+  "content": "7ec2838f689fc8114abdc23cbf6af770eafd1b3e857cfd454f78d6ea8478285c",
   "generated": "2026-10-10",
   "key": "00177-2026-2031-CD",
   "ready": false,
-  "sha": "cb9b1d94764feb64d979bc3c348e8754c97f3ba09a7039e74d99f59cfd82fd78",
+  "sha": "198d5477df74e3c600295cd6d1a2ddaf8ffc4b07b3b1e7e2da1d3b7cfce60c31",
   "title": "PROPOSICIÓN LEGISLATIVA QUE AMPLIA EL PLAZO DE LA DETENCIÓN POLICIAL Y DE LA DETENCIÓN PRELIMINAR EN EL DELITO DE TRATA DE PERSONAS."
  },
  "pe-proposicion-legislativa-que-establece-el-pacto-e-00522-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "965f9bb818de83c256492a5e018c4132d2575f5cef06cf986d610cdfac2f46f1",
+  "content": "da0e29bb9b35a0a905ccbdf1a9dcfe051060f35128fdef7a18f5233c2e3a3555",
   "generated": "2026-10-10",
   "key": "00522-2026-2031-CD",
   "ready": false,
-  "sha": "8295596ba0e41223180261e253b32aa2ed8d4eaceee3e112bb5a52d43c7b0ee2",
+  "sha": "7e7765ee10009b71e3c1e7bcfa77f02ca08d384045192b35c92a7e5f3eadd881",
   "title": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y ADOLESCENTE."
  },
  "pe-proposicion-legislativa-que-establece-el-sabado-00281-2026-2031-cd": {
   "changelog": [
-   "2026-11-28 tools/country_briefs.py drafted every cell"
+   "2026-11-28 tools/country_briefs.py drafted every cell",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "108ffaf178e49a8337d77497ebfa5d3de079d994871d333d63228ab4b69fbaf1",
+  "content": "fe0c04eb8ecc3869457399839b5cb1e4fb35cf1c99095f4ed873d736c863456a",
   "generated": "2026-11-28",
   "key": "00281-2026-2031-CD",
   "ready": false,
-  "sha": "25ab3f44747266958cb96e0bee786e0e9411ff62466056d55ae6fcb48ade3973",
+  "sha": "8713033d1f491fe7d07be0f8b572a913f541379c6294b2e71dda13afe04d94b7",
   "title": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL SÁBADO DÍA NO LABORABLE COMPENSABLE A FAVOR DEL TRABAJADOR QUE PERTENECIENTE A UNA CONFESIÓN RELIGIOSA CUYO DÍA DE DESCANSO O DE GUARDAR COINCIDA CON AQUEL. ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 04610/2022-CR - CONGRESO)."
  },
  "pe-proposicion-legislativa-que-establece-medidas-de-00498-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "bd5a73b43c342d99d407c5c5d5dc9709bf63fcf0016247a9cbefdd323c66010e",
+  "content": "624fcfc18d96c22753485e63d89fc8a60eb90d0655f88fad7c99032bb87d732d",
   "generated": "2026-10-10",
   "key": "00498-2026-2031-CD",
   "ready": false,
-  "sha": "5bad7aff53c76820171078d3b7ecc8446cfedb721c6a82227f1c620cbcb9ad51",
+  "sha": "9f612ef1dd76686de11941f8c8a57840dce5cafb5c2a32926b074089b68219d6",
   "title": "PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALES POR NIÑAS, NIÑOS Y ADOLESCENTES."
  },
  "pe-proposicion-legislativa-que-incorpora-el-inciso-00850-2026-2031-cd": {
   "changelog": [
    "2026-11-21 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d1ba7e2291390b4972e7a8a6fdc996ff51555fb76474c6592976ad37dff66c83",
+  "content": "291a473fac9896319f6532b5b0ba7c1e13515ce4ce6e7bb2f405ca2c4b2e711f",
   "generated": "2026-11-21",
   "key": "00850-2026-2031-CD",
   "ready": false,
-  "sha": "e1f42705dec8451dd457c659d48a3ca4269673798bf47f130e58b73b74964f1b",
+  "sha": "96f3511a445e0458ff787eaeac38c9d022d780cf1861ef8010ba9107c5817c12",
   "title": "PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL INCISO “C” AL ARTÍCULO 183 DEL CÓDIGO PENAL QUE SANCIONA A LOS MEDIOS DE COMUNICACIÓN SOCIAL LAS EXHIBICIONES OBSCENAS Y PORNOGRÁFICAS."
  },
  "pe-proposicion-legislativa-que-modifica-el-articulo-00733-2026-2031-cd": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7de6f43116c0f34459e8d78057993ef152311c957fb5fcf4b2c2a79668cab8b7",
+  "content": "c77b4f03fc29b6e7de28b2b731a7889645003752008f2e27c6f8ed23ceee08c8",
   "generated": "2026-11-07",
   "key": "00733-2026-2031-CD",
   "ready": false,
-  "sha": "d645c769ed00b6e0562d7a15e3bc6a16331dadd8569fcc19fd950743a11dcdc6",
+  "sha": "db4db7ab1a27afe8836584c0b961d7cf8b9e7ef7fc63e5671dfcb0c69dcbd6b8",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 10 DE LA LEY N.° 27282, LEY DE FOMENTO DE LA DONACIÓN DE ÓRGANOS Y TEJIDOS HUMANOS, PARA PROMOVER LA DONACIÓN VOLUNTARIA DE SANGRE MEDIANTE LICENCIA LABORAL REMUNERADA."
  },
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00094-2026-2031-cd": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-11-28 tools/country_briefs.py refreshed by the builder",
-   "2026-12-05 tools/country_briefs.py refreshed by the builder"
+   "2026-12-05 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "47e9174379086f0b83f31fd16b75463a90c23457b9805b57936d16a702215be9",
+  "content": "028ae51ab31ee95bd947b153cbd18578c561ec0d09d595c252e8d6a64b6ece83",
   "generated": "2026-10-21",
   "key": "00094-2026-2031-CD",
   "ready": false,
-  "sha": "a7498a5c3c2dd1b164298a552d22227191559df19cf59ec121e617d5209cec06",
+  "sha": "36a08fe6dba9f7098385450626e52a0ed946696da235629aecb3d11c7a3fb7a9",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS."
  },
  "pe-proposicion-legislativa-que-modifica-el-codigo-p-00785-2026-2031-cd": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell",
    "2026-11-14 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "924f77ebfb15300f650c9b06f448c750575f6c8aa8d97bd04ae39cf43c15e51b",
+  "content": "099ea8e3c027a354eb4071676735ef90840cb5f2ddb25b632b70a850252cd46d",
   "generated": "2026-11-07",
   "key": "00785-2026-2031-CD",
   "ready": false,
-  "sha": "0bd6fe1bae37467d87cb0c6d63e2492a6ed9afe5426f222323e6990ad6a46417",
+  "sha": "b8b6628bc7255b7a3c8d0f80298d6e555a7feadfda0eb37c76c20d3ccb907ce6",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS"
  },
  "pe-proposicion-legislativa-que-modifica-el-texto-un-00295-2026-2031-cd": {
   "changelog": [
-   "2026-11-28 tools/country_briefs.py drafted every cell"
+   "2026-11-28 tools/country_briefs.py drafted every cell",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c1dae351b363e420b70d414df33f331c604a99868d8b5644c4c32cf7698475da",
+  "content": "653a4456c3a1ac893a82cda2b6be25865b507452b11ab381eee2961b86fd3b95",
   "generated": "2026-11-28",
   "key": "00295-2026-2031-CD",
   "ready": false,
-  "sha": "c776f6e706abb75524b2b6581abfd4f719b3b71462e6073f2aa68e245b5b2947",
+  "sha": "d33d85705fda22895d80a5f620a30a56b5f8f4a47e91e7d5f102b77f96f3e3dd",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL TEXTO ÚNICO ORDENADO DEL DECRETO LEGISLATIVO 728, LEY DE PRODUCTIVIDAD Y COMPETITIVIDAD LABORAL, APROBADO POR EL DECRETO SUPREMO 003-97-TR; LA LEY 26790, LEY DE MODERNIZACIÓN DE LA SEGURIDAD SOCIAL EN SALUD; LA LEY 27409, LEY QUE OTORGA LICENCIA LABORAL POR ADOPCIÓN; LA LEY 28048, LEY DE PROTECCIÓN A FAVOR DE LA MUJER GESTANTE QUE REALIZA LABORES QUE PONGAN EN RIESGO SU SALUD Y/0 EL DESARROLLO NORMAL DEL EMBRIÓN Y EL FETO; Y LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORES DE LA ACTIVIDAD PÚBLICA Y PRIVADA, A FIN DE PROTEGER LOS DERECHOS LABORALES DE LOS PROGENITORES QUE TRABAJAN EN EL SECTOR PRIVADO O EL SECTOR PÚBLICO. ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 01330/2021-CR - CONGRESO)."
  },
  "pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3d01f73fa6e84e55af211c7d8c36837db444bbb53d657c5123078d65a49e2e77",
+  "content": "acc7ff073157256b66e610957c611eab0704c35e83c54f820cc9df87cd9437b6",
   "generated": "2026-10-10",
   "key": "00502-2026-2031-CD",
   "ready": false,
-  "sha": "d236188b2e28f6403ed0a15d9125cacf26d74483f7e3bc36746a760d95b4381c",
+  "sha": "dfcc287ab7771d8e9e841a58d73fd56701c8f6bf90427a0b2e0c461507c95bf5",
   "title": "PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABLECER EL DÍA DE LA FAMILIA"
  },
  "pe-proposicion-legislativa-que-protege-la-salud-men-00472-2026-2031-cd": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "12e6475b8ec3252f3d5b9a8e0f311a4f1c64671b9e2d0511138bce893e00fbe3",
+  "content": "76d4203a5087e18ee36a5c5fac4edbfc50278b80e434aa9885ba807e49595572",
   "generated": "2026-10-10",
   "key": "00472-2026-2031-CD",
   "ready": false,
-  "sha": "1bfecb429ce3aa973f7abdc38b140ad39727443c31efaa760c36a38c973be216",
+  "sha": "e82a7e49e72cf7f3989a73cfdc140100f4a8ebac44ef19314c54e058a5e2c9f2",
   "title": "PROPOSICIÓN LEGISLATIVA QUE PROTEGE LA SALUD MENTAL DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LOS RIESGOS DEL ENTORNO DIGITAL."
  },
  "pe-proposicion-legislativa-que-tipifica-los-delitos-00138-2026-2031-cd": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "afe9f3c0d7ecad83a1577c7d21a6aa3aa0f52293771db15e3b925c86d837af09",
+  "content": "fae97bdf2ee26824c274e225097fe3b0c81c58ab4d4c659e9266f67279ab6ded",
   "generated": "2026-10-21",
   "key": "00138-2026-2031-CD",
   "ready": false,
-  "sha": "d27f6a70069551ef5a819fadc13e6940dabc52c3b5d3f74e6acfa22b9a53f3ff",
+  "sha": "9a3178da4ee0b117ee5453a6636d6a3223fa8e94ef5002de7312c81685788ea7",
   "title": "PROPOSICIÓN LEGISLATIVA QUE TIPIFICA LOS DELITOS DE VENTA DE NIÑOS Y ADOPCIÓN IRREGULAR, ESTABLECE SUS AGRAVANTES Y DICTA MEDIDAS DE PROTECCIÓN Y COORDINACIÓN INTERINSTITUCIONAL."
  },
  "pe-proposicion-legislativa-sobre-la-proteccion-de-l-00780-2026-2031-cd": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell",
    "2026-11-14 tools/country_briefs.py refreshed by the builder",
-   "2026-11-28 tools/country_briefs.py refreshed by the builder"
+   "2026-11-28 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2f460d8a2594a3cdce1bdaf60120e5a8a2cc7beb9876eddb208e33f6d07edb4b",
+  "content": "bf42696d4b2354f46a8342ba82682a51e2fc09f8541af5df6881815de00cb323",
   "generated": "2026-11-07",
   "key": "00780-2026-2031-CD",
   "ready": false,
-  "sha": "c871490bdcc07778722e7ad4577f1ee954b8ba5d2a96d0bd7cbcfdfff330ccd8",
+  "sha": "2f1d90db0e85b6d8660d56151a588bbcc184fd762a03236adb99a01be29c1a10",
   "title": "PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES."
  }
 }

@@ -1,0 +1,46 @@
+# CABRERA GANOZA, EDUARDO FELIPE
+
+Peru, congreso. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `congreso/2011-2016/cabrera-ganoza-eduardo-felipe`
+
+## Length of service
+
+- **Terms in the source:** 2011-2016 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: GPFP (first 7 May 2014, last 18 May 2016); GPEP (first 27 August 2015, last 1 October 2015).
+
+## Votes on our ground (11)
+
+Recorded positions (11): “SI” 6, “AUS” 4, “NO” 1.
+By area (every vote): abortion: “AUS” 1; sex-based rights: “SI” 4; parental rights and education: “AUS” 2; prostitution and trafficking: “SI” 2, “AUS” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Oct 2015 | SI | GPFP (at the vote) | [E / 10p) MEUnES 2; ( - a OQ y clinre : = Ó, 7 // e ia MANOS i 20 Rolatona SS gl Pad PROYS. 1212, 1896, 2226, 2434, 2683 Y 3227; LEY PARA PR…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7A8024817C72448E05257EF5007AC654/$FILE/AS_VOT-21-oct-2015-Oficial.pdf) | sex-based rights, tier 2 |
+| 21 Oct 2015 | SI | GPFP (at the vote) | [ES No, eS Ye ClarMayS NOS NA EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 1212, 1896, 2226, 2434, 2683 Y 3227; LEY PARA PREVENIR, SANCI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7A8024817C72448E05257EF5007AC654/$FILE/AS_VOT-21-oct-2015-Oficial.pdf) | sex-based rights, tier 2 |
+| 3 Sep 2015 | SI | GPFP (at the vote) | [Oz ] ' ES p caj Mayo E ” S EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS 71212, 1896 Y OTROS; LEY PARA PREVENIR, SANCIONAR Y NS 00 ERRADI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4E5A8CA99845F33505257EC70079673E/$FILE/03-set-2015-original.pdf) | sex-based rights, tier 2 |
+| 3 Sep 2015 | SI | GPFP (at the vote) | [No. SS o, o PELES E PROYS. 1212, 1896 Y OTROS; LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES + : 4000 Y LOS INTE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4E5A8CA99845F33505257EC70079673E/$FILE/03-set-2015-original.pdf) | sex-based rights, tier 2 |
+| 9 Apr 2015 | AUS | GPFP (at the vote) | [ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 3313; LEY QUE RESTRINGE BL EJERCICIO DE LA PATRIA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4BC25B146180F53E05257E2F0076AAFD/$FILE/09-Abr-15-As-Vot-Of.pdf) | parental rights and education, tier 1 |
+| 9 Apr 2015 | AUS | GPFP (at the vote) | [o y S = A ES << A AY 22 Mayo S PROY. 3313; LEY QUE RESTRINGE EL EJERCICIO DE LA PATRÍA POTESTAD POR LA COMISIÓN DE DELITOS GRAVES](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4BC25B146180F53E05257E2F0076AAFD/$FILE/09-Abr-15-As-Vot-Of.pdf) | parental rights and education, tier 1 |
+| 12 Mar 2015 | SI | GPFP (at the vote) | [QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERSONAS Y LAVADO DE ACTIVOS PROVENIENTES DE ESTOS ILICITOS](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/9C2783343D81728905257E0B00783EC7/$FILE/12-marz-2015-oficial.pdf) | prostitution and trafficking, tier 1 |
+| 4 Mar 2015 | AUS | GPFP (at the vote) | [Sr, 5) : e ed e k / e Relator ns : Se, de e / oí > PROY. 378; RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL CONVENIO 183 DE LA OK ER LA PROTE!f , M…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/A07E5688D63BD10405257E060064BDA0/$FILE/4-marz-2015-OFicial.pdf) | abortion, tier 2 |
+| 9 Oct 2014 | NO | GPFP (at the vote) | [So E % O) $ sunto: sia: oy ; ; LN S LH EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2922 Y 2929; LEY QUE Co CÓDIGO DE Mayo % A EJECUCIÓ…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/243C093684D55DA605257D770056AFAB/$FILE/9-oct-2014-AyVotac-Oficial.pdf) | prostitution and trafficking, tier 1 |
+| 9 Oct 2014 | SI | GPFP (at the vote) | [: / o a 7 Relatoña: de 9. V S PROYS. 2922 Y 2929; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL, LA e hp L CRIMEN A A $e ORGANIZADO Y LA LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/243C093684D55DA605257D770056AFAB/$FILE/9-oct-2014-AyVotac-Oficial.pdf) | prostitution and trafficking, tier 1 |
+| 25 Sep 2014 | AUS | GPFP (at the vote) | [» = Ed Oo > OS 2 edo o Rolatoí8, E AeyO ∗ J. AAN O ∗ EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 1750, 1839, 2982 Y 3716; LEY+4ÁUE PER…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/AC0EDF0D17ADA73805257D6400542DD9/$FILE/25-set-2014-oficial.pdf) | prostitution and trafficking, tier 1 |
+
+## Notes
+
+- Party: The bancada the vote PDF names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
