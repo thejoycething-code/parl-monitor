@@ -54,8 +54,8 @@ Every vote:
 
 ## Committees and groups (9)
 
-- **Committees:** Odbor za međuparlamentarnu suradnju (Članovi); Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Alžir (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
+- **Committees:** Odbor za međuparlamentarnu suradnju (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Alžir (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

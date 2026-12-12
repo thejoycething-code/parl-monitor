@@ -20,7 +20,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- HSS: 8 April 2026 to 20 November 2026 (the Sabor's transcripts, seen in debate 29 time(s))
+- HSS: 8 April 2026 to 27 November 2026 (the Sabor's transcripts, seen in debate 30 time(s))
 
 ## Votes on our ground (2)
 

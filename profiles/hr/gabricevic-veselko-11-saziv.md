@@ -22,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- HSU: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 34 time(s))
+- HSU: 16 May 2024 to 27 November 2026 (the Sabor's transcripts, seen in debate 35 time(s))
 
 ## Votes on our ground (20)
 

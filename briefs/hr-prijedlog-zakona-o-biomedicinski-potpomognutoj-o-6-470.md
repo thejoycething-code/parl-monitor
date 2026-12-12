@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
 - Stage: not yet debated (2026-11-20)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 328, SDP 228, NZ 73, Most 35, HNS 32, SDSS 17, HSS 16, IDS 15, Možemo! 14, HDSSB 14, Socijaldemokrati 11, HSU 10, DP 7, HSLS 7, BM 365 7, GLAS 6, HDS 6, Reformisti 6, Hrvatski suverenisti 5, Domovinski pokret 5, PH 5, Centar 3, DOMINO 3, NLM 3, Živi zid 3, HSP AS 3, ORaH 3, Hrvatski laburisti - Stranka rada 3, NPS 2, Drito 2, Fokus 2, Blok 2, HRAST 2, HRID 2, Hrvatski laburisti 2, HGS 2, stranka Nezavisni 1, DO i SIP 1, HPN 1, NL 1, SsIP 1, RF 1, HRB 1, OIP 1, SNAGA 1, NHR 1, Demokrati 1, SIP 1, NLSP 1, BUZ 1, Novi val 1, BDSH 1, ID 1, Naprijed Hrvatska! 1, HSP dr. Ante Starčević 1, DC 1, HSD 1, HSP 1, SDAH 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 328, SDP 228, NZ 74, Most 35, HNS 32, SDSS 17, HSS 16, Možemo! 14, IDS 14, HDSSB 14, Socijaldemokrati 11, HSU 10, DP 7, HSLS 7, BM 365 7, GLAS 6, HDS 6, Reformisti 6, Hrvatski suverenisti 5, Domovinski pokret 5, PH 5, Centar 3, DOMINO 3, NLM 3, Živi zid 3, HSP AS 3, ORaH 3, Hrvatski laburisti - Stranka rada 3, NPS 2, Drito 2, Fokus 2, Blok 2, HRAST 2, HRID 2, Hrvatski laburisti 2, HGS 2, stranka Nezavisni 1, DO i SIP 1, HPN 1, NL 1, SsIP 1, RF 1, HRB 1, OIP 1, SNAGA 1, NHR 1, Demokrati 1, SIP 1, NLSP 1, BUZ 1, Novi val 1, BDSH 1, ID 1, Naprijed Hrvatska! 1, HSP dr. Ante Starčević 1, DC 1, HSD 1, HSP 1, SDAH 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Hrvatski sabor (zastupnici).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sabor: HDZ 328, SDP 228, NZ 73, Most 35, HNS 32, SDSS 17, HSS 16, IDS 15, Možemo! 14, HDSSB 14, Socijaldemokrati 11, HSU 10, DP 7, HSLS 7, BM 365 7, GLAS 6, HDS 6, Reformisti 6, Hrvatski suverenisti 5, Domovinski pokret 5, PH 5, Centar 3, DOMINO 3, NLM 3, Živi zid 3, HSP AS 3, ORaH 3, Hrvatski laburisti - Stranka rada 3, NPS 2, Drito 2, Fokus 2, Blok 2, HRAST 2, HRID 2, Hrvatski laburisti 2, HGS 2, stranka Nezavisni 1, DO i SIP 1, HPN 1, NL 1, SsIP 1, RF 1, HRB 1, OIP 1, SNAGA 1, NHR 1, Demokrati 1, SIP 1, NLSP 1, BUZ 1, Novi val 1, BDSH 1, ID 1, Naprijed Hrvatska! 1, HSP dr. Ante Starčević 1, DC 1, HSD 1, HSP 1, SDAH 1.
+1. **Vote arithmetic:** seats in the Sabor: HDZ 328, SDP 228, NZ 74, Most 35, HNS 32, SDSS 17, HSS 16, Možemo! 14, IDS 14, HDSSB 14, Socijaldemokrati 11, HSU 10, DP 7, HSLS 7, BM 365 7, GLAS 6, HDS 6, Reformisti 6, Hrvatski suverenisti 5, Domovinski pokret 5, PH 5, Centar 3, DOMINO 3, NLM 3, Živi zid 3, HSP AS 3, ORaH 3, Hrvatski laburisti - Stranka rada 3, NPS 2, Drito 2, Fokus 2, Blok 2, HRAST 2, HRID 2, Hrvatski laburisti 2, HGS 2, stranka Nezavisni 1, DO i SIP 1, HPN 1, NL 1, SsIP 1, RF 1, HRB 1, OIP 1, SNAGA 1, NHR 1, Demokrati 1, SIP 1, NLSP 1, BUZ 1, Novi val 1, BDSH 1, ID 1, Naprijed Hrvatska! 1, HSP dr. Ante Starčević 1, DC 1, HSD 1, HSP 1, SDAH 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -175,3 +175,4 @@ Changelog:
 
 - 2026-11-21 tools/country_briefs.py drafted every cell
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (21): “against” 8, “for” 8, “abstained” 5.
 By area (every vote): sex-based rights: “against” 2, “for” 2; parental rights and education: “against” 3, “abstained” 2, “for” 1; marriage and family: “for” 5, “against” 4, “abstained” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

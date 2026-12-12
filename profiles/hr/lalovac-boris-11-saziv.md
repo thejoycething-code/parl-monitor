@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 May 2024 to 20 November 2026 (the Sabor's transcripts, seen in debate 87 time(s))
+- SDP: 16 May 2024 to 1 December 2026 (the Sabor's transcripts, seen in debate 88 time(s))
 
 ## Votes on our ground (19)
 

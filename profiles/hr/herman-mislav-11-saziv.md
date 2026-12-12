@@ -55,10 +55,10 @@ Every vote:
 | 21 Jun 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (8)
+## Committees and groups (10)
 
 - **Committees:** Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za zakonodavstvo (Članovi); Odbor za zdravstvo i socijalnu politiku (Potpredsjednik).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Austrija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Austrija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

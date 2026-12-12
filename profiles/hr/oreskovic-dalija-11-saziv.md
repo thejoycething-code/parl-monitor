@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- DO i SIP: 16 May 2024 to 19 November 2026 (the Sabor's transcripts, seen in debate 201 time(s))
+- DO i SIP: 16 May 2024 to 2 December 2026 (the Sabor's transcripts, seen in debate 203 time(s))
 
 ## Votes on our ground (17)
 
@@ -49,10 +49,10 @@ Every vote:
 | 11 Oct 2024 | for | DO i SIP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | for | DO i SIP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (19)
+## Committees and groups (20)
 
 - **Committees:** Odbor za pravosuđe (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Belgija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Danska (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malta (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Maroko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Belgija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Danska (Voditeljica); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malta (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Maroko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

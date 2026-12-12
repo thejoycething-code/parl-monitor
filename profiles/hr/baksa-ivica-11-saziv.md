@@ -15,13 +15,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
-- marriage and family (Sabor): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Sabor): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- marriage and family (Sabor): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- NPS: 16 May 2024 to 25 November 2026 (the Sabor's transcripts, seen in debate 119 time(s))
+- NPS: 16 May 2024 to 1 December 2026 (the Sabor's transcripts, seen in debate 120 time(s))
 
 ## Votes on our ground (8)
 

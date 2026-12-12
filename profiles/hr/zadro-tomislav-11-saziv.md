@@ -22,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- Nezavisni: 6 June 2025 to 13 November 2026 (the Sabor's transcripts, seen in debate 30 time(s))
+- Nezavisni: 6 June 2025 to 1 December 2026 (the Sabor's transcripts, seen in debate 31 time(s))
 
 ## Votes on our ground (13)
 

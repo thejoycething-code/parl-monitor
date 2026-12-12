@@ -1,6 +1,6 @@
 # Croatia: member profiles
 
-Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 658 with a record on our ground (a profile each); 95 vote(s) on our ground in the store.
+Store read 12 December 2026. 979 member(s) listed (sitting, or with a record), 658 with a record on our ground (a profile each); 95 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -512,7 +512,7 @@ Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 65
 | Lovrin, Ana | HDZ | Hrvatski sabor | IX. izborna jedinica |  |  |  |  |  |
 | [Lovrinović, Ivan](lovrinovic-ivan-8-saziv.md) | PH | Hrvatski sabor | II. izborna jedinica |  | 2 |  |  |  |
 | [Lovrinović, Ivan](lovrinovic-ivan-9-saziv.md) | PH | Hrvatski sabor | II. izborna jedinica |  | 17 |  |  |  |
-| [Luc-Polanc, Marta](luc-polanc-marta-9-saziv.md) | SDP | Hrvatski sabor | V. izborna jedinica |  | 14 |  |  |  |
+| [Luc-Polanc, Marta](luc-polanc-marta-9-saziv.md) | SDP | Hrvatski sabor | V. izborna jedinica |  | 14 |  |  | 1 area(s) (1 auto) |
 | Lucić, Franjo | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | Lucić, Franjo | HDZ | Hrvatski sabor | V. izborna jedinica |  |  |  |  |  |
 | [Lucić, Franjo](lucic-franjo-8-saziv.md) | HDZ | Hrvatski sabor | V. izborna jedinica |  | 2 |  |  |  |
@@ -669,7 +669,7 @@ Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 65
 | [Panenić, Tomislav](panenic-tomislav-9-saziv.md) | NLM | Hrvatski sabor | V. izborna jedinica |  | 22 |  |  |  |
 | [Parić, Darko](paric-darko-8-saziv.md) | SDP | Hrvatski sabor | X. izborna jedinica |  | 2 |  |  |  |
 | [Parić, Darko](paric-darko-9-saziv.md) | SDP | Hrvatski sabor | X. izborna jedinica |  | 13 |  |  |  |
-| [Paus, Dalibor](paus-dalibor-11-saziv.md) | IDS | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 7 |  |  | 1 area(s) (1 speech) |
+| [Paus, Dalibor](paus-dalibor-11-saziv.md) | NZ | Hrvatski sabor | VIII. izborna jedinica | serving since at least 16 May 2024 | 7 |  |  | 1 area(s) (1 speech) |
 | [Pavić, Marko](pavic-marko-10-saziv.md) | HDZ | Hrvatski sabor | IV. izborna jedinica |  | 28 |  |  |  |
 | [Pavić, Marko](pavic-marko-11-saziv.md) | HDZ | Hrvatski sabor | VI. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  |  |
 | [Pavić, Željko](pavic-zeljko-10-saziv.md) | Socijaldemokrati | Hrvatski sabor | III. izborna jedinica |  | 27 |  |  | 3 area(s) (3 auto) |
@@ -684,7 +684,7 @@ Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 65
 | [Perić, Grozdana](peric-grozdana-10-saziv.md) | HDZ | Hrvatski sabor | IX. izborna jedinica |  | 28 |  |  |  |
 | [Perić, Grozdana](peric-grozdana-9-saziv.md) | HDZ | Hrvatski sabor | IX. izborna jedinica |  | 43 |  |  |  |
 | Perković, Sandra | BM 365 | Hrvatski sabor | II. izborna jedinica |  |  |  |  |  |
-| [Pernar, Ivan](pernar-ivan-9-saziv.md) | SIP | Hrvatski sabor | VI. izborna jedinica |  | 19 |  |  |  |
+| [Pernar, Ivan](pernar-ivan-9-saziv.md) | SIP | Hrvatski sabor | VI. izborna jedinica |  | 19 |  |  | 1 area(s) (1 auto) |
 | [Peršurić, Loris](persuric-loris-11-saziv.md) | IDS | Hrvatski sabor | VIII. izborna jedinica | last period ended 28 January 2026 | 5 |  |  | 1 area(s) (1 auto) |
 | [Peternel, Igor](peternel-igor-11-saziv.md) | DOMINO | Hrvatski sabor | VI. izborna jedinica | serving since at least 16 May 2024 | 13 |  |  | 2 area(s) (2 auto) |
 | [Petin, Ana-Marija](petin-ana-marija-9-saziv.md) | HSS | Hrvatski sabor | IV. izborna jedinica |  | 7 |  |  |  |
@@ -948,7 +948,7 @@ Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 65
 | [Vucelić, Damjan](vucelic-damjan-9-saziv.md) | Živi zid | Hrvatski sabor | VII. izborna jedinica |  | 10 |  |  |  |
 | [Vučemilović, Vesna](vucemilovic-vesna-10-saziv.md) | Hrvatski suverenisti | Hrvatski sabor | IV. izborna jedinica |  | 12 |  |  |  |
 | [Vučemilović, Vesna](vucemilovic-vesna-11-saziv.md) | NZ | Hrvatski sabor | IV. izborna jedinica | serving since at least 16 May 2024 | 20 |  |  |  |
-| [Vučetić, Marko](vucetic-marko-9-saziv.md) | NZ | Hrvatski sabor | IX. izborna jedinica |  | 15 |  |  |  |
+| [Vučetić, Marko](vucetic-marko-9-saziv.md) | NZ | Hrvatski sabor | IX. izborna jedinica |  | 15 |  |  | 1 area(s) (1 auto) |
 | Vujić, Antun | SDP | Hrvatski sabor | I. izborna jedinica |  |  |  |  |  |
 | [Vukas, Nikša](vukas-niksa-10-saziv.md) | Socijaldemokrati | Hrvatski sabor | I. izborna jedinica |  | 22 |  |  | 2 area(s) (2 auto) |
 | Vukelić, Branko | HDZ | Hrvatski sabor | VII. izborna jedinica |  |  |  |  |  |
@@ -993,5 +993,5 @@ Store read 5 December 2026. 979 member(s) listed (sitting, or with a record), 65
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-hr.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/hr-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; hr-sazivi read 28 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici read 28 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hr-odbori read 2026-12-05 (387 row(s)); hr-povezana-drustva read 2026-12-05 (9 row(s)); hr-skupine-prijateljstva read 2026-12-05 (1421 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 6 row(s) named no listed member and are not shown.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; hr-odbori read 2026-12-12 (388 row(s)); hr-povezana-drustva read 2026-12-05 (9 row(s)); hr-skupine-prijateljstva read 2026-12-12 (1530 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 6 row(s) named no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

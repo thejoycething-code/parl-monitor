@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HDZ: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 167 time(s))
+- HDZ: 16 May 2024 to 2 December 2026 (the Sabor's transcripts, seen in debate 170 time(s))
 
 ## Votes on our ground (20)
 
@@ -52,9 +52,10 @@ Every vote:
 | 21 Jun 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za pravosuđe (Potpredsjednik); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zakonodavstvo (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Voditelj).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

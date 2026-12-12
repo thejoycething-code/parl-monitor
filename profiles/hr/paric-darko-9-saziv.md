@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (13): “for” 7, “against” 4, “abstained” 2.
 By area (every vote): sex-based rights: “for” 4; parental rights and education: “against” 4, “abstained” 1; marriage and family: “for” 4, “abstained” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,7 +35,7 @@ Every vote:
 | 14 Jul 2017 | for | SDP (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2016. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2016-godinu-1?t=44316&tid=204984) | sex-based rights, tier 2 |
 | 14 Jul 2017 | against | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O PRAVOBRANITELJU ZA DJECU, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. br. 162;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-pravobranitelju-za-djecu-s-konacnim-prijedlogom-zakona-hitni-0?t=44530&tid=205091) | parental rights and education, tier 2 |
 | 30 Jun 2017 | for | SDP (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RAVNOPRAVNOSTI SPOLOVA, drugo čitanje, P. Z. E. br. 68;](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-ravnopravnosti-spolova-0?t=44200&tid=204926) | sex-based rights, tier 2 |
-| 19 Jun 2017 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) | marriage and family, tier 2 |
+| 19 Jun 2017 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 20 Jan 2017 | against | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-i-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i?t=43886&tid=204769) | parental rights and education, tier 2 |
 | 20 Jan 2017 | against | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-3?t=43836&tid=204744) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 

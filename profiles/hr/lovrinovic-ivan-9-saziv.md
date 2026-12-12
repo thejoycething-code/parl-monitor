@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (17): “for” 11, “abstained” 4, “against” 2.
 By area (every vote): sex-based rights: “for” 3, “against” 1; parental rights and education: “abstained” 3, “against” 1; marriage and family: “for” 8, “abstained” 1, “against” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -41,7 +41,7 @@ Every vote:
 | 14 Jul 2017 | for | PH (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2016. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2016-godinu-1?t=44316&tid=204984) | sex-based rights, tier 2 |
 | 14 Jul 2017 | abstained | PH (as listed, not at the vote) | [PRIJEDLOG ZAKONA O PRAVOBRANITELJU ZA DJECU, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. br. 162;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-pravobranitelju-za-djecu-s-konacnim-prijedlogom-zakona-hitni-0?t=44530&tid=205091) | parental rights and education, tier 2 |
 | 7 Jul 2017 | for | PH (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O ZAŠTITI OD NASILJA U OBITELJI, drugo čitanje, P.Z.E. br. 67 - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-zastiti-od-nasilja-u-obitelji-drugo-citanje-pze-br-67-0?t=44484&tid=205068) | marriage and family, tier 2 |
-| 19 Jun 2017 | for | PH (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) | marriage and family, tier 2 |
+| 19 Jun 2017 | for | PH (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

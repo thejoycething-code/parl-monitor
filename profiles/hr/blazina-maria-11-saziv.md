@@ -22,7 +22,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 26 September 2025 to 29 October 2026 (the Sabor's transcripts, seen in debate 22 time(s))
+- SDP: 26 September 2025 to 2 December 2026 (the Sabor's transcripts, seen in debate 23 time(s))
 
 ## Votes on our ground (8)
 
@@ -43,9 +43,9 @@ Every vote:
 | 21 Nov 2025 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, prvo čitanje, P.Z. br. 211 - predlagateljica: Vlada Repub…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i-obrazovanju?t=156973&tid=213943) | parental rights and education, tier 2 |
 | 24 Oct 2025 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENI I DOPUNI ZAKONA O RAVNOPRAVNOSTI SPOLOVA, prvo čitanje, P.Z. br. 169 - predlagateljice: zastupnice Anka Mrak-Tar…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-i-dopuni-zakona-o-ravnopravnosti-spolova-prvo-citanje-pz?t=155681&tid=213747) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Odbor za obitelj, mlade i sport (Članovi).
+- **Committees:** Odbor za obitelj, mlade i sport (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

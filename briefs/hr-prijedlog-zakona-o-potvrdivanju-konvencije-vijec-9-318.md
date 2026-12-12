@@ -35,13 +35,13 @@ Family & Education
 
 What: PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 318 - predlagateljica: Vlada Republike Hrvatske;. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: voted (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 315 with us, 7 against, 585 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 339 with us, 7 against, 561 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 318 - predlagateljica: Vlada Republike Hrvatske; (9/318)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: voted (2026-11-17)
 - Next date: none published
-- 5CA summary: 315 with us, 7 against, 585 undecided or with no record (Sabor).
+- 5CA summary: 339 with us, 7 against, 561 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 315 with us, 7 against, 585 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 339 with us, 7 against, 561 undecided or with no record (Sabor).
 2. **Earlier votes:** 2018-04-13 'PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV N...' (Za 110, Protiv 30, Abst. 2)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x315  0 x585  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-9-318-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x339  0 x561  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-potvrdivanju-konvencije-vijec-9-318-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
   - `hr-9-205582` 2018-04-13 PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORB...: needs reading
 - Confirm in docs/5ca-hr-readings.md (tick, then `python3 tools/country_5ca.py --cc hr --sign-from-doc --by NAME`).
-- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 12 unsigned; 4 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 13 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2018-04-13 sabor 'PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV N...' Za 110, Protiv 30, Abst. 2 Rasprava je zaključena 12. travnja 20...
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Croatian.
@@ -181,3 +181,4 @@ Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

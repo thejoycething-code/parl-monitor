@@ -2,7 +2,7 @@
 
 Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
-- **Party:** IDS; as listed, not party at the vote, X6
+- **Party:** NZ; as listed, not party at the vote, X6
 - **Constituency or region:** VIII. izborna jedinica
 - **Status:** sitting, on the source's current list
 - **Source id:** `paus-dalibor-11-saziv`
@@ -15,12 +15,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
 - IDS: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 159 time(s))
+- Nezavisni: 1 December 2026 to 2 December 2026 (the Sabor's transcripts, seen in debate 2 time(s))
 
 ## Votes on our ground (7)
 

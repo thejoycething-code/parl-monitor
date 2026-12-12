@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HSLS: 16 May 2024 to 19 November 2026 (the Sabor's transcripts, seen in debate 73 time(s))
+- HSLS: 16 May 2024 to 27 November 2026 (the Sabor's transcripts, seen in debate 74 time(s))
 
 ## Votes on our ground (20)
 

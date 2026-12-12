@@ -35,13 +35,13 @@ Family & Education
 
 What: PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIMA S RODITELJSKOM ODGOVORNOŠĆU TE O MEÐUNARODNOJ OTMICI DJECE, prvo čitanje, P.Z.E. br. 278 - predlagateljica: Vlada Republike Hrvatske. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: voted (last recorded event: 2026-11-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 315 with us, 7 against, 585 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 339 with us, 7 against, 561 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIMA S RODITELJSKOM ODGOVORNOŠĆU TE O MEÐUNARODNOJ OTMICI DJECE, prvo čitanje, P.Z.E. br. 278 - predlagateljica: Vlada Republike Hrvatske (10/278)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: voted (2026-11-16)
 - Next date: none published
-- 5CA summary: 315 with us, 7 against, 585 undecided or with no record (Sabor).
+- 5CA summary: 339 with us, 7 against, 561 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 315 with us, 7 against, 585 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 339 with us, 7 against, 561 undecided or with no record (Sabor).
 2. **Earlier votes:** 2022-05-27 'PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNO...' (Za 118, Protiv 0); 2022-07-08 'KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O...' (Za 119, Protiv 0)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x315  0 x585  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-provedbi-uredbe-vijeca-eu-201-10-278-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x339  0 x561  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-provedbi-uredbe-vijeca-eu-201-10-278-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
   - `hr-10-210459` 2022-05-27 PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019....: needs reading
   - `hr-10-210516` 2022-07-08 KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJ...: needs reading
 - Confirm in docs/5ca-hr-readings.md (tick, then `python3 tools/country_5ca.py --cc hr --sign-from-doc --by NAME`).
-- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 12 unsigned; 4 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 13 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (2), newest last:
   - 2022-05-27 sabor 'PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNO...' Za 118, Protiv 0 Na 11. sjednici, 27. svibnja 2022. do...
   - 2022-07-08 sabor 'KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O...' Za 119, Protiv 0 Zakon je donesen na 11. sjednici, 8....
@@ -182,3 +182,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-05 tools/country_briefs.py drafted every cell
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

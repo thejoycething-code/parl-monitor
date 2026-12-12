@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- HDZ: 22 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 140 time(s))
+- HDZ: 22 May 2024 to 2 December 2026 (the Sabor's transcripts, seen in debate 141 time(s))
 
 ## Votes on our ground (20)
 

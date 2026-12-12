@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 Recorded positions (4): “for” 3, “against” 1.
 By area (every vote): marriage and family: “for” 3, “against” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -27,7 +28,7 @@ Every vote:
 | 17 Nov 2017 | against | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O OBITELJSKOM POLJOPRIVREDNOM GOSPODARSTVU, prvo čitanje, P.Z. br. 213 - predlagateljica: Vlada Republike Hrvatske;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-obiteljskom-poljoprivrednom-gospodarstvu-prvo-citanje-pz-br-0?t=44872&tid=205262) | marriage and family, tier 2 |
 | 11 Nov 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZA POKRETANJE PITANJA POVJERENJA NADI MURGANIĆ, MINISTRICI ZA DEMOGRAFIJU, OBITELJ, MLADE I SOCIJALNU POLITIKU - predlagatelji: 3…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-za-pokretanje-pitanja-povjerenja-nadi-murganic-ministrici-za-1?t=44864&tid=205258) | marriage and family, tier 2 |
 | 7 Jul 2017 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O ZAŠTITI OD NASILJA U OBITELJI, drugo čitanje, P.Z.E. br. 67 - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-zastiti-od-nasilja-u-obitelji-drugo-citanje-pze-br-67-0?t=44484&tid=205068) | marriage and family, tier 2 |
-| 19 Jun 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) | marriage and family, tier 2 |
+| 19 Jun 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 
