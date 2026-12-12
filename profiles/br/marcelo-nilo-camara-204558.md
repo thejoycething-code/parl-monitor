@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 12 February 2019, last 30 March 2022); REPUBLICANOS (first 31 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 12 February 2019, last 30 March 2022); REPUBLICANOS (first 31 March 2022, last 11 December 2026).
 
 ## Votes on our ground (73)
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 63 of 67 sitting(s), 2026-04-08 to 2026-12-04.
+- **Plenary**: present at 67 of 71 sitting(s), 2026-04-08 to 2026-12-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 23 February 2010, last 25 November 2026).
+- Recorded at votes in the store: PP (first 23 February 2010, last 11 December 2026).
 
 ## Votes on our ground (55)
 
@@ -58,10 +58,10 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (40)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Suplente, since 8 May 2025); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar de Valorização do Clínico e Resgate da Identidade Médica (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Táxi (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa do Secretário Parlamentar e Cargos de Natureza Especiais (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa dos Municípios Sedes de Usinas Hidroelétricas e Alagados (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar Conservadora em Defesa da Liberdade (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Neurodiversidade (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar de Valorização do Clínico e Resgate da Identidade Médica (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Táxi (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB) (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa do Secretário Parlamentar e Cargos de Natureza Especiais (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa dos Municípios Sedes de Usinas Hidroelétricas e Alagados (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 10 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -100,10 +100,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 30 of 66 sitting(s), 2026-02-04 to 2026-12-03.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 39 of 51 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-02.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 30 of 34 sitting(s), 2026-02-03 to 2026-11-25.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 31 of 70 sitting(s), 2026-02-04 to 2026-12-10.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 31 of 35 sitting(s), 2026-02-03 to 2026-12-09.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 5 sitting(s) (not a member), 2026-04-29 to 2026-12-02.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 sitting(s) (not a member), 2026-02-03 to 2026-05-12.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.

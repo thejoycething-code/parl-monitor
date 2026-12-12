@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 9 August 2016, last 21 February 2018); REPUBLICANOS (first 27 February 2018, last 19 December 2018).
+- Recorded at votes in the store: PSC (first 18 May 2016, last 21 February 2018); REPUBLICANOS (first 27 February 2018, last 19 December 2018).
 
 ## Votes on our ground (1)
 

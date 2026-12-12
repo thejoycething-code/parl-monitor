@@ -21,7 +21,7 @@ Party spells, as the source dates them: PODE (1 January 2019 to 31 January 2025)
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 2 December 2026).
+- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 10 December 2026).
 
 ## Votes on our ground (13)
 

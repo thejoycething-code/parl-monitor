@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (31): “Sim” 16, “Não” 15.
 By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 3; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 8, “Não” 1; gambling and betting: “Não” 3, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 23, differed 6, free vote 2.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 45 of 87 sitting(s), 2026-02-09 to 2026-12-04.
+- **Plenary**: present at 45 of 91 sitting(s), 2026-02-09 to 2026-12-11.
 - **Comissão de Fiscalização Financeira e Controle**: attended 12 sitting(s) (not a member), 2026-02-11 to 2026-05-27.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 10 sitting(s) (not a member), 2026-04-08 to 2026-06-10.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-05-12 to 2026-05-27.

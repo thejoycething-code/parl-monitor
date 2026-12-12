@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 February 2010, last 19 October 2011); PSD (first 26 October 2011, last 25 November 2026).
+- Recorded at votes in the store: DEM (first 23 February 2010, last 19 October 2011); PSD (first 26 October 2011, last 11 December 2026).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “Sim” 81, “Não” 53.
 By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 26, “Não” 10; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 8; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 85, differed 5, free vote 3.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 17, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +59,10 @@ The latest 20:
 
 114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (41)
+## Committees and groups (47)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 6 August 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar da Nefrologia (FPN) (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Indústria (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Correios (Membro); Frente Parlamentar Mista em Prol da Luta Contra o Câncer (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar pela Administração (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Contra o Abuso e Exploração Sexual de Crianças e Adolescentes (Membro); Frente Parlamentar da Longevidade (Membro); Frente Parlamentar da Nefrologia (FPN) (Membro); Frente Parlamentar da Neurodiversidade (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Indústria (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Correios (Membro); Frente Parlamentar Mista em Prol da Luta Contra o Câncer (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista Municipalista (Membro); Frente Parlamentar Mista para o Desenvolvimento da Navegação Interior (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar pela Administração (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -106,17 +106,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 66 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-03.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 38 of 51 sitting(s), 2026-02-10 to 2026-12-02.
-- **Comissão de Minas e Energia**: attended 15 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
-- **Comissão de Comunicação**: attended 5 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 6 sitting(s) (not a member), 2026-03-25 to 2026-11-25.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 5 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 41 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Comissão de Minas e Energia**: attended 16 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Comunicação**: attended 5 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 7 sitting(s) (not a member), 2026-03-25 to 2026-12-09.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-04-08 to 2026-05-27.
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-06-17 to 2026-11-04.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-11-25 to 2026-11-25.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -42,7 +42,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 47 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 47 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Saúde**: attended 14 sitting(s) (not a member), 2026-02-04 to 2026-06-10.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 4 sitting(s) (not a member), 2026-02-24 to 2026-06-09.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

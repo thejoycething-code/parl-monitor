@@ -25,7 +25,7 @@ Party spells, as the source dates them: MDB (28 January 2011 to now).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 February 2011, last 2 December 2026).
+- Recorded at votes in the store: MDB (first 8 February 2011, last 10 December 2026).
 
 ## Votes on our ground (15)
 

@@ -13,9 +13,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
-- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -26,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (58): “Sim” 28, “Não” 23, “Abstenção” 6, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 8, “Não” 6; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 12, “Não” 4, “Obstrução” 1; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 44, differed 10, free vote 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

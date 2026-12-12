@@ -15,22 +15,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - marriage and family (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 14 April 2010, last 5 October 2011); PSD (first 8 November 2011, last 24 November 2026).
+- Recorded at votes in the store: PSC (first 14 April 2010, last 5 October 2011); PSD (first 8 November 2011, last 11 December 2026).
 
 ## Votes on our ground (76)
 
 Recorded positions (76): “Sim” 46, “Não” 30.
 By area (every vote): abortion: “Não” 4, “Sim” 4; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 50, differed 4, free vote 6.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 9, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 66 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-03.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 5 of 32 sitting(s), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 5 of 33 sitting(s), 2026-02-04 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

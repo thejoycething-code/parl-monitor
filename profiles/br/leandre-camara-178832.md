@@ -15,22 +15,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 3 February 2015, last 10 March 2022); PSD (first 7 July 2021, last 24 November 2026).
+- Recorded at votes in the store: PV (first 3 February 2015, last 10 March 2022); PSD (first 7 July 2021, last 11 December 2026).
 
 ## Votes on our ground (75)
 
 Recorded positions (75): “Sim” 47, “Não” 28.
 By area (every vote): abortion: “Sim” 9, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 27, differed 8.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PSD (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 19 May 2022 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 5 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
-| 19 May 2022 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: sim voted for adopting Plenary Amendment 14 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
+| 19 May 2022 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 14 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 6 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 4 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 1 |
 | 19 May 2022 | Não | PSD (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -59,10 +60,10 @@ The latest 20:
 
 55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 7 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 17 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 17 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar Mista da Primeira Infância (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 6 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 64 of 67 sitting(s), 2026-04-08 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 57 sitting(s), 2026-04-25 to 2026-12-03.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 11 of 26 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-02.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 12 of 18 sitting(s), 2026-04-29 to 2026-11-25.
+- **Plenary**: present at 68 of 71 sitting(s), 2026-04-08 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 61 sitting(s), 2026-04-25 to 2026-12-10.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 13 of 19 sitting(s), 2026-04-29 to 2026-12-09.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

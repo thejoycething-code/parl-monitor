@@ -15,13 +15,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 11 December 2026).
 
 ## Votes on our ground (72)
 
@@ -57,10 +57,10 @@ The latest 20:
 
 52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 28 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 10 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,10 +81,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 64 of 87 sitting(s), 2026-02-09 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 54 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-03.
-- **Comissão de Desenvolvimento Econômico**: attended 2 of 40 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 25 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-25.
+- **Plenary**: present at 68 of 91 sitting(s), 2026-02-09 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 9 of 58 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-10.
+- **Comissão de Desenvolvimento Econômico**: attended 2 of 42 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

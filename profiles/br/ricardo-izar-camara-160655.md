@@ -13,11 +13,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - sex-based rights (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -28,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (68): “Não” 35, “Sim” 33.
 By area (every vote): abortion: “Não” 11, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Não” 7, “Sim” 5; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 5, “Sim” 1; surrogacy and embryology: “Não” 2, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 42, differed 6, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

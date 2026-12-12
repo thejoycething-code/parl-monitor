@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 24 May 2022, last 31 August 2022); PL (first 19 February 2025, last 25 March 2026); PSDB (first 8 April 2026, last 2 December 2026).
+- Recorded at votes in the store: PSB (first 24 May 2022, last 31 August 2022); PL (first 19 February 2025, last 25 March 2026); PSDB (first 8 April 2026, last 10 December 2026).
 
 ## Votes on our ground (3)
 

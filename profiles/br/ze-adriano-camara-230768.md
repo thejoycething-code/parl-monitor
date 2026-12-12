@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 11 February 2025, last 25 November 2026).
+- Recorded at votes in the store: PP (first 11 February 2025, last 11 December 2026).
 
 ## Votes on our ground (22)
 
@@ -55,20 +55,20 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 18 May 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Trabalho (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar em Defesa do Comércio e Serviços - FCS (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Trabalho**: attended 12 of 39 sitting(s), 2026-02-03 to 2026-11-25.
-- **Comissão de Desenvolvimento Econômico**: attended 10 of 24 sitting(s), 2026-05-20 to 2026-12-02.
-- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 17 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-17.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Trabalho**: attended 13 of 41 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão de Desenvolvimento Econômico**: attended 11 of 26 sitting(s), 2026-05-20 to 2026-12-09.
+- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 18 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-12-08.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

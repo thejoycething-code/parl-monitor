@@ -20,12 +20,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 May 2016, last 7 April 2022); UNIÃO (first 12 April 2022, last 2 December 2026).
+- Recorded at votes in the store: DEM (first 25 February 2015, last 7 April 2022); UNIÃO (first 12 April 2022, last 10 December 2026).
 
-## Votes on our ground (14)
+## Votes on our ground (17)
 
-Recorded positions (14): “Presidente (art. 51 RISF)” 5, “Sim” 4, “AP” 3, “MIS” 1, “Não” 1.
-By area (every vote): abortion: “Não” 1, “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Presidente (art. 51 RISF)” 4; religious freedom: “Presidente (art. 51 RISF)” 2, “MIS” 1; marriage and family: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “AP” 3, “Sim” 1.
+Recorded positions (17): “Sim” 6, “Presidente (art. 51 RISF)” 5, “AP” 3, “MIS” 1, “NCom” 1, “Não” 1.
+By area (every vote): abortion: “Não” 1, “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Presidente (art. 51 RISF)” 4; religious freedom: “Presidente (art. 51 RISF)” 2, “MIS” 1, “NCom” 1; marriage and family: “Sim” 3, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “AP” 3, “Sim” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -46,6 +46,9 @@ Every vote:
 | 30 Jun 2020 | Presidente (art. 51 RISF) | DEM (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 | 4 Dec 2019 | Presidente (art. 51 RISF) | DEM (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
 | 19 Apr 2017 | Sim | DEM (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote made public officials charged with involvement in child prostitution ineligible to stand for office, by amending the Ineligibility Law (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | NCom | DEM (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | DEM (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | DEM (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 
 ## Notes
 

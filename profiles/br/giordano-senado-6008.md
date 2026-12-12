@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 31 March 2021, last 12 August 2021); MDB (first 17 August 2021, last 10 December 2025); S/Partido (first 16 December 2025, last 25 February 2026); PODE (first 24 March 2026, last 2 December 2026).
+- Recorded at votes in the store: PSL (first 31 March 2021, last 12 August 2021); MDB (first 17 August 2021, last 10 December 2025); S/Partido (first 16 December 2025, last 25 February 2026); PODE (first 24 March 2026, last 10 December 2026).
 
 ## Votes on our ground (9)
 

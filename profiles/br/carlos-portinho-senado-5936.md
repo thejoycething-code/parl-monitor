@@ -17,17 +17,17 @@ Party spells, as the source dates them: PSD (2 November 2020 to 27 December 2020
 ## 5CA placement
 
 - drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; consistent (12 items)).
+- free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; consistent (12 items)).
 - gambling and betting (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; neutral (spoke, no stance)).
-- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; consistent (2 items)).
-- sex-based rights (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; consistent (2 items)).
+- sex-based rights (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 7 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 3 November 2020, last 16 December 2020); PL (first 4 February 2021, last 2 December 2026).
+- Recorded at votes in the store: PSD (first 3 November 2020, last 16 December 2020); PL (first 4 February 2021, last 10 December 2026).
 
 ## Votes on our ground (9)
 

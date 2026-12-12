@@ -17,22 +17,25 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 24 February 2010, last 11 May 2016).
+- Recorded at votes in the store: REPUBLICANOS (first 24 February 2010, last 14 December 2016).
 
-## Votes on our ground (4)
+## Votes on our ground (7)
 
-Recorded positions (4): “Sim” 3, “Não” 1.
-By area (every vote): abortion: “Sim” 3; marriage and family: “Não” 1.
+Recorded positions (7): “Sim” 6, “Não” 1.
+By area (every vote): abortion: “Sim” 3; religious freedom: “Sim” 1; marriage and family: “Sim” 2, “Não” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Mar 2016 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | REPUBLICANOS (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | REPUBLICANOS (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | Sim | REPUBLICANOS (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | REPUBLICANOS (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | REPUBLICANOS (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Não | REPUBLICANOS (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Não | REPUBLICANOS (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no meant rejecting that amendment, so divorce would still require prior judicial or de facto separation (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

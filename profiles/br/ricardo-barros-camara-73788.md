@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 27 April 2010, last 25 November 2026).
+- Recorded at votes in the store: PP (first 27 April 2010, last 11 December 2026).
 
 ## Votes on our ground (95)
 
 Recorded positions (95): “Sim” 49, “Não” 46.
 By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 64, differed 1, free vote 1.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +59,10 @@ The latest 20:
 
 75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
+- **Cross-party groups:** Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -107,11 +107,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 8 of 55 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 22 sitting(s), 2026-02-03 to 2026-12-02.
-- **Comissão Mista de Orçamento**: attended 10 of 17 sitting(s), 2026-06-16 to 2026-11-25.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 of 10 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-02.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 9 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 15 of 23 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão Mista de Orçamento**: attended 10 of 18 sitting(s), 2026-06-16 to 2026-12-09.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 5 of 11 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-08.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

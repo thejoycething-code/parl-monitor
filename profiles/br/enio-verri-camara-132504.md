@@ -13,10 +13,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -27,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (72): “Sim” 47, “Não” 20, “Obstrução” 5.
 By area (every vote): abortion: “Sim” 12, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 7, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 68, differed 1, free vote 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +36,7 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Aug 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Não | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PT (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
-| 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: sim voted for adopting Plenary Amendment 14 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
+| 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 14 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 6 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Obstrução | PT (at the vote) | [Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Obstrução | parental rights and education, tier 2 |
@@ -56,9 +57,9 @@ The latest 20:
 
 52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Esporte (Membro); Frente Parlamentar Mista da Primeira Infância (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

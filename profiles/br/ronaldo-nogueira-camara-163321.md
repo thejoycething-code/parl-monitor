@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (31): “Sim” 23, “Não” 8.
 By area (every vote): abortion: “Sim” 7, “Não” 2; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 4, “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,15 +55,15 @@ The latest 20:
 
 11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista de Portos e Aeroportos (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 2 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 2 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

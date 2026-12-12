@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 3 February 2015, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 25 November 2026).
+- Recorded at votes in the store: PRB (first 3 February 2015, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 11 December 2026).
 
 ## Votes on our ground (71)
 
 Recorded positions (71): “Sim” 39, “Não” 27, “Artigo 17” 5.
 By area (every vote): abortion: “Não” 8, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 17, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 8.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,10 +81,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 70 sitting(s), 2026-03-25 to 2026-12-04.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 5 of 23 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-02.
-- **Comissão de Saúde**: attended 1 of 23 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-12-02.
-- **Comissão Mista de Orçamento**: attended 6 of 17 sitting(s), 2026-06-16 to 2026-11-25.
+- **Plenary**: present at 74 of 74 sitting(s), 2026-03-25 to 2026-12-11.
+- **Comissão de Saúde**: attended 2 of 27 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-12-09.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 5 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
+- **Comissão Mista de Orçamento**: attended 6 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

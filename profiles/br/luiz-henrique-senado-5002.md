@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 February 2011, last 10 December 2014).
+- Recorded at votes in the store: MDB (first 8 February 2011, last 6 May 2015).
 
 ## Votes on our ground (1)
 

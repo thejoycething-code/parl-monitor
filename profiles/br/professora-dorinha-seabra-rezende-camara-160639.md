@@ -28,14 +28,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (69): “Sim” 42, “Não” 26, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 11, “Não” 6, “Obstrução” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 7, “Sim” 4, “Obstrução” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 45, differed 18, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 5 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: não voted against Plenary Amendment 14 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 14 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 11 May 2022 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
@@ -59,7 +59,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 86 sitting(s), 2026-02-10 to 2026-12-04.
+- **Plenary**: present at 0 of 90 sitting(s), 2026-02-10 to 2026-12-11.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

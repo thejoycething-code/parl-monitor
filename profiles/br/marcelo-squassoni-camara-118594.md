@@ -13,6 +13,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
@@ -26,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (25): “Sim” 16, “Não” 9.
 By area (every vote): abortion: “Não” 4, “Sim” 2; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 3; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +52,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
-| 27 Apr 2016 | Sim | PRB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Sim | PRB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes kept the challenged wording creating a Women, Elderly, Children, Adolescents, Youth and Minorities Committee in the Chamber of Deputies (read by the free session judge) | abortion, tier 1 |
 
 5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -15,23 +15,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (2 items)).
-- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
+- abortion (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (2 items)).
+- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 4 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 12 February 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 25 November 2026).
+- Recorded at votes in the store: MDB (first 12 February 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 11 December 2026).
 
 ## Votes on our ground (109)
 
 Recorded positions (109): “Não” 57, “Sim” 52.
 By area (every vote): abortion: “Não” 7, “Sim” 5; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 20, “Não” 14; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 6; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 52, differed 14, free vote 4.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 7, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,10 +60,10 @@ The latest 20:
 
 89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (19)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 7 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 22 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 7 April 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); SECRETARIA DA MULHER (Titular, since 17 July 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 57 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-12-03.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 18 of 26 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-02.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 15 of 20 sitting(s), 2026-04-08 to 2026-11-25.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 61 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-12-10.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 19 of 27 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 16 of 21 sitting(s), 2026-04-08 to 2026-12-09.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 1 sitting(s) (not a member), 2026-10-14 to 2026-10-14.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-03-17 to 2026-03-17.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

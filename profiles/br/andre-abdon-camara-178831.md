@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 3 February 2015, last 23 February 2016); PP (first 25 February 2016, last 25 November 2026).
+- Recorded at votes in the store: PRB (first 3 February 2015, last 23 February 2016); PP (first 25 February 2016, last 11 December 2026).
 
 ## Votes on our ground (85)
 
 Recorded positions (85): “Sim” 49, “Não” 36.
 By area (every vote): abortion: “Sim” 10, “Não” 8; sex-based rights: “Não” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 21, “Não” 9; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 3, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 52.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +59,10 @@ The latest 20:
 
 65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 1 August 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 66 sitting(s), 2026-02-04 to 2026-12-03.
-- **Comissão de Minas e Energia**: attended 0 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 70 sitting(s), 2026-02-04 to 2026-12-10.
+- **Comissão de Minas e Energia**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 23 February 2010, last 28 February 2024); PSD (first 19 March 2024, last 25 November 2026).
+- Recorded at votes in the store: PSDB (first 23 February 2010, last 28 February 2024); PSD (first 19 March 2024, last 11 December 2026).
 
 ## Votes on our ground (119)
 
 Recorded positions (119): “Sim” 69, “Não” 50.
 By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 24, “Não” 5; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 69 vote(s): followed 62, differed 6, free vote 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 15, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,10 +58,10 @@ The latest 20:
 
 99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (39)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Defesa do Consumidor (Suplente, since 4 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 27 February 2026); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Gerenciamento e Gestão Integrada de Resíduos Sólidos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Administração (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Itália (Membro); Frente Parlamentar Mista Brasil Competitivo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar Mista em Defesa do Gerenciamento e Gestão Integrada de Resíduos Sólidos (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Administração (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -94,11 +94,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 51 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-02.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 18 of 35 sitting(s), 2026-02-03 to 2026-11-25.
-- **Comissão de Defesa do Consumidor**: attended 1 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
-- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 10 of 23 sitting(s), 2026-03-04 to 2026-12-02.
+- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 18 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão de Defesa do Consumidor**: attended 2 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 10 of 25 sitting(s), 2026-03-04 to 2026-12-09.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 

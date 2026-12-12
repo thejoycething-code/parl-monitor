@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 7 August 2025, last 8 April 2026); PT (first 15 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PSOL (first 7 August 2025, last 8 April 2026); PT (first 15 April 2026, last 11 December 2026).
 
 ## Votes on our ground (18)
 
@@ -53,10 +53,10 @@ Every vote:
 | 8 Oct 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSOL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas · party line (Fdr PSOL-REDE): Sim | religious freedom, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Administração e Serviço Público (Titular, since 17 April 2026); Comissão de Educação (Titular, since 22 April 2026).
-- **Cross-party groups:** Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -78,8 +78,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 68 of 68 sitting(s), 2026-04-07 to 2026-12-04.
-- **Comissão de Educação**: attended 29 of 58 sitting(s), 2026-04-29 to 2026-12-02.
+- **Plenary**: present at 72 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Comissão de Educação**: attended 30 of 62 sitting(s), 2026-04-29 to 2026-12-09.
 - **Comissão de Administração e Serviço Público**: attended 19 of 23 sitting(s), 2026-04-28 to 2026-11-23.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-07-15 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.

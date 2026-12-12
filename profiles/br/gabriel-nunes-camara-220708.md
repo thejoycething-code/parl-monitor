@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 March 2023, last 25 November 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 11 December 2026).
 
 ## Votes on our ground (42)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (31)
+## Committees and groups (34)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 5 May 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 6 August 2025); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Relator-Geral, since 5 September 2023); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 31 August 2023); Comissão Mista de Orçamento (Suplente, since 4 November 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar da Longevidade (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Agricultura Familiar (Membro); Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista para o Desenvolvimento da Navegação Interior (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,12 +81,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Viação e Transportes**: attended 20 of 52 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 46 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-03.
-- **Comissão de Minas e Energia**: attended 20 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 4 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-17.
-- **Comissão Mista de Orçamento**: attended 3 of 9 sitting(s) as a substitute (Suplente), 2026-11-09 to 2026-11-25.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Viação e Transportes**: attended 21 of 56 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 50 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-10.
+- **Comissão de Minas e Energia**: attended 20 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 5 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
+- **Comissão Mista de Orçamento**: attended 3 of 10 sitting(s) as a substitute (Suplente), 2026-11-09 to 2026-12-09.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-03 to 2026-03-03.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

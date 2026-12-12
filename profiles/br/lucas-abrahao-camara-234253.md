@@ -35,7 +35,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 11 of 79 sitting(s), 2026-03-04 to 2026-12-04.
+- **Plenary**: present at 11 of 83 sitting(s), 2026-03-04 to 2026-12-11.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-03-04 to 2026-03-18.
 - **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-03-11 to 2026-03-18.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

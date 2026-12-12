@@ -63,7 +63,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 18 of 29 sitting(s), 2026-07-14 to 2026-12-04.
+- **Plenary**: present at 18 of 33 sitting(s), 2026-07-14 to 2026-12-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

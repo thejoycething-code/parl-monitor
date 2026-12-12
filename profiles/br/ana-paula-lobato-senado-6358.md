@@ -17,13 +17,13 @@ Party spells, as the source dates them: PSB (2 February 2023 to 23 April 2024); 
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 8 February 2023, last 2 December 2026); PDT (first 8 May 2024, last 25 February 2026).
+- Recorded at votes in the store: PSB (first 8 February 2023, last 10 December 2026); PDT (first 8 May 2024, last 25 February 2026).
 
 ## Votes on our ground (7)
 

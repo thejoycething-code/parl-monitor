@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 23 February 2010, last 25 November 2026).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 11 December 2026).
 
 ## Votes on our ground (24)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
 - **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Suplente, since 12 May 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 12 November 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Presidente, since 4 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 6 August 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,10 +81,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 24 of 29 sitting(s), 2026-02-04 to 2026-11-17.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 5 of 19 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-11-24.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 5 sitting(s) as a substitute (Suplente), 2026-11-17 to 2026-12-02.
+- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 25 of 30 sitting(s), 2026-02-04 to 2026-12-08.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 5 of 21 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-12-08.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 6 sitting(s) as a substitute (Suplente), 2026-11-17 to 2026-12-09.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 4 sitting(s), 2026-02-25 to 2026-12-02.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.

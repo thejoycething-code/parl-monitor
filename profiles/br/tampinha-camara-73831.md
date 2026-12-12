@@ -13,7 +13,8 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
@@ -24,12 +25,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 Recorded positions (1): “Sim” 1.
 By area (every vote): abortion: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Apr 2016 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes kept the challenged wording creating a Women, Elderly, Children, Adolescents, Youth and Minorities Committee in the Chamber of Deputies (read by the free session judge) | abortion, tier 1 |
 
 ## Notes
 

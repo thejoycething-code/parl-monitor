@@ -26,14 +26,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (8): “Não” 5, “Sim” 3.
 By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 8.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Não | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Não | parental rights and education, tier 2 |
-| 27 Apr 2016 | Não | PSOL (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Não · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Não | PSOL (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No sought to strike that wording out, so the committee would not be created by this provision (read by the free session judge) | abortion, tier 1 |
 | 20 Oct 2015 | Sim | PSOL (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 20 Oct 2015 | Não | PSOL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Não | PSOL (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Não | religious freedom, tier 2 |

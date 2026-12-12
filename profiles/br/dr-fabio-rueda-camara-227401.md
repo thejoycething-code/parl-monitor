@@ -30,6 +30,12 @@ Every vote:
 |---|---|---|---|---|
 | 27 Feb 2024 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

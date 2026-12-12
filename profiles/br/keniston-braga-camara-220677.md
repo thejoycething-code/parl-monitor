@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 15 March 2023, last 24 November 2026).
+- Recorded at votes in the store: MDB (first 15 March 2023, last 11 December 2026).
 
 ## Votes on our ground (42)
 
@@ -56,18 +56,18 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Presidente, since 4 February 2026); Comissão de Minas e Energia (Suplente, since 4 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 26 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio aos Conselhos Profissionais (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Carnaúba (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Primeira Infância (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Minas e Energia**: attended 12 of 40 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-02.
-- **Comissão de Desenvolvimento Urbano**: attended 31 of 32 sitting(s), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Minas e Energia**: attended 12 of 42 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 33 of 34 sitting(s), 2026-02-04 to 2026-12-09.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 23 February 2010, last 25 November 2026).
+- Recorded at votes in the store: PSDB (first 23 February 2010, last 11 December 2026).
 
 ## Votes on our ground (75)
 
 Recorded positions (75): “Sim” 51, “Não” 24.
 By area (every vote): abortion: “Sim” 14, “Não” 2; sex-based rights: “Não” 3, “Sim” 2; parental rights and education: “Sim” 7, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Não” 5, “Sim” 4; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 3; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 37 vote(s): followed 32, differed 4, free vote 1.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 10, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 11, against us 3 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,10 +58,10 @@ The latest 20:
 
 55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Minas e Energia (Titular, since 10 March 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Enfrentamento à Pedofilia (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Líbano (Membro); Frente Parlamentar da Telemedicina (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar de Enfrentamento à Pedofilia (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 3 of 51 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-02.
-- **Comissão de Minas e Energia**: attended 1 of 36 sitting(s), 2026-03-11 to 2026-12-02.
+- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 4 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Comissão de Minas e Energia**: attended 1 of 38 sitting(s), 2026-03-11 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 14 March 2023, last 24 November 2026).
+- Recorded at votes in the store: PT (first 14 March 2023, last 11 December 2026).
 
 ## Votes on our ground (43)
 
@@ -67,11 +67,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 86 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 66 sitting(s), 2026-02-04 to 2026-12-03.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 22 of 37 sitting(s), 2026-03-11 to 2026-12-03.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 11 of 32 sitting(s), 2026-02-10 to 2026-11-24.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 7 of 29 sitting(s), 2026-03-04 to 2026-12-02.
+- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 70 sitting(s), 2026-02-04 to 2026-12-10.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 22 of 38 sitting(s), 2026-03-11 to 2026-12-07.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 12 of 34 sitting(s), 2026-02-10 to 2026-12-08.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 8 of 31 sitting(s), 2026-03-04 to 2026-12-09.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 0 of 2 sitting(s), 2026-03-04 to 2026-07-14.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
 

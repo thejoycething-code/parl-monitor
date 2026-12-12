@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 15 February 2011, last 25 November 2026).
+- Recorded at votes in the store: PP (first 15 February 2011, last 11 December 2026).
 
 ## Votes on our ground (106)
 
 Recorded positions (106): “Sim” 64, “Não” 41, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 16, “Não” 9, “Abstenção” 1; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 24, “Não” 7; marriage and family: “Não” 4, “Sim” 4, “Abstenção” 1; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 7; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 48, differed 1, free vote 2.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,10 +56,10 @@ The latest 20:
 
 86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Polícia Penal (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Novo Pacto Federativo em Defesa dos Municípios Brasileiros (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco (Membro); Frente Parlamentar em Defesa da Polícia Penal (Membro); Frente Parlamentar em Defesa das Comunidades Terapêuticas (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Lotéricos (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Energia Limpa (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Novo Pacto Federativo em Defesa dos Municípios Brasileiros (Membro); Frente Parlamentar Mista dos Correspondentes Bancários (Membro); Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista Municipalista (Membro); Frente Parlamentar Mista pela Transparência Pública (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 20 of 35 sitting(s), 2026-02-03 to 2026-11-25.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 21 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-12-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

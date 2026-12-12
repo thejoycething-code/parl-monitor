@@ -24,12 +24,12 @@ Party spells, as the source dates them: REPUBLICANOS (2 October 2022 to now).
 - parental rights and education (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; consistent (3 items)).
 - prostitution and trafficking (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; consistent (4 items)).
 - religious freedom (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 months ago; conflicting (1 item point the other way)).
-- sex-based rights (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- sex-based rights (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 9 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 2 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 10 December 2026).
 
 ## Votes on our ground (7)
 

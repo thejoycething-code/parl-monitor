@@ -32,9 +32,9 @@ Every vote:
 | 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line: Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Mista dos Correspondentes Bancários (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -13,10 +13,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -27,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (49): “Não” 27, “Sim” 22.
 By area (every vote): abortion: “Não” 2, “Sim” 1; sex-based rights: “Não” 2; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Não” 7, “Sim” 7; marriage and family: “Não” 10, “Sim” 3; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 5, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

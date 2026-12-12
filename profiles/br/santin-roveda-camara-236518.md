@@ -38,7 +38,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 15 of 37 sitting(s), 2026-06-10 to 2026-12-04.
+- **Plenary**: present at 15 of 41 sitting(s), 2026-06-10 to 2026-12-11.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - **Comissão de Minas e Energia**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - **Comissão de Turismo**: attended 1 sitting(s) (not a member), 2026-07-15 to 2026-07-15.

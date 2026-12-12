@@ -17,18 +17,21 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 February 2011, last 19 December 2018).
+- Recorded at votes in the store: MDB (first 3 March 1999, last 19 December 2018).
 
-## Votes on our ground (2)
+## Votes on our ground (5)
 
-Recorded positions (2): “LS” 1, “P-NRV” 1.
-By area (every vote): abortion: “LS” 1; prostitution and trafficking: “P-NRV” 1.
+Recorded positions (5): “AP” 2, “LS” 1, “P-NRV” 1, “Sim” 1.
+By area (every vote): abortion: “LS” 1; religious freedom: “Sim” 1; marriage and family: “AP” 2; prostitution and trafficking: “P-NRV” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 Apr 2017 | P-NRV | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | Sim | MDB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | AP | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | AP | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | LS | MDB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 
 ## Notes

@@ -24,13 +24,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 Recorded positions (7): “Sim” 5, “Não” 2.
 By area (every vote): abortion: “Sim” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Não” 1; surrogacy and embryology: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 5, differed 1, free vote 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Apr 2016 | Sim | PR (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Liberado · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Sim | PR (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Liberado · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes kept the challenged wording creating a Women, Elderly, Children, Adolescents, Youth and Minorities Committee in the Chamber of Deputies (read by the free session judge) | abortion, tier 1 |
 | 20 Oct 2015 | Sim | PR (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 20 Oct 2015 | Não | PR (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Não | PR (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |

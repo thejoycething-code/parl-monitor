@@ -15,20 +15,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 26 February 2013, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022); PSD (first 5 April 2022, last 25 November 2026).
+- Recorded at votes in the store: PMDB (first 26 February 2013, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022); PSD (first 5 April 2022, last 11 December 2026).
 
 ## Votes on our ground (109)
 
 Recorded positions (109): “Sim” 64, “Não” 45.
 By area (every vote): abortion: “Sim” 15, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 23, “Não” 9; marriage and family: “Sim” 12, “Não” 11; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 64, differed 3, free vote 3.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +58,10 @@ The latest 20:
 
 89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (28)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Turismo (Suplente, since 3 February 2026); Comissão do Esporte (Suplente, since 4 February 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Esporte (Membro); Frente Parlamentar Mista Brasil Competitivo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil (Membro); Frente Parlamentar Mista Municipalista (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista para o Desenvolvimento da Navegação Interior (Membro); Frente Parlamentar para o Fortalecimento da Mulher (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Turismo**: attended 22 of 37 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão do Esporte**: attended 17 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-25.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 16 of 22 sitting(s), 2026-02-03 to 2026-12-02.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Turismo**: attended 23 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão do Esporte**: attended 18 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 16 of 23 sitting(s), 2026-02-03 to 2026-12-09.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

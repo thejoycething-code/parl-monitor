@@ -25,7 +25,7 @@ Party spells, as the source dates them: REPUBLICANOS (31 January 2023 to now).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 2 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 10 December 2026).
 
 ## Votes on our ground (7)
 

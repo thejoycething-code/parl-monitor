@@ -27,14 +27,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 23 February 2010, last 22 September 2015); PSOL (first 23 September 2015, last 25 November 2026).
+- Recorded at votes in the store: PSB (first 23 February 2010, last 22 September 2015); PSOL (first 23 September 2015, last 11 December 2026).
 
 ## Votes on our ground (115)
 
 Recorded positions (115): “Sim” 60, “Não” 47, “Obstrução” 7, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 19, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Abstenção” 1, “Não” 1; religious freedom: “Não” 14, “Sim” 10, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 109 vote(s): followed 104, differed 3, free vote 2.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 2, against us 12 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 2, against us 14 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,8 +72,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 36 of 36 sitting(s), 2026-06-16 to 2026-12-04.
-- **Comissão de Legislação Participativa**: attended 6 of 10 sitting(s), 2026-06-17 to 2026-11-25.
+- **Plenary**: present at 40 of 40 sitting(s), 2026-06-16 to 2026-12-11.
+- **Comissão de Legislação Participativa**: attended 6 of 12 sitting(s), 2026-06-17 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

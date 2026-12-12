@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 25 November 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 11 December 2026).
 
 ## Votes on our ground (40)
 
@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Finanças e Tributação**: attended 30 of 33 sitting(s), 2026-03-19 to 2026-11-25.
-- **Comissão de Defesa do Consumidor**: attended 21 of 28 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-11-25.
-- **Comissão de Comunicação**: attended 23 of 25 sitting(s), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Finanças e Tributação**: attended 33 of 36 sitting(s), 2026-03-19 to 2026-12-10.
+- **Comissão de Defesa do Consumidor**: attended 22 of 29 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
+- **Comissão de Comunicação**: attended 24 of 26 sitting(s), 2026-02-04 to 2026-12-09.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-03-11 to 2026-11-04.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.

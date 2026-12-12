@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 2 March 2010, last 21 May 2019); PL (first 28 May 2019, last 8 November 2023); PP (first 21 November 2023, last 25 November 2026).
+- Recorded at votes in the store: PR (first 2 March 2010, last 21 May 2019); PL (first 28 May 2019, last 8 November 2023); PP (first 21 November 2023, last 11 December 2026).
 
 ## Votes on our ground (110)
 
 Recorded positions (110): “Sim” 65, “Não” 45.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 12, “Não” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 23, “Não” 10; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 10; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 61, differed 6, free vote 12.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,10 @@ The latest 20:
 
 90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (30)
+## Committees and groups (36)
 
 - **Committees:** Comissão de Administração e Serviço Público (Suplente, since 4 February 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar dos Portos Nacionais e Transportes Aquaviários (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Comércio de Material de Construção (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inclusão e Qualidade na Educação Particular - FPeduQ (Membro); Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Mineração e Construção Civil (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar dos Portos Nacionais e Transportes Aquaviários (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Comércio de Material de Construção (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar Mista Brasil Competitivo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista da Primeira Infância (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista dos Correspondentes Bancários (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inclusão e Qualidade na Educação Particular - FPeduQ (Membro); Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -94,11 +94,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 17 of 66 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-03.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 19 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 27 of 33 sitting(s), 2026-02-04 to 2026-12-09.
 - **Comissão de Administração e Serviço Público**: attended 20 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-23.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 26 of 32 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão Mista de Orçamento**: attended 13 of 17 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-25.
+- **Comissão Mista de Orçamento**: attended 14 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão de Minas e Energia**: attended 1 sitting(s) (not a member), 2026-12-02 to 2026-12-02.

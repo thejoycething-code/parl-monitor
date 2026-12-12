@@ -35,7 +35,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 21 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 21 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

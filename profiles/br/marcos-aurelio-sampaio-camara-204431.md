@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 12 February 2019, last 25 November 2026); PSD (first 6 April 2022, last 25 March 2026).
+- Recorded at votes in the store: MDB (first 12 February 2019, last 11 December 2026); PSD (first 6 April 2022, last 25 March 2026).
 
 ## Votes on our ground (117)
 
 Recorded positions (117): “Sim” 65, “Não” 52.
 By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 11; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 19, “Não” 14; marriage and family: “Não” 9, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 61, differed 1, free vote 4.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 11, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,9 +58,9 @@ The latest 20:
 
 97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (12)
 
-- **Cross-party groups:** Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
+- **Cross-party groups:** Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Turismo**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

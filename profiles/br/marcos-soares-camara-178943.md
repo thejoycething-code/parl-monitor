@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 3 February 2015, last 17 March 2016); DEM (first 21 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PR (first 3 February 2015, last 17 March 2016); DEM (first 21 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 11 December 2026).
 
 ## Votes on our ground (64)
 
@@ -58,19 +58,19 @@ The latest 20:
 
 44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (30)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 17 April 2026); Comissão de Viação e Transportes (Suplente, since 17 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Odontologia (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Cuidado das Mães de Crianças e Adolescentes com Deficiência, Autismo e Doenças Raras (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Odontologia (Membro); Frente Parlamentar da Telemedicina (Membro); Frente Parlamentar da Vacina - FPV (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar de Cuidado das Mães de Crianças e Adolescentes com Deficiência, Autismo e Doenças Raras (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista (Membro); Frente Parlamentar do Etanol (Membro); Frente Parlamentar em Defesa da Radiodifusão (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Ciclista (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Mulher Vítima de Violência Doméstica (Membro); Frente Parlamentar Mista para o Desenvolvimento da Navegação Interior (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 81 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 31 of 34 sitting(s), 2026-04-22 to 2026-12-02.
-- **Comissão de Viação e Transportes**: attended 12 of 34 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-02.
+- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Viação e Transportes**: attended 12 of 38 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 31 of 37 sitting(s), 2026-04-22 to 2026-12-09.
 - **Comissão de Comunicação**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 

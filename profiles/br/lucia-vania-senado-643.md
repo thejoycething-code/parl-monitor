@@ -18,12 +18,12 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 24 February 2010, last 10 December 2014); PSB (first 11 May 2016, last 19 December 2018).
+- Recorded at votes in the store: PSDB (first 24 February 2010, last 2 June 2015); S/Partido (first 10 June 2015, last 2 September 2015); PSB (first 8 September 2015, last 19 December 2018).
 
-## Votes on our ground (5)
+## Votes on our ground (8)
 
-Recorded positions (5): “Sim” 4, “AP” 1.
-By area (every vote): abortion: “Sim” 3; marriage and family: “Sim” 1; prostitution and trafficking: “AP” 1.
+Recorded positions (8): “Sim” 7, “AP” 1.
+By area (every vote): abortion: “Sim” 3; religious freedom: “Sim” 1; marriage and family: “Sim” 3; prostitution and trafficking: “AP” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -31,10 +31,13 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 Apr 2017 | AP | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | Sim | PSB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | Sim | PSDB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | PSDB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | PSDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Sim | PSDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Sim | PSDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes approved, in the second round, a constitutional amendment letting couples divorce without first being legally or de facto separated (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

@@ -135,6 +135,17 @@
   "sha": "0dcc17266f0ffb6ca1ba977a1b282d999c319f3e989b86e59eb05a506a0bc630",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, para proibir o patrocínio de atividade esportiva e a propaganda em eventos esportivos de aplicações de internet que divulguem conteúdo pornográfico."
  },
+ "br-altera-os-arts-75-121-e-129-do-decreto-lei-n-2-8-camara-85735-14": {
+  "changelog": [
+   "2026-12-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f011f08da6af336ba85cdca02ebd0eb09071a5fa50433c4aa4d3eac42fb948ab",
+  "generated": "2026-12-12",
+  "key": "camara-85735-14",
+  "ready": false,
+  "sha": "52aff6db224c5ba1e0de10f7c53d87d9b4fa5e4622455f64cc76916054c31257",
+  "title": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos."
+ },
  "br-inscreve-xica-manicongo-a-primeira-travesti-bras-camara-83167-8": {
   "changelog": [
    "2026-11-07 tools/country_briefs.py drafted every cell"

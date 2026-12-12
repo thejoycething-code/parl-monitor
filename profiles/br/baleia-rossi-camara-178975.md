@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 23 November 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 11 December 2026).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “Sim” 49, “Não” 33.
 By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 5; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 39, differed 3, free vote 3.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,10 +57,10 @@ The latest 20:
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar dos Portos Nacionais e Transportes Aquaviários (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Novo Pacto Federativo em Defesa dos Municípios Brasileiros (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Longevidade (Membro); Frente Parlamentar do Congresso Nacional BRICS (Membro); Frente Parlamentar do Cooperativismo (Frencoop) (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar dos Portos Nacionais e Transportes Aquaviários (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC) (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar Mista Brasil Competitivo (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Novo Pacto Federativo em Defesa dos Municípios Brasileiros (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro (Membro); Frente Parlamentar Mista Municipalista (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 5 of 34 sitting(s), 2026-02-03 to 2026-11-25.
+- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 6 of 35 sitting(s), 2026-02-03 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -19,9 +19,9 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 - Recorded at votes in the store: PP (first 9 July 2024, last 17 October 2024).
 
-## Committees and groups (2)
+## Committees and groups (4)
 
-- **Cross-party groups:** **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar em Defesa da Educação Sem Doutrinação Ideológica - FPDE (Membro); Frente Parlamentar em Defesa das Comunidades Terapêuticas (Membro); Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 15 April 2026, last 11 December 2026).
 
 ## Votes on our ground (10)
 
@@ -66,12 +66,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 61 of 65 sitting(s), 2026-04-14 to 2026-12-04.
+- **Plenary**: present at 65 of 69 sitting(s), 2026-04-14 to 2026-12-11.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-05-27.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-12-02 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 2 of 3 sitting(s), 2026-12-02 to 2026-12-09.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-06-17.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-12-02 to 2026-12-02.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 2 sitting(s) (not a member), 2026-08-11 to 2026-12-02.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
+- **Comissão Mista de Orçamento**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

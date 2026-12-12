@@ -19,12 +19,12 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 24 February 2010, last 19 December 2018).
+- Recorded at votes in the store: PSB (first 4 November 1998, last 19 December 2018).
 
-## Votes on our ground (5)
+## Votes on our ground (8)
 
-Recorded positions (5): “Sim” 4, “Não” 1.
-By area (every vote): abortion: “Sim” 3; marriage and family: “Não” 1; prostitution and trafficking: “Sim” 1.
+Recorded positions (8): “Sim” 6, “AP” 1, “Não” 1.
+By area (every vote): abortion: “Sim” 3; religious freedom: “AP” 1; marriage and family: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -32,10 +32,13 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 Apr 2017 | Sim | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote made public officials charged with involvement in child prostitution ineligible to stand for office, by amending the Ineligibility Law (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | AP | PSB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | Sim | PSB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | PSB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | PSB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Não | PSB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Não | PSB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no meant rejecting that amendment, so divorce would still require prior judicial or de facto separation (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

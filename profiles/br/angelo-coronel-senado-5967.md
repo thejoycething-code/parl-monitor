@@ -16,13 +16,13 @@ Party spells, as the source dates them: PSD (1 January 2019 to 16 March 2026); R
 
 ## 5CA placement
 
-- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 2 December 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 10 December 2026).
 
 ## Votes on our ground (13)
 
@@ -45,7 +45,7 @@ Every vote:
 | 30 Jun 2020 | Sim | PSD (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Não | PSD (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Sim | PSD (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
-| 4 Dec 2019 | Sim | PSD (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Dec 2019 | Sim | PSD (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: voting Sim meant approving the bill letting tax exemptions for religious temples and charities be extended by up to 15 years (read by the free session judge) | religious freedom, tier 1 |
 
 ## Notes
 

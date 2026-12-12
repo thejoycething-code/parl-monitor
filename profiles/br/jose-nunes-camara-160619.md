@@ -27,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (67): “Não” 34, “Sim” 32, “Obstrução” 1.
 By area (every vote): abortion: “Não” 9, “Obstrução” 1, “Sim” 1; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 15, “Não” 6; marriage and family: “Não” 11, “Sim” 5, “Obstrução” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 57, differed 6, free vote 2.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

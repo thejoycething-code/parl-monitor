@@ -23,7 +23,7 @@ Party spells, as the source dates them: PDT (4 October 2011 to now).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 26 February 2019, last 2 December 2026).
+- Recorded at votes in the store: PDT (first 26 February 2019, last 10 December 2026).
 
 ## Votes on our ground (12)
 

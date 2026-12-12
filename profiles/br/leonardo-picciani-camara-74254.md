@@ -13,6 +13,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -25,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (25): “Sim” 18, “Não” 6, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 6, “Não” 5; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 5, “Abstenção” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 15, differed 3.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 5 Oct 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 315; não: 97; total: 412.; on: PL 9432/2017: Altera dispositivos do Decreto-le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 15 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas · party line: Sim | abortion, tier 2 |
-| 27 Apr 2016 | Não | PMDB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Não | PMDB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No sought to strike that wording out, so the committee would not be created by this provision (read by the free session judge) | abortion, tier 1 |
 
 5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 22 October 2025); REPUBLICANOS (first 12 November 2025, last 2 December 2026).
+- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 22 October 2025); REPUBLICANOS (first 12 November 2025, last 10 December 2026).
 
 ## Votes on our ground (7)
 

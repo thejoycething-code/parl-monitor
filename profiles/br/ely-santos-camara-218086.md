@@ -63,7 +63,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 21 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 21 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Saúde**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-25.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 2 sitting(s) (not a member), 2026-03-11 to 2026-03-18.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 2 sitting(s) (not a member), 2026-02-10 to 2026-02-25.

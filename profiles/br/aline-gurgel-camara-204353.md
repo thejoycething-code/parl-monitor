@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 11 December 2026).
 
 ## Votes on our ground (60)
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 62 of 68 sitting(s), 2026-04-07 to 2026-12-04.
+- **Plenary**: present at 66 of 72 sitting(s), 2026-04-07 to 2026-12-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.

@@ -39,7 +39,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 8 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 8 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Conselho de Ética e Decoro Parlamentar**: attended 2 sitting(s) (not a member), 2026-02-03 to 2026-02-10.
 - **Comissão de Cultura**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.

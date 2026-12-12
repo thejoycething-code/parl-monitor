@@ -29,7 +29,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2019 | Não | CIDADANIA (at the vote) | [Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.; on: MPV 886/2019: Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2208720) · bill's areas · party line: Sim · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 15 Oct 2019 | Não | CIDADANIA (at the vote) | [Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.; on: MPV 886/2019: Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2208720) · bill's areas · party line: Sim · their vote meant: voting Não meant rejecting amendment 72, keeping it out of the bill reorganising the Presidency and ministries (read by the free session judge) | sex-based rights, tier 1 |
 
 ## Notes
 

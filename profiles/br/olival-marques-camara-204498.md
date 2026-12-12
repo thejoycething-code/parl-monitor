@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 25 November 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 11 December 2026).
 
 ## Votes on our ground (100)
 
@@ -57,10 +57,10 @@ The latest 20:
 
 80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (25)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 28 April 2026); Comissão de Turismo (Suplente, since 28 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Juventude (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Defesa do Secretário Parlamentar e Cargos de Natureza Especiais (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Defesa da Pesca Artesanal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar da Juventude (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar de Luta contra a Tuberculose (Membro); Frente Parlamentar em Defesa do Secretário Parlamentar e Cargos de Natureza Especiais (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista da Agricultura Familiar (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Defesa da Pesca Artesanal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Turismo**: attended 7 of 30 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-02.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 28 sitting(s), 2026-04-29 to 2026-12-02.
+- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Turismo**: attended 7 of 31 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
+- **Comissão de Desenvolvimento Econômico**: attended 5 of 30 sitting(s), 2026-04-29 to 2026-12-09.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-24 to 2026-04-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

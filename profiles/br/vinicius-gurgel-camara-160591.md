@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRTB (first 16 February 2011, last 24 August 2011); S.PART. (first 31 August 2011, last 21 September 2011); PR (first 5 October 2011, last 21 May 2019); PL (first 22 May 2019, last 25 November 2026).
+- Recorded at votes in the store: PRTB (first 16 February 2011, last 24 August 2011); S.PART. (first 31 August 2011, last 21 September 2011); PR (first 5 October 2011, last 21 May 2019); PL (first 22 May 2019, last 11 December 2026).
 
 ## Votes on our ground (99)
 
 Recorded positions (99): “Sim” 54, “Não” 45.
 By area (every vote): abortion: “Sim” 17, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 16, “Não” 13; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 92 vote(s): followed 80, differed 6, free vote 6.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +59,10 @@ The latest 20:
 
 79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Polícia Penal (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das Práticas Integrativas e Complementares em Saúde e da Felicidade - Frente Holística (Membro); Frente Parlamentar Mista em Defesa do Ensino Técnico e Profissionalizante - Frente do Ensino Técnico (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista pela Democratização do Crédito e Serviços Financeiros (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro).
+- **Cross-party groups:** Frente Parlamentar Conservadora em Defesa da Liberdade (Membro); Frente Parlamentar da Mineração e Construção Civil (Membro); Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina (Membro); Frente Parlamentar em Defesa da Educação Sem Doutrinação Ideológica - FPDE (Membro); Frente Parlamentar em Defesa da Polícia Penal (Membro); Frente Parlamentar em Defesa dos Caminhoneiros Autônomos (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar Mista da Hotelaria Brasileira (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Combate à Corrupção (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Estados da Amazônia Legal (Membro); Frente Parlamentar Mista dos Portos Nacionais (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das Práticas Integrativas e Complementares em Saúde e da Felicidade - Frente Holística (Membro); Frente Parlamentar Mista em Defesa do Ensino Técnico e Profissionalizante - Frente do Ensino Técnico (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares (Membro); Frente Parlamentar Mista pela Democratização do Crédito e Serviços Financeiros (Membro); Frente Parlamentar para o Fortalecimento da COP-30 no Brasil (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 32 of 55 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão de Comunicação**: attended 11 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 33 of 59 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Comunicação**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão do Esporte**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 

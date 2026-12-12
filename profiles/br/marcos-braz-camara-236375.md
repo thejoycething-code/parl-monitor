@@ -32,7 +32,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 20 of 41 sitting(s), 2026-05-28 to 2026-12-04.
+- **Plenary**: present at 20 of 45 sitting(s), 2026-05-28 to 2026-12-11.
 - **Comissão de Saúde**: attended 4 sitting(s) (not a member), 2026-06-10 to 2026-08-12.
 - **Comissão do Esporte**: attended 4 sitting(s) (not a member), 2026-06-10 to 2026-07-08.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.

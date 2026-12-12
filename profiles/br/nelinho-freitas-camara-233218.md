@@ -4,7 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** CE
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `camara-233218`
 
 ## Length of service
@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 16 June 2025, last 8 October 2025).
+- Recorded at votes in the store: MDB (first 16 June 2025, last 4 December 2026).
 
 ## Votes on our ground (2)
 
@@ -39,7 +39,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 2 of 2 sitting(s), 2026-12-03 to 2026-12-04.
+- **Plenary**: present at 2 of 6 sitting(s), 2026-12-03 to 2026-12-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

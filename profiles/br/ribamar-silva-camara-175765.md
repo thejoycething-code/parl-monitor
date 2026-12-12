@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 18 December 2024, last 28 April 2026); PODE (first 29 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PSD (first 18 December 2024, last 28 April 2026); PODE (first 29 April 2026, last 11 December 2026).
 
 ## Votes on our ground (24)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Comunicação (Titular, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão de Trabalho (Suplente, since 3 February 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (3º Vice-Presidente, since 26 August 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Serviço Exterior Brasileiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 41 of 55 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão de Trabalho**: attended 9 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
-- **Comissão de Comunicação**: attended 20 of 25 sitting(s), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 41 of 59 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Trabalho**: attended 9 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Comunicação**: attended 20 of 26 sitting(s), 2026-02-04 to 2026-12-09.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

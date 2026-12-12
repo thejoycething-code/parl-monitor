@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 11 February 2025, last 25 November 2026).
+- Recorded at votes in the store: PCdoB (first 11 February 2025, last 11 December 2026).
 
 ## Votes on our ground (21)
 
@@ -79,9 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 20 of 54 sitting(s), 2026-02-25 to 2026-12-02.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 15 of 26 sitting(s), 2026-05-20 to 2026-12-03.
+- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 21 of 58 sitting(s), 2026-02-25 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 15 of 27 sitting(s), 2026-05-20 to 2026-12-07.
+- **Comissão de Cultura**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-02-11 to 2026-02-11.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.
 

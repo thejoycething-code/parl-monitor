@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 7 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PSOL (first 7 April 2026, last 11 December 2026).
 
 ## Votes on our ground (9)
 
@@ -64,9 +64,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 65 of 68 sitting(s), 2026-04-07 to 2026-12-04.
-- **Comissão de Cultura**: attended 3 of 34 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-02.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 19 of 26 sitting(s), 2026-04-07 to 2026-11-24.
+- **Plenary**: present at 69 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Comissão de Cultura**: attended 3 of 37 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 20 of 28 sitting(s), 2026-04-07 to 2026-12-08.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 1 of 2 sitting(s), 2026-05-12 to 2026-05-19.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 

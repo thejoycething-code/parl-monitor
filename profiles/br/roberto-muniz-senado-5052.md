@@ -18,7 +18,7 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 August 2016, last 30 October 2018).
+- Recorded at votes in the store: PP (first 7 June 2016, last 30 October 2018).
 
 ## Votes on our ground (1)
 

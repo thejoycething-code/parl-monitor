@@ -13,6 +13,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -25,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (48): “Não” 26, “Sim” 22.
 By area (every vote): abortion: “Não” 5, “Sim” 5; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 7, “Sim” 7; marriage and family: “Sim” 10, “Não” 7; gambling and betting: “Não” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 38, differed 5, free vote 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

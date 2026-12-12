@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRP (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); DEM (first 9 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PRP (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); DEM (first 9 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 11 December 2026).
 
 ## Votes on our ground (84)
 
 Recorded positions (84): “Sim” 50, “Não” 34.
 By area (every vote): abortion: “Não” 11, “Sim” 10; sex-based rights: “Não” 2; parental rights and education: “Não” 8, “Sim” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 19, “Não” 9; marriage and family: “Sim” 5, “Não” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 5, “Não” 1; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 51, differed 1, free vote 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 12, against us 3 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 14, against us 3 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,10 +58,10 @@ The latest 20:
 
 64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Comissão de Comunicação (Titular, since 17 April 2026); Comissão de Saúde (Suplente, since 17 April 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista de Telecomunicações e Soluções Digitais. (Coordenador).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -94,9 +94,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 0 of 36 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-02.
-- **Comissão de Comunicação**: attended 0 of 17 sitting(s), 2026-04-29 to 2026-12-02.
+- **Plenary**: present at 80 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 0 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Comissão de Comunicação**: attended 0 of 18 sitting(s), 2026-04-29 to 2026-12-09.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

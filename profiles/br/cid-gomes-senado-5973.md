@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 26 February 2019, last 20 December 2023); PSB (first 20 February 2024, last 2 December 2026).
+- Recorded at votes in the store: PDT (first 26 February 2019, last 20 December 2023); PSB (first 20 February 2024, last 10 December 2026).
 
 ## Votes on our ground (13)
 

@@ -21,10 +21,10 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 - Recorded at votes in the store: MDB (first 24 February 2010, last 19 December 2018).
 
-## Votes on our ground (3)
+## Votes on our ground (6)
 
-Recorded positions (3): “Sim” 3.
-By area (every vote): abortion: “Sim” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1.
+Recorded positions (6): “Sim” 6.
+By area (every vote): abortion: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -32,8 +32,11 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote made public officials charged with involvement in child prostitution ineligible to stand for office, by amending the Ineligibility Law (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | Sim | MDB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes approved, in the second round, a constitutional amendment letting couples divorce without first being legally or de facto separated (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 

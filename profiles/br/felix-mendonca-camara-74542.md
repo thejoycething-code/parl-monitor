@@ -35,7 +35,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 86 sitting(s), 2026-02-10 to 2026-12-04.
+- **Plenary**: present at 0 of 90 sitting(s), 2026-02-10 to 2026-12-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-10 to 2026-05-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

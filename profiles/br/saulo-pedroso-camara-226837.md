@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 3 October 2023, last 23 November 2026).
+- Recorded at votes in the store: PSD (first 3 October 2023, last 11 December 2026).
 
 ## Votes on our ground (28)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (19)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026); Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão do Esporte (Presidente, since 4 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Coordenador); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes (Coordenador); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,11 +79,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 40 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão do Esporte**: attended 27 of 35 sitting(s), 2026-02-04 to 2026-11-25.
-- **Comissão de Desenvolvimento Urbano**: attended 17 of 32 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 4 of 22 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
+- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Desenvolvimento Econômico**: attended 5 of 42 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão do Esporte**: attended 28 of 36 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 18 of 34 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 5 of 23 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -24,7 +24,7 @@ Party spells, as the source dates them: PL (27 March 2022 to now).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 8 February 2023, last 2 December 2026).
+- Recorded at votes in the store: PL (first 8 February 2023, last 10 December 2026).
 
 ## Votes on our ground (7)
 

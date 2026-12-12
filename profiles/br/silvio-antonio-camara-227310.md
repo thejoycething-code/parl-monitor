@@ -54,7 +54,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 49 of 87 sitting(s), 2026-02-09 to 2026-12-04.
+- **Plenary**: present at 49 of 91 sitting(s), 2026-02-09 to 2026-12-11.
 - **Comissão de Saúde**: attended 15 sitting(s) (not a member), 2026-02-25 to 2026-06-10.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 12 sitting(s) (not a member), 2026-02-11 to 2026-06-10.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-06-10 to 2026-06-10.

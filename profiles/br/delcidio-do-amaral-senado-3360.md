@@ -2,7 +2,7 @@
 
 Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
-- **Party:** PT; latest seen in the member list
+- **Party:** S/Partido; latest seen in the member list
 - **Constituency or region:** MS
 - **Status:** not on the source's current list
 - **Source id:** `senado-3360`
@@ -17,17 +17,20 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 24 February 2010, last 10 December 2014).
+- Recorded at votes in the store: PT (first 24 February 2010, last 23 March 2016); S/Partido (first 29 March 2016, last 10 May 2016).
 
-## Votes on our ground (4)
+## Votes on our ground (7)
 
-Recorded positions (4): “Sim” 3, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 3; marriage and family: “Abstenção” 1.
+Recorded positions (7): “Sim” 3, “NCom” 2, “Abstenção” 1, “LS” 1.
+By area (every vote): abortion: “Sim” 3; religious freedom: “LS” 1; marriage and family: “NCom” 2, “Abstenção” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Mar 2016 | LS | PT (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | NCom | PT (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | NCom | PT (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | Sim | PT (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | PT (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | PT (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |

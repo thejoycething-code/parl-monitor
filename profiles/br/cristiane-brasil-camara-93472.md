@@ -25,12 +25,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (3): “Não” 2, “Sim” 1.
 By area (every vote): abortion: “Não” 2; surrogacy and embryology: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): differed 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Apr 2016 | Não | PTB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Não | PTB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No sought to strike that wording out, so the committee would not be created by this provision (read by the free session judge) | abortion, tier 1 |
 | 21 Oct 2015 | Não | PTB (at the vote) | [Aprovado o Parecer, com Complementação de Voto, mantidos os textos destacados pelas Bancadas do PT (1 de 2), do PSOL, do PSDB, do PT (2 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565882) · bill's areas · party line: Sim | abortion, tier 2 |
 | 28 Apr 2015 | Sim | PTB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
 

@@ -17,24 +17,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; conflicting (2 items point the other way)).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; conflicting (2 items point the other way)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
 - marriage and family (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 25 November 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 11 December 2026).
 
 ## Votes on our ground (101)
 
 Recorded positions (101): “Sim” 55, “Não” 46.
 By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 17, “Não” 12; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 2, free vote 5.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 12, against us 5 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,19 +89,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 13 of 13 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 10 of 10 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-02.
-- **Comissão de Finanças e Tributação**: attended 8 of 9 sitting(s), 2026-09-01 to 2026-11-25.
-- **Comissão de Desenvolvimento Urbano**: attended 8 of 8 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-12-02.
-- **Comissão de Viação e Transportes**: attended 8 of 8 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-12-02.
+- **Comissão de Finanças e Tributação**: attended 10 of 12 sitting(s), 2026-09-01 to 2026-12-10.
+- **Comissão de Viação e Transportes**: attended 10 of 12 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 10 of 10 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-12-09.
 - **Comissão de Fiscalização Financeira e Controle**: attended 6 of 7 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-02.
+- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 4 of 5 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-09.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
-- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-02.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 sitting(s) (not a member), 2026-11-10 to 2026-12-02.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 sitting(s) (not a member), 2026-11-10 to 2026-12-08.
+- **Comissão de Comunicação**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-11-25 to 2026-12-09.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
-- **Comissão de Comunicação**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-11-25 to 2026-12-02.
-- 3 more body(ies) in the store.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

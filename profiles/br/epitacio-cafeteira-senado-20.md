@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 24 February 2010, last 24 October 2016).
+- Recorded at votes in the store: PPB (first 4 November 1998, last 28 January 1999); PTB (first 24 February 2010, last 10 December 2014).
 
 ## Votes on our ground (4)
 

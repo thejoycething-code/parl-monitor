@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PEN (first 3 February 2015, last 10 March 2016); PP (first 17 March 2016, last 25 November 2026).
+- Recorded at votes in the store: PEN (first 3 February 2015, last 10 March 2016); PP (first 17 March 2016, last 11 December 2026).
 
 ## Votes on our ground (58)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (23)
 
 - **Committees:** Comissão do Esporte (Titular, since 22 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Prevenção de Doenças Pulmonares Graves (Membro); Frente Parlamentar de Valorização do Clínico e Resgate da Identidade Médica (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Esporte Escolar e Universitário (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista de Defesa da Pesca Artesanal (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar pela Defesa e Valorização dos Profissionais de Segurança Pública e da Segurança Privada (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Mineração e Construção Civil (Membro); Frente Parlamentar de Prevenção de Doenças Pulmonares Graves (Membro); Frente Parlamentar de Valorização do Clínico e Resgate da Identidade Médica (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa do Esporte Escolar e Universitário (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM) (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil (Membro); Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União (Membro); Frente Parlamentar Mista de Defesa da Pesca Artesanal (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar pela Defesa e Valorização dos Profissionais de Segurança Pública e da Segurança Privada (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 58 of 68 sitting(s), 2026-04-07 to 2026-12-04.
-- **Comissão do Esporte**: attended 4 of 25 sitting(s), 2026-04-28 to 2026-11-25.
+- **Plenary**: present at 62 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Comissão do Esporte**: attended 4 of 26 sitting(s), 2026-04-28 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

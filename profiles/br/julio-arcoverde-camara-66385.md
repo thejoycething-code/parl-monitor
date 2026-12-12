@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 11 April 2023, last 25 November 2026).
+- Recorded at votes in the store: PP (first 11 April 2023, last 11 December 2026).
 
 ## Votes on our ground (25)
 
@@ -55,10 +55,10 @@ The latest 20:
 
 5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (35)
+## Committees and groups (37)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (2º Vice-Presidente, since 17 March 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Desenvolvimento Urbano (Suplente, since 19 March 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 7 April 2026); Comissão de Turismo (Suplente, since 5 February 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 February 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa do Esporte Escolar e Universitário (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pela Inclusão e Qualidade na Educação Particular - FPeduQ (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro); Frente Parlamentar pela Defesa e Valorização dos Profissionais de Segurança Pública e da Segurança Privada (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-EUA (Membro); Frente Parlamentar Conservadora em Defesa da Liberdade (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Norte (Membro); Frente Parlamentar do Serviço Notarial e Registral (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Duplicação da BR - 235 (Membro); Frente Parlamentar em Defesa do Esporte Escolar e Universitário (Membro); Frente Parlamentar em Defesa dos Municípios da Amazônia Legal (Membro); Frente Parlamentar em Defesa dos Oficiais de Justiça (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Contabilidade Brasileira (FCB) (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento (Membro); Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Saneamento Público (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pela Inclusão e Qualidade na Educação Particular - FPeduQ (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para a Modernização do Futebol Brasileiro (Membro); Frente Parlamentar pela Defesa e Valorização dos Profissionais de Segurança Pública e da Segurança Privada (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 4 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,10 +93,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 87 sitting(s), 2026-02-09 to 2026-12-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 49 of 51 sitting(s), 2026-02-10 to 2026-12-02.
-- **Comissão de Turismo**: attended 19 of 36 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-02.
+- **Plenary**: present at 83 of 91 sitting(s), 2026-02-09 to 2026-12-11.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 53 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Comissão de Turismo**: attended 20 of 37 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 27 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-09.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 23 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-02.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 12 sitting(s), 2026-02-10 to 2026-08-11.
 

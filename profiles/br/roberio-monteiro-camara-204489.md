@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PSB (first 8 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PSB (first 8 April 2026, last 11 December 2026).
 
 ## Votes on our ground (89)
 
@@ -56,10 +56,10 @@ The latest 20:
 
 69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar Mista dos Correspondentes Bancários (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 21 June 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Saúde**: attended 20 of 55 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 15 of 32 sitting(s), 2026-02-04 to 2026-12-02.
+- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Saúde**: attended 21 of 59 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 16 of 33 sitting(s), 2026-02-04 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -15,22 +15,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (3 items)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
+- From the sheets (data/5ca/br-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PPS (first 15 February 2011, last 17 March 2016); PSD (first 4 April 2016, last 25 November 2026).
+- Recorded at votes in the store: PPS (first 15 February 2011, last 17 March 2016); PSD (first 4 April 2016, last 11 December 2026).
 
 ## Votes on our ground (33)
 
 Recorded positions (33): “Sim” 21, “Não” 12.
 By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 6, “Sim” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 10, “Não” 2; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 18, differed 1.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +60,10 @@ The latest 20:
 
 13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 17 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Comércio e Serviços - FCS (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -88,8 +89,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 67 of 67 sitting(s), 2026-04-08 to 2026-12-04.
-- **Comissão de Comunicação**: attended 0 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-02.
+- **Plenary**: present at 71 of 71 sitting(s), 2026-04-08 to 2026-12-11.
+- **Comissão de Comunicação**: attended 0 of 18 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

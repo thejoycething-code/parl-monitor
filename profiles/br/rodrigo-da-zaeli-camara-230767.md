@@ -15,14 +15,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 11 February 2025, last 25 November 2026).
+- Recorded at votes in the store: PL (first 11 February 2025, last 11 December 2026).
 
 ## Votes on our ground (24)
 
@@ -58,10 +58,10 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (1º Vice-Presidente, since 6 May 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Comunicação (Suplente, since 4 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 14 October 2025); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -86,19 +86,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 25 of 66 sitting(s), 2026-02-04 to 2026-12-03.
-- **Comissão de Minas e Energia**: attended 17 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
-- **Comissão de Desenvolvimento Econômico**: attended 25 of 40 sitting(s), 2026-02-04 to 2026-12-02.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 26 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
-- **Comissão de Finanças e Tributação**: attended 21 of 33 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-25.
-- **Comissão de Comunicação**: attended 18 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 15 of 20 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-02.
+- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 27 of 70 sitting(s), 2026-02-04 to 2026-12-10.
+- **Comissão de Minas e Energia**: attended 17 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Desenvolvimento Econômico**: attended 26 of 42 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 27 of 37 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Finanças e Tributação**: attended 23 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
+- **Comissão de Comunicação**: attended 18 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 15 of 21 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Fiscalização Financeira e Controle**: attended 5 sitting(s) (not a member), 2026-04-15 to 2026-11-18.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-04-14 to 2026-06-16.
-- 7 more body(ies) in the store.
+- 8 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 February 2019, last 25 November 2026); PL (first 29 March 2022, last 19 March 2024).
+- Recorded at votes in the store: PP (first 12 February 2019, last 11 December 2026); PL (first 29 March 2022, last 19 March 2024).
 
 ## Votes on our ground (87)
 
 Recorded positions (87): “Não” 45, “Sim” 42.
 By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 9, “Não” 8; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 15, “Não” 11; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 74 vote(s): followed 67, differed 5, free vote 2.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 12 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: sim voted for adopting Plenary Amendment 3 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: não voted against Plenary Amendment 14 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 14 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 6 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Liberado · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 4 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 1 |
 | 19 May 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -66,10 +66,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 61 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 51 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-02.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 9 of 35 sitting(s), 2026-02-03 to 2026-11-25.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 10 of 10 sitting(s), 2026-08-12 to 2026-12-02.
+- **Plenary**: present at 65 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 9 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 11 of 11 sitting(s), 2026-08-12 to 2026-12-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

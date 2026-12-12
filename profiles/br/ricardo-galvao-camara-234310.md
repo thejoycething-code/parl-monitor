@@ -43,7 +43,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 21 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 21 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 3 sitting(s) (not a member), 2026-02-03 to 2026-03-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

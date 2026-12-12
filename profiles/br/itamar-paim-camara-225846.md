@@ -19,7 +19,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 13 May 2026, last 24 November 2026).
+- Recorded at votes in the store: PL (first 13 May 2026, last 11 December 2026).
 
 ## Votes on our ground (9)
 
@@ -42,6 +42,12 @@ Every vote:
 | 28 May 2026 | Sim | PL (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line: Sim · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 26 May 2026 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas · party line: Liberado | sex-based rights, tier 2 |
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Frente Parlamentar em Defesa das Comunidades Terapêuticas (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |
@@ -56,16 +62,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 53 of 56 sitting(s), 2026-05-05 to 2026-12-04.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 6 sitting(s) (not a member), 2026-06-17 to 2026-11-11.
+- **Plenary**: present at 57 of 60 sitting(s), 2026-05-05 to 2026-12-11.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 7 sitting(s) (not a member), 2026-06-17 to 2026-12-09.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 sitting(s) (not a member), 2026-08-12 to 2026-12-08.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 sitting(s) (not a member), 2026-08-12 to 2026-11-04.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 3 sitting(s) (not a member), 2026-07-07 to 2026-11-03.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 4 sitting(s) (not a member), 2026-07-07 to 2026-12-08.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 3 sitting(s) (not a member), 2026-09-01 to 2026-12-09.
 - **Comissão do Esporte**: attended 2 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
+- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

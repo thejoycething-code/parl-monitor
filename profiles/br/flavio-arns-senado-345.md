@@ -27,7 +27,7 @@ Party spells, as the source dates them: PT (1 February 2003 to 10 September 2009
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 2 December 2026).
+- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 10 December 2026).
 
 ## Votes on our ground (16)
 
@@ -50,7 +50,7 @@ Every vote:
 | 30 Jun 2020 | AP | REDE (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | AP | REDE (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | AP | REDE (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
-| 4 Dec 2019 | Sim | REDE (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Dec 2019 | Sim | REDE (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: voting Sim meant approving the bill letting tax exemptions for religious temples and charities be extended by up to 15 years (read by the free session judge) | religious freedom, tier 1 |
 | 3 Aug 2010 | Sim | PSDB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | PSDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | P-NRV | PSDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) | marriage and family, tier 1 |

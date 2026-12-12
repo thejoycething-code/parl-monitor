@@ -54,9 +54,9 @@ The latest 20:
 
 52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Cross-party groups:** Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

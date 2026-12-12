@@ -26,14 +26,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PROS (first 17 June 2020, last 7 April 2022); UNIÃO (first 7 July 2021, last 28 April 2026); PL (first 29 April 2026, last 25 November 2026).
+- Recorded at votes in the store: PROS (first 17 June 2020, last 7 April 2022); UNIÃO (first 7 July 2021, last 28 April 2026); PL (first 29 April 2026, last 11 December 2026).
 
 ## Votes on our ground (110)
 
 Recorded positions (110): “Sim” 57, “Não” 53.
 By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 19, “Não” 11; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 66, differed 8, free vote 2.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,10 +62,10 @@ The latest 20:
 
 90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (22)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 2 December 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026); Comissão de Saúde (Titular, since 2 September 2026); Comissão de Turismo (2º Vice-Presidente, since 4 March 2026); Comissão de Turismo (Titular, since 25 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 28 October 2025); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 28 October 2025); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Coordenador); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - Israel (Coordenador); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Oftalmologia - FPOF (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Grupo de Trabalho para analisar a questão do tráfico internacional de seres humanos e seus desdobramentos. (Coordenador, since 29 April 2026); PROCURADORIA DA MULHER (1º Procurador Adjunto, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,14 +85,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Turismo**: attended 27 of 36 sitting(s), 2026-02-25 to 2026-12-02.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 33 of 34 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
-- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 12 of 14 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-11-24.
-- **Comissão de Saúde**: attended 9 of 14 sitting(s), 2026-10-27 to 2026-12-02.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 10 of 12 sitting(s), 2026-05-12 to 2026-12-03.
+- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Turismo**: attended 28 of 37 sitting(s), 2026-02-25 to 2026-12-09.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 34 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Saúde**: attended 11 of 18 sitting(s), 2026-10-27 to 2026-12-09.
+- **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 12 of 15 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-08.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 12 of 14 sitting(s), 2026-05-12 to 2026-12-10.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 3 sitting(s), 2026-12-02 to 2026-12-03.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 4 sitting(s), 2026-12-02 to 2026-12-07.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-14.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-06-16 to 2026-06-16.

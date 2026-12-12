@@ -33,7 +33,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 9 of 89 sitting(s), 2026-02-02 to 2026-12-04.
+- **Plenary**: present at 9 of 93 sitting(s), 2026-02-02 to 2026-12-11.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

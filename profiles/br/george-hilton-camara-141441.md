@@ -25,13 +25,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (7): “Sim” 4, “Não” 3.
 By area (every vote): abortion: “Sim” 2, “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 4.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
-| 27 Apr 2016 | Sim | PROS (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · their vote meant: to keep the challenged part of the text “Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do…” as drafted (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Apr 2016 | Sim | PROS (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes kept the challenged wording creating a Women, Elderly, Children, Adolescents, Youth and Minorities Committee in the Chamber of Deputies (read by the free session judge) | abortion, tier 1 |
 | 26 Mar 2013 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 324; não: 1; total: 325. DCD de 27/03/13 PÁG 06752 COL 01.; on: PL 6903/2006:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=320442) · bill's areas · party line: Sim | abortion, tier 2 |
 | 20 Mar 2012 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 10 May 2011 | Não | PRB (at the vote) | [Rejeitado o Requerimento. Sim: 17; não: 263; abstenção: 04; total: 284.; on: MPV 521/2010: Altera a Lei nº 6.932, de 7 de julho de 1981, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=490387) · bill's areas | abortion, marriage and family, tier 2 |

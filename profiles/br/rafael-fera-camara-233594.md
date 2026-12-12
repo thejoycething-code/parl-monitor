@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 7 August 2025, last 25 November 2026).
+- Recorded at votes in the store: PODE (first 7 August 2025, last 11 December 2026).
 
 ## Votes on our ground (19)
 
@@ -61,11 +61,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 87 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 65 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-03.
-- **Comissão de Saúde**: attended 0 of 55 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-02.
-- **Comissão de Viação e Transportes**: attended 32 of 52 sitting(s), 2026-02-03 to 2026-12-02.
-- **Comissão de Minas e Energia**: attended 6 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
+- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 69 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-10.
+- **Comissão de Saúde**: attended 0 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Viação e Transportes**: attended 32 of 56 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão de Minas e Energia**: attended 6 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

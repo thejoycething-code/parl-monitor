@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 31 March 2022); PODE (first 5 April 2022, last 25 November 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 31 March 2022); PODE (first 5 April 2022, last 11 December 2026).
 
 ## Votes on our ground (103)
 
 Recorded positions (103): “Não” 52, “Sim” 50, “Artigo 17” 1.
 By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, differed 2.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,12 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 60 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-04.
-- **Comissão de Minas e Energia**: attended 3 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-02.
-- **Comissão de Finanças e Tributação**: attended 4 of 33 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-25.
-- **Comissão de Defesa do Consumidor**: attended 6 of 29 sitting(s), 2026-02-04 to 2026-11-25.
-- **Comissão Mista de Orçamento**: attended 7 of 17 sitting(s), 2026-06-16 to 2026-11-25.
+- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
+- **Comissão de Minas e Energia**: attended 4 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Finanças e Tributação**: attended 4 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
+- **Comissão de Defesa do Consumidor**: attended 7 of 30 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão Mista de Orçamento**: attended 8 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 

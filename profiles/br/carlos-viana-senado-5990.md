@@ -27,7 +27,7 @@ Party spells, as the source dates them: PSD (1 January 2019 to 19 December 2021)
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 2 December 2026); MDB (first 20 December 2021, last 30 March 2022); PL (first 6 April 2022, last 20 December 2022); PODE (first 8 February 2023, last 25 March 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 10 December 2026); MDB (first 20 December 2021, last 30 March 2022); PL (first 6 April 2022, last 20 December 2022); PODE (first 8 February 2023, last 25 March 2026).
 
 ## Votes on our ground (13)
 

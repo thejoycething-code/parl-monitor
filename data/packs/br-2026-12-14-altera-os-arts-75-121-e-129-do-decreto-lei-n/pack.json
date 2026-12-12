@@ -1,0 +1,75 @@
+{
+ "cc": "br",
+ "date": "2026-12-14",
+ "built": "2026-12-12",
+ "sample": false,
+ "subject": "PL 3492/2019",
+ "title": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos.",
+ "ids": [
+  "PL 3492/2019",
+  "agenda:camara-85735-14"
+ ],
+ "areas": [
+  5
+ ],
+ "chamber": "camara",
+ "bill_votes": [
+  "camara-2207768-88",
+  "camara-2207768-92"
+ ],
+ "decisive": [
+  "camara-2207768-88",
+  "camara-2207768-92"
+ ],
+ "topic_votes": [
+  "camara-2208720-68"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "camara-85735-14"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 417,
+ "watch": [
+  "camara-160587",
+  "camara-204571",
+  "camara-74459",
+  "camara-69871",
+  "camara-207176",
+  "camara-204572",
+  "camara-204409",
+  "camara-204541",
+  "camara-161550",
+  "camara-204537",
+  "camara-211866",
+  "camara-141427",
+  "camara-160598",
+  "camara-204575",
+  "camara-141450",
+  "camara-178842",
+  "camara-204391",
+  "camara-204405",
+  "camara-204432",
+  "camara-204403",
+  "camara-178895",
+  "camara-141516",
+  "camara-141488",
+  "camara-178912",
+  "camara-213274",
+  "camara-204366",
+  "camara-204525",
+  "camara-73604",
+  "camara-206231",
+  "camara-178863",
+  "camara-160518"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "CÂMARA",
+  "matched_by": "PL 3492/2019"
+ }
+}

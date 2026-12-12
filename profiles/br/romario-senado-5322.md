@@ -21,12 +21,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 11 May 2016, last 27 June 2017); PODE (first 4 July 2017, last 7 April 2021); PL (first 8 April 2021, last 3 September 2026); S/Partido (first 14 October 2026, last 2 December 2026).
+- Recorded at votes in the store: PSB (first 25 February 2015, last 27 June 2017); PODE (first 4 July 2017, last 7 April 2021); PL (first 8 April 2021, last 3 September 2026); S/Partido (first 14 October 2026, last 10 December 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (15)
 
-Recorded positions (12): “Sim” 7, “Não” 4, “P-NRV” 1.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “P-NRV” 1, “Sim” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
+Recorded positions (15): “Sim” 10, “Não” 4, “P-NRV” 1.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 2, “P-NRV” 1; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -45,6 +45,9 @@ Every vote:
 | 30 Jun 2020 | Não | PODE (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 4 Dec 2019 | P-NRV | PODE (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
 | 19 Apr 2017 | Sim | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote made public officials charged with involvement in child prostitution ineligible to stand for office, by amending the Ineligibility Law (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | Sim | PSB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PSB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 
 ## Declared interests (15)
 

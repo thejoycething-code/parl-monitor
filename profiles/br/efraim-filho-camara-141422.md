@@ -24,7 +24,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 Recorded positions (32): “Sim” 20, “Não” 12.
 By area (every vote): abortion: “Sim” 3, “Não” 2; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Não” 5, “Sim” 2; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 30, differed 1, free vote 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 23 February 2010, last 25 September 2013); SDD (first 1 October 2013, last 23 April 2014); SD (first 29 April 2014, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 25 November 2026).
+- Recorded at votes in the store: PDT (first 23 February 2010, last 25 September 2013); SDD (first 1 October 2013, last 23 April 2014); SD (first 29 April 2014, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 11 December 2026).
 
 ## Votes on our ground (60)
 
@@ -80,8 +80,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 89 sitting(s), 2026-02-02 to 2026-12-04.
-- **Comissão de Trabalho**: attended 1 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-25.
+- **Plenary**: present at 74 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Comissão de Trabalho**: attended 1 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-19 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

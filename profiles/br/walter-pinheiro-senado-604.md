@@ -17,17 +17,20 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 8 February 2011, last 10 December 2014); S/Partido (first 11 May 2016, last 19 December 2018).
+- Recorded at votes in the store: PT (first 8 February 2011, last 23 March 2016); S/Partido (first 29 March 2016, last 19 December 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (4)
 
-Recorded positions (1): “P-NRV” 1.
-By area (every vote): abortion: “P-NRV” 1.
+Recorded positions (4): “Sim” 3, “P-NRV” 1.
+By area (every vote): abortion: “P-NRV” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Mar 2016 | Sim | PT (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Sim | PT (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PT (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | P-NRV | PT (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 
 ## Notes

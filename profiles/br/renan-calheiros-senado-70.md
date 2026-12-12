@@ -25,12 +25,12 @@ Party spells, as the source dates them: MDB (1 February 1995 to now).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 24 February 2010, last 2 December 2026).
+- Recorded at votes in the store: MDB (first 24 February 2010, last 10 December 2026).
 
-## Votes on our ground (17)
+## Votes on our ground (20)
 
-Recorded positions (17): “P-NRV” 5, “Sim” 5, “AP” 3, “Não” 2, “Abstenção” 1, “Presidente (art. 51 RISF)” 1.
-By area (every vote): abortion: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1; sex-based rights: “AP” 1; free speech and civil liberties: “P-NRV” 2, “Abstenção” 1, “Sim” 1; religious freedom: “AP” 2, “Sim” 1; marriage and family: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “P-NRV” 3, “Não” 1.
+Recorded positions (20): “P-NRV” 6, “Sim” 5, “AP” 3, “Presidente (art. 51 RISF)” 3, “Não” 2, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1; sex-based rights: “AP” 1; free speech and civil liberties: “P-NRV” 2, “Abstenção” 1, “Sim” 1; religious freedom: “AP” 2, “P-NRV” 1, “Sim” 1; marriage and family: “Presidente (art. 51 RISF)” 2, “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “P-NRV” 3, “Não” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -50,10 +50,13 @@ Every vote:
 | 30 Jun 2020 | Abstenção | MDB (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 | 4 Dec 2019 | AP | MDB (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
 | 19 Apr 2017 | Sim | MDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote made public officials charged with involvement in child prostitution ineligible to stand for office, by amending the Ineligibility Law (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 22 Mar 2016 | P-NRV | MDB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
+| 9 Dec 2015 | Presidente (art. 51 RISF) | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Presidente (art. 51 RISF) | MDB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
 | 3 Jun 2014 | Presidente (art. 51 RISF) | MDB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | MDB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes approved, in the second round, a constitutional amendment letting couples divorce without first being legally or de facto separated (read by the free session judge) | marriage and family, tier 1 |
 
 ## Notes
 
