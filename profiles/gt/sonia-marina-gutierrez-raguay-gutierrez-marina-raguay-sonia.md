@@ -10,7 +10,7 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 
 Recorded positions (40): “A FAVOR” 32, “AUSENTE” 6, “CONTRA” 2.
 By area (every vote): religious freedom: “AUSENTE” 3, “A FAVOR” 2, “CONTRA” 1; marriage and family: “A FAVOR” 9, “AUSENTE” 3, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,7 +32,7 @@ The latest 20:
 | 12 Aug 2025 | A FAVOR | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE LA REDACCIÓN FINAL DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** · **with us** (confirmed reading) · their vote meant: to pass 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)) as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | AUSENTE | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** | religious freedom, tier 2 |
-| 12 Aug 2025 | A FAVOR | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE… · **watched** · their vote meant: to adopt the amendment or part put to the vote (“APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS…”) on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)) (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 12 Aug 2025 | A FAVOR | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving Title I and articles 1 to 4 of bill 6607, the Day of the Bible bill, with its incorporated amendment (read by the free session judge) | religious freedom, tier 2 |
 | 12 Aug 2025 | AUSENTE | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | AUSENTE | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |

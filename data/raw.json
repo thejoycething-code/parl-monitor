@@ -6323,7 +6323,7 @@
       "sha256": "948b9d8123b45fc2ef839a098f27ee0ac30cc7e40694a8c8b10ce627db03a01b"
     },
     "2026-12-12": {
-      "bytes": 272794970,
+      "bytes": 273160451,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -6363,6 +6363,7 @@
         "es-senado",
         "fr-chamber",
         "fr-rollcalls",
+        "gt-rollcalls",
         "hn-rollcalls",
         "hr-agenda",
         "hr-govdocs",
@@ -6406,11 +6407,10 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 5703,
-      "parts": 12,
-      "published_by": "local",
-      "published_utc": "2026-12-12T07:29:58Z",
-      "sha256": "c2cdc1a54ffd48de69ec72af87360786eeff9676d2aa663bb423f5bece2a8c24"
+      "files": 5722,
+      "published_by": "run 48947513320",
+      "published_utc": "2026-12-12T07:40:31Z",
+      "sha256": "7562237dbab7cd0319f9c0db1c13de0e7661180a8e9d0e086b5c2ac3940a00bf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

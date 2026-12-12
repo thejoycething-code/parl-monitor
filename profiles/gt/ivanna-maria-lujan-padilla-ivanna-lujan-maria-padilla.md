@@ -34,7 +34,7 @@ The latest 20:
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE… · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607 · **watched** | religious freedom, tier 2 |
-| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
+| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a favor voted to approve the motion skipping committee review and giving urgent passage to bill 6607 on the Day of the Bible (read by the free session judge) | religious freedom, tier 2 |
 | 1 Jul 2025 | AUSENTE | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

@@ -10,6 +10,7 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 
 Recorded positions (40): “A FAVOR” 29, “AUSENTE” 7, “CONTRA” 4.
 By area (every vote): religious freedom: “CONTRA” 4, “A FAVOR” 2; marriage and family: “AUSENTE” 7, “A FAVOR” 6; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -30,8 +31,8 @@ The latest 20:
 | 24 Feb 2026 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN EN TERCER DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6337 | marriage and family |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE LA REDACCIÓN FINAL DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** | religious freedom, tier 2 |
-| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** · their vote meant: to adopt the amendment or part put to the vote (“APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL…”) on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)) (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE… · **watched** · their vote meant: to adopt the amendment or part put to the vote (“APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS…”) on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature)) (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607 · **watched** · their vote meant: replacing article 4 of bill 6607, the Day of the Bible bill, in full with the amendment's new wording (read by the free session judge) | religious freedom, tier 2 |
+| 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving Title I and articles 1 to 4 of bill 6607, the Day of the Bible bill, with its incorporated amendment (read by the free session judge) | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
