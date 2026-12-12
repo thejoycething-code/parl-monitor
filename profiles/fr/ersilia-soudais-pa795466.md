@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (353)
+## Votes on our ground (355)
 
-Recorded positions (353): “contre” 214, “pour” 135, “abstention” 4.
-By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 206, “pour” 70, “abstention” 3; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 39, “contre” 4, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 349 vote(s): with their party's majority 347, against it 2.
+Recorded positions (355): “contre” 214, “pour” 136, “abstention” 5.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 206, “pour” 70, “abstention” 3; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 39, “contre” 4, “abstention” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 350 vote(s): with their party's majority 348, against it 2.
 With us or against us, on the 268 recorded vote(s) with a verdict: with us 43, against us 225 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Feb 2026 | pour | LFI-NFP (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5714) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 394 de Mme Gruet et les amendements identiques suivants à l'article 18 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5713) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+335 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 72 of 129 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 72 of 131 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 35 of 63 sitting(s), 2025-11-12 to 2026-04-08.
 - **Commission des affaires économiques**: attended 8 of 14 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-10-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 13 sitting(s), 2025-03-26 to 2026-11-25.

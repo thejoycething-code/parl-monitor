@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (52)
 
 Recorded positions (52): “pour” 28, “contre” 19, “abstention” 5.
-By area (every vote): abortion: “pour” 9, “contre” 4, “abstention” 2; assisted dying: “abstention” 1, “contre” 1; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 10, “pour” 10; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 2.
+By area (every vote): abortion: “pour” 9, “contre” 4, “abstention” 2; assisted dying: “abstention” 1, “contre” 1; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 10, “pour” 10; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 47, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 0, against us 14 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

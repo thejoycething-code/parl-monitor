@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 1 April 2026, last 26 November 2026).
+- Recorded at votes in the store: HOR (first 1 April 2026, last 9 December 2026).
 
 ## Votes on our ground (45)
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 41 of 60 sitting(s), 2026-03-24 to 2026-12-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 13 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 44 of 64 sitting(s), 2026-03-24 to 2026-12-09.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 17 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

@@ -20,6 +20,7 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); SOC (1
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history

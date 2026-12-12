@@ -23,11 +23,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 27 January 2022).
 
-## Votes on our ground (38)
+## Votes on our ground (41)
 
-Recorded positions (38): “contre” 20, “pour” 17, “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 8, “contre” 2; surrogacy and embryology: “contre” 18, “pour” 6; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
+Recorded positions (41): “contre” 23, “pour” 17, “abstention” 1.
+By area (every vote): assisted dying: “abstention” 1; parental rights and education: “contre” 3; free speech and civil liberties: “pour” 3; religious freedom: “pour” 8, “contre” 2; marriage and family: “contre” 4; surrogacy and embryology: “contre” 18, “pour” 6; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 40, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -35,9 +35,9 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 27 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble du projet de loi autorisant la ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4353) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the whole bill authorising France to ratify the Council of Europe convention against trafficking in human organs (read by the free session judge) | organ donation, tier 1 |
-| 8 Apr 2021 | abstention | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 8 Apr 2021 | abstention | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
@@ -55,7 +55,7 @@ The latest 20:
 | 31 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19 bis A du projet de loi relatif à la bioéthique (deux…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2850) · their vote meant: a No voted to reject amendment 110 and its identical companion amendments, keeping article 19 bis A of the bioethics bill unchanged (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | pour | LAREM (at the vote) | [l'article 17 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2849) · their vote meant: a Yes voted to adopt article 17 of the bioethics bill into the text (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -29,13 +29,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 23 October 2024, last 24 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 23 October 2024, last 9 December 2026).
 
-## Votes on our ground (188)
+## Votes on our ground (189)
 
-Recorded positions (188): “pour” 119, “contre” 56, “abstention” 13.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “pour” 109, “contre” 35, “abstention” 11; free speech and civil liberties: “contre” 4, “pour” 4, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 172, against it 3.
+Recorded positions (189): “pour” 120, “contre” 56, “abstention” 13.
+By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “pour” 109, “contre” 35, “abstention” 11; free speech and civil liberties: “contre” 4, “pour” 4, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 176 vote(s): with their party's majority 173, against it 3.
 With us or against us, on the 86 recorded vote(s) with a verdict: with us 71, against us 15 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,7 @@ The latest 20:
 | 26 Jan 2026 | contre | RN (at the vote) | [sur la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant à protéger les mineurs des risques auxque…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5156) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 22 Jan 2026 | pour | RN (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+169 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
@@ -97,10 +97,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 61 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 62 of 191 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires sociales**: attended 12 of 26 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-02-11.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-07-02 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-26 to 2026-10-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 0 of 1 sitting(s), 2026-07-08 to 2026-07-08.

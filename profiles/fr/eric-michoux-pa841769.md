@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 13 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 9 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 3 December 2026).
+- Recorded at votes in the store: UDR (first 9 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 10 December 2026).
 
 ## Votes on our ground (233)
 
@@ -129,7 +129,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 27 of 121 sitting(s) (32 excused or with a reason given), 2025-10-02 to 2026-12-02.
+- **Commission des affaires sociales**: attended 27 of 123 sitting(s) (34 excused or with a reason given), 2025-10-02 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 25 of 59 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 13 of 56 sitting(s) (7 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s) (9 excused or with a reason given), 2025-03-20 to 2025-07-09.

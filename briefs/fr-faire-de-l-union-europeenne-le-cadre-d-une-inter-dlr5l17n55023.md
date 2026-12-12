@@ -35,13 +35,13 @@ Family & Education
 
 What: Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Réunion de commission (last recorded event: 2026-11-25). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 88 with us, 122 against, 364 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs (DLR5L17N55023)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Réunion de commission (2026-11-25)
 - Next date: none published
-- 5CA summary: 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale).
+- 5CA summary: 88 with us, 122 against, 364 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 560; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 89 with us, 122 against, 363 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 88 with us, 122 against, 364 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x6  + x83  0 x363  - x114  -- x8. Targets (Y): 560. The sheet is beside this file: fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x6  + x82  0 x364  - x114  -- x8. Targets (Y): 560. The sheet is beside this file: fr-faire-de-l-union-europeenne-le-cadre-d-une-inter-dlr5l17n55023-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -179,3 +179,4 @@ Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

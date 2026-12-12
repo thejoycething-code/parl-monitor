@@ -25,12 +25,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 18 July 2022, last 7 June 2024); RN (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 18 July 2022, last 7 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (459)
+## Votes on our ground (460)
 
-Recorded positions (459): “pour” 304, “contre” 99, “nonVotant” 42, “abstention” 14.
-By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 290, “contre” 92, “nonVotant” 15, “abstention” 11; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “nonVotant” 26, “pour” 10, “contre” 5; marriage and family: “contre” 1; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Recorded positions (460): “pour” 304, “contre” 99, “nonVotant” 42, “abstention” 15.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 290, “contre” 92, “nonVotant” 15, “abstention” 11; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “nonVotant” 26, “pour” 10, “contre” 5, “abstention” 1; marriage and family: “contre” 1; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 399, against it 4.
 With us or against us, on the 304 recorded vote(s) with a verdict: with us 285, against us 19 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,11 +59,11 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7479) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 27 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 320 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-439 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+440 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
-- **Committees:** Commission des affaires économiques (Membre, since 11 June 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 9 December 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 21 January 2025); Cheval (Membre, since 21 January 2025); Forêt et filière bois (Membre, since 21 January 2025); Industries du luxe (Membre, since 21 January 2025); Industries du luxe (Vice-Président, since 4 March 2025); Ruralité (Membre, since 21 January 2025); Vigne, vin et œnologie (Membre, since 21 January 2025).
 - **Delegations:** Délégation chargée du patrimoine artistique et culturel (Membre, since 10 December 2025); Délégation chargée du patrimoine artistique et culturel (Président, since 10 December 2025); Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Comité de bassin Adour-Garonne (Membre suppléant, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national de l'information statistique (Membre titulaire, since 21 November 2024).

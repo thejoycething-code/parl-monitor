@@ -9,13 +9,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
@@ -23,14 +23,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 4 December 2026).
+- Recorded at votes in the store: Les Républicains (first 18 October 2017, last 18 July 2023); Les Indépendants (first 10 October 2023, last 10 December 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (177)
 
-Recorded positions (73): “contre” 35, “pour” 26, “abstention” 8, “nonVotant” 4.
-By area (every vote): abortion: “abstention” 3, “contre” 1, “pour” 1; assisted dying: “contre” 25, “pour” 9, “abstention” 5; gender medicine and children: “nonVotant” 4; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 58, against it 2.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 31, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (177): “contre” 82, “pour” 69, “nonVotant” 14, “abstention” 12.
+By area (every vote): abortion: “contre” 19, “pour” 9, “abstention” 3; assisted dying: “contre” 25, “pour” 12, “abstention” 5; gender medicine and children: “nonVotant” 4, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 8, “contre” 1; parental rights and education: “contre” 3, “pour” 2; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 12, “contre” 9, “abstention” 3; marriage and family: “pour” 5, “contre” 4; surrogacy and embryology: “contre” 19, “pour” 15, “nonVotant” 10, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 150 vote(s): with their party's majority 138, against it 12.
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 32, against us 7 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 11 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (31)
 

@@ -28,11 +28,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (367)
+## Votes on our ground (383)
 
-Recorded positions (367): “pour” 226, “contre” 99, “abstention” 42.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 206, “contre” 49, “abstention” 40; sex-based rights: “pour” 6, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 320, against it 4.
+Recorded positions (383): “pour” 237, “contre” 101, “abstention” 45.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 206, “contre” 49, “abstention” 40; sex-based rights: “pour” 6, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 13, “abstention” 2, “contre” 2; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 3, “abstention” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 337 vote(s): with their party's majority 333, against it 4.
 With us or against us, on the 173 recorded vote(s) with a verdict: with us 164, against us 9 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 390 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5686) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 2008 de M. Bentz à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5685) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2008 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+363 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

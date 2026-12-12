@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022).
 
-## Votes on our ground (43)
+## Votes on our ground (44)
 
-Recorded positions (43): “contre” 22, “pour” 21.
-By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 2, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 6, “pour” 5; marriage and family: “pour” 1; surrogacy and embryology: “contre” 9, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
+Recorded positions (44): “contre” 23, “pour” 21.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 1, “pour” 1; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 6, “pour” 5; marriage and family: “pour” 2; surrogacy and embryology: “contre” 9, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 43, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -47,7 +47,7 @@ The latest 20:
 | 5 Oct 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
@@ -55,10 +55,10 @@ The latest 20:
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article premier bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3356) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1618 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3355) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 21 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3354) · bill's areas | religious freedom |
-| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas | religious freedom |
+| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 3 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

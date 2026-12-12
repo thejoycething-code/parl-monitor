@@ -59,9 +59,9 @@ The latest 20:
 
 320 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** Commission des affaires économiques (Membre, since 19 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 8 April 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 19 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Membre titulaire, since 7 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 8 April 2025).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 19 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 20 January 2025); Ruralité (Membre, since 20 January 2025); Ruralité (Secrétaire, since 26 March 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 251 sitting(s), 2024-07-20 to 2026-11-04.
-- **Commission des affaires économiques**: attended 26 of 61 sitting(s), 2026-04-08 to 2026-12-02.
+- **Commission des affaires économiques**: attended 28 of 63 sitting(s), 2026-04-08 to 2026-12-08.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2025-01-28 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.
@@ -93,7 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-30.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-04-01 to 2026-04-01.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 1 sitting(s), 2026-12-10 to 2026-12-10.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (331)
+## Votes on our ground (334)
 
-Recorded positions (331): “pour” 191, “contre” 116, “abstention” 24.
-By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 176, “contre” 63, “abstention” 19; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 5, “contre” 2; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 34, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 302, against it 4.
+Recorded positions (334): “pour” 194, “contre” 116, “abstention” 24.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 176, “contre” 63, “abstention” 19; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 7, “contre” 2; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 34, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 309 vote(s): with their party's majority 305, against it 4.
 With us or against us, on the 209 recorded vote(s) with a verdict: with us 187, against us 22 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 24 Feb 2026 | contre | RN (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | RN (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5716) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+314 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 18 June 2025)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 10 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Cancer (Membre, since 28 January 2025); Chasse et pêche (Membre, since 28 January 2025); Polices municipales (Membre, since 19 February 2025); Réseaux sociaux (Membre, since 28 January 2025); Réseaux sociaux (Vice-Président, since 25 March 2025); Ruralité (Membre, since 28 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 28 January 2025); Sécurité privée (Membre, since 28 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -85,10 +85,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 28 of 218 sitting(s) (61 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 28 of 219 sitting(s) (61 excused or with a reason given), 2024-07-20 to 2026-12-07.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2025-06-17 to 2025-06-17.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

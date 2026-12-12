@@ -19,13 +19,13 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 26 February 2013, last 24 November 2015); NI (first 18 October 2016, last 22 November 2016); ECOS (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: ECOLO (first 26 February 2013, last 24 November 2015); NI (first 18 October 2016, last 22 November 2016); ECOS (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (16)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 124 of 189 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 125 of 190 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 4 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2025-02-18 to 2026-11-25.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.

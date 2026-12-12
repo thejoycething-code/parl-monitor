@@ -21,18 +21,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (157)
+## Votes on our ground (160)
 
-Recorded positions (157): “pour” 95, “contre” 56, “abstention” 6.
-By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 75, “contre” 20, “abstention” 3; sex-based rights: “pour” 6; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 151 vote(s): with their party's majority 151, against it 0.
+Recorded positions (160): “pour” 98, “contre” 56, “abstention” 6.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 75, “contre” 20, “abstention” 3; sex-based rights: “pour” 6; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 4; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 154, against it 0.
 With us or against us, on the 75 recorded vote(s) with a verdict: with us 71, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 22 Jun 2026 | pour | RN (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · **with us** (confirmed reading) · their vote meant: to reject DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-137 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 20 July 2024).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 10 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 4 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Enjeux frontaliers et transfrontaliers (Membre, since 15 January 2025); Gens du voyage (Membre, since 15 January 2025); Thermalisme (Membre, since 15 January 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission nationale indépendante de reconnaissance et de réparation des préjudices subis par les harkis, les autres personnes rapatriées d'Algérie anciennement de statut civil de droit local et les membres de leurs famille (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -89,6 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission de la défense nationale et des forces armées**: attended 87 of 197 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-12-02.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.
 

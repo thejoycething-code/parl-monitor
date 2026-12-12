@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (366)
 
@@ -99,8 +99,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 86 of 196 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 22 of 41 sitting(s), 2026-09-30 to 2026-12-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 45 sitting(s), 2026-09-30 to 2026-12-11.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-03-12 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
 

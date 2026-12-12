@@ -20,18 +20,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 4 July 2017, last 9 October 2018); LT (first 18 October 2018, last 15 February 2022); LIOT (first 12 July 2022, last 6 June 2024); LIOT (first 9 October 2024, last 7 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (53)
+## Votes on our ground (56)
 
-Recorded positions (53): “contre” 24, “pour” 22, “abstention” 7.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 15, “pour” 15, “abstention” 3; sex-based rights: “pour” 3; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “contre” 2; surrogacy and embryology: “abstention” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 34, against it 4.
+Recorded positions (56): “pour” 25, “contre” 24, “abstention” 7.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 16, “contre” 15, “abstention” 3; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 3, “abstention” 1, “contre” 1; religious freedom: “contre” 2; surrogacy and embryology: “abstention” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 37, against it 4.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 13, against us 4 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,19 +51,19 @@ The latest 20:
 | 14 May 2025 | pour | LIOT (at the vote) | [l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture).](https://www.assemblee-nationale.fr/dyn/17/scrutins/1672) | assisted dying, tier 2 |
 | 14 May 2025 | pour | LIOT (at the vote) | [l'amendement n° 599 de Mme Colin-Oesterlé à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1671) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 14 May 2025 | contre | LIOT (at the vote) | [l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1670) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant refusing amendment 316 and the identical amendments that follow, leaving the article unchanged (read by the free session judge) | assisted dying, tier 1 |
-| 6 Jun 2024 | abstention | LIOT (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
+| 6 Jun 2024 | abstention | LIOT (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Jun 2024 | pour | LIOT (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) | assisted dying, tier 2 |
 | 5 Jun 2024 | pour | LIOT (at the vote) | [l'amendement n° 1005 de M. Neuder et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4061) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 3336 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4060) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 140 de M. Hetzel et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4059) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 385 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4058) | assisted dying, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 2 December 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 8 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 8 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 21 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 17 October 2025); Langues et cultures régionales (Membre, since 21 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 21 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 21 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 21 January 2025); Simplification administrative (Membre, since 21 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 60 of 231 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-01.
+- **Commission des affaires sociales**: attended 60 of 233 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **PO847238**: attended 1 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2024-10-15 to 2026-06-03.

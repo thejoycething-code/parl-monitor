@@ -19,12 +19,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 12 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; conflicting (1 item point the other way)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (773)
 
@@ -82,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 63 of 219 sitting(s) (65 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 65 of 223 sitting(s) (65 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Délégation aux droits des enfants**: attended 4 of 39 sitting(s), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 6 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

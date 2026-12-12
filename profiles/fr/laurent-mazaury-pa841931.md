@@ -16,13 +16,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 2 December 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 10 December 2026).
 
 ## Votes on our ground (156)
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 124 of 191 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 53 of 81 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 125 of 192 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 54 of 82 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-12-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s) (4 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.
@@ -91,6 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2025-02-18 to 2026-10-07.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 6 sitting(s), 2026-04-02 to 2026-04-27.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-01-20 to 2026-01-20.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 1 sitting(s), 2026-12-10 to 2026-12-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens**: attended 0 of 1 sitting(s), 2026-07-20 to 2026-07-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

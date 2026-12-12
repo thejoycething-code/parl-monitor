@@ -17,26 +17,27 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (484)
 
 Recorded positions (484): “contre” 421, “pour” 62, “abstention” 1.
 By area (every vote): assisted dying: “contre” 352, “pour” 49; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 6; marriage and family: “contre” 38, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 479, against it 3.
-With us or against us, on the 398 recorded vote(s) with a verdict: with us 34, against us 364 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 399 recorded vote(s) with a verdict: with us 34, against us 365 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -59,9 +60,9 @@ The latest 20:
 
 464 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (16)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre titulaire, since 2 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre titulaire, since 24 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Vice-Président, since 26 November 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 11 June 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Président, since 1 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre titulaire, since 2 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Président, since 8 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre titulaire, since 24 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Vice-Président, since 26 November 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 16 January 2025); Filière brassicole (Membre, since 28 April 2025); Îles anglo-normandes (Membre, since 16 January 2025); Industries de défense (Membre, since 17 January 2025); Simplification administrative (Membre, since 16 January 2025).
 - **Delegations:** Délégation parlementaire au renseignement (Membre de droit (Président de la commission des lois), since 21 July 2026); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 13 February 2025).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 17 December 2025); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Rapporteur, since 17 December 2025).
@@ -85,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 162 of 192 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 164 of 194 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 10 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s) (1 excused or with a reason given), 2025-04-11 to 2026-04-29.
@@ -97,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2025-04-09 to 2025-05-07.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique fixant le statut du procureur de la République anti-criminalité organisée**: attended 1 of 1 sitting(s), 2025-04-10 to 2025-04-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire**: attended 0 of 1 sitting(s), 2026-11-17 to 2026-11-17.
-- 5 more body(ies) in the store.
+- 6 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

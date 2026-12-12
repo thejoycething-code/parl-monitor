@@ -20,21 +20,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (2 items point the other way)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 4 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (482)
+## Votes on our ground (497)
 
-Recorded positions (482): “contre” 254, “pour” 202, “abstention” 26.
-By area (every vote): abortion: “contre” 4, “abstention” 3; assisted dying: “contre” 209, “pour” 161, “abstention” 13; conversion practices: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 14, “pour” 8; religious freedom: “pour” 21, “contre” 10, “abstention” 5; surrogacy and embryology: “contre” 17, “pour” 8, “abstention” 5; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 436 vote(s): with their party's majority 338, against it 98.
+Recorded positions (497): “contre” 267, “pour” 204, “abstention” 26.
+By area (every vote): abortion: “contre” 4, “abstention” 3; assisted dying: “contre” 209, “pour” 161, “abstention” 13; gender medicine and children: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 23, “pour” 10; religious freedom: “pour” 21, “contre” 13, “abstention” 5; marriage and family: “contre” 2; surrogacy and embryology: “contre” 18, “pour” 8, “abstention” 5; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 451 vote(s): with their party's majority 352, against it 99.
 With us or against us, on the 258 recorded vote(s) with a verdict: with us 140, against us 118 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 25 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-462 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+477 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -91,13 +91,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 103 of 230 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 104 of 232 sitting(s), 2024-07-20 to 2026-12-09.
 - **PO847238**: attended 14 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2026-04-08 to 2026-04-29.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 6 sitting(s), 2025-05-27 to 2025-05-28.
-- **Commission des affaires culturelles et de l'éducation**: attended 3 of 4 sitting(s), 2025-05-14 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 4 of 5 sitting(s), 2025-05-14 to 2026-12-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s), 2025-02-05 to 2025-06-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s), 2026-11-25 to 2026-11-25.

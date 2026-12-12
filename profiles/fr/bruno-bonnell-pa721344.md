@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 26 January 2022).
 
-## Votes on our ground (47)
+## Votes on our ground (48)
 
-Recorded positions (47): “pour” 29, “contre” 18.
-By area (every vote): assisted dying: “contre” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 20, “contre” 6; surrogacy and embryology: “contre” 6, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 45, against it 2.
+Recorded positions (48): “pour” 29, “contre” 19.
+By area (every vote): assisted dying: “contre” 2; gender medicine and children: “contre” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 20, “contre” 7; marriage and family: “contre” 4; surrogacy and embryology: “contre” 6, “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 46, against it 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

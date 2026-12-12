@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (314)
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 133 of 195 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 133 of 196 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 13 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2025-02-18 to 2026-11-04.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-09-30.

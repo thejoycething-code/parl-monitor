@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 1 December 2026).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (154)
+## Votes on our ground (158)
 
-Recorded positions (154): “pour” 74, “contre” 70, “abstention” 10.
-By area (every vote): abortion: “pour” 6, “contre” 4, “abstention” 1; assisted dying: “pour” 55, “contre” 23, “abstention” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 11, “abstention” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 87, against it 56.
+Recorded positions (158): “pour” 77, “contre” 71, “abstention” 10.
+By area (every vote): abortion: “pour” 6, “contre” 4, “abstention” 1; assisted dying: “pour” 55, “contre” 23, “abstention” 8; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 13, “abstention” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 91, against it 56.
 With us or against us, on the 98 recorded vote(s) with a verdict: with us 62, against us 36 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 393 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5701) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 393 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 1587 de Mme Besse à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5700) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1587 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 82 of 282 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 83 of 284 sitting(s), 2024-07-20 to 2026-12-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 11 sitting(s), 2025-02-11 to 2026-05-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-01-07.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-05-06 to 2026-05-06.

@@ -20,22 +20,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); NI (first 23 October 2024, last 8 September 2025); SOC (first 23 October 2025, last 1 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); NI (first 23 October 2024, last 8 September 2025); SOC (first 23 October 2025, last 9 December 2026).
 
-## Votes on our ground (209)
+## Votes on our ground (220)
 
-Recorded positions (209): “contre” 123, “pour” 85, “abstention” 1.
-By area (every vote): abortion: “pour” 12, “contre” 5; assisted dying: “contre” 90, “pour” 15, “abstention” 1; conversion practices: “pour” 3; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 42, “contre” 22; marriage and family: “pour” 1; surrogacy and embryology: “pour” 8, “contre” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 188, against it 9.
+Recorded positions (220): “contre” 133, “pour” 86, “abstention” 1.
+By area (every vote): abortion: “pour” 12, “contre” 5; assisted dying: “contre” 91, “pour” 15, “abstention” 1; gender medicine and children: “pour” 1; conversion practices: “pour” 3; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 4; religious freedom: “pour” 42, “contre” 27; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 8, “contre” 6; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 208 vote(s): with their party's majority 199, against it 9.
 With us or against us, on the 127 recorded vote(s) with a verdict: with us 8, against us 119 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +64,7 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 430 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7645) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 429 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7644) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-189 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -90,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 31 of 111 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-06-17.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 64 of 106 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 65 of 108 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-12-09.
 - **Commission des affaires sociales**: attended 28 of 59 sitting(s), 2024-10-24 to 2026-09-30.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s), 2025-07-09 to 2025-12-10.

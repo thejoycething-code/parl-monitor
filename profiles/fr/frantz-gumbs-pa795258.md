@@ -18,31 +18,31 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 30 May 2024); DEM (first 9 October 2024, last 3 December 2026).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 30 May 2024); DEM (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (45)
+## Votes on our ground (47)
 
-Recorded positions (45): “contre” 27, “pour” 17, “abstention” 1.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 17, “pour” 14, “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 2; surrogacy and embryology: “contre” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 9, against us 28 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (47): “contre” 29, “pour” 17, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 17, “pour” 14, “abstention” 1; free speech and civil liberties: “contre” 4, “pour” 2; surrogacy and embryology: “contre” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 9, against us 31 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10277) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | DEM (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 22 Jun 2026 | contre | DEM (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 17 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 52 of 205 sitting(s) (151 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 53 of 209 sitting(s) (154 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 50 of 54 sitting(s) (1 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 13 of 24 sitting(s), 2024-10-02 to 2026-11-19.

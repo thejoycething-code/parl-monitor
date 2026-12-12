@@ -16,14 +16,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 1 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (84)
 
@@ -59,10 +59,10 @@ The latest 20:
 
 64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (15)
 
 - **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
-- **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 20 December 2024)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Polices municipales (Membre, since 20 December 2024); Polices municipales (Vice-Président, since 25 February 2025); Prisons et conditions carcérales (Membre, since 20 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 20 December 2024); Sécurité privée (Membre, since 20 December 2024); Vigne, vin et œnologie (Membre, since 20 December 2024); Villes et banlieues (Membre, since 20 December 2024).
+- **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 20 December 2024)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Gens du voyage (Membre, since 6 December 2026); Polices municipales (Membre, since 20 December 2024); Polices municipales (Vice-Président, since 25 February 2025); Prisons et conditions carcérales (Membre, since 20 December 2024); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 20 December 2024); Sécurité privée (Membre, since 20 December 2024); Vigne, vin et œnologie (Membre, since 20 December 2024); Villes et banlieues (Membre, since 20 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 196 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 198 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s) (2 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-02-11 to 2026-02-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2025-04-02 to 2026-12-02.

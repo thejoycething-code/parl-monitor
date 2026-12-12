@@ -19,20 +19,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 18 July 2022, last 4 June 2024); DR (first 15 October 2024, last 1 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022); LR (first 18 July 2022, last 4 June 2024); DR (first 15 October 2024, last 9 December 2026).
 
-## Votes on our ground (95)
+## Votes on our ground (102)
 
-Recorded positions (95): “pour” 58, “contre” 33, “abstention” 4.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 24, “contre” 6; sex-based rights: “pour” 6, “contre” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 18, “pour” 18, “abstention” 2; surrogacy and embryology: “contre” 4, “pour” 3, “abstention” 1; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 89, against it 2.
+Recorded positions (102): “pour” 63, “contre” 35, “abstention” 4.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 24, “contre” 6; gender medicine and children: “contre” 1; sex-based rights: “pour” 6, “contre” 2; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 5, “pour” 2; religious freedom: “pour” 22, “contre” 18, “abstention” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 4, “pour” 3, “abstention” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 98 vote(s): with their party's majority 96, against it 2.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 29, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +61,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 78 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -98,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 97 of 208 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 98 of 210 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2025-12-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-06-18 to 2026-11-24.

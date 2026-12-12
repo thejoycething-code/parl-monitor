@@ -22,24 +22,25 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (174)
+## Votes on our ground (175)
 
-Recorded positions (174): “contre” 93, “pour” 69, “abstention” 12.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 88, “pour” 43, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 110, against it 1.
-With us or against us, on the 112 recorded vote(s) with a verdict: with us 30, against us 82 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (175): “contre” 93, “pour” 70, “abstention” 12.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 88, “pour” 43, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 111, against it 1.
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 30, against us 83 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 21 Jul 2026 | abstention | GDR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -60,7 +61,7 @@ The latest 20:
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 2172 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5606) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 2170 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5605) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+155 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -70,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 4 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des affaires sociales (Membre, since 12 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Amiante (Membre, since 3 November 2025); Villes et banlieues (Membre, since 30 January 2025).
 - **Other bodies:** Comité de bassin Seine-Normandie (Membre titulaire, since 6 November 2024); Mission sur l’avenir des hélicoptères (Co-rapporteur, since 8 April 2026); Mission sur l’avenir des hélicoptères (Membre, since 8 April 2026).
 
@@ -100,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 7 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des affaires sociales**: attended 12 of 19 sitting(s), 2025-05-14 to 2026-11-25.
+- **Commission des affaires sociales**: attended 13 of 21 sitting(s), 2025-05-14 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-10-02 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-06-18 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2026-01-21 to 2026-10-07.

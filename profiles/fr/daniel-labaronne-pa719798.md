@@ -18,20 +18,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 22 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 14 October 2024, last 2 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 22 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 14 October 2024, last 9 December 2026).
 
-## Votes on our ground (138)
+## Votes on our ground (144)
 
-Recorded positions (138): “contre” 89, “pour” 46, “abstention” 3.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 37, “pour” 12, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 5, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 10; religious freedom: “pour” 10, “contre” 8, “abstention” 1; marriage and family: “contre” 11; surrogacy and embryology: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 128, against it 7.
+Recorded positions (144): “contre” 93, “pour” 48, “abstention” 3.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 37, “pour” 12, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 35, “pour” 10, “abstention” 1; religious freedom: “pour” 10, “contre” 8, “abstention” 1; marriage and family: “contre” 11; surrogacy and embryology: “pour” 6; prostitution and trafficking: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 133, against it 8.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 12, against us 27 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +60,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 94 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5179) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -85,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 149 of 299 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 151 of 303 sitting(s), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s) (4 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2024-11-27 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 5 sitting(s), 2024-09-25 to 2025-03-05.

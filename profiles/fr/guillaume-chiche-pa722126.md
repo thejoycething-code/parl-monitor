@@ -16,22 +16,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (6 items point the other way)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (7 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 15 May 2020); EDS (first 26 May 2020, last 15 October 2020); NI (first 20 October 2020, last 23 February 2022).
 
-## Votes on our ground (114)
+## Votes on our ground (117)
 
-Recorded positions (114): “pour” 64, “contre” 47, “abstention” 3.
-By area (every vote): abortion: “pour” 12, “contre” 5; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 3, “pour” 2; surrogacy and embryology: “pour” 45, “contre” 36, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 76, against it 12.
+Recorded positions (117): “pour” 64, “contre” 50, “abstention” 3.
+By area (every vote): abortion: “pour” 12, “contre” 5; assisted dying: “contre” 1, “pour” 1; gender medicine and children: “pour” 2; conversion practices: “pour” 1; sex-based rights: “contre” 2, “pour” 2; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 3, “pour” 2; marriage and family: “contre” 8, “pour” 5; surrogacy and embryology: “pour” 45, “contre” 39, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 77, against it 12.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 0, against us 18 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 9 Jun 2021 | pour | NI (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3803) · their vote meant: voting Pour adopted article 4 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 7 Jun 2021 | pour | NI (at the vote) | [l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3799) · **against their party's majority** (derived from the roll call) · their vote meant: a Yes vote would have adopted amendment 324 by Mme Pinel to article 1 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

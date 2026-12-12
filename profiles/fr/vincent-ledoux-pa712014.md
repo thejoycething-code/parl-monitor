@@ -19,32 +19,33 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LES-REP (first 5 April 2016, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 26 July 2022, last 5 June 2024); EPR (first 6 February 2025, last 4 December 2026).
+- Recorded at votes in the store: LES-REP (first 5 April 2016, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 26 July 2022, last 5 June 2024); EPR (first 6 February 2025, last 9 December 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (114)
 
-Recorded positions (102): “pour” 55, “contre” 47.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 24, “pour” 22; sex-based rights: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 6, “contre” 4; religious freedom: “pour” 14, “contre” 7; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 5; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 92, against it 3.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 9, against us 17 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (114): “contre” 57, “pour” 57.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 24, “pour” 22; sex-based rights: “pour” 4, “contre” 3; free speech and civil liberties: “contre” 12, “pour” 8; religious freedom: “pour” 14, “contre” 7; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 5; prostitution and trafficking: “contre” 3, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 104, against it 3.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 9, against us 21 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10277) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | EPR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -60,7 +61,7 @@ The latest 20:
 | 16 May 2025 | pour | EPR (at the vote) | [l'amendement n° 72 de Mme Dombre Coste de suppression de l'article 20 ter de la proposition de loi relative à l'accompagnement et aux soins…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1772) | assisted dying, tier 2 |
 | 16 May 2025 | pour | EPR (at the vote) | [l'amendement n° 679 de Mme Firmin Le Bodo après l'article 20 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1771) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -80,7 +81,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 64 of 149 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 65 of 150 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-12-09.
 - **Commission des affaires sociales**: attended 8 of 9 sitting(s), 2025-04-09 to 2025-04-11.
 - **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2026-05-20 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-02-19 to 2025-02-19.

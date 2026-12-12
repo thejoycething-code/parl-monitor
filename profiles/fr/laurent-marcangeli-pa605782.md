@@ -18,7 +18,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 10 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 10 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (51)
 
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 81 sitting(s) (29 excused or with a reason given), 2024-10-02 to 2026-12-02.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 28 sitting(s) (22 excused or with a reason given), 2026-04-08 to 2026-12-01.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 29 sitting(s) (23 excused or with a reason given), 2026-04-08 to 2026-12-09.
 - **Commission des affaires étrangères**: attended 0 of 18 sitting(s) (18 excused or with a reason given), 2024-09-11 to 2024-12-18.
 - **Commission des affaires économiques**: attended 0 of 7 sitting(s), 2025-01-14 to 2025-01-22.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-01-28.

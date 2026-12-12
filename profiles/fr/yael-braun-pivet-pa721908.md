@@ -21,17 +21,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 October 2022, last 7 June 2024); EPR (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1385)
+## Votes on our ground (1389)
 
-Recorded positions (1385): “nonVotant” 1314, “pour” 40, “contre” 31.
-By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 11, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “pour” 6, “contre” 5; religious freedom: “nonVotant” 17, “pour” 12, “contre” 9; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 19, “pour” 2; prostitution and trafficking: “nonVotant” 6; organ donation: “nonVotant” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 70, against it 1.
+Recorded positions (1389): “nonVotant” 1314, “pour” 41, “contre” 34.
+By area (every vote): abortion: “nonVotant” 8, “pour” 2; assisted dying: “nonVotant” 1167, “contre” 12, “pour” 10; conversion practices: “pour” 1; sex-based rights: “contre” 6, “pour” 4, “nonVotant” 3; parental rights and education: “nonVotant” 4, “pour” 1; free speech and civil liberties: “nonVotant” 46, “contre” 6, “pour” 6; religious freedom: “nonVotant” 17, “pour” 12, “contre” 10; marriage and family: “nonVotant” 46, “pour” 2; surrogacy and embryology: “nonVotant” 19, “pour” 2; prostitution and trafficking: “nonVotant” 6, “pour” 1; organ donation: “nonVotant” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 74, against it 1.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 5, against us 14 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +60,7 @@ The latest 20:
 | 7 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas | prostitution and trafficking, tier 1 |
 
-1365 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1369 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -92,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 101 sitting(s) (89 excused or with a reason given), 2025-11-17 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 105 sitting(s) (92 excused or with a reason given), 2025-11-17 to 2026-12-11.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (17 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.

@@ -21,12 +21,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 58 of 204 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-11-24.
+- **Commission des affaires culturelles et de l'éducation**: attended 58 of 208 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 7 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 22 sitting(s), 2024-10-29 to 2026-10-26.

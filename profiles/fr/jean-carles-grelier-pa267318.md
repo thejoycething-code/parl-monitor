@@ -23,13 +23,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 25 January 2022); RE (first 12 July 2022, last 14 May 2024); DEM (first 28 October 2024, last 30 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 25 January 2022); RE (first 12 July 2022, last 14 May 2024); DEM (first 28 October 2024, last 10 December 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (25)
 
-Recorded positions (24): “pour” 13, “contre” 10, “abstention” 1.
-By area (every vote): assisted dying: “pour” 10, “contre” 5; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 15, against it 8.
+Recorded positions (25): “pour” 14, “contre” 10, “abstention” 1.
+By area (every vote): assisted dying: “pour” 10, “contre” 5; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 16, against it 8.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting No opposed final approval of the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 83 of 233 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 84 of 235 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-10-21 to 2026-06-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2025-04-30 to 2026-02-04.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

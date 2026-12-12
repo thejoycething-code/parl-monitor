@@ -27,11 +27,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (52)
+## Votes on our ground (54)
 
-Recorded positions (52): “pour” 29, “contre” 23.
-By area (every vote): abortion: “pour” 8, “contre” 5; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 9, “contre” 8; surrogacy and embryology: “contre” 9, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
+Recorded positions (54): “pour” 30, “contre” 24.
+By area (every vote): abortion: “pour” 8, “contre” 5; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 9, “pour” 9; marriage and family: “pour” 1; surrogacy and embryology: “contre” 10, “pour” 6; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 0, against us 15 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -47,7 +47,8 @@ The latest 20:
 | 29 Nov 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4198) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no opposed the preliminary motion to reject the bill strengthening the right to abortion at second reading, so the bill would go on to be debated (read by the free session judge) | abortion, tier 1 |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 15 Mar 2021 | pour | LAREM (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3381) · bill's areas | religious freedom |
 | 10 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 2058 de M. Euzet à l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3380) · bill's areas | religious freedom |
@@ -57,9 +58,8 @@ The latest 20:
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1781 de M. Lagarde à l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3360) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article 3 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3359) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article premier ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3357) · bill's areas | religious freedom |
-| 4 Feb 2021 | pour | LAREM (at the vote) | [l'article premier bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3356) · bill's areas | religious freedom |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

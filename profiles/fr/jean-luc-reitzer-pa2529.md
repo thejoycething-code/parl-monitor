@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: UMP (first 2 February 2013, last 20 May 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 16 January 2022).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “abstention” 6, “contre” 3, “pour” 3.
-By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1; marriage and family: “abstention” 4; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (13): “abstention” 6, “pour” 4, “contre” 3.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1, “pour” 1; marriage and family: “abstention” 4; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 Every vote:
 
@@ -36,12 +36,13 @@ Every vote:
 | 9 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: voting Pour adopted amendment 1 by Ms Fiat to article 7 ter of the bioethics bill, taken at a second deliberation (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | contre | LR (at the vote) | [l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bioéthique (nouvelle…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3806) · their vote meant: voting Contre opposed amendment 602 and identical amendments to article 20, so article 20 stayed as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 4 Nov 2020 | pour | LR (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: to adopt amendment 130 to the text “l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | abstention | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
 | 4 Dec 2013 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
-| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2063 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/173) | marriage and family, tier 2 |
-| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2061 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/172) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2063 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/173) | marriage and family, tier 1 |
+| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2061 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/172) | marriage and family, tier 1 |
 | 3 Feb 2013 | abstention | UMP (at the vote) | [le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du projet de loi portant ou…](https://www.assemblee-nationale.fr/dyn/14/scrutins/121) | marriage and family, tier 1 |
 | 2 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 1447 de M. Decool après l'article premier du projet de loi ouvrant le mariage aux couples de même sexe (lieu de célébration…](https://www.assemblee-nationale.fr/dyn/14/scrutins/102) | marriage and family, tier 2 |
 

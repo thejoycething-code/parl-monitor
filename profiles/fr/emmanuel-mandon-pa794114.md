@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 14 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 14 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (124)
+## Votes on our ground (129)
 
-Recorded positions (124): “pour” 69, “contre” 32, “abstention” 23.
-By area (every vote): abortion: “contre” 2; assisted dying: “pour” 66, “contre” 30, “abstention” 23; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 30, against it 66.
+Recorded positions (129): “pour” 71, “contre” 35, “abstention” 23.
+By area (every vote): abortion: “contre” 2; assisted dying: “pour” 66, “contre” 30, “abstention” 23; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 35, against it 66.
 With us or against us, on the 73 recorded vote(s) with a verdict: with us 67, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 25 Feb 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 
@@ -123,7 +123,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 185 of 328 sitting(s), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 188 of 332 sitting(s), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 43 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 10 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.

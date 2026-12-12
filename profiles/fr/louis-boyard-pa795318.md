@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (349)
+## Votes on our ground (350)
 
-Recorded positions (349): “contre” 243, “pour” 103, “abstention” 3.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 232, “pour” 65, “abstention” 3; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 16, “contre” 4; religious freedom: “pour” 14, “contre” 2; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 346 vote(s): with their party's majority 346, against it 0.
+Recorded positions (350): “contre” 244, “pour” 103, “abstention” 3.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 232, “pour” 65, “abstention” 3; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 16, “contre” 5; religious freedom: “pour” 14, “contre” 2; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 347 vote(s): with their party's majority 347, against it 0.
 With us or against us, on the 295 recorded vote(s) with a verdict: with us 24, against us 271 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1198 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7776) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1201 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7775) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-329 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+330 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
@@ -74,7 +74,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 30 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Amiante (Membre, since 11 September 2025); Amiante (Président, since 11 September 2025); Autisme (Membre, since 19 January 2026).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 15 October 2024)** (on our ground: the women's rights delegation).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 23 September 2026).
@@ -103,8 +103,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 10 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 5 of 43 sitting(s), 2024-10-23 to 2026-10-27.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 20 sitting(s), 2026-09-30 to 2026-11-25.
-- **Commission des affaires culturelles et de l'éducation**: attended 10 of 10 sitting(s), 2024-12-04 to 2026-10-20.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 21 sitting(s), 2026-09-30 to 2026-12-08.
+- **Commission des affaires culturelles et de l'éducation**: attended 12 of 14 sitting(s), 2024-12-04 to 2026-12-09.
 - **Commission des affaires économiques**: attended 2 of 10 sitting(s), 2025-04-09 to 2026-06-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 8 sitting(s), 2025-01-22 to 2026-10-26.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.

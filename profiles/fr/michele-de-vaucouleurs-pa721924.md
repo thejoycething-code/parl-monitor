@@ -20,18 +20,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (3 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 24 February 2022).
 
-## Votes on our ground (116)
+## Votes on our ground (119)
 
-Recorded positions (116): “pour” 62, “contre” 48, “abstention” 6.
-By area (every vote): abortion: “contre” 4, “pour” 4, “abstention” 2; assisted dying: “contre” 2, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2; religious freedom: “pour” 15, “contre” 11; surrogacy and embryology: “contre” 31, “pour” 29, “abstention” 4; organ donation: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 92, against it 5.
+Recorded positions (119): “pour” 62, “contre” 51, “abstention” 6.
+By area (every vote): abortion: “contre” 4, “pour” 4, “abstention” 2; assisted dying: “contre” 2, “pour” 1; gender medicine and children: “abstention” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “abstention” 1, “pour” 1; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “pour” 2; religious freedom: “pour” 15, “contre” 13; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “contre” 32, “pour” 29, “abstention” 4; prostitution and trafficking: “contre” 1; organ donation: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 100 vote(s): with their party's majority 95, against it 5.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 3, against us 15 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,12 +54,12 @@ The latest 20:
 | 23 Jul 2021 | contre | DEM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | DEM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | DEM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: voting Pour adopted the bioethics bill as a whole on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

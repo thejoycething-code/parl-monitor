@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 26 November 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 9 December 2026).
 
 ## Votes on our ground (794)
 
@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 6 May 2025); Commission des finances, de l'économie générale et du contrôle budgétaire (Rapporteur général, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre titulaire, since 19 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Rapporteur, since 20 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 6 May 2025); Commission des finances, de l'économie générale et du contrôle budgétaire (Rapporteur général, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre titulaire, since 8 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Rapporteur, since 9 December 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 14 January 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Cancer (Membre, since 14 January 2025); Impact des changements climatiques (Membre, since 14 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -108,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 190 of 331 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 193 of 335 sitting(s) (56 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission des affaires sociales**: attended 22 of 23 sitting(s), 2024-10-21 to 2025-05-02.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.
@@ -119,6 +119,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026**: attended 1 of 1 sitting(s), 2026-11-20 to 2026-11-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2025**: attended 1 of 1 sitting(s), 2025-01-30 to 2025-01-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2026**: attended 1 of 1 sitting(s), 2025-12-19 to 2025-12-19.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

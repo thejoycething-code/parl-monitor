@@ -20,32 +20,32 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 15 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (630)
+## Votes on our ground (649)
 
-Recorded positions (630): “contre” 440, “pour” 170, “abstention” 20.
-By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “contre” 333, “pour” 72, “abstention” 13; conversion practices: “pour” 3; sex-based rights: “contre” 7, “pour” 7; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 12, “abstention” 1; religious freedom: “pour” 40, “contre” 27; marriage and family: “contre” 6, “pour” 6, “abstention” 2; surrogacy and embryology: “contre” 30, “pour” 19, “abstention” 2; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 582 vote(s): with their party's majority 545, against it 37.
-With us or against us, on the 367 recorded vote(s) with a verdict: with us 55, against us 312 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (649): “contre” 458, “pour” 171, “abstention” 20.
+By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “contre” 334, “pour” 72, “abstention” 13; gender medicine and children: “pour” 1; conversion practices: “pour” 3; sex-based rights: “contre” 7, “pour” 7; parental rights and education: “contre” 6, “pour” 6; free speech and civil liberties: “contre” 42, “pour” 14, “abstention” 1; religious freedom: “pour” 40, “contre” 30; marriage and family: “contre” 13, “pour” 7, “abstention” 2; surrogacy and embryology: “contre” 30, “pour” 19, “abstention” 3; prostitution and trafficking: “pour” 3, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 601 vote(s): with their party's majority 564, against it 37.
+With us or against us, on the 369 recorded vote(s) with a verdict: with us 55, against us 314 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | pour | HOR (at the vote) | [l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10284) · their vote meant: to adopt article 5 of the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | pour | HOR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi autorisant le diagnostic…”) on the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | HOR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi autorisant le diagnostic…”) on the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -64,7 +64,7 @@ The latest 20:
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1125 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7475) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 879 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7474) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-610 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+629 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -92,12 +92,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 110 of 219 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 113 of 223 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Délégation aux droits des enfants**: attended 27 of 39 sitting(s) (10 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 26 sitting(s), 2025-11-17 to 2026-02-11.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 12 sitting(s), 2026-10-06 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 16 sitting(s), 2026-10-06 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 10 sitting(s), 2024-10-16 to 2025-11-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 6 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; consistent (2 items)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 26 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 10 December 2026).
 
-## Votes on our ground (283)
+## Votes on our ground (294)
 
-Recorded positions (283): “pour” 177, “contre” 90, “abstention” 16.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 159, “contre” 44, “abstention” 15; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 5, “contre” 2, “abstention” 1; religious freedom: “contre” 7, “pour” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 266 vote(s): with their party's majority 263, against it 3.
+Recorded positions (294): “pour” 185, “contre” 92, “abstention” 17.
+By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 159, “contre” 44, “abstention” 15; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 10, “contre” 4, “abstention” 2; religious freedom: “contre” 7, “pour” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 276 vote(s): with their party's majority 273, against it 3.
 With us or against us, on the 171 recorded vote(s) with a verdict: with us 163, against us 8 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-263 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 10 December 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 28 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 9 February 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Énergies durables et hydrogène (Membre, since 28 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 28 January 2025); Prisons et conditions carcérales (Membre, since 28 January 2025); Ruralité (Membre, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,13 +82,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 89 of 219 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 89 of 222 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 63 sitting(s), 2025-11-12 to 2026-04-08.
 - **Commission des affaires européennes**: attended 7 of 55 sitting(s), 2024-10-02 to 2026-02-25.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-11-26 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-11-06 to 2025-10-08.
-- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

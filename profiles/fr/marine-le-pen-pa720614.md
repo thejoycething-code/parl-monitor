@@ -17,24 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (1 item point the other way)).
+- abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (1 item point the other way)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
-- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (4 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 4 July 2017, last 16 January 2022); RN (first 11 July 2022, last 3 June 2024); RN (first 24 October 2024, last 24 November 2026).
+- Recorded at votes in the store: NI (first 4 July 2017, last 16 January 2022); RN (first 11 July 2022, last 3 June 2024); RN (first 24 October 2024, last 9 December 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (58)
 
-Recorded positions (54): “contre” 34, “pour” 17, “abstention” 3.
-By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “pour” 8, “contre” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 2, “abstention” 1; marriage and family: “contre” 17; surrogacy and embryology: “contre” 3, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 47, against it 1.
+Recorded positions (58): “contre” 34, “pour” 21, “abstention” 3.
+By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “pour” 8, “contre” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 3, “abstention” 1; marriage and family: “contre” 17; surrogacy and embryology: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 182 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2719) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 181 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2718) | marriage and family, tier 2 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 6 of 193 sitting(s) (173 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 6 of 194 sitting(s) (174 excused or with a reason given), 2024-07-20 to 2026-12-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

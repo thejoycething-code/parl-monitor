@@ -16,16 +16,16 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 17 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 9 December 2026).
 
 ## Votes on our ground (257)
 
@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 111 of 254 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 113 of 256 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 16 sitting(s), 2024-10-28 to 2026-11-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 11 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2026-11-18.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.

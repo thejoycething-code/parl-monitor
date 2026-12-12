@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 24 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 10 December 2026).
 
-## Votes on our ground (539)
+## Votes on our ground (542)
 
-Recorded positions (539): “pour” 392, “contre” 127, “abstention” 20.
-By area (every vote): abortion: “contre” 5, “pour” 1; assisted dying: “pour” 381, “contre” 74, “abstention” 19; free speech and civil liberties: “pour” 4, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 35, “pour” 5; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 519 vote(s): with their party's majority 516, against it 3.
+Recorded positions (542): “pour” 395, “contre” 127, “abstention” 20.
+By area (every vote): abortion: “contre” 5, “pour” 1; assisted dying: “pour” 381, “contre” 74, “abstention” 19; free speech and civil liberties: “pour” 6, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 35, “pour” 5; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 519, against it 3.
 With us or against us, on the 394 recorded vote(s) with a verdict: with us 372, against us 22 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 40 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 756 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-519 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+522 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -71,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires économiques (Membre, since 22 October 2026); Commission des affaires économiques (Vice-président, since 22 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires économiques (Membre, since 10 December 2026); Commission des affaires économiques (Vice-président, since 10 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 8 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 11 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Groupe d'études à vocation internationale France-Syrie (Membre, since 10 December 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Vigne, vin et œnologie (Co-Président, since 28 January 2025); Vigne, vin et œnologie (Membre, since 8 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Commission d'examen des pratiques commerciales (Membre titulaire, since 24 September 2024); Commission nationale du patrimoine et de l'architecture (Membre suppléant, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -108,8 +108,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-06-04 to 2026-11-04.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-04-08.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-06-16 to 2026-12-09.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-10-07.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2025-05-22 to 2025-05-22.
 - 9 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

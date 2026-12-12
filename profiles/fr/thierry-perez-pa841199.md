@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 1 December 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026).
 
 ## Votes on our ground (286)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 94 of 219 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 95 of 223 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 5 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 11 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-03-12 to 2025-03-19.

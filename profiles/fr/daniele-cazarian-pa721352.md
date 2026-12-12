@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (34)
+## Votes on our ground (36)
 
-Recorded positions (34): “pour” 24, “contre” 10.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 12, “contre” 6; surrogacy and embryology: “pour” 3, “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
+Recorded positions (36): “pour” 24, “contre” 11, “abstention” 1.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 12, “contre” 6, “abstention” 1; surrogacy and embryology: “pour” 3, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 35, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
 | 5 Feb 2021 | pour | LAREM (at the vote) | [l'article 7 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3367) · bill's areas | religious freedom |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

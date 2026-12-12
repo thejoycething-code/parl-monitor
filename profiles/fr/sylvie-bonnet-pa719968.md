@@ -19,7 +19,7 @@ Group spells, as the source dates them: LR (1 December 2023 to 9 June 2024); NI 
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,7 +27,7 @@ Group spells, as the source dates them: LR (1 December 2023 to 9 June 2024); NI 
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 December 2023, last 5 June 2024); DR (first 15 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 December 2023, last 5 June 2024); DR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (312)
 
@@ -63,9 +63,9 @@ The latest 20:
 
 292 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (29)
+## Committees and groups (31)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 22 July 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Vice-Président, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des affaires sociales (Membre, since 22 July 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Vice-Président, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (Membre titulaire, since 7 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (Rapporteur, since 8 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Alzheimer et maladies neurodégénératives (Membre, since 15 January 2025); Amiante (Membre, since 3 July 2025); Autisme (Membre, since 15 January 2025); Autisme (Vice-Président, since 18 February 2025); Cancer (Membre, since 15 January 2025); Chasse et pêche (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Forêt et filière bois (Membre, since 15 January 2025); Handicap et inclusion (Membre, since 15 January 2025); Handicap et inclusion (Vice-Président, since 5 March 2025); Maladie de Lyme (Membre, since 15 January 2025); Maladie de Lyme (Vice-Président, since 4 March 2025); Maladies rares (Membre, since 15 January 2025); Polices municipales (Membre, since 15 January 2025); Polices municipales (Vice-Président, since 11 March 2025); Prisons et conditions carcérales (Membre, since 15 January 2025); Ruralité (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 15 January 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 25 September 2024)** (on our ground: the children's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 130 of 234 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 131 of 236 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 43 sitting(s) (7 excused or with a reason given), 2025-09-03 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 7 of 39 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-02.
@@ -104,7 +104,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-06-17 to 2025-06-18.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2024-11-06 to 2025-01-15.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- 8 more body(ies) in the store.
+- 9 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

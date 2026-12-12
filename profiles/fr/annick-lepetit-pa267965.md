@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Oct 2015 | abstention | SRC (at the vote) | [l'amendement n° 257 de Mme Massonneau à l'article 3 de la proposition de loi créant de nouveaux droits pour les personnes malades en fin de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1165) | assisted dying, tier 2 |
+| 5 Oct 2015 | abstention | SRC (at the vote) | [l'amendement n° 257 de Mme Massonneau à l'article 3 de la proposition de loi créant de nouveaux droits pour les personnes malades en fin de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1165) | assisted dying, tier 1 |
 | 3 Feb 2013 | abstention | SRC (at the vote) | [les amendements n° 1613 de Mme Buffet et n° 2705 de M. Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux c…](https://www.assemblee-nationale.fr/dyn/14/scrutins/126) | marriage and family, surrogacy and embryology, tier 1 |
 
 ## Notes

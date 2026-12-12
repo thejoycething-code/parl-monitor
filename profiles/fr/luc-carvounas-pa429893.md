@@ -34,7 +34,7 @@ Every vote:
 |---|---|---|---|---|
 | 13 May 2020 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Pour meant approving the whole bioethics bill at its first reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
 
 ## Bills and items on our ground they authored or introduced (1)

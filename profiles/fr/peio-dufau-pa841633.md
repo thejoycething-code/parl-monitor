@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (347)
 
@@ -97,12 +97,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 90 of 144 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 146 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Délégation aux outre-mer**: attended 6 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires économiques**: attended 11 of 20 sitting(s), 2025-02-13 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 18 sitting(s), 2024-10-16 to 2026-10-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-10-15 to 2025-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

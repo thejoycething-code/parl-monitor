@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (447)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 26 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 11 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** **Enseignement privé (Membre, since 3 February 2025)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 3 February 2025); Autisme (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Énergies durables et hydrogène (Membre, since 1 April 2025); Handicap et inclusion (Membre, since 20 December 2024); Handicap et inclusion (Vice-Président, since 5 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 20 December 2024); Santé mentale (Membre, since 20 December 2024).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 22 November 2025)** (on our ground: the children's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission nationale d'agrément des associations représentant les usagers dans les instances hospitalières ou de santé publique (Membre titulaire, since 6 November 2024).
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 132 of 222 sitting(s) (17 excused or with a reason given), 2024-10-22 to 2026-12-02.
+- **Commission des affaires sociales**: attended 132 of 223 sitting(s) (18 excused or with a reason given), 2024-10-22 to 2026-12-08.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 5 of 63 sitting(s), 2025-11-12 to 2026-04-08.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 22 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 16 of 45 sitting(s), 2026-02-11 to 2026-07-01.
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 6 sitting(s), 2026-06-30 to 2026-07-02.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-05-16 to 2025-05-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2024-11-27 to 2026-06-10.
-- 4 more body(ies) in the store.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

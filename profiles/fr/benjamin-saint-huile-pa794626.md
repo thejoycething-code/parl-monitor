@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 
 - Recorded at votes in the store: NI (first 2 August 2022, last 4 August 2022); LIOT (first 3 October 2022, last 5 June 2024).
 
-## Votes on our ground (29)
+## Votes on our ground (30)
 
-Recorded positions (29): “contre” 17, “pour” 12.
-By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 15, “pour” 6; free speech and civil liberties: “pour” 1; marriage and family: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (30): “contre” 17, “pour” 13.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 15, “pour” 6; free speech and civil liberties: “pour” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,14 +37,14 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 385 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4058) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 3337 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4057) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 3337 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4057) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 5 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) | assisted dying, tier 2 |
 | 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 May 2024 | pour | LIOT (at the vote) | [l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3984) | assisted dying, tier 2 |
 | 29 May 2024 | pour | LIOT (at the vote) | [l'amendement n° 1807 de M. Clouet à l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3983) | assisted dying, tier 2 |
 | 29 May 2024 | contre | LIOT (at the vote) | [l'amendement n° 3374 de M. Lauzzana à l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3982) | assisted dying, tier 2 |
@@ -55,9 +55,9 @@ The latest 20:
 | 29 May 2024 | pour | LIOT (at the vote) | [l'amendement n° 878 de M. Panifous après l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pre…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3976) | assisted dying, tier 2 |
 | 29 May 2024 | pour | LIOT (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
 | 28 May 2024 | contre | LIOT (at the vote) | [l'amendement n° 1802 de Mme Fiat à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3970) | assisted dying, tier 2 |
-| 28 May 2024 | contre | LIOT (at the vote) | [l'amendement n° 1470 de M. Le Fur à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3969) | assisted dying, tier 2 |
+| 28 May 2024 | contre | LIOT (at the vote) | [l'amendement n° 1470 de M. Le Fur à l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3969) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

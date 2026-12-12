@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (27)
+## Votes on our ground (39)
 
-Recorded positions (27): “pour” 12, “contre” 10, “abstention” 5.
-By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “abstention” 5, “contre” 5, “pour” 2; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 19, against it 3.
+Recorded positions (39): “pour” 19, “contre” 15, “abstention” 5.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “abstention” 5, “contre” 5, “pour” 2; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 7, “contre” 4; prostitution and trafficking: “pour” 3, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 31, against it 3.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 7, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 24 Jan 2024 | pour | LFI-NUPES (at the vote) | [l'article unique du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3249) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the bill's single article, which enshrines the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 24 Jan 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting against those deletion amendments, so the single article enshrining the freedom to resort to abortion would stay in the bill (read by the free session judge) | abortion, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -98,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 183 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 18 of 74 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 73 of 184 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 18 of 75 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-09.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 41 sitting(s), 2025-01-16 to 2025-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.

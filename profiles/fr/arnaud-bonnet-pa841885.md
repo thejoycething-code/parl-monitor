@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (370)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre titulaire, since 2 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre titulaire, since 2 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
 - **Cross-party groups:** **Enseignement privé (Membre, since 22 January 2025)** (on our ground: the study group on independent schools); Groupe d'études à vocation internationale France-Syrie (Membre, since 6 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Secrétaire, since 2 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission d'accès aux documents administratifs (Membre suppléant, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Co-rapporteur, since 8 October 2025); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Membre, since 8 October 2025); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
@@ -83,19 +83,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 172 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-12-02.
-- **Commission des affaires culturelles et de l'éducation**: attended 82 of 113 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 174 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-12-11.
+- **Commission des affaires culturelles et de l'éducation**: attended 85 of 116 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 35 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 23 of 39 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 24 of 27 sitting(s), 2024-10-31 to 2025-04-01.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 12 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 10 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 6 of 8 sitting(s), 2025-03-19 to 2026-10-20.
 - **Commission des affaires économiques**: attended 5 of 7 sitting(s), 2024-09-24 to 2025-03-12.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 6 sitting(s), 2026-04-15 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2026-01-21 to 2026-05-06.
-- 6 more body(ies) in the store.
+- 7 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

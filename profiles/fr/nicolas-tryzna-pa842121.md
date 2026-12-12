@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 26 November 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 10 December 2026).
 
 ## Votes on our ground (90)
 
@@ -94,13 +94,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 53 of 103 sitting(s) (25 excused or with a reason given), 2025-12-22 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 53 of 107 sitting(s) (26 excused or with a reason given), 2025-12-22 to 2026-12-11.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 25 sitting(s) (10 excused or with a reason given), 2025-11-19 to 2026-04-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 10 sitting(s), 2025-12-17 to 2026-07-02.
+- **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2026-05-06 to 2026-12-08.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2026-02-03 to 2026-10-15.
-- **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2026-05-06 to 2026-09-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-01-28 to 2026-03-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2026-11-10 to 2026-11-10.
 

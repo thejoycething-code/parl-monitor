@@ -23,11 +23,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 6 October 2020); LT (first 20 October 2020, last 18 January 2022).
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “pour” 4, “abstention” 1, “contre” 1.
-By area (every vote): assisted dying: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (7): “pour” 4, “contre” 2, “abstention” 1.
+By area (every vote): assisted dying: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -36,10 +36,11 @@ Every vote:
 |---|---|---|---|---|
 | 8 Apr 2021 | pour | LT (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
 | 16 Feb 2021 | abstention | LT (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 28 Jan 2020 | pour | LAREM (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
-| 21 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouv…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2421) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 21 Jan 2020 | contre | LAREM (at the vote) | [l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouv…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2421) · their vote meant: voting No rejected amendment 38, so Article 1 of the online hate bill stayed as it stood (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 11 Jul 2018 | contre | LAREM (at the vote) | [l'amendement n° 1116 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, re…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1019) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Notes
 

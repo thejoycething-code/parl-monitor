@@ -19,12 +19,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (88)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 November 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre suppléant, since 8 December 2026).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 299 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 303 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-11.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.
@@ -102,6 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-16 to 2026-10-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-10-27 to 2025-11-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

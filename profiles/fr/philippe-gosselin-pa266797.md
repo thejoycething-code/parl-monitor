@@ -19,32 +19,32 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 - abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
-- marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (6 items)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (7 items)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (10 items)).
+- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 7 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 3 December 2026).
+- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 9 December 2026).
 
-## Votes on our ground (446)
+## Votes on our ground (453)
 
-Recorded positions (446): “pour” 275, “contre” 130, “abstention” 41.
-By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 99, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 4, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 3, “contre” 2; marriage and family: “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 17, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 398, against it 5.
-With us or against us, on the 268 recorded vote(s) with a verdict: with us 253, against us 15 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (453): “pour” 279, “contre” 133, “abstention” 41.
+By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 99, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 4, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 9, “contre” 2; religious freedom: “pour” 4, “contre” 3; marriage and family: “abstention” 2, “pour” 2, “contre” 1; surrogacy and embryology: “contre” 17, “pour” 10, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 409 vote(s): with their party's majority 404, against it 5.
+With us or against us, on the 270 recorded vote(s) with a verdict: with us 255, against us 15 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | contre | DR (at the vote) | [l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10284) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | DR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | DR (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | DR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | DR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,7 +63,7 @@ The latest 20:
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7481) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 115 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1370 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7480) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1370 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-426 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+433 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -115,7 +115,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 103 of 213 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 104 of 215 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s) (33 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s) (17 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s) (5 excused or with a reason given), 2026-02-18 to 2026-07-08.

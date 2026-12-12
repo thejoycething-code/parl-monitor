@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: MODEM (first 4 July 2017, last 15 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 5 June 2024).
 
-## Votes on our ground (37)
+## Votes on our ground (40)
 
-Recorded positions (37): “pour” 29, “contre” 7, “abstention” 1.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 3; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 7, “contre” 1; marriage and family: “pour” 3; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 34, against it 1.
+Recorded positions (40): “pour” 29, “contre” 10, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 3; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 7, “contre” 3; marriage and family: “pour” 3; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Feb 2021 | pour | DEM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 27 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3410) · bill's areas | religious freedom |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

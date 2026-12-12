@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 4 June 2024); DR (first 22 October 2024, last 1 December 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 4 June 2024); DR (first 22 October 2024, last 9 December 2026).
 
-## Votes on our ground (169)
+## Votes on our ground (170)
 
-Recorded positions (169): “pour” 94, “contre” 63, “abstention” 12.
-By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 87, “contre” 45, “abstention” 11; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 15, “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 156 vote(s): with their party's majority 150, against it 6.
+Recorded positions (170): “pour” 95, “contre” 63, “abstention” 12.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 87, “contre” 45, “abstention” 11; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 15, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 157 vote(s): with their party's majority 151, against it 6.
 With us or against us, on the 111 recorded vote(s) with a verdict: with us 90, against us 21 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 23 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+150 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 81 of 197 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 198 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-11-10 to 2026-11-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-12-03 to 2024-12-03.
 

@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (516)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 155 of 301 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 157 of 303 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 16 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 18 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 12 sitting(s), 2024-10-28 to 2026-11-04.

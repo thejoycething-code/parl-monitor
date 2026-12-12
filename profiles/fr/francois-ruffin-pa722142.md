@@ -22,17 +22,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (73)
 
-Recorded positions (71): “pour” 35, “contre” 31, “abstention” 5.
-By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 25, “pour” 21, “abstention” 3; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “contre” 1; marriage and family: “pour” 4, “contre” 1; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
+Recorded positions (73): “pour” 36, “contre” 32, “abstention” 5.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 25, “pour” 21, “abstention” 3; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “contre” 3, “abstention” 1; religious freedom: “contre” 1, “pour” 1; marriage and family: “pour” 4, “contre” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 7, against us 25 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +61,7 @@ The latest 20:
 | 21 May 2025 | abstention | ECOS (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 1458 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1923) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -71,7 +72,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires économiques (Membre, since 26 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 11 December 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -92,12 +93,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 36 of 207 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-12-02.
+- **Commission des affaires économiques**: attended 36 of 209 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-12-08.
 - **Commission de la défense nationale et des forces armées**: attended 12 of 43 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 2 of 9 sitting(s), 2024-11-27 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2025-10-20 to 2026-06-03.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 4 sitting(s), 2025-05-13 to 2026-09-23.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 6 sitting(s), 2025-05-13 to 2026-12-10.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2025-10-15 to 2025-11-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2024-12-04 to 2024-12-04.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-11-24 to 2026-11-24.

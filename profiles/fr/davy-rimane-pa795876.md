@@ -19,13 +19,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (17)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 15 of 176 sitting(s) (153 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 15 of 177 sitting(s) (154 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 39 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 23 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 11 sitting(s) (5 excused or with a reason given), 2024-11-07 to 2025-04-08.

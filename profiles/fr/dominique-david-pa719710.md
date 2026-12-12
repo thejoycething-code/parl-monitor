@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 18 January 2022).
 
-## Votes on our ground (20)
+## Votes on our ground (26)
 
-Recorded positions (20): “pour” 14, “contre” 6.
-By area (every vote): sex-based rights: “pour” 1; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 2; religious freedom: “contre” 6, “pour” 4; surrogacy and embryology: “pour” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (26): “pour” 15, “contre” 11.
+By area (every vote): sex-based rights: “pour” 1; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “pour” 2; religious freedom: “contre” 8, “pour” 4; surrogacy and embryology: “pour” 4; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -42,18 +42,20 @@ Every vote:
 | 28 Jun 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Valérie Rabault, du projet de loi confortant le respect des principes de la République (nouve…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3853) · bill's areas | religious freedom |
 | 8 Jun 2021 | pour | LAREM (at the vote) | [l'article 3 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3802) · their vote meant: voting Pour adopted article 3 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | pour | LAREM (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Pour adopted article 2 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 19 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi de programmation relatif au développement solidaire…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3449) · bill's areas · their vote meant: to adopt amendment 574 to the text “l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1775 de M. Lagarde à l'article 3 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3358) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article premier ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3357) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article premier bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3356) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1618 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3355) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 21 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3354) · bill's areas | religious freedom |
-| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas | religious freedom |
+| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 1 Feb 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (pre…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3344) · bill's areas | religious freedom |
-| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 4 Nov 2020 | contre | LAREM (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 13 May 2020 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

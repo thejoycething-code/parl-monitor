@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Oct 2015 | abstention | SRC (at the vote) | [l'amendement n° 257 de Mme Massonneau à l'article 3 de la proposition de loi créant de nouveaux droits pour les personnes malades en fin de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1165) | assisted dying, tier 2 |
+| 5 Oct 2015 | abstention | SRC (at the vote) | [l'amendement n° 257 de Mme Massonneau à l'article 3 de la proposition de loi créant de nouveaux droits pour les personnes malades en fin de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1165) | assisted dying, tier 1 |
 
 ## Notes
 

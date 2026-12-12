@@ -23,10 +23,10 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 - Recorded at votes in the store: UMP (first 9 October 2012, last 17 March 2015); LES-REP (first 16 December 2015, last 15 March 2016); LR (first 4 July 2017, last 17 June 2020).
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “abstention” 2, “contre” 2, “pour” 2.
-By area (every vote): assisted dying: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 1.
+Recorded positions (7): “abstention” 3, “contre” 2, “pour” 2.
+By area (every vote): assisted dying: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -34,11 +34,12 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 28 Jan 2020 | pour | LR (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Contre meant opposing approval of the whole bioethics bill at its first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | abstention | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 11 Jul 2018 | abstention | LR (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Mar 2015 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (1)

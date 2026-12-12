@@ -32,7 +32,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 6 Apr 2016 | abstention | SRC (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituée…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1265) | prostitution and trafficking, tier 1 |
-| 6 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n°2186 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/217) | marriage and family, tier 2 |
+| 6 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n°2186 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/217) | marriage and family, tier 1 |
 
 ## Notes
 

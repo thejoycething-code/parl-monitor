@@ -27,11 +27,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 5 June 2024); DR (first 22 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (64)
+## Votes on our ground (67)
 
-Recorded positions (64): “contre” 36, “pour” 24, “abstention” 4.
-By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 16, “contre” 7, “abstention” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2; religious freedom: “contre” 14; surrogacy and embryology: “contre” 8, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 55, against it 5.
+Recorded positions (67): “contre” 36, “pour” 27, “abstention” 4.
+By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 16, “contre” 7, “abstention” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2; religious freedom: “contre” 14, “pour” 3; surrogacy and embryology: “contre” 8, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 58, against it 5.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 28, against us 4 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) · **against their party's majority** (derived from the roll call) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

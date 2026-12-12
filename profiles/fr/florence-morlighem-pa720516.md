@@ -27,11 +27,11 @@ Group spells, as the source dates them: LaREM (18 January 2020 to 20 June 2022).
 
 - Recorded at votes in the store: LAREM (first 21 January 2020, last 23 February 2022).
 
-## Votes on our ground (64)
+## Votes on our ground (65)
 
-Recorded positions (64): “contre” 33, “pour” 31.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 7, “pour” 5; surrogacy and embryology: “contre” 24, “pour” 12; organ donation: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 62, against it 2.
+Recorded positions (65): “contre” 33, “pour” 32.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 7, “pour” 5; marriage and family: “contre” 6; surrogacy and embryology: “contre” 24, “pour” 13; prostitution and trafficking: “pour” 1; organ donation: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 63, against it 2.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 9 Jun 2021 | pour | LAREM (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: voting Pour adopted article 14 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | pour | LAREM (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Pour adopted article 2 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

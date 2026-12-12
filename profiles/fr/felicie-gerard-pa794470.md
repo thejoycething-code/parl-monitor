@@ -19,33 +19,34 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-24; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (2 items point the other way)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 5 June 2024); HOR (first 9 October 2024, last 2 December 2026).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 5 June 2024); HOR (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (53)
+## Votes on our ground (58)
 
-Recorded positions (53): “contre” 36, “pour” 12, “abstention” 5.
-By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “contre” 14, “pour” 2; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 12; surrogacy and embryology: “abstention” 4, “contre” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 47, against it 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 6, against us 11 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (58): “contre” 39, “pour” 14, “abstention” 5.
+By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “contre” 14, “pour” 2; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 5, “pour” 4; religious freedom: “contre” 12; surrogacy and embryology: “abstention” 4, “contre” 2; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 52, against it 1.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 6, against us 13 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | abstention | HOR (at the vote) | [l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10277) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | HOR (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | HOR (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | HOR (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | HOR (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | contre | HOR (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | contre | HOR (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | HOR (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) | surrogacy and embryology, tier 1 |
 | 9 Oct 2026 | pour | HOR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -62,7 +63,7 @@ The latest 20:
 | 22 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 6 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5099) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 5 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5098) | religious freedom, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -90,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 333 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 130 of 337 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-06-18 to 2025-06-18.

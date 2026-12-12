@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: UDI\_I (first 20 October 2020, last 8 February 2022).
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “pour” 8, “contre” 7, “abstention” 3.
-By area (every vote): religious freedom: “pour” 8, “contre” 4, “abstention” 2; surrogacy and embryology: “contre” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 12, against it 1.
+Recorded positions (19): “pour” 9, “contre” 7, “abstention” 3.
+By area (every vote): parental rights and education: “abstention” 1, “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 2; surrogacy and embryology: “contre” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 13, against it 1.
 
 Every vote:
 
@@ -39,8 +39,8 @@ Every vote:
 | 16 Feb 2021 | contre | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
 | 12 Feb 2021 | contre | UDI\_I (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas | religious freedom |
-| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
-| 11 Feb 2021 | abstention | UDI\_I (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas · their vote meant: to adopt amendment 1024 to the text “l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect…” (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
+| 11 Feb 2021 | abstention | UDI\_I (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | parental rights and education, religious freedom, tier 1 |
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 11 Feb 2021 | contre | UDI\_I (at the vote) | [l'article 20 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3393) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |
@@ -50,6 +50,7 @@ Every vote:
 | 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
 | 10 Feb 2021 | contre | UDI\_I (at the vote) | [l'amendement n° 2058 de M. Euzet à l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3380) · bill's areas | religious freedom |
+| 4 Nov 2020 | pour | UDI\_I (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: to adopt amendment 130 to the text “l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
 ## Notes
 

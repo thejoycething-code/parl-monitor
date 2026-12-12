@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,14 +17,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 21 July 2026); UCI (first 13 October 2026, last 4 December 2026).
+- Recorded at votes in the store: Les Républicains (first 14 October 2014, last 4 August 2017); Les Indépendants (first 18 October 2017, last 21 July 2026); UCI (first 13 October 2026, last 10 December 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (197)
 
-Recorded positions (73): “abstention” 24, “pour” 19, “nonVotant” 18, “contre” 12.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “abstention” 24, “nonVotant” 13, “pour” 2; gender medicine and children: “nonVotant” 4; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “nonVotant” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 10, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (197): “pour” 58, “contre” 55, “abstention” 50, “nonVotant” 34.
+By area (every vote): abortion: “contre” 16, “nonVotant” 9, “pour” 8, “abstention” 2; assisted dying: “abstention” 24, “nonVotant” 13, “pour” 8, “contre” 4; gender medicine and children: “nonVotant” 4, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 5, “nonVotant” 3, “contre” 1; parental rights and education: “contre” 2, “pour” 2, “nonVotant” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 11, “contre” 9, “abstention” 4; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “abstention” 19, “contre” 13, “pour” 10, “nonVotant” 3; prostitution and trafficking: “pour” 6, “contre” 4; organ donation: “nonVotant” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 105, against it 6.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 10, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 11 May 2026 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** | assisted dying, tier 2 |
 | 5 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

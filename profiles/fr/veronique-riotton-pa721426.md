@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (5 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (212)
+## Votes on our ground (234)
 
-Recorded positions (212): “contre” 138, “pour” 71, “abstention” 3.
-By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “contre” 83, “pour” 16; sex-based rights: “pour” 6, “contre” 4; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 28, “pour” 11; religious freedom: “pour” 19, “contre” 8, “abstention” 2; surrogacy and embryology: “pour” 14, “contre” 11; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 208 vote(s): with their party's majority 200, against it 8.
+Recorded positions (234): “contre” 156, “pour” 75, “abstention” 3.
+By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “contre” 83, “pour” 16; sex-based rights: “pour” 6, “contre” 4; parental rights and education: “contre” 3, “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 37, “pour” 13; religious freedom: “pour” 19, “contre” 13, “abstention” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 14, “contre” 13; prostitution and trafficking: “pour” 4, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 222, against it 8.
 With us or against us, on the 93 recorded vote(s) with a verdict: with us 22, against us 71 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | EPR (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-192 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 38 of 105 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 36 of 77 sitting(s) (8 excused or with a reason given), 2024-12-04 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 79 sitting(s) (8 excused or with a reason given), 2024-12-04 to 2026-12-10.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 30 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 15 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-12-01.

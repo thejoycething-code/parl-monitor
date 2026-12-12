@@ -25,18 +25,18 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 - Recorded at votes in the store: SRC (first 25 November 2015, last 10 February 2016); LAREM (first 13 July 2017, last 24 February 2022); RE (first 20 July 2022, last 6 June 2024).
 
-## Votes on our ground (35)
+## Votes on our ground (36)
 
-Recorded positions (35): “pour” 23, “contre” 11, “abstention” 1.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 3; religious freedom: “contre” 7, “pour” 7; marriage and family: “pour” 3; surrogacy and embryology: “pour” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
+Recorded positions (36): “pour” 23, “contre” 12, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 8, “pour” 7; marriage and family: “pour” 3; surrogacy and embryology: “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 35, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 28 Jun 2023 | pour | RE (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for adopted the whole bill establishing a digital majority and tackling online hate, in the text agreed by the joint committee (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
@@ -50,14 +50,14 @@ The latest 20:
 | 26 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi pour garantir l'égalité et la liberté dans l'attribution et le choix du nom (première lecture).; on: Ga…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4351) · bill's areas | marriage and family |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 9 de Mme Ressiguier à l'article premier de la proposition de loi visant à encourager l'usage du contrôle parental sur certa…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4326) | parental rights and education, tier 2 |
-| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | pour | LAREM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

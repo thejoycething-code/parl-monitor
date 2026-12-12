@@ -25,13 +25,13 @@ Group spells, as the source dates them: UMP (25 July 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (192)
+## Votes on our ground (194)
 
-Recorded positions (192): “pour” 140, “contre” 47, “abstention” 5.
-By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 125, “contre” 27, “abstention” 4; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 187 vote(s): with their party's majority 186, against it 1.
+Recorded positions (194): “pour” 142, “contre” 47, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 125, “contre” 27, “abstention” 4; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 16, “pour” 3; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 189 vote(s): with their party's majority 188, against it 1.
 With us or against us, on the 153 recorded vote(s) with a verdict: with us 143, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 433 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7648) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 433 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 431 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7647) · **watched** · their vote meant: to adopt amendment 431 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (32)
+## Committees and groups (33)
 
-- **Committees:** Commission des affaires économiques (Membre, since 19 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 9 December 2026); Commission des affaires économiques (Secrétaire, since 9 December 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 14 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 14 January 2025)** (on our ground: the study group on independent schools); Aéronautique et espace (Membre, since 14 January 2025); Aéronautique et espace (Vice-Président, since 11 February 2025); Alzheimer et maladies neurodégénératives (Membre, since 14 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 14 January 2025); Autisme (Membre, since 14 January 2025); Cancer (Membre, since 14 January 2025); Chasse et pêche (Membre, since 14 January 2025); Commerce, artisanat et métiers d'art (Membre, since 14 January 2025); Condition et bien-être des animaux (Membre, since 14 January 2025); Déserts médicaux et accès aux soins (Membre, since 14 January 2025); Élevage et pastoralisme (Membre, since 14 January 2025); Énergies durables et hydrogène (Membre, since 14 January 2025); Forêt et filière bois (Membre, since 14 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 14 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 27 May 2025); Handicap et inclusion (Membre, since 14 January 2025); Logement et écoconstruction (Membre, since 14 January 2025); Maladie de Lyme (Membre, since 14 January 2025); Montagne (Membre, since 14 January 2025); Polices municipales (Membre, since 14 January 2025); Ruralité (Membre, since 14 January 2025); Santé mentale (Membre, since 14 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 January 2025); Thermalisme (Membre, since 14 January 2025); Tourisme et patrimoine (Membre, since 14 January 2025); Vigne, vin et œnologie (Membre, since 14 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -107,8 +107,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 117 of 274 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2025-02-05 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 10 sitting(s), 2025-03-11 to 2025-04-08.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 9 sitting(s) (1 excused or with a reason given), 2025-02-05 to 2026-11-18.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 5 sitting(s), 2025-09-09 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-01-29 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-01-15 to 2025-07-09.

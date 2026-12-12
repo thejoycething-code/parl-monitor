@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 3 December 2026).
+- Recorded at votes in the store: DR (first 9 October 2024, last 10 December 2026).
 
 ## Votes on our ground (261)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 327 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 98 of 331 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 43 sitting(s), 2025-09-03 to 2025-12-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

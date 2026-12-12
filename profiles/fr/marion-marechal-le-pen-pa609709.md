@@ -22,16 +22,17 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: NI (first 18 July 2012, last 11 October 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1.
+Recorded positions (2): “abstention” 2.
+By area (every vote): abortion: “abstention” 1; assisted dying: “abstention” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Jan 2015 | abstention | NI (at the vote) | [la motion de renvoi en commission de M. Bruno Le Roux de la proposition de loi visant à assurer aux patients le respect de leur choix de fi…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1002) | assisted dying, tier 2 |
+| 21 Jan 2014 | abstention | NI (at the vote) | [l'amendement n° 224 de M. Poisson après l'article 5 quinquies C du projet de loi adopté par le Sénat, pour l'égalité entre les femmes et le…](https://www.assemblee-nationale.fr/dyn/14/scrutins/767) · bill's areas | abortion, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

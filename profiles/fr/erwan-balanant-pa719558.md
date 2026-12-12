@@ -20,22 +20,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (17 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (2 items point the other way)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 21 September 2020); DEM (first 1 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 9 October 2024, last 25 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 21 September 2020); DEM (first 1 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (176)
+## Votes on our ground (190)
 
-Recorded positions (176): “contre” 107, “pour” 64, “abstention” 5.
-By area (every vote): abortion: “pour” 11, “contre” 4; assisted dying: “contre” 51, “pour” 16; conversion practices: “pour” 3; sex-based rights: “pour” 7, “contre” 5; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “contre” 31, “pour” 11, “abstention” 4; religious freedom: “pour” 7, “contre” 5; marriage and family: “contre” 6, “abstention” 1, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 2; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 158, against it 6.
+Recorded positions (190): “contre” 118, “pour” 67, “abstention” 5.
+By area (every vote): abortion: “pour” 11, “contre” 4; assisted dying: “contre” 51, “pour” 16; gender medicine and children: “contre” 1; conversion practices: “pour” 3; sex-based rights: “pour” 7, “contre” 6; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “contre” 40, “pour” 14, “abstention” 4; religious freedom: “pour” 7, “contre” 6; marriage and family: “contre” 7, “abstention” 1, “pour” 1; surrogacy and embryology: “contre” 5, “pour” 2; prostitution and trafficking: “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 178 vote(s): with their party's majority 172, against it 6.
 With us or against us, on the 100 recorded vote(s) with a verdict: with us 18, against us 82 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,11 +65,11 @@ The latest 20:
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 710 de M. Trébuchet et les amendements identiques suivants à l'article 14 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5670) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 1371 de Mme Tabarot et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5668) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (14)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 26 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Rapporteur, since 4 November 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 11 December 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 3 February 2025); Cinéma et production audiovisuelle (Secrétaire, since 14 March 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 3 February 2025); Langues et cultures régionales (Membre, since 3 February 2025); Prisons et conditions carcérales (Membre, since 3 February 2025); Réseaux sociaux (Membre, since 3 February 2025); Spectacle vivant (Membre, since 3 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 3 February 2025).
 - **Other bodies:** Comité chargé de proposer des évolutions de la composition du Conseil économique, social et environnemental (Membre titulaire, since 21 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -86,12 +88,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 105 of 207 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 105 of 210 sitting(s), 2024-07-20 to 2026-12-08.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 32 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 48 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 21 sitting(s) (3 excused or with a reason given), 2024-10-16 to 2026-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 11 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 18 sitting(s), 2024-10-16 to 2026-01-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 11 sitting(s), 2024-11-13 to 2026-11-25.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 0 of 4 sitting(s), 2026-06-23 to 2026-07-06.

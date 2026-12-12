@@ -27,7 +27,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (35)
 
 Recorded positions (35): “pour” 23, “contre” 12.
-By area (every vote): conversion practices: “pour” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 16, “contre” 4; surrogacy and embryology: “contre” 6, “pour” 2.
+By area (every vote): conversion practices: “pour” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 16, “contre” 4; marriage and family: “contre” 1; surrogacy and embryology: “contre” 6, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 33, against it 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -52,7 +52,7 @@ The latest 20:
 | 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 25 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3407) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 21 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3401) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
-| 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
 | 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article 3 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3359) · bill's areas | religious freedom |
 

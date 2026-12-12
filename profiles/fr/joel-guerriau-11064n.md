@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,12 +17,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 11 July 2025).
+- Recorded at votes in the store: UCI (first 18 October 2011, last 4 August 2017); Les Indépendants (first 18 October 2017, last 11 July 2025).
 
-## Votes on our ground (21)
+## Votes on our ground (187)
 
-Recorded positions (21): “nonVotant” 21.
-By area (every vote): abortion: “nonVotant” 5; gender medicine and children: “nonVotant” 4; sex-based rights: “nonVotant” 4; parental rights and education: “nonVotant” 1; religious freedom: “nonVotant” 3; marriage and family: “nonVotant” 4.
+Recorded positions (187): “pour” 77, “contre” 51, “nonVotant” 40, “abstention” 19.
+By area (every vote): abortion: “nonVotant” 13, “pour” 11, “contre” 9, “abstention” 2; assisted dying: “pour” 6, “contre” 3, “nonVotant” 1; gender medicine and children: “nonVotant” 4, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “nonVotant” 7, “contre” 1, “pour” 1; parental rights and education: “nonVotant” 2, “abstention” 1, “contre” 1, “pour” 1; religious freedom: “contre” 6, “abstention” 5, “pour” 5, “nonVotant” 3; marriage and family: “pour” 31, “nonVotant” 7, “contre” 6, “abstention” 5; surrogacy and embryology: “contre” 21, “pour” 15, “abstention” 8, “nonVotant” 3; prostitution and trafficking: “pour” 6, “contre” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 115, against it 10.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,9 +39,10 @@ The latest 20:
 | 20 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'article unique de la proposition de loi visant à interdire un mariage en France lorsque l'un des futurs époux réside de façon irrégul…](https://www.senat.fr/scrutin-public/2024/scr2024-208.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur les amendements identiques n° 2, présenté par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, n° 8,…](https://www.senat.fr/scrutin-public/2024/scr2024-207.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur la motion n° 1, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tend…](https://www.senat.fr/scrutin-public/2024/scr2024-206.html) | marriage and family, tier 2 |
-| 18 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant à a…](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
-| 18 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant…](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
+| 18 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
+| 18 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
 | 18 Feb 2025 | nonVotant | Les Indépendants (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) | religious freedom, tier 1 |
+| 18 Jan 2025 | nonVotant | Les Indépendants (at the vote) | [sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde Ollivier et les membres du groupe Écologiste - Solidarité et Territoires, sur…](https://www.senat.fr/scrutin-public/2024/scr2024-163.html) · bill's areas | parental rights and education, tier 1 |
 | 28 May 2024 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en que…](https://www.senat.fr/scrutin-public/2023/scr2023-204.html) | gender medicine and children, tier 1 |
 | 28 May 2024 | nonVotant | Les Indépendants (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses collègues, n° 8 rectifié, présenté par Mme Véroni…](https://www.senat.fr/scrutin-public/2023/scr2023-203.html) | gender medicine and children, tier 1 |
 | 28 May 2024 | nonVotant | Les Indépendants (at the vote) | [sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, tendant…](https://www.senat.fr/scrutin-public/2023/scr2023-202.html) | gender medicine and children, tier 1 |
@@ -47,9 +50,8 @@ The latest 20:
 | 28 Feb 2024 | nonVotant | Les Indépendants (at the vote) | [sur l'article unique constituant l'ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire…](https://www.senat.fr/scrutin-public/2023/scr2023-136.html) | abortion, tier 1 |
 | 28 Feb 2024 | nonVotant | Les Indépendants (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses collègues, à l'article unique constituant l'ensemble…](https://www.senat.fr/scrutin-public/2023/scr2023-135.html) | abortion, tier 1 |
 | 28 Feb 2024 | nonVotant | Les Indépendants (at the vote) | [sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses collègues, à l'article unique constituant l'ensemble du pr…](https://www.senat.fr/scrutin-public/2023/scr2023-134.html) | abortion, tier 1 |
-| 28 Feb 2024 | nonVotant | Les Indépendants (at the vote) | [sur la motion n° 4, présentée par M. Stéphane Ravier, tendant à opposer la question préalable au projet de loi constitutionnelle relatif à…](https://www.senat.fr/scrutin-public/2023/scr2023-133.html) | abortion, tier 1 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

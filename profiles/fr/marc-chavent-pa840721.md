@@ -19,13 +19,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 1 December 2026).
+- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 9 December 2026).
 
 ## Votes on our ground (323)
 
@@ -86,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 62 of 142 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 144 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission des affaires sociales**: attended 3 of 13 sitting(s) (6 excused or with a reason given), 2026-06-03 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

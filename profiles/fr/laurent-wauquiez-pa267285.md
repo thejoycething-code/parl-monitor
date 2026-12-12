@@ -18,13 +18,13 @@ Group spells, as the source dates them: UMP (5 July 2004 to 19 June 2007); NI (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 5 April 2016); DR (first 22 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 5 April 2016); DR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (26)
 
@@ -118,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 0 of 138 sitting(s) (138 excused or with a reason given), 2024-09-11 to 2026-04-15.
-- **Commission de la défense nationale et des forces armées**: attended 2 of 44 sitting(s) (42 excused or with a reason given), 2025-10-02 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 2 of 45 sitting(s) (43 excused or with a reason given), 2025-10-02 to 2026-12-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-01-14 to 2026-01-14.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2024-07-20 to 2024-07-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2024-10-09.

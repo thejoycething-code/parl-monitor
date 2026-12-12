@@ -20,20 +20,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 1 December 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (110)
 
-Recorded positions (101): “pour” 52, “contre” 46, “abstention” 3.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 35, “pour” 22; conversion practices: “pour” 2; sex-based rights: “pour” 7; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 2; religious freedom: “pour” 2, “abstention” 1, “contre” 1; surrogacy and embryology: “pour” 13, “contre” 6; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 89, against it 3.
+Recorded positions (110): “pour” 58, “contre” 48, “abstention” 4.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 35, “pour” 23; gender medicine and children: “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 8; free speech and civil liberties: “abstention” 3, “pour” 3, “contre” 2; religious freedom: “contre” 3, “pour” 2, “abstention” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 13, “contre” 6; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 98 vote(s): with their party's majority 95, against it 3.
 With us or against us, on the 59 recorded vote(s) with a verdict: with us 8, against us 51 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 24 Feb 2026 | contre | SOC (at the vote) | [l'amendement n° 393 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5701) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | SOC (at the vote) | [l'amendement n° 1587 de Mme Besse à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5700) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 155 of 193 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 156 of 194 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-10-23 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

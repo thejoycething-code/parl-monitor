@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024).
 
-## Votes on our ground (7)
+## Votes on our ground (8)
 
-Recorded positions (7): “pour” 5, “contre” 2.
-By area (every vote): abortion: “pour” 4, “contre” 2; free speech and civil liberties: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (8): “pour” 6, “contre” 2.
+By area (every vote): abortion: “pour” 4, “contre” 2; free speech and civil liberties: “pour” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -36,6 +36,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 Jan 2024 | pour | LFI-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
+| 30 Oct 2023 | pour | LFI-NUPES (at the vote) | [l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19 du projet de loi de financement de la sécurité soc…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2820) · bill's areas · their vote meant: to adopt amendment 305 to the text “l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jun 2023 | pour | LFI-NUPES (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for adopted the whole bill establishing a digital majority and tackling online hate, in the text agreed by the joint committee (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 Nov 2022 | pour | LFI-NUPES (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | pour | LFI-NUPES (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: a Pour vote adopted amendment 231 by M. Balanant and identical amendments, which redraft the whole constitutional bill (read by the free session judge) | abortion, tier 1 |

@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
@@ -28,12 +28,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## Party history
 
-- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 28 May 2019); UDI-I (first 18 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 3 June 2024); LIOT (first 22 October 2024, last 1 December 2026).
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 4 December 2017, last 28 May 2019); UDI-I (first 18 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 3 June 2024); LIOT (first 22 October 2024, last 9 December 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (77)
 
-Recorded positions (71): “pour” 34, “contre” 19, “abstention” 18.
-By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 24, “abstention” 15, “contre” 13; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “abstention” 2, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (77): “pour” 35, “abstention” 21, “contre” 21.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 24, “abstention” 15, “contre” 13; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “abstention” 2, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 1; prostitution and trafficking: “abstention” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 45, against it 4.
 With us or against us, on the 35 recorded vote(s) with a verdict: with us 19, against us 16 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -62,7 +62,7 @@ The latest 20:
 | 17 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 56 de Mme Dogor-Such à l'article 4 bis de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5457) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 26 de M. Hetzel et l'amendement identique suivant à l'article 4 bis de la proposition de loi visant à garantir l'égal accès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5456) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 
@@ -74,9 +74,9 @@ The latest 20:
 | 20 Sep 2022 | [Permettre au congé parental d’éducation d'ouvrir des droits à la retraite anticipée pour carrière longue](https://www.assemblee-nationale.fr/dyn/16/dossiers/conge_parental_carriere_longue) | DLR5L16N46226 | first author (initiator of the dossier) | marriage and family |
 | 28 Jul 2020 | [Congé parental d’éducation et droits à la retraite anticipée pour carrière longue](https://www.assemblee-nationale.fr/dyn/15/dossiers/cpe_retraite_anticipee) | DLR5L15N40168 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (28)
+## Committees and groups (30)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 15 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 15 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Membre titulaire, since 7 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Rapporteur, since 8 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 7 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 7 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Commerce, artisanat et métiers d'art (Membre, since 17 January 2025); Commerce, artisanat et métiers d'art (Vice-Président, since 5 March 2025); Condition et bien-être des animaux (Membre, since 21 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 29 January 2025); Groupe d’études à vocation internationale Corée du Nord (Vice-Président, since 7 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 18 March 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 19 March 2025); Maladie de Lyme (Membre, since 11 February 2025); Montagne (Membre, since 17 January 2025); Montagne (Vice-Président, since 13 February 2025); Prisons et conditions carcérales (Membre, since 17 January 2025); Ruralité (Membre, since 17 January 2025); Ruralité (Secrétaire, since 26 March 2025); Santé mentale (Membre, since 17 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 17 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Vice-Président, since 4 March 2025); Thermalisme (Membre, since 18 April 2025); Tourisme et patrimoine (Membre, since 17 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026); Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Rapporteur, since 21 July 2026).
@@ -106,9 +106,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 25 of 108 sitting(s) (2 excused or with a reason given), 2024-10-01 to 2026-06-24.
 - **Commission des affaires étrangères**: attended 24 of 75 sitting(s) (41 excused or with a reason given), 2025-10-02 to 2026-10-14.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 40 sitting(s) (25 excused or with a reason given), 2025-04-09 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 42 sitting(s) (27 excused or with a reason given), 2025-04-09 to 2026-12-09.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 26 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 22 of 22 sitting(s), 2026-07-21 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 23 of 23 sitting(s), 2026-07-21 to 2026-12-08.
 - **Commission des affaires sociales**: attended 17 of 21 sitting(s), 2025-01-22 to 2026-10-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 19 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
@@ -116,7 +116,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s) (1 excused or with a reason given), 2025-05-13 to 2026-06-03.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-06-10.
-- 3 more body(ies) in the store.
+- 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

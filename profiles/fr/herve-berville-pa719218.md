@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 21 July 2026).
 
-## Votes on our ground (55)
+## Votes on our ground (60)
 
-Recorded positions (55): “contre” 31, “pour” 21, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “abstention” 3, “pour” 2, “contre” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4; religious freedom: “contre” 8, “pour” 6; marriage and family: “contre” 7; surrogacy and embryology: “contre” 8, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 49, against it 3.
+Recorded positions (60): “contre” 35, “pour” 22, “abstention” 3.
+By area (every vote): abortion: “contre” 1; assisted dying: “abstention” 3, “pour” 2, “contre” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 5; religious freedom: “contre” 9, “pour” 6; marriage and family: “contre” 8; surrogacy and embryology: “contre” 10, “pour” 6; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 54, against it 3.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 6, against us 9 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 6 May 2025 | contre | EPR (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No was a vote against adopting amendment 22 to the resolution calling for Boualem Sansal's immediate and unconditional release (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | pour | EPR (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes was a vote to adopt amendment 16 by M. Bouyx to the European resolution calling for Boualem Sansal's immediate and unconditional release (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -18,14 +18,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 13 November 2025, last 3 December 2026).
+- Recorded at votes in the store: EPR (first 13 November 2025, last 10 December 2026).
 
 ## Votes on our ground (141)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Commission des affaires culturelles et de l'éducation**: attended 19 of 32 sitting(s), 2026-05-19 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 21 of 36 sitting(s), 2026-05-19 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 32 sitting(s), 2025-11-19 to 2026-05-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 17 sitting(s), 2026-04-01 to 2026-11-23.
 - **Commission des affaires sociales**: attended 5 of 6 sitting(s), 2026-02-04 to 2026-11-25.

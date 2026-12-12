@@ -18,13 +18,14 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 3 December 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 9 December 2026).
 
 ## Votes on our ground (143)
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 10 November 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 9 December 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Condition et bien-être des animaux (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 15 January 2025); Maladie de Lyme (Membre, since 18 February 2025); Maladie de Lyme (Secrétaire, since 4 March 2025); Montagne (Membre, since 10 December 2025); Ruralité (Membre, since 15 January 2025); Santé mentale (Membre, since 15 January 2025); Santé mentale (Secrétaire, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -89,8 +90,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 68 of 150 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-05-13.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 32 of 47 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-12-03.
-- **Commission des affaires économiques**: attended 22 of 30 sitting(s), 2024-11-20 to 2026-11-04.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 33 of 49 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-12-10.
+- **Commission des affaires économiques**: attended 24 of 32 sitting(s), 2024-11-20 to 2026-12-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 6 sitting(s), 2025-02-12 to 2026-11-09.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-02-05 to 2026-05-20.

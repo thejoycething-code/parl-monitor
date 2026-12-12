@@ -24,41 +24,41 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); EPR (
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 1 October 2026, last 24 November 2026).
+- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 1 October 2026, last 9 December 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (85)
 
-Recorded positions (81): “contre” 63, “pour” 18.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 62, “pour” 14; marriage and family: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 79, against it 2.
+Recorded positions (85): “contre” 66, “pour” 19.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 62, “pour” 14; free speech and civil liberties: “contre” 3; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 83, against it 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 825 de M. Juvin à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4087) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 825 de M. Juvin à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4087) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 252 de M. Hetzel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4086) | assisted dying, tier 2 |
 | 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 156 de M. Hetzel et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4085) | assisted dying, tier 2 |
-| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) | assisted dying, tier 2 |
-| 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4083) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 1246 de Mme Petel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4082) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2204 de Mme Battistel et l'amendement identique suivant à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4070) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 76 de M. Bazin et les amendements identiques suivants de suppression de l'article 6 du projet de loi relatif à l'accompagne…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4069) | assisted dying, tier 2 |
-| 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4083) · their vote meant: to adopt amendment 1321 to the text “l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 1246 de Mme Petel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4082) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2204 de Mme Battistel et l'amendement identique suivant à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4070) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 76 de M. Bazin et les amendements identiques suivants de suppression de l'article 6 du projet de loi relatif à l'accompagne…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4069) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) · their vote meant: to adopt amendment 3308 to the text “l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Jun 2024 | pour | RE (at the vote) | [l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4067) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 147 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4065) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2379 de Mme Genevard à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4064) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2853 de Mme Gatel à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4063) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 147 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4065) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2379 de Mme Genevard à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4064) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, organ donation, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2853 de Mme Gatel à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4063) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 3336 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4060) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 140 de M. Hetzel et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4059) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 385 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4058) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 3337 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4057) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 3337 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4057) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 8 of 38 sitting(s) (5 excused or with a reason given), 2026-09-08 to 2026-12-02.
+- **Commission des affaires sociales**: attended 9 of 40 sitting(s) (5 excused or with a reason given), 2026-09-08 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-10-13 to 2026-10-13.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

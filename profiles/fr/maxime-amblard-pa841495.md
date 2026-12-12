@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 3 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (108)
 
@@ -119,9 +119,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 94 of 298 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 96 of 300 sitting(s), 2024-07-20 to 2026-12-08.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 7 of 39 sitting(s), 2024-10-03 to 2026-12-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 7 of 37 sitting(s), 2024-10-03 to 2026-12-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 2 of 2 sitting(s), 2025-03-12 to 2025-03-12.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.

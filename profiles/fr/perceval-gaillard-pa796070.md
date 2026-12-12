@@ -27,7 +27,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (564)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 5 of 176 sitting(s) (165 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 5 of 177 sitting(s) (166 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 1 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Délégation aux outre-mer**: attended 4 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2026-11-09.

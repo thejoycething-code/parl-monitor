@@ -21,13 +21,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 25 September 2023, last 5 June 2024); EPR (first 5 May 2026, last 24 November 2026).
+- Recorded at votes in the store: RE (first 25 September 2023, last 5 June 2024); EPR (first 5 May 2026, last 9 December 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (15)
 
-Recorded positions (10): “pour” 7, “contre” 2, “abstention” 1.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (15): “pour” 9, “contre” 5, “abstention” 1.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 13, against it 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -43,12 +43,17 @@ Every vote:
 | 30 Jun 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 117, tabled by M. Tesson, leaving article 4 of the bill as it stood (read by the free session judge) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: voting Yes adopted the Government's amendment 184 to article 3 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
+| 20 Mar 2024 | contre | RE (at the vote) | [l'amendement n° 55 de Mme Morel à l'article 4 A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à améliorer l'…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3558) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
+| 5 Oct 2023 | pour | RE (at the vote) | [l'amendement n° 914 de M. Alfandari après l'article 4 AC du projet de loi visant à sécuriser et réguler l'espace numérique (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2689) · bill's areas · their vote meant: to adopt amendment 914 to the text “Projet de loi visant à sécuriser et réguler l’espace numérique” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 5 Oct 2023 | contre | RE (at the vote) | [l'amendement n° 286 de M. Lopez-Liguori à l'article 2 du projet de loi visant à sécuriser et réguler l'espace numérique (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2671) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 4 Oct 2023 | contre | RE (at the vote) | [l'amendement n° 376 de M. Kerbrat à l'article premier du projet de loi visant à sécuriser et réguler l'espace numérique (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2647) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 4 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 72 de M. Taché et l'amendement identique suivant à l'article premier du projet de loi visant à sécuriser et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2645) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 72 (to delete the provision) to the text “Projet de loi visant à sécuriser et réguler l’espace numérique” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (6)
+## Committees and groups (12)
 
 - **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 17 September 2026).
-- **Cross-party groups:** Condition et bien-être des animaux (Membre, since 21 September 2026).
+- **Cross-party groups:** Antisémitisme (Membre, since 9 December 2026); Condition et bien-être des animaux (Membre, since 21 September 2026); Handicap et inclusion (Membre, since 9 December 2026); Polices municipales (Membre, since 9 December 2026); Spectacle vivant (Membre, since 9 December 2026); Vigne, vin et œnologie (Membre, since 9 December 2026); Villes et banlieues (Membre, since 9 December 2026).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 15 July 2026).
 
@@ -56,7 +61,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 12 of 49 sitting(s), 2026-04-28 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 13 of 53 sitting(s), 2026-04-28 to 2026-12-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 10 sitting(s), 2026-06-23 to 2026-07-15.

@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); MODEM (first 16 September 2020, last 22 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 12 July 2022, last 29 May 2024); DEM (first 9 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 September 2020); MODEM (first 16 September 2020, last 22 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 12 July 2022, last 29 May 2024); DEM (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (329)
+## Votes on our ground (343)
 
-Recorded positions (329): “contre” 189, “pour” 87, “nonVotant” 46, “abstention” 7.
-By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “contre” 166, “pour” 51, “nonVotant” 46, “abstention” 3; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 6, “contre” 3, “abstention” 1; religious freedom: “pour” 14, “contre” 11, “abstention” 1; surrogacy and embryology: “contre” 6, “pour” 6; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 265, against it 10.
+Recorded positions (343): “contre” 199, “pour” 91, “nonVotant” 46, “abstention” 7.
+By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “contre” 166, “pour” 51, “nonVotant” 46, “abstention” 3; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 11, “pour” 9, “abstention” 1; religious freedom: “pour” 15, “contre” 12, “abstention” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 6, “pour” 6; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 289 vote(s): with their party's majority 278, against it 11.
 With us or against us, on the 199 recorded vote(s) with a verdict: with us 43, against us 156 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 397 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7515) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 178 de M. Le Fur et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7464) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-309 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+323 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 3 December 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission de la défense nationale et des forces armées (Membre, since 11 December 2026).
 - **Cross-party groups:** Chasse et pêche (Co-Président, since 28 January 2025); Chasse et pêche (Membre, since 3 January 2025); Cheval (Membre, since 3 January 2025); Cheval (Vice-Président, since 12 February 2025); Commerce, artisanat et métiers d'art (Membre, since 16 January 2025); Condition et bien-être des animaux (Membre, since 3 January 2025); Filière brassicole (Membre, since 3 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 3 January 2025); Littoral (Membre, since 3 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 3 January 2025); Ruralité (Membre, since 3 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 3 January 2025); Tourisme et patrimoine (Membre, since 3 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 16 January 2025).
 - **Delegations:** Délégation chargée de la communication et de la presse (Membre, since 10 December 2025); Délégation chargée de la communication et de la presse (Président, since 10 December 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 72 of 180 sitting(s) (52 excused or with a reason given), 2024-09-18 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 73 of 181 sitting(s) (52 excused or with a reason given), 2024-09-18 to 2026-12-09.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-10-22.

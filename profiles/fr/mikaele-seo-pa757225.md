@@ -19,13 +19,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 21 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 24 November 2026).
+- Recorded at votes in the store: RE (first 21 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 10 December 2026).
 
 ## Votes on our ground (12)
 
@@ -71,7 +71,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 11 of 184 sitting(s) (171 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 11 of 185 sitting(s) (172 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 4 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 3 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s) (8 excused or with a reason given), 2025-05-07 to 2025-05-21.

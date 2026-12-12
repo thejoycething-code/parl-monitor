@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: NI (first 4 July 2017, last 13 April 2021).
 
-## Votes on our ground (10)
+## Votes on our ground (13)
 
-Recorded positions (10): “pour” 6, “abstention” 3, “contre” 1.
-By area (every vote): sex-based rights: “pour” 3; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “abstention” 1; surrogacy and embryology: “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (13): “pour” 9, “abstention” 3, “contre” 1.
+By area (every vote): sex-based rights: “pour” 3; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “abstention” 1, “pour” 1; surrogacy and embryology: “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 
@@ -42,6 +42,9 @@ Every vote:
 | 3 Jul 2019 | pour | NI (at the vote) | [l'amendement n° 25 de M. Habib à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2028) · bill's areas | free speech and civil liberties |
 | 3 Jul 2019 | pour | NI (at the vote) | [l'amendement n° 359 de M. Pupponi à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (première lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2027) · bill's areas | free speech and civil liberties |
 | 3 Jul 2019 | pour | NI (at the vote) | [l'amendement n° 131 (rect.) de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2026) · bill's areas | free speech and civil liberties |
+| 12 Feb 2019 | pour | NI (at the vote) | [l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école de la confiance (première lecture).; on: Ecole de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1670) · bill's areas · their vote meant: to adopt amendment 103 to the text “l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 11 Jul 2018 | pour | NI (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: to adopt amendment 907 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Jun 2018 | pour | NI (at the vote) | [l'amendement n° 6 de Mme Le Pen et les amendements identiques suivants à l'article premier de la proposition de loi relative à la lutte con…](https://www.assemblee-nationale.fr/dyn/15/scrutins/847) · bill's areas · their vote meant: to adopt amendment 6 to the text “Lutte contre la manipulation de l'information” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

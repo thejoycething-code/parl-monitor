@@ -22,19 +22,21 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: GDR (first 17 September 2013, last 8 November 2016); GDR (first 4 July 2017, last 18 June 2020).
 
-## Votes on our ground (3)
+## Votes on our ground (5)
 
-Recorded positions (3): “pour” 2, “abstention” 1.
-By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (5): “pour” 4, “abstention” 1.
+By area (every vote): assisted dying: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Oct 2019 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | pour | GDR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 15 Oct 2019 | pour | GDR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Pour meant approving the whole bioethics bill at its first reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | abstention | GDR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 11 Jul 2018 | pour | GDR (at the vote) | [l'amendement n° 1116 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, re…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1019) · bill's areas · their vote meant: to adopt amendment 1116 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 11 Jul 2018 | pour | GDR (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: to adopt amendment 907 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

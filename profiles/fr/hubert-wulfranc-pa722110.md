@@ -16,18 +16,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 2 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: GDR (first 4 July 2017, last 16 February 2022); GDR-NUPES (first 19 July 2022, last 4 March 2024).
 
-## Votes on our ground (37)
+## Votes on our ground (38)
 
-Recorded positions (37): “pour” 23, “abstention” 7, “contre” 7.
-By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “abstention” 4, “contre” 3; surrogacy and embryology: “pour” 7, “contre” 2, “abstention” 1.
+Recorded positions (38): “pour” 23, “abstention” 8, “contre” 7.
+By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “pour” 6, “abstention” 4, “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 7, “contre” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -52,11 +52,11 @@ The latest 20:
 | 11 Feb 2021 | abstention | GDR (at the vote) | [l'article 20 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3393) · bill's areas | religious freedom |
 | 11 Feb 2021 | contre | GDR (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | GDR (at the vote) | [l'article 19 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3390) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | GDR (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | GDR (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | GDR (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | contre | GDR (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

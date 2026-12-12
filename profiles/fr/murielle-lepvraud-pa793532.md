@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
@@ -29,13 +29,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (472)
+## Votes on our ground (475)
 
-Recorded positions (472): “contre” 333, “pour” 129, “abstention” 10.
-By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 326, “pour” 101, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 461, against it 0.
+Recorded positions (475): “contre” 333, “pour” 132, “abstention” 10.
+By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 326, “pour” 101, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 464 vote(s): with their party's majority 464, against it 0.
 With us or against us, on the 392 recorded vote(s) with a verdict: with us 40, against us 352 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,7 @@ The latest 20:
 | 24 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1058 de M. Pilato à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7547) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1058 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1057 de M. Pilato à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7546) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1057 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-452 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+455 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 
@@ -88,10 +88,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 90 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 49 of 92 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-12-10.
 - **Commission de la défense nationale et des forces armées**: attended 34 of 70 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 16 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 4 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 10 of 13 sitting(s), 2025-04-30 to 2026-10-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-09-25 to 2025-11-07.
 - **Commission des affaires économiques**: attended 6 of 6 sitting(s), 2024-12-11 to 2026-04-01.

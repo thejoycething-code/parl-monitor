@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (3 items)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 6 June 2024); DR (first 15 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 6 June 2024); DR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (83)
+## Votes on our ground (85)
 
-Recorded positions (83): “pour” 43, “contre” 27, “abstention” 13.
-By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “pour” 33, “abstention” 13, “contre” 13; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 64, against it 4.
+Recorded positions (85): “pour” 45, “contre” 27, “abstention” 13.
+By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “pour” 33, “abstention” 13, “contre” 13; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 66, against it 4.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 20, against us 11 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 17 Feb 2026 | pour | DR (at the vote) | [l'article 8 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5475) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 8 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | abstention | DR (at the vote) | [l'amendement n° 92 de M. Clouet à l'article 8 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5474) · **watched** | assisted dying, tier 2 |
 
-63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 67 of 148 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 68 of 150 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **PO847238**: attended 3 of 3 sitting(s), 2024-10-09 to 2024-12-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-01-22 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-01-14 to 2026-01-14.

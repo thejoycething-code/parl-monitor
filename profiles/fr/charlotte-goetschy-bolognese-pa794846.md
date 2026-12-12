@@ -24,11 +24,11 @@ Group spells, as the source dates them: RE (5 August 2022 to 11 February 2024).
 
 - Recorded at votes in the store: RE (first 3 October 2022, last 6 February 2024).
 
-## Votes on our ground (10)
+## Votes on our ground (12)
 
-Recorded positions (10): “contre” 5, “pour” 5.
-By area (every vote): abortion: “contre” 2, “pour” 1; sex-based rights: “contre” 3, “pour” 3; marriage and family: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+Recorded positions (12): “pour” 7, “contre” 5.
+By area (every vote): abortion: “contre” 2, “pour” 1; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -38,6 +38,8 @@ Every vote:
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 24 Jan 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting against those deletion amendments, so the single article enshrining the freedom to resort to abortion would stay in the bill (read by the free session judge) | abortion, tier 1 |
 | 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 11 Oct 2023 | pour | RE (at the vote) | [l'amendement n° 930 de Mme Carel et les amendements identiques suivants à l'article 5 du projet de loi visant à sécuriser et réguler l'espa…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2726) · bill's areas · their vote meant: to adopt amendment 930 to the text “Projet de loi visant à sécuriser et réguler l’espace numérique” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Mar 2023 | pour | RE (at the vote) | [l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à étendre le champ d'application de la peine complémentai…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1127) · bill's areas · their vote meant: to adopt amendment 4 to the text “l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Jan 2023 | pour | RE (at the vote) | [l'ensemble de la proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/16/scrutins/837) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | RE (at the vote) | [l'article 2 de la proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales et intrafamiliales (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/836) | sex-based rights, tier 2 |
 | 16 Jan 2023 | contre | RE (at the vote) | [l'amendement n° 13 de Mme Rousseau après l'article premier de la proposition de loi créant une aide universelle d'urgence pour les victimes…](https://www.assemblee-nationale.fr/dyn/16/scrutins/835) | sex-based rights, tier 2 |

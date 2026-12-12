@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 3 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (428)
+## Votes on our ground (429)
 
-Recorded positions (428): “pour” 330, “contre” 90, “abstention” 8.
-By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 311, “contre” 59, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 4; religious freedom: “contre” 2; marriage and family: “contre” 27, “pour” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 420 vote(s): with their party's majority 416, against it 4.
+Recorded positions (429): “pour” 331, “contre” 90, “abstention” 8.
+By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 311, “contre” 59, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 5; religious freedom: “contre” 2; marriage and family: “contre” 27, “pour” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 421 vote(s): with their party's majority 417, against it 4.
 With us or against us, on the 318 recorded vote(s) with a verdict: with us 304, against us 14 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,11 +61,11 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 902 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7637) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 902 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 426 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7636) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 426 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+409 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (6)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre suppléant, since 3 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 21 January 2025); Handicap et inclusion (Membre, since 21 January 2025).
 - **Other bodies:** Comité de bassin Artois-Picardie (Membre titulaire, since 21 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 57 of 219 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 58 of 223 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 2 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.

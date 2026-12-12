@@ -19,12 +19,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 12 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (1052)
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre titulaire, since 19 November 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (Membre titulaire, since 7 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Déserts médicaux et accès aux soins (Membre, since 18 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 27 March 2025); Gens du voyage (Membre, since 23 January 2025); Jeu vidéo (Membre, since 23 January 2025); Maladie de Lyme (Membre, since 29 January 2025); Maladie de Lyme (Vice-Président, since 4 March 2025); Maladies rares (Membre, since 23 January 2025); Maladies rares (Président, since 28 January 2025); Vigne, vin et œnologie (Membre, since 14 April 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
@@ -83,19 +84,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 172 of 320 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 174 of 324 sitting(s), 2024-07-20 to 2026-12-11.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 5 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 4 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 8 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 22 sitting(s), 2026-07-21 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 23 sitting(s), 2026-07-21 to 2026-12-08.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2025-06-04 to 2026-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2025-07-09 to 2026-11-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- 6 more body(ies) in the store.
+- 7 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

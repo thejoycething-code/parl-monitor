@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 29 June 2021); AGIR-E (first 20 July 2021, last 24 February 2022).
 
-## Votes on our ground (63)
+## Votes on our ground (67)
 
-Recorded positions (63): “pour” 37, “contre” 26.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 7, “pour” 3; parental rights and education: “pour” 5; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 4, “contre” 2; marriage and family: “pour” 3; surrogacy and embryology: “pour” 16, “contre” 14.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 50, against it 8.
+Recorded positions (67): “pour” 38, “contre” 29.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 2; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 8, “pour” 3; parental rights and education: “pour” 5; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 4, “contre” 3; marriage and family: “pour” 3, “contre” 1; surrogacy and embryology: “pour” 16, “contre” 14; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 54, against it 8.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,13 @@ The latest 20:
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 28 Jun 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Valérie Rabault, du projet de loi confortant le respect des principes de la République (nouve…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3853) · bill's areas | religious freedom |
 | 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
+| 15 Mar 2021 | pour | LAREM (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
-| 1 Feb 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (pre…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3344) · bill's areas | religious freedom |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: FI (first 4 July 2017, last 13 January 2022).
 
-## Votes on our ground (81)
+## Votes on our ground (85)
 
-Recorded positions (81): “pour” 39, “contre” 35, “abstention” 7.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 2, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 31, “pour” 24, “abstention” 7; surrogacy and embryology: “pour” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
+Recorded positions (85): “pour” 43, “contre” 35, “abstention” 7.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 2, “pour” 2; gender medicine and children: “contre” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “abstention” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 31, “pour” 26, “abstention” 7; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -36,13 +36,13 @@ The latest 20:
 | 2 Dec 2021 | pour | FI (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) · their vote meant: voting Yes supported the resolution aimed at fighting the trivialisation of hate speech in public debate (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 23 Jul 2021 | contre | FI (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (lecture définitive).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3945) · bill's areas | religious freedom |
 | 23 Jul 2021 | pour | FI (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
-| 30 Jun 2021 | abstention | FI (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
+| 30 Jun 2021 | abstention | FI (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | parental rights and education, religious freedom, tier 1 |
 | 30 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
 | 30 Jun 2021 | pour | FI (at the vote) | [l'amendement de suppression n° 21 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3862) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | contre | FI (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | pour | FI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 28 Jun 2021 | pour | FI (at the vote) | [la motion de rejet préalable, déposée par Mme Valérie Rabault, du projet de loi confortant le respect des principes de la République (nouve…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3853) · bill's areas | religious freedom |
 | 9 Jun 2021 | pour | FI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: voting Pour adopted the bioethics bill as a whole on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
@@ -52,9 +52,9 @@ The latest 20:
 | 9 Jun 2021 | pour | FI (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: voting Pour adopted article 14 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | FI (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3803) · their vote meant: voting Pour adopted article 4 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | FI (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | FI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | FI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 25 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (379)
+## Votes on our ground (386)
 
-Recorded positions (379): “contre” 267, “pour” 102, “abstention” 10.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 27, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 364 vote(s): with their party's majority 349, against it 15.
+Recorded positions (386): “contre” 272, “pour” 104, “abstention” 10.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 9, “abstention” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 371 vote(s): with their party's majority 355, against it 16.
 With us or against us, on the 260 recorded vote(s) with a verdict: with us 50, against us 210 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-359 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 80 of 202 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 84 of 206 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s) (1 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 12 of 44 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 11 sitting(s), 2025-06-18 to 2026-10-29.

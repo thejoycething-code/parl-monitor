@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 3 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (396)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 87 of 156 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-05-13.
-- **Commission des affaires économiques**: attended 30 of 83 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-12-02.
+- **Commission des affaires économiques**: attended 32 of 85 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-12-08.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 21 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-10-22 to 2024-11-05.

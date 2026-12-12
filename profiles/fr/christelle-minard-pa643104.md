@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (8 July 2025 to 24 July 2025); DR (25
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 63 of 157 sitting(s) (26 excused or with a reason given), 2025-10-02 to 2026-12-02.
+- **Commission des affaires économiques**: attended 65 of 159 sitting(s) (26 excused or with a reason given), 2025-10-02 to 2026-12-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2025-10-22 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2025-09-24 to 2025-09-24.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-01-14 to 2026-04-28.

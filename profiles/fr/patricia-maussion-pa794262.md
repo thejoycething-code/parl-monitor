@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (27 April 2026 to 28 April 2026); Dem
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 4 May 2026, last 3 December 2026).
+- Recorded at votes in the store: DEM (first 4 May 2026, last 10 December 2026).
 
 ## Votes on our ground (41)
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 86 sitting(s) (1 excused or with a reason given), 2026-04-28 to 2026-12-02.
+- **Commission des affaires économiques**: attended 52 of 88 sitting(s) (1 excused or with a reason given), 2026-04-28 to 2026-12-08.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.

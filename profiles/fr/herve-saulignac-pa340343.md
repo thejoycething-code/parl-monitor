@@ -20,7 +20,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (4 items)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
@@ -30,13 +30,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 8 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 8 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (353)
+## Votes on our ground (361)
 
-Recorded positions (353): “contre” 226, “pour” 114, “abstention” 13.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 200, “pour” 40, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 7; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 3, “pour” 2; religious freedom: “pour” 12, “abstention” 5, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “pour” 48, “contre” 15, “abstention” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 308 vote(s): with their party's majority 302, against it 6.
+Recorded positions (361): “contre” 232, “pour” 116, “abstention” 13.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 200, “pour” 40, “abstention” 4; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 8, “abstention” 3, “pour” 3; religious freedom: “pour” 12, “abstention” 5, “contre” 5; marriage and family: “pour” 6, “contre” 2; surrogacy and embryology: “pour” 48, “contre” 15, “abstention” 1; prostitution and trafficking: “contre” 3, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 314 vote(s): with their party's majority 308, against it 6.
 With us or against us, on the 230 recorded vote(s) with a verdict: with us 15, against us 215 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,7 +64,7 @@ The latest 20:
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1203 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7779) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1376 de M. de Lépinau à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7778) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+341 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 117 of 207 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 117 of 209 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 15 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.

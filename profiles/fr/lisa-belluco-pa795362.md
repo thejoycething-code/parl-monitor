@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 28 May 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 28 May 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (80)
+## Votes on our ground (82)
 
-Recorded positions (80): “pour” 59, “contre” 20, “abstention” 1.
-By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 4, “pour” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 32, “contre” 8, “abstention” 1; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 6, “contre” 4; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 72, against it 7.
+Recorded positions (82): “pour” 59, “contre” 22, “abstention” 1.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 4, “pour” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 32, “contre” 9, “abstention” 1; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 6, “contre” 4; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 73, against it 7.
 With us or against us, on the 35 recorded vote(s) with a verdict: with us 22, against us 13 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 14 de M. Arenas et les amendements identiques suivants de rétablissement de l'article 3 (supprimé) de la proposition de loi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5178) · **watched** · their vote meant: to adopt amendment 14 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5177) · **watched** · their vote meant: to adopt amendment 80 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 126 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 128 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission des affaires économiques**: attended 16 of 28 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-11-25.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.

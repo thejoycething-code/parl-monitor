@@ -23,18 +23,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 18 July 2022, last 3 June 2024); RN (first 9 October 2024, last 2 December 2026).
+- Recorded at votes in the store: RN (first 18 July 2022, last 3 June 2024); RN (first 9 October 2024, last 9 December 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (116)
 
-Recorded positions (115): “pour” 71, “abstention” 23, “contre” 21.
-By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 65, “abstention” 17, “contre” 17; marriage and family: “contre” 2; surrogacy and embryology: “abstention” 4, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 77, against it 15.
-With us or against us, on the 47 recorded vote(s) with a verdict: with us 27, against us 20 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (116): “pour” 72, “abstention” 23, “contre” 21.
+By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 65, “abstention” 17, “contre” 17; free speech and civil liberties: “pour” 1; marriage and family: “contre” 2; surrogacy and embryology: “abstention” 4, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 78, against it 15.
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 28, against us 20 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,7 +43,7 @@ The latest 20:
 |---|---|---|---|---|
 | 2 Dec 2026 | pour | RN (at the vote) | [l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10277) · their vote meant: to adopt amendment 32 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | RN (at the vote) | [l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10276) | surrogacy and embryology, tier 1 |
-| 2 Dec 2026 | pour | RN (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · their vote meant: to adopt amendment 129 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | RN (at the vote) | [l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10275) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 129 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | RN (at the vote) | [l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10274) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | RN (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | abstention | RN (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) | surrogacy and embryology, tier 1 |
@@ -61,7 +62,7 @@ The latest 20:
 | 25 Feb 2026 | pour | RN (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | RN (at the vote) | [l'article 13 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5662) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt article 13 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -94,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 49 of 136 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-04-01.
-- **Commission des affaires économiques**: attended 26 of 96 sitting(s) (16 excused or with a reason given), 2025-05-21 to 2026-12-02.
+- **Commission des affaires économiques**: attended 27 of 98 sitting(s) (16 excused or with a reason given), 2025-05-21 to 2026-12-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2025-03-25 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-12-09 to 2025-12-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

@@ -18,16 +18,16 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (441)
 
@@ -88,10 +88,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 185 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 86 of 186 sitting(s), 2024-07-20 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-31 to 2026-05-26.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s), 2024-10-24 to 2026-06-10.
-- **Commission des affaires européennes**: attended 4 of 4 sitting(s), 2025-07-02 to 2026-06-17.
+- **Commission des affaires européennes**: attended 5 of 5 sitting(s), 2025-07-02 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2024-11-13 to 2024-11-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-12-17 to 2025-12-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

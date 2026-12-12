@@ -17,13 +17,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 23 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 3 December 2026).
+- Recorded at votes in the store: UDR (first 23 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 9 December 2026).
 
 ## Votes on our ground (620)
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires sociales**: attended 43 of 121 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 22 of 107 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 22 of 109 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-09.
 - **PO847238**: attended 0 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

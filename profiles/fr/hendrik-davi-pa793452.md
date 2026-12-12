@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -29,13 +29,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (278)
+## Votes on our ground (285)
 
-Recorded positions (278): “contre” 144, “pour” 133, “abstention” 1.
-By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 133, “pour” 69, “abstention” 1; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 24, “contre” 5; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 15; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 272, against it 3.
+Recorded positions (285): “contre” 145, “pour” 138, “abstention” 2.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 133, “pour” 69, “abstention” 1; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 29, “contre” 6, “abstention” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 15; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 281 vote(s): with their party's majority 278, against it 3.
 With us or against us, on the 185 recorded vote(s) with a verdict: with us 44, against us 141 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,7 @@ The latest 20:
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 560 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5697) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-258 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+265 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 129 of 222 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-01.
+- **Commission des affaires sociales**: attended 130 of 224 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s), 2024-10-03 to 2026-11-10.

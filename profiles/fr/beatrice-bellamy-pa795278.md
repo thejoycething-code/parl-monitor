@@ -28,11 +28,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - Recorded at votes in the store: HOR (first 12 July 2022, last 28 May 2024); HOR (first 9 October 2024, last 22 May 2026).
 
-## Votes on our ground (96)
+## Votes on our ground (98)
 
-Recorded positions (96): “contre” 74, “pour” 21, “abstention” 1.
-By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 7, “contre” 4; free speech and civil liberties: “contre” 31, “pour” 7; marriage and family: “contre” 37, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 90, against it 4.
+Recorded positions (98): “contre” 76, “pour” 21, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 7, “contre” 4; free speech and civil liberties: “contre” 33, “pour” 7; marriage and family: “contre” 37, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 92, against it 4.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 17, against us 23 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 74 de M. Iordanoff après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5172) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 68 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5171) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

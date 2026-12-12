@@ -35,13 +35,13 @@ Life
 
 What: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi en commission au fond (last recorded event: 2026-12-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 90 with us, 188 against, 296 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation (DLR5L17N55079)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Renvoi en commission au fond (2026-12-03)
 - Next date: none published
-- 5CA summary: 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
+- 5CA summary: 90 with us, 188 against, 296 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 545; allies (++): 9; firm opponents (--): 20, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 544; allies (++): 10; firm opponents (--): 20, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 545; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 63 with us, 72 against, 439 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 90 with us, 188 against, 296 undecided or with no record (Assemblée nationale).
 2. **Earlier votes:** 2026-12-02 'l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire de...' (Pour 99, Contre 27, Abst. 4); 2026-12-02 'l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneu...' (Pour 99, Contre 23, Abst. 3); 2026-12-02 'l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneup...' (Pour 121, Contre 26, Abst. 8)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x9  + x54  0 x439  - x52  -- x20. Targets (Y): 545. The sheet is beside this file: fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x10  + x80  0 x296  - x168  -- x20. Targets (Y): 544. The sheet is beside this file: fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -169,21 +169,21 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55079`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55079 --by NAME`.
 - Readings of this bill's watched or tier-1 votes: 14 on file, 0 confirmed, 14 waiting.
-  - `an-17-10272` 2026-12-02 l'amendement n° 6 de M. Potier et les amendements identiques suivants de supp...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10273` 2026-12-02 l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10274` 2026-12-02 l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi a...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10275` 2026-12-02 l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10276` 2026-12-02 l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10277` 2026-12-02 l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'art...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10278` 2026-12-02 l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10279` 2026-12-02 l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10280` 2026-12-02 l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi a...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10281` 2026-12-02 l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10282` 2026-12-02 l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article...: no entry yet (drafted on Sunday's 5CA step)
-  - `an-17-10283` 2026-12-02 l'article premier de la proposition de loi autorisant le diagnostic préimplan...: no entry yet (drafted on Sunday's 5CA step)
+  - `an-17-10272` 2026-12-02 l'amendement n° 6 de M. Potier et les amendements identiques suivants de supp...: needs reading
+  - `an-17-10273` 2026-12-02 l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi...: needs reading
+  - `an-17-10274` 2026-12-02 l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi a...: needs reading
+  - `an-17-10275` 2026-12-02 l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de...: needs reading
+  - `an-17-10276` 2026-12-02 l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi...: needs reading
+  - `an-17-10277` 2026-12-02 l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'art...: needs reading
+  - `an-17-10278` 2026-12-02 l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article...: needs reading
+  - `an-17-10279` 2026-12-02 l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi...: needs reading
+  - `an-17-10280` 2026-12-02 l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi a...: needs reading
+  - `an-17-10281` 2026-12-02 l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi...: needs reading
+  - `an-17-10282` 2026-12-02 l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article...: needs reading
+  - `an-17-10283` 2026-12-02 l'article premier de la proposition de loi autorisant le diagnostic préimplan...: needs reading
   - and 2 more
 - Confirm in docs/5ca-fr-readings.md (tick, then `python3 tools/country_5ca.py --cc fr --sign-from-doc --by NAME`).
-- 5CA: an surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 128 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 11 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: an surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 142 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 22 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (14), newest last:
   - 2026-12-02 an 'l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant...' Pour 46, Contre 47, Abst. 2 rejeté
   - 2026-12-02 an 'l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant...' Pour 43, Contre 48, Abst. 4 rejeté
@@ -202,3 +202,4 @@ Changelog:
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-07 tools/country_briefs.py refreshed by the builder
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-12 tools/country_briefs.py refreshed by the builder

@@ -19,7 +19,7 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); NI (1
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); NI (1
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 13 November 2025, last 24 November 2026).
+- Recorded at votes in the store: RE (first 3 October 2022, last 7 June 2024); EPR (first 13 November 2025, last 9 December 2026).
 
-## Votes on our ground (167)
+## Votes on our ground (180)
 
-Recorded positions (167): “contre” 133, “pour” 33, “abstention” 1.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 97, “pour” 17, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 8; marriage and family: “pour” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 163, against it 3.
+Recorded positions (180): “contre” 143, “pour” 36, “abstention” 1.
+By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 97, “pour” 17, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 36, “pour” 10; marriage and family: “pour” 1; prostitution and trafficking: “contre” 4, “pour” 4; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 175, against it 4.
 With us or against us, on the 129 recorded vote(s) with a verdict: with us 17, against us 112 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 146 de M. Fayssat à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7565) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 725 de Mme Colin-Oesterlé et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7564) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+160 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 14 of 86 sitting(s) (72 excused or with a reason given), 2025-11-19 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 14 of 87 sitting(s) (73 excused or with a reason given), 2025-11-19 to 2026-12-09.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 20 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 5 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-06-17 to 2026-06-17.

@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 October 2018); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 October 2018); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (188)
+## Votes on our ground (190)
 
-Recorded positions (188): “contre” 155, “pour” 33.
-By area (every vote): assisted dying: “contre” 106, “pour” 24; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 22, “pour” 4; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 24; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 188 vote(s): with their party's majority 186, against it 2.
+Recorded positions (190): “contre” 157, “pour” 33.
+By area (every vote): assisted dying: “contre” 106, “pour” 24; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 24, “pour” 4; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 24; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 188, against it 2.
 With us or against us, on the 114 recorded vote(s) with a verdict: with us 11, against us 103 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 16 de M. Arenas de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des risq…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5187) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5186) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 2 of 136 sitting(s) (127 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 140 sitting(s) (131 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires étrangères**: attended 0 of 43 sitting(s) (42 excused or with a reason given), 2025-01-29 to 2026-09-30.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 13 sitting(s) (7 excused or with a reason given), 2025-01-22 to 2025-06-11.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 7 sitting(s), 2025-05-21 to 2026-12-02.

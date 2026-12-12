@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (6 May 2017 to 26 June 2017); LaREM (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 25 January 2022); RE (first 11 July 2022, last 3 June 2024); EPR (first 15 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 25 January 2022); RE (first 11 July 2022, last 3 June 2024); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (475)
+## Votes on our ground (490)
 
-Recorded positions (475): “contre” 365, “pour” 105, “abstention” 5.
-By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 313, “pour” 52, “abstention” 1; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 22, “pour” 14; religious freedom: “contre” 6, “pour” 5, “abstention” 2; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 22, “contre” 20, “abstention” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 469 vote(s): with their party's majority 445, against it 24.
+Recorded positions (490): “contre” 375, “pour” 108, “abstention” 7.
+By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 313, “pour” 52, “abstention” 1; sex-based rights: “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 18, “abstention” 2; religious freedom: “contre” 8, “pour” 5, “abstention” 2; marriage and family: “pour” 3, “contre” 1; surrogacy and embryology: “pour” 22, “contre” 20, “abstention” 2; prostitution and trafficking: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 458, against it 24.
 With us or against us, on the 337 recorded vote(s) with a verdict: with us 48, against us 289 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-455 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+470 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (26)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 27 May 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur général, since 8 April 2025).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 27 May 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur, since 10 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur général, since 8 April 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 12 February 2025); Autisme (Membre, since 12 February 2025); Déserts médicaux et accès aux soins (Membre, since 12 February 2025); Eau et biodiversité (Membre, since 12 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 12 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 12 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 12 February 2025); Groupe d'études à vocation internationale France-Syrie (Président, since 27 February 2026); Groupe d'études à vocation internationale Taïwan (Membre, since 12 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Handicap et inclusion (Membre, since 12 February 2025); Industries du luxe (Membre, since 12 February 2025); Jeu vidéo (Membre, since 12 February 2025); Langues et cultures régionales (Membre, since 12 February 2025); Littoral (Membre, since 12 February 2025); Réseaux sociaux (Membre, since 12 February 2025); Spectacle vivant (Membre, since 12 February 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 27 September 2024).
 - **Other bodies:** Commission de la modernisation de la diffusion audiovisuelle (Membre titulaire, since 24 September 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil de surveillance chargé du suivi et du contrôle de la recherche et de la mise en œuvre d’alternatives aux produits phytopharmaceutiques contenant une ou des substances actives de la famille des néonicotinoïdes ou présentant des modes d’action identiques à ceux de ces substances (Membre titulaire, since 6 November 2024).
@@ -83,17 +83,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 27 of 113 sitting(s), 2025-10-02 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 29 of 117 sitting(s), 2025-10-02 to 2026-12-09.
 - **Commission des affaires sociales**: attended 12 of 72 sitting(s), 2025-01-27 to 2026-05-20.
 - **Commission des affaires économiques**: attended 18 of 54 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 10 of 47 sitting(s), 2026-02-18 to 2026-07-08.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 0 of 37 sitting(s) (6 excused or with a reason given), 2024-10-03 to 2026-12-03.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 0 of 39 sitting(s) (6 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 20 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-02-05 to 2025-02-05.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2025-11-25 to 2025-11-25.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2026-12-10 to 2026-12-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

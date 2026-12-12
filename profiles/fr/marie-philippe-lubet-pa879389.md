@@ -21,7 +21,7 @@ Group spells, as the source dates them: EPR (27 February 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 27 February 2026, last 2 December 2026).
+- Recorded at votes in the store: EPR (first 27 February 2026, last 9 December 2026).
 
 ## Votes on our ground (112)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 31 of 51 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 31 of 53 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-12-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 8 sitting(s), 2026-03-30 to 2026-07-21.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 8 sitting(s) (1 excused or with a reason given), 2026-04-07 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.

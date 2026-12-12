@@ -18,25 +18,25 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 9 August 2017); NI (first 3 October 2017, last 10 October 2018); LT (first 18 October 2018, last 26 May 2020); AGIR-E (first 27 May 2020, last 16 February 2022).
 
-## Votes on our ground (29)
+## Votes on our ground (35)
 
-Recorded positions (29): “pour” 16, “contre” 10, “abstention” 3.
-By area (every vote): assisted dying: “contre” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 10, “contre” 4, “abstention” 3; surrogacy and embryology: “contre” 4, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 15, against it 2.
+Recorded positions (35): “pour” 19, “contre” 13, “abstention” 3.
+By area (every vote): assisted dying: “contre” 1, “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 11, “contre” 6, “abstention” 3; surrogacy and embryology: “contre” 4, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 20, against it 3.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Apr 2021 | contre | AGIR-E (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | AGIR-E (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | abstention | AGIR-E (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | AGIR-E (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | AGIR-E (at the vote) | [l'amendement n° 1007 de M. David Habib à l'article 18 du projet de loi confortant le respect des principes de la République (première lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3384) · bill's areas | religious freedom |
@@ -52,12 +52,12 @@ The latest 20:
 | 4 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1781 de M. Lagarde à l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3360) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | AGIR-E (at the vote) | [l'article premier ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3357) · bill's areas | religious freedom |
 | 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
-| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas | religious freedom |
+| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 3 Feb 2021 | abstention | AGIR-E (at the vote) | [l'article premier du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3350) · bill's areas | religious freedom |
-| 13 May 2020 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 29 Jan 2020 | contre | LT (at the vote) | [l'amendement de suppression n° 140 de M. Saulignac et les amendements identiques suivants à l'article 8 de la proposition de loi visant à p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2424) | sex-based rights, tier 2 |
+| 4 Nov 2020 | contre | AGIR-E (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 13 May 2020 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (60)
 
 Recorded positions (60): “pour” 32, “contre” 23, “abstention” 5.
-By area (every vote): abortion: “pour” 10, “contre” 4, “abstention” 2; assisted dying: “contre” 1; sex-based rights: “pour” 4, “contre” 2; free speech and civil liberties: “pour” 2; religious freedom: “pour” 8, “contre” 7, “abstention” 3; surrogacy and embryology: “pour” 8, “contre” 3; organ donation: “contre” 6.
+By area (every vote): abortion: “pour” 10, “contre” 4, “abstention” 2; assisted dying: “contre” 1; sex-based rights: “pour” 4, “contre” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 8, “contre” 7, “abstention” 3; marriage and family: “contre” 1; surrogacy and embryology: “pour” 8, “contre” 4; organ donation: “contre” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 40, against it 4.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 5, against us 16 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,8 +54,8 @@ The latest 20:
 | 29 Nov 2021 | contre | AGIR-E (at the vote) | [la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4198) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no opposed the preliminary motion to reject the bill strengthening the right to abortion at second reading, so the bill would go on to be debated (read by the free session judge) | abortion, tier 1 |
 | 29 Jun 2021 | abstention | AGIR-E (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | abstention | AGIR-E (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

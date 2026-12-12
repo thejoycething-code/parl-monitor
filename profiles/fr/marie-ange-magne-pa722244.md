@@ -16,18 +16,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 4 February 2022).
 
-## Votes on our ground (40)
+## Votes on our ground (42)
 
-Recorded positions (40): “pour” 32, “contre” 7, “abstention” 1.
-By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 24, “contre” 7, “abstention” 1; surrogacy and embryology: “pour” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 38, against it 1.
+Recorded positions (42): “pour” 33, “contre” 8, “abstention” 1.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 24, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 40, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -38,6 +38,7 @@ The latest 20:
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | LAREM (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3803) · their vote meant: voting Pour adopted article 4 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | pour | LAREM (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · their vote meant: voting Pour adopted article 1 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 15 Mar 2021 | pour | LAREM (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 20 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3394) · bill's areas | religious freedom |
@@ -46,16 +47,15 @@ The latest 20:
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3390) · bill's areas | religious freedom |
 | 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1629 (rect.) de M. Ciotti à l'article 19 bis du projet de loi confortant le respect des principes de la République (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3389) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
 | 10 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1007 de M. David Habib à l'article 18 du projet de loi confortant le respect des principes de la République (première lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3384) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 16 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3381) · bill's areas | religious freedom |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

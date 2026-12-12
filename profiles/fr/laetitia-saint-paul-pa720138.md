@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 4 February 2022); RE (first 12 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 4 February 2022); RE (first 12 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 9 December 2026).
 
-## Votes on our ground (138)
+## Votes on our ground (144)
 
-Recorded positions (138): “contre” 59, “pour” 45, “nonVotant” 24, “abstention” 10.
-By area (every vote): abortion: “nonVotant” 4, “contre” 2, “pour” 2, “abstention” 1; assisted dying: “contre” 49, “pour” 21, “abstention” 7, “nonVotant” 2; sex-based rights: “pour” 3, “contre” 1, “nonVotant” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 2, “nonVotant” 1; religious freedom: “nonVotant” 6, “pour” 5, “contre” 4; surrogacy and embryology: “nonVotant” 10, “abstention” 2, “contre” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 96, against it 7.
+Recorded positions (144): “contre” 61, “pour” 47, “nonVotant” 26, “abstention” 10.
+By area (every vote): abortion: “nonVotant” 4, “contre” 2, “pour” 2, “abstention” 1; assisted dying: “contre” 49, “pour” 21, “abstention” 7, “nonVotant” 2; sex-based rights: “pour” 3, “contre” 1, “nonVotant” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 6, “contre” 3, “nonVotant” 1; religious freedom: “nonVotant” 6, “contre” 5, “pour” 5; marriage and family: “nonVotant” 5, “contre” 1; surrogacy and embryology: “nonVotant” 12, “abstention” 2, “contre” 1, “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 100, against it 7.
 With us or against us, on the 60 recorded vote(s) with a verdict: with us 25, against us 35 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 17 Feb 2026 | pour | HOR (at the vote) | [l'article 2 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5447) · **watched** · their vote meant: to adopt article 2 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | pour | HOR (at the vote) | [l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lect…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5446) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: adopted the first article of the bill guaranteeing equal access to palliative and supportive care, at second reading (read by the free session judge) | assisted dying, tier 2 |
 
-118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 75 of 185 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires étrangères**: attended 76 of 186 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 22 sitting(s) (4 excused or with a reason given), 2025-05-07 to 2026-10-14.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 6 sitting(s), 2025-05-13 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2026-02-25 to 2026-12-02.

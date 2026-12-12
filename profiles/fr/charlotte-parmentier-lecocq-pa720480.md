@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 8 October 2024, last 2 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); HOR (first 8 October 2024, last 9 December 2026).
 
-## Votes on our ground (146)
+## Votes on our ground (151)
 
-Recorded positions (146): “contre” 87, “pour” 56, “abstention” 3.
-By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 69, “pour” 8, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 7, “contre” 5; religious freedom: “pour” 19, “contre” 7, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 12, “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 135, against it 6.
+Recorded positions (151): “contre” 90, “pour” 58, “abstention” 3.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 70, “pour” 8, “abstention” 2; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “pour” 8, “contre” 6; religious freedom: “pour” 19, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 13, “contre” 3; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 146 vote(s): with their party's majority 140, against it 6.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 2, against us 48 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2026 | contre | HOR (at the vote) | [l’amendement n° 1085 de M. Bentz à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7500) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | HOR (at the vote) | [l’amendement n° 1070 de Mme Joncour à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7499) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 36 of 57 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 37 of 58 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-12-09.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2024-07-20 to 2024-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

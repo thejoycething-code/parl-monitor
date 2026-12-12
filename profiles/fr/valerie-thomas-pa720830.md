@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 15 February 2022).
 
-## Votes on our ground (59)
+## Votes on our ground (64)
 
-Recorded positions (59): “pour” 40, “contre” 19.
-By area (every vote): abortion: “pour” 9, “contre” 1; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 4, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 13, “pour” 13; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 57, against it 2.
+Recorded positions (64): “pour” 41, “contre” 23.
+By area (every vote): abortion: “pour” 9, “contre” 1; assisted dying: “contre” 1, “pour” 1; gender medicine and children: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 5, “pour” 2; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “pour” 2; religious freedom: “contre” 14, “pour” 13; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 9, “contre” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 62, against it 2.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,11 +54,11 @@ The latest 20:
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 21 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3862) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
-| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

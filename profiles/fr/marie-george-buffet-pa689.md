@@ -24,10 +24,10 @@ Group spells, as the source dates them: CR (25 June 2002 to 19 June 2007); NI (2
 
 - Recorded at votes in the store: GDR (first 3 July 2012, last 8 November 2016); GDR (first 4 July 2017, last 9 February 2022).
 
-## Votes on our ground (55)
+## Votes on our ground (60)
 
-Recorded positions (55): “contre” 24, “pour” 22, “abstention” 9.
-By area (every vote): abortion: “pour” 3, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “contre” 17, “pour” 12, “abstention” 6; surrogacy and embryology: “pour” 3, “abstention” 1, “contre” 1; organ donation: “contre” 6, “pour” 1.
+Recorded positions (60): “contre” 26, “pour” 23, “abstention” 11.
+By area (every vote): abortion: “pour” 3, “abstention” 1; gender medicine and children: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “abstention” 2, “contre” 2, “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1, “contre” 1; religious freedom: “contre” 19, “pour” 12, “abstention” 7; surrogacy and embryology: “pour” 3, “abstention” 1, “contre” 1; organ donation: “contre” 6, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -35,6 +35,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Feb 2022 | contre | GDR (at the vote) | [l'amendement n° 1 de M. Minot et les amendements identiques n° 10 de M. Diard, n° 35 de Mme Lorho, n° 46 de M. Pauget et n° 99 de M. Ciotti…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4391) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 9 Feb 2022 | contre | GDR (at the vote) | [l'amendement n° 2 de Mme Le Grip et les amendements identiques n° 85 de Mme Ménard et n° 100 de M. Ciotti à l'article premier quinquies C (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4390) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 4 Feb 2022 | contre | GDR (at the vote) | [l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4368) · their vote meant: voting contre opposed amendment 6, so article 6 of the bill on ethical respect for organ donation by non-European partners stayed in the text (read by the free session judge) | organ donation, tier 1 |
 | 4 Feb 2022 | contre | GDR (at the vote) | [l'amendement de suppression n° 5 de M. Mbaye à l'article 5 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4367) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting contre opposed amendment 5, so article 5 of the bill on ethical respect for organ donation by non-European partners stayed in the text (read by the free session judge) | organ donation, tier 1 |
 | 4 Feb 2022 | contre | GDR (at the vote) | [l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4366) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting contre opposed amendment 4, so article 4 of the bill on ethical respect for organ donation by non-European partners stayed in the text (read by the free session judge) | organ donation, tier 1 |
@@ -51,12 +53,10 @@ The latest 20:
 | 7 Jun 2021 | contre | GDR (at the vote) | [l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3799) · their vote meant: a No vote kept article 1 of the bioethics bill as it stood, without Mme Pinel's amendment 324 (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | abstention | GDR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | contre | GDR (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
-| 13 Feb 2021 | contre | GDR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |
+| 13 Feb 2021 | contre | GDR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 12 Feb 2021 | pour | GDR (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
-| 12 Feb 2021 | contre | GDR (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas | religious freedom |
-| 12 Feb 2021 | pour | GDR (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

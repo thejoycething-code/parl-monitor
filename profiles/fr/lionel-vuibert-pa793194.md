@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); NI (first 16 December 2024, last 2 December 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); NI (first 16 December 2024, last 9 December 2026).
 
-## Votes on our ground (251)
+## Votes on our ground (252)
 
-Recorded positions (251): “contre” 191, “pour” 58, “abstention” 2.
-By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “contre” 161, “pour” 44, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 10; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 146, against it 20.
+Recorded positions (252): “contre” 192, “pour” 58, “abstention” 2.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “contre” 161, “pour” 44, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 10; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 167 vote(s): with their party's majority 147, against it 20.
 With us or against us, on the 193 recorded vote(s) with a verdict: with us 23, against us 170 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 25 Feb 2026 | pour | NI (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | NI (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-231 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+232 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -118,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 98 of 165 sitting(s) (12 excused or with a reason given), 2024-12-18 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 99 of 166 sitting(s) (12 excused or with a reason given), 2024-12-18 to 2026-12-09.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 17 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

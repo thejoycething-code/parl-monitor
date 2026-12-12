@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 8 October 2024, last 9 December 2026).
 
-## Votes on our ground (127)
+## Votes on our ground (135)
 
-Recorded positions (127): “contre” 102, “pour” 25.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 70, “pour” 14; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 22, “pour” 6; religious freedom: “contre” 6; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 127, against it 0.
+Recorded positions (135): “contre” 109, “pour” 26.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 70, “pour” 14; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 27, “pour” 6; religious freedom: “contre” 6; marriage and family: “pour” 1; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 135, against it 0.
 With us or against us, on the 81 recorded vote(s) with a verdict: with us 13, against us 68 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 54 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7626) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 364 de M. Pauget et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7625) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 37 of 156 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 38 of 160 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-12-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2024-07-20 to 2024-10-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2024-10-16 to 2024-10-16.

@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 28 May 2024); EPR (first 8 October 2024, last 1 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 28 May 2024); EPR (first 8 October 2024, last 9 December 2026).
 
-## Votes on our ground (181)
+## Votes on our ground (185)
 
-Recorded positions (181): “contre” 120, “pour” 58, “abstention” 3.
-By area (every vote): abortion: “pour” 6, “contre” 5; assisted dying: “contre” 23, “pour” 12, “abstention” 1; sex-based rights: “pour” 6, “contre” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 36, “pour” 12; religious freedom: “contre” 19, “pour” 7; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 33, “pour” 12, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 178 vote(s): with their party's majority 165, against it 13.
+Recorded positions (185): “contre” 122, “pour” 60, “abstention” 3.
+By area (every vote): abortion: “pour” 6, “contre” 5; assisted dying: “contre” 23, “pour” 12, “abstention” 1; sex-based rights: “pour” 6, “contre” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 37, “pour” 13; religious freedom: “contre” 20, “pour” 7; marriage and family: “contre” 7, “pour” 3; surrogacy and embryology: “contre” 33, “pour” 12, “abstention” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 182 vote(s): with their party's majority 169, against it 13.
 With us or against us, on the 57 recorded vote(s) with a verdict: with us 23, against us 34 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -89,9 +89,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 47 of 180 sitting(s) (132 excused or with a reason given), 2025-01-29 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 51 of 184 sitting(s) (132 excused or with a reason given), 2025-01-29 to 2026-12-09.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 11 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 12 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2024-10-16.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2025-03-26 to 2026-06-17.

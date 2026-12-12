@@ -21,18 +21,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (2 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (96)
+## Votes on our ground (104)
 
-Recorded positions (96): “contre” 57, “pour” 38, “abstention” 1.
-By area (every vote): abortion: “pour” 6, “contre” 3, “abstention” 1; assisted dying: “contre” 2, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 5, “pour” 2; surrogacy and embryology: “contre” 45, “pour” 21.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 92, against it 2.
+Recorded positions (104): “contre” 64, “pour” 39, “abstention” 1.
+By area (every vote): abortion: “pour” 6, “contre” 3, “abstention” 1; assisted dying: “contre” 2, “pour” 1; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 9, “pour” 2; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 47, “pour” 21, “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 100, against it 2.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -45,6 +45,8 @@ The latest 20:
 | 10 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4404) · their vote meant: voting contre opposed amendment 5 and identical amendments to article 2, so article 2 stayed as drafted (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4403) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour adopted article 1 bis of the bill strengthening the right to abortion at second reading (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | pour | LAREM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4402) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour adopted article 1 of the bill strengthening the right to abortion at second reading (read by the free session judge) | abortion, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 1 de M. Minot et les amendements identiques n° 10 de M. Diard, n° 35 de Mme Lorho, n° 46 de M. Pauget et n° 99 de M. Ciotti…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4391) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 2 de Mme Le Grip et les amendements identiques n° 85 de Mme Ménard et n° 100 de M. Ciotti à l'article premier quinquies C (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4390) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 25 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
@@ -57,10 +59,8 @@ The latest 20:
 | 9 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: voting Pour adopted the bioethics bill as a whole on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | LAREM (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: voting Pour adopted amendment 1 by Ms Fiat to article 7 ter of the bioethics bill, taken at a second deliberation (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bioéthique (nouvelle…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3806) · their vote meant: voting Contre opposed amendment 602 and identical amendments to article 20, so article 20 stayed as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 9 Jun 2021 | pour | LAREM (at the vote) | [l'article 17 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3805) · their vote meant: voting Pour adopted article 17 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 9 Jun 2021 | pour | LAREM (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: voting Pour adopted article 14 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

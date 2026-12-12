@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (345)
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 90 of 136 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 138 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission des affaires économiques**: attended 19 of 33 sitting(s), 2024-10-09 to 2026-11-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 17 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-11-20 to 2026-06-10.

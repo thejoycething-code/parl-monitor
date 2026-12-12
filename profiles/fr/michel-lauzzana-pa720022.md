@@ -20,7 +20,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 14 January 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 15 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 14 January 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1059)
+## Votes on our ground (1076)
 
-Recorded positions (1059): “contre” 888, “pour” 160, “abstention” 11.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 856, “pour” 135, “abstention” 11; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 22, “pour” 4; religious freedom: “pour” 6, “contre” 3; marriage and family: “contre” 1; surrogacy and embryology: “pour” 8, “contre” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1046 vote(s): with their party's majority 1012, against it 34.
+Recorded positions (1076): “contre” 903, “pour” 162, “abstention” 11.
+By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 856, “pour” 135, “abstention” 11; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 32, “pour” 5; religious freedom: “pour” 6, “contre” 4; marriage and family: “contre” 2; surrogacy and embryology: “pour” 8, “contre” 4; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “contre” 3, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1063 vote(s): with their party's majority 1029, against it 34.
 With us or against us, on the 867 recorded vote(s) with a verdict: with us 74, against us 793 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1039 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1056 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 170 of 241 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 171 of 243 sitting(s), 2024-07-20 to 2026-12-09.
 - **PO847238**: attended 10 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 28 sitting(s), 2025-03-18 to 2025-07-02.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2026-04-01 to 2026-04-15.

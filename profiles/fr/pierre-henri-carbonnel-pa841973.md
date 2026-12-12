@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025);
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 16 October 2025, last 3 December 2026).
+- Recorded at votes in the store: UDR (first 16 October 2025, last 10 December 2026).
 
 ## Votes on our ground (244)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 87 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 89 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-12-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

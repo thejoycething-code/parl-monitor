@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (267)
 
@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Jan 2026 | [Garantir l'intégrité de l'information sur le changement climatique face à la désinformation climatique et aux ingérences étrangères](https://www.assemblee-nationale.fr/dyn/17/dossiers/garantir_integrite_information_changement_climatique_desinformation_climatique_ingerences_etrangeres) | DLR5L17N52803 | first author (initiator of the dossier) | free speech and civil liberties |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 24 November 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 24 November 2026); Commission des affaires européennes (Membre, since 29 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre suppléant, since 3 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 10 December 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 10 December 2026); Commission des affaires européennes (Membre, since 10 December 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 6 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 14 March 2025).
 - **Other bodies:** Conseil d'administration de l'Institut national de l'audiovisuel (INA) (Membre titulaire, since 6 November 2024); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Membre, since 24 June 2026); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Rapporteur, since 24 June 2026).
 
@@ -86,12 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 84 of 200 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 85 of 201 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-07.
 - **Commission des affaires européennes**: attended 10 of 67 sitting(s), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 33 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires sociales**: attended 21 of 31 sitting(s), 2024-11-06 to 2026-10-27.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 18 sitting(s), 2024-10-17 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 20 sitting(s), 2024-10-17 to 2026-12-09.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 7 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 1 of 3 sitting(s), 2026-01-28 to 2026-01-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-11-23 to 2026-11-23.

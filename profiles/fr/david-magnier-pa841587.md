@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 2 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (640)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (21)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 20 July 2024).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 10 December 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 14 January 2025); Commerce, artisanat et métiers d'art (Membre, since 21 January 2025); Commerce, artisanat et métiers d'art (Secrétaire, since 5 March 2025); Condition et bien-être des animaux (Membre, since 14 January 2025); Condition et bien-être des animaux (Secrétaire, since 4 March 2025); Déserts médicaux et accès aux soins (Membre, since 14 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 14 January 2025); Gens du voyage (Membre, since 14 January 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 29 January 2025); Polices municipales (Membre, since 21 January 2025); Polices municipales (Secrétaire, since 18 February 2025); Ruralité (Membre, since 14 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 January 2025); Simplification administrative (Membre, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 28 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
@@ -82,13 +82,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 94 of 151 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 94 of 152 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 24 of 44 sitting(s) (3 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 26 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2026-05-04 to 2026-05-05.
+- **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2026-05-04 to 2026-12-08.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi d’urgence pour la protection et la souveraineté agricoles**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

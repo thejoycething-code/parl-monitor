@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (289)
+## Votes on our ground (294)
 
-Recorded positions (289): “pour” 222, “contre” 56, “abstention” 11.
-By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 205, “contre” 21, “abstention” 8; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 3, “abstention” 1; marriage and family: “contre” 34, “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 278 vote(s): with their party's majority 278, against it 0.
+Recorded positions (294): “pour” 226, “contre” 56, “abstention” 12.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 205, “contre” 21, “abstention” 8; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 6, “abstention” 2; marriage and family: “contre” 34, “pour” 2; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 282 vote(s): with their party's majority 282, against it 0.
 With us or against us, on the 214 recorded vote(s) with a verdict: with us 209, against us 5 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1197 (rect.) de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7771) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1197 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-269 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 71 of 189 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
-- **Commission de la défense nationale et des forces armées**: attended 5 of 28 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 5 of 29 sitting(s) (4 excused or with a reason given), 2025-10-15 to 2026-12-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 23 sitting(s), 2025-04-03 to 2025-11-26.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.

@@ -13,27 +13,26 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 - **Earlier periods:** 22 June 2022 to 9 June 2024 (legislature 16)
 - **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
+Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to 30 November 2026); NI (1 December 2026 to now).
 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 10 December 2026, last 10 December 2026).
 
-## Votes on our ground (589)
+## Votes on our ground (591)
 
-Recorded positions (589): “pour” 414, “contre” 150, “abstention” 25.
-By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 400, “contre” 101, “abstention” 21; sex-based rights: “abstention” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 564 vote(s): with their party's majority 564, against it 0.
+Recorded positions (591): “pour” 415, “contre” 150, “abstention” 26.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 400, “contre” 101, “abstention” 21; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 4, “contre” 3, “abstention” 1; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 565 vote(s): with their party's majority 565, against it 0.
 With us or against us, on the 447 recorded vote(s) with a verdict: with us 419, against us 28 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+571 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (30)
 

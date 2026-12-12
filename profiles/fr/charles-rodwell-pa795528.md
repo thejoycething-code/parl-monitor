@@ -18,20 +18,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (236)
+## Votes on our ground (244)
 
-Recorded positions (236): “contre” 134, “pour” 91, “abstention” 11.
-By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 80, “contre” 66, “abstention” 9; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 7, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 140, against it 85.
+Recorded positions (244): “contre” 139, “pour” 94, “abstention” 11.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 80, “contre” 66, “abstention” 9; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 32, “pour” 9, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 233 vote(s): with their party's majority 148, against it 85.
 With us or against us, on the 120 recorded vote(s) with a verdict: with us 88, against us 32 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 117, tabled by M. Tesson, leaving article 4 of the bill as it stood (read by the free session judge) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: voting Yes adopted the Government's amendment 184 to article 3 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
 
-216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+224 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 317 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 321 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 56 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.

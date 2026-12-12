@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (277)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 257 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 1 October 2025).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 1 October 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (Membre titulaire, since 7 December 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 16 January 2025)** (on our ground: the study group on LGBTQI discrimination); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Amiante (Membre, since 17 July 2025); Amiante (Secrétaire, since 4 November 2025); Commerce, artisanat et métiers d'art (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 14 January 2025); Ruralité (Membre, since 14 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 14 January 2025); Simplification administrative (Membre, since 14 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 14 January 2025); Vie associative, éducation populaire et bénévolat (Vice-Président, since 6 February 2025); VIH et Sida (Membre, since 21 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 77 of 187 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 78 of 191 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-12-11.
 - **Commission de la défense nationale et des forces armées**: attended 55 of 90 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 5 of 33 sitting(s) (4 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-19.
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-06 to 2025-10-08.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-06-18 to 2025-06-18.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

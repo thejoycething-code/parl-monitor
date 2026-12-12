@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022).
 
-## Votes on our ground (41)
+## Votes on our ground (44)
 
-Recorded positions (41): “pour” 22, “contre” 16, “abstention” 3.
-By area (every vote): abortion: “contre” 3, “pour” 3; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 9, “contre” 6; marriage and family: “pour” 1; surrogacy and embryology: “contre” 4, “pour” 4, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
+Recorded positions (44): “pour” 22, “contre” 19, “abstention” 3.
+By area (every vote): abortion: “contre” 3, “pour” 3; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 9, “contre” 8; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 40, against it 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -40,6 +40,8 @@ The latest 20:
 | 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting contre opposed that preliminary rejection motion, so the bill strengthening the right to abortion went forward (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4405) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour approved the bill strengthening the right to abortion as a whole at second reading (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4404) · their vote meant: voting contre opposed amendment 5 and identical amendments to article 2, so article 2 stayed as drafted (read by the free session judge) | abortion, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 1 de M. Minot et les amendements identiques n° 10 de M. Diard, n° 35 de Mme Lorho, n° 46 de M. Pauget et n° 99 de M. Ciotti…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4391) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 2 de Mme Le Grip et les amendements identiques n° 85 de Mme Ménard et n° 100 de M. Ciotti à l'article premier quinquies C (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4390) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 1 Jul 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3866) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
@@ -53,10 +55,8 @@ The latest 20:
 | 4 Feb 2021 | pour | LAREM (at the vote) | [l'article 3 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3359) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1775 de M. Lagarde à l'article 3 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3358) · bill's areas | religious freedom |
 | 3 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
-| 3 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas | religious freedom |
-| 3 Feb 2021 | pour | LAREM (at the vote) | [l'article premier du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3350) · bill's areas | religious freedom |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

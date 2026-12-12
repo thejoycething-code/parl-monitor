@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 23 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 23 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (387)
+## Votes on our ground (397)
 
-Recorded positions (387): “contre” 260, “pour” 122, “abstention” 5.
-By area (every vote): abortion: “pour” 8, “abstention” 2, “contre” 2; assisted dying: “contre” 194, “pour” 41, “abstention” 2; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “contre” 12, “pour” 10, “abstention” 1; religious freedom: “pour” 40, “contre” 20; marriage and family: “contre” 1; surrogacy and embryology: “contre” 26, “pour” 14; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 354, against it 8.
+Recorded positions (397): “contre” 267, “pour” 125, “abstention” 5.
+By area (every vote): abortion: “pour” 8, “abstention” 2, “contre” 2; assisted dying: “contre” 195, “pour” 41, “abstention” 2; gender medicine and children: “contre” 1, “pour” 1; sex-based rights: “contre” 5, “pour” 5; parental rights and education: “contre” 7, “pour” 5; free speech and civil liberties: “contre” 12, “pour” 12, “abstention” 1; religious freedom: “pour” 40, “contre” 22; marriage and family: “contre” 8; surrogacy and embryology: “contre” 26, “pour” 14, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 372 vote(s): with their party's majority 364, against it 8.
 With us or against us, on the 202 recorded vote(s) with a verdict: with us 33, against us 169 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+377 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -96,9 +96,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 118 of 211 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 120 of 215 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 9 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 8 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 10 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 10 sitting(s), 2024-10-29 to 2026-12-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-05-06 to 2026-06-23.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-11-26 to 2026-06-02.

@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 19 July 2022, last 4 June 2024); RN (first 22 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 19 July 2022, last 4 June 2024); RN (first 22 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (660)
+## Votes on our ground (667)
 
-Recorded positions (660): “pour” 498, “contre” 128, “abstention” 34.
-By area (every vote): abortion: “abstention” 2, “pour” 2, “contre” 1; assisted dying: “pour” 492, “contre” 101, “abstention” 32; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “contre” 2; marriage and family: “contre” 23, “pour” 1; surrogacy and embryology: “contre” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 626 vote(s): with their party's majority 625, against it 1.
+Recorded positions (667): “pour” 502, “contre” 128, “abstention” 37.
+By area (every vote): abortion: “abstention” 2, “pour” 2, “contre” 1; assisted dying: “pour” 492, “contre” 101, “abstention” 32; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 7, “abstention” 2, “contre” 2; marriage and family: “contre” 23, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 630 vote(s): with their party's majority 629, against it 1.
 With us or against us, on the 505 recorded vote(s) with a verdict: with us 486, against us 19 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1475 de M. Odoul à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7767) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1475 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 133 de Mme Dogor-Such à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7766) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 133 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-640 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+647 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 45 of 133 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-04-07.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 48 sitting(s) (2 excused or with a reason given), 2025-02-11 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 22 of 50 sitting(s) (2 excused or with a reason given), 2025-02-11 to 2026-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 0 of 7 sitting(s) (3 excused or with a reason given), 2025-10-22 to 2026-07-08.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2025-06-10 to 2025-06-11.

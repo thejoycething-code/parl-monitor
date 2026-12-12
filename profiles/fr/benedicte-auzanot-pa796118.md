@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (259)
+## Votes on our ground (266)
 
-Recorded positions (259): “pour” 199, “contre” 48, “abstention” 12.
-By area (every vote): abortion: “contre” 2, “abstention” 1, “pour” 1; assisted dying: “pour” 187, “contre” 44, “abstention” 11; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 4; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 242, against it 5.
+Recorded positions (266): “pour” 203, “contre” 48, “abstention” 15.
+By area (every vote): abortion: “contre” 2, “abstention” 1, “pour” 1; assisted dying: “pour” 187, “contre” 44, “abstention” 11; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 8, “abstention” 3; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 251 vote(s): with their party's majority 246, against it 5.
 With us or against us, on the 197 recorded vote(s) with a verdict: with us 188, against us 9 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l’amendement n° 181 de M. Le Fur et l'amendement identique suivant à l’article 3 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7507) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 181 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l’amendement n° 1345 de M. Valentin à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7506) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1345 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+246 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 76 of 219 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 77 of 223 sitting(s), 2024-07-20 to 2026-12-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-03-04 to 2025-03-05.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.

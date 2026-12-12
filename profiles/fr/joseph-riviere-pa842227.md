@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 31 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 31 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (236)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires économiques (Membre, since 20 July 2024).
+- **Committees:** Commission des affaires économiques (Membre, since 10 December 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Office français de la biodiversité (Membre titulaire, since 6 November 2024); Conseil national de la mer et des littoraux (Membre titulaire, since 6 November 2024); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
 
@@ -85,6 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation aux outre-mer**: attended 8 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-12 to 2026-10-26.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-06-03 to 2026-06-03.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-12-09 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-12-10 to 2025-12-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

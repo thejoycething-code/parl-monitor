@@ -34,7 +34,7 @@ Every vote:
 | 21 Jun 2016 | abstention | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) | surrogacy and embryology, tier 1 |
 | 17 Mar 2015 | abstention | ECOLO (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
 | 21 May 2014 | abstention | ECOLO (at the vote) | [l'amendement n° 553 de M. Le Fur après l'article 8 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant (pre…](https://www.assemblee-nationale.fr/dyn/14/scrutins/793) | parental rights and education, tier 2 |
-| 5 Feb 2013 | abstention | ECOLO (at the vote) | [l'amendement n° 1816 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/187) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | ECOLO (at the vote) | [l'amendement n° 1816 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/187) | marriage and family, tier 1 |
 
 ## Notes
 

@@ -1,0 +1,59 @@
+# Gérard Poadja
+
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** UCI; latest seen in the member list
+- **Constituency or region:** Nouvelle-Calédonie
+- **Status:** not on the source's current list
+- **Source id:** `19319Q`
+
+## Length of service
+
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UCI (first 18 October 2017, last 18 July 2023).
+
+## Votes on our ground (103)
+
+Recorded positions (103): “nonVotant” 46, “contre” 31, “pour” 24, “abstention” 2.
+By area (every vote): abortion: “contre” 15, “pour” 9, “abstention” 1, “nonVotant” 1; assisted dying: “pour” 2, “contre” 1; gender medicine and children: “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “contre” 4, “pour” 1; parental rights and education: “contre” 2, “nonVotant” 1; religious freedom: “pour” 8, “contre” 4, “nonVotant” 4; marriage and family: “nonVotant” 3, “pour” 2; surrogacy and embryology: “nonVotant” 40, “contre” 3, “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 51, against it 4.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 May 2023 | contre | UCI (at the vote) | [sur l'amendement n° 17 rectifié, présenté par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, tendant à…](https://www.senat.fr/scrutin-public/2022/scr2022-279.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 11 Apr 2023 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité; on: Proposition de loi pou…](https://www.senat.fr/scrutin-public/2022/scr2022-271.html) · their vote meant: to pass the text “Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité” as a whole (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 11 Apr 2023 | pour | UCI (at the vote) | [sur les amendements identiques n° 24, présenté par M. Thomas Dossus et les membres du groupe Écologiste - Solidarité et Territoires, n° 25…](https://www.senat.fr/scrutin-public/2022/scr2022-270.html) · their vote meant: to adopt amendment 24 to the text “Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 11 Apr 2023 | pour | UCI (at the vote) | [sur l'article 1er de la proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité; on: Proposition de loi…](https://www.senat.fr/scrutin-public/2022/scr2022-269.html) · their vote meant: to adopt article 1er of the text “Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 1 Feb 2023 | contre | UCI (at the vote) | [sur l'amendement n° 1 rectifié bis, présenté par M. Philippe Bas, de rédaction globale de l'article unique de la proposition de loi constit…](https://www.senat.fr/scrutin-public/2022/scr2022-119.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 1 Feb 2023 | contre | UCI (at the vote) | [sur la motion n° 2, présentée par M. Stéphane Ravier, tendant à opposer la question préalable à la proposition de loi constitutionnelle, ad…](https://www.senat.fr/scrutin-public/2022/scr2022-118.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Dec 2022 | contre | UCI (at the vote) | [sur l'article unique constituant l'ensemble de la proposition de loi tendant à la création de délégations parlementaires aux droits de l'en…](https://www.senat.fr/scrutin-public/2022/scr2022-97.html) | parental rights and education, tier 2 |
+| 19 Oct 2022 | nonVotant | UCI (at the vote) | [sur l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire…](https://www.senat.fr/scrutin-public/2022/scr2022-8.html) | abortion, tier 1 |
+| 19 Oct 2022 | contre | UCI (at the vote) | [sur la motion n°1, présentée par M. Stéphane Ravier, tendant à opposer la question préalable à la proposition de loi constitutionnelle visa…](https://www.senat.fr/scrutin-public/2022/scr2022-7.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Feb 2022 | pour | UCI (at the vote) | [sur la motion n° 1, présentée par Mme Marie Mercier au nom de la commission des lois, tendant à opposer la question préalable à la proposit…](https://www.senat.fr/scrutin-public/2021/scr2021-116.html) · their vote meant: to reject the text “sur la motion n° 1, présentée par Mme Marie Mercier au nom de la commission des lois…” without further debate (a motion opposing the question préalable or the exception) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 21 Feb 2022 | contre | UCI (at the vote) | [sur les amendements identiques n° 1, présenté par M. Jean-Pierre Sueur et les membres du groupe Socialiste, Écologiste et Républicain, n° 5…](https://www.senat.fr/scrutin-public/2021/scr2021-107.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 16 Feb 2022 | pour | UCI (at the vote) | [sur la motion n° 1, présentée par Mme Catherine Deroche au nom de la commission des affaires sociales, tendant à opposer la question préala…](https://www.senat.fr/scrutin-public/2021/scr2021-102.html) · their vote meant: to reject the text “sur la motion n° 1, présentée par Mme Catherine Deroche au nom de la commission des…” without further debate (a motion opposing the question préalable or the exception) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 19 Jan 2022 | pour | UCI (at the vote) | [sur la motion n° 2, présenté par Mme Catherine Deroche au nom de la commission des affaires sociales, tendant à opposer la question préalab…](https://www.senat.fr/scrutin-public/2021/scr2021-82.html) · their vote meant: to reject the text “Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de…” without further debate (a motion opposing the question préalable or the exception) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 18 Jan 2022 | nonVotant | UCI (at the vote) | [sur l'amendement n° 31 rectifié, présenté par M. Stéphane Piednoir et plusieurs de ses collègues, tendant à insérer un article additionnel…](https://www.senat.fr/scrutin-public/2021/scr2021-79.html) · bill's areas | religious freedom, tier 1 |
+| 7 Dec 2021 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale après engagement de la procédure accélérée, interdisant les prat…](https://www.senat.fr/scrutin-public/2021/scr2021-56.html) | conversion practices, tier 2 |
+| 7 Dec 2021 | contre | UCI (at the vote) | [sur l'amendement n° 7 rectifié sexies, présenté par Mme Jacqueline Eustache-Brinio et plusieurs de ses collègues, à l'article 3 de la propo…](https://www.senat.fr/scrutin-public/2021/scr2021-55.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, conversion practices, tier 1 |
+| 7 Dec 2021 | contre | UCI (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par Mme Jacqueline Eustache-Brinio et plusieurs de ses collègues, tendant à modifier l'inti…](https://www.senat.fr/scrutin-public/2021/scr2021-54.html) | conversion practices, tier 2 |
+| 29 Jun 2021 | abstention | UCI (at the vote) | [sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets; on: Prop…](https://www.senat.fr/scrutin-public/2020/scr2020-148.html) · bill's areas | abortion |
+| 28 Jun 2021 | pour | UCI (at the vote) | [sur l'amendement n° A-1, présenté en seconde délibération par le Gouvernement, à l'article 68 du projet de loi, adopté par l'Assemblée nati…](https://www.senat.fr/scrutin-public/2020/scr2020-147.html) · bill's areas | abortion |
+| 28 Jun 2021 | contre | UCI (at the vote) | [sur les amendements identiques n° 198, présenté par Mme Marie-Claude Varaillas et les membres du groupe communiste républicain citoyen et é…](https://www.senat.fr/scrutin-public/2020/scr2020-146.html) · bill's areas | abortion |
+
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

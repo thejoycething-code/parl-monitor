@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 28 September 2020, last 3 February 2022).
 
-## Votes on our ground (42)
+## Votes on our ground (44)
 
-Recorded positions (42): “pour” 25, “contre” 17.
-By area (every vote): sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 19, “contre” 5; surrogacy and embryology: “contre” 12, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
+Recorded positions (44): “pour” 25, “contre” 19.
+By area (every vote): gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 19, “contre” 6; marriage and family: “contre” 6; surrogacy and embryology: “contre” 12, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas | religious freedom |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

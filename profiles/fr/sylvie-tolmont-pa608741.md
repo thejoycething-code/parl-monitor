@@ -19,17 +19,18 @@ Group spells, as the source dates them: NI (22 July 2012 to 23 July 2012); SRC (
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: SRC (first 9 July 2013, last 9 July 2013); NG (first 16 July 2018, last 31 July 2018); SOC (first 19 September 2018, last 24 February 2022).
 
-## Votes on our ground (42)
+## Votes on our ground (47)
 
-Recorded positions (42): “pour” 27, “contre” 11, “abstention” 4.
-By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 2; parental rights and education: “pour” 3; free speech and civil liberties: “abstention” 2, “pour” 1; religious freedom: “contre” 5, “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 5, “contre” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 34, against it 2.
+Recorded positions (47): “pour” 31, “contre” 12, “abstention” 4.
+By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 2; parental rights and education: “pour” 5; free speech and civil liberties: “pour” 3, “abstention” 2; religious freedom: “contre” 6, “pour” 4, “abstention” 1; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 38, against it 2.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 0, against us 14 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,10 +55,10 @@ The latest 20:
 | 8 Jun 2021 | pour | SOC (at the vote) | [l'article 3 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3802) · their vote meant: voting Pour adopted article 3 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | pour | SOC (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Pour adopted article 2 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | SOC (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | SOC (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | SOC (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | abstention | SOC (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

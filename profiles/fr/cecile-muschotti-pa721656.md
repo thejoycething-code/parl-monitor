@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (53)
+## Votes on our ground (55)
 
-Recorded positions (53): “pour” 38, “contre” 15.
-By area (every vote): abortion: “pour” 13, “contre” 6; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 20, “contre” 7; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
+Recorded positions (55): “pour” 38, “contre” 17.
+By area (every vote): abortion: “pour” 13, “contre” 6; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 20, “contre” 8; marriage and family: “contre” 1; surrogacy and embryology: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 1, against us 18 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,10 +55,10 @@ The latest 20:
 | 23 Jul 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
 | 28 Jun 2021 | pour | LAREM (at the vote) | [l'article 1er du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Ré…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3854) · bill's areas | religious freedom |
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

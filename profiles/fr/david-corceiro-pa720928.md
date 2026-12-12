@@ -24,11 +24,11 @@ Group spells, as the source dates them: MODEM (27 August 2020 to 23 September 20
 
 - Recorded at votes in the store: DEM (first 28 September 2020, last 24 February 2022).
 
-## Votes on our ground (35)
+## Votes on our ground (37)
 
-Recorded positions (35): “pour” 31, “contre” 4.
-By area (every vote): abortion: “pour” 3, “contre” 1; conversion practices: “pour” 3; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
+Recorded positions (37): “pour” 32, “contre” 5.
+By area (every vote): abortion: “pour” 3, “contre” 1; gender medicine and children: “pour” 1; conversion practices: “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 15, “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “pour” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 36, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,10 +53,10 @@ The latest 20:
 | 9 Jun 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: voting Pour adopted the bioethics bill as a whole on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | DEM (at the vote) | [l'article 17 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3805) · their vote meant: voting Pour adopted article 17 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | DEM (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: voting Pour adopted article 14 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 15 Mar 2021 | pour | DEM (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 13 Feb 2021 | pour | DEM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -17,20 +17,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); HOR (first 14 October 2024, last 9 December 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (79)
 
-Recorded positions (74): “pour” 42, “contre” 31, “abstention” 1.
-By area (every vote): abortion: “pour” 4; assisted dying: “contre” 15, “pour” 15; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “pour” 12, “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “pour” 5, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 68, against it 4.
+Recorded positions (79): “pour” 42, “contre” 36, “abstention” 1.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 15, “pour” 15; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 9, “pour” 3; religious freedom: “pour” 12, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “pour” 5, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 73, against it 4.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 8, against us 28 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 21 May 2025 | pour | HOR (at the vote) | [l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/1939) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 5 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | HOR (at the vote) | [l'amendement n° 2464 de M. Fuchs à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1938) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 104 of 149 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-03.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 22 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 105 of 151 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 23 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-12-08.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 10 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-31 to 2026-04-01.

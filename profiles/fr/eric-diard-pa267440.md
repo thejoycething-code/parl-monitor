@@ -23,11 +23,11 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 9 February 2022).
 
-## Votes on our ground (39)
+## Votes on our ground (42)
 
-Recorded positions (39): “pour” 19, “abstention” 12, “contre” 8.
-By area (every vote): abortion: “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “pour” 17, “abstention” 9, “contre” 5; surrogacy and embryology: “abstention” 1, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 24, against it 2.
+Recorded positions (42): “pour” 21, “abstention” 12, “contre” 9.
+By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 1; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 18, “abstention” 9, “contre” 5; surrogacy and embryology: “abstention” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 27, against it 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -38,12 +38,12 @@ The latest 20:
 | 30 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
-| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas | religious freedom |
-| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: to adopt amendment 407 to the text “l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: to adopt amendment 572 to the text “l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AB du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3857) · bill's areas · their vote meant: to adopt amendment 266 to the text “l'amendement n° 266 de Mme Genevard et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | abstention | LR (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
-| 13 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |
+| 13 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · their vote meant: to adopt amendment 831 to the text “l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 25 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3408) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 25 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3407) · bill's areas | religious freedom |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

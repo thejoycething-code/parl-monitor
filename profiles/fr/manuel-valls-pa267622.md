@@ -22,6 +22,18 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: SRC (first 3 July 2012, last 19 July 2012); LAREM (first 4 July 2017, last 27 September 2018).
 
+## Votes on our ground (1)
+
+Recorded positions (1): “contre” 1.
+By area (every vote): free speech and civil liberties: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 11 Jul 2018 | contre | LAREM (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+
 ## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |

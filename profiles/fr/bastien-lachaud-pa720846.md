@@ -17,27 +17,27 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
-- gender medicine and children (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (5 items point the other way)).
+- gender medicine and children (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (3 items point the other way)).
+- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (1 item point the other way)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- sex-based rights (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (2 items point the other way)).
+- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (2 items point the other way)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (3 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 25 January 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 26 November 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 25 January 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (601)
+## Votes on our ground (606)
 
-Recorded positions (601): “contre” 460, “pour” 134, “abstention” 7.
-By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 435, “pour” 69, “abstention” 5; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 1; religious freedom: “pour” 16, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 30, “contre” 12, “abstention” 1; organ donation: “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 572 vote(s): with their party's majority 571, against it 1.
+Recorded positions (606): “contre” 461, “pour” 137, “abstention” 8.
+By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 435, “pour” 69, “abstention” 5; gender medicine and children: “pour” 1; conversion practices: “pour” 3; sex-based rights: “pour” 2; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “pour” 17, “contre” 4; marriage and family: “pour” 4; surrogacy and embryology: “pour” 30, “contre” 12, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “contre” 3, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 576 vote(s): with their party's majority 575, against it 1.
 With us or against us, on the 490 recorded vote(s) with a verdict: with us 22, against us 468 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -65,7 +65,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-581 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+586 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 57 of 183 sitting(s) (57 excused or with a reason given), 2024-07-20 to 2026-12-01.
-- **Commission des affaires européennes**: attended 5 of 54 sitting(s), 2025-02-05 to 2026-11-25.
+- **Commission de la défense nationale et des forces armées**: attended 57 of 184 sitting(s) (58 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 5 of 55 sitting(s), 2025-02-05 to 2026-12-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 6 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.

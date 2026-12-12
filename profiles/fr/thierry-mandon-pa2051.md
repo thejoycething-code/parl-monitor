@@ -25,7 +25,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 ## Votes on our ground (21)
 
 Recorded positions (21): “nonVotant” 21.
-By area (every vote): parental rights and education: “nonVotant” 21.
+By area (every vote): parental rights and education: “nonVotant” 21; marriage and family: “nonVotant” 1; surrogacy and embryology: “nonVotant” 3.
 
 The latest 20:
 
@@ -38,9 +38,9 @@ The latest 20:
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°55 et les amendements identiques n° 73, 168, 311, 328, 357, 493, 572 et 705 sur l'article 12 de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/14/scrutins/831) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°40 et les amendements identiques n° 185, 305, 327, 571 et 611 sur l'article 12 de la proposition de loi relative à l'autorit…](https://www.assemblee-nationale.fr/dyn/14/scrutins/830) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°184 et les amendements identiques n° 298 et 325 sur l'article 12 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/829) | parental rights and education, tier 2 |
-| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°133 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/828) | parental rights and education, tier 2 |
-| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°132 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/827) | parental rights and education, tier 2 |
-| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°129 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/826) | parental rights and education, tier 2 |
+| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°133 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/828) | parental rights and education, marriage and family, surrogacy and embryology, tier 1 |
+| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°132 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/827) | parental rights and education, surrogacy and embryology, tier 1 |
+| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°129 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/826) | parental rights and education, surrogacy and embryology, tier 1 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°131 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/825) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [les amendements n°8 et 524 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Fam…](https://www.assemblee-nationale.fr/dyn/14/scrutins/824) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : autorité parentale et inté…](https://www.assemblee-nationale.fr/dyn/14/scrutins/823) | parental rights and education, tier 2 |

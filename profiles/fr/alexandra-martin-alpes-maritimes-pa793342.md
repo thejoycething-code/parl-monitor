@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 28 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); DR (first 28 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (59)
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 38 of 195 sitting(s) (87 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 38 of 196 sitting(s) (88 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s) (1 excused or with a reason given), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 7 of 39 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.

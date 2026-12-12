@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2025, last 26 November 2026).
+- Recorded at votes in the store: DR (first 22 October 2025, last 9 December 2026).
 
 ## Votes on our ground (29)
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 53 of 104 sitting(s), 2025-10-02 to 2026-12-02.
-- **Commission des affaires européennes**: attended 7 of 29 sitting(s), 2025-11-18 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 53 of 105 sitting(s), 2025-10-02 to 2026-12-09.
+- **Commission des affaires européennes**: attended 7 of 30 sitting(s), 2025-11-18 to 2026-12-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

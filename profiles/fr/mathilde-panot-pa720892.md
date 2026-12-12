@@ -17,25 +17,26 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (3 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (470)
+## Votes on our ground (475)
 
-Recorded positions (470): “contre” 325, “pour” 135, “abstention” 10.
-By area (every vote): abortion: “pour” 19, “contre” 4; assisted dying: “contre” 296, “pour” 68, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 8, “pour” 7; religious freedom: “pour” 27, “contre” 16, “abstention” 9; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 457 vote(s): with their party's majority 457, against it 0.
+Recorded positions (475): “contre” 325, “pour” 139, “abstention” 11.
+By area (every vote): abortion: “pour” 19, “contre” 4; assisted dying: “contre” 296, “pour” 68, “abstention” 1; gender medicine and children: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 9, “contre” 8; religious freedom: “pour” 28, “contre” 16, “abstention” 9; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 461, against it 0.
 With us or against us, on the 377 recorded vote(s) with a verdict: with us 29, against us 348 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +64,7 @@ The latest 20:
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1376 de M. de Lépinau à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7778) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1199 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7777) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-450 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+455 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (7)
 
@@ -97,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 13 of 180 sitting(s) (163 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 13 of 181 sitting(s) (164 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2024-10-24 to 2026-10-28.
 - **Commission des affaires sociales**: attended 6 of 11 sitting(s) (4 excused or with a reason given), 2025-05-02 to 2026-05-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2024-10-19 to 2026-01-30.

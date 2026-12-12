@@ -23,21 +23,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “pour” 5, “contre” 4.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (10): “pour” 6, “contre” 4.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 May 2024 | pour | LFI-NUPES (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
 | 30 Jan 2024 | pour | LFI-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 24 Jan 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting against those deletion amendments, so the single article enshrining the freedom to resort to abortion would stay in the bill (read by the free session judge) | abortion, tier 1 |
+| 29 Nov 2023 | pour | LFI-NUPES (at the vote) | [l'amendement n° 52 de Mme Soudais à l'article unique de la proposition de résolution européenne relative aux suites de la conférence sur l’…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3070) · bill's areas · their vote meant: to adopt amendment 52 to the text “Les suites de la conférence sur l’avenir de l’Europe” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Nov 2022 | pour | LFI-NUPES (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | pour | LFI-NUPES (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: a Pour vote adopted amendment 231 by M. Balanant and identical amendments, which redraft the whole constitutional bill (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | pour | LFI-NUPES (at the vote) | [le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/627) · their vote meant: a Pour vote adopted sub-amendment 588 by Mme Battistel, which changes M. Balanant's amendment 231 redrafting the whole bill (read by the free session judge) | abortion, tier 1 |

@@ -17,10 +17,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 24 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 11 December 2026).
 
-## Votes on our ground (217)
+## Votes on our ground (224)
 
-Recorded positions (217): “pour” 111, “contre” 97, “abstention” 9.
-By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 66, “pour” 41, “abstention” 5; conversion practices: “pour” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 8, “pour” 7, “abstention” 1; religious freedom: “pour” 29, “contre” 15, “abstention” 3; marriage and family: “pour” 3; surrogacy and embryology: “pour” 8, “contre” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 148, against it 4.
+Recorded positions (224): “pour” 112, “contre” 103, “abstention” 9.
+By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 66, “pour” 41, “abstention” 5; conversion practices: “pour” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 9, “pour” 8, “abstention” 1; religious freedom: “pour” 29, “contre” 19, “abstention” 3; marriage and family: “pour” 3; surrogacy and embryology: “pour” 8, “contre” 3; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “pour” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 155, against it 4.
 With us or against us, on the 106 recorded vote(s) with a verdict: with us 27, against us 79 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 18 Feb 2026 | abstention | SOC (at the vote) | [l'amendement n° 66 de Mme Lingemann à l'article 15 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5499) · **watched** | assisted dying, tier 2 |
 | 17 Feb 2026 | pour | SOC (at the vote) | [l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5479) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 219 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+204 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 63 of 150 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 63 of 154 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 19 of 35 sitting(s) (1 excused or with a reason given), 2025-02-12 to 2026-07-01.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s) (1 excused or with a reason given), 2025-03-25 to 2025-09-04.

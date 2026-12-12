@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 28 April 2026, last 2 December 2026).
+- Recorded at votes in the store: DR (first 28 April 2026, last 9 December 2026).
 
 ## Votes on our ground (4)
 
@@ -39,19 +39,20 @@ Every vote:
 | 30 Jun 2026 | abstention | DR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | DR (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-## Committees and groups (1)
+## Committees and groups (3)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 14 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 14 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale (Membre titulaire, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Membre titulaire, since 7 December 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 46 of 66 sitting(s), 2026-04-28 to 2026-12-02.
+- **Commission des affaires sociales**: attended 47 of 68 sitting(s), 2026-04-28 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 8 sitting(s), 2026-06-23 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2026-06-23 to 2026-11-10.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-09-22 to 2026-09-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

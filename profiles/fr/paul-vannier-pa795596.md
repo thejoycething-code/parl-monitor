@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (162)
+## Votes on our ground (168)
 
-Recorded positions (162): “contre” 108, “pour” 50, “abstention” 4.
-By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 101, “pour” 24, “abstention” 3; sex-based rights: “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 11, “contre” 1; prostitution and trafficking: “pour” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 158 vote(s): with their party's majority 158, against it 0.
+Recorded positions (168): “contre” 111, “pour” 52, “abstention” 5.
+By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 101, “pour” 24, “abstention” 3; sex-based rights: “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 4; religious freedom: “pour” 11, “contre” 1; prostitution and trafficking: “abstention” 2, “contre” 2, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 163, against it 0.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 10, against us 115 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 902 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7637) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 426 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7636) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-142 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 111 of 210 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 114 of 214 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 8 sitting(s), 2024-12-18 to 2026-10-14.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-29 to 2026-10-29.

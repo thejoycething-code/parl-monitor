@@ -16,22 +16,22 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: SRC (first 12 February 2013, last 10 February 2016); LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 4 June 2024); EPR (first 9 October 2024, last 15 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (289)
+## Votes on our ground (296)
 
-Recorded positions (289): “contre” 186, “pour” 102, “abstention” 1.
-By area (every vote): abortion: “pour” 10, “contre” 2; assisted dying: “contre” 120, “pour” 27; sex-based rights: “pour” 3, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 50, “contre” 27; marriage and family: “contre” 30, “pour” 4; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 286, against it 2.
+Recorded positions (296): “contre” 191, “pour” 104, “abstention” 1.
+By area (every vote): abortion: “pour” 10, “contre” 2; assisted dying: “contre” 120, “pour” 27; gender medicine and children: “pour” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 5, “pour” 4; religious freedom: “pour” 50, “contre” 29; marriage and family: “contre” 30, “pour” 4; surrogacy and embryology: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 295 vote(s): with their party's majority 293, against it 2.
 With us or against us, on the 155 recorded vote(s) with a verdict: with us 16, against us 139 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-269 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

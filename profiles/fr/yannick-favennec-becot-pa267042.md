@@ -20,21 +20,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
+- gender medicine and children (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
 - marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
+- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (2 items point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDI (first 9 October 2012, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 9 October 2018); LT (first 23 October 2018, last 23 July 2020); NI (first 22 September 2020, last 22 September 2020); DEM (first 6 October 2020, last 15 December 2020); UDI\_I (first 29 January 2021, last 20 January 2022); HOR (first 11 July 2022, last 19 December 2023); LIOT (first 30 January 2024, last 5 June 2024); LIOT (first 26 October 2024, last 1 December 2026).
+- Recorded at votes in the store: UDI (first 9 October 2012, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 9 October 2018); LT (first 23 October 2018, last 23 July 2020); NI (first 22 September 2020, last 22 September 2020); DEM (first 6 October 2020, last 15 December 2020); UDI\_I (first 29 January 2021, last 20 January 2022); HOR (first 11 July 2022, last 19 December 2023); LIOT (first 30 January 2024, last 5 June 2024); LIOT (first 26 October 2024, last 9 December 2026).
 
-## Votes on our ground (158)
+## Votes on our ground (159)
 
-Recorded positions (158): “contre” 89, “pour” 62, “abstention” 7.
-By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “contre” 84, “pour” 34, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 11, “abstention” 3, “contre” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 97, against it 9.
+Recorded positions (159): “contre” 89, “pour” 63, “abstention” 7.
+By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “contre” 84, “pour” 34, “abstention” 2; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 4, “abstention” 1; surrogacy and embryology: “pour” 11, “abstention” 3, “contre” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 97, against it 10.
 With us or against us, on the 117 recorded vote(s) with a verdict: with us 23, against us 94 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +64,7 @@ The latest 20:
 | 18 Feb 2026 | pour | LIOT (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | abstention | LIOT (at the vote) | [l'amendement n° 143 de M. Monnet et l'amendement identique suivant de rétablissement de l'article 14 bis (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5498) · **watched** | assisted dying, tier 2 |
 
-138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -91,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 64 of 190 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 65 of 191 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 2 of 5 sitting(s), 2024-11-20 to 2025-03-26.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-06-11 to 2026-05-06.

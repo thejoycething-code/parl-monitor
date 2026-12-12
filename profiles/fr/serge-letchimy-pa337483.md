@@ -22,19 +22,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: SRC (first 22 February 2013, last 10 February 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 22 June 2021).
 
-## Votes on our ground (12)
+## Votes on our ground (15)
 
-Recorded positions (12): “abstention” 6, “pour” 5, “contre” 1.
-By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “abstention” 4, “pour” 3, “contre” 1; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (15): “pour” 8, “abstention” 6, “contre” 1.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “abstention” 4, “pour” 4, “contre” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Feb 2021 | pour | SOC (at the vote) | [l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi de programmation relatif au développement solidaire…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3449) · bill's areas · their vote meant: to adopt amendment 574 to the text “l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | abstention | SOC (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | SOC (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | SOC (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | SOC (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | SOC (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | contre | SOC (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 5 Feb 2021 | abstention | SOC (at the vote) | [l'article 7 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3367) · bill's areas | religious freedom |
@@ -44,6 +45,8 @@ Every vote:
 | 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | abstention | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 12 Jul 2018 | pour | NG (at the vote) | [l'amendement n° 1269 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, re…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1030) · bill's areas · their vote meant: to adopt amendment 1269 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 11 Jul 2018 | pour | NG (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: to adopt amendment 907 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

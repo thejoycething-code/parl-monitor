@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (9 March 2024 to 9 March 2024); Dem (
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 March 2024, last 5 June 2024); DEM (first 23 October 2024, last 1 December 2026).
+- Recorded at votes in the store: DEM (first 12 March 2024, last 5 June 2024); DEM (first 23 October 2024, last 10 December 2026).
 
 ## Votes on our ground (134)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 19 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 December 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 26 November 2025); Énergies durables et hydrogène (Membre, since 26 November 2025); Logement et écoconstruction (Membre, since 26 November 2025); Montagne (Membre, since 26 November 2025); Thermalisme (Membre, since 26 November 2025); Vigne, vin et œnologie (Membre, since 26 November 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 19 November 2025).
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 187 sitting(s), 2024-10-23 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 95 of 191 sitting(s), 2024-10-23 to 2026-12-11.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 6 of 13 sitting(s), 2025-11-26 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2026-01-21 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-11-18 to 2026-11-18.

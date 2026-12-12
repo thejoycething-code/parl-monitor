@@ -19,6 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -27,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 30 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (176)
+## Votes on our ground (177)
 
-Recorded positions (176): “contre” 75, “pour” 73, “abstention” 28.
-By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 52, “contre” 25, “abstention” 22; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 6, “contre” 2, “abstention” 1; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 34, “pour” 8; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 119, against it 29.
+Recorded positions (177): “contre” 75, “pour” 74, “abstention” 28.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 52, “contre” 25, “abstention” 22; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 7, “contre” 2, “abstention” 1; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 34, “pour” 8; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 120, against it 29.
 With us or against us, on the 86 recorded vote(s) with a verdict: with us 42, against us 44 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +62,7 @@ The latest 20:
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1296 de M. Lenoir à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5556) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1296 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | RN (at the vote) | [l'amendement n° 151 de M. Clouet et l'amendement identique suivant de rétablissement de l'article 20 sexies (supprimé) de la proposition de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5509) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (34)
 
@@ -90,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 67 of 151 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-03.
-- **Commission des affaires européennes**: attended 21 of 81 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 68 of 153 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission des affaires européennes**: attended 21 of 82 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 2 of 42 sitting(s), 2026-06-17 to 2026-11-18.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 2 sitting(s), 2025-02-05 to 2025-02-05.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2024-12-04 to 2024-12-04.

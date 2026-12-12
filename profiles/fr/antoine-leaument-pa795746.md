@@ -17,9 +17,9 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (207)
+## Votes on our ground (209)
 
-Recorded positions (207): “pour” 104, “contre” 99, “abstention” 4.
-By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 79, “pour” 32, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 21, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 24, “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 203, against it 0.
+Recorded positions (209): “pour” 105, “contre” 99, “abstention” 5.
+By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 79, “pour” 32, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 22, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 24, “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 204, against it 0.
 With us or against us, on the 134 recorded vote(s) with a verdict: with us 25, against us 109 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 25 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | LFI-NFP (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-187 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+189 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 170 sitting(s), 2024-07-20 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 52 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 56 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-12-11.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 43 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires économiques**: attended 1 of 6 sitting(s), 2026-06-17 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2026-06-03 to 2026-10-06.

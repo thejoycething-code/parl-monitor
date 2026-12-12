@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 2 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (144)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 139 of 197 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 140 of 198 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2026-01-13 to 2026-06-04.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-02-24.

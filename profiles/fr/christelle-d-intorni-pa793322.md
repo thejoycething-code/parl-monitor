@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 24 November 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 10 December 2026).
 
 ## Votes on our ground (273)
 
@@ -118,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 42 of 193 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 42 of 194 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Délégation aux droits des enfants**: attended 0 of 39 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s) (3 excused or with a reason given), 2025-03-25 to 2025-09-04.

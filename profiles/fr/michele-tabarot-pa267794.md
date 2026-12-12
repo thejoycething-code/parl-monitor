@@ -25,7 +25,7 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 1 February 2013, last 25 February 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 22 October 2024, last 26 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 1 February 2013, last 25 February 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (40)
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 13 of 191 sitting(s) (174 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 1 of 75 sitting(s), 2024-10-30 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 13 of 192 sitting(s) (175 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 1 of 76 sitting(s), 2024-10-30 to 2026-12-09.
 - **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

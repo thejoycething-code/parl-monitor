@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 24 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 10 December 2026).
 
-## Votes on our ground (60)
+## Votes on our ground (76)
 
-Recorded positions (60): “pour” 29, “contre” 22, “abstention” 9.
-By area (every vote): abortion: “pour” 6; assisted dying: “pour” 11, “contre” 7, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 7, “pour” 6, “abstention” 5; religious freedom: “contre” 6, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 38, against it 12.
+Recorded positions (76): “contre” 34, “pour” 33, “abstention” 9.
+By area (every vote): abortion: “pour” 6; assisted dying: “pour” 11, “contre” 7, “abstention” 2; gender medicine and children: “contre” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 12, “pour” 10, “abstention” 5; religious freedom: “contre” 9, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “contre” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 52, against it 14.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 7, against us 21 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 26 Jan 2026 | contre | DEM (at the vote) | [le sous-amendement n° 126 de M. Gustave à l'amendement n° 46 du Gouvernement à l'article premier de la proposition de loi visant à protéger…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5158) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 7 de M. Saint-Martin à l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5157) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (14)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 2 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Secrétaire, since 2 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Président, since 8 April 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 2 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Secrétaire, since 2 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Président, since 10 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Président, since 8 April 2025).
 - **Cross-party groups:** Antisémitisme (Membre, since 20 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 20 December 2024); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Santé mentale (Membre, since 15 January 2025); Sécurité privée (Membre, since 31 March 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Commission nationale de l'informatique et des libertés (CNIL) (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 74 of 187 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 75 of 189 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 36 of 47 sitting(s) (11 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
@@ -102,6 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2025-05-21 to 2026-04-29.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-06-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative au renforcement de la sûreté dans les transports**: attended 1 of 1 sitting(s), 2025-03-06 to 2025-03-06.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

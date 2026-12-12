@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1810 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/186) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1810 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/186) | marriage and family, tier 1 |
 
 ## Notes
 

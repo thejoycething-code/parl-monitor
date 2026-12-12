@@ -27,7 +27,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 7 March 2016); NI (
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 19 February 2013, last 15 July 2015); NI (first 3 May 2016, last 6 July 2016); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 19 February 2013, last 15 July 2015); NI (first 3 May 2016, last 6 July 2016); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (576)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 118 of 202 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 118 of 204 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 17 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 5 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.

@@ -17,7 +17,7 @@ Group spells, as the source dates them: UMP (14 December 2010 to 19 June 2012); 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
@@ -29,11 +29,11 @@ Group spells, as the source dates them: UMP (14 December 2010 to 19 June 2012); 
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 24 June 2014); LES-REP (first 12 November 2015, last 5 April 2016); LR (first 4 July 2017, last 5 January 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 25 February 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (112)
 
-Recorded positions (111): “contre” 89, “pour” 20, “abstention” 2.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 34, “pour” 5, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 32, “pour” 8; religious freedom: “contre” 16, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 5, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 106, against it 3.
+Recorded positions (112): “contre” 90, “pour” 20, “abstention” 2.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 34, “pour” 5, “abstention” 2; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 33, “pour” 8; religious freedom: “contre” 16, “pour” 1; marriage and family: “pour” 2; surrogacy and embryology: “contre” 5, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 107, against it 3.
 With us or against us, on the 59 recorded vote(s) with a verdict: with us 17, against us 42 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 67 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5175) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 69 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5174) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

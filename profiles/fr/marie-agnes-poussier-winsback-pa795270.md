@@ -18,22 +18,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 12 July 2022, last 5 June 2024); HOR (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: HOR (first 12 July 2022, last 5 June 2024); HOR (first 8 October 2024, last 9 December 2026).
 
-## Votes on our ground (300)
+## Votes on our ground (304)
 
-Recorded positions (300): “contre” 158, “nonVotant” 65, “pour” 63, “abstention” 14.
-By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 104, “nonVotant” 57, “pour” 49, “abstention” 14; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “nonVotant” 8, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 200, against it 16.
+Recorded positions (304): “contre” 161, “nonVotant” 65, “pour” 64, “abstention” 14.
+By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 104, “nonVotant” 57, “pour” 49, “abstention” 14; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “nonVotant” 8, “pour” 3; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 204, against it 16.
 With us or against us, on the 128 recorded vote(s) with a verdict: with us 59, against us 69 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,11 +60,11 @@ The latest 20:
 | 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** | assisted dying, tier 1 |
 | 22 Jun 2026 | nonVotant | HOR (at the vote) | [l'amendement n° 350 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7445) · **watched** | assisted dying, tier 1 |
 
-280 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+284 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 
-- **Committees:** Commission des affaires économiques (Membre, since 4 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Attractivité économique et export (Membre, since 23 October 2026); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 23 October 2026); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 October 2026); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 3 December 2026); Impact des changements climatiques (Membre, since 23 October 2026); Littoral (Membre, since 23 October 2026); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 23 October 2026).
 - **Delegations:** Délégation chargée des groupes d’études (Membre, since 10 December 2025); Délégation chargée des groupes d’études (Président, since 10 December 2025).
 
@@ -131,6 +130,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 7 sitting(s), 2024-07-20 to 2024-10-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2024-10-16 to 2026-02-24.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 4 sitting(s), 2026-10-01 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 2 sitting(s), 2026-12-09 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2024-10-02 to 2024-10-02.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 

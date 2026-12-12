@@ -19,8 +19,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-24; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 weeks ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 5 February 2024); EPR (first 9 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 5 February 2024); EPR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (144)
+## Votes on our ground (146)
 
-Recorded positions (144): “contre” 89, “pour” 49, “abstention” 6.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 19, “pour” 9, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 9; religious freedom: “contre” 19, “pour” 14; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 16, “pour” 5, “abstention” 2; organ donation: “pour” 5, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 136, against it 1.
+Recorded positions (146): “contre” 90, “pour” 50, “abstention” 6.
+By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 19, “pour” 9, “abstention” 4; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 31, “pour” 10; religious freedom: “contre” 19, “pour” 14; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “contre” 16, “pour” 5, “abstention” 2; organ donation: “pour” 5, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 138, against it 1.
 With us or against us, on the 53 recorded vote(s) with a verdict: with us 11, against us 42 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,11 +62,11 @@ The latest 20:
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 122 de Mme Mansouri à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5495) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 205 de M. Bentz à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux so…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5494) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** Commission des affaires économiques (Membre, since 26 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 26 November 2026); Commission des affaires européennes (Membre, since 11 December 2026).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 13 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 13 January 2025); Simplification administrative (Membre, since 13 January 2025).
 - **Other bodies:** Comité de surveillance des investissements d'avenir (Membre titulaire, since 6 November 2024); Commission de surveillance de la Caisse des dépôts et consignations (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Secrétaire, since 9 June 2026).
 
@@ -85,12 +85,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 82 of 236 sitting(s), 2024-10-02 to 2026-12-02.
+- **Commission des affaires économiques**: attended 83 of 238 sitting(s), 2024-10-02 to 2026-12-08.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 36 of 52 sitting(s), 2025-10-20 to 2026-11-25.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 4 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 22 sitting(s), 2024-07-20 to 2026-11-18.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 20 sitting(s), 2026-06-09 to 2026-11-25.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2025-05-07 to 2026-04-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 3 sitting(s), 2025-01-22 to 2026-10-21.

@@ -24,12 +24,12 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 17 September 2014); LES-REP (first 29 September 2015, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 21 July 2022, last 28 May 2024); DR (first 15 October 2024, last 24 November 2026).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 September 2014); LES-REP (first 29 September 2015, last 5 April 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 21 July 2022, last 28 May 2024); DR (first 15 October 2024, last 9 December 2026).
 
-## Votes on our ground (33)
+## Votes on our ground (34)
 
-Recorded positions (33): “contre” 22, “pour” 9, “abstention” 2.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 4, “pour” 2; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “abstention” 1.
+Recorded positions (34): “contre” 22, “pour” 10, “abstention” 2.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 4, “pour” 2; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “abstention” 1, “contre” 1, “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 2 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 97 of 192 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 7 of 75 sitting(s), 2024-10-02 to 2026-11-18.
+- **Commission des affaires étrangères**: attended 98 of 193 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 7 of 76 sitting(s), 2024-10-02 to 2026-12-09.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2026-09-30.

@@ -19,17 +19,17 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (4 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 12 February 2019); NI (first 19 February 2019, last 23 February 2022); LT (first 3 October 2019, last 15 May 2020); EDS (first 26 May 2020, last 15 October 2020).
 
-## Votes on our ground (41)
+## Votes on our ground (42)
 
-Recorded positions (41): “pour” 29, “contre” 12.
-By area (every vote): abortion: “pour” 11, “contre” 5; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “pour” 15, “contre” 2.
+Recorded positions (42): “pour” 29, “contre” 12, “abstention” 1.
+By area (every vote): abortion: “pour” 11, “contre” 5; assisted dying: “contre” 1, “pour” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “contre” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 15, “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 24, against it 10.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,14 +51,14 @@ The latest 20:
 | 29 Jun 2021 | pour | NI (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · **against their party's majority** (derived from the roll call) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 7 Jun 2021 | pour | NI (at the vote) | [l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3799) · **against their party's majority** (derived from the roll call) · their vote meant: a Yes vote would have adopted amendment 324 by Mme Pinel to article 1 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | NI (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | contre | NI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | NI (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Feb 2021 | contre | NI (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 8 Oct 2020 | pour | EDS (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote passed the bill strengthening the right to abortion as a whole, at first reading (read by the free session judge) | abortion, tier 1 |
 | 8 Oct 2020 | contre | EDS (at the vote) | [l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2951) · their vote meant: a No vote opposed amendment 98 to the bill strengthening the right to abortion, which would have added a provision after article 2 bis (read by the free session judge) | abortion, tier 1 |
 | 8 Oct 2020 | pour | EDS (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2950) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote adopted article 2 of the bill strengthening the right to abortion (read by the free session judge) | abortion, tier 1 |
 | 8 Oct 2020 | pour | EDS (at the vote) | [l'article 1er ter de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2949) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Pour meant adopting article 1 ter of the bill strengthening the right to abortion, so it stays in the text (read by the free session judge) | abortion, tier 1 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

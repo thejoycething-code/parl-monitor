@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## Votes on our ground (32)
 
 Recorded positions (32): “pour” 23, “contre” 8, “abstention” 1.
-By area (every vote): abortion: “contre” 2, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; religious freedom: “pour” 18, “contre” 4; surrogacy and embryology: “contre” 2, “pour” 2, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 18, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 26, against it 4.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -37,7 +37,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Feb 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
-| 13 Feb 2021 | contre | DEM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
+| 13 Feb 2021 | contre | DEM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 21 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3401) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | DEM (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas | religious freedom |
-| 11 Feb 2021 | pour | DEM (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | DEM (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas · their vote meant: to adopt amendment 2727 to the text “l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | gender medicine and children, parental rights and education, religious freedom, tier 1 |
 
 12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

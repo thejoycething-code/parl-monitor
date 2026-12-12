@@ -31,13 +31,14 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 6 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1858 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/198) | marriage and family, tier 2 |
+| 6 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 1858 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/198) | marriage and family, tier 1 |
 
 ## Attendance
 
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'aide à mourir**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi sur la profession d'infirmier**: attended 1 of 1 sitting(s), 2025-06-03 to 2025-06-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à doter la France d’une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité des professionnels de santé**: attended 1 of 1 sitting(s), 2025-05-20 to 2025-05-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2025**: attended 1 of 1 sitting(s), 2024-11-27 to 2024-11-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2026**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.

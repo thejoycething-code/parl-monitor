@@ -19,27 +19,27 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 2 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 10 December 2026).
 
-## Votes on our ground (700)
+## Votes on our ground (705)
 
-Recorded positions (700): “contre” 567, “pour” 131, “abstention” 2.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 521, “pour” 85, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 21, “contre” 12; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 21, “pour” 17, “abstention” 1; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 685 vote(s): with their party's majority 669, against it 16.
-With us or against us, on the 509 recorded vote(s) with a verdict: with us 69, against us 440 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (705): “contre” 571, “pour” 131, “abstention” 3.
+By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 521, “pour” 85, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “pour” 21, “contre” 13; marriage and family: “contre” 15, “pour” 1; surrogacy and embryology: “contre” 22, “pour” 17, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 689 vote(s): with their party's majority 672, against it 17.
+With us or against us, on the 510 recorded vote(s) with a verdict: with us 69, against us 441 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -60,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-680 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+685 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 170 of 237 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 172 of 239 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires économiques**: attended 12 of 19 sitting(s), 2024-10-15 to 2026-11-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-02-05 to 2026-05-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-02-19 to 2026-11-04.

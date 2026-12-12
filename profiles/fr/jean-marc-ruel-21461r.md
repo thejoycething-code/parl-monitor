@@ -9,22 +9,22 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: RDSE (first 18 December 2024, last 10 July 2025).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “pour” 7, “contre” 3, “abstention” 2.
-By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 4; religious freedom: “abstention” 2, “pour” 1; marriage and family: “contre” 3, “pour” 1.
+Recorded positions (13): “pour” 7, “abstention” 3, “contre” 3.
+By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 4; parental rights and education: “abstention” 1; religious freedom: “abstention” 2, “pour” 1; marriage and family: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -41,9 +41,10 @@ Every vote:
 | 20 Feb 2025 | contre | RDSE (at the vote) | [sur l'article unique de la proposition de loi visant à interdire un mariage en France lorsque l'un des futurs époux réside de façon irrégul…](https://www.senat.fr/scrutin-public/2024/scr2024-208.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | pour | RDSE (at the vote) | [sur les amendements identiques n° 2, présenté par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, n° 8,…](https://www.senat.fr/scrutin-public/2024/scr2024-207.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | contre | RDSE (at the vote) | [sur la motion n° 1, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tend…](https://www.senat.fr/scrutin-public/2024/scr2024-206.html) | marriage and family, tier 2 |
-| 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant à a…](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
-| 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant…](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
+| 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
+| 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
 | 18 Feb 2025 | pour | RDSE (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · **against us** (confirmed reading) · their vote meant: voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
+| 18 Jan 2025 | abstention | RDSE (at the vote) | [sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde Ollivier et les membres du groupe Écologiste - Solidarité et Territoires, sur…](https://www.senat.fr/scrutin-public/2024/scr2024-163.html) · bill's areas | parental rights and education, tier 1 |
 
 ## Notes
 

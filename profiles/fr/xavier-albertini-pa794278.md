@@ -19,19 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 18 July 2022, last 28 May 2024); HOR (first 15 October 2024, last 2 December 2026).
+- Recorded at votes in the store: HOR (first 18 July 2022, last 28 May 2024); HOR (first 15 October 2024, last 9 December 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (50)
 
-Recorded positions (49): “contre” 31, “pour” 17, “abstention” 1.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 27, “pour” 9, “abstention” 1; free speech and civil liberties: “pour” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 42, against it 5.
+Recorded positions (50): “contre” 32, “pour” 17, “abstention” 1.
+By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 27, “pour” 9, “abstention” 1; free speech and civil liberties: “pour” 3, “contre” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 43, against it 5.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 4, against us 30 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 19 May 2025 | contre | HOR (at the vote) | [l'amendement n° 142 de M. Le Fur et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1862) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | contre | HOR (at the vote) | [l'amendement n° 1856 de M. Monnet à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1861) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 94 of 188 sitting(s) (9 excused or with a reason given), 2025-01-14 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 95 of 190 sitting(s) (9 excused or with a reason given), 2025-01-14 to 2026-12-09.
 - **Commission des affaires économiques**: attended 14 of 48 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2025-01-13.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 7 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.

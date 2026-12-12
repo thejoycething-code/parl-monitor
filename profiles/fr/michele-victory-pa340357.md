@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (25 December 2017 to 25 December 2017
 
 - Recorded at votes in the store: NG (first 18 January 2018, last 31 July 2018); SOC (first 26 September 2018, last 24 February 2022).
 
-## Votes on our ground (60)
+## Votes on our ground (64)
 
-Recorded positions (60): “pour” 39, “contre” 16, “abstention” 5.
-By area (every vote): abortion: “pour” 11, “contre” 4, “abstention” 1; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 5; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1; religious freedom: “contre” 5, “pour” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 15, “contre” 3, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+Recorded positions (64): “pour” 42, “contre” 17, “abstention” 5.
+By area (every vote): abortion: “pour” 11, “contre” 4, “abstention” 1; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 7; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1; religious freedom: “contre” 6, “pour” 4, “abstention” 1; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 15, “contre” 4, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 1, against us 16 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 9 Jun 2021 | pour | SOC (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: voting Pour adopted amendment 1 by Ms Fiat to article 7 ter of the bioethics bill, taken at a second deliberation (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | SOC (at the vote) | [l'amendement n° 602 de M. Lachaud et les amendements identiques suivants à l'article 20 du projet de loi relatif à la bioéthique (nouvelle…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3806) · their vote meant: voting Pour supported amendment 602 by Mr Lachaud and identical amendments to article 20 of the bioethics bill; the amendment was rejected (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

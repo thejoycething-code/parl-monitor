@@ -32,7 +32,7 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 7 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 5253 rect. du rapporteur à l'article 4 du projet de loi portant ouverture du mariage aux couples de personnes de même sexe.](https://www.assemblee-nationale.fr/dyn/14/scrutins/234) | marriage and family, tier 2 |
-| 7 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2137 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/231) | marriage and family, tier 2 |
+| 7 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2137 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/231) | marriage and family, tier 1 |
 
 ## Notes
 

@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (264)
+## Votes on our ground (271)
 
-Recorded positions (264): “pour” 166, “contre” 81, “abstention” 17.
-By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 150, “contre” 40, “abstention” 13; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 36, “pour” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 242, against it 3.
+Recorded positions (271): “pour” 171, “contre” 81, “abstention” 19.
+By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 150, “contre” 40, “abstention” 13; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 7, “contre” 3, “abstention” 2; marriage and family: “contre” 36, “pour” 8; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 250 vote(s): with their party's majority 247, against it 3.
 With us or against us, on the 159 recorded vote(s) with a verdict: with us 147, against us 12 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 194 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2729) | marriage and family, tier 2 |
 
-244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+251 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

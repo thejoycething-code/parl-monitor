@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 August 2023 to 21 August 2023); R
 
 - Recorded at votes in the store: RE (first 25 September 2023, last 5 June 2024).
 
-## Votes on our ground (4)
+## Votes on our ground (9)
 
-Recorded positions (4): “pour” 4.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 2; marriage and family: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 3, against it 1.
+Recorded positions (9): “pour” 6, “contre” 3.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 2; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 8, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -37,8 +37,13 @@ Every vote:
 |---|---|---|---|---|
 | 31 May 2024 | pour | RE (at the vote) | [l'amendement n° 3003 de M. Didier Martin à l'article 2 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4008) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
 | 31 May 2024 | pour | RE (at the vote) | [l'amendement n° 1818 de M. Pilato à l'article 2 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4007) | assisted dying, tier 2 |
+| 20 Mar 2024 | contre | RE (at the vote) | [l'amendement n° 55 de Mme Morel à l'article 4 A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à améliorer l'…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3558) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Feb 2024 | contre | RE (at the vote) | [l'amendement n° 156 de Mme Perrine Goulet à l'article 1er A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3356) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
+| 29 Nov 2023 | contre | RE (at the vote) | [l'amendement n° 52 de Mme Soudais à l'article unique de la proposition de résolution européenne relative aux suites de la conférence sur l’…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3070) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Oct 2023 | pour | RE (at the vote) | [l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19 du projet de loi de financement de la sécurité soc…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2820) · bill's areas · their vote meant: to adopt amendment 305 to the text “l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 11 Oct 2023 | pour | RE (at the vote) | [l'amendement n° 770 de M. Studer après l'article 5 quater du projet de loi visant à sécuriser et réguler l'espace numérique (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2733) · bill's areas · their vote meant: to adopt amendment 770 to the text “Projet de loi visant à sécuriser et réguler l’espace numérique” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

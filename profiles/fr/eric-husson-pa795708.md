@@ -32,9 +32,9 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 50 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4034) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Notes
 

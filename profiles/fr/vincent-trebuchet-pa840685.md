@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 26 November 2026).
+- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 9 December 2026).
 
 ## Votes on our ground (412)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 137 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 141 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission des affaires étrangères**: attended 37 of 121 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-05-20.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 1 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires économiques**: attended 0 of 9 sitting(s), 2026-10-13 to 2026-10-21.

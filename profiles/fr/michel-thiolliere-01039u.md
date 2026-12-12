@@ -1,0 +1,39 @@
+# Michel Thiollière
+
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** Les Républicains; latest seen in the member list
+- **Constituency or region:** Loire
+- **Status:** not on the source's current list
+- **Source id:** `01039U`
+
+## Length of service
+
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: RDSE (first 4 October 2006, last 22 September 2008); Les Républicains (first 14 October 2008, last 9 April 2010).
+
+## Votes on our ground (3)
+
+Recorded positions (3): “contre” 1, “nonVotant” 1, “pour” 1.
+By area (every vote): sex-based rights: “nonVotant” 1; marriage and family: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 Oct 2007 | nonVotant | RDSE (at the vote) | [sur le sous-amendement n° 67, présenté par Mmes Alima Boumediene-Thiery, Marie-Christine Blandin, Dominique Voynet et plusieurs de leurs co…](https://www.senat.fr/scrutin-public/2007/scr2007-9.html) | sex-based rights, tier 2 |
+| 3 Oct 2007 | pour | RDSE (at the vote) | [sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet de loi, adopté par l'Assemblée nationale après déc…](https://www.senat.fr/scrutin-public/2007/scr2007-8.html) · their vote meant: to adopt amendment 203 to the text “sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 4 Oct 2006 | contre | RDSE (at the vote) | [sur la motion n° 35, présentée par Mmes Josiane Mathon-Poinat, Nicole Borvo Cohen-Seat, Eliane Assassi et les membres du groupe communiste…](https://www.senat.fr/scrutin-public/2006/scr2006-1.html) | marriage and family, tier 2 |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

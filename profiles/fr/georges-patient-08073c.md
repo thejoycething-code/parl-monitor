@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -21,14 +21,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: RDPI (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: SER (first 14 October 2008, last 22 February 2017); RDPI (first 4 July 2017, last 21 July 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (265)
 
-Recorded positions (73): “contre” 31, “abstention” 22, “pour” 20.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 18, “abstention” 16, “pour” 5; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 4; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “abstention” 4, “contre” 4; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 50, against it 1.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 11, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (265): “contre” 137, “pour” 81, “abstention” 37, “nonVotant” 10.
+By area (every vote): abortion: “contre” 18, “pour” 13, “abstention” 4; assisted dying: “contre” 23, “abstention” 18, “pour” 7, “nonVotant” 1; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 10, “contre” 4; parental rights and education: “abstention” 2, “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “contre” 15, “abstention” 7, “pour” 3; marriage and family: “contre” 37, “pour” 12; surrogacy and embryology: “contre” 31, “pour” 24, “nonVotant” 9, “abstention” 3; prostitution and trafficking: “contre” 4, “pour” 4, “abstention” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 217, against it 1.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 12, against us 14 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 11 May 2026 | pour | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | contre | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+245 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

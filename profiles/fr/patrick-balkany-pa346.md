@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2053 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/167) | marriage and family, tier 2 |
+| 5 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 2053 de M. Poisson et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/167) | marriage and family, tier 1 |
 | 3 Feb 2013 | abstention | UMP (at the vote) | [le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du projet de loi portant ou…](https://www.assemblee-nationale.fr/dyn/14/scrutins/121) | marriage and family, tier 1 |
 
 ## Notes

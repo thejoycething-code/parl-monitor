@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 3 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 10 December 2026).
 
-## Votes on our ground (444)
+## Votes on our ground (452)
 
-Recorded positions (444): “contre” 323, “pour” 111, “abstention” 10.
-By area (every vote): abortion: “pour” 10, “contre” 6; assisted dying: “contre” 301, “pour” 58, “abstention” 1; sex-based rights: “pour” 6, “contre” 4; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “pour” 15, “abstention” 8, “contre” 5; marriage and family: “pour” 1; surrogacy and embryology: “pour” 15, “contre” 5, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 431 vote(s): with their party's majority 406, against it 25.
+Recorded positions (452): “contre” 329, “pour” 113, “abstention” 10.
+By area (every vote): abortion: “pour” 10, “contre” 6; assisted dying: “contre” 302, “pour” 58, “abstention” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 6, “contre” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 6, “contre” 5; religious freedom: “pour” 15, “abstention” 8, “contre” 8; marriage and family: “pour” 1; surrogacy and embryology: “pour” 15, “contre” 5, “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 439 vote(s): with their party's majority 414, against it 25.
 With us or against us, on the 310 recorded vote(s) with a verdict: with us 35, against us 275 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 84 de M. Hetzel et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7664) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 906 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7663) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+432 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 115 of 193 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 116 of 194 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires étrangères**: attended 3 of 6 sitting(s), 2026-02-24 to 2026-11-25.

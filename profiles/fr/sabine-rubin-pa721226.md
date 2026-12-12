@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 - Recorded at votes in the store: FI (first 4 July 2017, last 24 February 2022).
 
-## Votes on our ground (36)
+## Votes on our ground (42)
 
-Recorded positions (36): “contre” 16, “pour” 13, “abstention” 7.
-By area (every vote): assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “contre” 13, “pour” 7, “abstention” 6; surrogacy and embryology: “pour” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 26, against it 1.
+Recorded positions (42): “contre” 17, “pour” 15, “abstention” 10.
+By area (every vote): assisted dying: “contre” 1, “pour” 1; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “abstention” 3, “contre” 3; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 14, “pour” 8, “abstention” 6; marriage and family: “abstention” 1; surrogacy and embryology: “pour” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 29, against it 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -46,9 +46,9 @@ The latest 20:
 | 12 Feb 2021 | pour | FI (at the vote) | [l'article 24 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3406) · bill's areas | religious freedom |
 | 12 Feb 2021 | contre | FI (at the vote) | [l'article 23 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3405) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | FI (at the vote) | [l'article 22 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3403) · bill's areas | religious freedom |
-| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas | religious freedom |
-| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
-| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, parental rights and education, religious freedom, tier 1 |
+| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
+| 11 Feb 2021 | contre | FI (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
 | 11 Feb 2021 | abstention | FI (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | FI (at the vote) | [l'article 20 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3393) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | FI (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
@@ -57,7 +57,7 @@ The latest 20:
 | 8 Feb 2021 | pour | FI (at the vote) | [l'article 11 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3371) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | FI (at the vote) | [l'article 10 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3370) · bill's areas | religious freedom |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

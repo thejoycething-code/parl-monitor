@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (731)
+## Votes on our ground (732)
 
-Recorded positions (731): “pour” 563, “contre” 150, “abstention” 18.
-By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 1; assisted dying: “pour” 535, “contre” 96, “abstention” 11; sex-based rights: “abstention” 2, “pour” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 18, “pour” 15, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 21, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 713 vote(s): with their party's majority 712, against it 1.
+Recorded positions (732): “pour” 564, “contre” 150, “abstention” 18.
+By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 1; assisted dying: “pour” 535, “contre” 96, “abstention” 11; sex-based rights: “abstention” 2, “pour” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 18, “pour” 15, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 21, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 714 vote(s): with their party's majority 713, against it 1.
 With us or against us, on the 609 recorded vote(s) with a verdict: with us 573, against us 36 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 334 de M. Renault à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7710) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 334 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 453 (rect.) de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7709) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 453 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-711 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+712 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (40)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 66 of 151 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 65 of 153 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 3 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

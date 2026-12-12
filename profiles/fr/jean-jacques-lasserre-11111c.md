@@ -1,0 +1,58 @@
+# Jean-Jacques Lasserre
+
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** UCI; latest seen in the member list
+- **Constituency or region:** Pyrénées-Atlantiques
+- **Status:** not on the source's current list
+- **Source id:** `11111C`
+
+## Length of service
+
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UCI (first 18 October 2011, last 4 August 2017).
+
+## Votes on our ground (62)
+
+Recorded positions (62): “pour” 32, “abstention” 11, “nonVotant” 11, “contre” 8.
+By area (every vote): abortion: “abstention” 4; assisted dying: “contre” 2, “nonVotant” 2, “pour” 2, “abstention” 1; marriage and family: “pour” 27, “nonVotant” 7, “contre” 4, “abstention” 2; surrogacy and embryology: “nonVotant” 2; prostitution and trafficking: “abstention” 4, “pour” 3, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 36, against it 4.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Feb 2017 | abstention | UCI (at the vote) | [l'amendement n° 1 rectifié bis, présenté par Mme Patricia Schillinger et les membres du groupe socialiste et républicain, à l'article uniqu…](https://www.senat.fr/scrutin-public/2016/scr2016-99.html) | abortion, tier 1 |
+| 14 Feb 2017 | abstention | UCI (at the vote) | [sur l'amendement n° 2 rectifié, présenté par Mme Françoise Gatel et plusieurs de ses collègues, à l'article unique de la proposition de loi…](https://www.senat.fr/scrutin-public/2016/scr2016-98.html) | abortion, tier 1 |
+| 7 Dec 2016 | abstention | UCI (at the vote) | [sur l'article unique de la proposition de loi, adoptée par l'Assemblée nationale après engagement de la procédure accélérée, relative à l'e…](https://www.senat.fr/scrutin-public/2016/scr2016-73.html) | abortion, tier 1 |
+| 7 Dec 2016 | abstention | UCI (at the vote) | [sur l'amendement n° 2 rectifié bis, présenté par Mme Françoise Gatel et plusieurs de ses collègues à l'article unique de la proposition de…](https://www.senat.fr/scrutin-public/2016/scr2016-72.html) | abortion, tier 1 |
+| 10 Mar 2016 | abstention | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale en nouvelle lecture, visant à renforcer la lutte contre le systè…](https://www.senat.fr/scrutin-public/2015/scr2015-174.html) | prostitution and trafficking, tier 1 |
+| 10 Mar 2016 | abstention | UCI (at the vote) | [sur l'amendement n° 1 rectifié bis, présenté par Mme Maryvonne Blondin et plusieurs de ses collègues, l'amendement n° 4, présenté par Mme L…](https://www.senat.fr/scrutin-public/2015/scr2015-173.html) | prostitution and trafficking, tier 1 |
+| 29 Oct 2015 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée avec modifications par l'Assemblée nationale, créant de nouveaux droits en faveur des mala…](https://www.senat.fr/scrutin-public/2015/scr2015-35.html) | assisted dying, tier 2 |
+| 29 Oct 2015 | abstention | UCI (at the vote) | [sur l'amendement n° 1 rectifié, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article 3 de la proposition de loi, adopté…](https://www.senat.fr/scrutin-public/2015/scr2015-34.html) | assisted dying, tier 2 |
+| 29 Oct 2015 | nonVotant | UCI (at the vote) | [sur l'amendement n° 13 rectifié bis, présenté par M. Dominique de Legge et plusieurs de ses collègues, à l'article 3 de la proposition de l…](https://www.senat.fr/scrutin-public/2015/scr2015-33.html) | assisted dying, tier 2 |
+| 29 Oct 2015 | contre | UCI (at the vote) | [sur l'amendement n° 28, présenté par le Gouvernement, à l'article 2 de la proposition de loi, adoptée avec modifications par l'Assemblée na…](https://www.senat.fr/scrutin-public/2015/scr2015-32.html) | assisted dying, tier 2 |
+| 14 Oct 2015 | abstention | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée avec modifications par l'Assemblée nationale, visant à renforcer la lutte contre le systèm…](https://www.senat.fr/scrutin-public/2015/scr2015-25.html) | prostitution and trafficking, tier 1 |
+| 14 Oct 2015 | abstention | UCI (at the vote) | [sur l'amendement n° 5 rectifié bis, présenté par Mme Maryvonne Blondin et plusieurs de ses collègues, sur l'amendement n°8 rectifié par Mme…](https://www.senat.fr/scrutin-public/2015/scr2015-24.html) | prostitution and trafficking, tier 1 |
+| 14 Oct 2015 | contre | UCI (at the vote) | [sur l'amendement n° 1 présenté par Mme Catherine Troendlé, à l'article 13 de la proposition de loi, adoptée avec modifications par l'Assemb…](https://www.senat.fr/scrutin-public/2015/scr2015-23.html) · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 23 Jun 2015 | contre | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale, créant de nouveaux droits en faveur des malades et des personne…](https://www.senat.fr/scrutin-public/2014/scr2014-215.html) | assisted dying, tier 2 |
+| 17 Jun 2015 | pour | UCI (at the vote) | [sur l'article 3 de la proposition de loi, adoptée par l'Assemblée nationale, créant de nouveaux droits en faveur des malades et des personn…](https://www.senat.fr/scrutin-public/2014/scr2014-205.html) | assisted dying, tier 2 |
+| 16 Jun 2015 | nonVotant | UCI (at the vote) | [sur l'amendement n° 9 rectifié, présenté par M. Jean-Pierre Godefroy et plusieurs de ses collègues, à l'article additionnel après l'article…](https://www.senat.fr/scrutin-public/2014/scr2014-204.html) | assisted dying, tier 2 |
+| 30 Mar 2015 | contre | UCI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale, renforçant la lutte contre le système prostitutionnel dont l'in…](https://www.senat.fr/scrutin-public/2014/scr2014-115.html) · **against their party's majority** (derived from the roll call) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 30 Mar 2015 | pour | UCI (at the vote) | [sur l'amendement n° 3 rectifié bis, présenté par Mme Laurence Cohen et plusieurs de ses collègues, et l'amendement n° 12 rectifié bis, prés…](https://www.senat.fr/scrutin-public/2014/scr2014-114.html) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 3 to the text “sur l'amendement n° 3 rectifié bis, présenté par Mme Laurence Cohen et plusieurs de ses…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 30 Mar 2015 | pour | UCI (at the vote) | [sur l'amendement n° 31 rectifié bis, présenté par Mme Chantal Jouanno et plusieurs de ses collègues, tendant à rétablir l'article 16 de la…](https://www.senat.fr/scrutin-public/2014/scr2014-113.html) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 31 to the text “sur l'amendement n° 31 rectifié bis, présenté par Mme Chantal Jouanno et plusieurs de ses…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 30 Mar 2015 | pour | UCI (at the vote) | [sur l'amendement n° 1 rectifié, présenté par M. Jean-Pierre Vial et plusieurs de ses collègues, tendant à supprimer l'article 13 de la prop…](https://www.senat.fr/scrutin-public/2014/scr2014-112.html) · their vote meant: to adopt amendment 1 to the text “sur l'amendement n° 1 rectifié, présenté par M. Jean-Pierre Vial et plusieurs de ses…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

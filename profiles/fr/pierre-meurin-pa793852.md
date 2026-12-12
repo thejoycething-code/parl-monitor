@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 3 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 15 October 2024, last 9 December 2026).
 
-## Votes on our ground (490)
+## Votes on our ground (491)
 
-Recorded positions (490): “pour” 401, “contre” 76, “abstention” 13.
-By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “pour” 395, “contre” 57, “abstention” 10; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 476 vote(s): with their party's majority 474, against it 2.
+Recorded positions (491): “pour” 402, “contre” 76, “abstention” 13.
+By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “pour” 395, “contre” 57, “abstention” 10; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 477 vote(s): with their party's majority 475, against it 2.
 With us or against us, on the 430 recorded vote(s) with a verdict: with us 420, against us 10 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 651 de Mme de Maistre à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7715) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 171 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-470 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+471 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 49 of 150 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 49 of 152 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s), 2025-04-28 to 2025-05-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-10-20 to 2025-10-21.

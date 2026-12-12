@@ -23,11 +23,11 @@ Group spells, as the source dates them: NI (28 May 2020 to 3 June 2020); LR (4 J
 
 - Recorded at votes in the store: LR (first 4 June 2020, last 24 February 2022).
 
-## Votes on our ground (70)
+## Votes on our ground (73)
 
-Recorded positions (70): “pour” 36, “contre” 29, “abstention” 5.
-By area (every vote): abortion: “contre” 2, “pour” 2; religious freedom: “pour” 18, “contre” 8, “abstention” 5; surrogacy and embryology: “contre” 19, “pour” 16.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 65, against it 0.
+Recorded positions (73): “pour” 39, “contre” 29, “abstention” 5.
+By area (every vote): abortion: “contre” 2, “pour” 2; parental rights and education: “pour” 1; religious freedom: “pour” 19, “contre” 8, “abstention” 5; marriage and family: “contre” 4, “pour” 3; surrogacy and embryology: “contre” 19, “pour” 19.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 68, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -43,7 +43,7 @@ The latest 20:
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 31 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3414) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 27 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3410) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 26 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3409) · bill's areas | religious freedom |
-| 11 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas · their vote meant: to adopt amendment 1024 to the text “l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect…” (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
 | 11 Feb 2021 | pour | LR (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | LR (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Feb 2021 | contre | LR (at the vote) | [l'article 7 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3367) · bill's areas | religious freedom |
 | 5 Feb 2021 | contre | LR (at the vote) | [l'article 6 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3366) · bill's areas | religious freedom |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

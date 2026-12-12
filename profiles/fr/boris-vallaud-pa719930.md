@@ -17,10 +17,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -28,12 +28,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 14 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (358)
 
 Recorded positions (358): “contre” 203, “pour” 131, “abstention” 24.
-By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 182, “pour” 54, “abstention” 3; conversion practices: “pour” 2; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 3, “abstention” 2; religious freedom: “pour” 29, “abstention” 19, “contre” 17; marriage and family: “pour” 17; surrogacy and embryology: “pour” 7; prostitution and trafficking: “pour” 3, “contre” 1.
+By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 182, “pour” 54, “abstention” 3; gender medicine and children: “abstention” 1; conversion practices: “pour” 2; sex-based rights: “pour” 5; parental rights and education: “abstention” 2; free speech and civil liberties: “pour” 3, “abstention” 2; religious freedom: “pour” 29, “abstention” 19, “contre” 17; marriage and family: “pour” 17; surrogacy and embryology: “pour” 7; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 311 vote(s): with their party's majority 307, against it 4.
 With us or against us, on the 213 recorded vote(s) with a verdict: with us 13, against us 200 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -102,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 4 of 194 sitting(s) (188 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 4 of 195 sitting(s) (189 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2024-10-24 to 2024-10-24.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-20 to 2025-10-20.

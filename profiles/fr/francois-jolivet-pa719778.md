@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-10; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 16 February 2022); HOR (first 11 July 2022, last 29 May 2024); HOR (first 14 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 16 February 2022); HOR (first 11 July 2022, last 29 May 2024); HOR (first 14 October 2024, last 9 December 2026).
 
-## Votes on our ground (130)
+## Votes on our ground (132)
 
-Recorded positions (130): “contre” 71, “pour” 54, “abstention” 5.
-By area (every vote): abortion: “contre” 7, “pour” 2; assisted dying: “contre” 39, “pour” 22, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 17, “contre” 5; surrogacy and embryology: “contre” 17, “pour” 8, “abstention” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 94, against it 31.
+Recorded positions (132): “contre” 72, “pour” 55, “abstention” 5.
+By area (every vote): abortion: “contre” 7, “pour” 2; assisted dying: “contre” 39, “pour” 22, “abstention” 1; gender medicine and children: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “pour” 18, “contre” 5; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 17, “pour” 8, “abstention” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 95, against it 32.
 With us or against us, on the 61 recorded vote(s) with a verdict: with us 13, against us 48 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 59 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5683) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 42 de M. Hetzel et les amendements identiques suivants de suppression de l'article 17 (examen prioritaire) de la propositio…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5681) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 42 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Vice-président, since 4 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Président, since 2 December 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 December 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Vice-président, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Président, since 2 December 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 11 February 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Déserts médicaux et accès aux soins (Membre, since 11 February 2025); Élevage et pastoralisme (Membre, since 11 February 2025); Industries du luxe (Membre, since 11 February 2025); Logement et écoconstruction (Membre, since 11 February 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Ruralité (Membre, since 11 February 2025); Ruralité (Secrétaire, since 26 March 2025); Vigne, vin et œnologie (Membre, since 11 February 2025).
 - **Other bodies:** Comité de suivi de l'Agence française de l'adoption (Membre titulaire, since 6 November 2024).
 
@@ -92,10 +92,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 332 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 159 of 335 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
-- **Commission des affaires économiques**: attended 8 of 9 sitting(s), 2025-01-13 to 2026-11-03.
+- **Commission des affaires économiques**: attended 10 of 11 sitting(s), 2025-01-13 to 2026-12-08.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-05-07 to 2025-05-07.

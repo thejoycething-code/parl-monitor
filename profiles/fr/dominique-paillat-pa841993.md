@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (24 May 2026 to 7 June 2026); HOR (8 
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 16 June 2026, last 2 December 2026).
+- Recorded at votes in the store: HOR (first 16 June 2026, last 9 December 2026).
 
 ## Votes on our ground (4)
 
@@ -48,7 +48,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 20 of 32 sitting(s), 2026-06-09 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 21 of 36 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (938)
+## Votes on our ground (940)
 
-Recorded positions (938): “contre” 670, “pour” 249, “abstention” 19.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 658, “pour” 216, “abstention” 16; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 24, “contre” 9, “abstention” 3; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 918 vote(s): with their party's majority 913, against it 5.
+Recorded positions (940): “contre” 670, “pour” 251, “abstention” 19.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 658, “pour” 216, “abstention” 16; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 26, “contre” 9, “abstention” 3; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 920 vote(s): with their party's majority 915, against it 5.
 With us or against us, on the 708 recorded vote(s) with a verdict: with us 62, against us 646 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-918 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+920 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -70,9 +70,9 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Aug 2025 | [Réquisition des contraceptifs menacés de destruction](https://www.assemblee-nationale.fr/dyn/17/dossiers/requisition_contraceptifs_destruction) | DLR5L17N52615 | first author (initiator of the dossier) | abortion |
 
-## Committees and groups (16)
+## Committees and groups (17)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre suppléant, since 25 November 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Vice-président, since 17 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle (Membre titulaire, since 7 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2027 (Membre suppléant, since 25 November 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 17 February 2025); Aéronautique et espace (Secrétaire, since 17 February 2025); Déserts médicaux et accès aux soins (Membre, since 17 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 17 February 2025); Filière brassicole (Membre, since 17 February 2025); Kurdes (Membre, since 17 February 2025); Kurdes (Secrétaire, since 5 March 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 17 February 2025); VIH et Sida (Membre, since 17 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 21 July 2026).
 - **Other bodies:** Conseil d'administration de l'Office franco-allemand pour la jeunesse (Membre titulaire, since 6 November 2024).
@@ -100,10 +100,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 172 of 237 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 173 of 239 sitting(s), 2024-07-20 to 2026-12-09.
 - **PO847238**: attended 4 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 30 sitting(s), 2025-03-20 to 2025-05-07.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 22 sitting(s), 2026-07-21 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 23 sitting(s), 2026-07-21 to 2026-12-08.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 18 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-11-05 to 2026-01-08.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-04-30 to 2026-05-06.
@@ -112,7 +112,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2025-05-27 to 2026-06-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
-- 3 more body(ies) in the store.
+- 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

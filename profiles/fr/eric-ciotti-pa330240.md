@@ -21,19 +21,19 @@ Group spells, as the source dates them: UMP (27 June 2007 to 19 June 2012); UMP 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (3 items point the other way)).
 - surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 8 April 2013, last 5 June 2014); LES-REP (first 26 January 2016, last 8 February 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 3 June 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 24 November 2026).
+- Recorded at votes in the store: UMP (first 8 April 2013, last 5 June 2014); LES-REP (first 26 January 2016, last 8 February 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 3 June 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 9 December 2026).
 
-## Votes on our ground (90)
+## Votes on our ground (95)
 
-Recorded positions (90): “pour” 43, “contre” 41, “abstention” 6.
-By area (every vote): abortion: “pour” 4; assisted dying: “pour” 7, “contre” 4; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 21, “abstention” 4, “contre” 3; marriage and family: “contre” 31, “pour” 3; surrogacy and embryology: “abstention” 2, “contre” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 83, against it 1.
+Recorded positions (95): “pour” 47, “contre” 42, “abstention” 6.
+By area (every vote): abortion: “pour” 4; assisted dying: “pour” 7, “contre” 4; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “pour” 24, “abstention” 4, “contre” 4; marriage and family: “contre” 31, “pour” 4; surrogacy and embryology: “abstention” 2, “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 88, against it 1.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 8, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jun 2025 | contre | UDR (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | UDR (at the vote) | [le sous-amendement n° 194 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2729) | marriage and family, tier 2 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (9)
 
@@ -108,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 33 of 164 sitting(s) (52 excused or with a reason given), 2024-10-30 to 2026-05-28.
-- **Commission des affaires étrangères**: attended 7 of 64 sitting(s) (56 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 7 of 65 sitting(s) (57 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

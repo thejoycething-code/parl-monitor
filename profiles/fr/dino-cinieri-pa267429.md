@@ -25,17 +25,20 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 8 February 2022); LR (first 11 July 2022, last 13 November 2023).
 
-## Votes on our ground (26)
+## Votes on our ground (33)
 
-Recorded positions (26): “pour” 17, “contre” 7, “abstention” 2.
-By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 4, “pour” 2; surrogacy and embryology: “contre” 2; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (33): “pour” 24, “contre” 7, “abstention” 2.
+By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 4, “pour” 4; surrogacy and embryology: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 30 Oct 2023 | pour | LR (at the vote) | [l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19 du projet de loi de financement de la sécurité soc…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2820) · bill's areas · their vote meant: to adopt amendment 305 to the text “l'amendement n° 305 de Mme Keloua Hachi et l'amendement identique suivant à l'article 19…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Mar 2023 | pour | LR (at the vote) | [l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à étendre le champ d'application de la peine complémentai…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1127) · bill's areas · their vote meant: to adopt amendment 4 to the text “l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 6 Mar 2023 | pour | LR (at the vote) | [l'amendement n° 14 de M. Cinieri à l'article 2 de la proposition de loi visant à garantir le respect du droit à l'image des enfants (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1115) · bill's areas · their vote meant: to adopt amendment 14 to the text “Garantir le respect du droit à l'image des enfants” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 16 Jan 2023 | pour | LR (at the vote) | [l'ensemble de la proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/16/scrutins/837) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [l'article 2 de la proposition de loi créant une aide universelle d'urgence pour les victimes de violences conjugales et intrafamiliales (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/836) | sex-based rights, tier 2 |
 | 16 Jan 2023 | pour | LR (at the vote) | [l'amendement n° 13 de Mme Rousseau après l'article premier de la proposition de loi créant une aide universelle d'urgence pour les victimes…](https://www.assemblee-nationale.fr/dyn/16/scrutins/835) | sex-based rights, tier 2 |
@@ -47,17 +50,14 @@ The latest 20:
 | 18 Jan 2022 | pour | LR (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
 | 18 Jan 2022 | pour | LR (at the vote) | [l'amendement n° 9 de Mme Ressiguier à l'article premier de la proposition de loi visant à encourager l'usage du contrôle parental sur certa…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4326) | parental rights and education, tier 2 |
 | 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting No opposed final approval of the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 15 Mar 2021 | pour | LR (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LR (at the vote) | [l'article 16 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3377) · bill's areas | religious freedom |
 | 8 Feb 2021 | contre | LR (at the vote) | [l'article 15 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3376) · bill's areas | religious freedom |
 | 8 Feb 2021 | contre | LR (at the vote) | [l'article 14 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3375) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LR (at the vote) | [l'article 14 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3374) · bill's areas | religious freedom |
-| 8 Feb 2021 | contre | LR (at the vote) | [l'article 13 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3373) · bill's areas | religious freedom |
-| 8 Oct 2020 | pour | LR (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Pour meant backing Mme Ménard's amendment to delete article 1 of the bill strengthening the right to abortion, and the identical amendments that follow (read by the free session judge) | abortion, tier 1 |
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 28 Jan 2020 | pour | LR (at the vote) | [l'amendement n° 36 de Mme Auconie et l'amendement identique suivant à l'article 4 de la proposition de loi visant à protéger les victimes d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2423) | sex-based rights, tier 2 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 22 October 2024, last 3 December 2026).
+- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 22 October 2024, last 9 December 2026).
 
-## Votes on our ground (154)
+## Votes on our ground (155)
 
-Recorded positions (154): “pour” 81, “contre” 63, “abstention” 10.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 70, “contre” 26, “abstention” 8; sex-based rights: “pour” 6, “abstention” 1; free speech and civil liberties: “abstention” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 142, against it 2.
+Recorded positions (155): “pour” 82, “contre” 63, “abstention” 10.
+By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 70, “contre” 26, “abstention” 8; sex-based rights: “pour” 6, “abstention” 1; free speech and civil liberties: “abstention” 1; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 145 vote(s): with their party's majority 143, against it 2.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 35, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 198 de M. Taché à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2735) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 187 de M. Taché à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2734) | marriage and family, tier 2 |
 
-134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 11 of 100 sitting(s), 2024-07-20 to 2025-05-27.
-- **Commission de la défense nationale et des forces armées**: attended 10 of 64 sitting(s), 2026-04-08 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 11 of 65 sitting(s), 2026-04-08 to 2026-12-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 63 sitting(s), 2025-10-02 to 2026-04-02.
 - **Commission des affaires sociales**: attended 0 of 19 sitting(s) (10 excused or with a reason given), 2025-05-28 to 2025-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 5 sitting(s), 2025-05-06 to 2025-05-14.

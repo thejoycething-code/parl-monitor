@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 13 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 13 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (477)
+## Votes on our ground (489)
 
-Recorded positions (477): “contre” 374, “pour” 102, “abstention” 1.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 290, “pour” 47; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 34, “pour” 9; religious freedom: “pour” 15, “contre” 13; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 32, “pour” 20, “abstention” 1; organ donation: “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 474 vote(s): with their party's majority 454, against it 20.
+Recorded positions (489): “contre” 382, “pour” 106, “abstention” 1.
+By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 290, “pour” 47; gender medicine and children: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 4, “pour” 2; free speech and civil liberties: “contre” 37, “pour” 10; religious freedom: “contre” 16, “pour” 15; marriage and family: “contre” 8, “pour” 1; surrogacy and embryology: “contre” 34, “pour” 20, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 6, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 486 vote(s): with their party's majority 466, against it 20.
 With us or against us, on the 231 recorded vote(s) with a verdict: with us 38, against us 193 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 709 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7712) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 920 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7711) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+469 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 191 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-12-01.
+- **Commission de la défense nationale et des forces armées**: attended 83 of 192 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 8 of 44 sitting(s) (1 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires étrangères**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2026-04-15 to 2026-12-02.

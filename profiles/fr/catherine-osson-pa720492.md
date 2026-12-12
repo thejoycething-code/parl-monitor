@@ -20,18 +20,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-02-01; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022).
 
-## Votes on our ground (59)
+## Votes on our ground (67)
 
-Recorded positions (59): “pour” 44, “contre” 15.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 26, “contre” 10; marriage and family: “pour” 2; surrogacy and embryology: “pour” 5, “contre” 2; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 58, against it 1.
+Recorded positions (67): “pour” 44, “contre” 23.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “contre” 4, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 26, “contre” 14; marriage and family: “pour” 3; surrogacy and embryology: “pour” 5, “contre” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 66, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -44,6 +44,8 @@ The latest 20:
 | 22 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le contrôle parental sur les moyens d'accès à internet (texte de la commission mixte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4412) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 10 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4404) · their vote meant: voting contre opposed amendment 5 and identical amendments to article 2, so article 2 stayed as drafted (read by the free session judge) | abortion, tier 1 |
 | 10 Feb 2022 | pour | LAREM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4402) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour adopted article 1 of the bill strengthening the right to abortion at second reading (read by the free session judge) | abortion, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 1 de M. Minot et les amendements identiques n° 10 de M. Diard, n° 35 de Mme Lorho, n° 46 de M. Pauget et n° 99 de M. Ciotti…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4391) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 9 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 2 de Mme Le Grip et les amendements identiques n° 85 de Mme Ménard et n° 100 de M. Ciotti à l'article premier quinquies C (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4390) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 4 Feb 2022 | pour | LAREM (at the vote) | [l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4368) · their vote meant: voting pour adopted amendment 6, deleting article 6 of the bill on ethical respect for organ donation by non-European partners (read by the free session judge) | organ donation, tier 1 |
 | 27 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble du projet de loi autorisant la ratification de la convention du Conseil de l'Europe contre le trafic d'organes humains (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4353) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes approved the whole bill authorising France to ratify the Council of Europe convention against trafficking in human organs (read by the free session judge) | organ donation, tier 1 |
 | 26 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi pour garantir l'égalité et la liberté dans l'attribution et le choix du nom (première lecture).; on: Ga…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4351) · bill's areas | marriage and family |
@@ -54,12 +56,10 @@ The latest 20:
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | pour | LAREM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
-| 13 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |
+| 13 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
-| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas | religious freedom |
-| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

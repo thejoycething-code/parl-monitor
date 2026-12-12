@@ -18,22 +18,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 11 October 2018); DEM (first 4 March 2024, last 4 March 2024); DEM (first 9 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 11 October 2018); DEM (first 4 March 2024, last 4 March 2024); DEM (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (109)
+## Votes on our ground (111)
 
-Recorded positions (109): “contre” 75, “pour” 31, “abstention” 3.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 63, “pour” 24, “abstention” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 2; marriage and family: “contre” 6, “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 90, against it 12.
+Recorded positions (111): “contre” 77, “pour” 31, “abstention” 3.
+By area (every vote): abortion: “contre” 2; assisted dying: “contre” 64, “pour” 24, “abstention” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 3; marriage and family: “contre” 6, “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 92, against it 12.
 With us or against us, on the 86 recorded vote(s) with a verdict: with us 34, against us 52 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +60,7 @@ The latest 20:
 | 9 Nov 2025 | contre | DEM (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant rejecting amendment 1624, leaving the 2026 social security financing bill as drafted (read by the free session judge) | abortion, tier 1 |
 | 9 Nov 2025 | contre | DEM (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant rejecting amendment 1676, leaving the 2026 social security financing bill as drafted (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
@@ -109,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 3 of 154 sitting(s) (148 excused or with a reason given), 2025-01-29 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 3 of 155 sitting(s) (149 excused or with a reason given), 2025-01-29 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 26 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2025-01-14.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 7 sitting(s) (4 excused or with a reason given), 2024-11-13 to 2026-04-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 4 sitting(s), 2025-05-07 to 2025-10-15.

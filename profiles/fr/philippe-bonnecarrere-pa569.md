@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 October 2024, last 2 December 2026).
+- Recorded at votes in the store: NI (first 23 October 2024, last 10 December 2026).
 
 ## Votes on our ground (162)
 
@@ -78,13 +78,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 41 of 122 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 124 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 35 of 90 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 8 of 52 sitting(s) (5 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 12 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 4 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 4 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s) (2 excused or with a reason given), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-02-25 to 2026-02-25.

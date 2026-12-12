@@ -20,20 +20,20 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 26 January 2016); LR (first 4 July 2017, last 15 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 26 January 2016); LR (first 4 July 2017, last 15 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (230)
+## Votes on our ground (236)
 
-Recorded positions (230): “pour” 118, “contre” 102, “abstention” 10.
-By area (every vote): abortion: “pour” 5; assisted dying: “pour” 87, “contre” 58, “abstention” 9; conversion practices: “pour” 3; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “contre” 30, “pour” 10, “abstention” 1; religious freedom: “contre” 13, “pour” 1; surrogacy and embryology: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 215, against it 5.
+Recorded positions (236): “pour” 120, “contre” 106, “abstention” 10.
+By area (every vote): abortion: “pour” 5; assisted dying: “pour” 87, “contre” 58, “abstention” 9; conversion practices: “pour” 3; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “contre” 32, “pour” 12, “abstention” 1; religious freedom: “contre” 13, “pour” 1; marriage and family: “pour” 2; surrogacy and embryology: “pour” 4, “contre” 1; prostitution and trafficking: “contre” 2, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 225 vote(s): with their party's majority 220, against it 5.
 With us or against us, on the 69 recorded vote(s) with a verdict: with us 46, against us 23 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 379 de Mme Gruet et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7470) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 379 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7469) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (6)
 
@@ -112,7 +112,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 104 of 216 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 105 of 220 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 15 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 46 sitting(s), 2026-03-10 to 2026-07-08.
@@ -124,7 +124,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2024-10-29 to 2026-10-12.
-- 5 more body(ies) in the store.
+- 6 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

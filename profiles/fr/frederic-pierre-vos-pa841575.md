@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 26 November 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 22 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (167)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des affaires économiques (Membre, since 19 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre suppléant, since 1 December 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre suppléant, since 1 December 2026).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 51 of 175 sitting(s) (4 excused or with a reason given), 2024-10-23 to 2026-12-02.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 32 of 56 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 32 of 57 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-03-26 to 2025-04-02.

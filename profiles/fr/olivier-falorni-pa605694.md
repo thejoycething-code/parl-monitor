@@ -19,18 +19,18 @@ Group spells, as the source dates them: RRDP (26 June 2012 to 20 June 2017); NI 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
+- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: RRDP (first 9 October 2012, last 9 February 2016); NI (first 4 July 2017, last 9 October 2018); LT (first 23 October 2018, last 14 January 2022); NI (first 12 July 2022, last 4 August 2022); DEM (first 6 October 2022, last 7 June 2024); DEM (first 9 October 2024, last 14 April 2026).
 
-## Votes on our ground (748)
+## Votes on our ground (751)
 
-Recorded positions (748): “contre” 625, “pour” 118, “abstention” 5.
-By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 618, “pour” 108, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 3, “abstention” 1; religious freedom: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 712 vote(s): with their party's majority 685, against it 27.
+Recorded positions (751): “contre” 626, “pour” 120, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 618, “pour” 108, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “abstention” 1, “pour” 1; religious freedom: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 715 vote(s): with their party's majority 688, against it 27.
 With us or against us, on the 568 recorded vote(s) with a verdict: with us 83, against us 485 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-728 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+731 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

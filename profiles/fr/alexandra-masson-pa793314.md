@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “pour” 6, “abstention” 3, “contre” 3.
-By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 4, “abstention” 2, “contre” 1; marriage and family: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 6, against it 3.
+Recorded positions (13): “pour” 7, “abstention” 3, “contre” 3.
+By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 4, “abstention” 2, “contre” 1; marriage and family: “contre” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 7, against it 3.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -46,6 +46,7 @@ Every vote:
 | 12 May 2025 | contre | RN (at the vote) | [l'amendement n° 337 de M. Portier à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premièr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1619) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 30 Jan 2024 | pour | RN (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 12 Oct 2023 | contre | RN (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 7 Mar 2023 | pour | RN (at the vote) | [l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à étendre le champ d'application de la peine complémentai…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1127) · bill's areas · their vote meant: to adopt amendment 4 to the text “l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 24 Nov 2022 | pour | RN (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | abstention | RN (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) | abortion, tier 1 |
 

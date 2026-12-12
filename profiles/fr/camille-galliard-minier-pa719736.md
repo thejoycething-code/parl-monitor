@@ -29,11 +29,11 @@ Group spells, as the source dates them: LaREM (17 March 2020 to 21 June 2022); N
 
 - Recorded at votes in the store: LAREM (first 19 March 2020, last 24 February 2022); EPR (first 21 January 2025, last 26 March 2026).
 
-## Votes on our ground (513)
+## Votes on our ground (519)
 
-Recorded positions (513): “contre” 396, “pour” 116, “abstention” 1.
-By area (every vote): abortion: “pour” 7, “contre” 4; assisted dying: “contre” 328, “pour” 58, “abstention” 1; conversion practices: “pour” 3; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 6; religious freedom: “pour” 18, “contre” 7; marriage and family: “pour” 3; surrogacy and embryology: “contre” 26, “pour” 19; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 511 vote(s): with their party's majority 501, against it 10.
+Recorded positions (519): “contre” 400, “pour” 118, “abstention” 1.
+By area (every vote): abortion: “pour” 7, “contre” 4; assisted dying: “contre” 328, “pour” 58, “abstention” 1; conversion practices: “pour” 3; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 32, “pour” 7; religious freedom: “pour” 18, “contre” 9; marriage and family: “contre” 8, “pour” 3; surrogacy and embryology: “contre” 29, “pour” 19; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 517 vote(s): with their party's majority 507, against it 10.
 With us or against us, on the 400 recorded vote(s) with a verdict: with us 47, against us 353 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 24 Feb 2026 | pour | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | EPR (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 17 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-493 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+499 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -20,18 +20,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (10 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 6 June 2024); DR (first 15 October 2024, last 14 April 2026).
 
-## Votes on our ground (202)
+## Votes on our ground (209)
 
-Recorded positions (202): “pour” 103, “contre” 82, “abstention” 17.
-By area (every vote): abortion: “contre” 13, “pour” 6, “abstention” 2; assisted dying: “pour” 75, “contre” 36, “abstention” 12; sex-based rights: “pour” 3; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “contre” 17, “pour” 7, “abstention” 2; surrogacy and embryology: “contre” 14, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 180, against it 4.
+Recorded positions (209): “pour” 109, “contre” 83, “abstention” 17.
+By area (every vote): abortion: “contre” 13, “pour” 6, “abstention” 2; assisted dying: “pour” 75, “contre” 36, “abstention” 12; gender medicine and children: “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 4; free speech and civil liberties: “contre” 3, “pour” 3, “abstention” 1; religious freedom: “contre” 17, “pour” 11, “abstention” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 14, “pour” 7; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 186, against it 4.
 With us or against us, on the 80 recorded vote(s) with a verdict: with us 69, against us 11 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 18 Feb 2026 | pour | DR (at the vote) | [l'article 16 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5501) · **watched** · their vote meant: to adopt article 16 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | DR (at the vote) | [l'article 15 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5500) · **watched** · their vote meant: to adopt article 15 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-182 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+189 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (6)
 

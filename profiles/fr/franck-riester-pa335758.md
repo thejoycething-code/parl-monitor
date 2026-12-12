@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 25 February 2014); LES-REP (first 29 September 2015, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 10 October 2018); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (64)
+## Votes on our ground (65)
 
-Recorded positions (64): “contre” 52, “pour” 12.
-By area (every vote): assisted dying: “contre” 34, “pour” 8; free speech and civil liberties: “contre” 18, “pour” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 63, against it 1.
+Recorded positions (65): “contre” 53, “pour” 12.
+By area (every vote): assisted dying: “contre” 34, “pour” 8; free speech and civil liberties: “contre” 19, “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 64, against it 1.
 With us or against us, on the 47 recorded vote(s) with a verdict: with us 6, against us 41 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5177) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 67 de M. Gustave après l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5175) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

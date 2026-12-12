@@ -25,13 +25,13 @@ Group spells, as the source dates them: SRC (12 March 2016 to 24 May 2016); SER 
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 15 July 2020, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: SOC (first 15 July 2020, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (230)
+## Votes on our ground (231)
 
-Recorded positions (230): “contre” 132, “pour” 94, “abstention” 4.
-By area (every vote): abortion: “pour” 9, “contre” 5, “abstention” 1; assisted dying: “contre” 121, “pour” 53; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 5, “contre” 3, “abstention” 2; marriage and family: “pour” 17; surrogacy and embryology: “pour” 6, “contre” 2; prostitution and trafficking: “pour” 3; organ donation: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 223, against it 0.
+Recorded positions (231): “contre” 133, “pour” 94, “abstention” 4.
+By area (every vote): abortion: “pour” 9, “contre” 5, “abstention” 1; assisted dying: “contre” 121, “pour” 53; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “pour” 5, “contre” 3, “abstention” 2; marriage and family: “pour” 17, “contre” 2; surrogacy and embryology: “pour” 6, “contre” 3; prostitution and trafficking: “pour” 3; organ donation: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 224 vote(s): with their party's majority 224, against it 0.
 With us or against us, on the 146 recorded vote(s) with a verdict: with us 9, against us 137 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 140 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7484) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 222 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7483) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires économiques (Membre, since 13 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 9 December 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 

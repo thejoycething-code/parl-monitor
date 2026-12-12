@@ -20,20 +20,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 22 October 2024, last 30 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 22 October 2024, last 10 December 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (115)
 
-Recorded positions (97): “contre” 62, “pour” 33, “abstention” 2.
-By area (every vote): abortion: “contre” 4, “pour” 4, “abstention” 1; assisted dying: “contre” 48, “pour” 11; conversion practices: “pour” 2; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 7, “contre” 6, “abstention” 1; religious freedom: “pour” 4; surrogacy and embryology: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 91, against it 4.
+Recorded positions (115): “contre” 78, “pour” 35, “abstention” 2.
+By area (every vote): abortion: “contre” 4, “pour” 4, “abstention” 1; assisted dying: “contre” 49, “pour” 11; conversion practices: “pour” 2; sex-based rights: “contre” 3, “pour” 3; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 15, “pour” 8, “abstention” 1; religious freedom: “pour” 4, “contre” 3; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “contre” 3, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 113 vote(s): with their party's majority 109, against it 4.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 7, against us 60 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,11 +61,11 @@ The latest 20:
 | 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1943) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1730 de M. Allégret-Pilot à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1942) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2026 (Membre titulaire, since 19 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre suppléant, since 8 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
 - **Cross-party groups:** Antisémitisme (Membre, since 5 February 2025); Cinéma et production audiovisuelle (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 8 January 2025); Filière brassicole (Membre, since 8 January 2025); Industries du luxe (Membre, since 8 January 2025); Jeu vidéo (Membre, since 8 January 2025); Jeu vidéo (Président, since 28 January 2025); Réseaux sociaux (Membre, since 8 January 2025); Vigne, vin et œnologie (Membre, since 8 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 324 sitting(s), 2024-07-20 to 2026-11-25.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 126 of 328 sitting(s), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 2 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Délégation aux droits des enfants**: attended 7 of 39 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-12-02.
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2026-11-10 to 2026-11-30.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-05-20 to 2026-05-20.
-- 4 more body(ies) in the store.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -26,13 +26,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 3 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 4 June 2024); RN (first 15 October 2024, last 7 December 2026).
 
-## Votes on our ground (252)
+## Votes on our ground (253)
 
-Recorded positions (252): “pour” 192, “contre” 39, “abstention” 21.
-By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 190, “contre” 34, “abstention” 18; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 227, against it 3.
+Recorded positions (253): “pour” 192, “contre” 40, “abstention” 21.
+By area (every vote): abortion: “abstention” 2, “contre” 2; assisted dying: “pour” 190, “contre” 34, “abstention” 18; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1, “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 231 vote(s): with their party's majority 228, against it 3.
 With us or against us, on the 180 recorded vote(s) with a verdict: with us 176, against us 4 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1125 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7475) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1125 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-232 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+233 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -93,10 +93,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 123 of 241 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 124 of 243 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 9 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 22 sitting(s), 2026-07-21 to 2026-11-25.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 23 sitting(s), 2026-07-21 to 2026-12-08.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-04-29 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-22 to 2026-09-22.

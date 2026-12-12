@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 17 December 2020); AGIR-E (first 20 January 2021, last 22 February 2022); HOR (first 12 July 2022, last 4 June 2024); HOR (first 9 October 2024, last 21 July 2026).
 
-## Votes on our ground (234)
+## Votes on our ground (237)
 
-Recorded positions (234): “contre” 155, “pour” 63, “abstention” 16.
-By area (every vote): abortion: “pour” 4, “abstention” 1, “contre” 1; assisted dying: “contre” 69, “pour” 32, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 4, “contre” 3; free speech and civil liberties: “contre” 23, “pour” 9, “abstention” 6; religious freedom: “contre” 20, “pour” 10, “abstention” 1; marriage and family: “contre” 39, “abstention” 3, “pour” 3; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 204, against it 10.
+Recorded positions (237): “contre” 157, “pour” 64, “abstention” 16.
+By area (every vote): abortion: “pour” 4, “abstention” 1, “contre” 1; assisted dying: “contre” 69, “pour” 32, “abstention” 4; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 24, “pour” 9, “abstention” 6; religious freedom: “contre” 21, “pour” 10, “abstention” 1; marriage and family: “contre” 39, “abstention” 3, “pour” 3; surrogacy and embryology: “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 206, against it 10.
 With us or against us, on the 109 recorded vote(s) with a verdict: with us 23, against us 86 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Jun 2026 | contre | HOR (at the vote) | [l’amendement n° 393 de Mme Gruet et l'amendement identique suivant à l’article 3 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7504) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l’amendement n° 224 de Mme Lorho à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7501) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 224 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

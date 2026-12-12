@@ -22,10 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: SRC (first 22 November 2012, last 9 February 2016); LAREM (first 4 July 2017, last 15 December 2021).
 
-## Votes on our ground (241)
+## Votes on our ground (256)
 
-Recorded positions (241): “nonVotant” 241.
-By area (every vote): abortion: “nonVotant” 13; assisted dying: “nonVotant” 2; conversion practices: “nonVotant” 2; sex-based rights: “nonVotant” 12; parental rights and education: “nonVotant” 2; free speech and civil liberties: “nonVotant” 16; religious freedom: “nonVotant” 85; surrogacy and embryology: “nonVotant” 109.
+Recorded positions (256): “nonVotant” 253, “contre” 3.
+By area (every vote): abortion: “nonVotant” 13; assisted dying: “nonVotant” 2, “contre” 1; gender medicine and children: “nonVotant” 3; conversion practices: “nonVotant” 2; sex-based rights: “nonVotant” 14; parental rights and education: “nonVotant” 9; free speech and civil liberties: “nonVotant” 19, “contre” 1; religious freedom: “nonVotant” 88, “contre” 1; marriage and family: “nonVotant” 14; surrogacy and embryology: “nonVotant” 112; prostitution and trafficking: “nonVotant” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 The latest 20:
 
@@ -44,15 +45,15 @@ The latest 20:
 | 23 Jul 2021 | nonVotant | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (lecture définitive).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3945) · bill's areas | religious freedom |
 | 23 Jul 2021 | nonVotant | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
 | 1 Jul 2021 | nonVotant | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3866) · bill's areas | religious freedom |
-| 30 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
+| 30 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | parental rights and education, religious freedom, tier 1 |
 | 30 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
 | 30 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
 | 30 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement de suppression n° 21 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3862) · bill's areas | religious freedom |
 | 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas | religious freedom |
 | 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
-| 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom |
+| 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom, tier 1 |
 
-221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+236 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

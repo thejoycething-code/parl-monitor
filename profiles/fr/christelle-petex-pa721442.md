@@ -26,10 +26,10 @@ Group spells, as the source dates them: LR (3 August 2021 to 21 June 2022); NI (
 
 - Recorded at votes in the store: LR (first 7 September 2021, last 8 February 2022); LR (first 12 July 2022, last 28 May 2024); DR (first 15 October 2024, last 6 November 2025).
 
-## Votes on our ground (38)
+## Votes on our ground (39)
 
-Recorded positions (38): “contre” 21, “pour” 13, “abstention” 4.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 21, “pour” 10, “abstention” 4; conversion practices: “pour” 1; free speech and civil liberties: “pour” 1.
+Recorded positions (39): “contre” 21, “pour” 13, “abstention” 5.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 21, “pour” 10, “abstention” 4; conversion practices: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 10, against it 23.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 4, against us 27 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 19 May 2025 | contre | DR (at the vote) | [l'amendement n° 2619 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1868) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | contre | DR (at the vote) | [l'amendement n° 1613 de M. Bazin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1867) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

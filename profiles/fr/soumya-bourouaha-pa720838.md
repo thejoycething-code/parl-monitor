@@ -29,13 +29,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (159)
+## Votes on our ground (168)
 
-Recorded positions (159): “pour” 110, “contre” 30, “abstention” 19.
-By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “pour” 41, “abstention” 15, “contre” 15; sex-based rights: “pour” 6; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 26, “contre” 7, “abstention” 2; religious freedom: “pour” 10, “contre” 2; marriage and family: “pour” 18, “contre” 3, “abstention” 1; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 78, against it 7.
+Recorded positions (168): “pour” 113, “contre” 35, “abstention” 20.
+By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “pour” 41, “abstention” 15, “contre” 15; sex-based rights: “pour” 6; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 29, “contre” 10, “abstention” 3; religious freedom: “pour” 10, “contre” 2; marriage and family: “pour” 18, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 3, “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 81, against it 7.
 With us or against us, on the 75 recorded vote(s) with a verdict: with us 56, against us 19 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,7 @@ The latest 20:
 | 25 Feb 2026 | contre | GDR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | abstention | GDR (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** | assisted dying, tier 1 |
 
-139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -93,12 +93,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 114 of 214 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 118 of 218 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 15 of 39 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 20 sitting(s), 2026-06-09 to 2026-11-25.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 13 sitting(s), 2026-09-07 to 2026-09-23.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 11 sitting(s), 2024-10-29 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 9 sitting(s), 2026-06-30 to 2026-07-15.

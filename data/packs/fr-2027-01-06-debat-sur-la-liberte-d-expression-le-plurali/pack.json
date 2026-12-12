@@ -1,7 +1,7 @@
 {
  "cc": "fr",
  "date": "2027-01-06",
- "built": "2026-12-05",
+ "built": "2026-12-12",
  "sample": false,
  "subject": "agenda:RUANR5L17S2027IDS31145PT53831",
  "title": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
@@ -52,8 +52,8 @@
  "speakers": [],
  "attendance": [],
  "auto": {
-  "reason": "plenary_unread",
-  "score": null,
+  "reason": "plenary",
+  "score": 2,
   "where": "ASSEMBLÉE NATIONALE",
   "matched_by": "agenda:RUANR5L17S2027IDS31145PT53831"
  }

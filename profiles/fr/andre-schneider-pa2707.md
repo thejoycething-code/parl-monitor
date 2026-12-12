@@ -22,10 +22,10 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: UMP (first 26 October 2012, last 8 December 2014); LES-REP (first 26 January 2016, last 5 April 2016).
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “abstention” 3.
-By area (every vote): marriage and family: “abstention” 2; prostitution and trafficking: “abstention” 1.
+Recorded positions (4): “abstention” 4.
+By area (every vote): parental rights and education: “abstention” 1; marriage and family: “abstention” 2; prostitution and trafficking: “abstention” 1.
 
 Every vote:
 
@@ -34,6 +34,7 @@ Every vote:
 | 4 Dec 2013 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
 | 3 Feb 2013 | abstention | UMP (at the vote) | [le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du projet de loi portant ou…](https://www.assemblee-nationale.fr/dyn/14/scrutins/121) | marriage and family, tier 1 |
 | 2 Feb 2013 | abstention | UMP (at the vote) | [l'amendement n° 1447 de M. Decool après l'article premier du projet de loi ouvrant le mariage aux couples de même sexe (lieu de célébration…](https://www.assemblee-nationale.fr/dyn/14/scrutins/102) | marriage and family, tier 2 |
+| 26 Oct 2012 | abstention | UMP (at the vote) | [l'amendement n° 134 de M. Tian de suppression de l'article 43 du projet de loi de financement de la sécurité sociale pour 2013 (suppression…](https://www.assemblee-nationale.fr/dyn/14/scrutins/48) · bill's areas | parental rights and education, tier 1 |
 
 ## Notes
 

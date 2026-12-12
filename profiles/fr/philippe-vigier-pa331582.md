@@ -9,31 +9,29 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 ## Length of service
 
-- **Periods:** 8 July 2024 to ? (Assemblée nationale; legislature 17); 12 February 2024 to 9 June 2024 (Assemblée nationale; legislature 16); 20 June 2007 to 20 August 2023 (Assemblée nationale; legislature 13, 14, 15, 16)
+- **Last period ended:** 30 November 2026
+- **Periods:** 8 July 2024 to 30 November 2026 (Assemblée nationale; legislature 17); 12 February 2024 to 9 June 2024 (Assemblée nationale; legislature 16); 20 June 2007 to 20 August 2023 (Assemblée nationale; legislature 13, 14, 15, 16)
 - **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 17 October 2018); LT (18 October 2018 to 8 September 2020); NI (9 September 2020 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 20 August 2023); NI (12 February 2024 to 12 February 2024); Dem (13 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now); 3 earlier.
+Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 17 October 2018); LT (18 October 2018 to 8 September 2020); NI (9 September 2020 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 20 August 2023); NI (12 February 2024 to 12 February 2024); Dem (13 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to 30 November 2026); 3 earlier.
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (6 items)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (9 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
-- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 7 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (3 items point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 24 November 2026).
 
-## Votes on our ground (918)
+## Votes on our ground (924)
 
-Recorded positions (918): “contre” 769, “pour” 146, “abstention” 3.
-By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 746, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 5, “abstention” 1; religious freedom: “pour” 32, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 7, “pour” 7; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 877 vote(s): with their party's majority 853, against it 24.
+Recorded positions (924): “contre” 774, “pour” 147, “abstention” 3.
+By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 747, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 6, “pour” 2, “abstention” 1; religious freedom: “pour” 33, “contre” 9, “abstention” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 9, “pour” 7; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 882 vote(s): with their party's majority 857, against it 25.
 With us or against us, on the 726 recorded vote(s) with a verdict: with us 73, against us 653 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +59,7 @@ The latest 20:
 | 27 Jun 2026 | pour | DEM (at the vote) | [l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7800) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7799) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-898 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+904 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (10)
 

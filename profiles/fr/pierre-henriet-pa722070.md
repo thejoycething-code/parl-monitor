@@ -21,17 +21,18 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 13 February 2024); HOR (first 6 March 2024, last 6 June 2024); HOR (first 23 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 13 February 2024); HOR (first 6 March 2024, last 6 June 2024); HOR (first 23 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (263)
+## Votes on our ground (267)
 
-Recorded positions (263): “contre” 204, “pour” 55, “abstention” 4.
-By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “contre” 192, “pour” 42, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 2, “pour” 2; marriage and family: “abstention” 2, “contre” 2, “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 179, against it 13.
+Recorded positions (267): “contre” 206, “pour” 57, “abstention” 4.
+By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “contre” 192, “pour” 42, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 5, “pour” 2; religious freedom: “pour” 4, “contre” 3; marriage and family: “abstention” 2, “contre” 2, “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 196 vote(s): with their party's majority 181, against it 15.
 With us or against us, on the 222 recorded vote(s) with a verdict: with us 26, against us 196 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +60,7 @@ The latest 20:
 | 27 Jun 2026 | pour | HOR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | HOR (at the vote) | [l'article 14 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7796) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -84,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 99 of 325 sitting(s) (114 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 99 of 329 sitting(s) (118 excused or with a reason given), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s) (1 excused or with a reason given), 2026-01-22 to 2026-06-09.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 31 of 37 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-12-03.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 33 of 39 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 20 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 3 sitting(s), 2025-03-26 to 2025-03-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseignement supérieur**: attended 1 of 1 sitting(s), 2025-05-27 to 2025-05-27.

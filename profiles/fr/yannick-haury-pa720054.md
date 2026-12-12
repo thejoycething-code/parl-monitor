@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 4 June 2024).
 
-## Votes on our ground (50)
+## Votes on our ground (51)
 
-Recorded positions (50): “contre” 26, “pour” 24.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 12; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 14, “contre” 9; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 47, against it 3.
+Recorded positions (51): “contre” 27, “pour” 24.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 12; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 14, “contre” 10; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 48, against it 3.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -38,14 +38,14 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 194 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malade…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4035) | assisted dying, tier 2 |
-| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 294 de Mme Genevard à l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4033) | assisted dying, tier 2 |
-| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 49 de M. Bazin et l'amendement identique suivant à l'article 4 quater du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4032) | assisted dying, tier 2 |
-| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 289 de Mme Genevard et les amendements identiques suivants de suppression de l'article 4 quater du projet de loi relatif à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4031) | assisted dying, tier 2 |
-| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 384 de Mme Genevard avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4030) | assisted dying, tier 2 |
-| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 48 de M. Bazin avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4029) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 194 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malade…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4035) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 294 de Mme Genevard à l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4033) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 49 de M. Bazin et l'amendement identique suivant à l'article 4 quater du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4032) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 289 de Mme Genevard et les amendements identiques suivants de suppression de l'article 4 quater du projet de loi relatif à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4031) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 384 de Mme Genevard avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4030) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 3 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 48 de M. Bazin avant l'article 4 quater du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4029) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 28 May 2024 | contre | RE (at the vote) | [l'amendement n° 24 de M. Bazin et les amendements identiques suivants à l'article premier du projet de loi relatif à l'accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3968) | assisted dying, tier 2 |
 | 27 May 2024 | contre | RE (at the vote) | [l'amendement de suppression n° 120 de M. Hetzel et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompag…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3963) | assisted dying, tier 2 |
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
@@ -58,7 +58,7 @@ The latest 20:
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

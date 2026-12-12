@@ -23,10 +23,10 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 - Recorded at votes in the store: UDI (first 19 February 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 28 May 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 8 February 2022).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “pour” 7, “abstention” 1, “contre” 1.
-By area (every vote): conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 1; surrogacy and embryology: “contre” 1.
+Recorded positions (10): “pour” 8, “abstention” 1, “contre” 1.
+By area (every vote): conversion practices: “pour” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 3; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -41,8 +41,9 @@ Every vote:
 | 16 Feb 2021 | pour | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 May 2020 | abstention | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | contre | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 15 Oct 2019 | contre | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Contre meant opposing approval of the whole bioethics bill at its first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | UDI-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 14 Feb 2019 | pour | UDI-AGIR (at the vote) | [l'amendement n° 299 de M. Pradié après l'article 5 quater du projet de loi pour une école de la confiance (première lecture).; on: Ecole de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1685) · bill's areas · their vote meant: to adopt amendment 299 to the text “l'amendement n° 299 de M. Pradié après l'article 5 quater du projet de loi pour une école…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
 ## Notes
 

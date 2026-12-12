@@ -21,18 +21,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 24 November 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 10 December 2026).
 
-## Votes on our ground (75)
+## Votes on our ground (78)
 
-Recorded positions (75): “contre” 48, “pour” 24, “abstention” 3.
-By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 8, “contre” 6, “abstention” 1; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 5, “pour” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 72, against it 0.
+Recorded positions (78): “contre” 48, “pour” 26, “abstention” 4.
+By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 8, “contre” 6, “abstention” 1; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “contre” 5, “pour” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 74 vote(s): with their party's majority 74, against it 0.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 15, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +61,11 @@ The latest 20:
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 2 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des affaires économiques (Membre, since 12 May 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 29 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Attractivité économique et export (Membre, since 29 January 2025); Cancer (Membre, since 29 January 2025); Déserts médicaux et accès aux soins (Membre, since 29 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 29 January 2025); Énergies durables et hydrogène (Membre, since 29 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 29 January 2025); Industries de défense (Membre, since 29 January 2025); Maladie de Lyme (Membre, since 29 January 2025); Ruralité (Membre, since 29 January 2025); Simplification administrative (Membre, since 29 January 2025); Vigne, vin et œnologie (Membre, since 28 March 2025).
 - **Other bodies:** Conseil national de l'industrie (Membre titulaire, since 6 November 2024).
 
@@ -104,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-06-04 to 2025-10-22.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-05-04 to 2026-05-04.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-05-04 to 2026-12-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

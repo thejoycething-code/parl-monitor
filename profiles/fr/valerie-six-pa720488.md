@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (23 June 2020 to 23 June 2020); UDI-I
 ## Votes on our ground (57)
 
 Recorded positions (57): “contre” 33, “pour” 22, “abstention” 2.
-By area (every vote): abortion: “contre” 11, “pour” 5, “abstention” 1; assisted dying: “contre” 1; conversion practices: “pour” 1; parental rights and education: “pour” 3; religious freedom: “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 21, “pour” 9; organ donation: “pour” 1.
+By area (every vote): abortion: “contre” 11, “pour” 5, “abstention” 1; assisted dying: “contre” 1; conversion practices: “pour” 1; parental rights and education: “pour” 4, “abstention” 1; religious freedom: “pour” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 21, “pour” 10; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 40, against it 0.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 13, against us 3 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

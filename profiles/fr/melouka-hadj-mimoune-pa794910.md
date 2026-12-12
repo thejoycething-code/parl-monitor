@@ -21,7 +21,7 @@ Group spells, as the source dates them: SOC (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 13 October 2026, last 3 December 2026).
+- Recorded at votes in the store: SOC (first 13 October 2026, last 11 December 2026).
 
 ## Votes on our ground (1)
 
@@ -43,7 +43,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 17 of 30 sitting(s), 2026-10-12 to 2026-12-02.
+- **Commission des affaires sociales**: attended 18 of 32 sitting(s), 2026-10-12 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2026-11-10 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 2 December 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 9 December 2026).
 
 ## Votes on our ground (337)
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 142 of 250 sitting(s), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 11 of 81 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-02.
+- **Commission des affaires sociales**: attended 143 of 252 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires européennes**: attended 11 of 82 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-09.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 12 of 38 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-12-02.

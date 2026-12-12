@@ -19,20 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 11 July 2022, last 4 June 2024); DR (first 8 October 2024, last 1 December 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 4 June 2024); DR (first 8 October 2024, last 9 December 2026).
 
-## Votes on our ground (162)
+## Votes on our ground (163)
 
-Recorded positions (162): “pour” 89, “contre” 66, “abstention” 7.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 79, “contre” 26, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 36, “pour” 6; religious freedom: “contre” 4, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 152, against it 2.
+Recorded positions (163): “pour” 90, “contre” 66, “abstention” 7.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 79, “contre” 26, “abstention” 6; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 36, “pour” 6; religious freedom: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 155 vote(s): with their party's majority 153, against it 2.
 With us or against us, on the 88 recorded vote(s) with a verdict: with us 68, against us 20 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,17 @@ The latest 20:
 | 26 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: to adopt amendment 115 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 94 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5179) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-142 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+143 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Bills and items on our ground they authored or introduced (1)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 January 2025); Commission des affaires culturelles et de l'éducation (Président, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Membre titulaire, since 3 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse (Président, since 4 November 2026).
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Dec 2026 | [Interdire la célébration du mariage d’une personne étrangère en situation irrégulière sur le territoire](https://www.assemblee-nationale.fr/dyn/17/dossiers/_interdire_la_celebration_du_mariage_d_une_personne_etrangere_en_situation_irreguliere_sur_le_territoire_17e) | DLR5L17N55389 | first author (initiator of the dossier) | marriage and family |
+
+## Committees and groups (8)
+
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 January 2025); Commission des affaires culturelles et de l'éducation (Président, since 1 October 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 5 February 2025)** (on our ground: the study group on independent schools); **Enseignement privé (Secrétaire, since 4 March 2025)** (on our ground: the study group on independent schools); Chasse et pêche (Membre, since 24 June 2025); Vigne, vin et œnologie (Membre, since 4 February 2025); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 10 March 2025).
 
@@ -94,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 134 of 202 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 137 of 206 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2025-04-09 to 2025-11-26.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s), 2026-09-30 to 2026-12-02.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.

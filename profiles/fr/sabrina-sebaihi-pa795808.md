@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (148)
+## Votes on our ground (152)
 
-Recorded positions (148): “pour” 101, “contre” 42, “abstention” 5.
-By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 27, “pour” 16, “abstention” 3; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 8, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 138, against it 3.
+Recorded positions (152): “pour” 104, “contre” 43, “abstention” 5.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 27, “pour” 16, “abstention” 3; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 25, “contre” 9, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 140, against it 3.
 With us or against us, on the 53 recorded vote(s) with a verdict: with us 27, against us 26 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 146 de Mme Firmin Le Bodo de suppression de l'article 7 de la proposition de loi visant à garantir l'égal accès de tous à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5462) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 48 de Mme Loir et l'amendement identique suivant à l'article 6 bis (supprimé) de la proposition de loi visant à garantir l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5461) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+132 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 181 sitting(s) (107 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 67 of 182 sitting(s) (108 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.
@@ -109,7 +109,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 11 of 17 sitting(s) (1 excused or with a reason given), 2024-10-24 to 2026-10-19.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 4 of 16 sitting(s) (9 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 11 sitting(s), 2024-10-30 to 2026-11-25.
-- **Commission des affaires européennes**: attended 8 of 8 sitting(s), 2025-02-05 to 2026-05-06.
+- **Commission des affaires européennes**: attended 9 of 9 sitting(s), 2025-02-05 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-10-15 to 2026-10-20.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2026-09-30 to 2026-11-09.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.

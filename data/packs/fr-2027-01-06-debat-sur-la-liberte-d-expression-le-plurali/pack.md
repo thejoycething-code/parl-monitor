@@ -1,6 +1,6 @@
 # Dossier de débat: Débat sur la liberté d’expression, le pluralisme et la régulation des médias
 
-*Préparé le 2026-12-05 à partir de la base ; rien n'a été téléchargé.*
+*Préparé le 2026-12-12 à partir de la base ; rien n'a été téléchargé.*
 
 **Date du débat:** 2027-01-06  
 **France**
@@ -50,23 +50,23 @@ La source ne publie pas la liste des orateurs avant le débat. Quand elle le fai
 
 Membres qui se sont écartés de la majorité de leur groupe sur ce texte ou ce sujet.
 
-- **Cyrielle Chatelain** (ECOLO): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...* (+1); profil : 424 position(s) enregistrée(s) sur notre terrain au total
+- **Cyrielle Chatelain** (ECOLO): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...* (+1); profil : 425 position(s) enregistrée(s) sur notre terrain au total
 - **Julie Ozenne** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...* (+1); profil : 205 position(s) enregistrée(s) sur notre terrain au total
 - **Alexandre Allegret-Pilot** (UDR): Contre alors que la majorité de UDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 486 position(s) enregistrée(s) sur notre terrain au total
 - **Arnaud Bonnet** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 370 position(s) enregistrée(s) sur notre terrain au total
 - **Bartolomé Lenoir** (UDR): Contre alors que la majorité de UDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 328 position(s) enregistrée(s) sur notre terrain au total
 - **Charles Alloncle** (UDR): Contre alors que la majorité de UDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 69 position(s) enregistrée(s) sur notre terrain au total
-- **Clémentine Autain** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 81 position(s) enregistrée(s) sur notre terrain au total
-- **Danielle Simonnet** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 912 position(s) enregistrée(s) sur notre terrain au total
+- **Clémentine Autain** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 82 position(s) enregistrée(s) sur notre terrain au total
+- **Danielle Simonnet** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 914 position(s) enregistrée(s) sur notre terrain au total
 - **Davy Rimane** (GDR): Contre alors que la majorité de GDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 17 position(s) enregistrée(s) sur notre terrain au total
-- **Émeline K/Bidi** (GDR): Contre alors que la majorité de GDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 211 position(s) enregistrée(s) sur notre terrain au total
+- **Émeline K/Bidi** (GDR): Contre alors que la majorité de GDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 216 position(s) enregistrée(s) sur notre terrain au total
 - **Emmanuel Duplessy** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 203 position(s) enregistrée(s) sur notre terrain au total
-- **Frédéric Zgainski** (DEM): Contre alors que la majorité de DEM a voté Pour, 2023-03-02 *l'ensemble de la proposition de loi visant à instaurer une majorité numérique e...*; profil : 8 position(s) enregistrée(s) sur notre terrain au total
+- **Frédéric Zgainski** (DEM): Contre alors que la majorité de DEM a voté Pour, 2023-03-02 *l'ensemble de la proposition de loi visant à instaurer une majorité numérique e...*; profil : 13 position(s) enregistrée(s) sur notre terrain au total
 - **Hanane Mansouri** (UDR): Contre alors que la majorité de UDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 620 position(s) enregistrée(s) sur notre terrain au total
-- **Ian Boucard** (LR): Contre alors que la majorité de LR a voté Pour, 2023-03-02 *l'ensemble de la proposition de loi visant à instaurer une majorité numérique e...*; profil : 82 position(s) enregistrée(s) sur notre terrain au total
-- **Nicolas Sansu** (GDR): Contre alors que la majorité de GDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 360 position(s) enregistrée(s) sur notre terrain au total
-- **Philippe Latombe** (DEM): Contre alors que la majorité de DEM a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 60 position(s) enregistrée(s) sur notre terrain au total
-- **Sandrine Rousseau** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 953 position(s) enregistrée(s) sur notre terrain au total
+- **Ian Boucard** (LR): Contre alors que la majorité de LR a voté Pour, 2023-03-02 *l'ensemble de la proposition de loi visant à instaurer une majorité numérique e...*; profil : 86 position(s) enregistrée(s) sur notre terrain au total
+- **Nicolas Sansu** (GDR): Contre alors que la majorité de GDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 361 position(s) enregistrée(s) sur notre terrain au total
+- **Philippe Latombe** (DEM): Contre alors que la majorité de DEM a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 76 position(s) enregistrée(s) sur notre terrain au total
+- **Sandrine Rousseau** (ECOS): Contre alors que la majorité de ECOS a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 956 position(s) enregistrée(s) sur notre terrain au total
 - **Vincent Trébuchet** (UDR): Contre alors que la majorité de UDR a voté Pour, 2026-07-21 *l'ensemble de la proposition de loi visant à protéger les mineurs des risques a...*; profil : 412 position(s) enregistrée(s) sur notre terrain au total
 
 ## Présence à la commission saisie du texte

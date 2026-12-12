@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (602)
+## Votes on our ground (612)
 
-Recorded positions (602): “pour” 320, “contre” 190, “abstention” 92.
-By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 289, “contre” 125, “abstention” 86; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “contre” 17, “pour” 16, “abstention” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 34, “pour” 5; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 510 vote(s): with their party's majority 450, against it 60.
+Recorded positions (612): “pour” 328, “contre” 191, “abstention” 93.
+By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 289, “contre” 125, “abstention” 86; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “pour” 21, “contre” 18, “abstention” 3; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 34, “pour” 5; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 519 vote(s): with their party's majority 459, against it 60.
 With us or against us, on the 331 recorded vote(s) with a verdict: with us 253, against us 78 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-582 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+592 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

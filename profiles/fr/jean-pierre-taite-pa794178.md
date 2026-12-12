@@ -25,11 +25,11 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - Recorded at votes in the store: LR (first 12 July 2022, last 4 June 2024); DR (first 15 October 2024, last 7 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (64)
+## Votes on our ground (67)
 
-Recorded positions (64): “contre” 43, “pour” 16, “abstention” 5.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 28, “pour” 13, “abstention” 5; religious freedom: “contre” 15, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 36, against it 22.
+Recorded positions (67): “contre” 43, “pour” 19, “abstention” 5.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 28, “pour” 13, “abstention” 5; free speech and civil liberties: “pour” 1; religious freedom: “contre” 15, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 38, against it 22.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 9, against us 28 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
 | 27 May 2025 | abstention | DR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** | assisted dying, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

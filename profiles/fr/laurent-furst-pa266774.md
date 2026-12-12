@@ -23,23 +23,24 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 2 December 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 18 June 2020).
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “pour” 4, “contre” 2.
-By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 2, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (7): “pour” 4, “contre” 3.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
-| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 8 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2136) · their vote meant: to adopt amendment 2334 to the text “l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Contre meant opposing approval of the whole bioethics bill at its first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement de suppression n° 1 du Gouvernement à l'article 4 bis du projet de loi relatif à la bioéthique (seconde délibération) (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2139) · their vote meant: yes approved the government's amendment deleting a provision of article 4 bis of the bioethics bill, in second deliberation (read by the free session judge) | marriage and family, surrogacy and embryology, tier 1 |
+| 8 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2136) · their vote meant: yes approved M. Gérard's amendment 2334, inserting a provision after article 21 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 11 Jul 2018 | contre | LR (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

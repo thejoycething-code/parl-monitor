@@ -18,13 +18,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (536)
 
@@ -62,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 10 November 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 10 December 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 20 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 24 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Antisémitisme (Membre, since 7 May 2025); Chasse et pêche (Membre, since 20 January 2025); Condition et bien-être des animaux (Membre, since 3 July 2025); Littoral (Membre, since 20 January 2025); Littoral (Vice-Président, since 5 March 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -89,7 +90,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 16 sitting(s), 2024-10-18 to 2025-01-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 11 sitting(s), 2025-02-12 to 2026-11-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
+- **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-12-08 to 2026-12-08.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 - **Délégation aux outre-mer**: attended 1 of 1 sitting(s), 2024-10-02 to 2024-10-02.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 1 sitting(s), 2025-03-18 to 2025-03-18.
 - **Groupe d’études à vocation internationale Corée du Nord**: attended 0 of 1 sitting(s), 2025-03-11 to 2025-03-11.

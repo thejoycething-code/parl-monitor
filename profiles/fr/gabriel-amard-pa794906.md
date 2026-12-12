@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (579)
+## Votes on our ground (580)
 
-Recorded positions (579): “contre” 399, “pour” 169, “abstention” 11.
-By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 391, “pour” 146, “abstention” 11; sex-based rights: “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “pour” 15, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 568 vote(s): with their party's majority 566, against it 2.
+Recorded positions (580): “contre” 400, “pour” 169, “abstention” 11.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 391, “pour” 146, “abstention” 11; sex-based rights: “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 4, “pour” 1; religious freedom: “pour” 15, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 569 vote(s): with their party's majority 567, against it 2.
 With us or against us, on the 473 recorded vote(s) with a verdict: with us 52, against us 421 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7802) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-559 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+560 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -18,13 +18,13 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 2 December 2026).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 10 December 2026).
 
 ## Votes on our ground (369)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 2 July 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 11 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 12 February 2026); Chasse et pêche (Membre, since 12 February 2026); Eau et biodiversité (Membre, since 12 February 2026); Économie fluviale et maritime et filière halieutique (Membre, since 12 February 2026); Énergies durables et hydrogène (Membre, since 12 February 2026); Filière brassicole (Membre, since 12 February 2026); Forêt et filière bois (Membre, since 12 February 2026); Gastronomie, métiers de bouche et arts de la table (Membre, since 12 February 2026); Gestion des déchets, économie circulaire et économie verte (Membre, since 12 February 2026); Impact des changements climatiques (Membre, since 12 February 2026); Insertion professionnelle des jeunes (Membre, since 12 February 2026); Longévité et adaptation de la société au vieillissement (Membre, since 12 February 2026); Santé mentale (Membre, since 12 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,11 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 51 of 111 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-12-02.
+- **Commission des affaires sociales**: attended 51 of 112 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-12-08.
 - **Commission des affaires économiques**: attended 5 of 13 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s), 2026-07-01 to 2026-12-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2024-10-08 to 2024-10-15.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2026-07-01 to 2026-07-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

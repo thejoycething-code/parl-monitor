@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 18 June 2020); DEM (first 5 October 2020, last 3 February 2022); DEM (first 18 July 2022, last 17 May 2024); DEM (first 22 October 2024, last 24 November 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 18 June 2020); DEM (first 5 October 2020, last 3 February 2022); DEM (first 18 July 2022, last 17 May 2024); DEM (first 22 October 2024, last 10 December 2026).
 
-## Votes on our ground (30)
+## Votes on our ground (31)
 
-Recorded positions (30): “pour” 16, “contre” 14.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 2; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 29, against it 1.
+Recorded positions (31): “pour” 16, “contre” 15.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 4, against us 17 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,11 +59,11 @@ The latest 20:
 | 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 162 de Mme Lebon à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1618) | assisted dying, tier 2 |
 | 12 May 2025 | pour | DEM (at the vote) | [l'amendement n° 606 de Mme Firmin le Bodo à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1617) | assisted dying, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
-- **Committees:** Commission des affaires économiques (Membre, since 5 November 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Membre titulaire, since 7 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Vice-Président, since 8 December 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Gastronomie, métiers de bouche et arts de la table (Membre, since 29 January 2025); Grande distribution et grande consommation (Membre, since 24 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national de l'alimentation (Membre titulaire, since 6 November 2024).
 
@@ -89,10 +89,11 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2026-04-08 to 2026-11-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-07-09 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2024-12-11 to 2026-09-23.
+- **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2026-05-06 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2025-10-21 to 2025-10-21.
-- **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s), 2024-10-15 to 2025-04-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

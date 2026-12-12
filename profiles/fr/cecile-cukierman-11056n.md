@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -22,14 +22,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 4 December 2026).
+- Recorded at votes in the store: CRCE-K (first 18 October 2011, last 10 December 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (239)
 
-Recorded positions (73): “pour” 29, “contre” 23, “abstention” 19, “nonVotant” 2.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 14, “abstention” 13, “pour” 12; gender medicine and children: “abstention” 2, “nonVotant” 2; sex-based rights: “pour” 4; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 43, against it 9.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 8, against us 18 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (239): “contre” 112, “pour” 90, “abstention” 32, “nonVotant” 5.
+By area (every vote): abortion: “pour” 17, “contre” 13, “abstention” 5; assisted dying: “contre” 20, “abstention” 15, “pour” 14; gender medicine and children: “abstention” 2, “nonVotant” 2, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 9; parental rights and education: “pour” 3, “abstention” 1, “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “contre” 12, “pour” 10, “abstention” 1, “nonVotant” 1; marriage and family: “contre” 36, “pour” 13; surrogacy and embryology: “contre” 21, “pour” 21, “abstention” 3, “nonVotant” 2; prostitution and trafficking: “contre” 6, “abstention” 3, “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 202 vote(s): with their party's majority 192, against it 10.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 9, against us 19 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 11 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

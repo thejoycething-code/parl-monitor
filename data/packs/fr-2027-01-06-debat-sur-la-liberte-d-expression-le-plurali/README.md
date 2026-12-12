@@ -1,6 +1,6 @@
 # Débat sur la liberté d’expression, le pluralisme et la régulation des médias
 
-Debate pack for France, debate date 2027-01-06, built 2026-12-05 by
+Debate pack for France, debate date 2027-01-06, built 2026-12-12 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in French: the item and its bill, the

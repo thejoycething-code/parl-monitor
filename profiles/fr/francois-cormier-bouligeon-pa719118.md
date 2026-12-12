@@ -17,22 +17,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (1 item point the other way)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (3 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 14 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (730)
+## Votes on our ground (735)
 
-Recorded positions (730): “contre” 567, “pour” 157, “abstention” 6.
-By area (every vote): abortion: “pour” 6, “contre” 4; assisted dying: “contre” 516, “pour” 87, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 5, “contre” 3; free speech and civil liberties: “contre” 22, “pour” 6, “abstention” 1; religious freedom: “pour” 44, “contre” 14; marriage and family: “contre” 9, “pour” 4; surrogacy and embryology: “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 721 vote(s): with their party's majority 700, against it 21.
+Recorded positions (735): “contre” 571, “pour” 158, “abstention” 6.
+By area (every vote): abortion: “pour” 6, “contre” 4; assisted dying: “contre” 516, “pour” 87, “abstention” 4; conversion practices: “pour” 2; sex-based rights: “pour” 5, “contre” 3; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 22, “pour” 8, “abstention” 1; religious freedom: “pour” 45, “contre” 18; marriage and family: “contre” 9, “pour” 4, “abstention” 1; surrogacy and embryology: “pour” 2, “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 726 vote(s): with their party's majority 704, against it 22.
 With us or against us, on the 512 recorded vote(s) with a verdict: with us 46, against us 466 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,11 +60,11 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7798) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 2 de M. Simion à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7797) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-710 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+715 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 28 January 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 11 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
 - **Cross-party groups:** Antisémitisme (Membre, since 13 January 2025); Chasse et pêche (Membre, since 13 January 2025); Déserts médicaux et accès aux soins (Membre, since 13 January 2025); Élevage et pastoralisme (Membre, since 13 January 2025); Forêt et filière bois (Membre, since 6 February 2025); Industries de défense (Membre, since 13 January 2025); Industries de défense (Vice-Président, since 11 February 2025); Spectacle vivant (Membre, since 13 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 13 January 2025); Vigne, vin et œnologie (Membre, since 13 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Comité de bassin Loire-Bretagne (Membre suppléant, since 6 November 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -94,6 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-03-26 to 2025-03-26.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-04-30 to 2025-04-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-11-13.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-12-09 to 2026-12-09.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

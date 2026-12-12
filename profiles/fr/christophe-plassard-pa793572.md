@@ -22,11 +22,11 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: HOR (first 11 July 2022, last 7 June 2024); HOR (first 15 October 2024, last 21 July 2026).
 
-## Votes on our ground (308)
+## Votes on our ground (313)
 
-Recorded positions (308): “contre” 241, “pour” 65, “abstention” 2.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 237, “pour” 55, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 295, against it 5.
+Recorded positions (313): “contre” 245, “pour” 66, “abstention” 2.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 237, “pour” 55, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 4, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 2, “pour” 1; organ donation: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 305 vote(s): with their party's majority 300, against it 5.
 With us or against us, on the 170 recorded vote(s) with a verdict: with us 27, against us 143 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 19 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 1490 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5540) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 136 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5539) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+293 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

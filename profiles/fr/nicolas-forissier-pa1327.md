@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 15 October 2024, last 12 November 2025).
 
-## Votes on our ground (65)
+## Votes on our ground (66)
 
-Recorded positions (65): “pour” 36, “contre” 23, “abstention” 4, “nonVotant” 2.
-By area (every vote): abortion: “contre” 8, “pour” 3, “abstention” 2, “nonVotant” 1; assisted dying: “pour” 26, “contre” 6, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 4, “contre” 1; surrogacy and embryology: “contre” 6, “nonVotant” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 56, against it 2.
+Recorded positions (66): “pour” 37, “contre” 23, “abstention” 4, “nonVotant” 2.
+By area (every vote): abortion: “contre” 8, “pour” 3, “abstention” 2, “nonVotant” 1; assisted dying: “pour” 26, “contre” 6, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 5, “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 6, “nonVotant” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 57, against it 2.
 With us or against us, on the 42 recorded vote(s) with a verdict: with us 36, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 19 May 2025 | contre | DR (at the vote) | [l'amendement n° 461 de M. de Courson à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1858) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | contre | DR (at the vote) | [l'amendement n° 597 de M. Guedj et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1857) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

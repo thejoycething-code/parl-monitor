@@ -19,21 +19,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (3 items point the other way)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 3 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 9 December 2026).
 
-## Votes on our ground (520)
+## Votes on our ground (521)
 
-Recorded positions (520): “pour” 333, “contre” 159, “abstention” 28.
-By area (every vote): abortion: “contre” 9, “pour” 3; assisted dying: “pour” 314, “contre” 115, “abstention” 23; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 15, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 16, “pour” 7, “abstention” 4; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 491 vote(s): with their party's majority 477, against it 14.
+Recorded positions (521): “pour” 334, “contre” 159, “abstention” 28.
+By area (every vote): abortion: “contre” 9, “pour” 3; assisted dying: “pour” 314, “contre” 115, “abstention” 23; sex-based rights: “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 15, “pour” 4, “abstention” 1; marriage and family: “pour” 2; surrogacy and embryology: “contre” 16, “pour” 8, “abstention” 4; prostitution and trafficking: “pour” 1; organ donation: “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 492 vote(s): with their party's majority 478, against it 14.
 With us or against us, on the 297 recorded vote(s) with a verdict: with us 277, against us 20 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +62,7 @@ The latest 20:
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1277 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 789 de Mme Blin et l'amendement identique suivant de suppression de l'article 16 de la proposition de loi relative au droit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7801) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 789 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-500 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+501 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (6)
 
@@ -111,7 +112,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 151 of 243 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 152 of 245 sitting(s), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 2 of 43 sitting(s), 2025-09-03 to 2025-12-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 5 of 29 sitting(s), 2025-03-05 to 2025-07-02.

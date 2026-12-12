@@ -9,26 +9,26 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 4 December 2026).
+- Recorded at votes in the store: CRCE-K (first 5 November 2024, last 10 December 2026).
 
-## Votes on our ground (64)
+## Votes on our ground (65)
 
-Recorded positions (64): “pour” 24, “contre” 22, “abstention” 18.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 17, “abstention” 14, “pour” 8; sex-based rights: “pour” 4; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 34, against it 12.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 11, against us 11 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (65): “pour” 25, “contre” 22, “abstention” 18.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 17, “abstention” 14, “pour” 8; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 35, against it 12.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 11, against us 12 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 11 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (8)
 

@@ -9,26 +9,26 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
-- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SER (first 10 October 2023, last 11 July 2025).
+- Recorded at votes in the store: SER (first 14 October 2014, last 11 July 2025).
 
-## Votes on our ground (21)
+## Votes on our ground (145)
 
-Recorded positions (21): “pour” 12, “contre” 9.
-By area (every vote): abortion: “contre” 3, “pour” 2; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 2, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 1, against us 7 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (145): “pour” 70, “contre” 66, “abstention” 6, “nonVotant” 3.
+By area (every vote): abortion: “pour” 20, “contre” 15; assisted dying: “contre” 5, “pour” 4, “abstention” 1; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 8, “contre” 1; parental rights and education: “pour” 4, “contre” 1; religious freedom: “contre” 13, “pour” 4, “abstention” 1, “nonVotant” 1; marriage and family: “contre” 5, “pour” 4; surrogacy and embryology: “contre” 21, “pour” 20, “abstention” 2, “nonVotant” 2; prostitution and trafficking: “contre” 4, “pour” 3, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 135, against it 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,9 +43,10 @@ The latest 20:
 | 20 Feb 2025 | contre | SER (at the vote) | [sur l'article unique de la proposition de loi visant à interdire un mariage en France lorsque l'un des futurs époux réside de façon irrégul…](https://www.senat.fr/scrutin-public/2024/scr2024-208.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | pour | SER (at the vote) | [sur les amendements identiques n° 2, présenté par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, n° 8,…](https://www.senat.fr/scrutin-public/2024/scr2024-207.html) | marriage and family, tier 2 |
 | 20 Feb 2025 | pour | SER (at the vote) | [sur la motion n° 1, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tend…](https://www.senat.fr/scrutin-public/2024/scr2024-206.html) | marriage and family, tier 2 |
-| 18 Feb 2025 | contre | SER (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant à a…](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) · **against us** (confirmed reading) · their vote meant: voted against passing the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
-| 18 Feb 2025 | contre | SER (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant…](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) · **against us** (confirmed reading) · their vote meant: voted against adopting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
+| 18 Feb 2025 | contre | SER (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) · **against us** (confirmed reading) · their vote meant: voted against passing the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
+| 18 Feb 2025 | contre | SER (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) · **against us** (confirmed reading) · their vote meant: voted against adopting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
 | 18 Feb 2025 | pour | SER (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · **against us** (confirmed reading) · their vote meant: voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
+| 18 Jan 2025 | pour | SER (at the vote) | [sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde Ollivier et les membres du groupe Écologiste - Solidarité et Territoires, sur…](https://www.senat.fr/scrutin-public/2024/scr2024-163.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde…”) on the text “sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde Ollivier et les membres du…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 28 May 2024 | contre | SER (at the vote) | [sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en que…](https://www.senat.fr/scrutin-public/2023/scr2023-204.html) · **against us** (confirmed reading) · their vote meant: a No vote opposed approving the bill regulating medical care for minors questioning their gender as a whole (read by the free session judge) | gender medicine and children, tier 1 |
 | 28 May 2024 | pour | SER (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses collègues, n° 8 rectifié, présenté par Mme Véroni…](https://www.senat.fr/scrutin-public/2023/scr2023-203.html) · their vote meant: a Yes vote backed removing article 1 of the bill regulating medical care for minors questioning their gender (read by the free session judge) | gender medicine and children, tier 1 |
 | 28 May 2024 | pour | SER (at the vote) | [sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, tendant…](https://www.senat.fr/scrutin-public/2023/scr2023-202.html) · their vote meant: supporting Motion 42 to suspend debate on the bill regulating medical care for minors questioning their gender (read by the free session judge) | gender medicine and children, tier 1 |
@@ -53,9 +54,8 @@ The latest 20:
 | 28 Feb 2024 | pour | SER (at the vote) | [sur l'article unique constituant l'ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire…](https://www.senat.fr/scrutin-public/2023/scr2023-136.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote backed adopting the whole constitutional bill protecting the freedom to have an abortion (read by the free session judge) | abortion, tier 1 |
 | 28 Feb 2024 | contre | SER (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses collègues, à l'article unique constituant l'ensemble…](https://www.senat.fr/scrutin-public/2023/scr2023-135.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 28 Feb 2024 | contre | SER (at the vote) | [sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses collègues, à l'article unique constituant l'ensemble du pr…](https://www.senat.fr/scrutin-public/2023/scr2023-134.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 28 Feb 2024 | contre | SER (at the vote) | [sur la motion n° 4, présentée par M. Stéphane Ravier, tendant à opposer la question préalable au projet de loi constitutionnelle relatif à…](https://www.senat.fr/scrutin-public/2023/scr2023-133.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed that preliminary objection, so debate on the constitutional bill on abortion freedom continued (read by the free session judge) | abortion, tier 1 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

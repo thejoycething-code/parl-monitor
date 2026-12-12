@@ -9,26 +9,26 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-28; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: NI (first 14 October 2014, last 21 July 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (197)
 
-Recorded positions (73): “nonVotant” 32, “contre” 28, “pour” 13.
-By area (every vote): abortion: “contre” 2, “pour” 2, “nonVotant” 1; assisted dying: “contre” 16, “nonVotant” 16, “pour” 7; gender medicine and children: “contre” 2, “nonVotant” 1, “pour” 1; sex-based rights: “nonVotant” 4; parental rights and education: “nonVotant” 1; free speech and civil liberties: “nonVotant” 4, “contre” 1; religious freedom: “contre” 5, “nonVotant” 2, “pour” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “nonVotant” 1; organ donation: “nonVotant” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 23, against it 3.
+Recorded positions (197): “nonVotant” 127, “contre” 44, “pour” 26.
+By area (every vote): abortion: “nonVotant” 21, “contre” 8, “pour” 6; assisted dying: “nonVotant” 26, “contre” 16, “pour” 7; gender medicine and children: “contre” 2, “nonVotant” 2, “pour” 1; conversion practices: “nonVotant” 3; sex-based rights: “nonVotant” 9; parental rights and education: “nonVotant” 3, “contre” 1, “pour” 1; free speech and civil liberties: “nonVotant” 4, “contre” 1; religious freedom: “nonVotant” 15, “contre” 6, “pour” 3; marriage and family: “nonVotant” 5, “contre” 2, “pour” 2; surrogacy and embryology: “nonVotant” 31, “contre” 8, “pour” 6; prostitution and trafficking: “nonVotant” 10; organ donation: “nonVotant” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 29, against it 3.
 With us or against us, on the 29 recorded vote(s) with a verdict: with us 26, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 11 May 2026 | pour | NI (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | pour | NI (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

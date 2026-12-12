@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (5 items)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (7 items)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022); HOR (first 12 July 2022, last 28 May 2024); HOR (first 9 October 2024, last 12 November 2025).
 
-## Votes on our ground (105)
+## Votes on our ground (123)
 
-Recorded positions (105): “contre” 60, “pour” 34, “nonVotant” 6, “abstention” 5.
-By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “contre” 4, “pour” 4, “abstention” 1; sex-based rights: “contre” 4, “pour” 3, “nonVotant” 2; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “pour” 7, “contre” 5; marriage and family: “contre” 33, “nonVotant” 1, “pour” 1; surrogacy and embryology: “pour” 14, “contre” 6, “abstention” 4, “nonVotant” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 85, against it 8.
+Recorded positions (123): “contre” 74, “pour” 35, “nonVotant” 9, “abstention” 5.
+By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “contre” 5, “pour” 4, “abstention” 1; gender medicine and children: “contre” 1, “pour” 1; sex-based rights: “contre” 5, “pour” 4, “nonVotant” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 14, “pour” 5, “nonVotant” 3; religious freedom: “contre” 7, “pour” 7; marriage and family: “contre” 34, “pour” 2, “nonVotant” 1; surrogacy and embryology: “pour” 14, “contre” 8, “abstention” 4, “nonVotant” 1; prostitution and trafficking: “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 108 vote(s): with their party's majority 100, against it 8.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

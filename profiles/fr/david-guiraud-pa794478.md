@@ -19,17 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (46)
+## Votes on our ground (47)
 
-Recorded positions (46): “contre” 27, “pour” 14, “abstention” 5.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 22, “pour” 7, “abstention” 5; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 41, against it 0.
+Recorded positions (47): “contre” 27, “pour” 15, “abstention” 5.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 22, “pour” 7, “abstention” 5; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 4, against us 28 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +58,7 @@ The latest 20:
 | 19 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 490 de M. Isaac-Sibille et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1819) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement de suppression n° 17 de M. Hetzel et les amendements identiques suivants à l'article 3 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1806) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -24,19 +24,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024).
 
-## Votes on our ground (15)
+## Votes on our ground (18)
 
-Recorded positions (15): “pour” 12, “contre” 3.
-By area (every vote): abortion: “pour” 4, “contre” 3; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+Recorded positions (18): “pour” 14, “contre” 4.
+By area (every vote): abortion: “pour” 4, “contre” 3; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 5, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Mar 2024 | pour | LFI-NUPES (at the vote) | [l'amendement n° 55 de Mme Morel à l'article 4 A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à améliorer l'…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3558) · bill's areas · their vote meant: to adopt amendment 55 to the text “Projet de loi visant à renforcer la lutte contre les dérives sectaires” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Feb 2024 | pour | LFI-NUPES (at the vote) | [l'amendement n° 156 de Mme Perrine Goulet à l'article 1er A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3356) · bill's areas · their vote meant: to adopt amendment 156 to the text “Projet de loi visant à renforcer la lutte contre les dérives sectaires” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 30 Jan 2024 | pour | LFI-NUPES (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 24 Jan 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting against those deletion amendments, so the single article enshrining the freedom to resort to abortion would stay in the bill (read by the free session judge) | abortion, tier 1 |
+| 11 Oct 2023 | contre | LFI-NUPES (at the vote) | [l'amendement n° 930 de Mme Carel et les amendements identiques suivants à l'article 5 du projet de loi visant à sécuriser et réguler l'espa…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2726) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | pour | LFI-NUPES (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the whole bill setting a digital majority and tackling online hate at first reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | pour | LFI-NUPES (at the vote) | [l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la hain…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1107) · their vote meant: to adopt amendment 62, proposed by Mr Arenas to article 4 of the bill setting a digital majority and tackling online hate (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | pour | LFI-NUPES (at the vote) | [l'amendement n° 51 de Mme Amiot à l'article 2 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la hain…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1106) · their vote meant: to adopt amendment 51, proposed by Ms Amiot to article 2 of the bill setting a digital majority and tackling online hate (read by the free session judge) | free speech and civil liberties, tier 1 |

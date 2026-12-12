@@ -26,11 +26,11 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 - Recorded at votes in the store: SRC (first 22 January 2014, last 22 January 2014); LAREM (first 4 July 2017, last 24 February 2022).
 
-## Votes on our ground (166)
+## Votes on our ground (171)
 
-Recorded positions (166): “pour” 91, “contre” 74, “abstention” 1.
-By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 53, “contre” 29; marriage and family: “pour” 2; surrogacy and embryology: “contre” 40, “pour” 17, “abstention” 1; organ donation: “pour” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 160, against it 4.
+Recorded positions (171): “pour” 92, “contre” 78, “abstention” 1.
+By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 2, “pour” 1; gender medicine and children: “pour” 2; sex-based rights: “pour” 4; parental rights and education: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 4, “pour” 1; religious freedom: “pour” 53, “contre” 31; marriage and family: “contre” 6, “pour” 3; surrogacy and embryology: “contre” 40, “pour” 17, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 165, against it 4.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,11 +54,11 @@ The latest 20:
 | 23 Jul 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (lecture définitive).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3945) · bill's areas | religious freedom |
 | 23 Jul 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3944) · bill's areas | religious freedom |
 | 1 Jul 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3866) · bill's areas | religious freedom |
-| 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas | religious freedom |
+| 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 100 de M. Descoeur et les amendements identiques suivants à l'article 21 du projet de loi confortant le resp…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3865) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, religious freedom, tier 1 |
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
 | 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
 
-146 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+151 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

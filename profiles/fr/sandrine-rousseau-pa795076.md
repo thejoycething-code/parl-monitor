@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
@@ -30,13 +30,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (953)
+## Votes on our ground (956)
 
-Recorded positions (953): “contre” 656, “pour” 276, “abstention” 21.
-By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 644, “pour” 208, “abstention” 19; sex-based rights: “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4, “abstention” 1; religious freedom: “pour” 12, “contre” 2, “abstention” 1; marriage and family: “pour” 36, “contre” 3; prostitution and trafficking: “pour” 3, “contre” 2; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 900 vote(s): with their party's majority 892, against it 8.
+Recorded positions (956): “contre” 657, “pour” 278, “abstention” 21.
+By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 644, “pour” 208, “abstention” 19; sex-based rights: “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 6, “contre” 4, “abstention” 1; religious freedom: “pour” 12, “contre” 2, “abstention” 1; marriage and family: “pour” 36, “contre” 3; prostitution and trafficking: “pour” 4, “contre” 3; organ donation: “contre” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 903 vote(s): with their party's majority 895, against it 8.
 With us or against us, on the 705 recorded vote(s) with a verdict: with us 53, against us 652 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,7 +64,7 @@ The latest 20:
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1362 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 687 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-933 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+936 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 134 of 227 sitting(s), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 135 of 229 sitting(s), 2024-07-20 to 2026-12-09.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 46 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s), 2024-10-02 to 2026-10-27.

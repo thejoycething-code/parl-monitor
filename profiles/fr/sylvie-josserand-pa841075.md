@@ -65,12 +65,12 @@ The latest 20:
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-05-21 to 2025-05-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire**: attended 1 of 1 sitting(s), 2026-11-17 to 2026-11-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à aménager le code de la justice pénale des mineurs et certains dispositifs relatifs à la responsabilité parentale**: attended 1 of 1 sitting(s), 2025-05-06 to 2025-05-06.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur**: attended 0 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal**: attended 0 of 1 sitting(s), 2026-11-26 to 2026-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au renforcement des juridictions criminelles**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la protection des enfants**: attended 0 of 1 sitting(s), 2026-12-03 to 2026-12-03.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi sur la justice criminelle et le respect des victimes**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
-- 1 more body(ies) in the store.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

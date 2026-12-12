@@ -26,11 +26,11 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 26 November 2026).
 
-## Votes on our ground (117)
+## Votes on our ground (120)
 
-Recorded positions (117): “pour” 71, “abstention” 28, “contre” 18.
-By area (every vote): abortion: “pour” 8, “contre” 4, “abstention” 1; assisted dying: “pour” 50, “abstention” 23, “contre” 11; conversion practices: “pour” 1; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 3, “abstention” 2, “contre” 2; surrogacy and embryology: “abstention” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 86, against it 3.
+Recorded positions (120): “pour” 73, “abstention” 28, “contre” 19.
+By area (every vote): abortion: “pour” 8, “contre” 4, “abstention” 1; assisted dying: “pour” 50, “abstention” 23, “contre” 11; conversion practices: “pour” 1; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 4, “abstention” 2, “contre” 2; surrogacy and embryology: “abstention” 2, “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 88, against it 3.
 With us or against us, on the 66 recorded vote(s) with a verdict: with us 51, against us 15 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,11 +58,11 @@ The latest 20:
 | 23 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 1371 de Mme Tabarot et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5668) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1371 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 209 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5667) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 1 October 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 1 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 10 December 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 10 December 2026).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 3 March 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 10 January 2025); Chasse et pêche (Membre, since 10 January 2025); Eau et biodiversité (Membre, since 10 January 2025); Élevage et pastoralisme (Membre, since 10 January 2025); Handicap et inclusion (Membre, since 10 January 2025); Impact des changements climatiques (Membre, since 10 January 2025); Langues et cultures régionales (Membre, since 10 January 2025); Maladie de Lyme (Membre, since 10 January 2025); Maladie de Lyme (Président, since 28 January 2025); Maladies rares (Membre, since 10 January 2025); Montagne (Membre, since 10 January 2025); Montagne (Vice-Président, since 5 March 2025); Ruralité (Membre, since 10 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 10 January 2025); Thermalisme (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 6 June 2026).
 - **Other bodies:** Conseil national de la montagne (Membre titulaire, since 18 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); Mission d’information sur les réseaux de collecte, d’acheminement et de distribution d’eau (Membre, since 23 September 2026).
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 107 of 147 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-03.
-- **Commission des affaires économiques**: attended 3 of 10 sitting(s), 2024-11-13 to 2026-09-30.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 108 of 149 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission des affaires économiques**: attended 5 of 12 sitting(s), 2024-11-13 to 2026-12-08.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 4 sitting(s), 2026-06-09 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.

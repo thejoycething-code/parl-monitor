@@ -26,11 +26,11 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 11 October 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 5 June 2024); DR (first 22 October 2024, last 2 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (107)
+## Votes on our ground (109)
 
-Recorded positions (107): “pour” 54, “contre” 52, “abstention” 1.
-By area (every vote): abortion: “contre” 5, “pour” 3; assisted dying: “pour” 34, “contre” 12, “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 33, “pour” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 105, against it 1.
+Recorded positions (109): “pour” 56, “contre” 52, “abstention” 1.
+By area (every vote): abortion: “contre” 5, “pour” 3; assisted dying: “pour” 34, “contre” 12, “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 3, “contre” 1; marriage and family: “contre” 3, “pour” 1; surrogacy and embryology: “contre” 33, “pour” 12; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 108 vote(s): with their party's majority 107, against it 1.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 32, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 19 May 2025 | pour | DR (at the vote) | [l'amendement n° 24 de M. Hetzel et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1846) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 24 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | pour | DR (at the vote) | [l'amendement n° 2471 de Mme Ranc à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1839) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2471 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

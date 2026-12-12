@@ -19,13 +19,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (156)
 
@@ -88,14 +88,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 124 of 289 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 126 of 291 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s), 2026-06-17 to 2026-11-18.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 36 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-12-03.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 38 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-12-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 19 sitting(s), 2024-09-09 to 2026-10-22.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 12 sitting(s), 2024-09-18 to 2026-04-29.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 13 sitting(s), 2024-09-18 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 6 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 5 sitting(s) (2 excused or with a reason given), 2025-02-18 to 2026-01-21.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2024-10-23 to 2024-10-25.

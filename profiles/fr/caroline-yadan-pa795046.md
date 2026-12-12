@@ -17,9 +17,9 @@ Group spells, as the source dates them: RE (23 July 2022 to 9 June 2024); NI (8 
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (3 items point the other way)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: RE (23 July 2022 to 9 June 2024); NI (8 
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 14 October 2024, last 30 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 14 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (120)
+## Votes on our ground (132)
 
-Recorded positions (120): “contre” 89, “pour” 30, “abstention” 1.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 12, “pour” 6, “abstention” 1; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 35, “pour” 9; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 20; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
+Recorded positions (132): “contre” 99, “pour” 32, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 12, “pour” 6, “abstention” 1; sex-based rights: “pour” 5, “contre” 4; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 42, “pour” 10; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 20; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 3, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 131 vote(s): with their party's majority 131, against it 0.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 7, against us 32 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 93 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5182) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 83 of 183 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-12-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 83 of 185 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 63 sitting(s), 2025-11-25 to 2026-04-27.
 - **Commission des affaires étrangères**: attended 6 of 21 sitting(s) (14 excused or with a reason given), 2024-11-20 to 2026-01-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 12 of 19 sitting(s) (6 excused or with a reason given), 2026-09-16 to 2026-10-01.

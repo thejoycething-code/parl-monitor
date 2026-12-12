@@ -23,7 +23,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 18 July 2013, last 9 February 2016); SOC (first 8 October 2024, last 24 November 2026).
+- Recorded at votes in the store: SRC (first 18 July 2013, last 9 February 2016); SOC (first 8 October 2024, last 9 December 2026).
 
 ## Votes on our ground (180)
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 188 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 10 sitting(s), 2025-11-18 to 2026-05-13.

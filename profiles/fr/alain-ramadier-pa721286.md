@@ -27,11 +27,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 27 January 2022).
 
-## Votes on our ground (143)
+## Votes on our ground (149)
 
-Recorded positions (143): “contre” 72, “pour” 61, “abstention” 10.
-By area (every vote): abortion: “contre” 4, “pour” 1; assisted dying: “abstention” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 9, “abstention” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 17, “contre” 13, “abstention” 6; surrogacy and embryology: “contre” 54, “pour” 30, “abstention” 2; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 129, against it 3.
+Recorded positions (149): “contre” 75, “pour” 64, “abstention” 10.
+By area (every vote): abortion: “contre” 4, “pour” 1; assisted dying: “abstention” 1, “pour” 1; gender medicine and children: “abstention” 1, “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 9, “abstention” 1, “contre” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 18, “contre” 15, “abstention” 6; marriage and family: “contre” 7, “pour” 3; surrogacy and embryology: “contre” 54, “pour” 30, “abstention” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 134, against it 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -48,18 +48,18 @@ The latest 20:
 | 8 Jun 2021 | contre | LR (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Contre opposed adopting article 2, leaving that article as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | contre | LR (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · their vote meant: voting Contre opposed adopting article 1, leaving that article as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | abstention | LR (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | pour | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 8 Apr 2021 | pour | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 2 (to delete the provision) to the text “l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 15 Mar 2021 | pour | LR (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas · their vote meant: to adopt amendment 217 to the text “Proposition de loi visant à protéger les jeunes mineurs des crimes sexuels” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | contre | LR (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
-| 13 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |
+| 13 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · their vote meant: to adopt amendment 831 to the text “l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
 | 12 Feb 2021 | contre | LR (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
 | 12 Feb 2021 | pour | LR (at the vote) | [l'article 31 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3414) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 30 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3413) · bill's areas | religious freedom |
-| 12 Feb 2021 | abstention | LR (at the vote) | [l'article 29 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3412) · bill's areas | religious freedom |
 
-123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -18,12 +18,12 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 ## 5CA placement
 
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 22 November 2012, last 6 October 2015); SOC (first 8 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 22 November 2012, last 6 October 2015); SOC (first 8 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (560)
 
@@ -106,7 +106,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 122 of 189 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 122 of 190 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s) (3 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission des affaires économiques**: attended 10 of 12 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.

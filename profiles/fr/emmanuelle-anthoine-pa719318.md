@@ -16,21 +16,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 6 June 2024).
 
-## Votes on our ground (125)
+## Votes on our ground (135)
 
-Recorded positions (125): “pour” 72, “contre” 49, “abstention” 4.
-By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 20, “contre” 11, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “pour” 6; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 16, “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 30, “pour” 17.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 121 vote(s): with their party's majority 118, against it 3.
+Recorded positions (135): “pour” 79, “contre” 52, “abstention” 4.
+By area (every vote): abortion: “contre” 5, “pour” 4; assisted dying: “pour” 20, “contre” 11, “abstention” 2; gender medicine and children: “contre” 2; conversion practices: “pour” 2; sex-based rights: “pour” 6, “contre” 2; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 6, “contre” 4; religious freedom: “pour” 20, “abstention” 2, “contre” 1; marriage and family: “contre” 4, “pour” 4; surrogacy and embryology: “contre” 30, “pour” 18; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 131 vote(s): with their party's majority 128, against it 3.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -41,15 +41,15 @@ The latest 20:
 | 5 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 1005 de M. Neuder et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4061) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 3336 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4060) | assisted dying, tier 2 |
 | 5 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 140 de M. Hetzel et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4059) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 5 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 12 de Mme Frédérique Meunier et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement de…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4044) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2199 de Mme Pires Beaune à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4043) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 12 de Mme Frédérique Meunier et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement de…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4044) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2199 de Mme Pires Beaune à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premièr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4043) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LR (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
-| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) | assisted dying, tier 2 |
-| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) | assisted dying, tier 2 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) · their vote meant: to adopt amendment 1330 to the text “l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | pour | LR (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) · their vote meant: to adopt amendment 136 to the text “l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 May 2024 | pour | LR (at the vote) | [l'amendement n° 2076 de M. Guedj après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3988) | assisted dying, tier 2 |
 | 29 May 2024 | pour | LR (at the vote) | [l'amendement n° 1659 de Mme Corneloup après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3987) | assisted dying, tier 2 |
 | 29 May 2024 | abstention | LR (at the vote) | [l'amendement n° 2121 de Mme Rousseau après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3986) | assisted dying, tier 2 |
@@ -58,7 +58,7 @@ The latest 20:
 | 29 May 2024 | pour | LR (at the vote) | [l'amendement n° 1807 de M. Clouet à l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3983) | assisted dying, tier 2 |
 | 29 May 2024 | contre | LR (at the vote) | [l'amendement n° 3374 de M. Lauzzana à l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premiè…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3982) | assisted dying, tier 2 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

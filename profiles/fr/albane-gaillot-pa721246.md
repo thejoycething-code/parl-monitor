@@ -27,11 +27,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 3 March 2020); NI (first 19 March 2020, last 24 February 2022); EDS (first 26 May 2020, last 16 October 2020).
 
-## Votes on our ground (74)
+## Votes on our ground (79)
 
-Recorded positions (74): “pour” 51, “contre” 20, “abstention” 3.
-By area (every vote): abortion: “pour” 13, “contre” 5; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “abstention” 1, “contre” 1; religious freedom: “contre” 6, “pour” 3, “abstention” 1; marriage and family: “pour” 2; surrogacy and embryology: “pour” 22, “contre” 4, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 40, against it 14.
+Recorded positions (79): “pour” 53, “contre” 22, “abstention” 4.
+By area (every vote): abortion: “pour” 13, “contre” 5; assisted dying: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “contre” 7, “pour” 3, “abstention” 1; marriage and family: “pour” 10, “contre” 2; surrogacy and embryology: “pour” 22, “contre” 5, “abstention” 1; prostitution and trafficking: “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 43, against it 14.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 0, against us 17 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 29 Nov 2021 | contre | NI (at the vote) | [la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4198) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no opposed the preliminary motion to reject the bill strengthening the right to abortion at second reading, so the bill would go on to be debated (read by the free session judge) | abortion, tier 1 |
 | 30 Jun 2021 | contre | NI (at the vote) | [l'amendement n° 275 de Mme Genevard et les amendements identiques suivants à l'article 15 bis du projet de loi confortant le respect des pr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3864) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

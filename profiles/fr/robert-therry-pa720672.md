@@ -24,11 +24,11 @@ Group spells, as the source dates them: LR (5 August 2020 to 21 June 2022).
 
 - Recorded at votes in the store: LR (first 5 October 2020, last 22 February 2022).
 
-## Votes on our ground (39)
+## Votes on our ground (40)
 
-Recorded positions (39): “pour” 21, “contre” 13, “abstention” 5.
-By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “abstention” 2; conversion practices: “pour” 1; religious freedom: “pour” 17, “contre” 4, “abstention” 2; surrogacy and embryology: “contre” 7, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 33, against it 1.
+Recorded positions (40): “pour” 22, “contre” 13, “abstention” 5.
+By area (every vote): abortion: “contre” 2, “pour” 2, “abstention” 1; assisted dying: “abstention” 2; conversion practices: “pour” 1; religious freedom: “pour” 18, “contre” 4, “abstention” 2; surrogacy and embryology: “contre” 7, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 34, against it 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -41,7 +41,7 @@ The latest 20:
 | 30 Nov 2021 | pour | LR (at the vote) | [l'amendement de suppression n° 4 de M. Bazin et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4202) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes backed amendment 4 and identical amendments, which would have deleted article 2 of the bill to strengthen the right to abortion (read by the free session judge) | abortion, tier 1 |
 | 30 Nov 2021 | contre | LR (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4199) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting no opposed approving the first article of the bill to strengthen the right to abortion (read by the free session judge) | abortion, tier 1 |
 | 29 Nov 2021 | pour | LR (at the vote) | [la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4198) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting yes supported a preliminary motion to reject, outright, the bill strengthening the right to abortion at second reading, so it would not be considered further (read by the free session judge) | abortion, tier 1 |
-| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article 1er bis AA du projet de loi confortant le respect de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3856) · bill's areas · their vote meant: to adopt amendment 265 to the text “l'amendement n° 265 de Mme Genevard et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting No opposed final approval of the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: voting Contre opposed adopting the bioethics bill as a whole on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: voting Pour adopted amendment 1 by Ms Fiat to article 7 ter of the bioethics bill, taken at a second deliberation (read by the free session judge) | surrogacy and embryology, tier 1 |
@@ -51,12 +51,12 @@ The latest 20:
 | 8 Jun 2021 | contre | LR (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Contre opposed adopting article 2, leaving that article as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | contre | LR (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3800) · their vote meant: voting Contre opposed adopting article 1, leaving that article as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | abstention | LR (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
-| 8 Apr 2021 | abstention | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 8 Apr 2021 | abstention | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 1 |
 | 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 25 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3408) · bill's areas | religious freedom |
 | 12 Feb 2021 | abstention | LR (at the vote) | [l'article 25 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3407) · bill's areas | religious freedom |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

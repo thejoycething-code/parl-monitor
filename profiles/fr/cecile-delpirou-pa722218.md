@@ -24,11 +24,11 @@ Group spells, as the source dates them: LaREM (7 August 2020 to 20 June 2022).
 
 - Recorded at votes in the store: LAREM (first 6 October 2020, last 24 February 2022).
 
-## Votes on our ground (25)
+## Votes on our ground (26)
 
-Recorded positions (25): “pour” 15, “contre” 10.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 1; conversion practices: “pour” 1; religious freedom: “contre” 8, “pour” 7; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+Recorded positions (26): “pour” 15, “contre” 11.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 1; conversion practices: “pour” 1; religious freedom: “contre” 9, “pour” 7; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,10 +53,10 @@ The latest 20:
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1781 de M. Lagarde à l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3360) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1618 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3355) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 21 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3354) · bill's areas | religious freedom |
-| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas | religious freedom |
+| 4 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 55 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3353) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 3 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

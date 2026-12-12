@@ -19,18 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 14 October 2024, last 1 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (16)
+## Votes on our ground (19)
 
-Recorded positions (16): “contre” 9, “pour” 7.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 6, “pour” 2; free speech and civil liberties: “pour” 3, “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 15, against it 1.
+Recorded positions (19): “contre” 11, “pour” 8.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 6, “pour” 2; free speech and civil liberties: “contre” 4, “pour” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 18, against it 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 6, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -48,6 +48,9 @@ Every vote:
 | 27 May 2024 | contre | HOR (at the vote) | [l'amendement n° 1793 de M. Pilato et l'amendement identique suivant à l'article premier du projet de loi relatif à l'accompagnement des mal…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3964) | assisted dying, tier 2 |
 | 30 Jan 2024 | pour | HOR (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 24 Jan 2024 | contre | HOR (at the vote) | [l'amendement de suppression n° 1 de M. Breton et les amendements identiques suivants à l'article unique du projet de loi constitutionnelle…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3248) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting against those deletion amendments, so the single article enshrining the freedom to resort to abortion would stay in the bill (read by the free session judge) | abortion, tier 1 |
+| 5 Oct 2023 | pour | HOR (at the vote) | [l'amendement n° 914 de M. Alfandari après l'article 4 AC du projet de loi visant à sécuriser et réguler l'espace numérique (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2689) · bill's areas · their vote meant: to adopt amendment 914 to the text “Projet de loi visant à sécuriser et réguler l’espace numérique” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 5 Oct 2023 | contre | HOR (at the vote) | [l'amendement n° 438 de Mme Amiot et l'amendement identique suivant à l'article 4 AC du projet de loi visant à sécuriser et réguler l'espace…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2687) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 5 Oct 2023 | contre | HOR (at the vote) | [l'amendement n° 80 de M. Taché et les amendements identiques suivants à l'article 4 AC du projet de loi visant à sécuriser et réguler l'esp…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2686) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 28 Jun 2023 | pour | HOR (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for adopted the whole bill establishing a digital majority and tackling online hate, in the text agreed by the joint committee (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the whole bill setting a digital majority and tackling online hate at first reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Mar 2023 | contre | HOR (at the vote) | [l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la hain…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1107) · their vote meant: to reject amendment 62, leaving article 4 of the bill as drafted (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -90,8 +93,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 60 of 283 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-01.
-- **Commission des affaires européennes**: attended 4 of 67 sitting(s), 2024-10-02 to 2026-12-02.
+- **Commission des affaires économiques**: attended 62 of 285 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires européennes**: attended 4 of 68 sitting(s), 2024-10-02 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 16 sitting(s), 2024-09-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-04-01 to 2026-04-01.

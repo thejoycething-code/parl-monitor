@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022).
 
-## Votes on our ground (53)
+## Votes on our ground (59)
 
-Recorded positions (53): “nonVotant” 34, “pour” 17, “contre” 2.
-By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “nonVotant” 1; free speech and civil liberties: “pour” 2; religious freedom: “nonVotant” 18, “pour” 9, “contre” 2; surrogacy and embryology: “nonVotant” 13, “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 18, against it 1.
+Recorded positions (59): “nonVotant” 38, “pour” 18, “contre” 3.
+By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “nonVotant” 1, “pour” 1; sex-based rights: “pour” 1; parental rights and education: “nonVotant” 3; free speech and civil liberties: “pour” 3; religious freedom: “nonVotant” 18, “pour” 9, “contre” 3; surrogacy and embryology: “nonVotant” 14, “pour” 3; prostitution and trafficking: “nonVotant” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 20, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,6 +42,8 @@ The latest 20:
 | 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: voting Yes gave final approval to the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 7 Jun 2021 | pour | LAREM (at the vote) | [l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3799) · **against their party's majority** (derived from the roll call) · their vote meant: a Yes vote would have adopted amendment 324 by Mme Pinel to article 1 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 15 Mar 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 217 de Mme Florennes et les amendements identiques suivants après l'article premier bis B de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3480) · bill's areas | prostitution and trafficking, tier 1 |
+| 19 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi de programmation relatif au développement solidaire…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3449) · bill's areas · their vote meant: to adopt amendment 574 to the text “l'amendement n° 574 de M. Potier au cadre de partenariat global annexé au projet de loi…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 12 Feb 2021 | nonVotant | LAREM (at the vote) | [l'article 22 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3403) · bill's areas | religious freedom |
 | 12 Feb 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 1557 de M. Coquerel à l'article 22 du projet de loi confortant le respect des principes de la République (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3402) · bill's areas | religious freedom |
@@ -53,10 +55,8 @@ The latest 20:
 | 11 Feb 2021 | nonVotant | LAREM (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |
 | 11 Feb 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
 | 11 Feb 2021 | nonVotant | LAREM (at the vote) | [l'article 19 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3390) · bill's areas | religious freedom |
-| 11 Feb 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 1629 (rect.) de M. Ciotti à l'article 19 bis du projet de loi confortant le respect des principes de la République (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3389) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

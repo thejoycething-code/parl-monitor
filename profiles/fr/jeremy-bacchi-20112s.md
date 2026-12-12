@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -23,14 +23,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 4 December 2026).
+- Recorded at votes in the store: CRCE-K (first 15 October 2020, last 10 December 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (136)
 
-Recorded positions (73): “pour” 46, “contre” 23, “abstention” 4.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 26, “contre” 13; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 4; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 69, against it 0.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 3, against us 36 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (136): “pour” 74, “contre” 50, “abstention” 11, “nonVotant” 1.
+By area (every vote): abortion: “pour” 13, “contre” 10, “abstention” 5; assisted dying: “pour” 27, “contre” 15; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 4; parental rights and education: “pour” 3, “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 9, “contre” 7, “abstention” 1; marriage and family: “contre” 3, “pour” 2; surrogacy and embryology: “contre” 9, “pour” 9, “abstention” 2, “nonVotant” 1; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 124 vote(s): with their party's majority 124, against it 0.
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 4, against us 37 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 11 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -24,11 +24,11 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: MODEM (first 4 July 2017, last 17 September 2020); DEM (first 28 September 2020, last 22 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 22 October 2024, last 7 April 2026).
 
-## Votes on our ground (67)
+## Votes on our ground (72)
 
-Recorded positions (67): “contre” 30, “pour” 30, “abstention” 7.
-By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “contre” 19, “pour” 6, “abstention” 5; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 17, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 55, against it 4.
+Recorded positions (72): “contre” 34, “pour” 31, “abstention” 7.
+By area (every vote): abortion: “contre” 4, “pour” 2, “abstention” 1; assisted dying: “contre” 19, “pour” 6, “abstention” 5; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 17, “contre” 6; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 60, against it 4.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 10, against us 9 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +54,9 @@ The latest 20:
 | 12 May 2025 | abstention | DEM (at the vote) | [l'amendement n° 48 de Mme Dombre Coste et les amendements identiques suivants à l'article premier de la proposition de loi relative à l'acc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1621) | assisted dying, tier 2 |
 | 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1620) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No meant refusing amendment 134 and the identical amendment that follows, leaving that article as it stood (read by the free session judge) | assisted dying, tier 1 |
 | 12 May 2025 | contre | DEM (at the vote) | [l'amendement n° 337 de M. Portier à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (premièr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1619) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
-| 6 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4083) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 1321 de M. Panifous et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4083) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

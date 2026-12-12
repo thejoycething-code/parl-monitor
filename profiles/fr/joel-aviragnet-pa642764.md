@@ -17,21 +17,22 @@ Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
-- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
+- surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 20 January 2022); SOC (first 18 July 2022, last 14 March 2024); SOC-A (first 25 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 19 November 2026).
 
-## Votes on our ground (194)
+## Votes on our ground (197)
 
-Recorded positions (194): “contre” 131, “pour” 58, “abstention” 5.
-By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 124, “pour” 32, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 3, “contre” 2, “pour” 1; religious freedom: “abstention” 1; surrogacy and embryology: “pour” 20, “contre” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 176, against it 5.
+Recorded positions (197): “contre” 131, “pour” 61, “abstention” 5.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 124, “pour” 33, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 3, “contre” 2, “pour” 2; religious freedom: “abstention” 1; marriage and family: “pour” 3; surrogacy and embryology: “pour” 20, “contre” 4; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 179, against it 5.
 With us or against us, on the 156 recorded vote(s) with a verdict: with us 20, against us 136 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 411 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7553) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -86,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 89 of 227 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 89 of 229 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2024-09-25 to 2026-02-05.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-10-28 to 2026-10-28.

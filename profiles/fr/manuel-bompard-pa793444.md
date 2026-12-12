@@ -25,13 +25,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (227)
+## Votes on our ground (232)
 
-Recorded positions (227): “contre” 145, “pour” 78, “abstention” 4.
-By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 137, “pour” 23, “abstention” 4; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 33, “contre” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 222, against it 1.
+Recorded positions (232): “contre” 148, “pour” 80, “abstention” 4.
+By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 137, “pour” 23, “abstention” 4; free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 33, “contre” 1; prostitution and trafficking: “contre” 2, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 227, against it 1.
 With us or against us, on the 156 recorded vote(s) with a verdict: with us 9, against us 147 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 25 Feb 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** | assisted dying, tier 2 |
 
-207 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+212 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 31 of 184 sitting(s) (148 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 31 of 185 sitting(s) (149 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2024-11-20 to 2025-06-18.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2025-10-02 to 2025-12-16.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-07-01 to 2025-07-02.

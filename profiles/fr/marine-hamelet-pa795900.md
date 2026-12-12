@@ -27,13 +27,13 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 4 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
-## Votes on our ground (1225)
+## Votes on our ground (1233)
 
-Recorded positions (1225): “pour” 900, “contre” 282, “abstention” 43.
-By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 870, “contre” 216, “abstention” 35; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 19, “pour” 18, “abstention” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 29, “pour” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1182 vote(s): with their party's majority 1173, against it 9.
+Recorded positions (1233): “pour” 904, “contre” 283, “abstention” 46.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 870, “contre” 216, “abstention” 35; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 22, “contre” 20, “abstention” 6; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 29, “pour” 2; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1187 vote(s): with their party's majority 1178, against it 9.
 With us or against us, on the 903 recorded vote(s) with a verdict: with us 859, against us 44 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1205 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 87 of 183 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 87 of 184 sitting(s) (52 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 20 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires sociales**: attended 20 of 32 sitting(s) (1 excused or with a reason given), 2025-04-01 to 2026-04-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 14 of 27 sitting(s), 2024-10-31 to 2025-04-01.

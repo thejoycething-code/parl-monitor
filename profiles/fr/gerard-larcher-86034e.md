@@ -9,7 +9,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -17,12 +17,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 4 December 2026).
+- Recorded at votes in the store: Les Républicains (first 1 October 2007, last 10 December 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (267)
 
-Recorded positions (73): “nonVotant” 73.
-By area (every vote): abortion: “nonVotant” 5; assisted dying: “nonVotant” 39; gender medicine and children: “nonVotant” 4; sex-based rights: “nonVotant” 4; parental rights and education: “nonVotant” 1; free speech and civil liberties: “nonVotant” 5; religious freedom: “nonVotant” 8; marriage and family: “nonVotant” 4; prostitution and trafficking: “nonVotant” 1; organ donation: “nonVotant” 2.
+Recorded positions (267): “nonVotant” 223, “pour” 36, “contre” 8.
+By area (every vote): abortion: “nonVotant” 35; assisted dying: “nonVotant” 49; gender medicine and children: “nonVotant” 5; conversion practices: “nonVotant” 3; sex-based rights: “nonVotant” 14, “contre” 1; parental rights and education: “nonVotant” 5; free speech and civil liberties: “nonVotant” 5; religious freedom: “nonVotant” 25; marriage and family: “pour” 35, “nonVotant” 9, “contre” 6; surrogacy and embryology: “nonVotant” 65, “contre” 1, “pour” 1; prostitution and trafficking: “nonVotant” 10; organ donation: “nonVotant” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 11 May 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** | assisted dying, tier 2 |
 | 5 May 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) | religious freedom, tier 1 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 

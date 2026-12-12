@@ -21,17 +21,18 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (1 item point the other way)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 15 July 2015, last 8 June 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 28 May 2024); DR (first 22 October 2024, last 14 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (58)
+## Votes on our ground (64)
 
-Recorded positions (58): “contre” 28, “pour” 24, “abstention” 6.
-By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “pour” 6, “contre” 3, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 13, “abstention” 2, “pour” 1; surrogacy and embryology: “pour” 8, “contre” 7, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 50, against it 2.
+Recorded positions (64): “contre” 31, “pour” 26, “abstention” 7.
+By area (every vote): abortion: “pour” 5, “contre” 3, “abstention” 2; assisted dying: “pour” 6, “contre” 4, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 13, “pour” 3, “abstention” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9, “contre” 7, “abstention” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 55, against it 2.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 12, against us 9 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +60,7 @@ The latest 20:
 | 22 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 29 October 2024, last 4 December 2026).
+- Recorded at votes in the store: RN (first 29 October 2024, last 9 December 2026).
 
 ## Votes on our ground (378)
 
@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 29 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 80 of 222 sitting(s) (140 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires sociales**: attended 80 of 223 sitting(s) (141 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 10 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 4 of 29 sitting(s), 2025-03-05 to 2025-07-02.
@@ -92,9 +92,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2025-11-12.
 - **Commission des affaires économiques**: attended 6 of 6 sitting(s), 2025-01-13 to 2026-11-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 5 sitting(s), 2024-10-23 to 2025-11-26.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-12-09 to 2026-12-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer les conditions d’accès à la nationalité française à Mayotte**: attended 1 of 1 sitting(s), 2025-04-01 to 2025-04-01.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
-- 3 more body(ies) in the store.
+- 4 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

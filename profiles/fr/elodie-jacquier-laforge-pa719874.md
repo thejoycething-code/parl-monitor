@@ -27,22 +27,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: MODEM (first 4 July 2017, last 28 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 12 July 2022, last 5 June 2024).
 
-## Votes on our ground (76)
+## Votes on our ground (79)
 
-Recorded positions (76): “pour” 41, “contre” 32, “nonVotant” 3.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 16, “pour” 3; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “nonVotant” 3, “pour” 2; religious freedom: “pour” 26, “contre” 10; marriage and family: “pour” 2; surrogacy and embryology: “contre” 4, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 68, against it 5.
+Recorded positions (79): “pour” 41, “contre” 33, “nonVotant” 5.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 16, “pour” 3; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “nonVotant” 3, “pour” 3; religious freedom: “pour” 26, “contre” 11; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 4, “nonVotant” 1, “pour” 1; prostitution and trafficking: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 74 vote(s): with their party's majority 69, against it 5.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) | assisted dying, tier 2 |
-| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 194 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malade…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4035) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 1330 de Mme Blin et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4037) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 136 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4036) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 4 Jun 2024 | contre | DEM (at the vote) | [l'amendement n° 194 de M. Bazin et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malade…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4035) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 May 2024 | contre | DEM (at the vote) | [l'amendement n° 2115 de Mme Rousseau après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3989) | assisted dying, tier 2 |
 | 29 May 2024 | contre | DEM (at the vote) | [l'amendement n° 2076 de M. Guedj après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3988) | assisted dying, tier 2 |
 | 29 May 2024 | contre | DEM (at the vote) | [l'amendement n° 1659 de Mme Corneloup après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3987) | assisted dying, tier 2 |
@@ -59,7 +59,7 @@ The latest 20:
 | 29 May 2024 | pour | DEM (at the vote) | [l'article premier du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des m…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3975) | assisted dying, tier 2 |
 | 30 Jan 2024 | pour | DEM (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 
-56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

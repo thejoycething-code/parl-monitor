@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 23 October 2024, last 3 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 23 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
@@ -60,16 +60,17 @@ The latest 20:
 
 76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
 - **Committees:** Commission des affaires étrangères (Membre, since 22 October 2026).
+- **Cross-party groups:** Antisémitisme (Membre, since 9 December 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 32 of 70 sitting(s) (8 excused or with a reason given), 2024-10-23 to 2025-11-05.
-- **Commission des affaires étrangères**: attended 20 of 29 sitting(s), 2024-11-13 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 21 of 30 sitting(s), 2024-11-13 to 2026-12-09.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-02-13 to 2025-09-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s), 2025-03-12 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 11 sitting(s), 2025-10-07 to 2025-11-05.

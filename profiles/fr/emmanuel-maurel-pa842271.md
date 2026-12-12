@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 11 December 2026).
 
 ## Votes on our ground (16)
 
@@ -75,8 +75,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 102 of 296 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-02.
-- **Commission des affaires européennes**: attended 10 of 68 sitting(s), 2024-11-20 to 2026-12-02.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 102 of 300 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des affaires européennes**: attended 10 of 69 sitting(s), 2024-11-20 to 2026-12-09.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 9 of 38 sitting(s), 2026-02-25 to 2026-06-17.

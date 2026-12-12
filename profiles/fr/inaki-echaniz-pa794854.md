@@ -25,24 +25,25 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 3 December 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 11 December 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (295)
 
-Recorded positions (294): “contre” 196, “pour” 92, “abstention” 6.
-By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 186, “pour” 41, “abstention” 3; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 3, “abstention” 2, “contre” 2; religious freedom: “pour” 8, “contre” 1; marriage and family: “pour” 26, “contre” 5; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 286, against it 2.
-With us or against us, on the 212 recorded vote(s) with a verdict: with us 14, against us 198 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (295): “contre” 196, “pour” 93, “abstention” 6.
+By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 186, “pour” 41, “abstention” 3; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 4, “abstention” 2, “contre” 2; religious freedom: “pour” 8, “contre” 1; marriage and family: “pour” 26, “contre” 5; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 3; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 289 vote(s): with their party's majority 287, against it 2.
+With us or against us, on the 213 recorded vote(s) with a verdict: with us 14, against us 199 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Dec 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10285) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
@@ -63,7 +64,7 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+275 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -88,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 101 of 291 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 103 of 293 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 30 of 32 sitting(s), 2024-10-16 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 11 sitting(s) (4 excused or with a reason given), 2024-09-18 to 2025-06-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s) (1 excused or with a reason given), 2024-09-24 to 2026-06-03.
